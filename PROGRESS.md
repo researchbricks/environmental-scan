@@ -1,6 +1,6 @@
 # Scan progress
 
-Status: READY
+Status: IN PROGRESS
 
 Start with 01A. Follow [PLAN.md](PLAN.md) in order. READY means the repository is prepared. It says nothing about whether a scheduler is active. Set status to IN PROGRESS after the first completed round. Respect PAUSED and COMPLETE.
 
@@ -13,3 +13,4 @@ Start with 01A. Follow [PLAN.md](PLAN.md) in order. READY means the repository i
 
 | ID and record | Access date | Source URLs | Main observation or gap | Next question |
 |---|---|---|---|---|
+| [01A](rounds/01A.md) | 2026-12-17 | [GDS practice account](https://userresearch.blog.gov.uk/2014/06/05/how-we-do-research-analysis-in-agile/); [GitLab practitioner account](https://about.gitlab.com/blog/building-a-ux-research-insights-repository/) | A physical wall supported joint interpretation; a searchable issue system supported later retrieval in a different team. Neither verified what an absent recipient could recover. | 01B: Seek a first-hand account of a small-team or consultancy handoff and what the recipient could verify. |
