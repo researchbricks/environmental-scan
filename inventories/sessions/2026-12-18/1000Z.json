@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1000Z",
+  "scheduled_for": "2026-12-18T10:00:00Z",
+  "recorded_at": "2026-12-18T10:01:16.835Z",
+  "note_path": "rounds/ongoing/2026-12-18/1000Z.md",
+  "status": "evidence",
+  "question": "How do cross-border newsrooms keep records available without presenting partial collections as comparable totals?",
+  "queries": [
+    "periodismo datos latinoamérica \"metodología\" \"no pudimos\" investigación registros públicos Chequeado OjoPúblico CLIP base de datos faltantes municipios",
+    "site:ojo-publico.com \"metodología\" \"no fue posible\" datos investigación registros cómo hicimos",
+    "site:elclip.org metodología investigación base datos no contamos pudieron verificar solicitudes información latinoamérica",
+    "cómo construimos base de datos no ranking países cobertura periodismo latinoamérica nota metodología registros solicitudes OjoPúblico investigación casos",
+    "periodismo datos América Latina metodología países no se pueden comparar información incompleta sitio ojo publico el clip datos documentados investigación",
+    "site:chequeado.com \"no se pueden comparar\" datos \"fuente\" metodología provincias información",
+    "OjoPublico Memoria Robada metodología base datos cómo se hizo fuentes Interpol inventario piezas robadas primera persona Ojo Público proyecto",
+    "EL CLIP big tech influence methodology 180 sources journalists standardized influence_actions partial records documented countries latin america project elclip"
+  ],
+  "screened": [
+    {
+      "candidate": "CLIP methodology translations plus partner homepage",
+      "url": "https://big-tech-data.elclip.org/methodology/?lang=es",
+      "reason": "Same investigation and methods document; counted once through the partner copy with readable full methods."
+    },
+    {
+      "candidate": "OjoPúblico project launch and industry coverage",
+      "url": "https://memoriarobada.ojo-publico.com/",
+      "reason": "Same Memoria Robada evidence chain. Used the participating desk's more specific local account; launch totals not combined with the chapter sample."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1000Z-S01",
+      "key": "url:https://apublica.org/2025/10/note-on-methodology/",
+      "url": "https://apublica.org/2025/10/note-on-methodology/",
+      "title": "Big Tech's Invisible Hand: Note on Methodology",
+      "type": "newsroom methodology note",
+      "reporter_role": "participating investigative newsrooms reporting their own collection and verification",
+      "published": "2025-10",
+      "accessed": "2026-12-18",
+      "scope_read": "Data Sources and Inclusion Criteria, Influence Actions, and Use of Artificial Intelligence to Categorize by Topic.",
+      "access_limit": "Did not re-audit the underlying records or test public views.",
+      "evidence_chain": "clip-agencia-publica-big-tech-influence",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1000Z-S02",
+      "key": "url:https://www.nacion.com/gnfactory/investigacion/2016/memoria-robada/metodologia.html",
+      "url": "https://www.nacion.com/gnfactory/investigacion/2016/memoria-robada/metodologia.html",
+      "title": "Memoria Robada: metodología del capítulo Costa Rica",
+      "type": "newsroom methodology note",
+      "reporter_role": "Costa Rica data editor writing about her team's work",
+      "published": "2016-10-16",
+      "accessed": "2026-12-18",
+      "scope_read": "Fuentes, Los expedientes, field lists and source corroboration.",
+      "access_limit": "Did not download the data or inspect individual cases; chapter is not the whole regional project.",
+      "evidence_chain": "memoria-robada-ojo-publico-and-partners",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "descriptive",
+        "investigative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T1000Z-O01",
+      "source_id": "S20261218T1000Z-S01",
+      "locator": "Data Sources and Inclusion Criteria; Influence Actions",
+      "evidence_kind": "firsthand newsroom methodology account",
+      "context": "Cross-border investigation into technology-industry influence",
+      "regions": [
+        "Latin America",
+        "multi-country"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "activities": [
+        "source collection",
+        "verification",
+        "documentation"
+      ],
+      "methods": [
+        "public records review",
+        "triangulation"
+      ],
+      "tools": [
+        "public registers",
+        "per-record source link"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "observation": "Teams used mandatory registers where available and added records requests or other public evidence in places without such registers. They checked people and actions manually and exposed per-row source links.",
+      "interpretation": "A common data model does not make collection coverage equivalent; keep provenance and disclosure gaps visible.",
+      "limits": "Authors' account. Non-disclosure remains unobserved, and a linked record does not establish a jurisdiction-wide denominator.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "descriptive",
+        "investigative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T1000Z-O02",
+      "source_id": "S20261218T1000Z-S01",
+      "locator": "Influence Actions; Use of Artificial Intelligence to Categorize by Topic",
+      "evidence_kind": "firsthand newsroom methodology account",
+      "context": "Cross-border newsroom data desk",
+      "regions": [
+        "Brazil",
+        "multi-country"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "activities": [
+        "categorization",
+        "visualization",
+        "verification"
+      ],
+      "methods": [
+        "human-reviewed topic generation",
+        "claim-specific filtering"
+      ],
+      "tools": [
+        "AI-assisted topic suggestions",
+        "dataset topic field"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "observation": "The team retained 904 recorded visits as no clear topic and excluded them from some visualizations because visit purpose could not be independently verified. An AI-generated first topic list was a separate step, revised by journalists.",
+      "interpretation": "A row can be valid evidence that an entry occurred yet inadequate for a chart about why. Keep uncertain rows without asking a tool to resolve missing facts.",
+      "limits": "No evaluation of classification accuracy or whether viewers understood exclusions.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "descriptive",
+        "investigative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T1000Z-O03",
+      "source_id": "S20261218T1000Z-S02",
+      "locator": "Los expedientes; field lists; corroboration paragraph",
+      "evidence_kind": "firsthand newsroom methodology account",
+      "context": "Costa Rica chapter of a cross-border cultural heritage investigation",
+      "regions": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "activities": [
+        "archive review",
+        "sampling",
+        "case verification",
+        "publication"
+      ],
+      "methods": [
+        "case-file review",
+        "structured extraction",
+        "interviews"
+      ],
+      "tools": [
+        "separate structured databases",
+        "case identifiers"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "observation": "La Nación reviewed 40 case files describing 4,066 recovered objects and built a 710-object sample, including only a subset from the largest single case. It kept auction and repatriation records in separate tables.",
+      "interpretation": "Separating object samples, case files and other event types leaves each published number interpretable.",
+      "limits": "A chapter-level methodology account, not proof of complete coverage or a probability sample of recovered objects.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a recipient newsroom that reuses a public investigation dataset and documents which comparisons it declined, corrected or confirmed."
+}
