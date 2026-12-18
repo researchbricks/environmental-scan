@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1540Z",
+  "scheduled_for": "2026-12-18T15:40:00Z",
+  "recorded_at": "2026-12-18T15:41:20.276Z",
+  "note_path": "rounds/ongoing/2026-12-18/1540Z.md",
+  "status": "evidence",
+  "question": "In field archaeology, what does a digital recording method replace, and when do teams keep a conventional method alongside it?",
+  "queries": [
+    "independent archaeology community field research calibration low cost photogrammetry compared tape measure volunteers field lessons study",
+    "arqueología comunitaria fotogrametría bajo costo medición campo comparación cinta error Brasil México sitio documentación replicación",
+    "community archaeology field recording photogrammetry conventional drawing failure worked low cost known measurement archaeology study",
+    "\"1970444\" Gordon Noble Burghead PDF digitallly recording scotland digitizing",
+    "\"1985304\" Drawing Knowledge Construction archaeology Aide Memoire project repository pdf",
+    "\"102688\" \"DistoX2\" pdf Oxford archaeology calibration",
+    "\"Testing the value of low-cost\" photogrammetry rock art pdf repository motifs",
+    "\"Digitally Recording Excavations on a Budget\" University Aberdeen repository pdf Burghead",
+    "\"Drawing and Knowledge Construction in Archaeology\" repository pdf aide memoire Reilly"
+  ],
+  "screened": [
+    {
+      "candidate": "Low-cost rock-art photogrammetry tests",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352409X17302778",
+      "reason": "Publisher abstract and acknowledgments available; full comparison tables not inspected in this slot."
+    },
+    {
+      "candidate": "Matsumoto and Ono technical paper",
+      "url": "https://cipaheritagedocumentation.org/wp-content/uploads/2018/12/Matsumoto-Ono-Improvement-of-Archaeological-Excavation-Efficiency-Using-3D-Photography-and-Total-Stations.pdf",
+      "reason": "Search lead not inspected to results."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1540Z-S01",
+      "key": "doi:10.1080/00934690.2021.1970444",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/00934690.2021.1970444",
+      "title": "Digitally Recording Excavations on a Budget",
+      "type": "scientific publication",
+      "reporter_role": "Masson-MacLean, O'Driscoll, McIver and Noble, excavation team",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Workflow for complex sections, Burghead field example, capture times and site-record comparison",
+      "access_limit": "Single trench timing contrast, hand-drawing time to entire trench extrapolated, not controlled total labour comparison.",
+      "evidence_chain": "comparative-kingship-burghead-recording",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1540Z-S02",
+      "key": "doi:10.1080/00934690.2021.1985304",
+      "url": "https://eprints.whiterose.ac.uk/181661/1/00934690.2021.pdf",
+      "title": "Drawing and Knowledge Construction in Archaeology",
+      "type": "scientific publication",
+      "reporter_role": "Morgan, Petrie, Wright and Taylor, interdisciplinary research team",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Mixed-methods introduction, field-drawing observations and contrast with later observation phases",
+      "access_limit": "Researchers interpreted changes in attention; not a direct metric test or estimate of effect size.",
+      "evidence_chain": "aide-memoire-archaeology-drawing",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1540Z-S03",
+      "key": "doi:10.1016/j.jasrep.2020.102688",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A9c1c3d34-9e4a-4584-8c4d-1697ce77308e/files/rqj72p750c",
+      "title": "The DistoX2: A methodological solution to archaeological mapping in poorly accessible environments",
+      "type": "scientific publication",
+      "reporter_role": "Almeida-Warren, Braun and Carvalho, instrument comparison team",
+      "published": "2020-12-28",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods on repeated point measurements and paired comparator; results and interpretation of horizontal/vertical errors",
+      "access_limit": "Total station is the comparator, not independently surveyed ground truth. Nominal class results do not cover every environment/device.",
+      "evidence_chain": "distox2-archaeological-spatial-benchmark",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1540Z-O01",
+      "source_id": "S20261218T1540Z-S01",
+      "research_types": [
+        "archaeological field research",
+        "method evaluation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Section recording; Burghead examples and Figures 6, 10–11",
+      "evidence_kind": "firsthand field workflow and timing comparison",
+      "observation": "At Burghead, a handheld acquisition took 18 minutes for 648 images; a dense aerial capture took eight minutes for 295 images. Separately, a relatively inexperienced student spent about 80 minutes frame-drawing 2 m². For complex stratigraphic sections the team recommends retaining paper interpretation of layers while modelling time-consuming inclusions.",
+      "interpretation": "Field capture time is not total time to produce an interpretive section. The hybrid records different kinds of evidence.",
+      "limits": "Acquisition and drawing are not equal scopes or a randomized comparison; any whole-trench drawing estimate is extrapolated from the small timed area.",
+      "context": "Scottish excavation team working with students and volunteers under cost and weather constraints.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "activities": [
+        "field recording",
+        "interpretation"
+      ],
+      "methods": [
+        "photogrammetry",
+        "frame drawing",
+        "stratigraphic section recording"
+      ],
+      "frameworks_or_combinations": [
+        "reference points, photographic geometry, manual section sketch and annotated field records"
+      ],
+      "tools": [
+        "handheld camera",
+        "tablet",
+        "Pix4D",
+        "paper field notes"
+      ],
+      "signals": [
+        "existing solution",
+        "tradeoff",
+        "workaround"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1540Z-O02",
+      "source_id": "S20261218T1540Z-S02",
+      "research_types": [
+        "archaeological field research",
+        "method evaluation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Fieldwork observations around Figure 4",
+      "evidence_kind": "firsthand field observation",
+      "observation": "Tablet glare moved some students under shade away from the excavation. With the device hard to support and students concerned about damaging it, researchers observed attention divided between getting the tablet to work and drawing the section.",
+      "interpretation": "A workflow can preserve a drawing output while changing proximity and attention during interpretation.",
+      "limits": "Authors' observational interpretation, not a measured loss of archaeological accuracy or evidence that all tablets or trained practitioners perform alike.",
+      "context": "Mixed-methods study of archaeological drawing including novice and experienced practitioners; field-student observation is the specific evidence.",
+      "regions": [],
+      "activities": [
+        "field drawing",
+        "training",
+        "interpretation"
+      ],
+      "methods": [
+        "field observation",
+        "drawing task"
+      ],
+      "frameworks_or_combinations": [
+        "archaeological observation and human-computer interaction"
+      ],
+      "tools": [
+        "tablet",
+        "paper"
+      ],
+      "signals": [
+        "workaround",
+        "frustration",
+        "divided attention"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1540Z-O03",
+      "source_id": "S20261218T1540Z-S03",
+      "research_types": [
+        "archaeological field research",
+        "method evaluation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Methods 2 and Results, Figure 4 and paired comparisons",
+      "evidence_kind": "field instrument comparison",
+      "observation": "The authors collected 50 points at each of two total-station comparison locations; the manual tape/compass comparator was used at only one. Average errors reported were about 5 cm horizontally and 2 cm vertically for DistoX2, versus about 67 cm and 3 cm for the tape/compass method. Repeated readings were steadier with a tripod; the team says the digital tool still falls short for work requiring very high spatial sensitivity.",
+      "interpretation": "The size of the gain differs by axis and matters only in relation to a study's tolerance. A useful substitute for one field task need not replace a higher-precision reference.",
+      "limits": "Sample sizes and comparators differ across test locations; field tolerance depends on task; no market-wide product ranking.",
+      "context": "Controlled field-method comparisons including a UK test location and a comparator instrument.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "activities": [
+        "measurement",
+        "instrument comparison",
+        "quality assurance"
+      ],
+      "methods": [
+        "repeated point measurement",
+        "total-station reference comparison"
+      ],
+      "frameworks_or_combinations": [
+        "precision and absolute comparison measured separately"
+      ],
+      "tools": [
+        "DistoX2",
+        "total station",
+        "tape and compass",
+        "tripod"
+      ],
+      "signals": [
+        "positive experience",
+        "precision limit"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a recipient-side example of reopening archived field records without being present at collection, or a captioned demonstration of a different field method that gives viewable calibration or failure evidence."
+}
