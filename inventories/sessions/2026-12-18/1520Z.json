@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1520Z",
+  "scheduled_for": "2026-12-18T15:20:00Z",
+  "recorded_at": "2026-12-18T15:21:26.058Z",
+  "note_path": "rounds/ongoing/2026-12-18/1520Z.md",
+  "status": "evidence",
+  "question": "What recruitment and closeout work remains manual in nonprofit product research, and when do standard recruiting channels fail?",
+  "queries": [
+    "nonprofit research operations job posting research ops research participant recruiting accessibility incentives case study team participant payments research operations",
+    "site:gov.uk user research operations recruitment participant incentives research ops job application community case study",
+    "research operations coordinator charity jobs data participant incentives job listing user research research repository",
+    "site:gov.uk \"research operations\" \"recruitment\" user research jobs case participant recruitment in house trial no external agency",
+    "site:donorschoose.org user research teachers DonorsChoose user research participant design research team recruited methods blog",
+    "DonorsChoose research ops researcher case study recruitment teachers user research design DonorsChoose interviews incentives first person",
+    "site:gov.uk \"user research\" \"incentives\" \"recruitment\" user research blog recruitment payment vouchers manual council",
+    "research ops participant payment government case study users cannot receive vouchers recruiting public sector workaround researcher blog"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier DonorsChoose job repost",
+      "url": "https://www.escapethecity.org/opportunity/28428-user-research-operations-specialist--at-donorschoose",
+      "reason": "Similar role title and duties; not treated as an additional independent hiring signal."
+    },
+    {
+      "candidate": "Scaling the DonorsChoose Research Practice",
+      "url": "https://medium.com/making-donorschoose-org/research-team-of-%CC%B6o%CC%B6n%CC%B6e%CC%B6-two-scaling-the-donorschoose-research-practice-d1a945cccafa",
+      "reason": "Direct extract did not expose the relevant text; not counted."
+    },
+    {
+      "candidate": "Delve DonorsChoose case study",
+      "url": "https://delvetool.com/blog/donors-choose-case-study",
+      "reason": "Vendor-hosted adjacent lead about analysis rather than recruitment; not read to an outcome."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1520Z-S01",
+      "key": "https://www.escapethecity.org/opportunity/33827-ux-research-operations-specialist-at-donorschoose",
+      "url": "https://www.escapethecity.org/opportunity/33827-ux-research-operations-specialist-at-donorschoose",
+      "title": "DonorsChoose: UX Research Operations Specialist",
+      "type": "job posting",
+      "reporter_role": "DonorsChoose employer job description on a third-party vacancy board",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Employer description of team, responsibilities and candidate requirements, distinct from board summary",
+      "access_limit": "Posting date, current vacancy status, eventual hire and duties actually performed not established.",
+      "evidence_chain": "donorschoose-research-operations-practice",
+      "related_ids": [
+        "S20261218T1520Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1520Z-S02",
+      "key": "https://medium.com/making-donorschoose-org/how-we-recruit-research-participants-dadfdb0196cb",
+      "url": "https://medium.com/making-donorschoose-org/how-we-recruit-research-participants-dadfdb0196cb",
+      "title": "How We Recruit Research Participants",
+      "type": "firsthand practitioner blog",
+      "reporter_role": "Liam Cates, UX Research Operations Specialist at DonorsChoose",
+      "published": "2021-05-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Team roles, choosing respondents, the fund-donor exception, verification, scheduling and closeout",
+      "access_limit": "Self-reported; no yields by recruitment route, duration or representativeness audit.",
+      "evidence_chain": "donorschoose-research-operations-practice",
+      "related_ids": [
+        "S20261218T1520Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1520Z-S03",
+      "key": "https://digitaltrade.blog.gov.uk/2026/01/06/promoting-ethical-alternatives-to-monetary-incentives-in-user-research/",
+      "url": "https://digitaltrade.blog.gov.uk/2026/01/06/promoting-ethical-alternatives-to-monetary-incentives-in-user-research/",
+      "title": "Promoting ethical alternatives to monetary incentives in user research",
+      "type": "government practitioner blog",
+      "reporter_role": "Adnan Mouhiddin, senior user researcher, UK Department for Business and Trade",
+      "published": "2026-01-06",
+      "accessed": "2026-12-18",
+      "scope_read": "Practice examples, explanation of professional benefits, and inclusion of these benefits in the information sheet",
+      "access_limit": "No recruitment or inclusion comparison against payment; benefits reported by researcher, not verified by participants in this session.",
+      "evidence_chain": "uk-dbt-nonmonetary-research-incentives",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1520Z-O01",
+      "source_id": "S20261218T1520Z-S01",
+      "research_types": [
+        "applied",
+        "user research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "About the Team; Responsibilities",
+      "evidence_kind": "stated hiring duties",
+      "observation": "The employer sought a specialist to work with two UX researchers, coordinate sourcing and screening, manage consent and incentives, track expenditures, and maintain recordings and findings for stakeholder access.",
+      "interpretation": "The posting places logistics, participant custody and retrieval in a support role alongside but not identical to research design.",
+      "limits": "Job description, not a time-use, hiring or adoption record.",
+      "context": "US education nonprofit's internal product team.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "recruitment",
+        "closeout",
+        "research documentation"
+      ],
+      "methods": [
+        "participant screening"
+      ],
+      "frameworks_or_combinations": [
+        "research-operations specialization"
+      ],
+      "tools": [
+        "Qualtrics",
+        "UserTesting",
+        "Trello",
+        "spreadsheets"
+      ],
+      "signals": [
+        "organisational need"
+      ],
+      "technology_maturity": "stated expectation",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1520Z-O02",
+      "source_id": "S20261218T1520Z-S02",
+      "research_types": [
+        "applied",
+        "user research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Choosing the right participants; checking criteria; participant closeout",
+      "evidence_kind": "firsthand workflow account",
+      "observation": "The specialist used Looker data for candidate selection, then asked some of the same questions in Qualtrics to catch changed school or donation circumstances. Participants selected session times via Calendly. The operations workflow issued gift codes and updated Looker after participation to avoid recontacting people too soon.",
+      "interpretation": "Repeating a question can be a freshness check rather than administrative waste; analytics, scheduling and payment still required a cross-tool closeout.",
+      "limits": "The account does not quantify staff time, rate of stale records, exact degree of automation or resulting representation.",
+      "context": "Nonprofit UX operations serving teachers and donors.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "recruitment",
+        "eligibility verification",
+        "incentive management",
+        "closeout"
+      ],
+      "methods": [
+        "criterion-based recruitment",
+        "self-report verification"
+      ],
+      "frameworks_or_combinations": [
+        "analytics preselection then questionnaire recheck"
+      ],
+      "tools": [
+        "Looker",
+        "Qualtrics",
+        "Calendly",
+        "gift codes"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1520Z-O03",
+      "source_id": "S20261218T1520Z-S02",
+      "research_types": [
+        "applied",
+        "user research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Choosing the right participants: Donor Advised Fund project",
+      "evidence_kind": "firsthand exception report",
+      "observation": "For a redesigned donor-advised-fund product, the team needed people who used such funds but had never used its own platform. The specialist reports that usual recruitment channels were insufficient and identifies niche finance forums as a fallback for this project.",
+      "interpretation": "An internal sample frame cannot supply all external non-users; switching channels is a different intervention from increasing compensation.",
+      "limits": "No count by channel or evidence of relative incentive responsiveness isolated from other factors.",
+      "context": "Nonprofit testing a particular product redesign with external fund users.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "recruitment",
+        "sourcing"
+      ],
+      "methods": [
+        "targeted non-user recruitment"
+      ],
+      "frameworks_or_combinations": [
+        "panel and internal data with external forum fallback"
+      ],
+      "tools": [
+        "Respondent",
+        "niche finance forums"
+      ],
+      "signals": [
+        "unmet need",
+        "workaround"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1520Z-O04",
+      "source_id": "S20261218T1520Z-S03",
+      "research_types": [
+        "applied",
+        "user research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Beyond monetary incentives; concluding practice",
+      "evidence_kind": "firsthand government practice account",
+      "observation": "The practitioner reports that information sheets include non-monetary benefits of participating, including opportunities for businesses to learn about support or inform policy. The article describes these alongside monetary incentives, not as a tested substitute.",
+      "interpretation": "Compensation, how participation is explained and any real benefit of taking part are separable design choices.",
+      "limits": "No denominator, uptake comparison or statement that information alone overcomes inability to participate.",
+      "context": "UK public-service user research with businesses and other users.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "activities": [
+        "participant communication",
+        "incentive design"
+      ],
+      "methods": [
+        "research information sheet"
+      ],
+      "frameworks_or_combinations": [
+        "monetary and non-monetary incentives"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "ethical concern"
+      ],
+      "technology_maturity": "reported implementation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an independent participant-side account of payment delays or participation barriers after a scheduling or incentive-process change, preferably from a country and language not yet represented."
+}
