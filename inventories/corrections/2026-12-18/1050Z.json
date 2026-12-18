@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-18/1050Z.json",
+  "checkpoint": "1407bf70b03f16909a39af823b9766d016be16ac",
+  "reason": "Restore shifted context, methods, evidence, interpretation, limits and relation fields without modifying the original session or IDs.",
+  "corrections": [
+    {
+      "observation_id": "S20261218T1050Z-O01",
+      "replace": {
+        "evidence_kind": "reported participant flow",
+        "context": "Dutch video-on-demand audience panel",
+        "activities": [
+          "recruitment",
+          "data collection"
+        ],
+        "methods": [
+          "survey",
+          "voluntary data donation"
+        ],
+        "tools": [
+          "Port"
+        ],
+        "signals": [
+          "positive experience",
+          "concern"
+        ],
+        "observation": "The study asked 401 participants to provide data after a survey; 126 donated. It used plain-language instructions, visuals and recruitment-panel helpdesk support.",
+        "interpretation": "Record the donor denominator separately from the volume of media events.",
+        "limits": "The authors suggest multiple steps and delays as causes of dropout; the contribution of any one barrier or remedy was not isolated.",
+        "assumption_relation": "mixed"
+      }
+    },
+    {
+      "observation_id": "S20261218T1050Z-O02",
+      "replace": {
+        "evidence_kind": "reported data preparation and sensitivity analysis",
+        "context": "Exploratory analysis of donated platform viewing records",
+        "activities": [
+          "data cleaning",
+          "operationalization"
+        ],
+        "methods": [
+          "external metadata enrichment",
+          "sensitivity check"
+        ],
+        "tools": [
+          "platform export",
+          "title metadata"
+        ],
+        "signals": [
+          "workaround",
+          "concern"
+        ],
+        "observation": "The team excluded trailers, grouped episode records into shows, added runtimes and defined completed views and sessions. Table 1 shows that changing the episode threshold changed the reported session share substantially.",
+        "interpretation": "Platform traces still require construct definitions; a recorded interaction is not the same as a completed viewing or a directly observed session.",
+        "limits": "Results are tied to the authors' rules and donor sample, not the general platform population.",
+        "assumption_relation": "challenges"
+      }
+    },
+    {
+      "observation_id": "S20261218T1050Z-O03",
+      "replace": {
+        "evidence_kind": "reported completion comparison across settings",
+        "context": "Separate online survey and staffed festival data donation work",
+        "activities": [
+          "recruitment",
+          "support",
+          "attrition analysis"
+        ],
+        "methods": [
+          "application log analysis",
+          "follow-up questions",
+          "assisted collection"
+        ],
+        "tools": [
+          "open-source donation application"
+        ],
+        "signals": [
+          "concern",
+          "workaround",
+          "positive experience"
+        ],
+        "observation": "435 of 3,652 survey completers donated; 326 of 349 consenting field questionnaire participants completed the process. Survey non-completers reported both not wanting to share and difficulty or effort.",
+        "interpretation": "Support is a credible way to reduce practical friction when wanted, but respecting a decline is not a technical problem to solve.",
+        "limits": "Recruitment, participant composition and context differed, logs were incomplete, and staff/equipment limited field capacity. Counts are not an effect estimate of assistance.",
+        "assumption_relation": "mixed"
+      }
+    }
+  ]
+}
