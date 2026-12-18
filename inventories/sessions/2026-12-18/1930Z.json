@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1930Z",
+  "scheduled_for": "2026-12-18T19:30:00Z",
+  "recorded_at": "2026-12-18T19:31:30.371Z",
+  "note_path": "rounds/ongoing/2026-12-18/1930Z.md",
+  "status": "evidence",
+  "question": "What can a small repair group actually reuse from volunteer records, and what gets harder when local notes are collected into a shared dataset?",
+  "queries": [
+    "Repair Café reparatie data analyse rapport reparateurs registratie beslissing onderdelen repairmonitor Nederland ervaring resultaten",
+    "repair cafe Open Repair Data qualitative data quality volunteer repair logged missing reasons decision Restart Project actual",
+    "Repair Cafe Deutschland Reparatur Statistik Ersatzteile Daten Repair Monitor Praxis Auswertung Erfahrung repariert",
+    "\"repair data\" \"Repair Café\" used this data changed repair events volunteers analysis decision toolkit case",
+    "site:repaircafe.org reparatiedata analyse heeft besloten RepairMonitor gebruikt vrijwilliger keuze",
+    "site:therestartproject.org repair data excluded unknown repair impact calculations barriers decision volunteer open repair"
+  ],
+  "screened": [
+    {
+      "candidate": "German network post on repair statistics",
+      "url": "https://www.reparatur-initiativen.de/post/auf-dem-weg-zur-reparatur-statistik",
+      "reason": "Direct opening failed; not counted from the search excerpt."
+    },
+    {
+      "candidate": "Open Repair Alliance combined release and dashboard",
+      "url": "https://openrepair.org/open-data/how-to-use-the-open-repair-alliance-data/",
+      "reason": "Not counted as independent evidence of local use; shared data includes contributing networks."
+    },
+    {
+      "candidate": "Nottingham stock decision",
+      "reason": "The hosted account describes watching parts needs, not a named decision to change stock; no purchase or inventory records verified."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1930Z-S01",
+      "key": "https://www.uncinc.nl/nl/werk/repairmonitor",
+      "url": "https://www.uncinc.nl/nl/werk/repairmonitor",
+      "title": "Alle landelijke reparaties in kaart",
+      "type": "firsthand consultancy design case",
+      "reporter_role": "Unc Inc, RepairMonitor development contractor",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Collaboration, analysis, technical choice, and test/implementation sections",
+      "access_limit": "The one-minute entry target is a requirement, not a measured result; the contractor's account does not independently establish adoption.",
+      "evidence_chain": "repairmonitor-unc-design",
+      "related_ids": [
+        "S20261218T1930Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1930Z-S02",
+      "key": "https://research.uca.ac.uk/6377/1/Repair-Data-Guidance-Report-Final-July-2024.pdf",
+      "url": "https://research.uca.ac.uk/6377/1/Repair-Data-Guidance-Report-Final-July-2024.pdf",
+      "title": "Repair data guidance: Farnham Repair Café legacy upload",
+      "type": "firsthand pilot methods report",
+      "reporter_role": "Centre for Sustainable Design, University for the Creative Arts, database partner for Farnham Repair Café",
+      "published": "2024-07",
+      "accessed": "2026-12-18",
+      "scope_read": "Background, pilot method, sections 4.1–4.4 and 5.1–5.2, and discussion",
+      "access_limit": "Single 1,000-row upload; rate includes judgment and correction. Current bulk-import availability not tested.",
+      "evidence_chain": "farnham-repairmonitor-legacy-upload-2024",
+      "related_ids": [
+        "S20261218T1930Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1930Z-S03",
+      "key": "https://therestartproject.org/data-and-insights/repair-data-journey/",
+      "url": "https://therestartproject.org/data-and-insights/repair-data-journey/",
+      "title": "A journey into our repair data",
+      "type": "firsthand organisational data methods blog",
+      "reporter_role": "The Restart Project data team",
+      "published": "2018",
+      "accessed": "2026-12-18",
+      "scope_read": "Querying our data, Data quality challenges, Standardisation, and Machine learning sections",
+      "access_limit": "Test environment cleanup described; no proof of production rollout or independent validation of computed environmental impacts.",
+      "evidence_chain": "restart-fixometer-data-quality",
+      "related_ids": [
+        "S20261218T1930Z-S04"
+      ]
+    },
+    {
+      "id": "S20261218T1930Z-S04",
+      "key": "https://therestartproject.org/get-involved-1/why-share/",
+      "url": "https://therestartproject.org/get-involved-1/why-share/",
+      "title": "Repair data: why community groups collect and share",
+      "type": "hosted firsthand practitioner accounts",
+      "reporter_role": "Repair-group organisers interviewed by Restart, the tool provider",
+      "published": "2020-05-15",
+      "accessed": "2026-12-18",
+      "scope_read": "Crediton, Hackney, Portsmouth, Reading and Norway group accounts",
+      "access_limit": "Selected provider-hosted accounts. No funder records, independent event outcomes or proof of funding changes.",
+      "evidence_chain": "restart-2020-community-group-accounts",
+      "related_ids": [
+        "S20261218T1930Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1930Z-O01",
+      "source_id": "S20261218T1930Z-S01",
+      "locator": "Analysefase; Techniek keuze en ontwikkeling; Testen/implementatie",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "The contractor reports visiting repair cafés, bringing an item for repair, and interviewing coordinators before settling on a mobile-first entry flow intended to take under one minute. It describes a three-person try-out and the start of a ten-café test.",
+      "interpretation": "The recorded requirement came from working out who actually entered data and in what setting, rather than only defining a central reporting schema.",
+      "limits": "No first-hand timing measurements or later test results in this case.",
+      "context": "RepairMonitor commissioned design in the Netherlands.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "community data collection",
+        "practitioner research"
+      ],
+      "activities": [
+        "observe recordkeeping",
+        "interview coordinators",
+        "define entry constraints"
+      ],
+      "methods": [
+        "field visit",
+        "interviews",
+        "pilot"
+      ],
+      "frameworks_or_combinations": [
+        "community repair and shared evidence"
+      ],
+      "tools": [
+        "paper",
+        "mobile form",
+        "RepairMonitor"
+      ],
+      "signals": [
+        "need",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1930Z-O02",
+      "source_id": "S20261218T1930Z-S02",
+      "locator": "Sections 1.4, 4.2, 5.1–5.2",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "Farnham piloted manual upload of 1,000 repairs from 2020–24. Field mapping that looked close on paper failed for some records: one local solution field could contain both the defect and the action, which the destination separates. The team reports correcting records and achieving roughly 20 entries per hour in this particular pilot.",
+      "interpretation": "An apparent field match is not a semantic match. Time to transfer includes decisions about ambiguous content, not just keystrokes or transport.",
+      "limits": "No representative benchmark or verification of current bulk tooling; this rate is for one legacy source and process.",
+      "context": "University-supported local repair group transferring existing records to the foundation’s RepairMonitor.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community data collection",
+        "practitioner research"
+      ],
+      "activities": [
+        "map data",
+        "check transfer",
+        "recode records"
+      ],
+      "methods": [
+        "pilot migration",
+        "field comparison",
+        "manual entry"
+      ],
+      "frameworks_or_combinations": [
+        "community repair and shared evidence"
+      ],
+      "tools": [
+        "Excel",
+        "RepairMonitor"
+      ],
+      "signals": [
+        "workaround",
+        "frustration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1930Z-O03",
+      "source_id": "S20261218T1930Z-S03",
+      "locator": "Querying our data; Data quality challenges; machine learning",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "Restart chose Metabase for ad hoc queries and used dashboards to find missing device information. It reports using a spreadsheet to manually review entries labelled miscellaneous and applying those changes in a test instance to see what happened to calculated indicators; automatic classification remained exploratory.",
+      "interpretation": "A visible quality check and a reversible test of reclassification preceded a decision about automation. Estimated environmental impact is sensitive to recording and categories.",
+      "limits": "No measured production improvement or evidence of routine machine-classification deployment.",
+      "context": "Restart HQ working on repair-event data often transferred from flipcharts.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community data collection",
+        "practitioner research"
+      ],
+      "activities": [
+        "diagnose missingness",
+        "reclassify data",
+        "check indicator sensitivity"
+      ],
+      "methods": [
+        "manual review",
+        "test instance",
+        "dashboard audit"
+      ],
+      "frameworks_or_combinations": [
+        "community repair and shared evidence"
+      ],
+      "tools": [
+        "Fixometer",
+        "Metabase",
+        "spreadsheet"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1930Z-O04",
+      "source_id": "S20261218T1930Z-S04",
+      "locator": "Hackney Fixers; Reading Repair Cafe",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "Hackney's organiser reports importing past spreadsheets and including the resulting waste and carbon estimates in end-of-grant reporting. Reading's organiser describes keeping paper counts to track busyness without carrying out a planned spreadsheet analysis.",
+      "interpretation": "A paper tally could already serve a local workload question, while detailed modelled figures served a reporting task. Noncompletion of a spreadsheet plan is a separate outcome from the paper count's value.",
+      "limits": "Provider selected the accounts; no evidence that modeled figures changed a funding decision or measured actual avoided emissions.",
+      "context": "Independent local repair groups quoted by their shared platform provider.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community data collection",
+        "practitioner research"
+      ],
+      "activities": [
+        "report to funders",
+        "monitor workload",
+        "preserve historical records"
+      ],
+      "methods": [
+        "event tally",
+        "legacy import",
+        "modelled impact reporting"
+      ],
+      "frameworks_or_combinations": [
+        "community repair and shared evidence"
+      ],
+      "tools": [
+        "paper",
+        "spreadsheet",
+        "Fixometer"
+      ],
+      "signals": [
+        "positive experience",
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1930Z-O05",
+      "source_id": "S20261218T1930Z-S04",
+      "locator": "Restarters Norway",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "Restart reports that the Norway group embedded Fixometer data in its own website and used reported totals in volunteer communication and external talks. Respondents also described questions that aggregate data might help answer.",
+      "interpretation": "Republishing records is an observed communication use in the account, not proof that local maintenance, part stock or policy changed.",
+      "limits": "The group’s site and emissions model were not independently replayed or audited.",
+      "context": "Restarters Norway using outputs from a shared collection platform.",
+      "regions": [
+        "Norway"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community data collection",
+        "practitioner research"
+      ],
+      "activities": [
+        "communicate results",
+        "share data externally"
+      ],
+      "methods": [
+        "dashboard embedding",
+        "practitioner reflection"
+      ],
+      "frameworks_or_combinations": [
+        "community repair and shared evidence"
+      ],
+      "tools": [
+        "Fixometer",
+        "group website"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek an independently documented part-stock or operational decision based on repaired and unresolved attempts, or a recipient who deliberately retained a non-digital tally. Rotate before deepening repair further."
+}
