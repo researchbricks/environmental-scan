@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1420Z",
+  "scheduled_for": "2026-12-18T14:20:00Z",
+  "recorded_at": "2026-12-18T14:20:55.177Z",
+  "note_path": "rounds/ongoing/2026-12-18/1420Z.md",
+  "status": "evidence",
+  "question": "What work remains for researchers after an institution changes or replaces a software license?",
+  "queries": [
+    "university research software discontinued NVivo MAXQDA cancellation license actual migration library cost survey blog research team",
+    "site:edu NVivo ATLAS.ti discontinuing license moved MAXQDA cost university library survey license decision qualitative research software",
+    "logiciel recherche qualitative abandon licence NVivo université passage à Taguette renouvellement coût migration outil analyse qualitative",
+    "research institution switched from Qualtrics to REDCap survey cost university first person decision migration impact knowledge base"
+  ],
+  "screened": [
+    {
+      "candidate": "Stanford’s earlier NVivo notice",
+      "url": "https://library.stanford.edu/news/update-about-stanford-access-nvivo-software",
+      "reason": "Inspected for rationale and fallback; same decision chain as S01."
+    },
+    {
+      "candidate": "LibreQDA project page",
+      "url": "https://aide.libreqda.org/a-propos/",
+      "reason": "Inspected for the grant and Taguette lineage; not separate adoption evidence."
+    },
+    {
+      "candidate": "Ghent University software support page",
+      "url": "https://www.helpdesk.ugent.be/software/en/faq.php",
+      "reason": "Confirms a separate replacement and describes REFI-QDA; no migration outcome read. Candidate for targeted portability follow-up."
+    },
+    {
+      "candidate": "Virginia Tech transition",
+      "url": "https://it.vt.edu/projects/university-survey-tool/qualtrics-faqs.html",
+      "reason": "Counter-direction search lead; not inspected in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1420Z-S01",
+      "key": "https://guides.library.stanford.edu/qualitative_research",
+      "url": "https://guides.library.stanford.edu/qualitative_research",
+      "title": "Qualitative Research: News",
+      "type": "library service decision notice",
+      "reporter_role": "Stanford University Libraries, software provider and support team",
+      "published": "updated 2026-11-23",
+      "accessed": "2026-12-18",
+      "scope_read": "License termination and new license sections, November update, earlier linked library notice on costs and dedicated terminals",
+      "access_limit": "No project-level migration, price or continued availability beyond terms stated",
+      "evidence_chain": "stanford-2026-qda-license-change",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1420Z-S02",
+      "key": "https://www.utoledo.edu/offices/institutional-research/home/surveys/survey-home.html",
+      "url": "https://www.utoledo.edu/offices/institutional-research/home/surveys/survey-home.html",
+      "title": "University of Toledo Office of Institutional Research: Survey services and software",
+      "type": "institutional implementation guide",
+      "reporter_role": "University of Toledo Office of Institutional Research reporting the trial and transition",
+      "published": "updated 2026-10-21",
+      "accessed": "2026-12-18",
+      "scope_read": "Pilot and switch rationale, export/import, course-evaluation exception, training history",
+      "access_limit": "No disclosure of trial criteria, measured savings, migration completion or respondent impact",
+      "evidence_chain": "utoledo-2024-survey-platform-migration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1420Z-S03",
+      "key": "https://www.usherbrooke.ca/actualites/nouvelles/details/54194",
+      "url": "https://www.usherbrooke.ca/actualites/nouvelles/details/54194",
+      "title": "Un logiciel d’analyse qualitative développé pour et par la communauté de recherche",
+      "type": "institutional project launch account",
+      "reporter_role": "Université de Sherbrooke, reporting its humanities platform team's project and rationale",
+      "published": "2025-05-29",
+      "accessed": "2026-12-18",
+      "scope_read": "French launch article and related project account: funding, Taguette fork, collaborators, hosting and training",
+      "access_limit": "Provider launch account with no independent adoption, behavioral study or measured savings",
+      "evidence_chain": "udes-libreqda-2025-launch",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1420Z-O01",
+      "source_id": "S20261218T1420Z-S01",
+      "locator": "License sections and linked May notice",
+      "evidence_kind": "documented institution decision",
+      "observation": "Stanford Libraries says its campus-wide NVivo license ended 30 June 2026, citing budgets and software costs. It kept dedicated library computers and offered campus MAXQDA from October on a year-to-year basis described as more economical.",
+      "interpretation": "Switching institutional access need not eliminate the old tool. A designated workstation can offer a fallback but is not equivalent to a distributed license.",
+      "limits": "No migration rate, price difference, or demonstrated continuity for a particular project.",
+      "context": "Qualitative-research software supported by an academic library",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research"
+      ],
+      "activities": [
+        "license procurement",
+        "access support"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "NVivo",
+        "MAXQDA"
+      ],
+      "signals": [
+        "abandonment",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "institutionally implemented as reported",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1420Z-O02",
+      "source_id": "S20261218T1420Z-S02",
+      "locator": "Survey software and migration FAQ",
+      "evidence_kind": "documented institution decision",
+      "observation": "A Toledo committee reviewed vendors for six months and shared a QuestionPro trial license with 30 heavy survey users. Enterprise Qualtrics access ended in 2024, but course evaluations still used it. The university says survey files and responses can transfer, whereas branching must be rebuilt.",
+      "interpretation": "A pilot can inform the purchase without eliminating instrument reconstruction or demonstrating unchanged respondent experience.",
+      "limits": "Heavy-user trial feedback and savings were not quantified. No project-level verification of reconstructed branching or exports.",
+      "context": "Institutional research and university survey software administration",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "institutional survey research"
+      ],
+      "activities": [
+        "pilot selection",
+        "migration",
+        "instrument maintenance"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Qualtrics",
+        "QuestionPro",
+        "QSF",
+        "CSV"
+      ],
+      "signals": [
+        "workaround",
+        "unmet need"
+      ],
+      "technology_maturity": "institutionally implemented as reported",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1420Z-O03",
+      "source_id": "S20261218T1420Z-S03",
+      "locator": "Launch description and Pour que la recherche collaborative soit possible",
+      "evidence_kind": "documented institution decision",
+      "observation": "Sherbrooke launched the Taguette-derived LibreQDA with institutional platform funding, hosted access and training. Its team cited licensing and version friction for community co-researchers and designed web access to avoid each collaborator needing a software subscription.",
+      "interpretation": "An institution can fund a service and support model rather than another per-user license, but launch does not prove a community partner could complete its work there.",
+      "limits": "Provider account; no sample of community use, benchmarked usability, or demonstrated migration fidelity.",
+      "context": "University humanities and scientific computing platforms supporting qualitative research",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "qualitative research"
+      ],
+      "activities": [
+        "tool development",
+        "funding",
+        "support",
+        "collaborator access"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "LibreQDA",
+        "Taguette"
+      ],
+      "signals": [
+        "need",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "institutionally implemented as reported",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one small consultancy, nonprofit or unaffiliated researcher working through an actual project migration, especially whether they tested reconstructed branch logic, coding, or provenance after export."
+}
