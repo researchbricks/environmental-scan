@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2100Z",
+  "scheduled_for": "2026-12-18T21:00:00Z",
+  "recorded_at": "2026-12-18T21:01:08.570Z",
+  "note_path": "rounds/ongoing/2026-12-18/2100Z.md",
+  "status": "evidence",
+  "question": "What can a learner verify about the pairing of a teaching recording, its subtitle sidecar and its practical materials without treating them as one file?",
+  "queries": [
+    "university research methods training download mp4 vtt subtitles transcript dataset video exercise caption sidecar university data training",
+    "research data management OpenRefine workshop video .vtt captions CSV download exercise GitHub",
+    "site:training.galaxyproject.org research reproducibility data training subtitles srt download video slides exercises Galaxy Training Network non biology",
+    "research data management OER webvtt mp4 download subtitles data management course github captions CC BY training FAIR data",
+    "\"PRUK_UKDS_Intro_RDM_Course_Welcome_Subtitles.vtt\" \"WEBVTT\"",
+    "site:github.com research data management subtitles vtt mp4 workshops transcript",
+    "site:zenodo.org \"Transcript_Data-Life-Cycle\" \"Collecting\" \"vtt\" University Zurich",
+    "site:ukdataservice.ac.uk \"Enhancing Longitudinal Data Sharing\" training UK data service quizzes materials",
+    "CodeRefinery March 2024 workshop day four reproducible research recording March 2024 coderefinery.org same workshop videos exercise"
+  ],
+  "screened": [
+    {
+      "candidate": "Zurich Collecting teaching package",
+      "url": "https://zenodo.org/records/18939858",
+      "reason": "Index advertises video and captions, but deposit did not open. No source entry counted."
+    },
+    {
+      "candidate": "Leibniz Hannover multiple-format course",
+      "url": "https://www.fdm.uni-hannover.de/en/rdm-training/introductory-online-course-managing-digital-research-data",
+      "reason": "Course description inspected; the slides-with-transcript binary did not open and the page does not establish a timed track. Retained as separate contrasting lead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2100Z-S01",
+      "key": "https://github.com/coderefinery/video-processing",
+      "url": "https://github.com/coderefinery/video-processing/tree/30614fec37e0682a6b2149f5caebe9dd6ca356f8",
+      "title": "CodeRefinery public video-processing repository",
+      "type": "publisher production repository",
+      "reporter_role": "CodeRefinery video production maintainers",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "README, output SRT through end and selected chapter text, side-by-side description and annex link at recorded revision",
+      "access_limit": "No execution; full MKV unavailable through the GitHub text connector, no playback or sync test.",
+      "evidence_chain": "coderefinery-march-2024-training",
+      "related_ids": [
+        "S20261218T2100Z-S02",
+        "S20261218T2100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T2100Z-S02",
+      "key": "youtube:X8xTlfWUj1E",
+      "url": "https://www.youtube.com/watch?v=X8xTlfWUj1E",
+      "title": "4.2 Reproducible Research – CodeRefinery 2024 Mar",
+      "type": "publisher video page",
+      "reporter_role": "CodeRefinery workshop publisher",
+      "published": "2024-03-19",
+      "accessed": "2026-12-18",
+      "scope_read": "Public metadata, section timestamps and workshop context",
+      "access_limit": "No media playback or direct stream comparison verified.",
+      "evidence_chain": "coderefinery-march-2024-training",
+      "related_ids": [
+        "S20261218T2100Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T2100Z-S03",
+      "key": "https://coderefinery.github.io/2024-03-12-workshop/questions/day4/",
+      "url": "https://coderefinery.github.io/2024-03-12-workshop/questions/day4/",
+      "title": "Questions and notes from workshop day 4",
+      "type": "workshop notes and public attendee discussion",
+      "reporter_role": "Participants and facilitators; speakers not labelled consistently",
+      "published": "2024-03-19",
+      "accessed": "2026-12-18",
+      "scope_read": "Organizing projects, recording steps, demo link and correction exchange",
+      "access_limit": "Roles inferred from question/response wording; correction promised, not tracked to deployment; demo unexecuted.",
+      "evidence_chain": "coderefinery-march-2024-training",
+      "related_ids": [
+        "S20261218T2100Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T2100Z-S04",
+      "key": "doi:10.5281/zenodo.14940510",
+      "url": "https://zenodo.org/records/14940510",
+      "title": "PRUK UKDS Introductory Research Data Management Course – Recordings",
+      "type": "publisher repository deposit",
+      "reporter_role": "UK Data Service trainers and depositors",
+      "published": "2025-02-27",
+      "accessed": "2026-12-18",
+      "scope_read": "Video/sidecar manifest, versions, linked presentation, omissions from live course",
+      "access_limit": "Two direct VTT links and Welcome API body not readable in research tool; no VLC playback or byte check.",
+      "evidence_chain": "ukds-longitudinal-sharing-training",
+      "related_ids": [
+        "S20261218T2100Z-S05"
+      ]
+    },
+    {
+      "id": "S20261218T2100Z-S05",
+      "key": "doi:10.5281/zenodo.14238306",
+      "url": "https://zenodo.org/records/14238306",
+      "title": "PRUK UKDS Introductory Research Data Management Course – Presentations",
+      "type": "publisher slide deposit",
+      "reporter_role": "UK Data Service course authors",
+      "published": "2024-11-28",
+      "accessed": "2026-12-18",
+      "scope_read": "Version, numbered PDF file list and stated iterative feedback approach",
+      "access_limit": "Description and manifest, not PDF/video equivalence or observed attendance/learning gains.",
+      "evidence_chain": "ukds-longitudinal-sharing-training",
+      "related_ids": [
+        "S20261218T2100Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2100Z-O01",
+      "source_id": "S20261218T2100Z-S01",
+      "locator": "Pinned output day4-reproducible-research.srt, .info.txt and mode 120000 MKV blob",
+      "evidence_kind": "directly inspected artifact and catalogue pointer",
+      "observation": "The processed SRT contained 1,332 timestamp ranges, from 00:00:00.000 through 01:46:52.120. The exact-stem MKV entry is an annex symlink, not the video bytes in the repository. The plain-text description shares the stem and identifies the March day-four lesson.",
+      "interpretation": "The sidecar is independently inspectable; validating the paired media still depends on obtaining the right object.",
+      "limits": "Count is parsed subtitle intervals, not a measure of transcription quality. No media retrieval, playback or matching hash verified.",
+      "context": "open trainer production archive",
+      "regions": [
+        "Nordic research-software training",
+        "Online"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods and skills training"
+      ],
+      "activities": [
+        "release",
+        "locate",
+        "pair media"
+      ],
+      "methods": [
+        "sidecar inspection",
+        "path and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "SRT",
+        "Matroska",
+        "git-annex"
+      ],
+      "signals": [
+        "inspectable text",
+        "detached media"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T2100Z-O02",
+      "source_id": "S20261218T2100Z-S02",
+      "locator": "Publisher chapter list; compared with .info.txt and SRT cues 225–226",
+      "evidence_kind": "documented alignment across publisher artifacts",
+      "observation": "The video listing and release description share nine chapters; the 18:48 project-organisation chapter begins topically in the subtitle around 18:49.640.",
+      "interpretation": "A checked textual anchor helps distinguish this lesson recording from another edition, but is not a timing calibration.",
+      "limits": "No audio/visual review; common headers and cue content do not prove all captions align or the video bytes are identical.",
+      "context": "publisher video and repository outputs",
+      "regions": [
+        "Nordic research-software training",
+        "Online"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods and skills training"
+      ],
+      "activities": [
+        "navigate",
+        "check pairing"
+      ],
+      "methods": [
+        "chapter and cue comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "YouTube chapter labels",
+        "SRT"
+      ],
+      "signals": [
+        "same-edition evidence",
+        "partial alignment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2100Z-O03",
+      "source_id": "S20261218T2100Z-S03",
+      "locator": "Recording computational steps section and replies",
+      "evidence_kind": "reported live workflow and correction",
+      "observation": "The day notes label the example a demonstration rather than a live type-along, link the exact demonstration repository, and include a reported typo with a reply promising a fix.",
+      "interpretation": "An exercise handoff includes whether learners are meant to run it and what problems they can expect, not just captions and a link.",
+      "limits": "The typo and reply are the same event chain; whether the fix was pushed or the current demo runs was not checked.",
+      "context": "research software skills workshop",
+      "regions": [
+        "Nordic research-software training",
+        "Online"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods and skills training"
+      ],
+      "activities": [
+        "teach",
+        "answer questions",
+        "report errors"
+      ],
+      "methods": [
+        "annotated live notes",
+        "demo"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "workshop site",
+        "example repository"
+      ],
+      "signals": [
+        "learner clarification",
+        "promised fix"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2100Z-O04",
+      "source_id": "S20261218T2100Z-S04",
+      "locator": "Description and seven numbered MP4/VTT pairs, lines 29–67",
+      "evidence_kind": "documented deposit and publisher-reported playback workaround",
+      "observation": "The archive lists seven same-stem MP4/VTT pairs with separate file checksums and says VLC can show embedded captions. The deposit says the recordings omit live polls, quizzes and similar interactive activities.",
+      "interpretation": "Same deposit and naming make pairing discoverable but downloadable alternatives and live teaching are not interchangeable.",
+      "limits": "No bytes or media tracks inspected here, and the platform-caption statement is scoped to the depositor's account.",
+      "context": "longitudinal data-management course",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods and skills training"
+      ],
+      "activities": [
+        "deposit media",
+        "adapt instruction",
+        "document caption access"
+      ],
+      "methods": [
+        "paired manifest",
+        "asynchronous video"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Zenodo",
+        "MP4",
+        "WebVTT",
+        "VLC"
+      ],
+      "signals": [
+        "interactivity lost",
+        "declared caption route"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2100Z-O05",
+      "source_id": "S20261218T2100Z-S05",
+      "locator": "Descriptions and file lists, especially Formatting and Documenting numbers 4–5",
+      "evidence_kind": "verified complementary manifest; reported process",
+      "observation": "Separate slide-only files share the video sequence from welcome to sharing. The authors report refining course content using ten deliveries before publishing the presentation package.",
+      "interpretation": "Separate formats can support different reuse goals, without implying the PDF shows every live or recorded activity.",
+      "limits": "No direct matching of slide contents to cues and no outcome assessment of the iterations.",
+      "context": "longitudinal data-management training authors",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods and skills training"
+      ],
+      "activities": [
+        "revise course",
+        "publish slides"
+      ],
+      "methods": [
+        "iterative training feedback",
+        "parallel releases"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Zenodo DOI",
+        "PDF"
+      ],
+      "signals": [
+        "course variant",
+        "parallel formats"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "An actual SRT and paired catalogue record are now verified. For a later hands-on pass, verify caption playback and media identity in a clearly public package; meanwhile rotate to a different evidence type and practice."
+}
