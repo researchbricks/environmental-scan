@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2140Z",
+  "scheduled_for": "2026-12-18T21:40:00Z",
+  "recorded_at": "2026-12-18T21:41:34.922Z",
+  "note_path": "rounds/ongoing/2026-12-18/2140Z.md",
+  "status": "evidence",
+  "question": "Can a later reader recover why a public web accessibility standard chose a specific number, and distinguish the decision from the experiments that informed the discussion?",
+  "queries": [
+    "site:w3.org WCAG 2.2 24 CSS pixel rationale target size minimum touch research feasibility 26",
+    "site:github.com/w3c/wcag 4178 1894 2704 5402 where 24 target WCAG",
+    "Chen touchscreen button size motor control disabilities 38 15 digit entry 20 mm",
+    "Parhi Karlson Bederson target size touch handheld thumb 9.2 9.6 discrete serial PDF",
+    "\"Touch screen performance by individuals with and without motor control disabilities\" Chen full text 10.1016 DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Unidentified restricted paper recalled in #4178",
+      "url": "https://github.com/w3c/wcag/issues/4178",
+      "reason": "No attributable paper, method or numeric result established; retain the recollection only as a limit of provenance."
+    },
+    {
+      "candidate": "Mobile Accessibility Task Force research wiki",
+      "url": "https://www.w3.org/WAI/GL/mobile-a11y-tf/wiki/Summary_of_Research_on_Touch/Pointer_Target_Size",
+      "reason": "Evidence map is not independent confirmation that a specific study determined the original number."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2140Z-S01",
+      "key": "https://www.w3.org/2020/09/22-ag-minutes.html",
+      "url": "https://www.w3.org/2020/09/22-ag-minutes.html#t09",
+      "title": "AGWG teleconference of 22 September 2020",
+      "type": "draft meeting minutes",
+      "reporter_role": "Working Group members and scribes",
+      "published": "2020-09-22",
+      "accessed": "2026-12-18",
+      "scope_read": "Pointer-size and spacing proposals, citation and objections",
+      "access_limit": "Draft meeting notes, not the final decision.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S02",
+        "S20261218T2140Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S02",
+      "key": "doi:10.1145/1152215.1152260",
+      "url": "https://www.cs.umd.edu/~bederson/images/pubs_pdfs/p203-parhi.pdf",
+      "title": "Target Size Study for One-Handed Thumb Use on Small Touchscreen Devices",
+      "type": "empirical HCI study",
+      "reporter_role": "Parhi, Karlson and Bederson",
+      "published": "2006",
+      "accessed": "2026-12-18",
+      "scope_read": "Method, apparatus, sample, accuracy and final task-specific recommendations",
+      "access_limit": "One old handheld and 20 right-handed participants; distinct from cross-pointer web conformance.",
+      "evidence_chain": "parhi-thumb-target-size-study",
+      "related_ids": [
+        "S20261218T2140Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S03",
+      "key": "github:w3c/wcag/issues/1894",
+      "url": "https://github.com/w3c/wcag/issues/1894",
+      "title": "WCAG draft minimum target size feedback #1894",
+      "type": "issue and participant replies",
+      "reporter_role": "Commenters and Accessibility Guidelines Working Group respondents",
+      "published": "2021-06-12",
+      "accessed": "2026-12-18",
+      "scope_read": "Archived objections, cross-input rationale and consensus reply, units discussion",
+      "access_limit": "Examples were feasibility arguments, not disclosed sampling or a benchmark.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S01",
+        "S20261218T2140Z-S04",
+        "S20261218T2140Z-S06"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S04",
+      "key": "github:w3c/wcag/issues/2704",
+      "url": "https://github.com/w3c/wcag/issues/2704",
+      "title": "WCAG draft minimum target size feedback #2704",
+      "type": "issue and participant replies",
+      "reporter_role": "Public commenters and working group respondents",
+      "published": "2022-10-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Nine replies including worked examples, divergence over spacing, research breadth and approved response",
+      "access_limit": "Proposals and views, not independent outcome measurements.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S03",
+        "S20261218T2140Z-S06"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S05",
+      "key": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/",
+      "url": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/#target-size-minimum",
+      "title": "WCAG 2.2 W3C Recommendation, 5 October 2023",
+      "type": "published decision artifact",
+      "reporter_role": "W3C Accessibility Guidelines Working Group",
+      "published": "2023-10-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Success criteria 2.5.5 and 2.5.8 and exception types",
+      "access_limit": "Defines conformance, not observed performance or universal optimum.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S07",
+        "S20261218T2140Z-S08"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S06",
+      "key": "github:w3c/wcag/issues/4178",
+      "url": "https://github.com/w3c/wcag/issues/4178",
+      "title": "Understanding origin of minimum 24, #4178",
+      "type": "issue and participant replies",
+      "reporter_role": "Later public reader and contributors to the original decision",
+      "published": "2024-12-16",
+      "accessed": "2026-12-18",
+      "scope_read": "Issue opening date and nine replies including uncertain recollections and recovered #2704 thread",
+      "access_limit": "Restricted-paper recollection not established as fact. A later account does not independently verify every historical step.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S03",
+        "S20261218T2140Z-S04",
+        "S20261218T2140Z-S07"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S07",
+      "key": "github:w3c/wcag/pull/5402",
+      "url": "https://github.com/w3c/wcag/pull/5402",
+      "title": "Understanding page editorial amendment #5402",
+      "type": "merged pull request and patch",
+      "reporter_role": "WCAG editor and reviewers",
+      "published": "2026-11-02",
+      "accessed": "2026-12-18",
+      "scope_read": "Merge date, linked issue and patch showing added explanation in the Understanding document",
+      "access_limit": "Date is merge date. Editorial, not normative change or experimental validation.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S05",
+        "S20261218T2140Z-S06",
+        "S20261218T2140Z-S08"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S08",
+      "key": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum",
+      "title": "Understanding SC 2.5.8: Target Size (Minimum)",
+      "type": "published explanation",
+      "reporter_role": "W3C WAI editors",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Informative status, cross-pointer scope, high-traffic sites and stated baseline rationale",
+      "access_limit": "Provides no original site sample, size measurements or measurement protocol in the relevant note.",
+      "evidence_chain": "wcag22-target-size-decision",
+      "related_ids": [
+        "S20261218T2140Z-S05",
+        "S20261218T2140Z-S07"
+      ]
+    },
+    {
+      "id": "S20261218T2140Z-S09",
+      "key": "doi:10.1016/j.apergo.2012.08.004",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572909/",
+      "title": "Touch Screen Performance by Individuals With and Without Motor Control Disabilities",
+      "type": "empirical ergonomics study",
+      "reporter_role": "Chen and colleagues",
+      "published": "2013-03",
+      "accessed": "2026-12-18",
+      "scope_read": "Participants and apparatus, digits task, miss and error tables, preference and limitations",
+      "access_limit": "Single simple seated task; accuracy, time and preference differ. No established link to the original WCAG numeric choice.",
+      "evidence_chain": "chen-touch-digit-entry-study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2140Z-O01",
+      "source_id": "S20261218T2140Z-S01",
+      "locator": "New target spacing proposals, minutes section t09",
+      "evidence_kind": "documented deliberation",
+      "observation": "A 26 CSS pixel proposal, surrounding spacing and feasibility were debated. A contributor explicitly put Parhi's study forward to discuss whatever size might ultimately be selected.",
+      "interpretation": "A cited experimental reference is not necessarily the numerical derivation of the decision.",
+      "limits": "Draft minutes are abbreviated and precede the recommendation.",
+      "context": "standards working group",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility standards evidence review"
+      ],
+      "activities": [
+        "discuss evidence",
+        "consider alternatives"
+      ],
+      "methods": [
+        "working-group deliberation"
+      ],
+      "frameworks_or_combinations": [
+        "working group process and review"
+      ],
+      "tools": [],
+      "signals": [
+        "research cited",
+        "superseded proposal"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2140Z-O02",
+      "source_id": "S20261218T2140Z-S02",
+      "locator": "Methods §§4.1–4.4 and conclusions",
+      "evidence_kind": "measured experiment",
+      "observation": "Twenty right-handed participants tried single and serial target tasks on an HP iPAQ. The researchers recommend about 9.2 mm for discrete and 9.6 mm for serial thumb tasks after considering performance and preferences.",
+      "interpretation": "Preserve the device and task with each measurement; these recommendations cannot establish an all-pointer CSS threshold.",
+      "limits": "Physical dimensions, hand posture, tasks and population were limited. Error-only thresholds differ from the final recommendations.",
+      "context": "one-handed handheld HCI",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental human factors"
+      ],
+      "activities": [
+        "measure accuracy",
+        "measure preference"
+      ],
+      "methods": [
+        "within-participant tapping experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "task-specific result",
+        "physical units"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2140Z-O03",
+      "source_id": "S20261218T2140Z-S03",
+      "locator": "Issue #1894 replies; cross-check successive dissent and approved reply in #2704",
+      "evidence_kind": "documented controversy",
+      "observation": "A commenter challenged why a minimum became smaller and pointed out inconsistent draft descriptions. Responses cited feasibility of existing interfaces and scope beyond touch; later replies disputed whether the evidence justified spacing and asked for representative populations.",
+      "interpretation": "Methods and feasibility can constrain a standards decision differently. The objections remain useful when reading the compromise.",
+      "limits": "Some comments compare different units or refer to restricted evidence; no original cross-device validation shown.",
+      "context": "draft standards feedback",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility standards evidence review"
+      ],
+      "activities": [
+        "respond to feedback",
+        "challenge interpretation"
+      ],
+      "methods": [
+        "public issue review"
+      ],
+      "frameworks_or_combinations": [
+        "working group process and review"
+      ],
+      "tools": [
+        "GitHub"
+      ],
+      "signals": [
+        "dissent",
+        "transfer limits",
+        "unit ambiguity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2140Z-O04",
+      "source_id": "S20261218T2140Z-S05",
+      "locator": "2023 Recommendation §§2.5.5 and 2.5.8",
+      "evidence_kind": "verified normative artifact",
+      "observation": "The dated Recommendation includes a 24-by-24 CSS pixel minimum for pointer targets at AA with exceptions including spacing, and a distinct 44-by-44 CSS pixel enhanced criterion at AAA.",
+      "interpretation": "The specification states what passes a rule, not an expectation that every conforming interface is optimal for its users.",
+      "limits": "No evaluation of any product or legal compliance performed.",
+      "context": "published web recommendation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility standards evidence review"
+      ],
+      "activities": [
+        "publish decision",
+        "define testable scope"
+      ],
+      "methods": [
+        "conformance criteria"
+      ],
+      "frameworks_or_combinations": [
+        "working group process and review"
+      ],
+      "tools": [],
+      "signals": [
+        "dated decision",
+        "criterion versus outcome"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2140Z-O05",
+      "source_id": "S20261218T2140Z-S06",
+      "locator": "Opening question and 2024–26 replies in #4178, linking #2704",
+      "evidence_kind": "documented retrieval and unresolved provenance",
+      "observation": "Several years later a reader asked where the number came from. A contributor present during selection could not supply an exact origin. Another recalled a restricted study that could not be substantiated; an older GitHub answer was located and brought back into the thread.",
+      "interpretation": "An issue trail rescued broad rationale but not a reproducible empirical source for the exact threshold.",
+      "limits": "No site list, raw measurements or restricted study were inspected. Retrieval succeeded at the level of rationale, not full provenance.",
+      "context": "reader, original contributors and later editor",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility standards evidence review"
+      ],
+      "activities": [
+        "retrieve rationale",
+        "resolve question"
+      ],
+      "methods": [
+        "archive search",
+        "cross-linked issues"
+      ],
+      "frameworks_or_combinations": [
+        "working group process and review"
+      ],
+      "tools": [
+        "GitHub"
+      ],
+      "signals": [
+        "partial reuse",
+        "missing basis",
+        "memory limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2140Z-O06",
+      "source_id": "S20261218T2140Z-S07",
+      "locator": "Merged patch #5402 and current Understanding note",
+      "evidence_kind": "verified editorial implementation",
+      "observation": "The merged change adds an explanation of distinctions between touch studies, all-pointer scope and a review of high-traffic websites. The current Understanding page contains it; the numeric rule was already in the 2023 Recommendation.",
+      "interpretation": "A later explanation can repair retrieval without rewriting the original standard or converting the compromise to an experimentally established optimum.",
+      "limits": "Does not establish the source measurements or later user effect of the explanation.",
+      "context": "standards editors and readers",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility standards evidence review"
+      ],
+      "activities": [
+        "amend explanation",
+        "publish rationale"
+      ],
+      "methods": [
+        "public pull request",
+        "informative documentation"
+      ],
+      "frameworks_or_combinations": [
+        "working group process and review"
+      ],
+      "tools": [
+        "GitHub"
+      ],
+      "signals": [
+        "enacted editorial change",
+        "separation of time and authority"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T2140Z-O07",
+      "source_id": "S20261218T2140Z-S09",
+      "locator": "Methods §§2.1–2.3; misses/errors and stated limitations",
+      "evidence_kind": "measured independent comparison",
+      "observation": "In a seated digit-entry experiment, 38 participants with and 15 without motor control disabilities tested 10–30 mm targets. On misses the comparison group changed little past about 20 mm, while the other group continued to improve. Error and timing patterns did not share one identical plateau.",
+      "interpretation": "Sample, task and apparatus change the meaning of a threshold. A later or separate performance study is not the decision's missing source by default.",
+      "limits": "Not established as an input to the numeric choice. No modern web pointer comparison or real page tasks.",
+      "context": "touchscreen ergonomics",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental human factors"
+      ],
+      "activities": [
+        "compare groups",
+        "measure misses and errors"
+      ],
+      "methods": [
+        "controlled digit-entry task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "population-specific evidence",
+        "independent counterpoint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek one other standards team with an actual sampling protocol and a reproducible evidence-to-threshold trace. For a future retrieval exercise ask a reader for the chosen criterion, a superseded alternative, and which claim remains unproven."
+}
