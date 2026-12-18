@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1150Z",
+  "scheduled_for": "2026-12-18T11:50:00Z",
+  "recorded_at": "2026-12-18T11:50:30.295Z",
+  "note_path": "rounds/ongoing/2026-12-18/1150Z.md",
+  "status": "evidence",
+  "question": "What did labour-statistics agencies preserve, recalibrate or suspend when switching to phone interviews in Mexico and Colombia?",
+  "queries": [
+    "INEGI ETOE ENOE no estrictamente comparable encuesta telefónica ocupación pandemia calibración comparación nota técnica",
+    "Encuesta Nacional de Ocupación Empleo ETOE comparación ENOE tasa desocupación INEGI diseño muestra teléfono excluye",
+    "DANE encuesta telefónica GEIH no comparable abril 2020 módulos suspendidos operativo telefónico metodología Colombia",
+    "encuesta empleo cambio telefónico comparabilidad Chile pandemia INE evaluación experimento encuesta telefónica empleo sesgo resultados"
+  ],
+  "screened": [
+    {
+      "candidate": "INEGI 2024 ENOE expanded questionnaire catalogue",
+      "url": "https://www.inegi.org.mx/rnm/index.php/catalog/983",
+      "reason": "Read fieldwork section; documents later face-to-face first interview and fallback, but no measured comparability outcome. Retain as a separate follow-up lead."
+    },
+    {
+      "candidate": "CONEVAL April–May ETOE poverty release",
+      "url": "https://www.coneval.org.mx/Medicion/Paginas/Pobreza_Laboral_ETOE_Abril-Mayo.aspx",
+      "reason": "Earlier release in the same Mexico producer–recipient chain, not an independent case."
+    },
+    {
+      "candidate": "Chile ENE survey information",
+      "url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion/informacion-de-la-encuesta",
+      "reason": "Search lead only; present-day description does not establish a contemporaneous 2020 bridge."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1150Z-S01",
+      "key": "https://www.inegi.org.mx/contenidos/investigacion/etoe/doc/etoe_nota_tecnica_junio_2020.pdf",
+      "url": "https://www.inegi.org.mx/contenidos/investigacion/etoe/doc/etoe_nota_tecnica_junio_2020.pdf",
+      "title": "Encuesta Telefónica de Ocupación y Empleo (ETOE) 2020: nota técnica de junio",
+      "type": "official technical report",
+      "reporter_role": "INEGI national survey producer",
+      "published": "2020-08",
+      "accessed": "2026-12-18",
+      "scope_read": "pp. 1–3, 18–23: comparability, unchanged instruments, field completion, frame and raking",
+      "access_limit": "No microdata reproduction or randomized mode comparison",
+      "evidence_chain": "mexico-etoe-2020-producer-recipient",
+      "related_ids": [
+        "S20261218T1150Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1150Z-S02",
+      "key": "https://www.coneval.org.mx/Medicion/Paginas/Pobreza_Laboral_ETOE.aspx",
+      "url": "https://www.coneval.org.mx/Medicion/Paginas/Pobreza_Laboral_ETOE.aspx",
+      "title": "Pobreza laboral con la ETOE de junio",
+      "type": "official statistical release",
+      "reporter_role": "CONEVAL downstream poverty statistics producer",
+      "published": "2020-08",
+      "accessed": "2026-12-18",
+      "scope_read": "June release: survey switch, results, published suspension, and linked source attribution",
+      "access_limit": "No independent replication of the weighting or poverty estimates",
+      "evidence_chain": "mexico-etoe-2020-producer-recipient",
+      "related_ids": [
+        "S20261218T1150Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1150Z-S03",
+      "key": "https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/CP_ajustesmetodologicos_covid19_mar_20.pdf",
+      "url": "https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/CP_ajustesmetodologicos_covid19_mar_20.pdf",
+      "title": "Acciones para garantizar la continuidad de la Gran Encuesta Integrada de Hogares (GEIH)",
+      "type": "official fieldwork report",
+      "reporter_role": "DANE national survey producer",
+      "published": "2020-04-30",
+      "accessed": "2026-12-18",
+      "scope_read": "pp. 1–3, sections A–E: urban and rural protocols, instrument, field period, weights, capture and communications",
+      "access_limit": "Operational statement; no cross-mode validation or independent audit",
+      "evidence_chain": "colombia-geih-march-2020-transition",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1150Z-O01",
+      "source_id": "S20261218T1150Z-S01",
+      "locator": "pp. 1–2 and 21–23",
+      "evidence_kind": "reported methods and benchmark",
+      "observation": "INEGI inherited the prior household sample, used the phone contacts that were available, and raked weights to Q1 ENOE demographic and labour totals in two steps. It reports close Q1 national matches for broad statuses but cautions about detailed breakdowns and does not append ETOE as an equivalent ENOE series.",
+      "interpretation": "A calibrated national bridge can be useful without licensing a detailed extract or continuous series.",
+      "limits": "Q1 agreement uses information informing calibration; it does not independently validate pandemic-period measurement or small groups.",
+      "context": "2020 Mexican national labour-survey production",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "official statistics",
+        "descriptive research"
+      ],
+      "activities": [
+        "sampling",
+        "calibration",
+        "publication"
+      ],
+      "methods": [
+        "household panel survey",
+        "raking"
+      ],
+      "frameworks_or_combinations": [
+        "survey production to downstream monitoring"
+      ],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1150Z-O02",
+      "source_id": "S20261218T1150Z-S02",
+      "locator": "June release, paragraphs on ENOE/ETOE and ITLP",
+      "evidence_kind": "documented publishing decision",
+      "observation": "CONEVAL estimated and published short-term labour poverty from ETOE, including monthly comparisons, but suspended the official quarterly ITLP until ENOE resumed. June's ETOE added some in-person interviews.",
+      "interpretation": "A downstream analyst can reuse a changed input for an explicitly bounded purpose while withholding a nominally related output.",
+      "limits": "Same underlying Mexican survey; not independent measurement or a clean before–after mode test.",
+      "context": "Mexican poverty-monitoring organisation reusing national survey results",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "official statistics",
+        "descriptive research"
+      ],
+      "activities": [
+        "secondary analysis",
+        "publication",
+        "suspension"
+      ],
+      "methods": [
+        "survey-derived poverty indicators"
+      ],
+      "frameworks_or_combinations": [
+        "survey production to downstream monitoring"
+      ],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "concern",
+        "abandonment"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1150Z-O03",
+      "source_id": "S20261218T1150Z-S03",
+      "locator": "pp. 1–3, sections A–E",
+      "evidence_kind": "reported operational response",
+      "observation": "DANE reported moving urban fieldwork to phone while retaining in-person rural work, reducing the instrument from 200 to 39 questions to preserve core indicators, and adjusting weights after a missing week while reallocating its sample volume.",
+      "interpretation": "The transition involves different kinds of loss: fewer variables and a missing period, in addition to the switch in contact mode.",
+      "limits": "A stated intention to maintain regular indicator production is not a test of statistical equivalence or evidence that dropped items were recovered.",
+      "context": "Colombian household labour survey fieldwork, March–April 2020",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "official statistics",
+        "descriptive research"
+      ],
+      "activities": [
+        "fieldwork planning",
+        "data collection",
+        "calibration"
+      ],
+      "methods": [
+        "mixed-mode survey",
+        "shortened questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "parallel urban phone and rural in-person fieldwork"
+      ],
+      "tools": [
+        "web collection application",
+        "mobile data-capture device"
+      ],
+      "signals": [
+        "workaround",
+        "abandonment",
+        "concern"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate out of surveys: seek a multilingual community or clinical research team whose plan for returning results was delivered, refused or dropped, with timing and recipient evidence."
+}
