@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1130Z",
+  "scheduled_for": "2026-12-18T11:30:00Z",
+  "recorded_at": "2026-12-18T11:30:52.346Z",
+  "note_path": "rounds/ongoing/2026-12-18/1130Z.md",
+  "status": "evidence",
+  "question": "What work does rapid qualitative analysis save, and what can resurface during interpretation or reporting?",
+  "queries": [
+    "rapid qualitative analysis compared traditional thematic analysis findings same interviews time minutes matrix independent comparison implementation science Gale 2019 study",
+    "análisis cualitativo rápido comparación análisis temático entrevistas tiempo hallazgos métodos evaluación estudio trabajo de campo español",
+    "rapid qualitative analysis compared coding findings divergent same dataset rapid assessment procedure matrix independent study conclusions time",
+    "Can rapid approaches to qualitative analysis deliver timely valid findings clinical leaders Taylor rapid thematic analysis BMJ open PDF 2018 30297341"
+  ],
+  "screened": [
+    {
+      "candidate": "Taylor PubMed and PDF mirrors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30297341/",
+      "reason": "Same mixed-method analysis; retained one scientific source."
+    },
+    {
+      "candidate": "Spanish-language qualitative-analysis guidance",
+      "reason": "Useful for terminology, not a worked comparison with observed time and outputs; none counted from those searches."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1130Z-S01",
+      "key": "doi:10.1136/bmjopen-2017-019993",
+      "url": "https://bmjopen.bmj.com/content/8/10/e019993",
+      "title": "Can rapid approaches to qualitative analysis deliver timely, valid findings to clinical leaders?",
+      "type": "scientific publication",
+      "reporter_role": "two analysis teams reporting a mixed-method comparison on the same material",
+      "published": "2018-10-08",
+      "accessed": "2026-12-18",
+      "scope_read": "Research teams, Table 3 on stage timing, Tables 4–5 on matches and omissions, and Discussion.",
+      "access_limit": "Single service-evaluation corpus; time comparison excludes some background discussions, and teams had unequal prior context.",
+      "evidence_chain": "taylor-et-al-uk-maternity-service-rapid-versus-framework-analysis",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1130Z-S02",
+      "key": "doi:10.1186/s13012-021-01111-5",
+      "url": "https://link.springer.com/article/10.1186/s13012-021-01111-5",
+      "title": "Rapid versus traditional qualitative analysis using the Consolidated Framework for Implementation Research (CFIR)",
+      "type": "scientific publication",
+      "reporter_role": "implementation evaluation team comparing its own workflows",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Data analysis procedures; comparison method; Table 4 and stage time; limitations.",
+      "access_limit": "Retrospective workflow comparison on different cohorts; no matching output validation on same material.",
+      "evidence_chain": "cfir-vha-cohort-rapid-versus-traditional-deductive-analysis",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "qualitative",
+        "evaluative"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "id": "S20261218T1130Z-O01",
+      "source_id": "S20261218T1130Z-S01",
+      "locator": "Table 3, Comparison of time",
+      "evidence_kind": "Two teams using the same UK health-service evaluation interviews and focus groups",
+      "context": [
+        "United Kingdom"
+      ],
+      "regions": [
+        "data management",
+        "reporting",
+        "time tracking"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "rapid qualitative analysis",
+        "framework thematic analysis"
+      ],
+      "methods": [
+        "same-corpus comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "positive experience",
+        "concern"
+      ],
+      "signals": "The rapid team logged 43 hours for review and management versus 116.5 for thematic analysis. Its report-writing stage nevertheless took 52 hours and was longer than the other team's.",
+      "observation": "Measure time across stages: removing work early can move effort into reporting.",
+      "interpretation": "Teams and background knowledge differed; some initial orientation time was excluded. Do not isolate a causal method effect.",
+      "limits": "mixed"
+    },
+    {
+      "research_types": [
+        "qualitative",
+        "evaluative"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "id": "S20261218T1130Z-O02",
+      "source_id": "S20261218T1130Z-S01",
+      "locator": "Tables 4–5, comparison of findings and recommendations",
+      "evidence_kind": "Same health-service dataset read by different teams",
+      "context": [
+        "United Kingdom"
+      ],
+      "regions": [
+        "interpretation",
+        "comparison",
+        "reporting"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "matched finding comparison",
+        "review of omissions"
+      ],
+      "methods": [
+        "same-corpus comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "concern",
+        "unmet need"
+      ],
+      "signals": "Teams produced overlapping but not equivalent output. On review, the rapid analysts acknowledged leaving two sensitive findings unreported; the thematic report omitted some positive findings that the rapid report included.",
+      "observation": "Reason for an omission can include audience and remit, not only analytical granularity or speed.",
+      "interpretation": "Reflective comparison and matching are interpretive; examples do not establish which method produces truth or reveal the omitted private details.",
+      "limits": "challenges"
+    },
+    {
+      "research_types": [
+        "qualitative",
+        "evaluative"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "id": "S20261218T1130Z-O03",
+      "source_id": "S20261218T1130Z-S02",
+      "locator": "Methods for rapid approach; Table 4; limitations",
+      "evidence_kind": "Implementation evaluation with two VHA facility cohorts",
+      "context": [
+        "United States"
+      ],
+      "regions": [
+        "interviewing",
+        "note checking",
+        "cross-site interpretation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "directed content analysis",
+        "audio verification",
+        "timestamped matrix"
+      ],
+      "methods": [
+        "CFIR"
+      ],
+      "frameworks_or_combinations": [
+        "Excel",
+        "source audio",
+        "Dedoose in traditional comparator"
+      ],
+      "tools": [
+        "existing solution",
+        "positive experience"
+      ],
+      "signals": "The rapid approach replaced full transcript coding with notes organized in a matrix, secondary listening and adjudication. It logged 409.5 versus 683 total analyst hours; interpretation hours were the same.",
+      "observation": "A spreadsheet plus source review can cut facility-level handling while keeping an explicit check and interpretation step.",
+      "interpretation": "Different data cohorts and retrospective judgments of rigor. The result is not proof equivalent findings would be obtained on the same corpus.",
+      "limits": "mixed"
+    }
+  ],
+  "next_gap": "Seek a fast-turnaround non-health research team whose recipient independently checked a decision against an interview extract or field note."
+}
