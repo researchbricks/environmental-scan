@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1840Z",
+  "scheduled_for": "2026-12-18T18:40:00Z",
+  "recorded_at": "2026-12-18T18:40:56.947Z",
+  "note_path": "rounds/ongoing/2026-12-18/1840Z.md",
+  "status": "evidence",
+  "question": "When research reaches decision-makers, what distinguishes documented use, disagreement and implemented outcomes?",
+  "queries": [
+    "\"UX Researchers as information architects\" \"Bibiana Nunes\" LinkedIn SharePoint",
+    "GitLab UX department MR experience async critique 1073 299195 5589 289824 narrower reorder will not do",
+    "Quebec research collective primary healthcare decision makers synthesis disagreement mergers 30 studies direct exchange"
+  ],
+  "screened": [
+    {
+      "candidate": "Bibiana Nunes LinkedIn original and SharePoint pilot",
+      "reason": "Exact discussion permalink, publication date, full replies and pilot result not verified; manual note remains unresolved and is not included in scheduled evidence counts."
+    },
+    {
+      "candidate": "GitLab 2019 repository blog",
+      "url": "https://about.gitlab.com/blog/building-a-ux-research-insights-repository/",
+      "reason": "Already in historical round 01A. This slot adds a different decision trace, not another count of that article."
+    },
+    {
+      "candidate": "Quebec publisher and PMC French version",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2585463/",
+      "reason": "Same 2007 report, not a separate source count. The later evaluators are distinct authors studying the same underlying project."
+    },
+    {
+      "candidate": "GitLab linked workspace assets and full comments",
+      "reason": "Public work-item bodies and indexed child metadata were inspected. No private research assets, code changes, or full comment history counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1840Z-S01",
+      "key": "gitlab:gitlab-org/ux-research#1073",
+      "url": "https://gitlab.com/gitlab-org/ux-research/-/work_items/1073",
+      "title": "UX Department: MR experience async critique (Research)",
+      "type": "firsthand public research issue",
+      "reporter_role": "GitLab UX project team",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Public work-item body, research context, links and synthesis checklist",
+      "access_limit": "Internal UX contributors; underlying Figma, Dovetail and summary video not reviewed.",
+      "evidence_chain": "gitlab-merge-widget-internal-critique-2020-21",
+      "related_ids": [
+        "S20261218T1840Z-S02",
+        "S20261218T1840Z-S03",
+        "S20261218T1840Z-S04"
+      ]
+    },
+    {
+      "id": "S20261218T1840Z-S02",
+      "key": "gitlab:gitlab-org/gitlab#299195",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/299195",
+      "title": "Design framework for MR merge widget",
+      "type": "firsthand public design issue",
+      "reporter_role": "GitLab design team",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Public work-item body, design principles, ranked breakdown and future items",
+      "access_limit": "Legacy issue route failed direct open; current work-item body accessible, comments not independently inspected for this record.",
+      "evidence_chain": "gitlab-merge-widget-internal-critique-2020-21",
+      "related_ids": [
+        "S20261218T1840Z-S01",
+        "S20261218T1840Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T1840Z-S03",
+      "key": "gitlab:groups/gitlab-org#5589",
+      "url": "https://gitlab.com/groups/gitlab-org/-/work_items/5589",
+      "title": "Restructure MR merge widget",
+      "type": "firsthand public development epic",
+      "reporter_role": "Phil Hughes and GitLab contributors",
+      "published": "2021-03-11",
+      "accessed": "2026-12-18",
+      "scope_read": "Work-item body plus host's indexed epic title, metadata and child listing",
+      "access_limit": "No linked code changes, user outcomes or live release independently checked.",
+      "evidence_chain": "gitlab-merge-widget-internal-critique-2020-21",
+      "related_ids": [
+        "S20261218T1840Z-S01",
+        "S20261218T1840Z-S02",
+        "S20261218T1840Z-S04"
+      ]
+    },
+    {
+      "id": "S20261218T1840Z-S04",
+      "key": "gitlab:gitlab-org/gitlab#289824",
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/289824",
+      "title": "Fix MR widget merge actions alignment",
+      "type": "firsthand public development issue",
+      "reporter_role": "GitLab project contributors",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Public issue body and link to research; disposition cross-checked against epic listing",
+      "access_limit": "Closed and will-not-do labels do not establish why the item was dropped or alternatives implemented.",
+      "evidence_chain": "gitlab-merge-widget-internal-critique-2020-21",
+      "related_ids": [
+        "S20261218T1840Z-S01",
+        "S20261218T1840Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T1840Z-S05",
+      "key": "doi:10.12927/hcpol.2007.18867",
+      "url": "https://www.longwoods.com/content/18867/healthcare-policy/involving-decision-makers-in-producing-syntheses-the-case-of-the-research-collective-on-primary-hea",
+      "title": "Involving Decision-Makers in Producing Syntheses: The Case of the Research Collective on Primary Healthcare in Quebec",
+      "type": "firsthand research publication",
+      "reporter_role": "Raynald Pineault and colleagues, synthesis investigators",
+      "published": "2007-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods of stakeholder exchange, divergence/convergence table, legislation subsection and discussion",
+      "access_limit": "The underlying policy record was not independently reconstructed; authors discuss possible explanations rather than measuring causal policy influence.",
+      "evidence_chain": "quebec-primary-care-collective-2004",
+      "related_ids": [
+        "S20261218T1840Z-S06"
+      ]
+    },
+    {
+      "id": "S20261218T1840Z-S06",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610640/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3610640/",
+      "title": "Using Logic Analysis to Evaluate Knowledge Transfer Initiatives: The Case of the Research Collective on the Organization of Primary Care Services",
+      "type": "published case evaluation",
+      "reporter_role": "Astrid Brousselle, Damien Contandriopoulos and Marc Lemire, evaluators",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Evaluation methods, interpretation of meetings and communication, and concluding limitations",
+      "access_limit": "A separate evaluation of the same initiative, focused on potential use rather than attributable effects.",
+      "evidence_chain": "quebec-primary-care-collective-2004",
+      "related_ids": [
+        "S20261218T1840Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1840Z-O01",
+      "source_id": "S20261218T1840Z-S01",
+      "locator": "Background; Research questions; Relevant links",
+      "evidence_kind": "firsthand documentation",
+      "observation": "The team synthesized asynchronous Figma comments left by members of its UX department on merge-request interface screenshots in July–September 2020; the issue links its Dovetail project and a summary video.",
+      "interpretation": "This establishes what was available for downstream work and who produced it. It is an expert critique, not customer evidence.",
+      "limits": "No direct customer observation, contributor counts or underlying notes reviewed.",
+      "context": "GitLab internal product research.",
+      "regions": [
+        "Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "commercial UX research"
+      ],
+      "activities": [
+        "collect critique",
+        "synthesize evidence"
+      ],
+      "methods": [
+        "asynchronous expert critique"
+      ],
+      "frameworks_or_combinations": [
+        "screenshot prompts plus qualitative synthesis"
+      ],
+      "tools": [
+        "Figma",
+        "Dovetail",
+        "GitLab"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1840Z-O02",
+      "source_id": "S20261218T1840Z-S02",
+      "locator": "Design principles; Breakdown; Future",
+      "evidence_kind": "public decision trace",
+      "observation": "The design work item ranks restructuring the widget and puts reordering merge options before the action in that epic. It tracks text changes and other design tasks separately and defers some questions to a future section.",
+      "interpretation": "The recipient translated a broad design problem into named work packages rather than adopting all suggestions as one change.",
+      "limits": "The ticket is a plan, not an outcome; comments were not fully accessible.",
+      "context": "Product design triage.",
+      "regions": [
+        "Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "commercial UX research"
+      ],
+      "activities": [
+        "translate evidence",
+        "prioritise work"
+      ],
+      "methods": [
+        "design-state mapping",
+        "work decomposition"
+      ],
+      "frameworks_or_combinations": [
+        "internal critique plus prioritisation"
+      ],
+      "tools": [
+        "GitLab",
+        "Figma"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1840Z-O03",
+      "source_id": "S20261218T1840Z-S03",
+      "locator": "Epic context; What, Why and How",
+      "evidence_kind": "public decision trace",
+      "observation": "The developer’s epic explicitly links the critique, a Dovetail insight and the intermediate design issue; it prioritises moving form options ahead of the merge action and identifies related alert and error placement work.",
+      "interpretation": "This is a handoff into scoped development, not proof that the repository caused that handoff.",
+      "limits": "No claim of implementation completion, live release or user benefit is supported by the epic alone.",
+      "context": "GitLab product development.",
+      "regions": [
+        "Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "commercial UX research"
+      ],
+      "activities": [
+        "trace reuse",
+        "scope development"
+      ],
+      "methods": [
+        "linked work items",
+        "design handoff"
+      ],
+      "frameworks_or_combinations": [
+        "research to design to development"
+      ],
+      "tools": [
+        "GitLab",
+        "Dovetail"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1840Z-O04",
+      "source_id": "S20261218T1840Z-S04",
+      "locator": "Issue body and epic 5589 child listing",
+      "evidence_kind": "public project disposition",
+      "observation": "The separate alignment issue links the same critique, and the epic lists it as closed with a will-not-do label.",
+      "interpretation": "The shared evidence did not imply every linked change was accepted; a closed item is not necessarily implemented.",
+      "limits": "No reason for the label or verification of actual shipped behaviour.",
+      "context": "GitLab product backlog.",
+      "regions": [
+        "Global"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "commercial UX research"
+      ],
+      "activities": [
+        "review disposition",
+        "track declined change"
+      ],
+      "methods": [
+        "backlog triage"
+      ],
+      "frameworks_or_combinations": [
+        "evidence link plus decision status"
+      ],
+      "tools": [
+        "GitLab"
+      ],
+      "signals": [
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1840Z-O05",
+      "source_id": "S20261218T1840Z-S05",
+      "locator": "Process of Involving Decision-Makers; Table 2; Legislation; Discussion",
+      "evidence_kind": "firsthand research account",
+      "observation": "In the 2004 collective, investigators brought findings from 30 ongoing or recent projects into direct exchanges. In one explicit divergence, decision-makers backed organisational mergers as a help to clinical collaboration while the synthesis challenged that claim. The authors report some aligned implementation measures and suggest the broader decision's timing could explain the divergence.",
+      "interpretation": "Decision-makers can receive, discuss and disagree with evidence. Selective alignment is not proof that evidence caused the aligned actions.",
+      "limits": "Timing and political support are author explanations, not verified motives; nor does a merger disagreement establish deliberate avoidance.",
+      "context": "Quebec primary healthcare reform and evidence synthesis.",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "policy research",
+        "participatory evidence synthesis"
+      ],
+      "activities": [
+        "invite recipients",
+        "compare interpretations",
+        "communicate findings"
+      ],
+      "methods": [
+        "research collective",
+        "deliberation"
+      ],
+      "frameworks_or_combinations": [
+        "research synthesis plus decision-maker discussion"
+      ],
+      "tools": [],
+      "signals": [
+        "professional disagreement",
+        "organisational barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1840Z-O06",
+      "source_id": "S20261218T1840Z-S06",
+      "locator": "Evaluation approach; analysis of deliberation; conclusion",
+      "evidence_kind": "published evaluation of a shared case",
+      "observation": "The evaluators used available documents and two group interviews. They describe the panel as consultative and report that some decision-makers saw the concise, seven-message synthesis as insufficiently contextualised for immediate action. They assessed potential for use rather than attributable decisions.",
+      "interpretation": "An accessible short report and a substantive discussion can improve familiarity without settling applicability or proving instrumentally changed policy.",
+      "limits": "Same underlying collective as the earlier paper; two interviews and documentary analysis do not independently establish effects.",
+      "context": "Retrospective evaluation of knowledge transfer in Quebec.",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "policy research"
+      ],
+      "activities": [
+        "evaluate transfer",
+        "inspect contextual fit"
+      ],
+      "methods": [
+        "logic analysis",
+        "document review",
+        "group interviews"
+      ],
+      "frameworks_or_combinations": [
+        "knowledge transfer and exchange"
+      ],
+      "tools": [],
+      "signals": [
+        "unmet need",
+        "frustration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a separately documented recipient who revisits an ordinary report after delivery and can point to an enacted decision, or who could not act despite understanding it. Rotate to a new setting before revisiting either organisation."
+}
