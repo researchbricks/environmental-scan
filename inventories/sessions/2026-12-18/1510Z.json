@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1510Z",
+  "scheduled_for": "2026-12-18T15:10:00Z",
+  "recorded_at": "2026-12-18T15:10:45.059Z",
+  "note_path": "rounds/ongoing/2026-12-18/1510Z.md",
+  "status": "evidence",
+  "question": "Can a public catalogue label distinguish an original-data rerun, a robustness check and a new-sample replication?",
+  "queries": [
+    "FLoRA Interventions and Cognitive Spillovers Atlas rdab087 mixed reproduction reporting",
+    "Bachler Erhart Holzknecht Altmann DP43 R Stata same data robustness tables I4R",
+    "site:forrt.org/flora-replication-atlas \"1 successful\" \"replications of this study\"",
+    "site:i4replication.org introducing I4R Zenodo community machine readable tables",
+    "Bachleda Selmouni 2014 E-Satisfaction A Moroccan Replication and Extension full text survey sample doi"
+  ],
+  "screened": [
+    {
+      "candidate": "Moroccan replication full article",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/15332969.2014.916148",
+      "reason": "Full-text open failed. Publisher abstract inspected to contextualize catalogue labels, not enough to independently adjudicate all outcomes."
+    },
+    {
+      "candidate": "FLoRA definitions",
+      "url": "https://forrt.org/replication-hub/flora/",
+      "reason": "Read criteria for computational and robustness dimensions and separate new-data category. Used as catalogue schema context, not independent outcome evidence."
+    },
+    {
+      "candidate": "Altmann original package",
+      "url": "https://zenodo.org/records/5652808",
+      "reason": "Referenced by reproduction team. No source code or data downloaded or run in this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1510Z-S01",
+      "key": "https://forrt.org/flora-replication-atlas/doi/10.1093/restud/rdab087/",
+      "url": "https://forrt.org/flora-replication-atlas/doi/10.1093/restud/rdab087/",
+      "title": "FLoRA record: Interventions and Cognitive Spillovers",
+      "type": "public research catalogue",
+      "reporter_role": "FORRT catalogue maintainers",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Public summary, sole reproduction row and source locator",
+      "access_limit": "Served text only; browser interactive view and update mechanism not tested.",
+      "evidence_chain": "altmann-behavioral-interventions-dp43",
+      "related_ids": [
+        "S20261218T1510Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1510Z-S02",
+      "key": "https://hdl.handle.net/10419/272845",
+      "url": "https://hdl.handle.net/10419/272845",
+      "title": "Replication Report on Altmann et al. (2022), I4R DP 43",
+      "type": "working paper",
+      "reporter_role": "Bachler, Erhart and Holzknecht, reproduction team, University of Innsbruck",
+      "published": "2023-06",
+      "accessed": "2026-12-18",
+      "scope_read": "Sections 1–4, Table 9 and its column notes in the publisher/EconStor PDFs",
+      "access_limit": "Main-text reproduction claim, bounded sensitivity checks, no new data or independent run by the scan.",
+      "evidence_chain": "altmann-behavioral-interventions-dp43",
+      "related_ids": [
+        "S20261218T1510Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1510Z-S03",
+      "key": "https://forrt.org/flora-replication-atlas/doi/10.1016/s0022-4359(00)00035-x/",
+      "url": "https://forrt.org/flora-replication-atlas/doi/10.1016/s0022-4359(00)00035-x/",
+      "title": "FLoRA record: E-satisfaction, an initial examination",
+      "type": "public research catalogue",
+      "reporter_role": "FORRT catalogue maintainers",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Two dated crawl views of public headline, result label, excerpt and report link; publisher abstract cross-check",
+      "access_limit": "Crawl-age/representation differs. No full article inspection, Atlas source-code inspection, user study or sequence-of-edits verification.",
+      "evidence_chain": "e-satisfaction-moroccan-extension",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1510Z-S04",
+      "key": "https://www.i4replication.org/blog/introducing-the-i4r-zenodo-community",
+      "url": "https://www.i4replication.org/blog/introducing-the-i4r-zenodo-community",
+      "title": "Introducing the I4R Zenodo community",
+      "type": "publisher infrastructure announcement",
+      "reporter_role": "Luna Fazio, Institute for Replication",
+      "published": "2026-12-14",
+      "accessed": "2026-12-18",
+      "scope_read": "Current announcement, report-DOI links, coverage claim and planned machine-readable tables",
+      "access_limit": "Announcement does not independently establish record-by-record migration completeness or release of any result-table format.",
+      "evidence_chain": "i4r-2026-zenodo-catalogue-migration",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1510Z-O01",
+      "source_id": "S20261218T1510Z-S01",
+      "research_types": [
+        "metaresearch"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Atlas summary and sole row under Reproductions",
+      "evidence_kind": "inspectable public record",
+      "observation": "The summary reports one reproduction with a mixed outcome. Its sole detailed row instead records computationally reproducible and robust, and gives a page locator for the computational claim.",
+      "interpretation": "The detail is more actionable than the unqualified headline. A reader cannot tell from the headline whether any method failed or whether more than one check was performed.",
+      "limits": "No interactive-browser or accessibility testing and no evidence of reader interpretation. This row relies on the DP 43 report.",
+      "context": "Public discovery catalogue for a behavioral economics article.",
+      "regions": [],
+      "activities": [
+        "find verification",
+        "interpret result"
+      ],
+      "methods": [
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "catalogue headline and check-specific detail"
+      ],
+      "tools": [
+        "FLoRA Replication Atlas"
+      ],
+      "signals": [
+        "ambiguity",
+        "traceability"
+      ],
+      "technology_maturity": "available implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1510Z-O02",
+      "source_id": "S20261218T1510Z-S02",
+      "research_types": [
+        "metaresearch"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Sections 1–4 and Table 9",
+      "evidence_kind": "firsthand reproduction and robustness report",
+      "observation": "The independent team reports matching main-text results from original Stata code and verifying them with its R implementation, with minor rounding-scale discrepancies. The R work used the original dataset and consulted the Stata code for insufficiently documented controls and subsetting. Two checks (logit for binary outcomes and changing sets of controls) did not change core conclusions. Table 9 includes 608 people on the original controls and 596 for the alternate controls.",
+      "interpretation": "Separate statements for rerun, alternative analysis, and sampled population preserve what was actually tested; the changes in row count are not new-data replication.",
+      "limits": "The report does not verify every possible analysis, all appendix outputs or new-sample generalizability.",
+      "context": "Innsbruck researchers revisiting a lab/online behavioral-intervention study.",
+      "regions": [
+        "Austria"
+      ],
+      "activities": [
+        "reproduction",
+        "robustness checking",
+        "reporting"
+      ],
+      "methods": [
+        "original-code rerun",
+        "reimplementation",
+        "model sensitivity analysis"
+      ],
+      "frameworks_or_combinations": [
+        "original data with original and alternative analyses"
+      ],
+      "tools": [
+        "Stata",
+        "R"
+      ],
+      "signals": [
+        "positive experience",
+        "documentation gap"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1510Z-O03",
+      "source_id": "S20261218T1510Z-S03",
+      "research_types": [
+        "metaresearch"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Atlas Replications row and linked publisher abstract",
+      "evidence_kind": "public catalogue comparison",
+      "observation": "In contrast to the Altmann entry, the E-satisfaction page explicitly classifies the Moroccan study as a replication. A current search view labeled it successful and described broadly similar factor results, while an older fetched page extract labeled it mixed and quoted the changed strongest predictor. The publisher abstract specifies a Moroccan sample and identifies product information, rather than convenience, as the strongest driver.",
+      "interpretation": "A catalogue can correctly preserve new-data status while a global outcome changes with the emphasized claim or rendering. Preserve exact claim and source version when comparing extracts.",
+      "limits": "Different crawler views do not prove a live UI inconsistency or edit sequence. The full primary article was not accessible.",
+      "context": "Cross-cultural consumer research in Morocco, indexed by FORRT.",
+      "regions": [
+        "Morocco"
+      ],
+      "activities": [
+        "find verification",
+        "interpret result"
+      ],
+      "methods": [
+        "new-sample replication and extension",
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "original model applied to a different sample"
+      ],
+      "tools": [
+        "FLoRA Replication Atlas"
+      ],
+      "signals": [
+        "traceability",
+        "outcome disagreement"
+      ],
+      "technology_maturity": "available implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1510Z-O04",
+      "source_id": "S20261218T1510Z-S04",
+      "research_types": [
+        "metaresearch"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Announcement and 'The road to FAIR and beyond'",
+      "evidence_kind": "publisher implementation announcement",
+      "observation": "I4R announced a Zenodo community and a consistent report-record structure referencing the original DOI. The publisher presented machine-readable reproducibility tables as its next goal, not part of the launch.",
+      "interpretation": "Machine-readable links between reports and originals do not necessarily include machine-readable verification outcomes within reports.",
+      "limits": "Migration coverage and availability of particular fields not independently audited; roadmap is not released capability.",
+      "context": "Research support by an international reproducibility institute.",
+      "regions": [],
+      "activities": [
+        "publish reports",
+        "curate metadata"
+      ],
+      "methods": [
+        "catalogue migration"
+      ],
+      "frameworks_or_combinations": [
+        "original DOI links plus PDF report"
+      ],
+      "tools": [
+        "Zenodo"
+      ],
+      "signals": [
+        "interoperability",
+        "emerging development"
+      ],
+      "technology_maturity": "announced infrastructure; result tables planned",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Rotate: pair a job listing outside a formal lab with a primary account from someone doing that research-support work, especially a task that was dropped or remained manual."
+}
