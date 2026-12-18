@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2350Z",
+  "scheduled_for": "2026-12-18T23:50:00Z",
+  "recorded_at": "2026-12-18T23:51:26.634Z",
+  "note_path": "rounds/ongoing/2026-12-18/2350Z.md",
+  "status": "evidence",
+  "question": "What makes a video-based sports rating or event annotation a reliable reference, and what cannot be inferred even when observers agree?",
+  "queries": [
+    "tennis serve expert coaches inter rater comparison wood elliot slater gaze study kinematics video observer full report biomechanical",
+    "sports notational analysis practitioner hand logging football event definition inter observer public research video what counts pass Opta verified study",
+    "análisis observacional fútbol validación acuerdo categorías observadores instrumento estudio público vídeo español fútbol",
+    "Wood Reid Elliot 2298102 pdf full text limitations tennis University Western Australia"
+  ],
+  "screened": [
+    {
+      "candidate": "Callejas-Rosales et al., 2026 football coding instrument",
+      "url": "https://doi.org/10.6018/cpd.672991",
+      "reason": "Publisher abstract only examined; full sampling and training procedure not inspected."
+    },
+    {
+      "candidate": "Tennis Biomechanics lecture",
+      "url": "https://www.youtube.com/watch?v=NyhHHORjnaE",
+      "reason": "Search listing only, no caption or relevant discussion inspected."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2350Z-S01",
+      "key": "doi:10.1080/02640414.2023.2298102",
+      "url": "https://research-repository.uwa.edu.au/files/486222552/THESIS_-_DOCTOR_OF_PHILOSOPHY_-_WOOD_Dylan_Harrison_Xavier_-_2024.pdf",
+      "title": "The expert eye? An inter-rater comparison of elite tennis serve kinematics and performance",
+      "type": "primary reliability study",
+      "reporter_role": "Wood and colleagues; two experienced coach-biomechanists rated archival video",
+      "published": "2023-12-28",
+      "accessed": "2026-12-18",
+      "scope_read": "Public thesis reproduction, chapter 3 §§3.1 and 3.3; checked article publication metadata",
+      "access_limit": "Two raters; no independent criterion for real kinematics or prospective injury outcomes tested here",
+      "evidence_chain": "wood-tennis-serve-2023-rater-study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2350Z-S02",
+      "key": "doi:10.1371/journal.pone.0298107",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0298107",
+      "title": "Event detection in football: Improving the reliability of match analysis",
+      "type": "primary method comparison",
+      "reporter_role": "Bischofberger, Baca and Schikuta, sports-science and computing researchers",
+      "published": "2024-04-18",
+      "accessed": "2026-12-18",
+      "scope_read": "Abstract, §§2–4 (prior benchmarks, definitions, and evaluation sets)",
+      "access_limit": "Underlying data not reanalysed; one independent-reference dataset of four",
+      "evidence_chain": "bischofberger-football-event-2024-validation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2350Z-O01",
+      "source_id": "S20261218T2350Z-S01",
+      "locator": "§3.1 and §3.3.1",
+      "evidence_kind": "measured agreement",
+      "observation": "Two coach-biomechanists rated footage of 300 players across 13 features. Agreement for rhythm ranged from 0.744 to 0.944 across reported groupings, whereas ratings of shoulder rotation speed ranged from 0.688 to 0.717.",
+      "interpretation": "Simple two-view footage can support repeatable human judgements for some features; an aggregate does not certify every feature.",
+      "limits": "Agreement between two raters is not accuracy against motion capture and is not a clinical metric.",
+      "context": "High-performance tennis coaching research",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "inter-rater study"
+      ],
+      "activities": [
+        "observation validation"
+      ],
+      "methods": [
+        "ordinal ratings",
+        "video replay"
+      ],
+      "frameworks_or_combinations": [
+        "feature-level inter-rater comparison"
+      ],
+      "tools": [
+        "video recordings"
+      ],
+      "signals": [
+        "existing method",
+        "feature-specific limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2350Z-O02",
+      "source_id": "S20261218T2350Z-S01",
+      "locator": "§3.3.2 experimental design",
+      "evidence_kind": "documented archive constraint",
+      "observation": "Both camera angles did not always show the same serve from a given match; the design notes 38 such cases. A successful serve was not required for inclusion.",
+      "interpretation": "Same athlete and session should not silently be treated as the same event. Keep event linkage and inclusion criteria alongside the clips.",
+      "limits": "Impact of mismatched angles on the agreement numbers was not independently isolated here.",
+      "context": "High-performance tennis coaching research",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "archival video research"
+      ],
+      "activities": [
+        "observation validation"
+      ],
+      "methods": [
+        "manual video selection",
+        "counterbalanced presentation"
+      ],
+      "frameworks_or_combinations": [
+        "feature-level inter-rater comparison"
+      ],
+      "tools": [
+        "video archive"
+      ],
+      "signals": [
+        "linkage constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2350Z-O03",
+      "source_id": "S20261218T2350Z-S02",
+      "locator": "Abstract; §4 evaluation datasets",
+      "evidence_kind": "measured benchmark contrast",
+      "observation": "Across four datasets, a pass F-score as high as 0.92 occurred where event and position data were dependent. On the dataset with independently sourced reference events, pass and shot F-scores were 0.71 and 0.65 respectively.",
+      "interpretation": "Reference provenance matters as much as the headline score. This contrast supports checking independence rather than assuming a benchmark transfers.",
+      "limits": "Different datasets can vary in other ways; this is not an isolated causal estimate of leakage or a general accuracy claim.",
+      "context": "Professional football match analytics",
+      "regions": [
+        "Austria",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative evaluation"
+      ],
+      "activities": [
+        "observation validation"
+      ],
+      "methods": [
+        "benchmarking",
+        "cross-dataset comparison"
+      ],
+      "frameworks_or_combinations": [
+        "event detection versus classification"
+      ],
+      "tools": [
+        "tracking data",
+        "event annotations"
+      ],
+      "signals": [
+        "contradictory benchmark"
+      ],
+      "technology_maturity": "evaluated method",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2350Z-O04",
+      "source_id": "S20261218T2350Z-S02",
+      "locator": "§3 event definitions; abstract",
+      "evidence_kind": "documented classification boundary",
+      "observation": "For evaluation the team counted crosses, clearances and throw-ins as passes, but intended to exclude mis-hits and deflections. The paper describes identifying the event time as a bigger problem than discriminating a pass from a shot once a candidate event is found.",
+      "interpretation": "A codebook and the point in time where coding starts both affect results. Broad definitions are not interchangeable with another provider’s annotation.",
+      "limits": "A classification benchmark on candidate events does not measure end-to-end annotation performance or actor intention.",
+      "context": "Professional football match analytics",
+      "regions": [
+        "Austria",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "observation validation"
+      ],
+      "methods": [
+        "event definition",
+        "temporal validation"
+      ],
+      "frameworks_or_combinations": [
+        "event detection versus classification"
+      ],
+      "tools": [
+        "event codebook"
+      ],
+      "signals": [
+        "classification limitation"
+      ],
+      "technology_maturity": "evaluated method",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a first-hand coding disagreement in a non-English sport or coaching community with a visible adjudication outcome and a comparator beyond two experts."
+}
