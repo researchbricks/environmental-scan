@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1430Z",
+  "scheduled_for": "2026-12-18T14:30:00Z",
+  "recorded_at": "2026-12-18T14:30:38.937Z",
+  "note_path": "rounds/ongoing/2026-12-18/1430Z.md",
+  "status": "evidence",
+  "question": "When an individual moves or restores research-data cleaning work, does reopening the tool preserve the ability to continue the project?",
+  "queries": [
+    "site:forum.openrefine.org migrated OpenRefine project archive research history found import \"project\"",
+    "researchers migrating qualitative analysis project QDPX actual missing memos NVivo MAXQDA ATLAS.ti site:forum.atlasti.com OR site:forum.maxqda.com OR site:reddit.com",
+    "site:forum.getodk.org migrate Kobo ODK submissions missing attachments migrated survey historic nonprofit",
+    "site:forum.getodk.org migration from Kobo to ODK Central successful imported existing submissions research field data",
+    "site:forum.openrefine.org \"worked\" \"workspace\" \"moved\" transfer project new MacBook OpenRefine migration",
+    "site:forum.getodk.org \"migrated\" \"successfully\" \"Aggregate\" \"Central\" data compare submissions project"
+  ],
+  "screened": [
+    {
+      "candidate": "Moving to a new laptop",
+      "url": "https://forum.openrefine.org/t/exporting-projects-when-moving-to-a-new-laptop/1073",
+      "reason": "Read all posts; advice acknowledged but transfer not reported."
+    },
+    {
+      "candidate": "External disk recovery",
+      "url": "https://forum.openrefine.org/t/recovering-existing-projects-from-an-external-disk-on-usb-now-unable-for-ubuntu-booting/1830",
+      "reason": "Read all posts; recommendations only, no reopen verification."
+    },
+    {
+      "candidate": "Bulk upload to Central",
+      "url": "https://forum.getodk.org/t/bulk-uploading-to-central-server/56169",
+      "reason": "Read full thread; old PostGIS data were intended for future monitoring, but no import or downstream use was confirmed."
+    },
+    {
+      "candidate": "Cross-version ODK submissions",
+      "url": "https://forum.getodk.org/t/can-you-still-send-data-from-old-versions-of-forms-to-odk-central/33257",
+      "reason": "Search lead not inspected to outcome; not counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1430Z-S01",
+      "key": "https://forum.openrefine.org/t/moving-project-location-to-a-cloud/1876",
+      "url": "https://forum.openrefine.org/t/moving-project-location-to-a-cloud/1876",
+      "title": "Moving project location to a cloud",
+      "type": "public support forum",
+      "reporter_role": "OpenRefine users and project contributors in support replies",
+      "published": "2024-11-08",
+      "accessed": "2026-12-18",
+      "scope_read": "Posts 1–7, including March 2026 follow-up",
+      "access_limit": "Reports are self-selected; no source or target files, field checks or concurrent editing tests inspected.",
+      "evidence_chain": "openrefine-cross-machine-workspace-1876",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1430Z-S02",
+      "key": "https://forum.openrefine.org/t/cannot-open-project-after-updating-to-mac-os-sequoia-15-3-1/2129",
+      "url": "https://forum.openrefine.org/t/cannot-open-project-after-updating-to-mac-os-sequoia-15-3-1/2129",
+      "title": "Cannot Open Project after updating to Mac OS Sequoia 15.3.1",
+      "type": "public support forum",
+      "reporter_role": "Novice OpenRefine user and contributor who attempted recovery",
+      "published": "2025-03-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Posts 1–14, including attempted reopen, replay and final outcome",
+      "access_limit": "Linked project files not inspected; exact root cause and output equivalence unknown.",
+      "evidence_chain": "openrefine-pompeii-cleaning-recovery-2129",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "data cleaning",
+        "recovery"
+      ],
+      "methods": [
+        "tabular data cleaning"
+      ],
+      "tools": [
+        "OpenRefine"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "available implementation",
+      "id": "S20261218T1430Z-O01",
+      "source_id": "S20261218T1430Z-S01",
+      "locator": "#3",
+      "evidence_kind": "first-person user report",
+      "observation": "After a laptop failed, the user retrieved some project files from disk. Dropping them into another machine's data directory did not work; the user reports identifying original names from the data, renaming archives and importing them individually through the application.",
+      "interpretation": "Recovering files and reopening them are distinct steps; archive identity and import route mattered in this case.",
+      "limits": "No count, before/after comparison or verification of undo history; cannot say how many projects were restored completely.",
+      "context": "Individual recovering OpenRefine projects across Macs; research affiliation and dataset unknown.",
+      "research_types": [],
+      "signals": [
+        "workaround",
+        "positive experience"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "workspace synchronization",
+        "recovery"
+      ],
+      "methods": [
+        "tabular data cleaning"
+      ],
+      "tools": [
+        "OpenRefine",
+        "OneDrive",
+        "Dropbox"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "available implementation",
+      "id": "S20261218T1430Z-O02",
+      "source_id": "S20261218T1430Z-S01",
+      "locator": "Posts 1–5",
+      "evidence_kind": "first-person user report",
+      "observation": "The same user reported that a OneDrive-synced workspace appeared on both machines and worked for more than a year. After installing OpenRefine 3.10, only a small subset appeared; the user reverted to a local workspace. Another user reported an empty project list after replacing a Mac while using Dropbox.",
+      "interpretation": "A workaround can be useful for a long time without proving portability across new installs or versions; temporal order is not a diagnosis.",
+      "limits": "No test of simultaneous editing, missing-project integrity, or causal role of version 3.10. A contributor reported no intentional project storage change.",
+      "context": "Individual cross-machine work; research affiliation, datasets and locations unknown.",
+      "research_types": [],
+      "signals": [
+        "positive experience",
+        "abandonment",
+        "concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "data cleaning",
+        "recovery"
+      ],
+      "methods": [
+        "tabular data cleaning"
+      ],
+      "tools": [
+        "OpenRefine"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "available implementation",
+      "id": "S20261218T1430Z-O03",
+      "source_id": "S20261218T1430Z-S02",
+      "locator": "Posts 8–14",
+      "evidence_kind": "user report and contributor recovery attempt",
+      "observation": "A contributor could make the Pompeii architectural-feature project appear in the list but not open its data/history. The user had the original spreadsheet; applying saved JSON operations also failed. The user stopped recovery and spent a few hours reconstructing the changes manually.",
+      "interpretation": "Listing, loading, and replaying history are separate recovery outcomes; having the original input did not function as a complete backup of research work.",
+      "limits": "Affiliation and dataset contents unknown. Cause not isolated; equivalent outputs after recreation not tested.",
+      "context": "Novice cleaning a spreadsheet about architectural features in Pompeii; institutional affiliation unknown.",
+      "research_types": [
+        "cultural heritage"
+      ],
+      "signals": [
+        "abandonment",
+        "workaround",
+        "lost work"
+      ],
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Rotate into a non-software-led context: a municipal or community research decision that kept contradictory evidence from interviews, observation or participatory mapping without averaging it away."
+}
