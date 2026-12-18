@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1700Z",
+  "scheduled_for": "2026-12-18T17:00:00Z",
+  "recorded_at": "2026-12-18T17:01:16.522Z",
+  "note_path": "rounds/ongoing/2026-12-18/1700Z.md",
+  "status": "evidence",
+  "question": "What does a better second attempt at observational coding demonstrate, and what remains untested?",
+  "queries": [
+    "behavioral observation research interobserver agreement training observers video independent feedback follow up maintenance field zoo research study observer training no feedback",
+    "sports performance analysis notational analysis observer training inter observer reliability delayed feedback agreement novice video study",
+    "citizen science participants training measured delayed retention independent observer data quality classification workshop field non university study",
+    "training novice observers research video behavioral coding feedback performance accuracy maintained observers scoring research measurements",
+    "citizen science online training animal observer photos reliability training retention new videos agreement volunteer study penguin citizen science"
+  ],
+  "screened": [
+    {
+      "candidate": "ProZone MatchViewer reliability",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/24748668.2007.11868415",
+      "reason": "Publisher search lead reports agreement, but no training/retest detail was inspected."
+    },
+    {
+      "candidate": "Computer training for scoring accelerated video",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33047301/",
+      "reason": "Abstract lead with a no-feedback test; not inspected to full results in this slot."
+    },
+    {
+      "candidate": "Snapshot Serengeti aggregation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4999033/",
+      "reason": "Relevant alternative based on aggregating novice judgements rather than individual skill gains; not reviewed to method and result in this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1700Z-S01",
+      "key": "doi:10.1111/2041-210x.12581",
+      "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.12581",
+      "title": "Data reliability in citizen science: learning curve and training for identifying insects visiting ivy flowers",
+      "type": "scientific publication",
+      "reporter_role": "Ratnieks and colleagues, volunteer identification experimenters",
+      "published": "2016",
+      "accessed": "2026-12-18",
+      "scope_read": "Two experiments, training schedule, participant testing, detailed pooled and taxon-specific results, and discussion.",
+      "access_limit": "Repeated tests immediately after refreshed materials; not delayed retention without retraining. Abstract's first two figures differ from pooled Results section.",
+      "evidence_chain": "ratnieks-ivy-identification-learning-curve",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1700Z-S02",
+      "key": "doi:10.3390/jzbg2020014",
+      "url": "https://www.mdpi.com/2673-5636/2/2/14",
+      "title": "Gaps in Live Inter-Observer Reliability Testing of Animal Behavior",
+      "type": "scientific publication",
+      "reporter_role": "Lincoln Park Zoo behaviour-monitoring researchers and trainers",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Volunteer training protocol, live pairwise tests, observed category coverage and recommendations.",
+      "access_limit": "Retrospective audit of exposures and agreement rather than validated accuracy for unobserved categories; suggestions not trialled in reported dataset.",
+      "evidence_chain": "lincoln-park-zoo-live-ethogram-coverage",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1700Z-S03",
+      "key": "doi:10.1177/17479541251317043",
+      "url": "https://journals.sagepub.com/doi/10.1177/17479541251317043",
+      "title": "The landscape of validity and reliability practices from applied performance analysts",
+      "type": "scientific publication",
+      "reporter_role": "Francis, Kyte, Bateman and Nicholls, surveying working sports analysts",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Sampling strategy, questionnaire, system familiarisation, reliability findings and reported constraints.",
+      "access_limit": "Snowball-recruited practitioner survey, not observation of analysts under test or causal evidence for time pressure.",
+      "evidence_chain": "sports-performance-analyst-reliability-practice",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1700Z-O01",
+      "source_id": "S20261218T1700Z-S01",
+      "research_types": [
+        "observational research",
+        "method evaluation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "training",
+        "quality assurance"
+      ],
+      "technology_maturity": "documented practice",
+      "locator": "Experiment 2 methods and pooled Results, Figure 1",
+      "evidence_kind": "repeated field identification experiment",
+      "observation": "Twenty-six volunteers were trained and tested on three occasions 2–4 days apart. Each test immediately followed refreshed materials; the expert did not disclose which identifications were right. Detailed pooled accuracy rose from 87.8% to 93.3% to 97.5%. Tests used live insects and category prevalence varied.",
+      "interpretation": "Demonstrated improvement without item-level corrective feedback is not retention without refreshed instruction; the training and test sequence matters.",
+      "limits": "Short interval, one identification setting and a different cohort from the single-session experiment. The abstract's first two percentages differ from the pooled Results values; cited here is the explicit pooled Results.",
+      "context": "Volunteer natural-history observers identifying insects on ivy in Sussex, England.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "methods": [
+        "repeated training",
+        "live blinded-to-answer identification",
+        "expert reference"
+      ],
+      "frameworks_or_combinations": [
+        "pamphlet and slide training plus narrated stills or video"
+      ],
+      "tools": [
+        "printed guide",
+        "training clips"
+      ],
+      "signals": [
+        "positive experience",
+        "retention limit"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1700Z-O02",
+      "source_id": "S20261218T1700Z-S02",
+      "research_types": [
+        "observational research",
+        "method evaluation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "training",
+        "quality assurance"
+      ],
+      "technology_maturity": "documented practice",
+      "locator": "Sections 2.3 and 3.1–3.3; Figures 1–3",
+      "evidence_kind": "retrospective audit of operational volunteer tests",
+      "observation": "Across 645 paired tests involving 79 volunteers and six species, each observer encountered a median 23.1% of the applicable behavior categories across their tests. The operational pass rule was 85% mean agreement with a trainer over at least three sessions, with a special habitat rule for one species. The median exposure reached 19.2% by the third test.",
+      "interpretation": "A pass threshold for observed intervals is not evidence that a volunteer can recognize rarely seen categories. Agreement and category coverage are distinct denominators.",
+      "limits": "Retrospective six-species selection; no prospective evaluation of the suggested standardised footage, and no accuracy estimate for absent categories.",
+      "context": "Volunteer animal-behavior monitoring in Chicago's Lincoln Park Zoo.",
+      "regions": [
+        "United States"
+      ],
+      "methods": [
+        "live interval observation",
+        "pairwise observer reliability",
+        "test coverage audit"
+      ],
+      "frameworks_or_combinations": [
+        "general training, supervised practice and multi-session live qualification"
+      ],
+      "tools": [
+        "ZooMonitor"
+      ],
+      "signals": [
+        "unmet need",
+        "coverage gap"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1700Z-O03",
+      "source_id": "S20261218T1700Z-S03",
+      "research_types": [
+        "observational research",
+        "method evaluation"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "training",
+        "quality assurance"
+      ],
+      "technology_maturity": "documented practice",
+      "locator": "Methods; Findings: familiarisation and reliability, Tables 4–5",
+      "evidence_kind": "practitioner survey",
+      "observation": "Working sports analysts reported checking reliability only occasionally overall. For familiarisation with changed systems, 37 respondents described seeking confirmation from peers or coaches and seven described a reliability testing process, as classified by the authors. Definition review was often seasonal or absent.",
+      "interpretation": "An informal check and a repeatability test are different operational workflows; competing time and staffing demands are relevant to how teams perform them.",
+      "limits": "Reported rather than observed behavior in a convenience sample; counts apply to authors' categorized familiarisation responses, not every analyst's complete testing history.",
+      "context": "Working sports analysts spanning multiple sports and career stages.",
+      "regions": [],
+      "methods": [
+        "mixed-question practitioner survey",
+        "reported verification practice"
+      ],
+      "frameworks_or_combinations": [
+        "system familiarisation and independent reliability checks kept separate"
+      ],
+      "tools": [
+        "video analysis systems"
+      ],
+      "signals": [
+        "time concern",
+        "unmet need",
+        "workaround"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate away from training. Look for an organization that explicitly declines to publish or act on a weakly verified claim under deadline pressure, ideally with a primary decision log."
+}
