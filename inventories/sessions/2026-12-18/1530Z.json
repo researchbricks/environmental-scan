@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1530Z",
+  "scheduled_for": "2026-12-18T15:30:00Z",
+  "recorded_at": "2026-12-18T15:31:28.781Z",
+  "note_path": "rounds/ongoing/2026-12-18/1530Z.md",
+  "status": "evidence",
+  "question": "What happens to participant compensation when work happens outside the normal submission or reimbursement workflow?",
+  "queries": [
+    "site:reddit.com recherche utilisateur indemnité étude entretien pas payé participants test rémunéré France carte cadeau",
+    "site:reddit.com/r/Prolific participant reimbursement rejected unable complete waiting returned study response confirmed approved compensation",
+    "indemnização participantes pesquisa qualitativa reembolso transporte pesquisa campo participação moradores relato Brasil",
+    "participantes investigación incentivo pago barrera participación reembolso transporte estudio cualitativo América Latina informe entrevistas",
+    "site:researcher-help.prolific.com technical error participant returned bonuses partial payment Prolific research",
+    "\"participantes\" \"reembolso\" \"transporte\" \"participação\" pesquisa qualitativa grupos focais \"dificuldades\" estudo Brasil relato participantes",
+    "\"Ressarcimento das despesas de sujeitos de pesquisa: experiência de pesquisadores\" resultados demora Brasil"
+  ],
+  "screened": [
+    {
+      "candidate": "Brazilian energy-poverty focus group consent template",
+      "url": "https://pobrezaenergetica.transicaojusta.org.br/wp-content/uploads/2025/04/Pesquisa_Pobreza_Energetica_Pes.pdf#page=92",
+      "reason": "Lead identifies planned meal and transportation vouchers; receipt not established, not counted."
+    },
+    {
+      "candidate": "Second panel thread on approval after return",
+      "url": "https://www.reddit.com/r/ProlificAc/comments/1vi9781/once_approved_study_can_be_undone/",
+      "reason": "Not inspected to outcome in this round; not counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1530Z-S01",
+      "key": "reddit:1wxyg6u",
+      "url": "https://www.reddit.com/r/ProlificAc/comments/1wxyg6u/should_i_contact_support/",
+      "title": "Participant account of delayed payment after a returned survey",
+      "type": "public participant forum",
+      "reporter_role": "Participant who posted and commenters reporting their own outcomes",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Original post, author's later reward update and replies comparing manual approval and bonus",
+      "access_limit": "No platform logs, payment mechanism or cohort-wide resolution; geography not verified.",
+      "evidence_chain": "prolific-returned-survey-participant-1wxyg6u",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1530Z-S02",
+      "key": "https://researcher-help.prolific.com/en/articles/445234-can-i-make-partial-payments-to-participants",
+      "url": "https://researcher-help.prolific.com/en/articles/445234-can-i-make-partial-payments-to-participants",
+      "title": "Can I make partial payments to participants?",
+      "type": "platform implementation guide",
+      "reporter_role": "Prolific research support",
+      "published": "2025-12-11",
+      "accessed": "2026-12-18",
+      "scope_read": "Entire guidance on technical interruptions, manual bonus and all submission statuses",
+      "access_limit": "Documented capability, no verified execution or payer behavior in the participant's case.",
+      "evidence_chain": "prolific-partial-payment-platform-procedure",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1530Z-S03",
+      "key": "https://revistes.ub.edu/index.php/RBD/article/download/12066/14819/21540",
+      "url": "https://revistes.ub.edu/index.php/RBD/article/download/12066/14819/21540",
+      "title": "Ressarcimento das despesas de sujeitos de pesquisa: experiência de pesquisadores",
+      "type": "scientific publication",
+      "reporter_role": "Bento and Osis, interviewing Brazilian academic clinician-researchers",
+      "published": "2015",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods, selected sampling, coding, results on forms and omissions of reimbursement, and discussion (pp. 57–60)",
+      "access_limit": "Seven purposively selected researcher interviews, not participant experience or current regulatory guidance.",
+      "evidence_chain": "bento-osis-sao-paulo-research-expenses",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1530Z-O01",
+      "source_id": "S20261218T1530Z-S01",
+      "activities": [
+        "research participation",
+        "compensation"
+      ],
+      "locator": "Initial post and author's update that the reward arrived",
+      "evidence_kind": "first-person incident with follow-up",
+      "observation": "The researcher sent a direct survey link after the participant had returned the broken original session. The participant obtained a completion code and was told it was approved, but still saw a returned status and no payment after 12 hours. The same poster later reported receiving the reward; other commenters reported waiting or contacting support.",
+      "interpretation": "Survey completion, panel state and receipt of compensation can diverge. Repairing survey access does not automatically repair the participant-side record.",
+      "limits": "Exact compensation mechanism, other participants' eventual outcomes and technical cause were not reported or independently verified.",
+      "context": "Self-selected online research panel participant reporting an exception.",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey research"
+      ],
+      "methods": [
+        "online self-administered survey"
+      ],
+      "frameworks_or_combinations": [
+        "survey tool and external panel tracking"
+      ],
+      "tools": [
+        "Prolific"
+      ],
+      "signals": [
+        "frustration",
+        "workaround",
+        "reported resolution"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1530Z-O02",
+      "source_id": "S20261218T1530Z-S02",
+      "activities": [
+        "research participation",
+        "compensation"
+      ],
+      "locator": "How to make a partial payment and submission-status notes",
+      "evidence_kind": "provider guidance",
+      "observation": "Prolific documents a researcher-initiated bonus for partial compensation after a technical interruption, across submission statuses. It explicitly says timed-out submissions need not be returned before partial payment.",
+      "interpretation": "A system can allow compensation without marking an observation complete or eligible for analysis; this route still requires someone to reconcile the exception.",
+      "limits": "No evidence this was the path used in the forum case; the guide is not an audit of delivery.",
+      "context": "Researcher-facing panel operations documentation.",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "online research"
+      ],
+      "methods": [
+        "documented payment procedure"
+      ],
+      "frameworks_or_combinations": [
+        "independent compensation and submission states"
+      ],
+      "tools": [
+        "Prolific"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "available implementation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1530Z-O03",
+      "source_id": "S20261218T1530Z-S03",
+      "activities": [
+        "research participation",
+        "compensation"
+      ],
+      "locator": "Methods and Results sections 3a–d",
+      "evidence_kind": "qualitative interviews with research workers",
+      "observation": "Five of seven interviewed researchers had experience reimbursing participants, in cash or with travel or meal vouchers. Researchers reported omitting reimbursement when visits coincided with routine care or when projects lacked funds. They suggested considering participant time and lost work when judging expenses, but that suggestion was not measured as an outcome.",
+      "interpretation": "A researcher may infer that there is no incremental burden from the study schedule; whether that holds for someone participating needs separate evidence.",
+      "limits": "Small historic São Paulo sample, research-worker rather than recipient accounts; not current ethics guidance or prevalence.",
+      "context": "Clinician-researchers in five São Paulo postgraduate programmes, Brazil.",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "health research",
+        "metaresearch",
+        "qualitative"
+      ],
+      "methods": [
+        "semi-structured telephone interviews",
+        "thematic content analysis"
+      ],
+      "frameworks_or_combinations": [
+        "expenses governed by project budget and protocol"
+      ],
+      "tools": [
+        "NVivo",
+        "meal and transportation vouchers"
+      ],
+      "signals": [
+        "reimbursement gap",
+        "budget constraint",
+        "ethical concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate to a new phase and setting, such as procurement or equipment calibration in an independent field team; keep direct evidence of abandoned or substituted procedures."
+}
