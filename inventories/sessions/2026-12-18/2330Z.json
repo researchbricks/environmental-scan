@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2330Z",
+  "scheduled_for": "2026-12-18T23:30:00Z",
+  "recorded_at": "2026-12-18T23:31:37.966Z",
+  "note_path": "rounds/ongoing/2026-12-18/2330Z.md",
+  "status": "evidence",
+  "question": "How do participatory mapping researchers distinguish who responded, what places ended up on the map, and which input led to a decision?",
+  "queries": [
+    "cartografía participativa taller participantes abandonaron sesgo reclutamiento metodología transporte barrio estudio",
+    "participatory mapping PPGIS workshop who did not participate dropout paper mapping randomized study map nonresponse Brown",
+    "public participation GIS paper versus online mapping recruitment nonresponse sample study Finland participatory urban planning",
+    "Pocewicz 2012 paper internet participatory mapping response rate methods full text Wyoming non response comparison",
+    "Nurminen Rossi Rinne Kyttä 102152 pdf Aalto 6 cases participatory mapping"
+  ],
+  "screened": [
+    {
+      "candidate": "PPGIS recruitment optimisation study",
+      "url": "https://doi.org/10.1080/13658816.2024.2427267",
+      "reason": "Full-text route failed; snippets not counted."
+    },
+    {
+      "candidate": "PPGIS research priorities synthesis",
+      "url": "https://participatorymapping.org/wp-content/publications/japg_review.pdf",
+      "reason": "Secondary entry point to the Wyoming study, not independent evidence here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2330Z-S01",
+      "key": "https://participatorymapping.org/wp-content/archive/publications/pocewicz_transactionsGIS.pdf",
+      "url": "https://participatorymapping.org/wp-content/archive/publications/pocewicz_transactionsGIS.pdf",
+      "title": "An Evaluation of Internet Versus Paper-based Methods for Public Participation Geographic Information Systems (PPGIS)",
+      "type": "primary mixed-mode survey study",
+      "reporter_role": "Pocewicz and colleagues, survey researchers",
+      "published": "2012",
+      "accessed": "2026-12-18",
+      "scope_read": "pp. 41–45 design, mapping response and nonparticipant interviews",
+      "access_limit": "Historical study in three Wyoming counties; raw data unreviewed",
+      "evidence_chain": "pocewicz-wyoming-ppgis-2010",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2330Z-S02",
+      "key": "https://www.cedeus.cl/wp-content/uploads/2021/09/Metodologi%CC%81as_Participativas-para_el_desarrolo_urbano-sustentable.pdf",
+      "url": "https://www.cedeus.cl/wp-content/uploads/2021/09/Metodologi%CC%81as_Participativas-para_el_desarrolo_urbano-sustentable.pdf",
+      "title": "Metodologías participativas para el desarrollo urbano sustentable",
+      "type": "practitioner methods manual with realised cases",
+      "reporter_role": "CEDEUS research and workshop team",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Module 4 §§4.2.4–4.2.6, pp. 105–110; 2019 case figures",
+      "access_limit": "Retrospective public account; recruitment denominator and built results not verified",
+      "evidence_chain": "cedeus-chile-walkability-workshops",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2330Z-S03",
+      "key": "doi:10.1016/j.compenvurbsys.2024.102152",
+      "url": "https://aaltodoc.aalto.fi/bitstreams/a305405d-85f5-44b7-92c0-703ad27b20bf/download",
+      "title": "How has digital participatory mapping influenced urban planning: Views from nine planning cases from Finland",
+      "type": "primary planner interview study",
+      "reporter_role": "Nurminen, Rossi, Rinne and Kyttä, planning researchers",
+      "published": "2024-09",
+      "accessed": "2026-12-18",
+      "scope_read": "Abstract; case table and discussion of limitations, pp. 5–7 in the Aalto reprint",
+      "access_limit": "Planner accounts; underlying decision records and site outcomes not independently verified",
+      "evidence_chain": "nurminen-finland-ppgis-planning-cases",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2330Z-O01",
+      "source_id": "S20261218T2330Z-S01",
+      "locator": "Study area, invitation design; Results p. 44",
+      "evidence_kind": "observed response counts",
+      "observation": "Researchers mailed 2,000 invitations, of which 1,961 were deliverable. The first invitation invited online responses and let recipients request paper or decline. Later a random subset of nonrespondents received unrequested paper packs. The paper and online groups each produced 99 completed maps; rates reported for the different denominators were 17% and 7%.",
+      "interpretation": "Track the recruitment path and denominator as well as output counts. Equal counts do not imply equal response rates.",
+      "limits": "Paper recipients include opt-ins and later mailings; not a clean random assignment of the initial modes.",
+      "context": "Rural land-use mapping, Wyoming",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed methods"
+      ],
+      "activities": [
+        "recruitment",
+        "sampling"
+      ],
+      "methods": [
+        "mixed-mode survey"
+      ],
+      "frameworks_or_combinations": [
+        "public participation GIS"
+      ],
+      "tools": [
+        "paper maps",
+        "online map"
+      ],
+      "signals": [
+        "response bias"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2330Z-O02",
+      "source_id": "S20261218T2330Z-S01",
+      "locator": "Follow-up method and Results pp. 44–45",
+      "evidence_kind": "reported nonparticipant reasons",
+      "observation": "Researchers reached 45 randomly selected nonrespondents for at least some telephone questions, with 34 full interviews. Five of the 45 cited access or the inconvenience of going to a website. The report lists other explanations including lack of time, unrecognised mail and uncertainty about one’s own knowledge.",
+      "interpretation": "People can be absent from a map before seeing the interface. An ordinary follow-up call can reveal barriers not present in the submissions.",
+      "limits": "This is a small reachable subset and reasons can overlap; five of 45 is not a population estimate.",
+      "context": "Rural land-use mapping, Wyoming",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed methods"
+      ],
+      "activities": [
+        "nonresponse follow-up"
+      ],
+      "methods": [
+        "telephone interviewing"
+      ],
+      "frameworks_or_combinations": [
+        "mixed-mode survey"
+      ],
+      "tools": [
+        "telephone"
+      ],
+      "signals": [
+        "reported barriers",
+        "existing method"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2330Z-O03",
+      "source_id": "S20261218T2330Z-S02",
+      "locator": "§4.2.5 and figures 17–19, pp. 107–109",
+      "evidence_kind": "documented workshop sequence",
+      "observation": "Residents used coloured marks and icons on printed neighbourhood maps. Facilitators digitised routes and combined routes with perceptions in separate analysis files. A line-density analysis guided selection of documented routes for accompanied walks with photos and in-place assessment.",
+      "interpretation": "The field phase provided a different kind of evidence, but its route selection followed the initial participants' routes.",
+      "limits": "Routes not walked or drawn might still matter. The report does not publish matching individual evidence bundles or comparative attrition for these activities.",
+      "context": "Neighbourhood walkability workshops",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory action research"
+      ],
+      "activities": [
+        "facilitation",
+        "fieldwork"
+      ],
+      "methods": [
+        "paper mapping",
+        "commented walks",
+        "photo documentation"
+      ],
+      "frameworks_or_combinations": [
+        "mapping-to-walk sequence"
+      ],
+      "tools": [
+        "ArcGIS",
+        "Excel",
+        "Stride"
+      ],
+      "signals": [
+        "existing method",
+        "coverage limit"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2330Z-O04",
+      "source_id": "S20261218T2330Z-S02",
+      "locator": "§4.2.6, p. 110",
+      "evidence_kind": "reported return to participants",
+      "observation": "The account reports close-out discussions and returning presentations, a report and infographics to community and municipal audiences in the workshop examples.",
+      "interpretation": "Returning material and opening a discussion are verifiable steps distinct from accepting a recommendation.",
+      "limits": "No verified build, recommendation uptake or measured usefulness among nonattendees here.",
+      "context": "Neighbourhood walkability workshops",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory action research"
+      ],
+      "activities": [
+        "return of findings"
+      ],
+      "methods": [
+        "debrief",
+        "presentation"
+      ],
+      "frameworks_or_combinations": [
+        "community feedback"
+      ],
+      "tools": [
+        "report",
+        "infographic"
+      ],
+      "signals": [
+        "reported feedback practice"
+      ],
+      "assumption_relation": "not-tested",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2330Z-O05",
+      "source_id": "S20261218T2330Z-S03",
+      "locator": "Abstract, case table and limitations discussion",
+      "evidence_kind": "reported decision influence and no-change contrast",
+      "observation": "In six of nine selected cases, planners could name a concrete influence on a plan or draft. In one example, resident input prompted a renewed site nature assessment that did not find a reason to block development.",
+      "interpretation": "An input that triggered verification did have a process effect, even when it did not produce the hoped-for restriction.",
+      "limits": "Interviews in selected cases; no systematic comparison against other participation methods, or verification that a final outcome was built.",
+      "context": "Municipal planning projects",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative case study"
+      ],
+      "activities": [
+        "decision tracing"
+      ],
+      "methods": [
+        "planner interviews",
+        "case comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public participation GIS"
+      ],
+      "tools": [
+        "digital map survey"
+      ],
+      "signals": [
+        "reported influence",
+        "alternative outcome"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    }
+  ],
+  "next_gap": "Seek a low-tech mapping or doorstep recruitment case that explicitly follows residents missing from the first workshop, including whether the second contact revealed different routes or changed a decision."
+}
