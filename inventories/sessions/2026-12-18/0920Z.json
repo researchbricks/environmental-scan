@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T0920Z",
+  "scheduled_for": "2026-12-18T09:20:00Z",
+  "recorded_at": "2026-12-18T09:21:31.073Z",
+  "note_path": "rounds/ongoing/2026-12-18/0920Z.md",
+  "status": "evidence",
+  "question": "When do volunteer field records extend professional monitoring without becoming interchangeable with it?",
+  "queries": [
+    "ciencia ciudadana calidad del agua río voluntarios datos validación comparación laboratorio caso México monitoreo comunitario resultados protocolo",
+    "monitoreo comunitario agua México voluntarios resultados comparación laboratorio ciencia ciudadana datos control calidad investigadores",
+    "citizen science river water turbidity volunteer measurements comparison laboratory successful community FreshWater Watch Zambia local water monitoring",
+    "citizen science FreshWater Watch comparison SDG 6.3.2 triangulation Zambia Water Resources Management Authority outcome primary",
+    "\"FreshWater Watch\" Zambia citizen science monitoring observations national SDG report 6.3.2 UN primary study classification",
+    "monitoreo comunitario calidad agua México México voluntarios agua red GWW resultados artículo monitoreo participativo Veracruz comparación laboratorio",
+    "FreshWater Watch England Zambia bias primary secondary source reporting 6.3.2 publication DOI 2020 Zambia water citizen science SDG",
+    "Perevochtchikova Ajusco monitoreo comunitario 2016 7 6 5 23 pdf scielo voluntarios Ajusco"
+  ],
+  "screened": [
+    {
+      "candidate": "FreshWater Watch project blog and journal preprint",
+      "url": "https://earthwatch.org.uk/cit-sci-sdg/",
+      "reason": "Same England–Zambia project; retained the complete paper."
+    },
+    {
+      "candidate": "CONAGUA participatory monitoring programme page",
+      "url": "https://www.gob.mx/conagua/es/articulos/monitoreo-participativo-del-agua?idiom=es",
+      "reason": "Programme intent is not an independent observed outcome from the Ajusco study."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T0920Z-S01",
+      "key": "doi:10.3390/su122410271",
+      "url": "https://www.mdpi.com/2071-1050/12/24/10271",
+      "title": "Citizen Science Monitoring for Sustainable Development Goal Indicator 6.3.2 in England and Zambia",
+      "type": "scientific publication",
+      "reporter_role": "project researchers and collaborators including a Zambian water authority analyst",
+      "published": "2020-12-09",
+      "accessed": "2026-12-18",
+      "scope_read": "Sections 2.3–2.4, 3.1–3.4 and 4.1; match criteria, monitored coverage and limitations.",
+      "access_limit": "No readings independently recalculated; no national-report submission checked.",
+      "evidence_chain": "freshwater-watch-2019-england-kafue",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T0920Z-S02",
+      "key": "url:https://revistatyca.org.mx/index.php/tyca/article/view/1279",
+      "url": "https://revistatyca.org.mx/index.php/tyca/article/view/1279",
+      "title": "Monitoreo comunitario participativo de la calidad del agua: caso Ajusco, México",
+      "type": "scientific publication",
+      "reporter_role": "academic collaborators describing their community monitoring project",
+      "published": "2016-11-30",
+      "accessed": "2026-12-18",
+      "scope_read": "Journal metadata; full-text PDF pp. 9–12 and 17–19 on training, field methods, complementary sources, and continued participation.",
+      "access_limit": "No separate accounts from community monitors and no current continuation check.",
+      "evidence_chain": "ajusco-2015-2016-community-water-monitoring",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "descriptive",
+        "participatory"
+      ],
+      "frameworks_or_combinations": [
+        "volunteer monitoring plus institutional measurements"
+      ],
+      "technology_maturity": "used in fieldwork",
+      "id": "S20261218T0920Z-O01",
+      "source_id": "S20261218T0920Z-S01",
+      "locator": "§2.3; §3.2; §3.4",
+      "evidence_kind": "measured comparison",
+      "context": "Volunteer and regulator water monitoring in England",
+      "regions": [
+        "England"
+      ],
+      "languages": [],
+      "activities": [
+        "field sampling",
+        "quality review",
+        "indicator calculation"
+      ],
+      "methods": [
+        "matched-waterbody comparison",
+        "spatial and seasonal coverage checks"
+      ],
+      "tools": [
+        "FreshWater Watch",
+        "field test kits",
+        "regulatory records"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "observation": "The two streams produced different binary statuses at 22 of 111 shared English water bodies under the study's adapted rules. Volunteer sampling favored smaller streams and event months.",
+      "interpretation": "Added coverage is useful but should retain scheme and sampling context before mixing records.",
+      "limits": "Adapted targets were chosen for comparison and do not establish drinking-water safety; shared waters are not a representative accuracy test for every waterbody.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "research_types": [
+        "descriptive",
+        "participatory"
+      ],
+      "frameworks_or_combinations": [
+        "volunteer monitoring plus institutional measurements"
+      ],
+      "technology_maturity": "used in fieldwork",
+      "id": "S20261218T0920Z-O02",
+      "source_id": "S20261218T0920Z-S01",
+      "locator": "§3.1.2; §3.3.2; §4.1",
+      "evidence_kind": "measured coverage and calculated indicator",
+      "context": "Kafue Basin with incomplete ratification of regulator data for this indicator",
+      "regions": [
+        "Zambia"
+      ],
+      "languages": [],
+      "activities": [
+        "field sampling",
+        "indicator reporting"
+      ],
+      "methods": [
+        "coverage comparison",
+        "adapted indicator calculation"
+      ],
+      "tools": [
+        "FreshWater Watch",
+        "field test kits",
+        "regulatory network"
+      ],
+      "signals": [
+        "positive experience",
+        "unmet need"
+      ],
+      "observation": "Adding volunteer records raised the number of monitored bodies in the basin by 36%. There was too little overlap for a robust comparison; the adapted volunteer indicator used only two core parameters.",
+      "interpretation": "Supplementing coverage and validating interchangeability are different tasks.",
+      "limits": "Basin evidence, not proof of national coverage or of official national adoption.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "research_types": [
+        "descriptive",
+        "participatory"
+      ],
+      "frameworks_or_combinations": [
+        "volunteer monitoring plus institutional measurements"
+      ],
+      "technology_maturity": "used in fieldwork",
+      "id": "S20261218T0920Z-O03",
+      "source_id": "S20261218T0920Z-S02",
+      "locator": "pp. 9–12; 17–18",
+      "evidence_kind": "firsthand project account",
+      "context": "Forest community near Mexico City; volunteer monitors and academic collaborators",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "activities": [
+        "training",
+        "site selection",
+        "field sampling",
+        "sustaining volunteer participation"
+      ],
+      "methods": [
+        "participatory mapping",
+        "repeat monitoring",
+        "laboratory corroboration",
+        "historical comparison"
+      ],
+      "tools": [
+        "field test kit",
+        "participatory site map"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround",
+        "concern"
+      ],
+      "observation": "Participants selected sites through a mapping workshop. Later refresher training found forgotten techniques and waning engagement; the authors report using group discussion to return to priorities. Field observations were supplemented with lab and historical information.",
+      "interpretation": "Training and local relevance, not just collecting data digitally, affect continued usable records.",
+      "limits": "Authors' account, not a direct recipient interview or comparative test of retention or data quality.",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a community monitor or local analyst's firsthand account of accepting or rejecting a specific record after review, including whether the correction reached volunteers."
+}
