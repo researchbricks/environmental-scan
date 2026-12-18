@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2150Z",
+  "scheduled_for": "2026-12-18T21:50:00Z",
+  "recorded_at": "2026-12-18T21:50:31.341Z",
+  "note_path": "rounds/ongoing/2026-12-18/2150Z.md",
+  "status": "evidence",
+  "question": "What do field teams change after mapping or enumeration methods miss people, and when is counting enough versus being able to correct an individual record?",
+  "queries": [
+    "Kenya census pretest pilot informal settlements mapping enumeration feedback revised questionnaire official census project lessons field report",
+    "urban informal settlements mapping Kenya community enumerators errors survey changed data field validation mapping Kibera data update firsthand",
+    "Afrique francophone dénombrement habitat informel cartographie validation habitants modification questionnaire recensement terrain Sénégal",
+    "Kenya settlement participatory enumerations what was not collected resident data verification refused survey upgrading report SDI Kenya",
+    "\"Building Local Governance\" \"Kwa-maji\" Rigon 2014 repository PDF enumeration public data verification",
+    "10.1007/s12132-009-9063-z Huchzermeyer Kisumu repository pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Kenya bureau GIS field note",
+      "url": "https://www.knbs.or.ke/use-of-geographic-information-system-and-geo-spatial-technology-in-managing-and-mapping-for-the-2019-kenya-population-and-housing-census/",
+      "reason": "Direct page failed; no facts taken from snippet. Draft handbook is separately identified."
+    },
+    {
+      "candidate": "Senegal RGPH5 metadata",
+      "url": "https://anads.ansd.sn/index.php/catalog/311/study-description",
+      "reason": "Original metadata failed to load; not counted as inspected or used for cross-country comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2150Z-S01",
+      "key": "https://washdata.org/report/kenya-2024-smoss-report",
+      "url": "https://washdata.org/report/kenya-2024-smoss-report",
+      "title": "SMOSS Kenya Summary Report",
+      "type": "commissioned field pilot report",
+      "reporter_role": "SMOSS Kenya team and Sanivation data collectors",
+      "published": "2024",
+      "accessed": "2026-12-18",
+      "scope_read": "Pilot design, stakeholder workshops and lessons on sampling, language and late handoff",
+      "access_limit": "Purpose was method testing, not representative estimation; 75% refers to areas traversed, not household coverage or response rate.",
+      "evidence_chain": "smoss-kenya-tools-pilot",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2150Z-S02",
+      "key": "https://www.muungano.net/browseblogs/2012/05/21/341",
+      "url": "https://www.muungano.net/browseblogs/2012/05/21/341",
+      "title": "Slum Dwellers Engage Policy Makers on Land Tenure",
+      "type": "firsthand community federation project account",
+      "reporter_role": "Muungano wa Wanavijiji project organisers",
+      "published": "2012-05-21",
+      "accessed": "2026-12-18",
+      "scope_read": "General household verification procedure and Kiandutu linkage/coverage details",
+      "access_limit": "General workflow not evidence of full Kiandutu completion; no individual records inspected.",
+      "evidence_chain": "muungano-kiandutu-linkage",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2150Z-S03",
+      "key": "doi:10.1111/dech.12078",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1449531/1/dech12078.pdf",
+      "title": "Building Local Governance: Participation and Elite Capture in Slum-upgrading in Kenya",
+      "type": "field-observation study",
+      "reporter_role": "Field researcher observing enumeration and local governance",
+      "published": "2014",
+      "accessed": "2026-12-18",
+      "scope_read": "Enumeration design and implementation, pp. 266–269; discrepancy interpretation, pp. 275–277",
+      "access_limit": "Historical case. Cannot measure denominator or attribute every omission to intent.",
+      "evidence_chain": "rigon-kwa-maji-enumeration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2150Z-S04",
+      "key": "doi:10.1007/s12132-009-9063-z",
+      "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/b9786a36-9b9c-46cc-adc6-2864e688c54a/content",
+      "title": "Enumeration as a Grassroot Tool Towards Securing Tenure in Slums: Insights from Kisumu, Kenya",
+      "type": "peer-evaluation research article",
+      "reporter_role": "Evaluation researcher, enumerator focus groups and organiser interviews",
+      "published": "2009-04-07",
+      "accessed": "2026-12-18",
+      "scope_read": "Evaluation methods and findings on verification, planning handoff and access pp. 284–289",
+      "access_limit": "Verification status based on interviews, not raw records. Programme estimate of prior accuracy not a measured validation.",
+      "evidence_chain": "huchzermeyer-kisumu-enumeration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2150Z-S05",
+      "key": "https://tech-acs.github.io/eca-census-handbook/docs/case-studies/Census%20Testing%20and%20Pilots/",
+      "url": "https://tech-acs.github.io/eca-census-handbook/docs/case-studies/Census%20Testing%20and%20Pilots/",
+      "title": "E-Census Handbook: census testing case records",
+      "type": "draft intergovernmental case account",
+      "reporter_role": "Census handbook case compilers",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Kenya testing sequence, purposive sampling, extra tests and revised training; Namibia and Ethiopia viewed as context",
+      "access_limit": "Draft summaries, no national outcome attribution, no before/after questionnaire or supervisor-module inspection.",
+      "evidence_chain": "kenya-2019-census-pretests",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2150Z-O01",
+      "source_id": "S20261218T2150Z-S01",
+      "locator": "Findings and Lessons Learned, Trade-offs & Tips A–C",
+      "evidence_kind": "reported pilot execution",
+      "observation": "With outdated listing sources as a concern, the team skipped a fixed number of households; it reached its interview quota after covering around three quarters of its intended areas. It also chose live translation by trained enumerators over written versions for all local languages.",
+      "interpretation": "A met quota can conceal an incomplete spatial sweep. Translators and enumerators are part of the instrument, not interchangeable transport.",
+      "limits": "No representative estimate, direct language equivalence audit or follow-up with a revised spacing rule verified.",
+      "context": "sanitation field survey pilot",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "research_types": [
+        "applied field survey",
+        "community enumeration"
+      ],
+      "activities": [
+        "sample households",
+        "translate questions"
+      ],
+      "methods": [
+        "interval sampling",
+        "live interpretation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "KoBo Collect"
+      ],
+      "signals": [
+        "coverage shortfall",
+        "language workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2150Z-O02",
+      "source_id": "S20261218T2150Z-S01",
+      "locator": "Findings and lessons on trust and procuring collectors; design phase",
+      "evidence_kind": "reported barrier and response",
+      "observation": "The report says some people withheld information when they doubted confidentiality. It also describes field staff accompanied by locally recognised people, and says engaging the data-collection firm after tool design added handover and training work.",
+      "interpretation": "Trust and succession are operational constraints even when the form functions. Changed procedures should not presume reduced refusal without checking.",
+      "limits": "Project-account explanation; no before/after refusals or independent confidentiality assessment.",
+      "context": "sanitation field survey team and residents",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English",
+        "Swahili"
+      ],
+      "research_types": [
+        "applied field survey",
+        "community enumeration"
+      ],
+      "activities": [
+        "recruit collectors",
+        "establish trust",
+        "handoff instrument"
+      ],
+      "methods": [
+        "field debrief",
+        "stakeholder engagement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "KoBo Collect"
+      ],
+      "signals": [
+        "selective nonresponse",
+        "handoff effort"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2150Z-O03",
+      "source_id": "S20261218T2150Z-S02",
+      "locator": "Components, Data Verification and Kiandutu §§ profiling and post-enumeration",
+      "evidence_kind": "reported method and incomplete coverage",
+      "observation": "The federation describes households checking extracts and requesting amendments as part of its general method. In Kiandutu it reports mapping unique structure codes from forms and recognises some households remained uncounted, with later enumeration conditional on verification.",
+      "interpretation": "Record linkage and a correction procedure are different accomplishments from a verified household register.",
+      "limits": "No individual amendments, achieved coverage fraction or final council use independently verified.",
+      "context": "settlement federation and planning partners",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied field survey",
+        "community enumeration"
+      ],
+      "activities": [
+        "map and link records",
+        "offer verification"
+      ],
+      "methods": [
+        "household enumeration",
+        "structure identifiers",
+        "parallel baseline"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "correction path",
+        "conditional follow-up"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T2150Z-O04",
+      "source_id": "S20261218T2150Z-S03",
+      "locator": "Enumeration implementation, pp. 267–269 and discussion pp. 275–277",
+      "evidence_kind": "firsthand observation and attributed interpretation",
+      "observation": "The author observed daytime enumeration and reports that forms could not distinguish empty rooms from residents away at work. At that stage enumerators told the author that a public verification step was not planned. A previous dataset was offered to the agency, but the author reports it was not requested.",
+      "interpretation": "Missing reason codes make follow-up harder. The risk is higher when a count also determines who is individually eligible.",
+      "limits": "Author's interpretation of local power dynamics should not be read as proof of intent for every entry. Figures from different efforts are not interchangeable.",
+      "context": "slum upgrading fieldwork and governance",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied field survey",
+        "community enumeration"
+      ],
+      "activities": [
+        "enumerate residents",
+        "check discrepancies"
+      ],
+      "methods": [
+        "ethnographic observation",
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "missing refusal/absence distinction",
+        "absent correction channel"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2150Z-O05",
+      "source_id": "S20261218T2150Z-S04",
+      "locator": "Verification and municipal handoff discussion, pp. 287–289",
+      "evidence_kind": "reported verification and limitations",
+      "observation": "The organiser reported verification in only two settlements at evaluation time, using group presentations rather than the promoted door-to-door checks. The study also relays a focus-group report that a summary in one settlement stayed with leaders; more accessible sharing was suggested.",
+      "interpretation": "Verification can be partial both geographically and in who can inspect the output. A claimed data handoff may outrun the follow-up checking.",
+      "limits": "One evaluation time point. No person-level amendment counts or later data release inspected.",
+      "context": "grassroots enumeration peer evaluation",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied field survey",
+        "community enumeration"
+      ],
+      "activities": [
+        "verify records",
+        "deliver to planners"
+      ],
+      "methods": [
+        "focus-group evaluation",
+        "public presentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "partial verification",
+        "governance of access"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2150Z-O06",
+      "source_id": "S20261218T2150Z-S05",
+      "locator": "Kenya case entry, lines 45–54",
+      "evidence_kind": "reported post-pilot revision",
+      "observation": "The handbook describes two extra pretests after the pilot, revisiting maps and household listing and adding a previously untested supervisor module. It reports that training-time problems fed into a main-census training revision.",
+      "interpretation": "A pilot can reveal missing parts of the operational workflow as well as wording or sampling problems.",
+      "limits": "Draft handbook account without paired instrument versions or measured post-change performance.",
+      "context": "national census organisers",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official census pretest"
+      ],
+      "activities": [
+        "pretest",
+        "revise training",
+        "test supervision"
+      ],
+      "methods": [
+        "field pilot",
+        "purposive selection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "late-discovered omission",
+        "enacted training revision reported"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a project that published the actual verified status of an amended individual record or methodology for vacancy/no contact/refusal, without collecting identifying household information."
+}
