@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1330Z",
+  "scheduled_for": "2026-12-18T13:30:00Z",
+  "recorded_at": "2026-12-18T13:30:49.929Z",
+  "note_path": "rounds/ongoing/2026-12-18/1330Z.md",
+  "status": "evidence",
+  "question": "What work does active-learning screening avoid, and how do teams know whether omitted records mattered?",
+  "queries": [
+    "systematic review active learning screening real world ASReview prospectively used stopping switched manual missed studies audit implementation",
+    "review automation machine learning actual use parallel screening study team stopped active learning Rayyan ASReview no benefit prospective validation",
+    "revisión sistemática ASReview Rayyan cribado comparación manual automatizado experiencia revisión literatura publicación español portugués",
+    "systematic review machine learning screening prospective deployment human audit stopping workload Abstrackr missed included trials empirical",
+    "König 2024 prospectively applied stopping heuristics ASReview 66 72 82 prospective evidence screening König study",
+    "Takehiko Oami Efficiency Workload Reduction semi automated citation screening je DOI 2024 380"
+  ],
+  "screened": [
+    {
+      "candidate": "König et al. stopping-rule evaluation",
+      "url": "https://doi.org/10.1002/jrsm.1762",
+      "reason": "Inspected design: simulated screening on real abstract collections with manipulated prevalence; held for a benchmark-specific round, not counted as production deployment."
+    },
+    {
+      "candidate": "SAFE procedure",
+      "url": "https://doi.org/10.1186/s13643-024-02502-7",
+      "reason": "Search lead describes a heuristic; no independent outcome inspected here."
+    },
+    {
+      "candidate": "Spanish Rayyan library guide",
+      "url": "https://guiasbuh.uhu.es/Rayyan",
+      "reason": "Instructional lead, not direct comparative use evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1330Z-S01",
+      "key": "doi:10.1017/cts.2025.10173",
+      "url": "https://doi.org/10.1017/cts.2025.10173",
+      "title": "Machine-learning assisted screening for evidence synthesis: Methodological case study of the ASReview tool",
+      "type": "scientific publication",
+      "reporter_role": "Kim Boesen and colleagues, evidence-synthesis researchers and operators of a living evidence database",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Configuration, two-phase workflow, selection counts, mandatory decision-making, discussion and limitations",
+      "access_limit": "Single PubMed topic, enriched training set, single initial screener; raw project not accessed and recall not measured",
+      "evidence_chain": "ciel-boesen-asreview-v12-screening-case",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1330Z-S02",
+      "key": "doi:10.2188/jea.je20230227",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11230876/",
+      "title": "Efficiency and Workload Reduction of Semi-automated Citation Screening Software for Creating Clinical Practice Guidelines: A Prospective Observational Study",
+      "type": "scientific publication",
+      "reporter_role": "Takehiko Oami and colleagues, Japanese clinical guideline and evaluation researchers",
+      "published": "2024",
+      "accessed": "2026-12-18",
+      "scope_read": "Design, primary and secondary denominators, results Tables 1–3, normalized time Figure 2 and sensitivity analysis",
+      "access_limit": "Five questions and unequal reviewer groups; manual reference is not independent ground truth or downstream effect",
+      "evidence_chain": "jsscg-oami-prospective-screening-comparison",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1330Z-O01",
+      "source_id": "S20261218T1330Z-S01",
+      "locator": "Two-phase workflow and screening summary",
+      "evidence_kind": "reported production screening use",
+      "observation": "After screening an enriched 604-record subset, the team screened 872 more and stopped after 100 consecutive irrelevant records. It had screened 1,476 of 13,994 and identified 136 relevant records; 12,518 were not examined.",
+      "interpretation": "An observed reduction in records touched is not a verified reduction at fixed recall. Keep the unexamined tail distinguishable from decided exclusions.",
+      "limits": "The authors did not audit the tail and cannot estimate recall. Known relevant cases helped seed the model.",
+      "context": "Living clinical trial database, 2023 PubMed search with ASReview v1.2",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "methods evaluation"
+      ],
+      "activities": [
+        "prioritization",
+        "screening",
+        "stopping"
+      ],
+      "methods": [
+        "active learning",
+        "consecutive irrelevance stopping rule"
+      ],
+      "frameworks_or_combinations": [
+        "enriched initial pool followed by active learning and manual stopping"
+      ],
+      "tools": [
+        "ASReview 1.2",
+        "PubMed"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1330Z-O02",
+      "source_id": "S20261218T1330Z-S01",
+      "locator": "Mandatory decision-making and discussion",
+      "evidence_kind": "reported interface constraint and suggested workaround",
+      "observation": "In the tested workflow the next record required a binary decision; reviewers could not postpone uncertain items. Authors suggested tentatively assigning a decision and adding a note, then retrieving it later.",
+      "interpretation": "A provisional label and a final judgment can serve different purposes; feeding both back as training labels can change subsequent ranking.",
+      "limits": "Workaround proposed by authors, not independently tested; current software capabilities not inferred from version 1.2.",
+      "context": "Same living database, records requiring retrieval or additional context",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "methods evaluation"
+      ],
+      "activities": [
+        "screening",
+        "full-text retrieval",
+        "label management"
+      ],
+      "methods": [
+        "manual review",
+        "active learning"
+      ],
+      "frameworks_or_combinations": [
+        "enriched initial pool followed by active learning and manual stopping"
+      ],
+      "tools": [
+        "ASReview 1.2"
+      ],
+      "signals": [
+        "unmet need",
+        "workaround"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1330Z-O03",
+      "source_id": "S20261218T1330Z-S02",
+      "locator": "Results, Tables 2–3 and Figure 2",
+      "evidence_kind": "prospective parallel workflow comparison",
+      "observation": "Across five guideline questions, normalized overall time per 100 search records was 1.3 minutes with semi-automation and 17.2 with conventional screening. Sensitivity was 0.241–0.795 against first-pass advances, versus 0.750–1.000 against final inclusions in the conventional workflow; three of 41 final studies were missed across three questions.",
+      "interpretation": "The count and stage used to define a miss materially affect interpretation; faster triage still lost some final evidence.",
+      "limits": "Two semi-automated reviewers and 18 conventional reviewers were not randomized between approaches. Different question sizes, varying experience and small final denominators limit generalizability.",
+      "context": "Japanese guideline development, conventional Rayyan screening versus ASReview",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "methods evaluation"
+      ],
+      "activities": [
+        "screening",
+        "full-text assessment",
+        "timing"
+      ],
+      "methods": [
+        "parallel prospective comparison"
+      ],
+      "frameworks_or_combinations": [
+        "parallel conventional and semi-automated workflows with full-text follow-up"
+      ],
+      "tools": [
+        "ASReview",
+        "Rayyan"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate to a non-clinical or independent reviewer and inspect first-person adjudication or audit of a software-assisted step, preferably using a public project discussion or timestamped transcript."
+}
