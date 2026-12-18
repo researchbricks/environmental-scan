@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T0900Z",
+  "scheduled_for": "2026-12-18T09:00:00Z",
+  "recorded_at": "2026-12-18T09:03:12.903Z",
+  "note_path": "rounds/ongoing/2026-12-18/0900Z.md",
+  "status": "evidence",
+  "question": "When does an immediate paid outcome miss a later effect of a software trial?",
+  "queries": [
+    "B2B SaaS pilot research paying renewal failed founder post mortem customers pilot paid conversion demand",
+    "software startup pilot customers did not renew founder postmortem enterprise pilot interviews usage procurement",
+    "customer trial retention early usage misleading randomized field experiment subscription trial length SaaS retention study",
+    "Design and Evaluation of Personalized Free Trials Yoganarasimhan trial 7 14 30 day randomized results retention customer acquisition",
+    "founder postmortem paid B2B pilots customers never converted pilot usage buyer founder shutdown"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier arXiv/SSRN versions of the optimal free trials study",
+      "url": "https://arxiv.org/abs/2006.13420",
+      "reason": "Same trial and publication chain as the final article."
+    },
+    {
+      "candidate": "Humanity founder interview",
+      "url": "https://saasclub.io/podcast/ryan-fyfe-humanity-workpuls/",
+      "reason": "Useful historical lead but not a same-cohort measure of early and later conversion or renewal."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T0900Z-S01",
+      "key": "doi:10.3389/fpsyg.2025.1568868",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1568868/full",
+      "title": "Longer or shorter? A large-scale randomized field experiment on the impact of free trial duration on sustainable user conversion in the Freemium model",
+      "type": "scientific publication",
+      "reporter_role": "research authors working with a software company",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Study design; Tables 3–5; main conversion outcomes.",
+      "access_limit": "No participant-level logs or independent reanalysis.",
+      "evidence_chain": "image-editing-freemium-trial-2022-cohort",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T0900Z-S02",
+      "key": "doi:10.1287/mnsc.2022.4507",
+      "url": "https://doi.org/10.1287/mnsc.2022.4507",
+      "title": "Design and Evaluation of Optimal Free Trials",
+      "type": "scientific publication",
+      "reporter_role": "study authors",
+      "published": "2023 journal issue; online 2022",
+      "accessed": "2026-12-18",
+      "scope_read": "Author-hosted publisher PDF: experiment description, short-run effects, retention and policy comparison; Table 12.",
+      "access_limit": "Did not rerun authors' analysis or open participant-level data.",
+      "evidence_chain": "software-free-trial-7-14-30-field-experiment",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "evaluative",
+        "quantitative"
+      ],
+      "activities": [
+        "trial evaluation",
+        "outcome selection",
+        "decision-making"
+      ],
+      "methods": [
+        "randomized field experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "subscription telemetry"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "used in a real field experiment",
+      "id": "S20261218T0900Z-O01",
+      "source_id": "S20261218T0900Z-S01",
+      "locator": "§4; Table 4; Table 5",
+      "evidence_kind": "measured comparison",
+      "context": "Global image-editing freemium product; new registrants randomly offered 3 or 7 days",
+      "regions": [
+        "multi-country"
+      ],
+      "languages": [],
+      "observation": "The seven-day trial increased take-up and delayed first paid conversion, but the study did not detect a change in immediate conversion.",
+      "interpretation": "A trial-end-only measure would overlook a later effect in this product.",
+      "limits": "One product; delayed first payment is not customer retention or procurement. The study does not randomize the proposed mechanism.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "evaluative",
+        "quantitative"
+      ],
+      "activities": [
+        "trial evaluation",
+        "outcome selection",
+        "decision-making"
+      ],
+      "methods": [
+        "randomized field experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "subscription telemetry"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "used in a real field experiment",
+      "id": "S20261218T0900Z-O02",
+      "source_id": "S20261218T0900Z-S02",
+      "locator": "§4; §6; Table 12; Conclusion",
+      "evidence_kind": "measured comparison and off-policy evaluation",
+      "context": "A separate software provider randomly assigned 7-, 14-, or 30-day trials and evaluated policies on those data",
+      "regions": [],
+      "languages": [],
+      "observation": "Seven days was the strongest uniform option in the reported setting. A personalized rule trained on signup also performed well on subscription length and revenue in off-policy evaluation.",
+      "interpretation": "An early paid outcome can be useful when its association with the later outcome is checked rather than assumed.",
+      "limits": "The personalized policy result is an evaluation using randomized data, not a fresh field assignment of the policy. Trials and participant selection differed from the image-editing case.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a documented small-team or public-sector pilot where procurement, repeat use or renewal was checked by a recipient rather than inferred from signup."
+}
