@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1340Z",
+  "scheduled_for": "2026-12-18T13:40:00Z",
+  "recorded_at": "2026-12-18T13:41:03.225Z",
+  "note_path": "rounds/ongoing/2026-12-18/1340Z.md",
+  "status": "evidence",
+  "question": "What can a newsroom validate by matching extracted values to originals, and what still needs an independent assessment of the source?",
+  "queries": [
+    "data journalism methodology manual verification machine learning classification investigation newsroom project false positives article ProPublica reject data",
+    "investigación periodística metodología clasificación automática revisión manual falsos positivos documentos datos reportaje metodología América Latina",
+    "newsroom machine learning manual verification investigative journalism project machine assisted records classification excluded data methodology audit",
+    "Reuters california prisons heat temperatures how we reported handwritten records AI Reuters methodology 99 accuracy thermometers",
+    "ProPublica political emails machine learning decision tree methodology email analysis ProPublica methodology algorithm manual review",
+    "California Office Inspector General Management of Temperature Conditions in Prisons OIG Report 24-02 heat logs not reliable sampling days March PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "Reuters prison-heat-records GitHub",
+      "url": "https://github.com/reuters-graphics/prison-heat-records",
+      "reason": "Inspected repository listing as a companion artifact; no code or data reanalysis and no separate evidence chain."
+    },
+    {
+      "candidate": "OIG fact sheet and court exhibit mirror",
+      "url": "https://www.oig.ca.gov/wp-content/uploads/2025/09/Audit-of-the-California-Department-of-Corrections-and-Rehabilitations-Management-of-Temperature-Conditions-Within-Californias-Prisons-Fact-Sheet.pdf",
+      "reason": "Summary and mirror of the same official audit."
+    },
+    {
+      "candidate": "Tow Center court-reporting prototype",
+      "url": "https://www.cjr.org/tow_center_reports/court-reporters-ai-heuristics.php",
+      "reason": "Read accuracy section. Prototype lead classification is distinct from the present question of quality of the originating records."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1340Z-S01",
+      "key": "https://www.reuters.com/world/us/how-reuters-collected-analyzed-prison-temperature-data-2025-07-30/",
+      "url": "https://www.reuters.com/world/us/how-reuters-collected-analyzed-prison-temperature-data-2025-07-30/",
+      "title": "How Reuters collected and analyzed prison temperature data",
+      "type": "newsroom methodology article",
+      "reporter_role": "Clare Farley and Disha Raychaudhuri, Reuters data/graphics reporters",
+      "published": [
+        "2025-07-30",
+        "2025-09",
+        "not established"
+      ],
+      "accessed": "2026-12-18",
+      "scope_read": "Indoor Temperature Logs and Data Validation, error examples and linked repository listing",
+      "access_limit": "No individual logs or scripts run/read beyond described validation methodology; reported rates not independently recomputed",
+      "evidence_chain": "california-cdcr-heat-logs-distinct-2025-audits",
+      "related_ids": [
+        "S20261218T1340Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1340Z-S02",
+      "key": "https://www.oig.ca.gov/wp-content/uploads/2025/09/Audit-of-the-California-Department-of-Corrections-and-Rehabilitations-Management-of-Temperature-Conditions-Within-Californias-Prisons.pdf",
+      "url": "https://www.oig.ca.gov/wp-content/uploads/2025/09/Audit-of-the-California-Department-of-Corrections-and-Rehabilitations-Management-of-Temperature-Conditions-Within-Californias-Prisons.pdf",
+      "title": "Audit of the California Department of Corrections and Rehabilitation’s Management of Temperature Conditions Within California’s Prisons",
+      "type": "official audit report",
+      "reporter_role": "California Office of the Inspector General, independent prison auditors",
+      "published": [
+        "2025-07-30",
+        "2025-09",
+        "not established"
+      ],
+      "accessed": "2026-12-18",
+      "scope_read": "Results chapter one on three sampled prisons, pp. 11 and 15; Assessment of Data Reliability, p. 30",
+      "access_limit": "Audit sample is not established to equal Reuters extraction sample or cover all California facilities",
+      "evidence_chain": "california-cdcr-heat-logs-distinct-2025-audits",
+      "related_ids": [
+        "S20261218T1340Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1340Z-S03",
+      "key": "https://convoca.pe/agenda-propia/periodismo-de-base-de-datos-visualizar-la-mentira-versus-revelar-la-verdad",
+      "url": "https://convoca.pe/agenda-propia/periodismo-de-base-de-datos-visualizar-la-mentira-versus-revelar-la-verdad",
+      "title": "Periodismo de base de datos: Visualizar la mentira versus revelar la verdad",
+      "type": "practitioner project essay",
+      "reporter_role": "Milagros Salazar, Convoca founder and editor involved in the cross-border reporting",
+      "published": [
+        "2025-07-30",
+        "2025-09",
+        "not established"
+      ],
+      "accessed": "2026-12-18",
+      "scope_read": "Section 6 worked Niñas Madres example, the author’s role, expert checks and reporting decision",
+      "access_limit": "Retrospective editor account; did not independently verify every country dataset or measure field accuracy",
+      "evidence_chain": "convoca-ninas-madres-reporting",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1340Z-O01",
+      "source_id": "S20261218T1340Z-S01",
+      "locator": "Indoor Temperature Logs and Data Validation",
+      "evidence_kind": "reported production use and sampled manual check",
+      "observation": "Reuters extracted structured values from California handwritten logs with Gemini 2.5 Pro, then manually cleaned and merged results. Against 384 sampled originals it reported 95% exact matches and 97% within 1 °F. Five checks were illegible or blank; larger discrepancies and crossed-out values occurred.",
+      "interpretation": "Exact and tolerance-based agreement are distinct checks on transcription, not coverage of days, measurement correctness or exposure.",
+      "limits": "One journalistic project; reported figures not recomputed. No head-to-head alternative extractor or real sensor comparison.",
+      "context": "California administrative records used in Reuters reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "investigative journalism"
+      ],
+      "activities": [
+        "document extraction",
+        "manual checking",
+        "cleaning"
+      ],
+      "methods": [
+        "random sample audit",
+        "exact and tolerance agreement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Gemini 2.5 Pro",
+        "PDF",
+        "JSON"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "used in production reporting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1340Z-O02",
+      "source_id": "S20261218T1340Z-S02",
+      "locator": "Results pp. 11, 15 and Assessment of Data Reliability p. 30",
+      "evidence_kind": "independent audit of originating recordkeeping",
+      "observation": "Auditors assessed existing records, interviewed staff, observed thermometers on site and found days missing from heat logs at three sampled facilities. They judged logs suitable only for informational use.",
+      "interpretation": "Independent source-reliability evidence qualifies claims about what was never measured, even when transcription of existing entries is accurate.",
+      "limits": "Not a validation of Reuters outputs; neither identical records nor date coverage has been demonstrated.",
+      "context": "Independent California prison oversight audit",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public audit"
+      ],
+      "activities": [
+        "data reliability review",
+        "site inspection"
+      ],
+      "methods": [
+        "record review",
+        "staff interview",
+        "observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "administrative heat logs"
+      ],
+      "signals": [
+        "unmet need",
+        "concern"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1340Z-O03",
+      "source_id": "S20261218T1340Z-S03",
+      "locator": "Section 6, Niñas Madres",
+      "evidence_kind": "firsthand editorial account",
+      "observation": "Facing incomplete official data and series based on projections, project editors read national methodology and consulted experts to decide where evidence was usable. Published stories made weaknesses in the underlying records part of the reporting instead of presenting the available counts as full coverage.",
+      "interpretation": "Disclosing differences in source construction is a decision, not a generic cleanup step. The example offers an alternative to an extraction-first response.",
+      "limits": "Not an audit of every cross-country series, no error rate and no independent proof of policy effects.",
+      "context": "Cross-border Latin American collaborative reporting led by separate newsroom partners",
+      "regions": [
+        "Latin America"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "investigative journalism"
+      ],
+      "activities": [
+        "source assessment",
+        "adjudication",
+        "reporting"
+      ],
+      "methods": [
+        "methodology comparison",
+        "expert consultation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public administrative datasets"
+      ],
+      "signals": [
+        "workaround",
+        "unmet need"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an unrelated worked case from creative research, software maintenance or community organising where audio/video could not be collected and researchers had to preserve what is known from notes or artifacts only."
+}
