@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2300Z",
+  "scheduled_for": "2026-12-18T23:00:00Z",
+  "recorded_at": "2026-12-18T23:00:45.357Z",
+  "note_path": "rounds/ongoing/2026-12-18/2300Z.md",
+  "status": "evidence",
+  "question": "When multilingual questionnaire tests uncover a problem, how do researchers tell whether it comes from the source question, the translation, or the way it is presented?",
+  "queries": [
+    "cross cultural survey questionnaire translation TRAPD cognitive interviews revision actual examples immigrants Germany ESS national translation shared language empirical report",
+    "traducción cuestionario encuesta entrevistas cognitivas adaptación español discrepancias traducción equipo encuesta estudio informe ejemplos",
+    "survey translation back translation cognitive interviewing comparison empirical study problems missed successful item multilingual questionnaire field testing",
+    "\"10.1093/jssam/smac005\" GESIS full text Behr Braun pdf",
+    "site:wwwn.cdc.gov/QBank Spanish questionnaire cognitive interviews survey spanish translation recommendation example",
+    "\"ESS_2011_Round 6\" cognitive interview pretesting report conclusions",
+    "\"smac005\" \"split-ballot\" site:gesis.org OR site:ssoar.info OR site:academic.oup.com",
+    "\"How Does Back Translation Fare Against Team Translation\" download pdf 29 translation issues"
+  ],
+  "screened": [
+    {
+      "candidate": "Behr and Braun, back translation versus team translation",
+      "url": "https://doi.org/10.1093/jssam/smac005",
+      "reason": "Publisher abstract checked as potential counterevidence about difference between text review and field estimates. Full methods not available in the route checked, so not entered as evidence."
+    },
+    {
+      "candidate": "AAPOR/WAPOR comparative survey task force guidelines",
+      "url": "https://aapor.org/wp-content/uploads/2022/11/AAPOR-WAPOR-Task-Force-Report-on-Quality-in-Comparative-Surveys_Full-Report.pdf",
+      "reason": "Methods guidance and synthesis, not a new primary pretest in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2300Z-S01",
+      "key": "url:https://wwwn.cdc.gov/QBank/report/ESS_2011_Round%206%20Cognitive%20Interview%20Pretesting.pdf",
+      "url": "https://wwwn.cdc.gov/QBank/report/ESS_2011_Round%206%20Cognitive%20Interview%20Pretesting.pdf",
+      "title": "European Social Survey Round 6 Cognitive Pre-testing Report",
+      "type": "primary questionnaire pretesting report",
+      "reporter_role": "Widdop, Fitzgerald and Gatrell, project coordinators reporting national teams' pretests",
+      "published": "2011",
+      "accessed": "2026-12-18",
+      "scope_read": "pp. 1–8 project design and country teams; pp. 22–23 example diagnoses",
+      "access_limit": "No production-round revision or response rates inferred",
+      "evidence_chain": "ess-2011-round6-pretest",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2300Z-S02",
+      "key": "url:https://www.census.gov/content/dam/Census/library/working-papers/2012/acs/2012_Sha_01.pdf",
+      "url": "https://www.census.gov/content/dam/Census/library/working-papers/2012/acs/2012_Sha_01.pdf",
+      "title": "Translation Review and Cognitive Testing of ACS Language Assistance Guides in Multiple Languages",
+      "type": "primary questionnaire pretesting report",
+      "reporter_role": "Sha, Park and Pan, language-assistance evaluation team",
+      "published": "2012-03",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods §§2.2–2.6, protocol table and recommendations §§4.2–4.3",
+      "access_limit": "Selected report sections; no released-guide outcomes or participant records used",
+      "evidence_chain": "acs-2012-chinese-korean-lag-pretests",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2300Z-S03",
+      "key": "url:https://wwwn.cdc.gov/QBANK/report/OralHealthReportforQBANK.pdf",
+      "url": "https://wwwn.cdc.gov/QBANK/report/OralHealthReportforQBANK.pdf",
+      "title": "Cognitive Testing Results of Oral Health Questions",
+      "type": "primary questionnaire pretesting report",
+      "reporter_role": "Miller and Schoua-Glusberg for the questionnaire design research team",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "p. 1 overview and pp. 6–7 revision and retest examples",
+      "access_limit": "Test dated May 2006; release date unverified. Report examples only, no clinical validation",
+      "evidence_chain": "nhanes-oral-health-2006-testing",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2300Z-O01",
+      "source_id": "S20261218T2300Z-S01",
+      "locator": "§3 Translation and interview protocol, pp. 6–8",
+      "evidence_kind": "documented pretesting protocol",
+      "observation": "Five national teams volunteered. They used translation, review, adjudication and documentation to prepare the interview materials and kept conceptual notes for translators distinct from the copy for interviewers. An Austrian copy apparently retained a question-aim box, though its coordinator reported respondents were not told the aims.",
+      "interpretation": "Different roles need different views of the same question. A prescribed separation and an actual variant should both stay visible.",
+      "limits": "No direct observation that the retained box affected the interview. The translation workflow for the interview materials itself did not include its own pretest.",
+      "context": "Cross-national European Social Survey questionnaire development",
+      "regions": [
+        "Austria",
+        "Bulgaria",
+        "Israel",
+        "Portugal",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English",
+        "German",
+        "Bulgarian",
+        "Hebrew",
+        "Portuguese"
+      ],
+      "research_types": [
+        "comparative survey methods"
+      ],
+      "activities": [
+        "protocol translation",
+        "pretesting"
+      ],
+      "methods": [
+        "team translation",
+        "scripted probing"
+      ],
+      "frameworks_or_combinations": [
+        "TRAPD",
+        "cognitive interviewing"
+      ],
+      "tools": [
+        "protocol",
+        "showcards"
+      ],
+      "signals": [
+        "existing method",
+        "protocol deviation"
+      ],
+      "assumption_relation": "not-tested",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2300Z-O02",
+      "source_id": "S20261218T2300Z-S01",
+      "locator": "Error-source table, pp. 22–23",
+      "evidence_kind": "reported diagnosis and alternative explanation",
+      "observation": "A well-being question's vague English reference to surrounding things got social and physical interpretations. The report treats the source wording as a problem and suggests translation and local language conventions may have steered some Portuguese and Hebrew interviews toward the social reading.",
+      "interpretation": "Retain a source-question defect and a locally plausible reading as distinct, potentially interacting explanations.",
+      "limits": "National observations come from a pretest, not frequency estimates. The proposed influence of translation was not a randomized comparison.",
+      "context": "Cross-national European Social Survey questionnaire development",
+      "regions": [
+        "Portugal",
+        "Israel",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English",
+        "Portuguese",
+        "Hebrew"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "diagnosis"
+      ],
+      "methods": [
+        "cognitive interviewing",
+        "cross-language comparison"
+      ],
+      "frameworks_or_combinations": [
+        "source and target error analysis"
+      ],
+      "tools": [
+        "interview protocol"
+      ],
+      "signals": [
+        "alternative explanation",
+        "ambiguity"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2300Z-O03",
+      "source_id": "S20261218T2300Z-S02",
+      "locator": "Methods §2 and recommendations §4",
+      "evidence_kind": "reported method adaptation",
+      "observation": "For Chinese and Korean guides the team moved from initial retrospective probing toward using concurrent probing in the first round and retrospective probing in the second round of later phases. The team reports that concurrent probes helped respondents explain the initial source of confusion.",
+      "interpretation": "Distinguish a changed question from a changed observation method. A respondent asked sooner may give a different account even if the form is unchanged.",
+      "limits": "The team's experience does not establish a general advantage; sequence, section and stage changed as well.",
+      "context": "American Community Survey language assistance guides",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Chinese",
+        "Korean"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "piloting",
+        "protocol revision"
+      ],
+      "methods": [
+        "concurrent probing",
+        "retrospective probing"
+      ],
+      "frameworks_or_combinations": [
+        "iterative cognitive testing"
+      ],
+      "tools": [
+        "interview guide"
+      ],
+      "signals": [
+        "method adaptation"
+      ],
+      "assumption_relation": "not-tested",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2300Z-O04",
+      "source_id": "S20261218T2300Z-S02",
+      "locator": "Recommendations, questionnaire layout and usability",
+      "evidence_kind": "reported observed difficulty",
+      "observation": "Development researchers found some respondents missed or could not follow the instruction layout despite understanding the translated language. They proposed pairing translation checks with usability testing.",
+      "interpretation": "A comprehension pass does not rule out a navigation problem. Reviewers and target-language respondents provide complementary evidence.",
+      "limits": "Proposed usability testing is not demonstrated adoption or a measured outcome. No general frequency inferred.",
+      "context": "American Community Survey language assistance guides",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Chinese",
+        "Korean"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "error analysis"
+      ],
+      "methods": [
+        "translation review",
+        "cognitive interviewing"
+      ],
+      "frameworks_or_combinations": [
+        "translation and instrument design"
+      ],
+      "tools": [
+        "language assistance guide"
+      ],
+      "signals": [
+        "observed obstacle",
+        "proposed method"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2300Z-O05",
+      "source_id": "S20261218T2300Z-S03",
+      "locator": "Overview and revised response examples, pp. 6–7",
+      "evidence_kind": "documented retest and unresolved ambiguity",
+      "observation": "The team interviewed 21 respondents in English on the initial questions, then retested modified items with nine English and ten Spanish interviews. Splitting one procedure question into two reduced ambiguity according to the report, yet some respondents still confused the revised item with other care.",
+      "interpretation": "A wording improvement can leave a residual classification problem. The Spanish interviews were on the revised version, not a Spanish before-and-after arm.",
+      "limits": "Non-equivalent language rounds do not isolate the effect of translation, and interview descriptions are not clinical verification.",
+      "context": "National Health and Nutrition Examination Survey question testing",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "revision",
+        "retesting"
+      ],
+      "methods": [
+        "semi-structured cognitive interviews"
+      ],
+      "frameworks_or_combinations": [
+        "iterative questionnaire design"
+      ],
+      "tools": [
+        "paper questionnaire"
+      ],
+      "signals": [
+        "partial improvement",
+        "residual ambiguity"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    }
+  ],
+  "next_gap": "Seek an open split-ballot study with item-level results and an archived questionnaire release that links revisions to exact findings, preferably in a non-US consulting or community setting."
+}
