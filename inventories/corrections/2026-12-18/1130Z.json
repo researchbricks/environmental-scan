@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-18/1130Z.json",
+  "checkpoint": "fbe4de511ca00d4421593d34e3cd3acb9eecc5a8",
+  "reason": "Correct shifted observation fields without editing the original record or changing its IDs or evidence.",
+  "corrections": [
+    {
+      "observation_id": "S20261218T1130Z-O01",
+      "replace": {
+        "evidence_kind": "timed comparative workflow study",
+        "context": "Two teams using the same UK health-service evaluation interviews and focus groups",
+        "regions": [
+          "United Kingdom"
+        ],
+        "activities": [
+          "data management",
+          "reporting",
+          "time tracking"
+        ],
+        "methods": [
+          "rapid qualitative analysis",
+          "framework thematic analysis"
+        ],
+        "frameworks_or_combinations": [
+          "same-corpus comparison"
+        ],
+        "tools": [],
+        "signals": [
+          "positive experience",
+          "concern"
+        ],
+        "observation": "The rapid team logged 43 hours for review and management versus 116.5 for thematic analysis. Its report-writing stage nevertheless took 52 hours and was longer than the other team's.",
+        "interpretation": "Measure time across stages: removing work early can move effort into reporting.",
+        "limits": "Teams and background knowledge differed; some initial orientation time was excluded. Do not isolate a causal method effect.",
+        "assumption_relation": "mixed"
+      }
+    },
+    {
+      "observation_id": "S20261218T1130Z-O02",
+      "replace": {
+        "evidence_kind": "paired report comparison",
+        "context": "Same health-service dataset read by different teams",
+        "regions": [
+          "United Kingdom"
+        ],
+        "activities": [
+          "interpretation",
+          "comparison",
+          "reporting"
+        ],
+        "methods": [
+          "matched finding comparison",
+          "review of omissions"
+        ],
+        "frameworks_or_combinations": [
+          "same-corpus comparison"
+        ],
+        "tools": [],
+        "signals": [
+          "concern",
+          "unmet need"
+        ],
+        "observation": "Teams produced overlapping but not equivalent output. On review, the rapid analysts acknowledged leaving two sensitive findings unreported; the thematic report omitted some positive findings that the rapid report included.",
+        "interpretation": "Reason for an omission can include audience and remit, not only analytical granularity or speed.",
+        "limits": "Reflective comparison and matching are interpretive; examples do not establish which method produces truth or reveal the omitted private details.",
+        "assumption_relation": "challenges"
+      }
+    },
+    {
+      "observation_id": "S20261218T1130Z-O03",
+      "replace": {
+        "evidence_kind": "reported workflow timing comparison",
+        "context": "Implementation evaluation with two VHA facility cohorts",
+        "regions": [
+          "United States"
+        ],
+        "activities": [
+          "interviewing",
+          "note checking",
+          "cross-site interpretation"
+        ],
+        "methods": [
+          "directed content analysis",
+          "audio verification",
+          "timestamped matrix"
+        ],
+        "frameworks_or_combinations": [
+          "CFIR"
+        ],
+        "tools": [
+          "Excel",
+          "source audio",
+          "Dedoose in traditional comparator"
+        ],
+        "signals": [
+          "existing solution",
+          "positive experience"
+        ],
+        "observation": "The rapid approach replaced full transcript coding with notes organized in a matrix, secondary listening and adjudication. It logged 409.5 versus 683 total analyst hours; interpretation hours were the same.",
+        "interpretation": "A spreadsheet plus source review can cut facility-level handling while keeping an explicit check and interpretation step.",
+        "limits": "Different data cohorts and retrospective judgments of rigor. The result is not proof equivalent findings would be obtained on the same corpus.",
+        "assumption_relation": "mixed"
+      }
+    }
+  ]
+}
