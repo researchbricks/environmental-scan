@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1320Z",
+  "scheduled_for": "2026-12-18T13:20:00Z",
+  "recorded_at": "2026-12-18T13:21:05.994Z",
+  "note_path": "rounds/ongoing/2026-12-18/1320Z.md",
+  "status": "evidence",
+  "question": "What do local organisations actually publish or escalate after deploying low-cost air sensors?",
+  "queries": [
+    "site:metropol.gov.co SIATA \"ciudadanos científicos\" \"oficial\" calidad aire sensores datos POECA estaciones",
+    "site:siata.gov.co ciudadanos cientificos sensores calidad aire no reemplaza estaciones referencia uso estrategias",
+    "site:gov low cost community air sensor data identified regulatory monitor placed community air monitoring decision report PurpleAir",
+    "community air monitoring low cost sensor agency decision relocated official monitor community sensor case report AB 617 South Coast"
+  ],
+  "screened": [
+    {
+      "candidate": "SIATA Nube manual",
+      "url": "https://siata.gov.co/sitio_web/application/assets/pdf/ams/nube.pdf#page=19",
+      "reason": "Inspected the calibration example; a procedural document in the same programme, not an independent downstream outcome."
+    },
+    {
+      "candidate": "US EPA sensor loan programme",
+      "url": "https://www.epa.gov/region-3-documents/epa-region-3-sensor-loan-program",
+      "reason": "Search lead for a general intended-use boundary, not a local decision record."
+    },
+    {
+      "candidate": "South Coast AQMD sensor-library dashboard",
+      "url": "https://www.aqmd.gov/home/research/pubs-docs-reports/newsletters/may-jun-jul-2026/empowering-communities--air-quality-sensor-library-and-new-dashboard",
+      "reason": "Search lead, not read in context or counted as a resulting decision."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1320Z-S01",
+      "key": "https://portalarea.metropol.gov.co/ambiental/Ruido/Informe%20Anual%20Calidad%20del%20Aire%20y%20Ruido%202024.pdf",
+      "url": "https://portalarea.metropol.gov.co/ambiental/Ruido/Informe%20Anual%20Calidad%20del%20Aire%20y%20Ruido%202024.pdf",
+      "title": "Informe Anual de Calidad del Aire 2024",
+      "type": "official monitoring report",
+      "reporter_role": "Área Metropolitana del Valle de Aburrá, SIATA and Universidad EAFIT, network operators and report publishers",
+      "published": "2024 reporting period; publication date not established",
+      "accessed": "2026-12-18",
+      "scope_read": "Chapter 13 on Ciudadanos Científicos, pp. 128–131, figures 13.2–13.5, maintenance and monthly reporting",
+      "access_limit": "Reported network statistics, not independent performance validation or proof the 2019 study caused adoption",
+      "evidence_chain": "aburra-ciudadanos-cientificos-2024-operations",
+      "related_ids": [
+        "S20261218T1310Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1320Z-S02",
+      "key": "https://www.siskiyoucounty.gov/sites/default/files/fileattachments/natural_resources/page/31245/air_quality_sampling_memo_june_2024_final.pdf",
+      "url": "https://www.siskiyoucounty.gov/sites/default/files/fileattachments/natural_resources/page/31245/air_quality_sampling_memo_june_2024_final.pdf",
+      "title": "Klamath Dam Removal Project – Air Quality Sampling Results",
+      "type": "public decision memo",
+      "reporter_role": "Chelsea Murphy, environmental consultant reporting to Siskiyou County Board of Supervisors",
+      "published": "2024-06-26",
+      "accessed": "2026-12-18",
+      "scope_read": "Memo sections I–III and two PM10 figures, deployment, instrument distinction and reporting window",
+      "access_limit": "Short memo and limited temporary monitor period; no causal attribution of dust or resulting board vote",
+      "evidence_chain": "siskiyou-2024-copco-air-monitoring",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1320Z-S03",
+      "key": "https://www.aqcbayarea.org/case-studies",
+      "url": "https://www.aqcbayarea.org/case-studies",
+      "title": "Air Quality Collab case studies: South San Francisco",
+      "type": "community organisation project report",
+      "reporter_role": "Air Quality Collab: deployment partners Brightline Defense and Sequoia Foundation with Rise South City",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Cross-case siting criteria and the South San Francisco deployment section, challenges and recommendations",
+      "access_limit": "Implementer self-report; no comprehensive assessment of remaining site-level data or local policy outcome",
+      "evidence_chain": "aqc-bay-area-2024-south-sf-deployment",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1320Z-O01",
+      "source_id": "S20261218T1320Z-S01",
+      "locator": "pp. 128–131, figures 13.2–13.5",
+      "evidence_kind": "documented monitoring and reporting decision",
+      "observation": "The Aburrá Valley annual report identifies 300 citizen network units as a complement to official stations, notes repeated adjustment and validation, and publishes maps and monthly/diurnal summaries. It reports roughly 1,557 maintenance visits and that 68% of units transmitted more than half the time.",
+      "interpretation": "The institutional product is explicitly supplemental. Equipment count and uptime are distinct, and the work of producing available data does not end at deployment.",
+      "limits": "A later report from the same regional ecosystem is not independent validation of the 2019 model experiment or evidence of regulatory substitution.",
+      "context": "2024 metropolitan air quality and citizen sensor reporting",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "environmental monitoring",
+        "applied research"
+      ],
+      "activities": [
+        "maintenance",
+        "data quality",
+        "public reporting"
+      ],
+      "methods": [
+        "field monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "low-cost sensors plus reference monitoring"
+      ],
+      "tools": [
+        "Ciudadanos Científicos Nube",
+        "official monitoring network"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "deployed in reported setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1320Z-O02",
+      "source_id": "S20261218T1320Z-S02",
+      "locator": "Memo sections I–III",
+      "evidence_kind": "documented monitoring and reporting decision",
+      "observation": "Siskiyou County and its air district placed inexpensive sensors at three community sites and published continuous readings. The district then borrowed and deployed a more stringent monitor for windblown PM10; the board memo evaluates the daily benchmark only for 17 May–18 June 2024 using that monitor.",
+      "interpretation": "Operators used distributed public visibility and a separate instrument for the threshold question rather than treating the low-cost dashboard as sufficient.",
+      "limits": "No conclusion about chronic exposure, source causation, independent audit or resulting board action. This records the scope of the historical memo, not current legal advice.",
+      "context": "Copco Reservoir drawdown, county reporting to board",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental monitoring",
+        "applied research"
+      ],
+      "activities": [
+        "community reporting",
+        "escalation",
+        "benchmark comparison"
+      ],
+      "methods": [
+        "field monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "low-cost sensors plus reference monitoring"
+      ],
+      "tools": [
+        "PurpleAir",
+        "EBAM-Plus"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "deployed in reported setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1320Z-O03",
+      "source_id": "S20261218T1320Z-S03",
+      "locator": "Cross-case overview and South San Francisco deployment",
+      "evidence_kind": "documented monitoring and reporting decision",
+      "observation": "Local partners proposed locations and staff inspected feasibility before deploying 15 sensors in South San Francisco and San Bruno in October–December 2024. Approval delays affected installation and training, some sites had inadequate light for charging, and global calibration limited pre-installation checks.",
+      "interpretation": "Community priorities can guide the study without guaranteeing access, equal data coverage or usable observations at every proposed location.",
+      "limits": "Implementers did not report a site-level completeness denominator or the effect of those obstacles on policy or exposure estimates.",
+      "context": "Community nonprofit monitoring with parks, schools and households",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental monitoring",
+        "applied research"
+      ],
+      "activities": [
+        "site selection",
+        "deployment",
+        "training"
+      ],
+      "methods": [
+        "field monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "community nominated locations followed by site feasibility review"
+      ],
+      "tools": [
+        "Clarity Node-S"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "deployed in reported setting",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate away from environmental sensors. Seek independent evaluation of a recent research software feature where teams changed actual practice after checking its outputs, including instances where the simpler workflow held up."
+}
