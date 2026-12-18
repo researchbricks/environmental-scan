@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1300Z",
+  "scheduled_for": "2026-12-18T13:00:00Z",
+  "recorded_at": "2026-12-18T13:00:53.224Z",
+  "note_path": "rounds/ongoing/2026-12-18/1300Z.md",
+  "status": "evidence",
+  "question": "How do conservators keep a weak or failed image from becoming a claim that a feature never existed?",
+  "queries": [
+    "conservación pintura estudio comparación reflectografía infrarroja radiografía dibujo subyacente no detectado museo restauradores caso español",
+    "museum conservation research infrared reflectography x ray preliminary imaging failed drawing comparison painting museum conservator technical bulletin",
+    "analyse oeuvre musée restauration radiographie réflectographie comparaison résultats dessin sous jacent laboratoire article français",
+    "site:youtube.com museum painting conservation infrared x-ray conservation research what we found transcript timestamps conservator",
+    "Gonzalez Mozo Alonso reflexión ante la restauración del Pasmo de Sicilia museo Prado 1545 artículo",
+    "Luini Virgen Niño San Sebastián San Roque revista ph 80 2011 doi intervención patrimonio"
+  ],
+  "screened": [
+    {
+      "candidate": "Thyssen general imaging guidance",
+      "url": "https://www.museothyssen.org/restauracion/imagenes-cientificas",
+      "reason": "General capability overview, not a separate case."
+    },
+    {
+      "candidate": "Málaga conservation proceedings",
+      "url": "https://riuma.uma.es/xmlui/bitstream/10630/10819/2/ECPC2015-Actas.pdf#page=118",
+      "reason": "Possible negative result; not read in context or counted."
+    },
+    {
+      "candidate": "Infrared and Ultraviolet Imaging at Smithsonian MCI",
+      "url": "https://mci.si.edu/infrared-and-ultraviolet-imaging",
+      "reason": "Illustrative technical overview; retained sources have better case-specific decision trails."
+    },
+    {
+      "candidate": "Timestamped conservation video",
+      "reason": "Search did not yield an inspected, relevant transcript; no video evidence added."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1300Z-S01",
+      "key": "https://boletin.museodelprado.es/index.php/bmp/article/view/1545",
+      "url": "https://boletin.museodelprado.es/index.php/bmp/article/view/1545",
+      "title": "Reflexión ante la restauración del Pasmo de Sicilia, de Rafael",
+      "type": "museum technical article",
+      "reporter_role": "Ana González Mozo and Rafael Alonso, Museo del Prado technical research and restoration",
+      "published": "2011",
+      "accessed": "2026-12-18",
+      "scope_read": "Introduction and Documentación técnica, pp. 104 and 110–112, figures 8–14 and imaging chronology",
+      "access_limit": "Object-specific technical account, no independent re-analysis of raw images",
+      "evidence_chain": "prado-pasmo-sicilia-2010-2012-restoration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1300Z-S02",
+      "key": "doi:10.33349/2011.80.3238",
+      "url": "https://www.iaph.es/revistaph/index.php/revistaph/article/view/3238",
+      "title": "Virgen con el Niño, San Sebastián y San Roque, obra de Bernardino Luini (investigación e intervención)",
+      "type": "scientific publication",
+      "reporter_role": "Gabriel Ferreras Romero and colleagues, Andalusian heritage intervention and university teams",
+      "published": "2011-11",
+      "accessed": "2026-12-18",
+      "scope_read": "Title and abstract, pp. 77–81, non-invasive material study, imaging results and prior interventions",
+      "access_limit": "Reported case and article figures; no raw imaging accessed or sensitivity thresholds established",
+      "evidence_chain": "iaph-luini-utrera-painting-intervention",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1300Z-S03",
+      "key": "https://c2rmf.fr/actualite/le-triptyque-de-moulins-ep-5-restauration",
+      "url": "https://c2rmf.fr/actualite/le-triptyque-de-moulins-ep-5-restauration",
+      "title": "Le triptyque de Moulins - Ep 5 : restauration",
+      "type": "institutional project report",
+      "reporter_role": "C2RMF conservation, imaging and restoration project team",
+      "published": "2025-03-19",
+      "accessed": "2026-12-18",
+      "scope_read": "Episode 5 report, captions for figures 1–3 and team roles",
+      "access_limit": "Short first-party account; no quantified sensitivity or test of authorship",
+      "evidence_chain": "c2rmf-triptyque-moulins-restauration",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1300Z-O01",
+      "source_id": "S20261218T1300Z-S01",
+      "locator": "p. 104; Documentación técnica, pp. 110–112",
+      "evidence_kind": "reported technical examination",
+      "observation": "The Prado team omitted a general radiograph because the transferred support prevented a clear image; ultraviolet fluorescence was insufficient to assess the extent of overpaint because the varnish fluoresced strongly. The team compared infrared images and archival restoration photographs, then repeated infrared imaging after an initial cleaning, which clarified losses and preliminary drawing.",
+      "interpretation": "Distinguish a method removed from the workflow, a capture made but inconclusive, and a remeasurement made after the object state changed.",
+      "limits": "The finding is conditional on this object's past transfer and varnish. Before and after cleaning are not interchangeable captures.",
+      "context": "Restoration of Raphael's El Pasmo de Sicilia",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "conservation science",
+        "art history"
+      ],
+      "activities": [
+        "material examination",
+        "cross-checking",
+        "documentation"
+      ],
+      "methods": [
+        "radiography",
+        "ultraviolet fluorescence",
+        "infrared reflectography",
+        "historical photo comparison"
+      ],
+      "frameworks_or_combinations": [
+        "multiple imaging modalities alongside object history"
+      ],
+      "tools": [],
+      "signals": [
+        "abandonment",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "used in a reported investigation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1300Z-O02",
+      "source_id": "S20261218T1300Z-S02",
+      "locator": "p. 80, Técnicas de imagen aplicadas al estudio de la pintura",
+      "evidence_kind": "reported technical examination",
+      "observation": "The Luini panel investigation found only faint potentially preparatory lines in infrared, inconclusive as underdrawing. Infrared did help locate overpaints hidden beneath varnish; radiography informed brushwork and revealed structural details, while UV helped check cleaning progress.",
+      "interpretation": "The same imaging modality was uninformative for one question and useful for another. Store limitations against the question, not just against the file globally.",
+      "limits": "No claim that preparatory drawings were absent; apparent lines were not definitive.",
+      "context": "Conservation of a panel attributed to Luini in Utrera",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "conservation science",
+        "art history"
+      ],
+      "activities": [
+        "material examination",
+        "cross-checking",
+        "documentation"
+      ],
+      "methods": [
+        "infrared reflectography",
+        "radiography",
+        "ultraviolet fluorescence",
+        "raking light"
+      ],
+      "frameworks_or_combinations": [
+        "multiple imaging modalities alongside object history"
+      ],
+      "tools": [],
+      "signals": [
+        "concern",
+        "positive experience"
+      ],
+      "technology_maturity": "used in a reported investigation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1300Z-O03",
+      "source_id": "S20261218T1300Z-S03",
+      "locator": "Episode 5 text and figures 1–3",
+      "evidence_kind": "reported technical examination",
+      "observation": "Raking light and radiography showed incision traces; infrared images revealed dry and brush-drawn forms, and some underlying drawing was already visible in daylight in thin grisaille areas. The team treated the incisions as suggestive of a preparatory cartoon.",
+      "interpretation": "Corroborating views can add evidence for a preparation sequence without establishing every historical inference from imaging alone.",
+      "limits": "Short institutional account. No preserved cartoon or independent authorship conclusion is established here.",
+      "context": "Triptych of Moulins restoration",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "conservation science",
+        "art history"
+      ],
+      "activities": [
+        "material examination",
+        "cross-checking",
+        "documentation"
+      ],
+      "methods": [
+        "raking light",
+        "radiography",
+        "daylight photography",
+        "infrared reflectography"
+      ],
+      "frameworks_or_combinations": [
+        "multiple imaging modalities alongside object history"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": "used in a reported investigation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a project outside Europe and laboratory imaging documenting a measurement or dataset that was abandoned when a practical control failed, contrasting it with a genuinely useful simple check."
+}
