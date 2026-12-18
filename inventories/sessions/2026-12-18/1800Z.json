@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1800Z",
+  "scheduled_for": "2026-12-18T18:00:00Z",
+  "recorded_at": "2026-12-18T18:01:22.264Z",
+  "note_path": "rounds/ongoing/2026-12-18/1800Z.md",
+  "status": "evidence",
+  "question": "When recording rules change on a media platform, what can publishers still compare without mistaking a count change for an audience change?",
+  "queries": [
+    "platform company changed metric denominator publicly acknowledged overcount average video view Twitter YouTube metric blog correction measurement first party",
+    "increased engagement metrics instrumentation bug noticed traffic not real company blog experiment logging change counts gap",
+    "mesure audience changement méthode déduplication visites audit mesure audience éditeur erreur études audience correctif",
+    "empresa cambio definición métrica aparente crecimiento no real medición corrección blog analítica experimento",
+    "company first party static product usage \"overcounted\" \"metrics\" measuring dashboard published correction users issue engineering blog GitLab Wikimedia WordPress",
+    "site:wikimedia.org pageviews measurement overcount automated bot change new definition historical dashboard wiki research",
+    "YouTube Shorts changes to view count March 31 2025 site:support.google.com/youtube engaged views old method monetization",
+    "site:diff.wikimedia.org Wikipédia trafic robots novembre 2026 pages vues 90 jours rétrospective",
+    "podcast analytics numbers declined changed automatic downloads iOS 17 IAB first party reporting Apple industry Podtrac old format downloads study before after",
+    "site:podcasters.apple.com iOS 17 automatic downloads inactive podcasts September 2023 downloads official"
+  ],
+  "screened": [
+    {
+      "candidate": "Wikitech Pageviews data page",
+      "url": "https://wikitech.wikimedia.org/wiki/Analytics/Data/Pageviews",
+      "reason": "Same organisation and traffic definition chain as the Diff account; not a separate observation of user change."
+    },
+    {
+      "candidate": "Facebook historical video metric reports",
+      "url": "https://www.adnews.com.au/news/facebook-on-misreporting-scandal-we-will-and-need-to-do-better/",
+      "reason": "Secondary coverage of a platform incident; no primary correction note inspected in this slot."
+    },
+    {
+      "candidate": "Joint podcast download statement",
+      "url": "https://soundsprofitable.com/article/download-integrity-release/",
+      "reason": "Industry statement; no distinct measurement case inspected here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1800Z-S01",
+      "key": "https://diff.wikimedia.org/fr/2026/12/10/la-nouvelle-ere-du-trafic-sur-wikimedia-aller-au-dela-des-visites-de-pages/",
+      "url": "https://diff.wikimedia.org/fr/2026/12/10/la-nouvelle-ere-du-trafic-sur-wikimedia-aller-au-dela-des-visites-de-pages/",
+      "title": "La nouvelle ère du trafic sur Wikimédia : aller au-delà des visites de pages",
+      "type": "nonprofit platform measurement disclosure",
+      "reporter_role": "Wikimedia Foundation design, data science and product leads in publisher-hosted French version",
+      "published": "2026-12-10",
+      "accessed": "2026-12-18",
+      "scope_read": "Automated traffic classification changes, privacy retention boundary, decision on year-on-year reporting.",
+      "access_limit": "No independent recomputation or audit of perfect classification. English version is same announcement chain.",
+      "evidence_chain": "wikimedia-kapow-traffic-comparability",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1800Z-S02",
+      "key": "https://support.google.com/youtube/thread/333869549",
+      "url": "https://support.google.com/youtube/thread/333869549",
+      "title": "A Change to How We Count Views on Shorts",
+      "type": "platform metric change announcement",
+      "reporter_role": "TeamYouTube staff announcement",
+      "published": "2025-03-26",
+      "accessed": "2026-12-18",
+      "scope_read": "Effective date, starts/replays rule, location and use of older engaged-view series.",
+      "access_limit": "Historical policy announcement; no before/after creator dataset or actual equivalence with other platforms inspected.",
+      "evidence_chain": "youtube-shorts-views-2025-break",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1800Z-S03",
+      "key": "https://podcasters.apple.com/5349-ios-17-automatic-download-improvements",
+      "url": "https://podcasters.apple.com/5349-ios-17-automatic-download-improvements",
+      "title": "Notice: Updates to Automatic Downloads",
+      "type": "platform release notice",
+      "reporter_role": "Apple Podcasts for Creators team",
+      "published": "2023",
+      "accessed": "2026-12-18",
+      "scope_read": "Automatic Downloads rules when downloads resume and treatment of older published episodes.",
+      "access_limit": "Mechanism notice, not data on listener behaviour or measured effect across shows.",
+      "evidence_chain": "apple-podcasts-ios17-download-change",
+      "related_ids": [
+        "S20261218T1800Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T1800Z-S04",
+      "key": "https://livewire.io/tracking-apple-podcasts-ios17-changes/",
+      "url": "https://livewire.io/tracking-apple-podcasts-ios17-changes/",
+      "title": "Tracking the impact of the auto-downloading changes to Apple Podcasts in iOS 17",
+      "type": "firsthand podcast measurement analysis",
+      "reporter_role": "Livewire author analyzing OP3 open prefix-service logs",
+      "published": "2023-11-24",
+      "accessed": "2026-12-18",
+      "scope_read": "Version adoption, chart interpretation, show selection, August/December comparison and seasonality caveat; later updates to original post.",
+      "access_limit": "Show-based, nonrepresentative log sample; download share is neither number of listeners nor clean causal effect; no independent recomputation.",
+      "evidence_chain": "apple-podcasts-ios17-download-change",
+      "related_ids": [
+        "S20261218T1800Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1800Z-O01",
+      "source_id": "S20261218T1800Z-S01",
+      "research_types": [
+        "digital audience research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "measurement",
+        "interpretation",
+        "reporting"
+      ],
+      "regions": [],
+      "locator": "Pourquoi mesurer le trafic est devenu compliqué, 90-day boundary",
+      "evidence_kind": "firsthand public reporting decision",
+      "observation": "After stronger automated-traffic detection in 2025 and 2026, requests formerly called human were reclassified, lowering reported human counts. Detailed activity logs are periodically discarded for privacy; the new method cannot be applied beyond 90 days. The organization declines to publish specific year-over-year decline figures.",
+      "interpretation": "A measurement correction can improve current categories while making a strictly comparable long history unidentifiable, particularly if old inputs should not be retained.",
+      "limits": "Direction of underlying readership change discussed by Wikimedia; magnitude attributable to classification versus behavior is not identified here.",
+      "context": "Global nonprofit collaborative-knowledge platform.",
+      "languages": [
+        "French"
+      ],
+      "methods": [
+        "traffic attribution",
+        "classifier revision",
+        "comparison feasibility check"
+      ],
+      "frameworks_or_combinations": [
+        "privacy-bounded retrospective reclassification"
+      ],
+      "tools": [
+        "KAPOW"
+      ],
+      "signals": [
+        "withheld estimate",
+        "comparability concern",
+        "privacy constraint"
+      ],
+      "technology_maturity": "documented implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1800Z-O02",
+      "source_id": "S20261218T1800Z-S02",
+      "research_types": [
+        "digital audience research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "measurement",
+        "interpretation",
+        "reporting"
+      ],
+      "regions": [],
+      "locator": "TeamYouTube announcement, Analytics and monetization sections",
+      "evidence_kind": "platform metric transition announcement",
+      "observation": "From 31 March 2025 the reported Shorts view counted starts or replays even with no minimum watch time. The previous measure was retained under engaged views in Analytics and remained the basis for eligibility and earnings in the announcement.",
+      "interpretation": "Keeping a second metric preserves a way to ask a narrower historical question while changing the headline metric.",
+      "limits": "No paired estimates or verification that reported increases correspond to new viewers; not a statement of current payment policy.",
+      "context": "Commercial creator analytics at YouTube.",
+      "languages": [
+        "English"
+      ],
+      "methods": [
+        "metric-definition change",
+        "parallel metric retention"
+      ],
+      "frameworks_or_combinations": [
+        "exposure alongside sustained viewing"
+      ],
+      "tools": [
+        "YouTube Analytics"
+      ],
+      "signals": [
+        "existing solution",
+        "comparability warning"
+      ],
+      "technology_maturity": "announced change",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1800Z-O03",
+      "source_id": "S20261218T1800Z-S03",
+      "research_types": [
+        "digital audience research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "measurement",
+        "interpretation",
+        "reporting"
+      ],
+      "regions": [],
+      "locator": "Resuming Automatic Downloads and Older Episodes",
+      "evidence_kind": "first-party recording-mechanism notice",
+      "observation": "Apple says resuming automatic downloads under iOS 17 fetched newly released episodes instead of automatically catching up all unplayed episodes. Publishing episodes more than seven days old no longer automatically fetched them as new.",
+      "interpretation": "What reaches a server log changes upstream even when a host's classification rule has not changed. Downloading and listening remain different events.",
+      "limits": "Does not establish the size of change for any show or change in people listening.",
+      "context": "Podcast distribution via Apple client software.",
+      "languages": [
+        "English"
+      ],
+      "methods": [
+        "instrumentation comparison"
+      ],
+      "frameworks_or_combinations": [
+        "transport event distinguished from consumption"
+      ],
+      "tools": [
+        "Apple Podcasts",
+        "iOS 17"
+      ],
+      "signals": [
+        "measurement break"
+      ],
+      "technology_maturity": "documented release",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1800Z-O04",
+      "source_id": "S20261218T1800Z-S04",
+      "research_types": [
+        "digital audience research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "measurement",
+        "interpretation",
+        "reporting"
+      ],
+      "regions": [],
+      "locator": "Apple-heavy show filter and share-of-downloads comparison",
+      "evidence_kind": "independent log analysis of same release",
+      "observation": "Using OP3 logs, the analyst selected 38 Apple-heavy shows and reports that Apple Podcasts' share of downloads shifted from 65.52% in August to 57.01% in December. They flag seasonality and onboarding effects, including other clients re-fetching when media URLs changed.",
+      "interpretation": "Independent logs can observe the footprint of a software change without identifying audience loss or fully isolating the release effect.",
+      "limits": "Sample selected partly by performance in both periods; share depends on other apps; no measurement of unique listeners or playback completion.",
+      "context": "Open prefix-service measurement across participating podcasts.",
+      "languages": [
+        "English"
+      ],
+      "methods": [
+        "version-segmented log analysis",
+        "before/after download shares"
+      ],
+      "frameworks_or_combinations": [
+        "release mechanism alongside independent distribution logs"
+      ],
+      "tools": [
+        "OP3"
+      ],
+      "signals": [
+        "comparability warning",
+        "sampling limit"
+      ],
+      "technology_maturity": "observed in logs",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a creator or analyst who actually stopped using a metric in a downstream report after a measurement disclosure, with the replacement and what became harder to compare."
+}
