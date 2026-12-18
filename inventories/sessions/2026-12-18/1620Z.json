@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1620Z",
+  "scheduled_for": "2026-12-18T16:20:00Z",
+  "recorded_at": "2026-12-18T16:21:20.599Z",
+  "note_path": "rounds/ongoing/2026-12-18/1620Z.md",
+  "status": "evidence",
+  "question": "Why do research teams stop using a repository that worked initially, and what work survives the switch?",
+  "queries": [
+    "site:reddit.com/r/UXResearch stopped using Dovetail research repository switched reports notes research adoption",
+    "case study \"research repository\" abandoned stopped using UX insights repository team spreadsheets firsthand",
+    "site:reddit.com/r/UXResearch abandoned research repository Condens Airtable Dovetail left stopped using",
+    "research repository first failed second succeeded UX research Notion spreadsheet repository firsthand eventually stopped",
+    "\"stopped using dovetail\" UX research team insights repository Reddit alternatives Zoom Excel",
+    "\"moved off\" Dovetail research repository UX team migration customer not sponsored cancelled"
+  ],
+  "screened": [
+    {
+      "candidate": "Great Question repository buyer guide",
+      "url": "https://www.greatquestion.com/ux-research/ux-research-repository-guide",
+      "reason": "Vendor comparison describing a migration to its own service; no independent recipient outcome verified in this slot."
+    },
+    {
+      "candidate": "GitLab repository case",
+      "url": "https://about.gitlab.com/blog/building-a-ux-research-insights-repository/",
+      "reason": "Already in the historical 01A round; not new evidence."
+    },
+    {
+      "candidate": "Harvard repository portfolio case",
+      "url": "https://www.lauriercress.com/scattered-findings-to-searchable-knowledge",
+      "reason": "Adjacent first-person implementation screened; not a verified retirement of an existing research repository in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1620Z-S01",
+      "key": "https://lindsaythomason.com/research-repo",
+      "url": "https://lindsaythomason.com/research-repo",
+      "title": "Using a Research Repository as a UXR Team of One",
+      "type": "firsthand portfolio case",
+      "reporter_role": "Lindsay Thomason, sole UX researcher at an early-stage startup",
+      "published": "2019",
+      "accessed": "2026-12-18",
+      "scope_read": "Reason for adoption, Airtable inputs and maintenance burden, move to EnjoyHQ, and second-round automation, grooming and sharing.",
+      "access_limit": "No measured time savings or proof all legacy data migrated; author chose and administered the tools.",
+      "evidence_chain": "thomason-airtable-enjoyhq-repository",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1620Z-S02",
+      "key": "https://medium.com/researchops-community/what-migrating-our-research-repository-taught-me-about-knowledge-management-38b26995402f",
+      "url": "https://medium.com/researchops-community/what-migrating-our-research-repository-taught-me-about-knowledge-management-38b26995402f",
+      "title": "What migrating our research repository taught me about knowledge management",
+      "type": "firsthand research-operations report",
+      "reporter_role": "Jared Forney, research operations lead",
+      "published": "2023-06-16",
+      "accessed": "2026-12-18",
+      "scope_read": "Contract-triggered departure, manual trial migration, taxonomy remediation, tracking, cutover and retrospective.",
+      "access_limit": "Unnamed former platform and organisation in the account; no item-level reconciliation evidence, costs or independent retention audit.",
+      "evidence_chain": "forney-repo-migration-manual-taxonomy",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1620Z-S03",
+      "key": "reddit:1q6ugwf",
+      "url": "https://www.reddit.com/r/UXResearch/comments/1q6ugwf/user_research_database/",
+      "title": "User Research Database",
+      "type": "public practitioner forum",
+      "reporter_role": "Practitioners reporting use and evaluation in replies",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Original question and first-person replies on search, summaries, stakeholder use, and evaluated alternatives.",
+      "access_limit": "Pseudonymous and self-selected; neither comparison protocol nor later renewal verified.",
+      "evidence_chain": "reddit-ux-repository-use-1q6ugwf",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1620Z-O01",
+      "source_id": "S20261218T1620Z-S01",
+      "research_types": [
+        "user research",
+        "research operations"
+      ],
+      "languages": [
+        "English"
+      ],
+      "regions": [],
+      "locator": "Researching the best tool for the job: Airtable",
+      "evidence_kind": "firsthand retirement account",
+      "observation": "A sole researcher used Airtable with automated intake from Slack and Intercom and manually added tags and research insights. Search worked for the team, but at about 1,000 rows maintaining the categorization competed with running studies. The researcher adopted EnjoyHQ after trial and funding approval.",
+      "interpretation": "A system can solve browsing and still lose on continuing upkeep. The row count describes the case, not a capacity limit of the product.",
+      "limits": "No count of incoming feedback per week, alternatives benchmark, or full migration audit.",
+      "context": "Early-stage startup with one researcher.",
+      "activities": [
+        "intake",
+        "tagging",
+        "tool selection",
+        "migration"
+      ],
+      "methods": [
+        "keyword search",
+        "manual classification",
+        "tool trial"
+      ],
+      "frameworks_or_combinations": [
+        "automated intake with human tag assignment"
+      ],
+      "tools": [
+        "Airtable",
+        "Zapier",
+        "Slack",
+        "Intercom",
+        "EnjoyHQ"
+      ],
+      "signals": [
+        "positive experience",
+        "maintenance burden",
+        "abandonment"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1620Z-O02",
+      "source_id": "S20261218T1620Z-S01",
+      "research_types": [
+        "user research",
+        "research operations"
+      ],
+      "languages": [
+        "English"
+      ],
+      "regions": [],
+      "locator": "A year of grooming; Automation; Sharing",
+      "evidence_kind": "firsthand sustained-use account",
+      "observation": "The researcher reports that a year into EnjoyHQ the better integrations and richer search still left more manual categorization than desired. They set rules using existing tags and keywords, used saved searches to find items missing properties, and kept summaries with supporting quotes for reuse.",
+      "interpretation": "Replacement does not remove curation. It can transfer effort from handling every item to a rule and exception process while preserving summary-plus-evidence as a working practice.",
+      "limits": "No retrieval accuracy metrics, time logs, or proof that prior Airtable records were all imported.",
+      "context": "Same sole researcher; expanded support across the product organisation.",
+      "activities": [
+        "classification",
+        "analysis",
+        "knowledge reuse"
+      ],
+      "methods": [
+        "rule-based categorization",
+        "exception review",
+        "quote-linked summaries"
+      ],
+      "frameworks_or_combinations": [
+        "automated properties with saved manual catch-up views"
+      ],
+      "tools": [
+        "EnjoyHQ",
+        "Intercom",
+        "Slack",
+        "spreadsheets"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1620Z-O03",
+      "source_id": "S20261218T1620Z-S02",
+      "research_types": [
+        "user research",
+        "research operations"
+      ],
+      "languages": [
+        "English"
+      ],
+      "regions": [],
+      "locator": "Start with the end in mind through actual migration",
+      "evidence_kind": "firsthand operational case",
+      "observation": "An acquisition and contract changes meant the organisation could not renew. The operations lead tested manual migration on several projects, found fragmented tags could not move cleanly, and built a spreadsheet mapping to a simpler taxonomy with researchers. Contractors tracked and moved assets study by study. New work switched two months before retirement; the author reports migration completed in the 11-month window.",
+      "interpretation": "Move planning includes redefining classification and stopping the old system from accumulating new records, not only exporting files.",
+      "limits": "Not an audited completeness or accuracy result; old taxonomy was transformed, and the account does not independently verify which links or permissions carried over.",
+      "context": "Security-sensitive organisation with one operations lead and cross-time-zone contractors.",
+      "activities": [
+        "procurement",
+        "taxonomy redesign",
+        "manual migration",
+        "reconciliation"
+      ],
+      "methods": [
+        "trial migration",
+        "review of tag mappings",
+        "study-level tracking"
+      ],
+      "frameworks_or_combinations": [
+        "parallel operations and early cutover followed by historical backfill"
+      ],
+      "tools": [
+        "Dovetail",
+        "Google Sheets",
+        "Trello",
+        "Slack"
+      ],
+      "signals": [
+        "forced retirement",
+        "workaround",
+        "ongoing maintenance need"
+      ],
+      "technology_maturity": "reported implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1620Z-O04",
+      "source_id": "S20261218T1620Z-S03",
+      "research_types": [
+        "user research",
+        "research operations"
+      ],
+      "languages": [
+        "English"
+      ],
+      "regions": [],
+      "locator": "First-person replies on Dovetail use and alternatives",
+      "evidence_kind": "first-person user report",
+      "observation": "One researcher reports staying with Dovetail despite regularly disagreeing with cross-report AI summaries. Their team valued browse/search and stakeholder ease of use. They had evaluated other dedicated repositories, and would consider a more general tool if analysis needs or budget differed.",
+      "interpretation": "One feature's poor performance does not imply product abandonment; what is preserved depends on which jobs the team still performs there.",
+      "limits": "Self-reported; no checked summary examples, usage telemetry or procurement outcome.",
+      "context": "Public UX research tools discussion; workplace and scale unverified.",
+      "activities": [
+        "analysis",
+        "retrieval",
+        "vendor evaluation"
+      ],
+      "methods": [
+        "user-reported workflow comparison"
+      ],
+      "frameworks_or_combinations": [
+        "separate assessment of search, analysis and stakeholder access"
+      ],
+      "tools": [
+        "Dovetail",
+        "Condens",
+        "Hey Marvin",
+        "Notion",
+        "Airtable"
+      ],
+      "signals": [
+        "positive experience",
+        "summary trust concern"
+      ],
+      "technology_maturity": "reported use",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a downstream recipient's actual retrieval attempt after a migration: did a saved quote still open the right interview, or could they only find the summary?"
+}
