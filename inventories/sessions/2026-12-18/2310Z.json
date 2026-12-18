@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2310Z",
+  "scheduled_for": "2026-12-18T23:10:00Z",
+  "recorded_at": "2026-12-18T23:11:38.771Z",
+  "note_path": "rounds/ongoing/2026-12-18/2310Z.md",
+  "status": "evidence",
+  "question": "How do volunteer record-keepers and researchers distinguish repaired, repairable, and unknown outcomes when comparing different community repair settings?",
+  "queries": [
+    "Repair Café repair failure records data missing participation why not fixed primary study repair monitor observed repair volunteer data",
+    "Repair Café Reparatur Daten Erfolg nicht repariert Dokumentation empirische Studie Besucher Reparaturinitiative",
+    "repair cafe study unsuccessful returning repair volunteers evidence followup successful fix observed observational dataset repair community",
+    "Schafferei Göppingen Repair Café 410 230 67 Simone Schnell Statistik Schafferei"
+  ],
+  "screened": [
+    {
+      "candidate": "SCHAFFEREI event page",
+      "url": "https://schafferei.org/repair-cafe/",
+      "reason": "Same organisation, confirms format but does not publish or independently corroborate the tally."
+    },
+    {
+      "candidate": "Farnham repair guidance",
+      "url": "https://research.uca.ac.uk/6377/1/Repair-Data-Guidance-Report-Final-July-2024.pdf",
+      "reason": "Already registered at 19:30; search result on alternate host is not new evidence."
+    },
+    {
+      "candidate": "RepairMonitor dashboard announcement",
+      "url": "https://www.repaircafe.org/en/repairmonitor-dashboard-provides-insight-into-repair-data/",
+      "reason": "Describes reporting functionality rather than a checked later repair outcome."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2310Z-S01",
+      "key": "linkedin:activity:7453419409638924289",
+      "url": "https://de.linkedin.com/posts/simone-schnell_schafferei-rechtaufreparatur-reparaturcaf%C3%A9-activity-7453419409638924289-8t7t",
+      "title": "SCHAFFEREI repair intake volunteer’s three-year tally",
+      "type": "first-person professional community post",
+      "reporter_role": "Simone Schnell, volunteer intake worker who digitised the slips",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Public post body, including categories and headline framing",
+      "access_limit": "No public comments surfaced; only relative date displayed, no original sheets or later outcomes; site confirms programme context only",
+      "evidence_chain": "schnell-goeppingen-repair-tally",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2310Z-S02",
+      "key": "doi:10.1016/j.procir.2026.05.201",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212827126007031",
+      "title": "Bridging the Repair Gap: Evaluating Two Scalable Adaptations of the Repair Café Model",
+      "type": "primary evaluation paper",
+      "reporter_role": "Bunodiere and Duflou, KU Leuven researchers",
+      "published": "2026",
+      "accessed": "2026-12-18",
+      "scope_read": "Abstract, §§4.2–4.4 and conclusions",
+      "access_limit": "No transaction-level logs or neutral allocation; published Hub denominator differs between sections",
+      "evidence_chain": "bunodiere-duflou-leuven-repair-formats",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2310Z-S03",
+      "key": "https://www.konsumentenschutz.ch/wp-content/uploads/2019/05/1905_2018_Auswertung_RepairCaf%C3%A9s.pdf",
+      "url": "https://www.konsumentenschutz.ch/wp-content/uploads/2019/05/1905_2018_Auswertung_RepairCaf%C3%A9s.pdf",
+      "title": "Auswertung Reparaturen der Schweizer Repair Cafés im Jahr 2018",
+      "type": "primary exploratory analysis",
+      "reporter_role": "Swiss consumer protection organisation, which also promotes the cafés",
+      "published": "2019",
+      "accessed": "2026-12-18",
+      "scope_read": "pp. 1–2: inclusion rule, counts, chart and extrapolation",
+      "access_limit": "No underlying spreadsheet; table/figure series not independently reconciled; logged cafés only",
+      "evidence_chain": "swiss-konsumentenschutz-2018-repair-records",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2310Z-O01",
+      "source_id": "S20261218T2310Z-S01",
+      "locator": "Public post body, digitisation and status tally",
+      "evidence_kind": "reported practice and counts",
+      "observation": "A volunteer who staffed intake reports digitising paper slips from 31 afternoons. Among 410 entries, the reported counts were 230 fixed on the first visit, 67 repairable but missing a part, and 113 unable to be repaired. The post frames roughly 72% as repairable; combining the first two counts gives roughly 72%, while the first-visit fixes alone are about 56%.",
+      "interpretation": "Keep a possible later fix separate from a recorded first-visit outcome. The distinction survives without bespoke software.",
+      "limits": "No unique-item or return-visit audit, long-term operation test, or verification that the 67 later got fixed. Environmental extrapolations not included.",
+      "context": "Göppingen volunteer repair intake",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "German"
+      ],
+      "research_types": [
+        "practitioner analysis"
+      ],
+      "activities": [
+        "digitisation",
+        "tallying"
+      ],
+      "methods": [
+        "paper record recoding"
+      ],
+      "frameworks_or_combinations": [
+        "first-visit versus possible"
+      ],
+      "tools": [
+        "intake slips"
+      ],
+      "signals": [
+        "existing solution",
+        "uncertain outcome"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2310Z-O02",
+      "source_id": "S20261218T2310Z-S02",
+      "locator": "Abstract and §4.2",
+      "evidence_kind": "documented comparison and denominator discrepancy",
+      "observation": "The authors harmonised 47 Hub, 66 company-event and 39 global dataset categories into seven groups. Section 4.2 reports 103 of 244 Hub devices fixed and 45 of 109 workplace devices fixed. The abstract instead mentions 234 Hub devices while still reporting 42%.",
+      "interpretation": "Preserve the exact denominator and its locator; the same printed headline percent does not resolve a count disagreement. Label harmonisation does not remove selection differences.",
+      "limits": "Reason for 234 versus 244 not established. Event types are not a randomized comparison; global comparison data were reused.",
+      "context": "Leuven Hub and company repair pilots",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative evaluation"
+      ],
+      "activities": [
+        "harmonisation",
+        "comparison"
+      ],
+      "methods": [
+        "category crosswalk",
+        "record analysis"
+      ],
+      "frameworks_or_combinations": [
+        "repair-status classification"
+      ],
+      "tools": [
+        "event logs"
+      ],
+      "signals": [
+        "denominator discrepancy"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2310Z-O03",
+      "source_id": "S20261218T2310Z-S02",
+      "locator": "§4.3 repair times",
+      "evidence_kind": "reported comparison",
+      "observation": "For kitchen appliances at the Hub, the paper reports average session times of 57 minutes for successful repairs against 61 minutes for end-of-life cases.",
+      "interpretation": "Closing a record without a repair can still use comparable labour. Cost per completed repair does not capture why volunteers ran out of time.",
+      "limits": "Observed comparison in one item group and setting; does not show why an individual attempt took longer.",
+      "context": "Leuven Herstel Hub",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied evaluation"
+      ],
+      "activities": [
+        "timing"
+      ],
+      "methods": [
+        "event record analysis"
+      ],
+      "frameworks_or_combinations": [
+        "time-by-outcome analysis"
+      ],
+      "tools": [
+        "repair logs"
+      ],
+      "signals": [
+        "reported burden"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2310Z-O04",
+      "source_id": "S20261218T2310Z-S02",
+      "locator": "§4.4 participant feedback",
+      "evidence_kind": "reported experience and missing perspective",
+      "observation": "The paper reports a Hub survey with 33 participants, some of whom wanted clearer explanations when repair failed. The company format had no parallel participant survey; the authors inferred its convenience from the organisational setting.",
+      "interpretation": "Convenience inferred from being on-site is not the same as recipient-tested convenience. Track non-users separately from users who found sign-up, cost or waiting difficult.",
+      "limits": "No direct testimony from people who never booked. Not a matched comparison of experience across formats.",
+      "context": "Leuven Hub and workplace repair trials",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participant evaluation"
+      ],
+      "activities": [
+        "feedback"
+      ],
+      "methods": [
+        "survey",
+        "open responses"
+      ],
+      "frameworks_or_combinations": [
+        "survey versus organisational inference"
+      ],
+      "tools": [
+        "questionnaire"
+      ],
+      "signals": [
+        "unobserved perspective",
+        "communication concern"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2310Z-O05",
+      "source_id": "S20261218T2310Z-S03",
+      "locator": "p. 1 inclusion, prose totals and figure; p. 2 extrapolation",
+      "evidence_kind": "reported sample and internal numerical disagreement",
+      "observation": "The analysis includes 46 of the cafés that collected 2018 data, reporting 5,657 accepted objects. Its prose gives 3,272 successful and 354 partial outcomes, whereas the adjacent figure labels those outcomes 61% and 8%; divided by 5,657, the prose counts yield about 58% and 6%. The figure also preserves a blank category.",
+      "interpretation": "Keep both forms and flag the discrepancy rather than silently selecting a figure. Records from absent cafés and a blank outcome at a contributing site represent different kinds of missingness.",
+      "limits": "The cause of the mismatch was not established and the extrapolation to all sites should not be treated as a measured result.",
+      "context": "Swiss consumer-protection repair records",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "German"
+      ],
+      "research_types": [
+        "exploratory quantitative"
+      ],
+      "activities": [
+        "coverage",
+        "verification"
+      ],
+      "methods": [
+        "status tally",
+        "report comparison"
+      ],
+      "frameworks_or_combinations": [
+        "recording-site sample"
+      ],
+      "tools": [
+        "repair tables",
+        "figure"
+      ],
+      "signals": [
+        "missing data",
+        "inconsistent report"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    }
+  ],
+  "next_gap": "Seek a return-visit or delivery-to-owner log that links a part-dependent triage outcome to a later verified fix or abandonment; rotate to an unrelated venue before more repair research."
+}
