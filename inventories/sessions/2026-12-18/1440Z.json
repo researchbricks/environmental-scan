@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1440Z",
+  "scheduled_for": "2026-12-18T14:40:00Z",
+  "recorded_at": "2026-12-18T14:41:34.092Z",
+  "note_path": "rounds/ongoing/2026-12-18/1440Z.md",
+  "status": "evidence",
+  "question": "When citizen safety reports identify locations or hazards missing from crash records, can they change the candidate list or only the ranking?",
+  "queries": [
+    "municipal participatory mapping traffic safety perceived risk crash data divergence school city report map prioritization",
+    "site:gov pedestrian safety \"perceived\" crash data \"community\" walking route near misses report prioritization city",
+    "plan mobilité carte participative ressenti accidentalité ateliers habitants diagnostic aménagement ville bilan",
+    "site:gov participatory map near misses collision data disagreed report city evaluation community prioritization",
+    "city \"near misses\" \"community feedback\" high injury network report map pedestrian prioritization survey site:gov",
+    "\"high conflict\" Edmonton safe mobility locations community feedback collision school prioritization successful case",
+    "bicycle near miss map crash overlap municipal survey geographic comparison city near miss BikeMaps decision case study",
+    "BikeMaps.org citizen near miss Victoria comparing spatial patterns official collisions study differences uptake municipal",
+    "near miss BikeMaps cycling spatial clusters official police collision comparisons Victoria Ferster municipal",
+    "Saanich road closure multi use path slip lane \"BikeMaps\" intersection safety municipal report",
+    "site:pw.bentoncountyor.gov Benton County transportation safety action plan pdf priority projects low crash community feedback Springhill Fern"
+  ],
+  "screened": [
+    {
+      "candidate": "Edmonton Safe Mobility Strategy",
+      "url": "https://www.edmonton.ca/sites/default/files/public-files/documents/vision-zero-safe-mobility-strategy.pdf",
+      "reason": "Results appeared relevant but direct document open failed; search text not counted."
+    },
+    {
+      "candidate": "British Columbia Active Transportation Design Guide",
+      "url": "https://www2.gov.bc.ca/assets/gov/driving-and-transportation/funding-engagement-permits/grants-funding/cycling-infrastructure-funding/active-transportation-guide-low-res/2019-06-14_bcatdg_section_i_rfs.pdf#page=20",
+      "reason": "Screened as same Saanich decision chain; no independent action record or effect estimate established in this slot."
+    },
+    {
+      "candidate": "BikeMaps public map",
+      "url": "https://www.bikemaps.org/",
+      "reason": "Not analyzed for actual incidence; project map is not independent of team report."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1440Z-S01",
+      "key": "doi:10.1007/s10109-026-00497-4",
+      "url": "https://link.springer.com/article/10.1007/s10109-026-00497-4",
+      "title": "Using VGI on urban mobility: lessons learned from 10 years of BikeMaps.org",
+      "type": "scientific publication",
+      "reporter_role": "Nelson, Laberee and Ferster, academic project team",
+      "published": "2026-05-19",
+      "accessed": "2026-12-18",
+      "scope_read": "Abstract, project history, sections 3.1–3.3 on sampling, geography and qualitative annotations",
+      "access_limit": "Retrospective project-team account; no raw reports or before/after crash counts inspected.",
+      "evidence_chain": "bikemaps-british-columbia-urban-mobility",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1440Z-S02",
+      "key": "https://pw.bentoncountyor.gov/wp-content/uploads/2026/05/BentonCoTSAP_Appendix.pdf",
+      "url": "https://pw.bentoncountyor.gov/wp-content/uploads/2026/05/BentonCoTSAP_Appendix.pdf",
+      "title": "Benton County Transportation Safety Action Plan appendices",
+      "type": "official planning report",
+      "reporter_role": "DKS Associates and JLA Public Involvement, consultants documenting county analysis and outreach",
+      "published": "2026",
+      "accessed": "2026-12-18",
+      "scope_read": "High Priority Network Memorandum (10 June 2025), selection and weights; Final Engagement Summary (4 February 2026), map and interviews; Fall Feedback Summary, Fern Road entries.",
+      "access_limit": "Public planning artifacts, not individual-level data or a before/after evaluation. No raw submissions read.",
+      "evidence_chain": "benton-oregon-transportation-safety-plan",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1440Z-O01",
+      "source_id": "S20261218T1440Z-S01",
+      "research_types": [
+        "applied",
+        "mixed methods"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Sections 2, 3.1–3.3",
+      "evidence_kind": "firsthand retrospective case",
+      "observation": "The team deduplicated official and community incident records by location and date, and used short incident narratives to label hotspots and detect errors in report categories. Community reports exposed hotspots on shared paths with encounters outside the official records' capture. The team reports a Saanich local-access closure after identifying a path conflict.",
+      "interpretation": "Community evidence can expose a candidate location as well as explain why an already-visible hotspot matters.",
+      "limits": "Pins reflect reporting intensity as well as exposure and events; rural collection was difficult. Closure reported by the project team does not establish an effect size or causal safety benefit.",
+      "context": "Academic and municipal collaboration, British Columbia cycling safety.",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "collection",
+        "data cleaning",
+        "site prioritization"
+      ],
+      "methods": [
+        "participatory mapping",
+        "incident narrative interpretation",
+        "hotspot mapping"
+      ],
+      "frameworks_or_combinations": [
+        "official and community point records with deduplication"
+      ],
+      "tools": [
+        "BikeMaps.org",
+        "GIS"
+      ],
+      "signals": [
+        "positive experience",
+        "coverage gap",
+        "sampling concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1440Z-O02",
+      "source_id": "S20261218T1440Z-S02",
+      "research_types": [
+        "applied",
+        "mixed methods"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "High Priority Network Memorandum, pages 1–3",
+      "evidence_kind": "documented planning decision rule",
+      "observation": "Consultants reported scoring locations already on the historical High Injury Network based on overlap with other criteria. The rule gave the crash-derived network 40%, four emphasis areas 10% each, community feedback 10% and equity 10%. City- and state-owned facilities were ranked separately rather than included in the county list.",
+      "interpretation": "A public-input score can change rank without by itself creating a candidate outside a historical-crash shortlist; jurisdiction adds a distinct gate.",
+      "limits": "This is the documented route for the scored network, not every separate action in the safety plan. No counterfactual ranking without the public comments was inspected.",
+      "context": "County transportation planning, Benton County, Oregon.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "site prioritization",
+        "public decision-making"
+      ],
+      "methods": [
+        "historical crash mapping",
+        "multi-criteria scoring"
+      ],
+      "frameworks_or_combinations": [
+        "crash-defined candidate list then weighted ranking"
+      ],
+      "tools": [
+        "Oregon Social Equity Index"
+      ],
+      "signals": [
+        "decision rule",
+        "coverage gap"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1440Z-O03",
+      "source_id": "S20261218T1440Z-S02",
+      "research_types": [
+        "applied",
+        "mixed methods"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Final Engagement Summary, pages 1–3; Fall Feedback Summary, Fern Road",
+      "evidence_kind": "documented consultation process",
+      "observation": "A joint bilingual comment map received 811 comments, 171 assigned to Benton County. Staff also entered location-based open-house input, and seven stakeholder interviews examined specific freight and cycling corridors. Fall comments report concerns both about enabling safer cycling on Fern Road and about rumble-strip noise near homes.",
+      "interpretation": "Comments can retain tradeoffs and different reporter contexts that a single ranking input does not preserve.",
+      "limits": "Counts are comments, not unique participants or a representative sample; neither field installation nor resolution of the tradeoff was verified.",
+      "context": "County and city public engagement with residents and corridor stakeholders.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "activities": [
+        "consultation",
+        "interpretation"
+      ],
+      "methods": [
+        "bilingual participatory mapping",
+        "targeted stakeholder interviews",
+        "open houses"
+      ],
+      "frameworks_or_combinations": [
+        "map and staff-transcribed in-person feedback alongside interviews"
+      ],
+      "tools": [
+        "Safety Comment Map"
+      ],
+      "signals": [
+        "concern",
+        "tradeoff",
+        "workaround"
+      ],
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a non-transport example with an explicit alternate route from minority or out-of-frame observations to a named decision, then look for implementation or a documented rejection."
+}
