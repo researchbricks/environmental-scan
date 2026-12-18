@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2230Z",
+  "scheduled_for": "2026-12-18T22:30:00Z",
+  "recorded_at": "2026-12-18T22:30:47.383Z",
+  "note_path": "rounds/ongoing/2026-12-18/2230Z.md",
+  "status": "evidence",
+  "question": "How do post-occupancy researchers distinguish successful changes, everyday trade-offs, and gaps introduced by changing who or how they measure?",
+  "queries": [
+    "evaluación post ocupación vivienda social Chile habitantes modificaciones estudio visitas ampliaciones satisfacción seguimiento",
+    "avaliação pós ocupação habitação social Brasil alterações moradores planta antes depois pesquisa levantamento mutirão",
+    "post occupancy evaluation social housing residents no alterations positive successful comparative Latin America field study incremental housing",
+    "\"Improvements in habitability and housing satisfaction\" RUCAS waves limitations",
+    "\"Re-thinking Elemental’s incremental housing\" Villa Verde 2013 2017 survey Carrasco full text",
+    "\"Post-Occupancy Evaluation in Post-Disaster Social Housing\" 83 houses questionnaire authors pdf",
+    "\"Habitação de Interesse Social rural\" Maringá 33 unidades walkthrough artigo resultados doi",
+    "\"Improvements in habitability and housing satisfaction after dwelling regeneration\" RUCAS pdf six waves",
+    "\"Re-thinking Elemental\" \"Villa Verde\" survey 2017 PDF",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC11364156 \"attrition\" housing limitations",
+    "\"Evaluación post ocupacional de viviendas y entornos urbanos\" \"entrevistas\" Gassull Balter pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Villa Verde incremental housing",
+      "url": "https://www.scielo.br/scielo.php?pid=S2175-33692022000101006&script=sci_arttext",
+      "reason": "Article body unavailable via opened route; not counted from indexed excerpts."
+    },
+    {
+      "candidate": "Post-disaster housing in Yucatán",
+      "url": "https://www.mdpi.com/2071-1050/15/18/13443",
+      "reason": "Publisher and institutional detail routes could not be opened here; reserved for fuller verification."
+    },
+    {
+      "candidate": "Maringá rural housing",
+      "url": "https://www.scielo.br/j/ac/a/Y4ypXCJYLX7tHm76k83D4Fq/?lang=pt",
+      "reason": "Of interest for measured versus desired modifications; HTML retrieval failed, and the available PDF excerpt was not enough for this record."
+    },
+    {
+      "candidate": "Mendoza public PDF copy",
+      "url": "https://www.researchgate.net/publication/394684345_Evaluacion_post_ocupacional_de_viviendas_y_entornos_urbanos_La_politica_estatal_de_Mendoza_Argentina",
+      "reason": "Same published DOI, used to read relevant passages; not counted separately."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2230Z-S01",
+      "key": "url:https://vitruvius.com.br/revistas/read/arquitextos/21.250/8033",
+      "url": "https://vitruvius.com.br/revistas/read/arquitextos/21.250/8033",
+      "title": "Ampliando resiliência em habitação social através da coprodução",
+      "type": "primary empirical paper",
+      "reporter_role": "Villa and colleagues, assessment and workshop researchers",
+      "published": "2021-03",
+      "accessed": "2026-12-18",
+      "scope_read": "Project context, assessment matrix, Catarse, scenarios, and renewed-yard project",
+      "access_limit": "Published account, not per-household data or equivalent longitudinal measurements",
+      "evidence_chain": "villa-2021-uberlandia-housing-coproduction",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2230Z-S02",
+      "key": "doi:10.1016/j.socscimed.2024.117090",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364156/pdf/",
+      "title": "Improvements in habitability and housing satisfaction after dwelling regeneration in social housing complexes. The RUCAS study",
+      "type": "primary empirical paper",
+      "reporter_role": "González and colleagues, evaluation researchers",
+      "published": "2024-07-05",
+      "accessed": "2026-12-18",
+      "scope_read": "PDF pp. 1, 3–4 and §§8.4–8.5; abstract, methods, analysis, sample retention, discussion and limitations",
+      "access_limit": "No participant records reviewed; changes estimated for two communities only",
+      "evidence_chain": "rucas-chile-dwelling-regeneration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2230Z-S03",
+      "key": "doi:10.15446/bitacora.v35n1.117216",
+      "url": "https://revistas.unal.edu.co/index.php/bitacora/article/view/117216",
+      "title": "Evaluación post ocupacional de viviendas y entornos urbanos. La política estatal de Mendoza, Argentina",
+      "type": "primary empirical paper",
+      "reporter_role": "Miranda Gassull and Balter, built-environment researchers",
+      "published": "2025-04-24",
+      "accessed": "2026-12-18",
+      "scope_read": "Publisher abstract and metadata; quality-of-materials results and conclusions in linked same-DOI public copy",
+      "access_limit": "Publisher reader returned only a wrapper; public text copy supplied relevant results; underlying sample data not inspected",
+      "evidence_chain": "miranda-gassull-balter-mendoza-housing",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2230Z-O01",
+      "source_id": "S20261218T2230Z-S01",
+      "locator": "Catarse; fieldwork paragraph",
+      "evidence_kind": "reported method change",
+      "observation": "The team set a questionnaire sample of 40 homes for late-2018 fieldwork, but narrowed the walk-through to seven homes, citing resident receptivity and project deadlines.",
+      "interpretation": "Distinguish the eligible or planned questionnaire group from the observations that required entry.",
+      "limits": "Does not establish that the walk-through subset represents all residents or that the remaining households refused.",
+      "context": "Uberlândia social housing",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "participatory evaluation"
+      ],
+      "activities": [
+        "collection",
+        "sampling"
+      ],
+      "methods": [
+        "questionnaire",
+        "walk-through"
+      ],
+      "frameworks_or_combinations": [
+        "post-occupancy evaluation"
+      ],
+      "tools": [
+        "survey"
+      ],
+      "signals": [
+        "coverage constraint"
+      ],
+      "assumption_relation": "not-tested",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2230Z-O02",
+      "source_id": "S20261218T2230Z-S01",
+      "locator": "Catarse; planting workshop and three scenarios",
+      "evidence_kind": "reported participation and proposed comparison",
+      "observation": "The researchers used questionnaires to identify some willing households, then held a planting workshop with residents who opted in to ongoing care. They organised evidence around delivery, before the collaboration, and after it.",
+      "interpretation": "Rebuilding participation was a separate job after the analysis. Keep a volunteered commitment and a scenario comparison separate from evidence of lasting upkeep.",
+      "limits": "No independent maintenance or cooling effect established; scenarios are not shown to be equivalent repeated measures.",
+      "context": "Uberlândia social housing",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "participatory evaluation"
+      ],
+      "activities": [
+        "participation",
+        "comparison"
+      ],
+      "methods": [
+        "workshop",
+        "scenario comparison"
+      ],
+      "frameworks_or_combinations": [
+        "assessment-to-coproduction"
+      ],
+      "tools": [
+        "scenario matrix"
+      ],
+      "signals": [
+        "reported workaround",
+        "proposed comparison"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2230Z-O03",
+      "source_id": "S20261218T2230Z-S02",
+      "locator": "Data collection; analysis; §7 Results",
+      "evidence_kind": "documented mode shift and sensitivity check",
+      "observation": "Five waves followed eligible household homemakers at two sites. Trained interviewers switched from in-person after wave three to telephone for waves four and five during pandemic restrictions. The authors ran an additional comparison omitting both phone waves. At Viña del Mar 114 of 238 baseline respondents had data at all five waves; in Santiago 389 of 718 did.",
+      "interpretation": "Retain mode, season, respondent coverage and the decision to run a restricted comparison, not just a combined five-wave result.",
+      "limits": "Excluding the phone waves also excludes their dates and pandemic context, so it cannot isolate a phone-mode effect.",
+      "context": "Two Chilean urban regeneration sites",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "longitudinal evaluation"
+      ],
+      "activities": [
+        "collection",
+        "sensitivity analysis"
+      ],
+      "methods": [
+        "panel survey",
+        "regression"
+      ],
+      "frameworks_or_combinations": [
+        "stepped rollout natural experiment"
+      ],
+      "tools": [
+        "telephone",
+        "StataSE"
+      ],
+      "signals": [
+        "documented adaptation"
+      ],
+      "assumption_relation": "not-tested",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2230Z-O04",
+      "source_id": "S20261218T2230Z-S02",
+      "locator": "§§8.4–8.5; abstract",
+      "evidence_kind": "reported comparative result",
+      "observation": "The researchers reported improved overall dwelling satisfaction after completion at both sites. In dwellings under renovation in Viña del Mar, dissatisfaction about daylight rose while some other ratings improved. The authors proposed the protective mesh as a reason.",
+      "interpretation": "During-work experience is a different state, not an earlier, noisier measurement of final satisfaction.",
+      "limits": "Mesh explanation was not directly tested here; mostly self-reported outcomes and heterogeneous exposure durations.",
+      "context": "Two Chilean urban regeneration sites",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "longitudinal evaluation"
+      ],
+      "activities": [
+        "comparison"
+      ],
+      "methods": [
+        "repeated survey",
+        "regression"
+      ],
+      "frameworks_or_combinations": [
+        "stepped rollout natural experiment"
+      ],
+      "tools": [
+        "survey"
+      ],
+      "signals": [
+        "positive experience",
+        "temporary cost"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2230Z-O05",
+      "source_id": "S20261218T2230Z-S03",
+      "locator": "Publisher abstract; full paper materials results and conclusions",
+      "evidence_kind": "reported trade-off and evaluation matrix",
+      "observation": "Six dwellings with three prefabricated systems in one urban setting were evaluated on mobility, socioeconomic circumstances, recurring expenses and perceived housing/environment quality. The authors report positive relocation and future outlook alongside harder-to-manage electricity expenses.",
+      "interpretation": "A favourable response about the new home can coexist with an operating-cost burden. A dimension-specific assessment preserves that disagreement without rewriting it as one score.",
+      "limits": "Small local comparison, not a population ranking between building systems. General claims about policy feedback do not establish later adoption.",
+      "context": "Mendoza provincial housing",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "applied evaluation"
+      ],
+      "activities": [
+        "comparison",
+        "evaluation"
+      ],
+      "methods": [
+        "multidimensional assessment"
+      ],
+      "frameworks_or_combinations": [
+        "post-occupancy evaluation matrix"
+      ],
+      "tools": [
+        "assessment matrix"
+      ],
+      "signals": [
+        "positive experience",
+        "reported burden"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    }
+  ],
+  "next_gap": "Seek one independent recipient-led building review after handover where investigators can match a documented design revision to a later resident outcome. Rotate away from housing before deepening again."
+}
