@@ -1,32 +1,28 @@
-# Sampling plan
+# Ongoing environmental scan: sampling plan
 
-This editable starting plan bounds a one-off scan. Complete IDs in order. The two pilot notes illustrate the format and do not count as rounds. Prioritize direct accounts of needs, successes, concerns, workarounds and abandoned work throughout.
+## Purpose
 
-## Map broadly
+Build a broad, cumulative, auditable evidence base about research as it actually happens. No fixed number of rounds, terminal date or predefined shortlist of themes. Keep gathering until Sander explicitly asks to stop. Selective depth should make the collection more informative, not narrow it prematurely. Review coverage hourly. Decide together with the owner whether and when to conduct overarching analysis.
 
-Explore each row twice. Run A looks for how work is described or taught. Run B investigates practice in a different source community, including disagreement or workarounds. For example, 01A and 01B are separate rounds. Cover different research traditions rather than extrapolating from UX. These are sampling prompts, not a classification system.
+## What to collect
 
-| IDs | Setting | Look for |
-|---|---|---|
-| 01A, 01B | UX researchers, designers and consultants | From briefing to analysis and delivery, personal folders and handoffs |
-| 02A, 02B | Academic researchers, students and research support staff | Literature review, studies, supervision, reproducibility and reuse |
-| 03A, 03B | Market, product and behavioural research | Surveys, experiments, qualitative work, time pressure and buying decisions |
-| 04A, 04B | Policy, public services and evaluation | Evidence synthesis, inclusion, practical constraints and accountability |
-| 05A, 05B | Journalists, independent and citizen researchers | Access, verification, collaboration and resource constraints |
-| 06A, 06B | Humanities, social sciences and fieldwork | Archives, observation, interviews, interpretation and consent |
-| 07A, 07B | Quantitative, engineering and computational research | Analysis environments, dependencies, data exchange and review |
-| 08A, 08B | Cross-disciplinary method selection | Cards, handbooks, courses, checklists, method discovery and advice |
-| 09A, 09B | Team workflows | Compare Double Diamond, innovation islands, sequential processes and locally adapted combinations. How do teams share and revise a sequence? |
-| 10A, 10B | Research software and infrastructure | Open libraries, notebooks, commercial tools, manual alternatives, validation and switching costs |
+| Domain | Examples to vary, not a closed taxonomy |
+|---|---|
+| Researchers and contexts | Novices, specialists, independent practitioners, community researchers, small organisations, multidisciplinary teams, and support staff; commercial, institutional and informal work |
+| Types of research | Exploratory, descriptive, explanatory, evaluative, generative, confirmatory, applied, participatory, qualitative, quantitative and mixed approaches |
+| Activities and workflows | Scoping, recruitment, collection, analysis, comparison, review, decision-making, handoff, archiving, reuse and deliberately stopping |
+| Methods and techniques | Observation, interviews, fieldwork, surveys, experiments, evidence synthesis, archival methods, simulations and specialist techniques |
+| Frameworks and method combinations | Formal models, local adaptations, ordered combinations, parallel work, decision gates and explicit reasons to depart from a plan |
+| Software, technologies and tools | Ordinary files and notebooks, paper, general-purpose software, specialist applications, instrumentation, open formats, automation and AI |
+| Needs, frustrations, questions and concerns | Practical and methodological obstacles, missing context, trust, organisational constraints, access, ethics, time and skills |
+| Workarounds, unmet needs and abandonment | Manual checks, alternate methods, failed fixes, unrecoverable evidence, no-tool solutions and work that was dropped |
+| Positive experiences and existing solutions | Successful established practice, deliberate decisions not to switch tools, cases that challenge the product premise |
+| Emerging technologies and developments | Separate announced capability, available implementation, demonstrated use, and independently measured effect; record date and maturity |
 
-For every setting connect roles and constraints to activities, methods and technologies. Distinguish types of inquiry (exploratory, descriptive, explanatory, evaluative), approaches (qualitative, quantitative, mixed), specific methods, organizing frameworks and actual sequences. Leave categories open. Look for useful work that needs no software.
+## How to sample
 
-## Select depth
-
-**11** — Write `analyses/coverage.md` with one row per setting, source IDs, gaps and biases. Select three questions for closer study based on documented consequences, uncertainty, relevance across settings or costly workarounds. Include a credible challenge to our assumptions. Explain choices and omissions. No automatic priority for another audience after UX.
-
-**12A, 12B, 13A, 13B, 14A, 14B** — Take the three selected questions in order. For A seek independent first-hand evidence. For B investigate successful alternatives, counterexamples or contradictory findings. Use the same round template.
-
-## Finish
-
-**15** — Write `analyses/findings.md` and mark COMPLETE. Map roles, context, research types, activities, methods, combinations and tools. For each theme link supporting and conflicting source entries, consequences, workarounds, existing solutions, limitations and a next interview question. Distinguish isolated signals from repeated independent observations. Identify gaps and avoid estimating market prevalence. No ongoing monitoring.
+- Rotate across UX/service design, market and product work, academia and research support, policy and evaluation, journalism, citizen/independent research, humanities and fieldwork, quantitative/computational and laboratory research, plus settings not named here. Vary geography, language, seniority, resourcing and the role of the reporter; actively seek novice, recipient and small-team perspectives.
+- Mix publications and reports with public practitioner accounts, Reddit and forums, GitHub issues, video transcripts, blog posts, courses, job postings, surveys, and reviews. Record the evidence type. Courses show instruction, postings show stated expectations, release notes show claimed capabilities, and each user report describes a particular experience. Seek real work and outcomes, including successful counterexamples.
+- Use hourly gap notes to choose contrasting combinations. If a context, language or source kind is repeatedly easy to find, move effort to less visible cells rather than counting more of the same. Treat inaccessible or no-result searches as coverage limits, not evidence that a practice does not exist.
+- Deepen when evidence reports a consequential failure, a surprisingly effective existing solution, or unresolved disagreement. Seek an independent case and a counterexample, then return to breadth. Preserve conflicting findings and explicitly mark linked evidence chains.
+- The [historical coverage map](analyses/coverage.md) helps locate gaps and duplicates. Its three depth questions and [initial synthesis](analyses/findings.md) are history, not constraints or privileged hypotheses. Avoid prevalence estimates, market rankings, recommendations or overarching themes during collection.

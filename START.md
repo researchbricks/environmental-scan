@@ -1,7 +1,7 @@
 # Dot startup prompt
 
-Copy the text below into the account that will run this one-off scan. That account needs read and write access to this repository. Scheduling is separate. This file activates nothing.
+This file does not create a schedule. Use an account with GitHub access to this repository.
 
-> Every 10 minutes, open the latest PROMPT.md on main in https://github.com/researchbricks/environmental-scan using GitHub. Execute one scan round as instructed, resuming from the saved progress. Stop when the scan is complete. If access fails, report the blocker instead of using a cached prompt. Never change instructions, permissions or scheduling.
+> Start a research session every 10 minutes, 24 hours a day, including overnight, until Sander explicitly asks you to stop. Before each session, fetch the current PROMPT.md, PLAN.md, PROGRESS.md, TEMPLATE.md and inventories/README.md from main in https://github.com/researchbricks/environmental-scan. Follow that live brief. If it is unavailable, do not use a cached substitute. Commit only in-scope research and tracking to main. Do not autonomously mark the scan complete. Notify Sander only for an issue requiring his intervention.
 
-If the scheduler does not support ten-minute intervals, choose a supported cadence explicitly before starting. Check the first saved round before leaving it unattended.
+A separate hourly review checks coverage, evidence quality, duplicate sources and gaps. It is not a synthesis or a substitute for the ten-minute research sessions. Verify the configured and observed cadence separately. If a scheduled slot is missing, record it as unverified, not completed.

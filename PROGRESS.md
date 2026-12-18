@@ -1,8 +1,16 @@
-# Scan progress
+# Environmental scan progress
 
-Status: COMPLETE
+Status: ACTIVE
 
-Start with 01A. Follow [PLAN.md](PLAN.md) in order. READY means the repository is prepared. It says nothing about whether a scheduler is active. Set status to IN PROGRESS after the first completed round. Respect PAUSED and COMPLETE.
+**Current mode:** continuous evidence collection, every 10 minutes including overnight, with a separate hourly coverage check. No end date, round limit or automatic completion. Sander decides when to stop or move into overarching analysis. Current mode began on 18 December 2026 at 10:00 Brussels time (09:00 UTC).
+
+- [Ongoing session notes](rounds/ongoing/) · [Machine-readable inventory](inventories/README.md) · [Hourly coverage ledgers](analyses/ongoing/coverage/)
+- Session filenames record scheduled UTC slots; an absent file is not proof of a completed session. Hourly ledgers distinguish logged sessions, no-new-evidence searches and missing/unverified slots. Open the latest dated ledger for current coverage gaps and links.
+- Earlier [extension records](rounds/extended/), the original [pilot and numbered rounds](rounds/), [coverage](analyses/coverage.md), and [findings](analyses/findings.md) are preserved. Legacy sources are deduplication anchors even before they are backfilled into the new registry.
+
+## Original baseline progress (historical)
+
+The original baseline reached COMPLETE. The log below describes that bounded pass only, not the current scan.
 
 ## Pilot sources
 

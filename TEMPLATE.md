@@ -1,27 +1,30 @@
-# [Round ID] · [Question]
+# [SYYYYMMDDTHHMMZ] · [Answerable research question]
 
-Date accessed (YYYY-MM-DD) · Search languages · Context and population
+Scheduled slot UTC · Access date · Search languages · Settings and population
 
-**Search trail** — Actual queries, including an attempt to challenge the hypothesis. Note skipped duplicates, inaccessible leads and reasons for exclusions.
+**Why this gap** — Name the coverage hole or comparison, not a predetermined theme.
 
-## [Round ID]-01 · [Source title](canonical URL)
+**Search trail** — Actual queries and venues. Identify the deliberate counter-search, duplicates, excluded items, access failures and leads not yet read.
 
-- **Origin** — Publisher or community, date, source type, author or speaker role, possible incentives.
-- **Scope read** — Sections, page numbers, comment links or timestamps. State important access limits.
-- **Tags** — Researcher context, research type, activity, method, framework, tools and signals. Use only applicable tags.
+## [Source ID] · [Title](canonical URL)
 
-### What the source says
+- **Origin** — Publisher/venue, publication date, reporter and role, source type, incentives or limitations.
+- **Scope read** — Sections, page numbers, comment links or transcript timestamps; indicate caption provenance and unavailable portions where relevant.
+- **Context** — Research setting, people/roles, geography and language, question, sample and constraints when known.
+- **Evidence chain** — Canonical key, project/study identifier where known, related source IDs, independence limits.
 
-Summarize the purpose and substance in your own words. Describe the sequence of events, who reported what and the outcome. Include the sample and setting if known. Identify unresolved disagreements.
+### What the source reports
 
-### Why it matters for Research Bricks
+Describe what was done, said, measured or documented, by whom and in what order. Distinguish direct observation, first-person account, measurement, official guidance and claim. Separate outcomes from expectations.
 
-Explain the research task and consequence. What did people try? What worked, failed or stayed undone? Which need or opportunity might that imply? Link it to the observation. Name an alternative explanation or an existing solution that may already suffice.
+### Relevance and interpretation
+
+What research activity does it illuminate? What consequence or alternative does it document? Which interpretation is yours? What supports or challenges a Research Bricks assumption without recommending a feature?
 
 ### Evidence limits
 
-What does this support or challenge? What remains unknown? Link related records and distinguish independent evidence from the same underlying event.
+Describe what cannot be inferred. Retain disagreements and credible workarounds. Add one or more distinct observation rows to the structured companion file when warranted.
 
 ---
 
-Repeat the source section for each additional source. Finish with one open question and a short comparison when sources disagree.
+Repeat for additional sources. Close with the next underexplored combination to search. If there is no new eligible evidence, give queries and reasons without inventing entries.

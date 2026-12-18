@@ -1,4 +1,6 @@
-# Extended environmental scan
+# Extended environmental scan (historical brief)
+
+**Superseded 18 December 2026.** The former three-week window and planned consolidation no longer apply. See the [ongoing instructions](../PROMPT.md), [sampling plan](../PLAN.md) and [live status](../PROGRESS.md). Existing extension records are preserved.
 
 The [initial sampling plan](../PLAN.md) is complete. Its [coverage map](coverage.md), [synthesis](findings.md) and [progress log](../PROGRESS.md) remain the baseline. This is a separate follow-up phase, not a rerun of those 26 rounds.
 
