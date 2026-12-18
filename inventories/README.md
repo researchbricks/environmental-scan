@@ -27,3 +27,7 @@ Save one UTF-8 JSON object at `sessions/YYYY-MM-DD/HHmmZ.json` per logged sessio
 Maintain `source-keys/xx.json` as a map from canonical keys to `{id, path, chain}`; each record points to the inventory file that defines that ID. `xx` is the low byte, in two lowercase hex digits, of FNV-1a over the key's UTF-8 bytes: start at `0x811c9dc5`; for each byte use `h = Math.imul(h ^ byte, 0x01000193)`; end with `(h & 255).toString(16).padStart(2, "0")`. A connector without byte helpers can use a standard UTF-8 encoder. Reuse an existing ID on an exact match; alias keys may map to the same ID. Before adding an apparent new canonical key, look for the same DOI, title, underlying project and related historical URLs. A source may be unique but still part of an existing evidence chain. Registry shards do not replace the searchable source notes. Update affected shards with a non-forced fast-forward; refetch and merge on branch movement.
 
 Weekly or thematic questions are filters on these records, not boundaries of the study. Coverage ledgers count verified records and separately identify missing slots, likely duplicates, unresolved aliases and thin combinations. Do not treat number of records as frequency of a practice in the world.
+
+## Manual leads
+
+- [Why do research findings go unused?](leads/ux-research-information-architecture.md) — LinkedIn discussion with competing explanations. Original post pending verification. Link to this note if encountered during a scheduled search to avoid double counting.
