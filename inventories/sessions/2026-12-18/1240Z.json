@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1240Z",
+  "scheduled_for": "2026-12-18T12:40:00Z",
+  "recorded_at": "2026-12-18T12:41:19.399Z",
+  "note_path": "rounds/ongoing/2026-12-18/1240Z.md",
+  "status": "evidence",
+  "question": "Do physical and virtual architectural models communicate the same spatial information, and what happens when the test asks a different question?",
+  "queries": [
+    "maquete física digital arquitetura estudo comparativo percepção estudantes processo projeto escala protótipo artigo",
+    "maqueta física versus virtual arquitectura estudio comparativo alumnos escala iluminación prototipo diseño resultados",
+    "architecture design physical vs digital model experiment students spatial perception physical model screen paper null result",
+    "maquette physique numérique architecture comparaison étudiants représentation étude maquette physique limit perception"
+  ],
+  "screened": [
+    {
+      "candidate": "Navarra integrated studio, ¿Materia o bit?",
+      "url": "https://revistes.upc.edu/index.php/JIDA/article/view/9409",
+      "reason": "Read publisher metadata and summary; survey appendix not inspected. Teacher opinion is a different evidence type."
+    },
+    {
+      "candidate": "Brazilian social-housing physical and VR evaluation",
+      "url": "https://repositorio.uel.br/items/c5adfdae-4272-48c4-b49d-92dcb9a02529",
+      "reason": "Read repository abstract; full comparison and participant details not inspected."
+    },
+    {
+      "candidate": "The power of the dollhouse",
+      "url": "https://doi.org/10.1016/j.ergon.2018.09.005",
+      "reason": "Independent occupational-design lead; only publisher summary surfaced in this pass."
+    },
+    {
+      "candidate": "Foreign-language duplicate of Sun et al.",
+      "url": "https://academic.hep.com.cn/foar/CN/Y2014/V3/I1/28",
+      "reason": "Same work, not independent evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1240Z-S01",
+      "key": "https://ud10.arapiraca.ufal.br/repositorio/publicacoes/3031",
+      "url": "https://ud10.arapiraca.ufal.br/repositorio/publicacoes/3031",
+      "title": "Uso da maquete física como modelo de representação e ferramenta no processo de projeto",
+      "type": "student thesis",
+      "reporter_role": "Suzanna Ximenes da Fonseca, architecture and urbanism student researcher at UFAL",
+      "published": "2019",
+      "accessed": "2026-12-18",
+      "scope_read": "Repository record and thesis methods and results: pp. 42–49, Figures 37–44 and Graphs 1–2",
+      "access_limit": "Three classes in one institution; no observed client decision or objective accuracy test for this contrast",
+      "evidence_chain": "ufal-arapiraca-physical-digital-classroom-models",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1240Z-S02",
+      "key": "doi:10.1016/j.foar.2013.11.005",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2095263513000800",
+      "title": "Differences in spatial understanding between physical and virtual models",
+      "type": "scientific publication",
+      "reporter_role": "Lei Sun and colleagues, architecture and engineering researchers",
+      "published": "2014",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods: viewing setups, question design and timing; Results §§3.1–3.3, Tables 1–5 and conclusion",
+      "access_limit": "24 graduate students, one Japanese city section, tested prerecorded fly-through, not modern interactive immersive VR",
+      "evidence_chain": "osaka-spatial-understanding-model-comparison",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1240Z-O01",
+      "source_id": "S20261218T1240Z-S01",
+      "locator": "Thesis pp. 47–49, Graphs 1–2",
+      "evidence_kind": "reported classroom preferences",
+      "observation": "With both versions of one house available, 37 of 63 students chose the digital model when asked which made the overall proposal clearer as an imagined client; more chose the physical model for each of scale, volume and placement on the site.",
+      "interpretation": "A general communication question can give a different result from named criteria without contradiction.",
+      "limits": "Convenience classroom responses are self-reported perceived clarity, not task accuracy or actual client input; small text/figure rounding difference left unharmonized.",
+      "context": "Architecture and urbanism classes at UFAL Arapiraca",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "design research",
+        "evaluative"
+      ],
+      "activities": [
+        "prototyping",
+        "model evaluation"
+      ],
+      "methods": [
+        "questionnaire after model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "physical scale model",
+        "digital model"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": "tested in reported setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1240Z-O02",
+      "source_id": "S20261218T1240Z-S02",
+      "locator": "§§2, 3.2 and Tables 1–2",
+      "evidence_kind": "measured comparative task",
+      "observation": "Twenty-four students saw the same city section as a physical model and virtual movie, with half seeing each format first. Responses in the physical condition were faster across tested height differences, and more accurate in three of four; all got the 20 m height contrast correct in both conditions.",
+      "interpretation": "The easier contrast may not require a more elaborate prototype to answer. Specify the test and comparison before interpreting a modality result.",
+      "limits": "One task family, lab viewing, virtual video without user-controlled navigation, small student sample.",
+      "context": "Osaka University graduate engineering students",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design research",
+        "evaluative"
+      ],
+      "activities": [
+        "prototyping",
+        "model evaluation"
+      ],
+      "methods": [
+        "within-person comparison",
+        "task accuracy",
+        "response timing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "physical scale model",
+        "prerecorded virtual fly-through"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": "tested in reported setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1240Z-O03",
+      "source_id": "S20261218T1240Z-S02",
+      "locator": "§3.2, Table 3",
+      "evidence_kind": "measured estimate comparison",
+      "observation": "Table 3 reports mean absolute relative deviation of 22.5% for estimating model height, 72.2% for estimating real size in the virtual condition, and 130.3% when scaling the physical estimate up to the actual dimension.",
+      "interpretation": "Estimating a dimension on the artifact is not the same job as translating that estimate to real-world size.",
+      "limits": "The first condition and virtual condition ask for different units and target representations. Reported figures are for one setup and building, not a population ranking.",
+      "context": "Same 24-student model study",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design research",
+        "evaluative"
+      ],
+      "activities": [
+        "prototyping",
+        "model evaluation"
+      ],
+      "methods": [
+        "absolute relative deviation",
+        "scale estimation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "physical scale model",
+        "prerecorded virtual fly-through"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "tested in reported setting",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a low-cost prototype comparison in an actual workplace, maker or cultural setting, especially where participants rejected a more elaborate option or where a spatial proxy did not predict use."
+}
