@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1720Z",
+  "scheduled_for": "2026-12-18T17:20:00Z",
+  "recorded_at": "2026-12-18T17:20:44.448Z",
+  "note_path": "rounds/ongoing/2026-12-18/1720Z.md",
+  "status": "evidence",
+  "question": "Why do product teams sometimes reject a change with positive metrics, or ship one despite a decline in its main metric?",
+  "queries": [
+    "A/B test \"did not ship\" positive metric product blog experiment guardrail churn Netflix Microsoft booking primary",
+    "A/B test \"not to ship\" positive result metrics downstream Etsy Spotify experiment case study",
+    "product experimentation \"decided not to launch\" improved metrics experiment customer blog actual example",
+    "prueba A/B resultado positivo \"decidimos no\" implementar experimento métricas blog producto"
+  ],
+  "screened": [
+    {
+      "candidate": "Spotify offline evaluation gates",
+      "url": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone",
+      "reason": "Inspected the modeled decision proposal and limitations; not counted as a primary record of a named rollout outcome."
+    },
+    {
+      "candidate": "Spotify Experiments with Learning",
+      "url": "https://engineering.atspotify.com/2025/09/spotifys-experiments-with-learning-framework",
+      "reason": "Framework lead, not read to a named decision in this slot."
+    },
+    {
+      "candidate": "Growth Product Manager's Handbook",
+      "url": "https://www.packtpub.com/en-US/product/growth-product-managers-handbook-9781837634613",
+      "reason": "Search lead offers a secondary Tinder case, not verified here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1720Z-S01",
+      "key": "https://medium.com/@rlysne/10-step-product-management-cycle-9d5bf5ba300c",
+      "url": "https://medium.com/@rlysne/10-step-product-management-cycle-9d5bf5ba300c",
+      "title": "10-Step Product Management Cycle",
+      "type": "firsthand practitioner blog",
+      "reporter_role": "Ryan Lysne, product manager recounting an Amazon app experiment",
+      "published": "2023-05-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Experiment preparation and Step 10, including signed-in gate and customer follow-up.",
+      "access_limit": "No raw metrics, effect sizes, sampling details or internal launch record shown.",
+      "evidence_chain": "amazon-app-sign-in-gate-lysne",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1720Z-S02",
+      "key": "https://giphy.medium.com/giphy-product-spotlight-a-b-testing-in-search-1834491ed4a9",
+      "url": "https://giphy.medium.com/giphy-product-spotlight-a-b-testing-in-search-1834491ed4a9",
+      "title": "GIPHY Product Spotlight: A/B testing in Search",
+      "type": "firsthand product team case",
+      "reporter_role": "GIPHY Search product manager writing on the company blog",
+      "published": "2021-05-27",
+      "accessed": "2026-12-18",
+      "scope_read": "Workflow and distinction between illustrative example and two named experiment outcomes.",
+      "access_limit": "Only directional results and selected significance claims reported. No raw denominators, thresholds or downstream follow-up.",
+      "evidence_chain": "giphy-search-a-b-product-decisions",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1720Z-S03",
+      "key": "https://www.prodpad.com/webinars/how-to-enable-better-decision-making-at-scale/",
+      "url": "https://www.prodpad.com/webinars/how-to-enable-better-decision-making-at-scale/",
+      "title": "How to Enable Better Decision Making at Scale with Erin Weigel",
+      "type": "publisher-hosted webinar transcript",
+      "reporter_role": "Erin Weigel, former Booking.com designer and product practitioner, interviewed by Janna Bastow",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Publisher transcript at 00:14:38–00:19:42; earlier Booking.com work context, retention of a tested change and smaller launch sample vignette.",
+      "access_limit": "Displayed timestamps only; no cue file, recording synchronization or independent test-log verification.",
+      "evidence_chain": "weigel-booking-experiment-sizing-webinar",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1720Z-O01",
+      "source_id": "S20261218T1720Z-S01",
+      "research_types": [
+        "product experimentation",
+        "applied research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "testing",
+        "decision-making"
+      ],
+      "technology_maturity": "reported practice",
+      "locator": "Step 10: Experimentation, Customer Feedback, and Analysis",
+      "evidence_kind": "firsthand retrospective experiment decision",
+      "observation": "The author reports that all selected metrics favored requiring sign-in before shopping in the app. In direct follow-up, customers reported disliking the requirement but complying to complete shopping. The team decided not to launch it.",
+      "interpretation": "Observed completion under a constraint does not show that customers prefer the constraint. Direct accounts can reveal a missing outcome in a randomized test.",
+      "limits": "Unreported metric names and effect sizes, unknown qualitative sample and no longitudinal preference or retention result measured in the account.",
+      "context": "Amazon shopping app product experiment, as reported by a participant in the decision.",
+      "regions": [],
+      "methods": [
+        "online A/B test",
+        "post-test customer feedback"
+      ],
+      "frameworks_or_combinations": [
+        "behavior and reported experience reviewed jointly"
+      ],
+      "tools": [],
+      "signals": [
+        "abandonment",
+        "unmet need",
+        "measurement gap"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1720Z-O02",
+      "source_id": "S20261218T1720Z-S02",
+      "research_types": [
+        "product experimentation",
+        "applied research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "testing",
+        "decision-making"
+      ],
+      "technology_maturity": "reported practice",
+      "locator": "Trending Feed",
+      "evidence_kind": "firsthand product test report",
+      "observation": "GIPHY tested updating a trending feed with an expectation of little effect on clicks and better diversity. It found lower click-through and a reported statistically significant gain in diversity, and shipped the version because it judged that tradeoff worthwhile.",
+      "interpretation": "A launch can accept a negative movement in a headline metric if another objective carries decision weight; the tradeoff needs to be recorded explicitly.",
+      "limits": "Magnitude and decision threshold not published; adoption described by the team, not independently measured.",
+      "context": "GIPHY pre-search feed ranking.",
+      "regions": [],
+      "methods": [
+        "online A/B test",
+        "multi-metric evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "engagement and content-diversity comparison"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "tradeoff"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1720Z-O03",
+      "source_id": "S20261218T1720Z-S02",
+      "research_types": [
+        "product experimentation",
+        "applied research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "testing",
+        "decision-making"
+      ],
+      "technology_maturity": "reported practice",
+      "locator": "Computer Vision Search Signal",
+      "evidence_kind": "firsthand product test report",
+      "observation": "In a separate test the team added a computer-vision signal to search. It observed no statistically significant click-through change or positive movement in other business metrics and declined to ship the extra complexity.",
+      "interpretation": "No demonstrated benefit and additional complexity can be sufficient to reject implementation, even without proving an exactly zero effect.",
+      "limits": "No estimates, precision or test duration reported; distinct decision but same source and product team as the trending-feed case.",
+      "context": "GIPHY search ranking for GIFs.",
+      "regions": [],
+      "methods": [
+        "online A/B test"
+      ],
+      "frameworks_or_combinations": [
+        "benefit assessment plus maintenance/complexity check"
+      ],
+      "tools": [
+        "computer vision classifier"
+      ],
+      "signals": [
+        "abandonment",
+        "complexity cost"
+      ],
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1720Z-O04",
+      "source_id": "S20261218T1720Z-S03",
+      "research_types": [
+        "product experimentation",
+        "applied research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "testing",
+        "decision-making"
+      ],
+      "technology_maturity": "reported practice",
+      "locator": "00:16:38–00:19:42 (publisher transcript)",
+      "evidence_kind": "firsthand timestamped practitioner interview",
+      "observation": "Weigel distinguishes exposing some traffic during a test from keeping the change after it. She recalls a newer Booking.com product with a few thousand users a day, roughly 10,000–15,000 per test over a couple of weeks in the example, and discusses testing larger effects under that constraint.",
+      "interpretation": "A capacity-limited team's test scope may change; a timestamped account is a locator for experience and advice, not a surrogate for the experiment log.",
+      "limits": "Approximate recalled counts, no particular experiment outcome or power calculation independently checked. Playback and caption timing not verified.",
+      "context": "Product-design webinar using an earlier lower-traffic product as the contrast.",
+      "regions": [],
+      "methods": [
+        "randomized A/B testing",
+        "minimum-detectable-effect discussion"
+      ],
+      "frameworks_or_combinations": [
+        "separate trial exposure, observed effect and permanent rollout"
+      ],
+      "tools": [
+        "publisher webinar transcript"
+      ],
+      "signals": [
+        "resource constraint",
+        "workaround"
+      ],
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a non-platform example, such as a small service or membership organization that used follow-up with non-users before acting on positive transactional metrics."
+}
