@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1350Z",
+  "scheduled_for": "2026-12-18T13:50:00Z",
+  "recorded_at": "2026-12-18T13:51:24.553Z",
+  "note_path": "rounds/ongoing/2026-12-18/1350Z.md",
+  "status": "evidence",
+  "question": "What can researchers preserve when audio is unavailable, and what cannot be reconstructed from notes or artifacts?",
+  "queries": [
+    "qualitative interviews audio recording vs interview scripts notes comparative study handwritten notes non recording interviewer direct versus independent Rutakumwa",
+    "community research workshop recording not permitted field notes slides analysis qualitative methods non clinical independent study",
+    "investigación cualitativa no se grabaron entrevistas notas de campo privacidad equipo comunidad análisis metodología artículo",
+    "\"interviews were not audio recorded\" \"notes\" community organizers qualitative city planning social movement study",
+    "\"no se grabaron\" \"notas de campo\" entrevistas investigación movimientos comunidad español antropología artículo",
+    "\"not audio-recorded\" detailed notes community ecological knowledge interviews indigenous collaborative study methods field notes"
+  ],
+  "screened": [
+    {
+      "candidate": "Rutakumwa et al. Uganda repository record",
+      "url": "https://nru.uncst.go.ug/items/b50e1988-9a73-4ea2-a630-6b9cb3069657",
+      "reason": "Same paired comparison; publisher DOI registered once."
+    },
+    {
+      "candidate": "Englewood neighbourhood thesis",
+      "url": "https://knowledge.uchicago.edu/record/2453",
+      "reason": "Search lead only; full methods and sampling not opened in context."
+    },
+    {
+      "candidate": "Singapore participatory priority setting",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493761/",
+      "reason": "Search lead on two scribes and flip charts; not inspected in context or counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1350Z-S01",
+      "key": "doi:10.1177/1468794119884806",
+      "url": "https://journals.sagepub.com/doi/10.1177/1468794119884806",
+      "title": "Conducting in-depth interviews with and without voice recorders: a comparative analysis",
+      "type": "scientific publication",
+      "reporter_role": "Rwamahe Rutakumwa and colleagues, qualitative researchers including the interviewers",
+      "published": "2020",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods, comparative findings on content and structure, discussion and training context",
+      "access_limit": "Both outputs from same recorded encounter; not randomized effects of recorder presence or verbatim agreement",
+      "evidence_chain": "rutakumwa-uganda-script-transcript-comparison",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1350Z-S02",
+      "key": "doi:10.1177/2514848620975340",
+      "url": "https://journals.sagepub.com/doi/10.1177/2514848620975340",
+      "title": "Drawing on knowledge: Visual narrative analysis for critical environment and development research",
+      "type": "scientific publication",
+      "reporter_role": "Gregory L. Simon and colleagues, field researchers working with local NGOs",
+      "published": "2022",
+      "accessed": "2026-12-18",
+      "scope_read": "Fieldwork design, group roles, figure 4 exclusion, translation and coding steps; interpretation of drawings",
+      "access_limit": "Interpretation of drawings and retained notes only; no recording of clarification or navigation validation",
+      "evidence_chain": "simon-wee-chatti-anderson-india-visual-narratives",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1350Z-S03",
+      "key": "doi:10.1186/s42854-024-00070-6",
+      "url": "https://link.springer.com/article/10.1186/s42854-024-00070-6",
+      "title": "What factors enable or limit the role of intermediaries in strengthening transformative capacities? Case studies of intermediaries in two Cambodian cities",
+      "type": "scientific publication",
+      "reporter_role": "Fiona Nicole Lord, Jason Prior and Monique Retamal, urban sustainability case-study researchers",
+      "published": "2025-01-20",
+      "accessed": "2026-12-18",
+      "scope_read": "Data collection, analysis, sample structure, mixed recording circumstances and case context",
+      "access_limit": "No count of unrecorded interviews or comparison of analytic yield by capture mode",
+      "evidence_chain": "lord-prior-retamal-cambodia-urban-intermediaries",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1350Z-O01",
+      "source_id": "S20261218T1350Z-S01",
+      "locator": "Methods and Discussion",
+      "evidence_kind": "paired content comparison",
+      "observation": "Two experienced Uganda interviewers wrote scripts soon after interviewing without using the recording. In 60 same-interview comparisons with separately produced transcripts, authors found similar coverage of focal themes but transcripts about twice as long on average and scripts grouped material by topic.",
+      "interpretation": "Immediate scripts can support thematic work; they preserve a different ordering and should not be mistaken for verbatim dialogue or time-aligned evidence.",
+      "limits": "Same recorded sessions in both formats, different translators/writers and experienced interviewers; does not test the effect of recorder presence.",
+      "context": "Rural Uganda qualitative health research; comparison uses English renderings of Luganda interviews",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "Luganda",
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "methods evaluation"
+      ],
+      "activities": [
+        "note expansion",
+        "comparison"
+      ],
+      "methods": [
+        "paired transcript and script comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "field notes",
+        "audio recorder"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": "established in reported setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1350Z-O02",
+      "source_id": "S20261218T1350Z-S02",
+      "locator": "Field methods, Figure 4 and translation paragraph",
+      "evidence_kind": "documented artifact selection",
+      "observation": "Indian field teams recorded participants' clarifications in handwritten notes. Five of 25 route drawings were excluded because labels or interpretive cues were absent. English translations of Telugu and Kannada labels were checked with other native speakers and field notes from two authors.",
+      "interpretation": "A participant artifact can remain the source when paired with its explanation. An unexplained drawing is not readily rescued by software interpretation.",
+      "limits": "Drawings included personal accounts and accounts based on others' experiences; no proof of exact routes, verbatim statements or representativeness.",
+      "context": "Fuelwood collection visual narratives across two NGO projects in southern India",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "Telugu",
+        "Kannada",
+        "English"
+      ],
+      "research_types": [
+        "participatory research",
+        "environment and development"
+      ],
+      "activities": [
+        "artifact elicitation",
+        "translation",
+        "adjudication"
+      ],
+      "methods": [
+        "participatory drawing",
+        "member checking",
+        "constant comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper drawings",
+        "field notes",
+        "spreadsheet"
+      ],
+      "signals": [
+        "workaround",
+        "abandonment"
+      ],
+      "technology_maturity": "established in reported setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1350Z-O03",
+      "source_id": "S20261218T1350Z-S03",
+      "locator": "Data collection and Data analysis",
+      "evidence_kind": "reported mixed capture workflow",
+      "observation": "In two Cambodian cities, some official interviews were not audio-recorded due to sensitivity. Interviewer and assistant notes were merged, then checked by a translator. Recorded interviews and focus-group reports were transcribed; analysis also used translated written group notes and documentary material.",
+      "interpretation": "One corpus can contain both capture modes without making their claims or traceability equivalent. Contributor roles and the translation check are important provenance.",
+      "limits": "55 interviews in total, but the article does not give the count of unrecorded interviews or establish agreement with a transcript.",
+      "context": "Urban sustainability and sanitation case studies in Battambang and Sihanoukville",
+      "regions": [
+        "Cambodia"
+      ],
+      "languages": [
+        "Khmer",
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "case study"
+      ],
+      "activities": [
+        "interviewing",
+        "note reconciliation",
+        "translation",
+        "coding"
+      ],
+      "methods": [
+        "semistructured interviews",
+        "focus group",
+        "document analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "NVivo",
+        "field notes"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "established in reported setting",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a timestamped practitioner account on an unrelated planning or methods task; if transcript access still fails, shift to a public project review with independently dated actions or corrections."
+}
