@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1100Z",
+  "scheduled_for": "2026-12-18T11:00:00Z",
+  "recorded_at": "2026-12-18T11:01:27.786Z",
+  "note_path": "rounds/ongoing/2026-12-18/1100Z.md",
+  "status": "evidence",
+  "question": "When is imperfect OCR usable for historical research, and when does it undermine the inference?",
+  "queries": [
+    "historical newspaper OCR correction impact search historians phrase retrieval original scans empirical study using corrected OCR historical newspaper archives \"search\"",
+    "how OCR errors affect historical newspaper research search political historical documents historical correction digital humanities empirical study",
+    "hemeroteca digital OCR errores búsqueda periódicos históricos experiencia investigación OCR español corpus metodología evaluación búsqueda",
+    "\"Are Searches in OCR-generated Archives Trustworthy\" PDF Franz newspapers 18 advertisements author full text",
+    "historical newspaper OCR corrected uncorrected search impact research effects measured text mining Hill Hengchen 2019 primary full text OCR",
+    "ocr hemeroteca digital historica \"búsqueda\" estudio evaluación corrección prensa historia España OCR método",
+    "Hill Hengchen 2019 Quantifying impact dirty OCR historical text scholarly open PDF topic models corpus word frequencies noise results doi"
+  ],
+  "screened": [
+    {
+      "candidate": "Burchardt publisher and author copies",
+      "url": "https://doi.org/10.1515/jbwg-2023-0003",
+      "reason": "Same 11-archive sample; counted once."
+    },
+    {
+      "candidate": "Filling in the Blanks: historical newspapers for auction data",
+      "url": "https://doi.org/10.1007/978-3-032-02014-7_9",
+      "reason": "Useful worked-context lead, but its quoted OCR warnings include Burchardt and were not counted as independent measurements."
+    },
+    {
+      "candidate": "Spanish newspaper OCR search leads",
+      "reason": "No separately verified worked primary assessment was retained; one included comparative study sampled a Spanish archive."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1100Z-S01",
+      "key": "doi:10.1515/jbwg-2023-0003",
+      "url": "https://www.burchardt.name/wp-content/uploads/2023/08/jbwg_2023_0003_Joergen_Burchardt.pdf",
+      "title": "Are Searches in OCR-generated Archives Trustworthy? An Analysis of Digital Newspaper Archives",
+      "type": "scientific publication",
+      "reporter_role": "historical researcher conducting the archive comparison",
+      "published": "2023",
+      "accessed": "2026-12-18",
+      "scope_read": "Sections 4–7, sampling, archive selection, body-text error and advertisement contrast.",
+      "access_limit": "One prominent title per archive, body-text focused; advertisements were illustrated rather than sampled comparably.",
+      "evidence_chain": "burchardt-11-historical-newspaper-archive-ocr-comparison",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1100Z-S02",
+      "key": "doi:10.1093/llc/fqz024",
+      "url": "https://kar.kent.ac.uk/90143/1/Hill_Hengchen_OCR_ECCO_postprint.pdf",
+      "title": "Quantifying the impact of dirty OCR on historical text analysis: Eighteenth Century Collections Online as a case study",
+      "type": "scientific publication",
+      "reporter_role": "digital humanities researchers comparing their own analysis output across corpora",
+      "published": "2019",
+      "accessed": "2026-12-18",
+      "scope_read": "Data, vector space modelling, authorial attribution, Figure 14, Table 4 and Section 3 on analysis.",
+      "access_limit": "Matched historical corpus subset, reference text and eligibility filters specific to study; no new tests run.",
+      "evidence_chain": "hill-hengchen-ecco-keyed-versus-ocr-corpora",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "historical",
+        "evaluative",
+        "quantitative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "tested with historical digitized collections",
+      "id": "S20261218T1100Z-O01",
+      "source_id": "S20261218T1100Z-S01",
+      "locator": "§4; §§6–7; Figure 4",
+      "evidence_kind": "measured archive sample",
+      "context": "Historical newspaper search across 11 archives in Europe and the United States",
+      "regions": [
+        "multi-country"
+      ],
+      "languages": [],
+      "activities": [
+        "archive search",
+        "quality review"
+      ],
+      "methods": [
+        "visual sampling against page scans"
+      ],
+      "tools": [
+        "archive search interfaces",
+        "OCR text",
+        "page images"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "observation": "The researcher compared visible body text on page images with OCR from one prominent title per archive. Average body-text word error was 18% in this sample. An advertisement sample performed worse but did not undergo the same depth of sampling.",
+      "interpretation": "A search with no hits cannot establish absence, especially for exact names, rare wording or period comparisons where quality varies.",
+      "limits": "This is a historical corpus word-error result, not a universal exact-query failure rate or a current assessment of these services.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "historical",
+        "evaluative",
+        "quantitative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "tested with historical digitized collections",
+      "id": "S20261218T1100Z-O02",
+      "source_id": "S20261218T1100Z-S02",
+      "locator": "Data; Authorial Attribution; Figure 14 and Table 4",
+      "evidence_kind": "measured comparison",
+      "context": "Matched Eighteenth Century Collections Online text versions, chiefly English print",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "corpus alignment",
+        "authorship comparison",
+        "quality review"
+      ],
+      "methods": [
+        "keyed text comparison",
+        "authorship attribution"
+      ],
+      "tools": [
+        "ECCO OCR",
+        "Text Creation Partnership transcription",
+        "Stylo"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "observation": "Some author-attribution tests stayed useful with imperfect OCR and improved little beyond the authors' reported quality band. They excluded cases in which the matched keyed baseline attribution failed. The word-neighbor examples still showed failures for words affected by historical typeforms.",
+      "interpretation": "What counts as usable differs between aggregate analysis and exact term or passage claims. Record the eligible test set and intended use before choosing a correction effort.",
+      "limits": "Study-specific F1 and baseline exclusions; do not turn observed plateaus into a general threshold or assume keyed text is flawless.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an archivist or recipient historian who checked a specific missing source using images or revised indexing, and record which claim changed rather than just the OCR score."
+}
