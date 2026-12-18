@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1600Z",
+  "scheduled_for": "2026-12-18T16:00:00Z",
+  "recorded_at": "2026-12-18T16:01:35.026Z",
+  "note_path": "rounds/ongoing/2026-12-18/1600Z.md",
+  "status": "evidence",
+  "question": "When official labour surveys change, what is published as comparable, backcast, or deliberately kept separate?",
+  "queries": [
+    "labour force survey parallel series not merged methodological break pilot national statistics adopted comparison France Spain Brazil job survey",
+    "encuesta fuerza de trabajo cambio metodología no comparable series paralelo publicación INE Chile Colombia encuesta empleo",
+    "enquête emploi rupture de série collecte en parallèle pilote Insee institut statistique méthode non comparabilité document",
+    "household survey transition parallel old new series not combined official national statistical agency August 2024 labor force survey publication",
+    "site:ine.gob.cl ENE 2010 series no comparables empalme 1986 nueva encuesta nacional empleo series comparabilidad Chile",
+    "site:dane.gov.co \"empalme\" GEIH 2005 2018 2021 serie desocupados 2010 factores meses paralela noviembre 2022"
+  ],
+  "screened": [
+    {
+      "candidate": "Insee English version",
+      "url": "https://www.insee.fr/en/statistiques/5412790",
+      "reason": "Same Insee analysis, not a second source."
+    },
+    {
+      "candidate": "DANE GEIH 2023 metadata",
+      "url": "https://microdatos.dane.gov.co/index.php/catalog/782/study-description",
+      "reason": "Used to locate documentation and confirm dissemination of adjusted series; same survey transition chain."
+    },
+    {
+      "candidate": "ILO modelled estimates",
+      "url": "https://ilostat.ilo.org/databases/iloest/description/",
+      "reason": "Not inspected to a decision about a specific series; not counted."
+    },
+    {
+      "candidate": "Eurostat quality report 2023–2024",
+      "url": "https://ec.europa.eu/eurostat/documents/7870049/24632231/KS-01-26-057-EN-N.pdf",
+      "reason": "Institutional pointer for flagging breaks; not read to a distinct country case."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1600Z-S01",
+      "key": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/metodologia/diseno/metodologia-ene-2020.pdf",
+      "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/metodologia/diseno/metodologia-ene-2020.pdf",
+      "title": "Documento metodológico: Encuesta Nacional de Empleo",
+      "type": "national statistical methodology",
+      "reporter_role": "INE-Chile staff",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Survey history, survey dissemination, comparability and microdata access notes (p. 132 of document).",
+      "access_limit": "Does not rule out research attempts at harmonization or verify response to older-data requests.",
+      "evidence_chain": "ine-chile-ene-2010-break",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1600Z-S02",
+      "key": "https://www.insee.fr/fr/statistiques/5402123",
+      "url": "https://www.insee.fr/fr/statistiques/5402123",
+      "title": "L’enquête Emploi se rénove en 2021",
+      "type": "national statistical analysis",
+      "reporter_role": "Insee labour survey and methods team",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Pilot design, employment and unemployment estimates, and inset on backcasting.",
+      "access_limit": "Aggregate pilot contrast cannot isolate all redesign effects; historical adjusted values not new observations.",
+      "evidence_chain": "insee-lfs-2021-break-and-backcast",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1600Z-S03",
+      "key": "https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/Empalme_%20GEIH_%202005-2018.pdf",
+      "url": "https://www.dane.gov.co/files/investigaciones/boletines/ech/ech/Empalme_%20GEIH_%202005-2018.pdf",
+      "title": "Empalme de series GEIH: marcos 2005 y 2018",
+      "type": "official statistical transition note",
+      "reporter_role": "DANE labour survey and statistical methods team",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Parallel survey overview, monthly employment bridge, and treatment of unemployment and outside-labour-force totals.",
+      "access_limit": "No independent recomputation or audit of subgroup comparability.",
+      "evidence_chain": "dane-geih-2018-frame-bridge",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1600Z-O01",
+      "source_id": "S20261218T1600Z-S01",
+      "research_types": [
+        "official statistics",
+        "quantitative"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "Historical overview and public-data usage notes, p. 132",
+      "evidence_kind": "documented release and comparability decision",
+      "observation": "INE marks the post-redesign ENE from the January–March 2010 moving quarter as not comparable to earlier series because of major conceptual and methodological revisions. It makes the current series downloadable and describes a separate request process for microdata extending back to the December–February quarter associated with 1986.",
+      "interpretation": "Withdrawal of comparability need not mean deleting older evidence. Access route and permitted comparisons are separate metadata.",
+      "limits": "No search for every unofficial bridge or direct verification of processing an access request.",
+      "context": "Official Chilean national employment survey.",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "activities": [
+        "survey production",
+        "series dissemination"
+      ],
+      "methods": [
+        "household labour survey",
+        "series-break documentation"
+      ],
+      "frameworks_or_combinations": [
+        "preserved legacy records with explicit break"
+      ],
+      "tools": [],
+      "signals": [
+        "comparability warning",
+        "existing solution"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1600Z-O02",
+      "source_id": "S20261218T1600Z-S02",
+      "research_types": [
+        "official statistics",
+        "quantitative"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "2020 pilot, Figure 1 and backcasting inset",
+      "evidence_kind": "parallel survey measurement and official adjustment",
+      "observation": "Insee ran the old survey and a pilot of the new survey over five quarters. On the 2020 average, the new measure put the 15–64 employment rate 0.8 percentage points higher; the unemployment rate was unchanged even though the share of unemployed in the broader 15–64 population rose 0.1 point. The agency used the overlap to estimate historical backcasts, generally with an anchor coefficient and with special treatment of parental leave.",
+      "interpretation": "A difference in published levels can come from instrument design and a changed denominator; a backcast is a model-based series, not retroactive observation.",
+      "limits": "The agency did not isolate all contributions of online response versus protocol and questionnaire. A coefficient anchored in overlap is an assumption when transported back in time.",
+      "context": "French labour force survey redesign.",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "activities": [
+        "parallel collection",
+        "measurement comparison",
+        "backcasting"
+      ],
+      "methods": [
+        "parallel survey",
+        "ratio bridging"
+      ],
+      "frameworks_or_combinations": [
+        "overlap-based bridge with indicator-specific exceptions"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "comparability concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1600Z-O03",
+      "source_id": "S20261218T1600Z-S03",
+      "research_types": [
+        "official statistics",
+        "quantitative"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "Parallel collection and Metodología de empalme, steps 2–4",
+      "evidence_kind": "documented official series-bridging procedure",
+      "observation": "DANE ran the older and newer GEIH frames in parallel in 2021. It used the gap to construct monthly adjustments that phase in across January 2010 to December 2020 for employment, retained the older-frame unemployed population because the frame effect was not considered substantial, and recomputed the outside-labour-force total as the residual.",
+      "interpretation": "Bridging can be indicator-selective: adjusted, retained and derived cells can coexist in one release and require different provenance.",
+      "limits": "Not an independent test of the chosen transition shape, or proof of unchanged unemployment at every subgroup level.",
+      "context": "Colombian household labour-force survey, old 2005 and 2018 sample frames.",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "activities": [
+        "parallel collection",
+        "calibration",
+        "series dissemination"
+      ],
+      "methods": [
+        "parallel-frame comparison",
+        "staged monthly bridging",
+        "residual calculation"
+      ],
+      "frameworks_or_combinations": [
+        "selective series bridge anchored to an overlap year"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "comparability concern"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an external user of historical series who documents an analysis changed by a release break, or rotate to a private-sector longitudinal measure with missing comparability metadata."
+}
