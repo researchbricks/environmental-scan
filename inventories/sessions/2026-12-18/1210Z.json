@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1210Z",
+  "scheduled_for": "2026-12-18T12:10:00Z",
+  "recorded_at": "2026-12-18T12:10:37.114Z",
+  "note_path": "rounds/ongoing/2026-12-18/1210Z.md",
+  "status": "evidence",
+  "question": "When is an ephemeral research notebook useful, and when does the same browser interface hide where work is saved?",
+  "queries": [
+    "site:github.com research reproducibility user switched Binder failed workshop teaching moved Colab experience binderhub workshop",
+    "site:discourse.jupyter.org binder workshop participants failed switched colab timed out training research",
+    "site:youtube.com reproducibility research binder computing workshop lessons learned failed workshop jupyter transcript timestamps",
+    "site:discourse.jupyter.org binder workshop successfully ran participants binderhub prebuilt reports concurrency teaching"
+  ],
+  "screened": [
+    {
+      "candidate": "CodeRefinery September 2025 Jupyter workshop video",
+      "url": "https://www.youtube.com/watch?v=FGqz5_Do3Og",
+      "reason": "Publisher description identifies a Binder demo at 1:06:58, but direct video view failed and no captions were read. Locator is a lead, not evidence."
+    },
+    {
+      "candidate": "LBNL Materials Project workshop",
+      "url": "https://discourse.jupyter.org/t/mp-workshop-on-mybinder/1714",
+      "reason": "Read dry run, risk and fallback; no follow-up showing which platform ran live."
+    },
+    {
+      "candidate": "NEUBIAS image-processing training",
+      "url": "https://discourse.jupyter.org/t/using-mybinder-org-for-a-neubias-event-with-large-attendance/4294",
+      "reason": "Read organiser's Binder/Colab preparation; attendance and execution not documented in thread."
+    },
+    {
+      "candidate": "Using Binder during a workshop (2024)",
+      "url": "https://discourse.jupyter.org/t/using-binder-during-a-workshop/28498",
+      "reason": "Read historic service caution and alternatives; no final platform or outcome reported."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1210Z-S01",
+      "key": "https://discourse.jupyter.org/t/binder-workshop-sun-july-21-9-am-to-1-pm-swiss-time-50-users/1731",
+      "url": "https://discourse.jupyter.org/t/binder-workshop-sun-july-21-9-am-to-1-pm-swiss-time-50-users/1731",
+      "title": "Binder workshop Sun. July 21, 9 am to 1 pm Swiss time: ~50 users",
+      "type": "public support discussion",
+      "reporter_role": "computational-workflows workshop organiser and Binder community respondents",
+      "published": "2019-07-19",
+      "accessed": "2026-12-18",
+      "scope_read": "Posts 1–6, plan, replies and organiser's post-event update",
+      "access_limit": "Self-report; no individual launch or learning telemetry",
+      "evidence_chain": "ismb-eccb-binder-workshop-2019",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1210Z-S02",
+      "key": "https://discourse.jupyter.org/t/jupyterlab-browser-crashed-where-are-my-files/12692",
+      "url": "https://discourse.jupyter.org/t/jupyterlab-browser-crashed-where-are-my-files/12692",
+      "title": "JupyterLab browser crashed... where are my files?",
+      "type": "public support discussion",
+      "reporter_role": "notebook user building a probability model, Jupyter community respondents",
+      "published": "2022-01-21",
+      "accessed": "2026-12-18",
+      "scope_read": "Posts 1–4, original report, search attempt and differentiation of local and temporary deployments",
+      "access_limit": "No original notebook, session logs, or follow-up confirming recovery",
+      "evidence_chain": "binder-notebook-crash-12692",
+      "related_ids": [
+        "S20261218T1210Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T1210Z-S03",
+      "key": "https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268",
+      "url": "https://discourse.jupyter.org/t/getting-your-notebook-after-your-binder-has-stopped/3268",
+      "title": "Getting your notebook after your Binder has stopped",
+      "type": "public support discussion",
+      "reporter_role": "Binder maintainer announcing and illustrating a recovery extension",
+      "published": "2020-02-07",
+      "accessed": "2026-12-18",
+      "scope_read": "Post 1 and replies 2–7, download, cache restore sequence and interface discussion",
+      "access_limit": "Contemporary maintainer account; no recent deployment test or independent confirmation of recovery after browser crash",
+      "evidence_chain": "jupyter-offlinenotebook-recovery-extension",
+      "related_ids": [
+        "S20261218T1210Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1210Z-O01",
+      "source_id": "S20261218T1210Z-S01",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods training"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "available at time of report",
+      "locator": "Posts 1 and 6",
+      "evidence_kind": "firsthand workshop outcome",
+      "observation": "The organiser reported that 45 attendees used Binder and that some launches were slow while new builds were created, but reported no blocking issue.",
+      "interpretation": "A shared ephemeral service can be sufficient for a bounded tutorial even if startup is not instantaneous.",
+      "limits": "One reported event; no timing distribution, individual success rate or agreement about current capacity.",
+      "context": "Scheduled reproducible computational workflows workshop at ISMB/ECCB 2019",
+      "regions": [
+        "Switzerland"
+      ],
+      "activities": [
+        "training",
+        "running shared notebooks"
+      ],
+      "methods": [],
+      "tools": [
+        "mybinder.org",
+        "Jupyter"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1210Z-O02",
+      "source_id": "S20261218T1210Z-S02",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "available at time of report",
+      "locator": "Posts 1–4",
+      "evidence_kind": "firsthand failed retrieval and community diagnosis",
+      "observation": "A model builder said Safari crashed after saving untitled.ipynb and that opening/saving a new file and searching local workspace data did not recover the old one. A responder inferred from the URL that the user had worked in a temporary Binder instance rather than locally.",
+      "interpretation": "A visible Save action can leave the destination and lifetime ambiguous; autosave and persistence of that destination are different properties.",
+      "limits": "No final recovery, incident cause or reproductive test. The respondent's diagnosis is not verified by logs.",
+      "context": "Browser notebook work on a probability model, with a stated deadline",
+      "regions": [],
+      "activities": [
+        "model building",
+        "saving",
+        "recovery"
+      ],
+      "methods": [
+        "probability modeling"
+      ],
+      "tools": [
+        "Safari",
+        "JupyterLab",
+        "mybinder.org"
+      ],
+      "signals": [
+        "concern",
+        "unmet need"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1210Z-O03",
+      "source_id": "S20261218T1210Z-S03",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "available at time of report",
+      "locator": "Post 1, download and browser-storage sections",
+      "evidence_kind": "maintainer implementation report",
+      "observation": "A Binder maintainer reported that the notebook extension could download after server loss if the tab was still open, and demonstrated saving a notebook to browser storage and restoring that earlier version. The demonstration explicitly skipped restarting Binder.",
+      "interpretation": "That mitigation targets loss of a running server or a copy cached in advance; it does not establish automatic persistence of unsaved edits after a crash.",
+      "limits": "Maintainer demonstration; not independently run, and does not establish coverage across configurations or all filesystem artifacts.",
+      "context": "MyBinder workshop and course interruptions, notebook document recovery",
+      "regions": [],
+      "activities": [
+        "saving",
+        "recovery"
+      ],
+      "methods": [],
+      "tools": [
+        "jupyter-offlinenotebook",
+        "browser storage",
+        "mybinder.org"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a return-to-work adoption decision in a small creative or independent research team, preferably with a verifiable video transcript or an explicitly recorded software switch."
+}
