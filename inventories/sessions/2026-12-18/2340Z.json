@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2340Z",
+  "scheduled_for": "2026-12-18T23:40:00Z",
+  "recorded_at": "2026-12-18T23:40:59.329Z",
+  "note_path": "rounds/ongoing/2026-12-18/2340Z.md",
+  "status": "evidence",
+  "question": "When museum researchers test labels and displays, how do they tell what visitors stopped for, what they understood, and what the design team changed?",
+  "queries": [
+    "museum exhibit label visitor research prototype observation revised label study timing stopped family exhibits formative evaluation report",
+    "evaluación formativa museo visitantes etiquetas prototipo observación exposición cartelas estudio",
+    "museum exhibit label visitor study visitors without labels control do not read successful alternative text interpretation museum evaluation"
+  ],
+  "screened": [
+    {
+      "candidate": "Australian Museum: Writing Text and Labels",
+      "url": "https://australian.museum/learn/teachers/learning/writing-text-and-labels/",
+      "reason": "Secondary practice resource, not a new primary evaluation here."
+    },
+    {
+      "candidate": "Gallery changes and viewing time",
+      "url": "https://doi.org/10.1177/0013916593256006",
+      "reason": "Potential alternate explanation based on placement; not counted without fuller inspection."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2340Z-S01",
+      "key": "https://www.museoschile.gob.cl/sites/www.museoschile.gob.cl/files/images/articles-90034_archivo_01.pdf",
+      "url": "https://www.museoschile.gob.cl/sites/www.museoschile.gob.cl/files/images/articles-90034_archivo_01.pdf",
+      "title": "Evaluación Formativa: Museo Arqueológico de La Serena",
+      "type": "primary museum formative study",
+      "reporter_role": "Chilean national museums exhibitions and studies teams",
+      "published": "2019",
+      "accessed": "2026-12-18",
+      "scope_read": "Intro, pp. 4–5; conclusions on form and content pp. 63–67",
+      "access_limit": "Prototype report; final installed labels and samples across stages not independently matched",
+      "evidence_chain": "la-serena-formative-2018-museography",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2340Z-S02",
+      "key": "https://www.exploratorium.edu/sites/default/files/pdfs/Pulley_Table_V1_3_vdrp_04.pdf",
+      "url": "https://www.exploratorium.edu/sites/default/files/pdfs/Pulley_Table_V1_3_vdrp_04.pdf",
+      "title": "Pulley Table: Formative Evaluation Report",
+      "type": "primary museum formative study",
+      "reporter_role": "Joshua Gutwill, Exploratorium visitor researcher",
+      "published": "2004-01-14",
+      "accessed": "2026-12-18",
+      "scope_read": "Goals, methods, Table 2, Table 3, and summary of label comparison",
+      "access_limit": "Draft; exit interviews collected but not available in this report",
+      "evidence_chain": "exploratorium-pulley-table-formative-2004",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2340Z-S03",
+      "key": "https://www.informalscience.org/wp-content/uploads/2020/04/2019_RKA_Corning_NewGlassNow_Summative_ReportandPresentation.pdf",
+      "url": "https://www.informalscience.org/wp-content/uploads/2020/04/2019_RKA_Corning_NewGlassNow_Summative_ReportandPresentation.pdf",
+      "title": "New Glass Now: Summative Evaluation",
+      "type": "primary commissioned visitor research",
+      "reporter_role": "RK&A evaluators, reporting observed visitors and interview groups",
+      "published": "2019",
+      "accessed": "2026-12-18",
+      "scope_read": "Label result and discussion p. 6; tracking and interview methodology pp. 7–8",
+      "access_limit": "No common participant links between temporally separate observation and interview samples",
+      "evidence_chain": "corning-new-glass-now-visitor-study-2019",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2340Z-O01",
+      "source_id": "S20261218T2340Z-S01",
+      "locator": "Introduction and design, pp. 4–5",
+      "evidence_kind": "reported test selection",
+      "observation": "After an expert review of the proposed permanent exhibition, staff tested visitors’ existing knowledge about five topics and selected two prototype cases because their core messages were thought particularly difficult to convey.",
+      "interpretation": "Expert risk selection can focus formative research; it is not neutral coverage of all exhibit cases.",
+      "limits": "Two of twenty cases were prototyped; no claim about the full exhibition.",
+      "context": "Museum exhibit design",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "formative evaluation"
+      ],
+      "activities": [
+        "sampling",
+        "prototyping"
+      ],
+      "methods": [
+        "expert review",
+        "visitor elicitation"
+      ],
+      "frameworks_or_combinations": [
+        "two-stage formative study"
+      ],
+      "tools": [
+        "prototype cases"
+      ],
+      "signals": [
+        "existing practice",
+        "coverage limit"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2340Z-O02",
+      "source_id": "S20261218T2340Z-S01",
+      "locator": "Conclusions pp. 64–66",
+      "evidence_kind": "participant reports and proposed revision",
+      "observation": "For the quantity-of-information item, 20% disagreed it was sufficient, but comments included both too much and too little. Staff proposed adding more consistent time references. Open answers were used to spot themes that were and were not apparent to visitors.",
+      "interpretation": "A common negative rating can mask opposite problems. Free-text reasons and the intended change should stay linked but distinct.",
+      "limits": "Questioned visitors’ reported understanding is not verified learning and a proposed revision is not an installed one.",
+      "context": "Museum exhibit design",
+      "regions": [
+        "Chile"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "formative evaluation"
+      ],
+      "activities": [
+        "interpretation",
+        "design revision"
+      ],
+      "methods": [
+        "open answers",
+        "ratings"
+      ],
+      "frameworks_or_combinations": [
+        "prototype feedback"
+      ],
+      "tools": [
+        "survey"
+      ],
+      "signals": [
+        "disagreement",
+        "proposed change"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2340Z-O03",
+      "source_id": "S20261218T2340Z-S02",
+      "locator": "Methods, Tables 2–3",
+      "evidence_kind": "comparison and missing evidence",
+      "observation": "The team coded video of 45 visitor groups using the first version and 59 using version three. Median holding time increased from 39 to 90 seconds, but the newer version also added two stations and more objects. The exit interviews were not available in this draft.",
+      "interpretation": "Dwell time can flag a useful comparison without identifying which change mattered or what visitors took away.",
+      "limits": "Different dates, physical layouts and activities; no matched exit evidence in this document.",
+      "context": "Interactive science museum",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "formative evaluation"
+      ],
+      "activities": [
+        "tracking",
+        "comparison"
+      ],
+      "methods": [
+        "video coding",
+        "timing"
+      ],
+      "frameworks_or_combinations": [
+        "version comparison"
+      ],
+      "tools": [
+        "recordings"
+      ],
+      "signals": [
+        "missing interview evidence"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2340Z-O04",
+      "source_id": "S20261218T2340Z-S02",
+      "locator": "Summary of label comparison",
+      "evidence_kind": "reported mostly null result",
+      "observation": "In the reported label-versus-no-label comparison, labels made little difference on the variables measured, except that more groups used the music box when labels were present.",
+      "interpretation": "A change can help a particular activity without moving a broad engagement measure.",
+      "limits": "Prototype-specific result; no claim about comprehension or effects of all labels.",
+      "context": "Interactive science museum",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "formative evaluation"
+      ],
+      "activities": [
+        "testing"
+      ],
+      "methods": [
+        "label comparison",
+        "observation"
+      ],
+      "frameworks_or_combinations": [
+        "prototype comparison"
+      ],
+      "tools": [
+        "labels",
+        "recordings"
+      ],
+      "signals": [
+        "mixed result",
+        "counterexample"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2340Z-O05",
+      "source_id": "S20261218T2340Z-S03",
+      "locator": "Finding 4 and methodology, pp. 6–8",
+      "evidence_kind": "observed behavior, reported confusion and proposed explanation",
+      "observation": "Evaluators report an average of three label uses in ten stops. They observed some visitors bending to read labels, and later interviewed groups that included visitors reporting confusion. They suggested placement or discomfort might contribute.",
+      "interpretation": "What the observer sees, what a visitor says and what explains the difference are separate claims. Small numbers of critical comments can inform follow-up without implying prevalence.",
+      "limits": "Tracking and interviews ran in different months. No placement change was tested and discomfort was a proposed explanation.",
+      "context": "Temporary glass museum exhibition",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "summative evaluation"
+      ],
+      "activities": [
+        "timing",
+        "interviewing"
+      ],
+      "methods": [
+        "unobtrusive observation",
+        "in-depth interviews"
+      ],
+      "frameworks_or_combinations": [
+        "post-opening evaluation"
+      ],
+      "tools": [
+        "stopwatch",
+        "tracking sheet"
+      ],
+      "signals": [
+        "reported concern",
+        "proposed explanation"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    }
+  ],
+  "next_gap": "Seek a published label placement iteration with matched observer and interview records and a verified installed change, preferably at a small non-English venue."
+}
