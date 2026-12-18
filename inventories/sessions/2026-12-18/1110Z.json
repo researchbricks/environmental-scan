@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1110Z",
+  "scheduled_for": "2026-12-18T11:10:00Z",
+  "recorded_at": "2026-12-18T11:11:22.777Z",
+  "note_path": "rounds/ongoing/2026-12-18/1110Z.md",
+  "status": "evidence",
+  "question": "What can a research commissioner conclude when a promising pilot and a trial of the scalable delivery model disagree?",
+  "queries": [
+    "Education Endowment Foundation Switch On Reading efficacy effectiveness trial scale commissioning evaluator report second trial training 2017 EEF",
+    "evaluation commissioning decision education programme efficacy effectiveness EEF scale positive trial recipient schools tutoring Catch Up Literacy Switch On Reading research report",
+    "évaluation expérimentation éducation conduite commanditaire mise à l'échelle programme lecture résultats évaluation Éducation nationale étude",
+    "Education Endowment Foundation evaluation scale efficacy effectiveness replicated success reading programme one to one FFT reciprocal reading effectiveness efficacy trial result EEF"
+  ],
+  "screened": [
+    {
+      "candidate": "EEF project summaries and report mirrors",
+      "reason": "Summary pages corroborate commissioning context and provide access to the evaluator PDFs, not additional outcome studies."
+    },
+    {
+      "candidate": "Catch Up Literacy effectiveness report",
+      "url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/catch-up-literacy-effectiveness-trial",
+      "reason": "Related programme but not needed to interpret the deliberate contrast; no additional result recorded."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1110Z-S01",
+      "key": "url:https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/switch-on-reading/",
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/EEF_Project_Report_SwitchOnReading.pdf",
+      "title": "Switch-on Reading: efficacy evaluation",
+      "type": "commissioned evaluation report",
+      "reporter_role": "independent evaluation team reporting to the Education Endowment Foundation",
+      "published": "2013",
+      "accessed": "2026-12-18",
+      "scope_read": "Executive summary and Table 1, developer-led training and interpretation limits.",
+      "access_limit": "One local-authority efficacy design; not evidence on scaled delivery.",
+      "evidence_chain": "switch-on-reading-original-efficacy-trial",
+      "related_ids": [
+        "S20261218T1110Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1110Z-S02",
+      "key": "url:https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/switch-on-effectiveness-trial",
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/EEF_Project_Report_Switchon_Effectiveness.pdf",
+      "title": "Switch-on Effectiveness Trial",
+      "type": "commissioned evaluation report",
+      "reporter_role": "independent evaluation team reporting to the Education Endowment Foundation",
+      "published": "2017-05",
+      "accessed": "2026-12-18",
+      "scope_read": "NatCen report pp. 4–5 executive summary and outcome table; commissioning aim and limitations; sponsor summary.",
+      "access_limit": "Different age, implementers, comparison provision and test; not an isolated comparison of training models.",
+      "evidence_chain": "switch-on-reading-2015-16-effectiveness-trial",
+      "related_ids": [
+        "S20261218T1110Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1110Z-S03",
+      "key": "url:https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/fft-reciprocal-reading-2023-24-trial",
+      "url": "https://files.eric.ed.gov/fulltext/ED680981.pdf",
+      "title": "Reciprocal Reading effectiveness trial",
+      "type": "commissioned evaluation report",
+      "reporter_role": "independent evaluation team reporting to the Education Endowment Foundation",
+      "published": "2026",
+      "accessed": "2026-12-18",
+      "scope_read": "Executive summary and primary outcome table; implementation constraints and study rationale.",
+      "access_limit": "Estimate uncertain and some comparison schools used programme components; different programme from Switch-on.",
+      "evidence_chain": "fft-reciprocal-reading-2023-24-effectiveness-trial",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "evaluative",
+        "quantitative"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "evaluation commissioning",
+        "implementation comparison",
+        "outcome assessment"
+      ],
+      "methods": [
+        "randomized trial"
+      ],
+      "frameworks_or_combinations": [
+        "efficacy-to-effectiveness evaluation"
+      ],
+      "tools": [],
+      "technology_maturity": null,
+      "id": "S20261218T1110Z-O01",
+      "source_id": "S20261218T1110Z-S01",
+      "locator": "Executive summary and outcome table",
+      "evidence_kind": "measured trial outcome with implementation context",
+      "context": "Smaller Switch-on trial for pupils entering secondary school; developer led training",
+      "signals": [
+        "positive experience"
+      ],
+      "observation": "The efficacy report summarized a positive reading outcome equivalent to an estimated three months’ progress. The scope was deliberately developer-led and local.",
+      "interpretation": "A promising first test can justify commissioning a new study, not assuming delivery will transfer.",
+      "limits": "One local authority with developer oversight. The outcome is a study estimate, not literally measured months.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "research_types": [
+        "evaluative",
+        "quantitative"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "evaluation commissioning",
+        "implementation comparison",
+        "outcome assessment"
+      ],
+      "methods": [
+        "randomized trial"
+      ],
+      "frameworks_or_combinations": [
+        "efficacy-to-effectiveness evaluation"
+      ],
+      "tools": [],
+      "technology_maturity": null,
+      "id": "S20261218T1110Z-O02",
+      "source_id": "S20261218T1110Z-S02",
+      "locator": "Executive summary and Table 1; EEF sponsor summary",
+      "evidence_kind": "measured trial outcome with implementation context",
+      "context": "184-school Switch-on trial in primary schools with a distinct trainer group",
+      "signals": [
+        "unmet need",
+        "concern"
+      ],
+      "observation": "The commissioned effectiveness test estimated no additional reading progress relative to usual school practice; the process evaluation found some adaptation and positive staff perceptions.",
+      "interpretation": "Delivery, usual practice and the evaluation population need to be recorded separately to understand why the second result cannot be read as a mere software-style rerun.",
+      "limits": "Pupil age, training model, comparator, and testing conditions changed together. The design targeted a detectable effect of around three months’ progress; this is not evidence that every smaller effect is zero.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "evaluative",
+        "quantitative"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "evaluation commissioning",
+        "implementation comparison",
+        "outcome assessment"
+      ],
+      "methods": [
+        "randomized trial"
+      ],
+      "frameworks_or_combinations": [
+        "efficacy-to-effectiveness evaluation"
+      ],
+      "tools": [],
+      "technology_maturity": null,
+      "id": "S20261218T1110Z-O03",
+      "source_id": "S20261218T1110Z-S03",
+      "locator": "Executive summary; Table 2",
+      "evidence_kind": "measured trial outcome with implementation context",
+      "context": "Different targeted reading programme, train-the-trainer effectiveness trial",
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "observation": "Reciprocal Reading's scaled trial had a small positive point estimate, summarized as one month of additional reading progress. The confidence interval included no effect; some controls used components or alternative reading support.",
+      "interpretation": "It is not inevitable that every scaled estimate is zero; uncertainty and delivery/comparator differences should travel with the estimate.",
+      "limits": "Not a direct comparison with Switch-on. No statistically clear benefit on the primary outcome, and this scan did not check subsequent school adoption.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a commissioner or recipient school describing an actual later adoption, cancellation or redesign decision, with a record of the evidence used and any constraints besides measured effect."
+}
