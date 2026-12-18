@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1410Z",
+  "scheduled_for": "2026-12-18T14:10:00Z",
+  "recorded_at": "2026-12-18T14:11:21.490Z",
+  "note_path": "rounds/ongoing/2026-12-18/1410Z.md",
+  "status": "evidence",
+  "question": "What did independent recipients actually rerun, reconstruct or leave unverified in deposited analysis packages?",
+  "queries": [
+    "reproducibility check artifact actually ran AEA data editor before publication replication packages reproducibility report accepted analytic code problems AEA actual rates",
+    "site:bitss.org SCORE reproductions could not reproduce papers code data actual results computational reproducibility",
+    "réplication computationnelle code données article audit reproduction économie ouvert statcheck résultats protocole reproducibility France",
+    "computational reproducibility independent reproduction benchmark 2025 R code political science software dependency datasets quantitative outcomes study"
+  ],
+  "screened": [
+    {
+      "candidate": "French Banque de France release",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-reproductibilite-de-la-recherche-en-economie-un-cas-detude",
+      "reason": "Inspected and followed its working-paper PDF; same evidence chain. Counts here follow Table 7 rather than rounded website prose."
+    },
+    {
+      "candidate": "AEA reproducibility-check guidance",
+      "url": "https://aeadataeditor.github.io/aea-de-guidance/reproducibility-checks",
+      "reason": "Already in historical round 07A; examples selected here document different recipient actions."
+    },
+    {
+      "candidate": "Political science data and code availability study",
+      "url": "https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/data-and-code-availability-in-political-science-publications-from-1995-to-2022/F95EA30BEDC1B7A52CAE143D332B0746",
+      "reason": "Search candidate on availability rather than execution; publication not inspected in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1410Z-S01",
+      "key": "doi:10.1098/rsta.2020.0069",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8059663/",
+      "title": "Learning from reproducing computational results: introducing three principles and the Reproduction Package",
+      "type": "scientific publication",
+      "reporter_role": "research team independently attempting numerical-analysis reproductions",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Sample and article selection; vignettes 1, 5, 10–12 with specific outcomes",
+      "access_limit": "Purposefully selected numerical examples; results not independently re-run here",
+      "evidence_chain": "rsta-numerical-computation-rerun-vignettes",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1410Z-S02",
+      "key": "https://www.banque-france.fr/system/files/2023-01/wp853.pdf",
+      "url": "https://www.banque-france.fr/system/files/2023-01/wp853.pdf",
+      "title": "The Reproducibility of Economics Research: A Case Study",
+      "type": "working paper",
+      "reporter_role": "Sylvérie Herbert and colleagues, exercise organisers; undergraduate rerun assessors",
+      "published": "2021-12",
+      "accessed": "2026-12-18",
+      "scope_read": "French publisher summary and underlying WP 853 §§3.1–3.2, Tables 6–9, denominator and adjudication rules",
+      "access_limit": "Historical one-journal sample; highest success retained on repeat attempts; context-specific partial-match judgment",
+      "evidence_chain": "bdf-herbert-early-aej-applied-reproduction-cohort",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1410Z-S03",
+      "key": "https://aeadataeditor.github.io/posts/2023-03-29-challenges-aejapplied-202304",
+      "url": "https://aeadataeditor.github.io/posts/2023-03-29-challenges-aejapplied-202304",
+      "title": "Some remarks on challenges and solutions when conducting reproducibility checking for two recent AEJ:Applied articles",
+      "type": "editorial practitioner report",
+      "reporter_role": "AEA Data Editor, verification and archiving recipient",
+      "published": "2023-03-29",
+      "accessed": "2026-12-18",
+      "scope_read": "Both case workflows and unsolved issues; who executed which stage, storage and dependencies",
+      "access_limit": "Same journal as S02, separate cases; no assertion of independently executed final end-to-end reruns",
+      "evidence_chain": "aea-editor-2023-large-package-checks",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1410Z-O01",
+      "source_id": "S20261218T1410Z-S01",
+      "locator": "Vignettes 1 and 10–12",
+      "evidence_kind": "independent rerun and reconstruction",
+      "observation": "The rerun team recovered previous plotting scripts from Git history and reproduced certain figures. Other work stopped when a geological input distributed on a book CD was unavailable; separate reruns hit version mismatch, and compiling the indicated older FEniCS did not resolve reported error-value discrepancies.",
+      "interpretation": "Preserving historical artifacts can rescue a result, but reconstructing plotting and matching numerical values are different tasks.",
+      "limits": "The vignettes concern separate papers or stages. The team did not identify a confirmed source of all numerical mismatches.",
+      "context": "Independent checks of selected numerical-analysis papers",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational methods",
+        "meta-research"
+      ],
+      "activities": [
+        "rerunning",
+        "artifact reconstruction",
+        "output comparison"
+      ],
+      "methods": [
+        "bounded reproduction attempts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Git",
+        "ParaView",
+        "FEniCS"
+      ],
+      "signals": [
+        "workaround",
+        "abandonment",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1410Z-O02",
+      "source_id": "S20261218T1410Z-S02",
+      "locator": "WP 853, §3.2.1, Tables 7–9",
+      "evidence_kind": "reported external reproduction study",
+      "observation": "Of 180 completed outcomes in Table 7, 68 were fully successful, 69 partial, 25 unsuccessful for reasons other than confidentiality and 18 involved confidential data discovered late. In the 162-case non-confidential subset, those same 68 were fully successful. In 16 of 25 other failures the code ran but numbers did not match.",
+      "interpretation": "Report the denominator, access exclusions, and match criteria separately from execution. A successful process exit does not verify output.",
+      "limits": "Student assessments and one journal under a historical policy; repeated attempts used the best outcome and partial-match decisions involve judgment.",
+      "context": "AEJ:Applied Economics 2009–2018 replication package assessment",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "economics",
+        "meta-research"
+      ],
+      "activities": [
+        "data access assessment",
+        "rerunning",
+        "output verification"
+      ],
+      "methods": [
+        "entry and exit assessment",
+        "result comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1410Z-O03",
+      "source_id": "S20261218T1410Z-S03",
+      "locator": "Using Zenodo; Using compute capsules; unresolved issues",
+      "evidence_kind": "firsthand editorial execution record",
+      "observation": "For a large GIS package the AEA team archived auxiliary inputs separately and inspected rather than ran the full package. For a Brazil case, the team ran an early cleaning version and parts of the later one; authors, not the editor, ran the short final analysis in a capsule using prepared data.",
+      "interpretation": "Publication, inspection, a partial rerun and execution by the authors should not collapse into one verified badge.",
+      "limits": "Case-specific limits and costs; the editor's confidence was not an independent full rerun.",
+      "context": "Editor receiving archived US infrastructure and Brazilian deforestation analysis packages",
+      "regions": [
+        "United States",
+        "Brazil"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "economics",
+        "meta-research"
+      ],
+      "activities": [
+        "archiving",
+        "inspection",
+        "partial rerunning"
+      ],
+      "methods": [
+        "partitioned reproduction",
+        "case verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "openICPSR",
+        "Zenodo",
+        "CodeOcean",
+        "Stata",
+        "R"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate into small-team software purchasing or maintenance decisions. Look for an institution with a specific pilot or migration, and trace the actual work changed rather than just advertised capabilities."
+}
