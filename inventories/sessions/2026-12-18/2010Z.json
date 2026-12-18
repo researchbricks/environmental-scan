@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2010Z",
+  "scheduled_for": "2026-12-18T20:10:00Z",
+  "recorded_at": "2026-12-18T20:10:42.002Z",
+  "note_path": "rounds/ongoing/2026-12-18/2010Z.md",
+  "status": "evidence",
+  "question": "In small Japanese workplaces, what do teams do with observations of everyday work, and where does making or reviewing the evidence fail to produce a change?",
+  "queries": [
+    "日本 ものづくり 町工場 現場 観察 調査 改善 作業者 提案 ヒアリング 導入 事例 中小企業",
+    "日本 中小企業 作業 観察 記録 職人 作業改善 動画 見直し 事例 生産性 商工",
+    "日本 中小企業 作業分析 改善 失敗 現場 動画 観察 プライバシー 作業者 事例",
+    "日本 町工場 作業者 提案 改善 採用 観察 作業 分析 中小企業 事例 作業員"
+  ],
+  "screened": [
+    {
+      "candidate": "Anonymous assembly case, Hitachi two-part magazine",
+      "url": "https://www.hitachi.co.jp/products/it/it-pf/mag/pf/dsc_qc/index.html",
+      "reason": "Both parts inspected. The attributed manager describes limited review time and no clear yield gain after the initial pass; the second part presents vendor detection, tuning and training together. Company and underlying results are uncheckable; the detection percentage uses its own system's detections as denominator. Not counted as independent failure or efficacy evidence."
+    },
+    {
+      "candidate": "Teramoto Ironworks, Fukui support programme",
+      "url": "https://www.fisc.jp/case/2021-1/",
+      "reason": "Case and proprietor voice inspected. Manager-led interviews and a workflow chart are reported, but there is no separate front-line account or usable effect measure; retained as candidate only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2010Z-S01",
+      "key": "https://www.tokyo-kosha.or.jp/support/seisansei/school_jirei/case1.html",
+      "url": "https://www.tokyo-kosha.or.jp/support/seisansei/school_jirei/case1.html",
+      "title": "今野製作所: manufacturing productivity school case",
+      "type": "support-program interview",
+      "reporter_role": "Fukushima factory manager, factory supervisor and Tokyo engineering lead",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Interview from prior bottlenecks through timing, redesign, prototyping and engineering feedback",
+      "access_limit": "Programme-provider selection; original timings, samples and worker-level performance unavailable.",
+      "evidence_chain": "konno-jack-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2010Z-S02",
+      "key": "https://www.tokyo-kosha.or.jp/support/shien/genbakaizen_suishin/school_jirei_02.html",
+      "url": "https://www.tokyo-kosha.or.jp/support/shien/genbakaizen_suishin/school_jirei_02.html",
+      "title": "マスピッグ: service productivity school case",
+      "type": "support-program interview",
+      "reporter_role": "Crêpe-shop owner, planning manager and adviser",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Interview on sticky-note categorisation, replay of work, in-store communication and warehouse map",
+      "access_limit": "Programme-promoted case; no task-time logs, recording rules, or comparative intervention design.",
+      "evidence_chain": "maspig-crepe-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2010Z-S03",
+      "key": "https://yorozu.smrj.go.jp/support/yamaguchiyorozu_takahashisangyo/",
+      "url": "https://yorozu.smrj.go.jp/support/yamaguchiyorozu_takahashisangyo/",
+      "title": "高橋産業: work instructions and production management",
+      "type": "support-provider field case",
+      "reporter_role": "Small-business support coordinator and manufacturing proprietor",
+      "published": "2018-10-17",
+      "accessed": "2026-12-18",
+      "scope_read": "Sections on operators, spot observations, video, work orders and sales claims",
+      "access_limit": "No underlying footage, queue timings, cost records, or direct operator quotations about the change.",
+      "evidence_chain": "takahashi-work-orders",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2010Z-S04",
+      "key": "https://www.ricoh.co.jp/magazines/smb/casestudy/002892/",
+      "url": "https://www.ricoh.co.jp/magazines/smb/casestudy/002892/",
+      "title": "野原商行: making and distributing video manuals",
+      "type": "vendor-hosted enterprise interview",
+      "reporter_role": "Nohara executive and factory manager",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Sections on oral transmission, initial filming/editing, later manuals and authoring responsibility",
+      "access_limit": "No manuals viewed or playback checked; benefits and staffing current only at interview time.",
+      "evidence_chain": "nohara-manual-authoring",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2010Z-O01",
+      "source_id": "S20261218T2010Z-S01",
+      "locator": "Manager and supervisor interviews, especially body lines 124–165 and engineering reply",
+      "evidence_kind": "reported experience and operational change",
+      "observation": "The factory manager said earlier local improvements moved bottlenecks between stages. The supervisor reports mapping lead times, recording walking and changing the layout. After repeated remote sessions with engineering and physical prototypes, he reports about 14 minutes saved against the former 20 minutes for five units in the jig activity.",
+      "interpretation": "Staff and engineers needed a shared view and the ability to change the physical setup; the old bottleneck story challenges the assumption that a local gain necessarily improves the full flow.",
+      "limits": "One selected case. The timing claim describes a specific jig activity, not total plant throughput; testing protocol and variation are unknown.",
+      "context": "factory manager, floor supervisor and engineering team",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "process improvement"
+      ],
+      "activities": [
+        "map work",
+        "time activities",
+        "redesign"
+      ],
+      "methods": [
+        "lead-time mapping",
+        "video time observation",
+        "iterative prototyping"
+      ],
+      "frameworks_or_combinations": [
+        "process mapping plus redesign"
+      ],
+      "tools": [
+        "video camera",
+        "whiteboard",
+        "Zoom",
+        "physical jigs"
+      ],
+      "signals": [
+        "local vs overall optimisation",
+        "cross-team handoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2010Z-O02",
+      "source_id": "S20261218T2010Z-S02",
+      "locator": "Owner and inventory-manager interviews, body lines 123–149",
+      "evidence_kind": "reported experience and workflow",
+      "observation": "The owner reports putting errors on sticky notes for monthly grouping and using webcam replay to identify and share a small technique difference. The planning manager separately reports using a physical warehouse map with movable magnets whenever stock shifts.",
+      "interpretation": "Separate tasks used separate low-friction artifacts. The map is a counterexample to assuming that acting on a workflow problem requires an integrated digital repository.",
+      "limits": "The planning manager is a direct map user, not an independent evaluator. No measured map or webcam effect, privacy policy, or observation consent is given.",
+      "context": "crêpe-shop workers, owner and inventory manager",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "service process inquiry"
+      ],
+      "activities": [
+        "categorise errors",
+        "study task variation",
+        "find stock"
+      ],
+      "methods": [
+        "monthly incident review",
+        "video replay",
+        "live visual mapping"
+      ],
+      "frameworks_or_combinations": [
+        "Pareto-style prioritisation",
+        "5S"
+      ],
+      "tools": [
+        "sticky notes",
+        "webcam",
+        "magnet map"
+      ],
+      "signals": [
+        "simple low-tech solution",
+        "knowledge sharing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2010Z-O03",
+      "source_id": "S20261218T2010Z-S03",
+      "locator": "Work-order and scheduling sections, body lines 43–55",
+      "evidence_kind": "reported operational change",
+      "observation": "The support case says videos showed operators spending time stopped. Management moved from mainly oral orders to written drawing-linked instructions at a set point each morning, bundled work across several days, and left individual sequencing to operators. Recorded work times fed into cost accounting.",
+      "interpretation": "A visible priority list and local discretion were combined; documenting work did not require centralising every decision.",
+      "limits": "Task waiting and cost gains are not given with a measurement protocol. The article also reports new machinery and customer changes, so do not allocate sales or machine-time effects to the instruction sheets.",
+      "context": "four machine operators, proprietor and outside support coordinator",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "small-business process inquiry"
+      ],
+      "activities": [
+        "observe equipment use",
+        "handoff work",
+        "feed back costs"
+      ],
+      "methods": [
+        "brief spot observation",
+        "interviews",
+        "review of work recordings"
+      ],
+      "frameworks_or_combinations": [
+        "5S and documented work instructions"
+      ],
+      "tools": [
+        "written work orders",
+        "drawings",
+        "video camera"
+      ],
+      "signals": [
+        "coordination",
+        "local autonomy",
+        "shift handoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2010Z-O04",
+      "source_id": "S20261218T2010Z-S04",
+      "locator": "Video manual sections, body lines 70–94",
+      "evidence_kind": "reported barrier and workaround",
+      "observation": "The executive found his first manual-filming effort impractical because editing took too long. A later authoring system supported segmenting and annotating clips and he reports making nearly ten manuals, plus single-sheet QR links for use near workstations.",
+      "interpretation": "The publishing workflow and point-of-work access are separable from recording.",
+      "limits": "Only an executive and factory manager are quoted; no per-manual production time, user logs or playback inspection.",
+      "context": "steel-processing executive and staff",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "knowledge transfer",
+        "workplace method documentation"
+      ],
+      "activities": [
+        "record",
+        "edit",
+        "annotate",
+        "publish"
+      ],
+      "methods": [
+        "video documentation",
+        "point-of-work guidance"
+      ],
+      "frameworks_or_combinations": [
+        "segmented clips plus printed QR links"
+      ],
+      "tools": [
+        "video authoring system",
+        "printed QR sheet",
+        "smartphone"
+      ],
+      "signals": [
+        "abandoned first process",
+        "new workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2010Z-O05",
+      "source_id": "S20261218T2010Z-S04",
+      "locator": "Video manuals staffing and training sections, body lines 85–97",
+      "evidence_kind": "reported constraint and proposed response",
+      "observation": "At interview time only the executive could operate the system, while well over 100 processes were candidates for manuals. He said a dedicated ICT staff member was needed; a factory manager reports that one safety video was already discussed with staff.",
+      "interpretation": "Easier authoring did not remove the need for ownership or time. A staff role is a proposed remedy, not a feature requirement.",
+      "limits": "No hire or later completion verified. Reduced accidents or faster training were predicted or asserted, not measured here.",
+      "context": "steel-processing executive, factory manager and staff",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "knowledge transfer",
+        "workplace method documentation"
+      ],
+      "activities": [
+        "maintain materials",
+        "train staff"
+      ],
+      "methods": [
+        "video-assisted group discussion"
+      ],
+      "frameworks_or_combinations": [
+        "authorship and maintenance roles"
+      ],
+      "tools": [
+        "video authoring system",
+        "printed QR sheet"
+      ],
+      "signals": [
+        "single maintainer",
+        "unmet staffing need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a Japanese worker- or union-authored account of permission, interpretation or an objection to workplace observation, with a record of what changed or did not. The employer/support and vendor material here is not that perspective."
+}
