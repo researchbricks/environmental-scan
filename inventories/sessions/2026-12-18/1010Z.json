@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1010Z",
+  "scheduled_for": "2026-12-18T10:10:00Z",
+  "recorded_at": "2026-12-18T10:11:10.738Z",
+  "note_path": "rounds/ongoing/2026-12-18/1010Z.md",
+  "status": "evidence",
+  "question": "What work happens when a solo researcher hands off findings but does not own the product decision?",
+  "queries": [
+    "pesquisa UX time pequeno compartilhar resultados entrega handoff pesquisa usuário equipe produto relato experiência recebi pesquisa evidências planilha Brasil",
+    "site:brasil.uxdesign.cc pesquisa usuários equipe produto compartilhar aprendizados pesquisa anterior repositório experiência planilha handoff",
+    "site:reddit.com/r/UXResearch inherited research new researcher cannot find reports research documentation small team folder researcher firsthand",
+    "site:reddit.com/r/UXResearch \"team of one\" research stakeholders spreadsheet notes what worked research handoff solo UX research",
+    "site:reddit.com/r/UXResearch UX research research repository Notion spreadsheet used no one used stakeholder research handed off",
+    "case Brazil UX research democratisation formação designers pesquisa time pequeno planilha autonomia UX Research Nubank experiência usuário time pesquisadores Brasil"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier r/UXResearch delivery discussion",
+      "url": "https://www.reddit.com/r/UXResearch/comments/t4aajr/how_do_you_guys_deliver_your_research/",
+      "reason": "Already in original round 01B; this session concerns what happens after a readout."
+    },
+    {
+      "candidate": "Inter team retrospective",
+      "url": "https://medium.com/inter-product-design/o-ux-research-do-inter-do-zero-a-estrutura%C3%A7%C3%A3o-retrospectiva-2020-1b6b3fa4aaa8",
+      "reason": "Lead on spreadsheet tracking; not counted as recipient uptake or verified in full in this pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1010Z-S01",
+      "key": "reddit:t3_1t6vv1e",
+      "url": "https://www.reddit.com/r/UXResearch/comments/1t6vv1e/whats_your_next_steps_after_reporting_your/",
+      "title": "What's your next steps after reporting your insights?",
+      "type": "public discussion",
+      "reporter_role": "self-described sole UX researcher and peer practitioners",
+      "published": "2026",
+      "accessed": "2026-12-18",
+      "scope_read": "Original post and visible replies on meetings, responsibility boundaries and routine collaboration.",
+      "access_limit": "Pseudonymous reporting; no product records verified or respondent roles independently established.",
+      "evidence_chain": "reddit-solo-uxr-post-readout-discussion",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1010Z-S02",
+      "key": "reddit:t3_1poyc3j",
+      "url": "https://www.reddit.com/r/UXResearch/comments/1poyc3j/research_repository_is_where_insights_go_to_die/",
+      "title": "Research repository is where Insights go to die",
+      "type": "public discussion",
+      "reporter_role": "self-described research practitioners discussing their programs",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Original post and concrete replies about adoption stopping, short formats, Airtable access and divergent experience.",
+      "access_limit": "No usage logs, audience verification or causal attribution; visible replies only.",
+      "evidence_chain": "reddit-repository-use-and-abandonment-discussion",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1010Z-S03",
+      "key": "url:https://movimentoux.com/temporada-2/caio-gama/",
+      "url": "https://movimentoux.com/temporada-2/caio-gama/",
+      "title": "Movimento UX episode 21: Caio Gama",
+      "type": "published podcast transcript",
+      "reporter_role": "design-embedded product researcher describing own transition and organisation",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Publisher transcript; exchange on skill and role transition and subsequent questions about the research guild structure.",
+      "access_limit": "No timestamps in text inspected, transcript production unknown, audio not checked; historical account.",
+      "evidence_chain": "movimento-ux-gama-role-and-guild-interview",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1010Z-O01",
+      "source_id": "S20261218T1010Z-S01",
+      "locator": "Opening post; peer reply describing existing meetings and research standup",
+      "evidence_kind": "first-person practice account",
+      "context": "Early-career researcher responsible for function; separately, another sole researcher at a small company",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "applied"
+      ],
+      "activities": [
+        "readout",
+        "follow-up",
+        "role negotiation"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "insight report",
+        "product meetings"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "observation": "The original researcher reported irregular follow-through after report walkthroughs and decided with a manager not to make ideation workshops routine. A peer reported fitting research into each team's existing meeting or standup rather than mandating deck-and-workshop delivery.",
+      "interpretation": "A handoff can stall because responsibility and decision time are not agreed, even when a report is read together.",
+      "limits": "Neither practitioner gives a single decision trace showing exact use of a finding; do not infer relative effectiveness.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1010Z-O02",
+      "source_id": "S20261218T1010Z-S02",
+      "locator": "Replies on Dovetail adoption ending and contrasting Airtable experiences",
+      "evidence_kind": "first-person practice account",
+      "context": "Practitioners reporting repository use and abandonment",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "applied"
+      ],
+      "activities": [
+        "repository curation",
+        "information retrieval",
+        "handoff"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Dovetail",
+        "Airtable",
+        "short summaries",
+        "highlight reels"
+      ],
+      "signals": [
+        "abandonment",
+        "positive experience",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "observation": "One commenter reported that use of a tagged repository fell away after about two months and that short summaries or highlights remained useful. Another reported success with a linked table, while a different team described little use outside research.",
+      "interpretation": "Traditional formats can win on immediacy in one setting; neither the product nor the data model alone determines whether people seek evidence.",
+      "limits": "Pseudonymous anecdotes; different teams and tasks, no denominator or measured comparison.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1010Z-O03",
+      "source_id": "S20261218T1010Z-S03",
+      "locator": "Transcript exchanges on skills in transition and the team structure",
+      "evidence_kind": "first-person practice account",
+      "context": "Brazilian fintech researcher embedded in design, supporting part-time researchers in other functions",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "qualitative",
+        "applied"
+      ],
+      "activities": [
+        "communicating findings",
+        "mentoring",
+        "role negotiation"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "observation": "The interviewee describes difficulty knowing where his deliverable stopped and how to communicate with designers when moving into a research role. He reports working in an embedded role while advising colleagues doing research alongside their main duties.",
+      "interpretation": "Design and adjacent teams may need different guidance despite access to the same material; the staffing arrangement changes what an unsupported recipient can do.",
+      "limits": "This is one person's historical account, not a measured outcome of the guild or proof of its current structure.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one named PM, designer or policy analyst who shows the earlier source they used, the decision it changed or did not change, and whether a researcher had to be present."
+}
