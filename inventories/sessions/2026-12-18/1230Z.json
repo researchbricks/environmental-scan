@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1230Z",
+  "scheduled_for": "2026-12-18T12:30:00Z",
+  "recorded_at": "2026-12-18T12:30:40.311Z",
+  "note_path": "rounds/ongoing/2026-12-18/1230Z.md",
+  "status": "evidence",
+  "question": "When early recruitment or screening fails, what do teams drop, substitute, or salvage?",
+  "queries": [
+    "user research recruitment small team we cancelled research interviews couldn't recruit case study nonprofit project",
+    "\"unable to recruit\" \"instead\" \"interviews\" community project evaluation volunteer case study recruitment switched qualitative",
+    "\"we abandoned\" \"interviews\" recruitment user research remote charity case study research",
+    "\"faute de\" recrutement entretiens remplacé enquête projet association étude évaluation participants entretiens bénévoles"
+  ],
+  "screened": [
+    {
+      "candidate": "Lebson LinkedIn reprint",
+      "url": "https://www.linkedin.com/pulse/research-recruitment-fail-now-what-cory-lebson/",
+      "reason": "Same case; canonical author site used."
+    },
+    {
+      "candidate": "WaveLength beneficiary recruitment",
+      "url": "https://www.academia.edu/93912027/Social_Economic_and_Health_Impacts_of_WaveLengths_Work_with_Loneliness_and_Isolation",
+      "reason": "Potential charity setting; only search lead considered, primary full report not verified."
+    },
+    {
+      "candidate": "Community-led rural healthcare recruitment",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK618067/",
+      "reason": "Separate lead, not read in context; rotate away from recent clinical fieldwork."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1230Z-S01",
+      "key": "https://digitalwelfare.sps.ed.ac.uk/sites/digitalwelfare/files/assets/pdf/NDW-methods-report-11.8.22.pdf",
+      "url": "https://digitalwelfare.sps.ed.ac.uk/sites/digitalwelfare/files/assets/pdf/NDW-methods-report-11.8.22.pdf",
+      "title": "Navigating Digital Welfare: Methods Report",
+      "type": "research report",
+      "reporter_role": "Hayley Bennett and colleagues, university social-policy research team with community and arts collaborators",
+      "published": "2022-07",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods introduction and photo elicitation station, printed pp. 15–16",
+      "access_limit": "Team retrospective; no controlled comparison of images or recruitment channels",
+      "evidence_chain": "edinburgh-navigating-digital-welfare-pilot",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1230Z-S02",
+      "key": "https://apl.wisc.edu/shared_resources/ya/Gaining_and_Maintaining_Young_People_in_Wisconsin_Communities.pdf",
+      "url": "https://apl.wisc.edu/shared_resources/ya/Gaining_and_Maintaining_Young_People_in_Wisconsin_Communities.pdf",
+      "title": "Gaining and Maintaining Young People in Wisconsin Communities: Final Report",
+      "type": "research report",
+      "reporter_role": "Randy Stoecker and team, university and extension community researchers",
+      "published": "2017-12",
+      "accessed": "2026-12-18",
+      "scope_read": "Summary, study team and Stage 2 community-study methods, including incomplete cases",
+      "access_limit": "Reasons reported by research team; outcomes of uncompleted sites unavailable",
+      "evidence_chain": "wisconsin-young-adults-case-selection",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1230Z-S03",
+      "key": "https://blog.lebsontech.com/research-recruitment-fail-now/",
+      "url": "https://blog.lebsontech.com/research-recruitment-fail-now/",
+      "title": "Research Recruitment Fail! Now what?",
+      "type": "practitioner project blog",
+      "reporter_role": "Cory Lebson, UX consultancy principal and study facilitator",
+      "published": "2017-04-03",
+      "accessed": "2026-12-18",
+      "scope_read": "Recruiter misunderstanding, re-screening, rescheduling, achieved sessions and respondent treatment",
+      "access_limit": "Consultant retrospective; report and independent validation not available",
+      "evidence_chain": "lebson-three-day-usability-rescreen",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1230Z-O01",
+      "source_id": "S20261218T1230Z-S01",
+      "locator": "Stations: photo elicitation, pp. 15–16",
+      "evidence_kind": "firsthand project account",
+      "observation": "The team planned participant photo gathering before drop-ins. Partner outreach reached one interested person who did not respond to next instructions; the team chose not to chase owing to time and ethics. At workshops it offered 28 researcher-selected images as prompts.",
+      "interpretation": "The team's fallback retained a visual interview method but did not replace participant control over image creation or generate the intended participant-authored evidence.",
+      "limits": "Possible email and digital-access barriers are the authors' explanation, not demonstrated reasons for nonresponse. Authors reported the session worked, not a causal comparison.",
+      "context": "Short participatory pilot on Scottish residents' digital welfare experiences",
+      "regions": [
+        "Scotland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory research",
+        "social policy"
+      ],
+      "activities": [
+        "recruitment",
+        "method adaptation",
+        "interviewing"
+      ],
+      "methods": [
+        "photo elicitation",
+        "drop-in workshops"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "email",
+        "printed laminated photographs"
+      ],
+      "signals": [
+        "abandonment",
+        "workaround",
+        "positive experience"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1230Z-O02",
+      "source_id": "S20261218T1230Z-S02",
+      "locator": "Stage 2, Community case-study method and uncompleted cases",
+      "evidence_kind": "firsthand project account",
+      "observation": "The team completed 12 community studies and 210 interviews but did not complete three sites: no viable local core group, too few interviews, and lack of time/resources plus presumed redundancy, respectively.",
+      "interpretation": "Missing planned sites can represent gaps in governance, access and bandwidth, not just a single response-rate problem.",
+      "limits": "No observation of the uncompleted sites supports the presumed redundancy. Interviews with residents about young adults are not a representative survey of young adults.",
+      "context": "Wisconsin municipal study with local review and interview recruitment via extension networks",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community research",
+        "mixed methods"
+      ],
+      "activities": [
+        "case selection",
+        "recruitment",
+        "member checking"
+      ],
+      "methods": [
+        "open-ended interviews",
+        "demographic screening"
+      ],
+      "frameworks_or_combinations": [
+        "demographic screening followed by comparative case studies"
+      ],
+      "tools": [],
+      "signals": [
+        "abandonment",
+        "concern"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1230Z-O03",
+      "source_id": "S20261218T1230Z-S03",
+      "locator": "Sections 2–5, re-screening and outcome",
+      "evidence_kind": "firsthand project account",
+      "observation": "A 15-slot usability study initially appeared on track from its recruitment spreadsheet. After two task mismatches, the team re-screened booked participants, moved eligible sessions and filled some freed slots. The consultant reports 10 usable sessions in the planned three days.",
+      "interpretation": "Scheduling enough sessions and recruiting people who can perform the intended tasks are different checks; an early failure can permit repair without changing the research method.",
+      "limits": "No report or independent validity assessment was read; the author's claim that the report was sufficient is not evidence that all two-audience objectives were met.",
+      "context": "Consulting usability research using a local external recruiter",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "UX research",
+        "evaluative research"
+      ],
+      "activities": [
+        "screening",
+        "scheduling",
+        "usability testing"
+      ],
+      "methods": [
+        "re-screening",
+        "task-based testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "recruitment spreadsheet"
+      ],
+      "signals": [
+        "workaround",
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek sources outside Anglophone fieldwork, especially an independent methods educator or small engineering/creative team comparing what was learned through a physical prototype against a simulation."
+}
