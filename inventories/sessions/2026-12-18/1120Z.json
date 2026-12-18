@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1120Z",
+  "scheduled_for": "2026-12-18T11:20:00Z",
+  "recorded_at": "2026-12-18T11:21:10.591Z",
+  "note_path": "rounds/ongoing/2026-12-18/1120Z.md",
+  "status": "evidence",
+  "question": "What survives a manuscript handoff when a citation is readable but no longer linked to an editable library item?",
+  "queries": [
+    "site:forums.zotero.org coauthors word citations group library existing citations change collaborator manuscript fixed Zotero moved cannot edit solved",
+    "site:forums.zotero.org mendeley Zotero existing Word citations migrate relink author manuscript keep updates recovered help",
+    "site:forums.zotero.org français collaboration références document Word groupe zotero citation bibliothèque article co auteurs remplacer",
+    "site:zotero.org support relink mendeley existing citations import collaborator Zotero group libraries document linked duplicates cite",
+    "site:forums.zotero.org \"successfully relinked\" Mendeley citations zotero existing word document user solved",
+    "site:forums.zotero.org \"relink\" \"Zotero 8\" orphaned citation group library actual forum"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier Zotero support thread on extracting citations from collaborators",
+      "url": "https://forums.zotero.org/discussion/83566/importing-from-or-editing-citations-on-google-docs-microsoft-word",
+      "reason": "Corroborating maintainer explanation, but no independently observed outcome beyond the documented workflow."
+    },
+    {
+      "candidate": "Recent Google Docs refresh issue",
+      "url": "https://forums.zotero.org/discussion/comment/520348/",
+      "reason": "Different partial recovery; not combined with the verified wording of the 2023 author report."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1120Z-S01",
+      "key": "zotero-forum:107145",
+      "url": "https://forums.zotero.org/discussion/107145/collaboration-on-a-manuscript-originally-cited-without-a-group-folder",
+      "title": "Collaboration on a manuscript originally cited without a group folder",
+      "type": "public support discussion",
+      "reporter_role": "manuscript collaborator and Zotero maintainer",
+      "published": "2023-08-22",
+      "accessed": "2026-12-18",
+      "scope_read": "Opening question, maintainer explanation and author follow-up.",
+      "access_limit": "Author confirmed explanation was useful, not that collaborative repair was tested.",
+      "evidence_chain": "zotero-107145-manuscript-personal-to-group",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1120Z-S02",
+      "key": "zotero-forum:107583",
+      "url": "https://forums.zotero.org/discussion/107583/citations-unlinked-in-google-docs",
+      "title": "Citations Unlinked in Google Docs",
+      "type": "public support discussion",
+      "reporter_role": "book author and Zotero maintainer",
+      "published": "2023-09-07",
+      "accessed": "2026-12-18",
+      "scope_read": "Original report and both updates including reported recovery.",
+      "access_limit": "No underlying document or reproducible fix; recovery mechanism unresolved.",
+      "evidence_chain": "zotero-107583-docs-bibliography-recovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1120Z-S03",
+      "key": "zotero-forum:101464",
+      "url": "https://forums.zotero.org/discussion/101464/available-for-beta-testing-automatic-relinking-of-mendeley-citations",
+      "title": "Available for beta testing: Automatic relinking of Mendeley citations",
+      "type": "public support discussion",
+      "reporter_role": "maintainer release note and user's migration attempt",
+      "published": "2022-11-30; follow-up 2023-03",
+      "accessed": "2026-12-18",
+      "scope_read": "Original beta announcement, clarification on citation types, and reported attempt using Mendeley Cite.",
+      "access_limit": "Historical trial; documented compatibility is not a successful independent migration test.",
+      "evidence_chain": "zotero-mendeley-relinking-feature-and-cite-report",
+      "related_ids": [
+        "S20261218T1120Z-S04"
+      ]
+    },
+    {
+      "id": "S20261218T1120Z-S04",
+      "key": "url:https://www.zotero.org/support/kb/importing_formatted_bibliographies",
+      "url": "https://www.zotero.org/support/kb/importing_formatted_bibliographies",
+      "title": "Importing formatted bibliographies",
+      "type": "product documentation",
+      "reporter_role": "Zotero maintainers",
+      "published": "undated in record",
+      "accessed": "2026-12-18",
+      "scope_read": "Citations inserted using Zotero or Mendeley Desktop; extraction and reinsert distinctions.",
+      "access_limit": "Intended behavior, no hands-on validation. Related to the feature discussion, not independent outcome evidence.",
+      "evidence_chain": "zotero-mendeley-relinking-feature-and-cite-report",
+      "related_ids": [
+        "S20261218T1120Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "scholarly writing"
+      ],
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "manuscript collaboration",
+        "citation management",
+        "handoff"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "documented behavior or reported historical use",
+      "id": "S20261218T1120Z-O01",
+      "source_id": "S20261218T1120Z-S01",
+      "context": "A co-author joins a manuscript whose references were inserted from a personal library",
+      "locator": "2023-08-22 maintainer reply",
+      "evidence_kind": "maintainer explanation in troubleshooting",
+      "tools": [
+        "Zotero",
+        "group library",
+        "word processor"
+      ],
+      "methods": [],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "observation": "A collaborator could reuse an embedded reference under the reported workflow, but copying its item to a new group library did not retarget citations in the existing manuscript. The maintainer suggested that the original author edit existing metadata.",
+      "interpretation": "Shared access, citation reuse and metadata editability are separate capabilities.",
+      "limits": "No reported resolution test; time-bound behavior, not a claim about a new release.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "scholarly writing"
+      ],
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "manuscript collaboration",
+        "citation management",
+        "handoff"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "documented behavior or reported historical use",
+      "id": "S20261218T1120Z-O02",
+      "source_id": "S20261218T1120Z-S02",
+      "context": "Book author trying to restore a Google Docs bibliography",
+      "locator": "Opening report and 2023-09-08 follow-up",
+      "evidence_kind": "user-reported incident and recovery",
+      "tools": [
+        "Google Docs",
+        "Zotero",
+        "revision history"
+      ],
+      "methods": [
+        "manual reconciliation"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "observation": "The author reported a bibliography that rendered but was incomplete, and separately noticed incorrect footnotes. Later the original document showed all expected entries, but the author could not identify which step restored them.",
+      "interpretation": "Successful rendering alone is an insufficient check. Verify a known missing reference and its attachment to a particular in-text citation.",
+      "limits": "One reported recovery, uncertainty about cause, no controlled or transferable repair.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "research_types": [
+        "scholarly writing"
+      ],
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "manuscript collaboration",
+        "citation management",
+        "handoff"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "documented behavior or reported historical use",
+      "id": "S20261218T1120Z-O03",
+      "source_id": "S20261218T1120Z-S03",
+      "context": "Migration from Mendeley to Zotero while keeping a manuscript editable",
+      "locator": "Beta announcement and 2023-03-09 user reply",
+      "evidence_kind": "user report with maintainer compatibility clarification",
+      "tools": [
+        "Mendeley Cite",
+        "Mendeley Desktop",
+        "Zotero",
+        "Word"
+      ],
+      "methods": [],
+      "signals": [
+        "unmet need",
+        "existing solution"
+      ],
+      "observation": "Automatic relinking was announced for Mendeley Desktop citations. A user with citations from the separate Mendeley Cite plugin tried importing and reported that the existing citations were still not recognized.",
+      "interpretation": "The interoperability boundary is the producer and citation representation, not whether the document is labelled Word or Mendeley.",
+      "limits": "The report is an example of a non-covered path, not evidence that the supported path does not work.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "research_types": [
+        "scholarly writing"
+      ],
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "manuscript collaboration",
+        "citation management",
+        "handoff"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "documented behavior or reported historical use",
+      "id": "S20261218T1120Z-O04",
+      "source_id": "S20261218T1120Z-S04",
+      "context": "Documentation covering existing citations, extraction and library import",
+      "locator": "Citations inserted using Zotero or Mendeley Desktop",
+      "evidence_kind": "product documentation",
+      "tools": [
+        "Word",
+        "Zotero",
+        "reference extraction"
+      ],
+      "methods": [],
+      "signals": [
+        "existing solution"
+      ],
+      "observation": "The document describes continuing to use embedded citations without owning the library item, versus extracting references into a library, and describes a relinking path for Mendeley Desktop.",
+      "interpretation": "For some collaborations, reusing an existing embedded item is sufficient. Relinking becomes material when editing metadata or reusing the reference outside that document.",
+      "limits": "Described capability only; this scan did not test a present software version.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a successful recipient-run edit in a shared manuscript and note which citation and bibliography entry changed, compared to a static references list that needs no updates."
+}
