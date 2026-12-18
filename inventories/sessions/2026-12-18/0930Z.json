@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T0930Z",
+  "scheduled_for": "2026-12-18T09:30:00Z",
+  "recorded_at": "2026-12-18T09:31:17.774Z",
+  "note_path": "rounds/ongoing/2026-12-18/0930Z.md",
+  "status": "evidence",
+  "question": "What research work remains after automatic interview transcription, and when does a workaround remove an evidence locator?",
+  "queries": [
+    "qualitative research interview automated transcription whisper human correction turnaround time correction comparative manual first hand study interviews transcription Braun qualitative",
+    "site:github.com/openai/whisper discussion hallucinations silence transcribing qualitative interview repeated content voice activity",
+    "Careless Whisper speech to text hallucinations non-vocal duration aphasia qualitative benchmark authors published",
+    "github openai whisper hallucinations silent audio issue transcript no speech reproducible discussion github.com",
+    "whisper.cpp hallucination silence GitHub discussion audio transcript repeating transcribed silence segmentation volunteer researcher",
+    "empirical compare manual automated transcription qualitative interviews accuracy editing time voice recognition research interview study"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier Careless Whisper preprint",
+      "url": "https://arxiv.org/abs/2402.08021",
+      "reason": "Same benchmark evidence chain as the proceedings; use the latter."
+    },
+    {
+      "candidate": "Adjacent GitHub threads describing silence artifacts",
+      "url": "https://github.com/openai/whisper/discussions/1606",
+      "reason": "Did not count as a second test of the reported workaround."
+    },
+    {
+      "candidate": "Hennink et al. comparison of three transcription modes",
+      "url": "https://doi.org/10.66815/ajqr/19595",
+      "reason": "Distinct potential follow-up; did not use abstract-only estimates."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T0930Z-S01",
+      "key": "github:ggml-org/whisper.cpp/issues/1724",
+      "url": "https://github.com/ggml-org/whisper.cpp/issues/1724",
+      "title": "Hallucination on silence",
+      "type": "GitHub issue",
+      "reporter_role": "software user reporting own runs; contributors discussing settings",
+      "published": "2024-01-04",
+      "accessed": "2026-12-18",
+      "scope_read": "Opening report, January 7–16 follow-ups, later replies and displayed issue status.",
+      "access_limit": "Private audio unavailable; no independent replication, release check or generic fix established.",
+      "evidence_chain": "whisper-cpp-1724-private-portuguese-audio",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T0930Z-S02",
+      "key": "doi:10.1177/16094069241247473",
+      "url": "https://journals.sagepub.com/doi/10.1177/16094069241247473",
+      "title": "From Listen and Repeat to Listen and Revise",
+      "type": "scientific publication",
+      "reporter_role": "qualitative researcher describing own offline workflow",
+      "published": "2024-04-26",
+      "accessed": "2026-12-18",
+      "scope_read": "Demonstration and Benefits and Limitations section, including comparison basis.",
+      "access_limit": "Single-author practice account and example, not randomized manual comparison or all-language benchmark.",
+      "evidence_chain": "battaglia-offline-interview-revision-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T0930Z-S03",
+      "key": "doi:10.1145/3630106.3658996",
+      "url": "https://doi.org/10.1145/3630106.3658996",
+      "title": "Careless Whisper: Speech-to-Text Hallucination Harms",
+      "type": "scientific publication",
+      "reporter_role": "research team externally evaluating a hosted transcription API",
+      "published": "2024",
+      "accessed": "2026-12-18",
+      "scope_read": "Public proceedings PDF §§2–3, dataset, operational definition and versioned retests.",
+      "access_limit": "Historical service and a limited dataset; no present-day engine rate or local-app conclusion.",
+      "evidence_chain": "koenecke-2023-whisper-api-evaluations",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T0930Z-O01",
+      "source_id": "S20261218T0930Z-S01",
+      "locator": "Opening report; Jan 7–16 follow-ups",
+      "evidence_kind": "first-person technical report",
+      "context": "Brazilian Portuguese speech-recognition evaluation with local, fine-tuned model",
+      "regions": [],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "transcription",
+        "checking time alignment"
+      ],
+      "methods": [
+        "configuration comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "whisper.cpp",
+        "faster-whisper"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": "used and reported; historical version or workflow",
+      "observation": "The reporter tried disabling timestamp computation and reported avoiding the illustrated invented text on their data; they explicitly did not need timestamps.",
+      "interpretation": "The workaround is task-dependent: it gives up timestamps that an audio-linked review could require.",
+      "limits": "One private dataset, historical versions and configuration; open issue status is not a present release benchmark.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T0930Z-O02",
+      "source_id": "S20261218T0930Z-S02",
+      "locator": "Benefits and Limitations; Figure 1",
+      "evidence_kind": "firsthand workflow account",
+      "context": "Qualitative researcher revising offline interview drafts while listening",
+      "regions": [],
+      "languages": [],
+      "research_types": [
+        "qualitative"
+      ],
+      "activities": [
+        "transcription",
+        "manual revision"
+      ],
+      "methods": [
+        "listen and revise"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "SpeechPulse",
+        "MacWhisper"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": "used and reported; historical version or workflow",
+      "observation": "The author reported about 1.5 hours of transcription/revision per hour of own material, conditional on research aims and required transcript detail.",
+      "interpretation": "Measure end-to-end checked output, not raw generation time; an existing hybrid workflow can suffice.",
+      "limits": "The faster-than-manual percentage uses a literature baseline, not a paired timing measurement by the author.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T0930Z-O03",
+      "source_id": "S20261218T0930Z-S03",
+      "locator": "§2 study setup; §3 results and December retest",
+      "evidence_kind": "external benchmark",
+      "context": "Historical English Whisper API analysis using speech samples with and without aphasia",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative",
+        "quantitative"
+      ],
+      "activities": [
+        "transcription",
+        "quality review"
+      ],
+      "methods": [
+        "repeated test across release dates"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Whisper API"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "used and reported; historical version or workflow",
+      "observation": "The team found invented sequences and observed that many earlier cases did not recur in a December retest; 12 of 187 previously flagged segments still produced hallucinations.",
+      "interpretation": "Evaluation needs dated configurations and tests specifically for invented text, not just an aggregate word-error score.",
+      "limits": "Selected retest denominator, not error prevalence. Different engine, speech material and setting from the GitHub issue; no clinical or current-version inference.",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek firsthand use of a different research technology outside speech tools, ideally in a humanities or laboratory workflow; keep the distinction between convenience and fidelity."
+}
