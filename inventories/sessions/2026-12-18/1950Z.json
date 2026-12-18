@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1950Z",
+  "scheduled_for": "2026-12-18T19:50:00Z",
+  "recorded_at": "2026-12-18T19:51:46.453Z",
+  "note_path": "rounds/ongoing/2026-12-18/1950Z.md",
+  "status": "evidence",
+  "question": "What happens when sound measurements and lived disturbance are gathered in different time windows or at different levels of detail?",
+  "queries": [
+    "forum Erfahrungsbericht Bürger Forschung Fledermäuse Nacht ehrenamtliche Kartierung Protokoll Verein",
+    "bouw collectief ervaringen geluid meten bewoners onderzoek verslag werkplaats Nederland",
+    "Kultur Verein Forschungsprojekt Klang Werkstatt Protokoll Erfahrungsbericht Amateur Verband Deutschland",
+    "open source hardware atelier prototypage collectif bricolage documentation apprentissage panne forum Allemagne Nederland",
+    "TNO bromtoon langdurige onbemande geluidsmetingen signal onderscheiden rapport gemeente bromtoon bewoners Bureau de Boer 2026",
+    "bewoners bromtoon geluidsmetingen dagboek combinatie oorzaak gevonden TNO gemeente laagfrequent geluid geluid dagboek onderzoek Nederland",
+    "Nationale Geluidmeetdag 2024 resultaten RIVM metingen ervaring dezelfde meting Klankbord rapport",
+    "site:lansingerland.nl TNO bromtonen rapport Lansingerland 2026 pdf geen oorzaak",
+    "TNO Lansingerland bromtonen rapport TNO 2026 22 metingen pdf joint fact finding"
+  ],
+  "screened": [
+    {
+      "candidate": "German bat monitoring and open workshop cases",
+      "reason": "Initial open-ended branch, not read deeply enough to count in this session."
+    },
+    {
+      "candidate": "Municipality notice and mirrored notices; earlier DCMR report",
+      "reason": "Official notice supplied the TNO report link. DCMR is an earlier phase of the same inquiry and was not inventoried separately in this pass."
+    },
+    {
+      "candidate": "Geluidmeetdag web summary and AWGL project page",
+      "reason": "Same-chain introductions corroborate identity only; counted the respective methods reports instead."
+    },
+    {
+      "candidate": "RIVM low-frequency guidance",
+      "reason": "General guidance screened; this note compares actual research choices, not personal medical or legal advice."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1950Z-S01",
+      "key": "https://openpub.lansingerland.nl/wp-content/uploads/2026/08/TNO-notitie-2026-17383-onderzoek-klachten-geluid-en-trillingshinder-Lansingerland.pdf",
+      "url": "https://openpub.lansingerland.nl/wp-content/uploads/2026/08/TNO-notitie-2026-17383-onderzoek-klachten-geluid-en-trillingshinder-Lansingerland.pdf",
+      "title": "TNO 2026-17383: Onderzoek klachten geluid- en trillingshinder Lansingerland",
+      "type": "primary commissioned methods report",
+      "reporter_role": "TNO investigators",
+      "published": "2026-07-20",
+      "accessed": "2026-12-18",
+      "scope_read": "Pages 3–6 and 18, recruitment, failed matching, timing, instrumentation change and recommendations",
+      "access_limit": "Targeted addresses, not population sample; follow-on simultaneous design is a recommendation, not a result.",
+      "evidence_chain": "lansingerland-tno-bromtoon-2026",
+      "related_ids": [
+        "S20261218T1950Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1950Z-S02",
+      "key": "https://www.deboeronderzoekt.nl/tno-vindt-geen-oorzaak-bromtoon-rapport-roept-wel-nieuwe-vragen-op/",
+      "url": "https://www.deboeronderzoekt.nl/tno-vindt-geen-oorzaak-bromtoon-rapport-roept-wel-nieuwe-vragen-op/",
+      "title": "TNO vindt geen oorzaak bromtoon, rapport roept wel nieuwe vragen op",
+      "type": "local reporting with firsthand resident interviews",
+      "reporter_role": "Bureau de Boer and residents interviewed",
+      "published": "2026-08-04",
+      "accessed": "2026-12-18",
+      "scope_read": "Opening interpretation, resident response, and proposed next steps",
+      "access_limit": "Resident accounts are firsthand but selected; reporting on TNO is same-chain rather than independent replication.",
+      "evidence_chain": "lansingerland-tno-bromtoon-2026",
+      "related_ids": [
+        "S20261218T1950Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1950Z-S03",
+      "key": "https://www.nationalegeluidmeetdag.nl/wp-content/uploads/2025/03/Nationale-Geluidmeetdagverslag-2024.pdf",
+      "url": "https://www.nationalegeluidmeetdag.nl/wp-content/uploads/2025/03/Nationale-Geluidmeetdagverslag-2024.pdf",
+      "title": "Wat we leren van de eerste Nationale Geluidmeetdag in Nederland op 24 april 2024",
+      "type": "firsthand citizen-science methods report",
+      "reporter_role": "Klankbord-led organisers, with Samen Meten of RIVM contributing to the map",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Protocol, soundscape questions, timing, map and device/calibration limitations",
+      "access_limit": "Self-selected locations and volunteers; conclusions not population or source attribution estimates.",
+      "evidence_chain": "nationale-geluidmeetdag-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1950Z-S04",
+      "key": "https://www.awgl.nl/images/projecten/2024/20240924_Belevingsonderzoek_geluidrooster.pdf",
+      "url": "https://www.awgl.nl/images/projecten/2024/20240924_Belevingsonderzoek_geluidrooster.pdf",
+      "title": "Belevingsonderzoek geluidrooster: De ervaring van een geluidluwe zijde met een comfortbox",
+      "type": "primary post-occupancy evaluation report",
+      "reporter_role": "Imke van Moorselaar, GGD Amsterdam, with project partners",
+      "published": "2024-09",
+      "accessed": "2026-12-18",
+      "scope_read": "Summary, study design, survey and interviews, response/exclusions and interpretation of peaks",
+      "access_limit": "Observational selected locations; eligible invitation denominator unknown, no independent causal comparison or adoption of recommendations established.",
+      "evidence_chain": "awgl-vent-grille-experience-2024",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1950Z-O01",
+      "source_id": "S20261218T1950Z-S01",
+      "locator": "pp. 3–4, implementation of research plan",
+      "evidence_kind": "primary methods account",
+      "observation": "Headphone examples did not correspond well to some residents’ experience. Investigators made sound measurements at ten rather than four homes originally planned, but the visit windows missed the strongest reported episodes and the intended comparison of affected and unaffected periods did not succeed.",
+      "interpretation": "Increasing sites does not repair non-overlap between a transient event and the measurements. The method's failure is separate from any conclusion about whether the nuisance exists.",
+      "limits": "No match across measured addresses does not rule out local, intermittent or multiple sources.",
+      "context": "Commissioned inquiry after residential hum complaints.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "environmental field research"
+      ],
+      "activities": [
+        "test comparison method",
+        "collect sound measurements",
+        "identify missing event windows"
+      ],
+      "methods": [
+        "resident interviews",
+        "playback elicitation",
+        "attended sound measurements"
+      ],
+      "frameworks_or_combinations": [
+        "experience and instrument comparison"
+      ],
+      "tools": [
+        "headphones",
+        "sound meter"
+      ],
+      "signals": [
+        "abandonment",
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1950Z-O02",
+      "source_id": "S20261218T1950Z-S01",
+      "locator": "pp. 4–5 and 18, extensions and recommendations",
+      "evidence_kind": "primary methods account",
+      "observation": "The team considered longer unattended audio plus a resident diary but did not use it, citing expected difficulty separating a target sound from background. It did add unattended vibration measurement with one device used successively in five homes and proposed a later simultaneous design with nearby pairs and calibrated resident sound logging.",
+      "interpretation": "The cost of unattended measurement depended on which signal was measured. A serial sensor deployment answers a different question from simultaneous event matching.",
+      "limits": "No simultaneous comparison was executed in the report. Suggested source classes and participation are not confirmed causes or implemented plans.",
+      "context": "Same Lansingerland study; method change after consultation with the municipality.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "environmental field research"
+      ],
+      "activities": [
+        "evaluate alternative methods",
+        "expand scope",
+        "plan comparison"
+      ],
+      "methods": [
+        "serial vibration logging",
+        "proposed paired simultaneous logging"
+      ],
+      "frameworks_or_combinations": [
+        "complementary channels with different noise constraints"
+      ],
+      "tools": [
+        "vibration meter",
+        "resident diary proposed"
+      ],
+      "signals": [
+        "workaround",
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1950Z-O03",
+      "source_id": "S20261218T1950Z-S02",
+      "locator": "Bewoners zien opening, maar missen diepgang",
+      "evidence_kind": "firsthand resident reports within local reporting",
+      "observation": "One resident told the reporter that the measurement visit missed the strongest episode. Another said residents had asked to help mark or measure peak moments and believed that input had had little effect so far.",
+      "interpretation": "Participants can identify a missing sampling condition even when they cannot identify the cause. The account documents an unresolved request for a role in recording.",
+      "limits": "Selected voices within one case. Requests do not establish that the alternative method would succeed, or that authorities ignored all resident evidence.",
+      "context": "Residents responding to a commissioned report.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "participant perspectives on field research"
+      ],
+      "activities": [
+        "identify missed occasions",
+        "propose participation"
+      ],
+      "methods": [
+        "resident interview",
+        "counter-account"
+      ],
+      "frameworks_or_combinations": [
+        "same-case testimony plus technical report"
+      ],
+      "tools": [],
+      "signals": [
+        "unmet need",
+        "professional disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1950Z-O04",
+      "source_id": "S20261218T1950Z-S03",
+      "locator": "Protocol, soundscape prompts, and equipment analysis, pp. 2–6",
+      "evidence_kind": "published organisers' methods and findings",
+      "observation": "The event asked volunteers to take outdoor readings at a location they considered loud and one they considered quiet, immediately paired with questions about perception and sound sources. Organisers report nearly 3,400 valid readings; missing or imprecise locations impeded comparison with mapped predictions, and they judged absolute readings insufficiently reliable even for iPhones.",
+      "interpretation": "Pairing impressions with sensor readings was feasible at scale, but spatial matching and instrument quality constrained inferences even with many readings.",
+      "limits": "Self-selected observations from one campaign; a count of valid submissions does not imply metrological comparability or representative exposure.",
+      "context": "2024 national citizen-science soundscape day.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "citizen science",
+        "soundscape research"
+      ],
+      "activities": [
+        "pair measurement and self-report",
+        "audit calibration",
+        "map coverage"
+      ],
+      "methods": [
+        "paired survey",
+        "volunteer sensing"
+      ],
+      "frameworks_or_combinations": [
+        "sensor plus immediate experience sampling"
+      ],
+      "tools": [
+        "Klankbord app",
+        "Samen Meten"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1950Z-O05",
+      "source_id": "S20261218T1950Z-S04",
+      "locator": "Summary and methods/response, pp. 8–10 and 18",
+      "evidence_kind": "post-occupancy evaluation",
+      "observation": "Researchers used early interviews to inform a questionnaire, retained 299 responses and later interviewed 15 residents. The report contrasts average-level attenuation assumptions with residents’ reported disturbance from peaks; fewer than half found daytime attenuation sufficient. Not every invited address had the grille, so the exact eligible response rate is unknown.",
+      "interpretation": "An average-level design assumption and the comfort experience of a resident are not the same target. This selected survey helps surface what the device was not designed to address.",
+      "limits": "Site availability shaped the sample; no experimental estimate of peak exposure reduction or implemented policy change was verified.",
+      "context": "Occupied buildings in Amsterdam, Diemen and Haarlem.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "post-occupancy evaluation",
+        "qualitative and survey research"
+      ],
+      "activities": [
+        "develop questions from accounts",
+        "compare design expectations to experience"
+      ],
+      "methods": [
+        "questionnaire",
+        "semistructured interview"
+      ],
+      "frameworks_or_combinations": [
+        "exploratory interviews plus survey and follow-up interviews"
+      ],
+      "tools": [
+        "ventilation grille",
+        "LimeSurvey"
+      ],
+      "signals": [
+        "need",
+        "frustration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a case where an experience diary and a sensor log were actually synchronised, including how missing events or unmatched readings were recorded. Rotate away from sound/environmental monitoring before taking that lead."
+}
