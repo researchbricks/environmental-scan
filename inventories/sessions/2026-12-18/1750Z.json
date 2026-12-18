@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1750Z",
+  "scheduled_for": "2026-12-18T17:50:00Z",
+  "recorded_at": "2026-12-18T17:51:16.876Z",
+  "note_path": "rounds/ongoing/2026-12-18/1750Z.md",
+  "status": "evidence",
+  "question": "When admission charges are dropped, how do visitor interviews, transaction logs and population surveys support different claims about reaching new users?",
+  "queries": [
+    "free access swimming gym evaluation previously inactive new users unique card attendance public leisure pilot study substitution England",
+    "free museum admission evaluation first time visitors before after offset repeat attendance France study actual new visitors",
+    "frequentation piscine gratuité évaluation nouveaux usagers assiduité enquête avant après accès libre France",
+    "non-users sports centers free admission study attendances first time people longitudinal quasi experimental free leisure access",
+    "La gratuité dans les musées et monuments en France quelques indicateurs de mobilisation visiteurs site:culture.gouv.fr pdf 6546",
+    "Museum Folkwang freier Eintritt 38 Prozent Bodo Ernst 2018 2017 Besucherbefragung evaluation pdf",
+    "\"Familiarité\" \"6 546\" Eidelman Céroux \"primo-visiteurs\" site:cairn.info 2009 taux"
+  ],
+  "screened": [
+    {
+      "candidate": "Folkwang audience development slides",
+      "url": "https://mffn.org/media/5917/presentation-audience-development-with-visitor-surveys-en.pdf#page=52",
+      "reason": "Inspected the named survey slides. Same institution and survey chain as the museum announcement; not counted as another independent evaluation."
+    },
+    {
+      "candidate": "French ministry release page",
+      "url": "https://www.culture.gouv.fr/espace-documentation/departement-des-etudes-de-la-prospective-des-statistiques-et-de-la-documentation-deps/publications/collections-de-synthese/culture-etudes-2007-2026/La-gratuite-dans-les-musees-et-monuments-en-France-quelques-indicateurs-de-mobilisation-des-visiteurs-CE-2009-2",
+      "reason": "Official wrapper for the same study as the Cairn PDF; not a new source."
+    },
+    {
+      "candidate": "UK museum charging evaluation",
+      "url": "https://interaccio.diba.cat/sites/interaccio.diba.cat/files/161007_theimpactofchargingornot.pdf",
+      "reason": "Additional mixed operational results not read to sample and comparison design here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1750Z-S01",
+      "key": "https://www.cairn.info/load_pdf.php?ID_ARTICLE=CULE_092_0001&download=1",
+      "url": "https://www.cairn.info/load_pdf.php?ID_ARTICLE=CULE_092_0001&download=1",
+      "title": "La gratuité dans les musées et monuments en France",
+      "type": "primary government evaluation report",
+      "reporter_role": "Jacqueline Eidelman and Benoît Céroux reporting the ministry trials and subsequent analysis",
+      "published": "2009-04",
+      "accessed": "2026-12-18",
+      "scope_read": "Design and end-of-visit sample in full-study annex; separate targeted late-opening evaluation, pp. 22–23.",
+      "access_limit": "Visitor exit cohorts only; first visit to one institution is not first museum visit anywhere. Intent not longitudinal follow-up.",
+      "evidence_chain": "france-deps-museum-free-admission-2008",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1750Z-S02",
+      "key": "https://www.museum-folkwang.de/sites/default/files/document/MFolkwang_PM_Freier_Eintritt_in_die_Sammlung_bleibt_3_2_2020.pdf",
+      "url": "https://www.museum-folkwang.de/sites/default/files/document/MFolkwang_PM_Freier_Eintritt_in_die_Sammlung_bleibt_3_2_2020.pdf",
+      "title": "Eintritt in die Sammlung des Museum Folkwang bleibt dauerhaft frei",
+      "type": "institutional decision announcement",
+      "reporter_role": "Museum Folkwang, City of Essen and foundation partners reporting institution’s decision",
+      "published": "2020-02-03",
+      "accessed": "2026-12-18",
+      "scope_read": "Financing and continuation decision, commissioned survey highlights and summary attendance.",
+      "access_limit": "Institutional announcement; surveys and funding are related, not independent causal attribution. No person-level persistence audit.",
+      "evidence_chain": "folkwang-free-admission-evaluation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1750Z-S03",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5868528/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5868528/",
+      "title": "Impact of free access to leisure facilities and community outreach on inequalities in physical activity",
+      "type": "scientific publication",
+      "reporter_role": "Evaluators comparing leisure transaction records and population survey in England",
+      "published": "2018",
+      "accessed": "2026-12-18",
+      "scope_read": "Intervention, interrupted time series, survey difference-in-differences, sensitivity analyses and measurement limitations.",
+      "access_limit": "Programme combines free access and outreach; self-report and scan events could change after implementation; no new-user linkage.",
+      "evidence_chain": "blackburn-darwen-refresh-free-leisure",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1750Z-O01",
+      "source_id": "S20261218T1750Z-S01",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "Full-study annex: Présentation de l’enquête",
+      "evidence_kind": "documented visitor survey sampling",
+      "observation": "France waived admission to permanent collections or sites in 14 institutions for six months and interviewed 6,546 visitors resident in France as they left. The analysis stratified by prior familiarity and proximity as well as social background.",
+      "interpretation": "An exit survey can describe new and repeat visitors who reach the door, but cannot estimate the people the change still fails to reach without an outside sample.",
+      "limits": "Site visitors only; not a population recruitment frame or tracked repeat use.",
+      "context": "Experimental free admission across selected French museums and monuments.",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "activities": [
+        "sampling",
+        "audience evaluation"
+      ],
+      "methods": [
+        "exit intercept questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "entry counts plus visitor-reported familiarity"
+      ],
+      "tools": [],
+      "signals": [
+        "measurement boundary"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1750Z-O02",
+      "source_id": "S20261218T1750Z-S01",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "Separate evening opening trial for ages 18–25, p. 22",
+      "evidence_kind": "reported subgroup comparison",
+      "observation": "A separate free-evening component reported first visits to the specific institution among 11% of surveyed young visitors to the Louvre and 80% to Quai Branly. Young people from modest backgrounds were still underrepresented relative to population references.",
+      "interpretation": "First visits to one venue and broader inclusion can move differently; a new-to-site label may conceal familiarity with other museums.",
+      "limits": "Different venues and contexts, not a controlled comparison of discounts; self-reported visit history.",
+      "context": "Targeted French museum evening visits, different intervention component from the 14-site survey.",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "activities": [
+        "audience comparison"
+      ],
+      "methods": [
+        "onsite survey",
+        "reference population comparison"
+      ],
+      "frameworks_or_combinations": [
+        "first-time venue status and social composition separately"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "remaining coverage gap"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1750Z-O03",
+      "source_id": "S20261218T1750Z-S02",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "Agreement to continue; commissioned survey summary",
+      "evidence_kind": "documented continuation and reported motivation",
+      "observation": "Museum Folkwang announced the continuation of free permanent-collection admission after agreeing ongoing funding with the foundation and city. In its commissioned visitor survey summary, 16% of all respondents identified free entry as decisive and 43% reported it as important. These are reported importance categories, not experimentally estimated effects.",
+      "interpretation": "A durable policy can rest on both perceived value and sustainable funding; a report must not equate visitor motivation with the number of people gained.",
+      "limits": "No verified share of never-before museum users who returned; institutional account and related survey presentation share the same case.",
+      "context": "Art museum in Essen, Germany.",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "German"
+      ],
+      "activities": [
+        "policy continuation",
+        "visitor evaluation"
+      ],
+      "methods": [
+        "visitor survey",
+        "institutional decision documentation"
+      ],
+      "frameworks_or_combinations": [
+        "funded trial followed by continuing operational agreement"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "funding condition"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1750Z-O04",
+      "source_id": "S20261218T1750Z-S03",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "documented implementation",
+      "locator": "Methods, Figures 1–3 and Discussion measurement limits",
+      "evidence_kind": "quasi-experimental comparison",
+      "observation": "The evaluation paired site transaction counts before and after the re:fresh programme with repeated population survey data comparing Blackburn with Darwen with the rest of England. The study estimated a 64% rise in recorded gym/swim attendances and a 3.9-percentage-point rise in people reporting at least one qualifying gym or swim session in the prior four weeks. The authors flagged missed scans and misclassified activity among transaction limitations.",
+      "interpretation": "Complementary sources can distinguish session volume from population participation, even if neither follows known previous non-users individually.",
+      "limits": "Separate models and denominators; outreach and fee removal bundled, and differential changes in scanning or survey response could bias results.",
+      "context": "Public leisure services in Blackburn with Darwen, England.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "evaluation",
+        "measurement comparison"
+      ],
+      "methods": [
+        "interrupted time series",
+        "difference-in-differences",
+        "population survey"
+      ],
+      "frameworks_or_combinations": [
+        "transactions plus self-reported population outcome"
+      ],
+      "tools": [
+        "Leisure Management System",
+        "Active People Survey"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement concern"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate from public admission. Seek an implementation decision to discontinue a measurement system when apparent gains turn out to reflect changed recording rules, preferably in a commercial or community setting with a primary account."
+}
