@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1730Z",
+  "scheduled_for": "2026-12-18T17:30:00Z",
+  "recorded_at": "2026-12-18T17:30:48.943Z",
+  "note_path": "rounds/ongoing/2026-12-18/1730Z.md",
+  "status": "evidence",
+  "question": "How do libraries distinguish members, unregistered visitors and people who did not visit, and which groups can their evidence actually describe?",
+  "queries": [
+    "library nonusers research public library non users survey borrowing statistics decision service redesign case study non users follow up",
+    "museum non visitor research evaluation changed membership opening attendance not enough survey non-attenders case methods small museum",
+    "bibliothèque enquête non-usagers terrain horaires enquête décision étude rapport non-fréquentation France",
+    "bibliotheek niet-gebruikers onderzoek bereik niet bezoekers interviews proef dienstverlening rapport praktijk bibliotheek"
+  ],
+  "screened": [
+    {
+      "candidate": "BiebPanel service overview",
+      "url": "https://www.probiblio.nl/dienst/biebpanel/",
+      "reason": "Sampling options advertised by a service provider; no named independent outcome read."
+    },
+    {
+      "candidate": "French Inkidata library studies",
+      "url": "https://inkidata.fr/enquete-des-publics-et-non-publics-bibliotheque/",
+      "reason": "Research aims advertised; actual change in service or attendance not verified."
+    },
+    {
+      "candidate": "Catalan survey on non-use of public libraries",
+      "url": "https://revista.profesionaldelainformacion.com/index.php/EPI/article/view/epi.2018.may.19",
+      "reason": "Search lead not inspected to full methods and findings in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1730Z-S01",
+      "key": "https://cultuurmarketing.nl/nieuwe-proposities-bibliotheek-eemland/",
+      "url": "https://cultuurmarketing.nl/nieuwe-proposities-bibliotheek-eemland/",
+      "title": "Nieuwe proposities voor de bibliotheek",
+      "type": "firsthand project interviews in trade publication",
+      "reporter_role": "Bibliotheek Eemland service manager, BiSC programme manager and Smart Connections consultant interviewed by Cultuurmarketing",
+      "published": "2021-03-16",
+      "accessed": "2026-12-18",
+      "scope_read": "Project context, sample, contrast between workspace and reading-table use, and implementation status of three services.",
+      "access_limit": "Interview account from project participants; no signup denominator, post-close retention, comparison site or verified count of unique visitors.",
+      "evidence_chain": "eemland-nonmember-library-visitor-pilot",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1730Z-S02",
+      "key": "https://bibliorura.nl/images/pdf/21/Publieksjaarverslag2020_Bibliorura.pdf",
+      "url": "https://bibliorura.nl/images/pdf/21/Publieksjaarverslag2020_Bibliorura.pdf",
+      "title": "Bibliorura publieksjaarverslag 2020: Klantonderzoek",
+      "type": "library annual report",
+      "reporter_role": "Bibliorura staff reporting the library's customer research",
+      "published": "2021-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Klantonderzoek (PDF p. 7), pandemic access and opening-hours sections to verify chronology.",
+      "access_limit": "Survey sample size and exact suggestions adopted not given; non-visitors were not reached through planned in-person work.",
+      "evidence_chain": "bibliorura-2020-customer-research-sample",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1730Z-S03",
+      "key": "https://www.gov.uk/government/publications/what-works-to-engage-library-non-users/what-works-to-engage-library-non-users",
+      "url": "https://www.gov.uk/government/publications/what-works-to-engage-library-non-users/what-works-to-engage-library-non-users",
+      "title": "What works to engage library non-users",
+      "type": "commissioned mixed-methods public research report",
+      "reporter_role": "Ipsos researchers for UK Department for Culture, Media and Sport",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Study design, eligibility for survey, frontline staff survey recruitment, results and intervention discussion.",
+      "access_limit": "Enablers are survey responses, not causal effects of opening hours or other changes; staff open link is not a probability sample.",
+      "evidence_chain": "dcms-ipsos-library-non-use-engagement",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1730Z-O01",
+      "source_id": "S20261218T1730Z-S01",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "activities": [
+        "sampling",
+        "interpretation"
+      ],
+      "technology_maturity": null,
+      "locator": "Stage-setting visits counts and target interviews",
+      "evidence_kind": "firsthand project sampling account",
+      "observation": "Eemland reports roughly one million visits to its main location, of which it could link about 200,000 to memberships. It chose 32 interviews with visitors without memberships using study/work areas or reading tables; the reports include reasons for visiting besides borrowing books.",
+      "interpretation": "A visit without an account is not a non-visit; visits are events, not unique people. Research questions differ for visible nonmembers versus people absent entirely.",
+      "limits": "No count of unique nonmembers, or sample of people who never came in.",
+      "context": "Public library in Amersfoort, Netherlands, investigating uncaptured uses of existing spaces.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "methods": [
+        "purposeful onsite interviews",
+        "visit-membership comparison"
+      ],
+      "frameworks_or_combinations": [
+        "visit traces and intercept interviews"
+      ],
+      "tools": [],
+      "signals": [
+        "measurement gap",
+        "unmet need"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1730Z-O02",
+      "source_id": "S20261218T1730Z-S01",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "activities": [
+        "prototyping",
+        "service rollout",
+        "reporting"
+      ],
+      "technology_maturity": null,
+      "locator": "Drie nieuwe proposities and Proposities voor nieuwe doelgroepen",
+      "evidence_kind": "firsthand service pilot account",
+      "observation": "The team designed three offers but had implemented only Bieb Werkt in the pilot, a free registration route for reserving a work place and accessing facilities. Project staff reported hundreds of sign-ups per day just before closure; the other two concepts were still being developed.",
+      "interpretation": "A registration outcome can show early demand within the observable visitor group, not use among former non-visitors or proof that other designs would work.",
+      "limits": "No denominator, retention, completed implementation of the other offers or verified downstream effect.",
+      "context": "Same Eemland public library pilot.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "methods": [
+        "qualitative service design",
+        "early uptake tracking"
+      ],
+      "frameworks_or_combinations": [
+        "intercept insights to differentiated service offers"
+      ],
+      "tools": [
+        "booking",
+        "CRM"
+      ],
+      "signals": [
+        "positive experience",
+        "planned-versus-shipped gap"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1730Z-O03",
+      "source_id": "S20261218T1730Z-S02",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "activities": [
+        "sampling",
+        "interpretation"
+      ],
+      "technology_maturity": null,
+      "locator": "Klantonderzoek, PDF p. 7",
+      "evidence_kind": "firsthand report of a truncated sampling design",
+      "observation": "Bibliorura planned in-person recruitment with visitors and non-visitors alongside a digital survey through the member newsletter. Lockdown coincided with the start, so in-person work did not happen. The library labelled the results non-representative, used open comments to identify service issues and says it implemented some suggestions without itemising which.",
+      "interpretation": "A compromised sample can be useful for diagnosing specific issues, not for estimating population-wide views or the needs of missing groups.",
+      "limits": "No sample sizes for response groups, independent validation, or documented link from a specific comment to a named change.",
+      "context": "Roermond public library customer research during the first lockdown.",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "methods": [
+        "member newsletter survey",
+        "planned intercepts"
+      ],
+      "frameworks_or_combinations": [
+        "retained member survey after abandoned face-to-face sampling"
+      ],
+      "tools": [
+        "newsletter",
+        "digital questionnaire"
+      ],
+      "signals": [
+        "abandonment",
+        "coverage gap",
+        "qualified usefulness"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1730Z-O04",
+      "source_id": "S20261218T1730Z-S03",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "activities": [
+        "sampling",
+        "interpretation"
+      ],
+      "technology_maturity": null,
+      "locator": "Quantitative and qualitative methods; key potential enablers",
+      "evidence_kind": "mixed-methods non-user survey",
+      "observation": "Ipsos used a random-probability online panel for 4,243 people in England aged 17+ who had not used services in 12 months. A separate open-link survey reached 589 frontline staff. About 35% of surveyed non-users cited longer opening hours as a potential enabler.",
+      "interpretation": "An external sampling frame can reach a group missed by library records and newsletters. Potential enablers and actual attendance under changed hours are separate measures.",
+      "limits": "Self-reported use and preferences, no causal estimate for any proposed intervention; the staff survey uses a different recruitment design.",
+      "context": "England government-commissioned evidence about public libraries.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "methods": [
+        "random-probability online panel",
+        "open-link staff survey",
+        "stakeholder workshops"
+      ],
+      "frameworks_or_combinations": [
+        "non-user sampling plus separate qualitative and staff context"
+      ],
+      "tools": [
+        "Ipsos KnowledgePanel"
+      ],
+      "signals": [
+        "coverage improvement",
+        "intent-versus-behavior gap"
+      ],
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a follow-up that tests an actual schedule or access change against attendance from previously absent groups, not just uptake among former visitors or stated preferences."
+}
