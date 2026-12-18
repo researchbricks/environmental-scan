@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1710Z",
+  "scheduled_for": "2026-12-18T17:10:00Z",
+  "recorded_at": "2026-12-18T17:11:07.700Z",
+  "note_path": "rounds/ongoing/2026-12-18/1710Z.md",
+  "status": "evidence",
+  "question": "When evidence does not support a full story, do reporters stop, narrow the analysis, or withhold the source material?",
+  "queries": [
+    "newsroom editor \"decided not to publish\" data could not verify investigation methodology editor note fact checking case numbers source",
+    "data journalism methodology did not publish data incomplete \"we chose not\" numbers nonprofit investigation reporters documentation",
+    "journalisme données \"nous avons choisi de ne pas\" données enquête méthodologie chiffres publier fact check rédaction",
+    "periodismo de datos metodología \"decidimos no publicar\" datos investigación verificación fuentes informe",
+    "site:escenariotlx.com \"decidimos no publicar\" \"verificar\" prensa oficialista Escenario Tlaxcala agosto",
+    "site:themarkup.org \"we chose not\" \"methodology\" data analysis report missing dataset did not include records",
+    "site:propublica.org \"we did not publish\" data methodology privacy verification record analysis data journalism",
+    "periodismo metodología datos \"no publicamos\" \"metodología\" base datos no verificable redacción investigación cifras"
+  ],
+  "screened": [
+    {
+      "candidate": "La Contratopedia Caribe editorial guidelines",
+      "url": "https://lacontratopediacaribe.com/directrices-editoriales/",
+      "reason": "Relevant written verification policy, not a particular decision or an audit of implementation."
+    },
+    {
+      "candidate": "Online Journalism Blog on accuracy",
+      "url": "https://onlinejournalismblog.com/2013/09/13/ethics-in-data-journalism-accuracy/",
+      "reason": "Secondary retelling of Danish dataset problems; direct authority for that abandoned publication not established here."
+    },
+    {
+      "candidate": "Prisma Público methodology",
+      "url": "https://prismapublico.com/metodologia/",
+      "reason": "Editorial rules, not a named case of no publication."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1710Z-S01",
+      "key": "https://periodistasdedatos.com/entrevistas/jorge-millan-20-minutos",
+      "url": "https://periodistasdedatos.com/entrevistas/jorge-millan-20-minutos",
+      "title": "Interview with 20minutos reporter Jorge Millán",
+      "type": "firsthand practitioner interview",
+      "reporter_role": "Jorge Millán, economy/data reporter",
+      "published": "2023-01-10",
+      "accessed": "2026-12-18",
+      "scope_read": "Interview sections on newsroom work, reviewing statistics and decision not to use an industry report.",
+      "access_limit": "Retrospective account; the original report, experts' critiques and editorial log are not identified precisely.",
+      "evidence_chain": "20minutos-cepyme-nonpublication",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1710Z-S02",
+      "key": "https://escenariotlx.com/indigna-a-la-prensa-oficialista-trato-a-companero-pero-replican-practicas-que-no-cambian-las-condiciones-del-gremio/",
+      "url": "https://escenariotlx.com/indigna-a-la-prensa-oficialista-trato-a-companero-pero-replican-practicas-que-no-cambian-las-condiciones-del-gremio/",
+      "title": "Escenario Tlaxcala editorial account of a decision not to reproduce a story",
+      "type": "firsthand newsroom account",
+      "reporter_role": "Paola Chavely Torres Nahuatlato, writing from the local newsroom",
+      "published": "2026-08-10",
+      "accessed": "2026-12-18",
+      "scope_read": "Local decision and verification discussion read in full from the publisher's indexed listing; direct item open failed.",
+      "access_limit": "Public retrospective column, not a verification log. Does not establish other outlets’ internal checks or the underlying claim.",
+      "evidence_chain": "escenario-tlaxcala-nonpublication-decision",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1710Z-S03",
+      "key": "https://themarkup.org/show-your-work/2023/02/28/how-we-investigated-l-a-s-homelessness-scoring-system",
+      "url": "https://themarkup.org/show-your-work/2023/02/28/how-we-investigated-l-a-s-homelessness-scoring-system",
+      "title": "How We Investigated L.A.’s Homelessness Scoring System",
+      "type": "newsroom methods disclosure",
+      "reporter_role": "The Markup reporting and data team",
+      "published": "2023-02-28",
+      "accessed": "2026-12-18",
+      "scope_read": "Data sourcing, selection, and score validation, including which assessments were excluded.",
+      "access_limit": "File was not accessed or rerun; assessment-record counts do not measure all people eligible for services.",
+      "evidence_chain": "markup-la-assessment-scope",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1710Z-S04",
+      "key": "https://themarkup.org/neighborhood-watch/2023/10/11/how-we-investigated-rings-crime-alert-system-for-police-departments",
+      "url": "https://themarkup.org/neighborhood-watch/2023/10/11/how-we-investigated-rings-crime-alert-system-for-police-departments",
+      "title": "How We Investigated Ring’s Crime Alert System for Police Departments",
+      "type": "newsroom methods disclosure",
+      "reporter_role": "Lam Thuy Vo, documenting The Markup's investigation",
+      "published": "2023-10-11",
+      "accessed": "2026-12-18",
+      "scope_read": "Source and preparation account, data availability statement and reasons for not releasing identifiable records.",
+      "access_limit": "No identifiable records accessed and no approval or reuse requests made. Policy stated for this dataset, not a legal determination.",
+      "evidence_chain": "markup-neighbors-publication-privacy",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1710Z-O01",
+      "source_id": "S20261218T1710Z-S01",
+      "research_types": [
+        "investigative reporting",
+        "applied research"
+      ],
+      "activities": [
+        "evidence review",
+        "publication decision"
+      ],
+      "technology_maturity": null,
+      "locator": "Estado de la especialidad: Cepyme report example",
+      "evidence_kind": "firsthand retrospective reporting decision",
+      "observation": "The reporter says a recognized employers' organisation supplied a report with what he considered weak analysis. After two independent experts challenged it, the newsroom decided not to publish an article based on it.",
+      "interpretation": "An authority's reputation is not sufficient when the particular analysis cannot support the intended claim.",
+      "limits": "Exact conclusions, independent critiques, timing and written gate record are not supplied.",
+      "context": "Spanish online newsroom; reporter says his organisation lacked a standalone data team at the time.",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "methods": [
+        "independent expert consultation",
+        "source appraisal"
+      ],
+      "frameworks_or_combinations": [
+        "publication gate after external methodological check"
+      ],
+      "tools": [
+        "spreadsheets"
+      ],
+      "signals": [
+        "abandonment",
+        "quality concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1710Z-O02",
+      "source_id": "S20261218T1710Z-S02",
+      "research_types": [
+        "investigative reporting",
+        "applied research"
+      ],
+      "activities": [
+        "evidence review",
+        "publication decision"
+      ],
+      "technology_maturity": null,
+      "locator": "El derecho de las audiencias comienza en las redacciones",
+      "evidence_kind": "firsthand newsroom decision in published column",
+      "observation": "The local outlet says it sought documents to corroborate a sensitive claim circulating through other outlets but found insufficient verifiable material and chose not to reproduce it as news.",
+      "interpretation": "Several outlets echoing a story need not increase the number of independent underlying sources.",
+      "limits": "Column does not list every attempted check; does not establish truth or falsity from a failed search, nor quantify newsroom deadlines.",
+      "context": "Digital local newsroom in Tlaxcala, Mexico; handling a fast-moving political story.",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "methods": [
+        "document search",
+        "independent corroboration"
+      ],
+      "frameworks_or_combinations": [
+        "do-not-publish gate when direct evidence is lacking"
+      ],
+      "tools": [],
+      "signals": [
+        "abandonment",
+        "verification concern"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1710Z-O03",
+      "source_id": "S20261218T1710Z-S03",
+      "research_types": [
+        "investigative reporting",
+        "applied research"
+      ],
+      "activities": [
+        "evidence review",
+        "publication decision"
+      ],
+      "technology_maturity": null,
+      "locator": "Data Selection and Score Validation",
+      "evidence_kind": "published data exclusion and validation rationale",
+      "observation": "The newsroom excluded 18,578 family assessments when only the household head's demographics were provided and household size was missing, leaving 139,931 of 158,509 records. It did not exclude other age/form mismatches, instead labeling groups by the assessment form used. The team reports reconstructing a score to compare with recorded totals.",
+      "interpretation": "Narrow the analysis to the unit that the fields can substantiate and describe precisely which other mismatches remain in scope.",
+      "limits": "These are assessment rows in the supplied export, not a denominator for everyone needing services; raw data not rerun by the scan.",
+      "context": "Nonprofit newsroom investigation of administrative assessment forms.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "methods": [
+        "unit-of-analysis checks",
+        "explicit inclusion rules",
+        "score recomputation"
+      ],
+      "frameworks_or_combinations": [
+        "scope restriction with documented exceptions"
+      ],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "coverage limit",
+        "methodological transparency"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1710Z-O04",
+      "source_id": "S20261218T1710Z-S04",
+      "research_types": [
+        "investigative reporting",
+        "applied research"
+      ],
+      "activities": [
+        "evidence review",
+        "publication decision"
+      ],
+      "technology_maturity": null,
+      "locator": "Data availability statement and Data Sourcing and Preparation",
+      "evidence_kind": "published data release boundary",
+      "observation": "The reporting team published methodology and analyses but chose not to post two underlying data sources containing identifiable information. It described evaluating external data-access requests individually rather than open release.",
+      "interpretation": "Protecting people in raw records is a different decision from whether a finding is supported or can be responsibly published.",
+      "limits": "No requests made or reviewed, no records accessed, no inference about the reliability of withheld data based on release status.",
+      "context": "Nonprofit investigative newsroom studying a neighborhood platform and administrative alerts.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "methods": [
+        "methodology disclosure",
+        "restricted source release"
+      ],
+      "frameworks_or_combinations": [
+        "publish analysis and methods without publishing identifiable raw records"
+      ],
+      "tools": [],
+      "signals": [
+        "privacy concern",
+        "controlled reuse"
+      ],
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a documented case where a hold was later reversed after new independent evidence arrived, or rotate to product or policy research where a team deliberately did not act on a positive signal."
+}
