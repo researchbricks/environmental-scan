@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1740Z",
+  "scheduled_for": "2026-12-18T17:40:00Z",
+  "recorded_at": "2026-12-18T17:40:54.468Z",
+  "note_path": "rounds/ongoing/2026-12-18/1740Z.md",
+  "status": "evidence",
+  "question": "After libraries extend their hours, what evidence separates using the new time slot from reaching people who previously stayed away?",
+  "queries": [
+    "library extended opening hours pilot evaluation previously non users visits membership report open library controlled council before after",
+    "bibliotheek verruimde openingstijden evaluatie zelfservice open library bezoekers nieuwe doelgroep proef Nederland rapport",
+    "médiathèque extension horaires bilan fréquentation nouveaux publics heures expérimentation rapport ouverture dimanche",
+    "open library pilot evaluation report additional visits open plus members not previously visited attendance libraries actual records",
+    "\"open+\" library \"pilot\" evaluation \"visits\" council members extended opening attendance site:gov.uk",
+    "open library denmark self service hours measured target users nonusers evaluation increase visitors established use study open libraries",
+    "\"open library\" \"evaluation\" \"new users\" extended hours study unattended public library Viby Denmark",
+    "Sutton libraries open plus pilot evaluation visits council new members staffed hours 2016 40000 Sutton council case"
+  ],
+  "screened": [
+    {
+      "candidate": "Sutton committee report",
+      "url": "https://moderngov.sutton.gov.uk/documents/s87891/6%2020240307_Extending%20Sutton%20Councils%20Libraries%20Offer%20_%20Environmental%20and%20Strategic%20Transport%20Commi.pdf",
+      "reason": "The Local Government Association case links the report, but direct PDF access failed. Not separately counted."
+    },
+    {
+      "candidate": "Putten supplier account",
+      "url": "https://www.bibliotheca.com/nl/open-ook-in-nederland-een-succes/",
+      "reason": "Promotional implementation lead without an inspected previous-use denominator."
+    },
+    {
+      "candidate": "Probiblio staffed and unstaffed operating models",
+      "url": "https://www.probiblio.nl/open-zonder-personeel-welke-vorm-past-bij-jouw-bibliotheek/",
+      "reason": "Read opening excerpt and service examples; no independent comparison of prior-use status established here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1740Z-S01",
+      "key": "https://www2.local.gov.uk/case-studies/transforming-sutton-councils-libraries-offer",
+      "url": "https://www2.local.gov.uk/case-studies/transforming-sutton-councils-libraries-offer",
+      "title": "Transforming Sutton Council’s libraries offer",
+      "type": "public-service implementation case",
+      "reporter_role": "Sutton Council implementation account hosted by Local Government Association",
+      "published": "2025-01-07",
+      "accessed": "2026-12-18",
+      "scope_read": "Challenge, pilot, consultation, Mencap exercise, age and induction details and tracking after rollout.",
+      "access_limit": "No separate Mencap report or linked person-level unique visits, previous use or displacement data inspected.",
+      "evidence_chain": "sutton-self-access-2023-rollout",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1740Z-S02",
+      "key": "https://oecd-opsi.org/innovations/my-open-library/",
+      "url": "https://oecd-opsi.org/innovations/my-open-library/",
+      "title": "My Open Library",
+      "type": "public-service implementation report",
+      "reporter_role": "Irish library programme entry hosted by the OECD Observatory of Public Sector Innovation",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Programme and Offaly outcome counts, holiday access and claimed new/re-engaged use.",
+      "access_limit": "Programme self-report; raw records, unique-visitor and past-use definitions not shown; results refer to 2017.",
+      "evidence_chain": "offaly-my-open-library-2017",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1740Z-S03",
+      "key": "https://www.senat.fr/rap/r19-581/r19-581_mono.html",
+      "url": "https://www.senat.fr/rap/r19-581/r19-581_mono.html",
+      "title": "L’extension des horaires d’ouverture des bibliothèques publiques",
+      "type": "official legislative evaluation synthesis",
+      "reporter_role": "French Senate report drawing on municipal cases and programme monitoring",
+      "published": "2020",
+      "accessed": "2026-12-18",
+      "scope_read": "Quantitative and qualitative examples for Montpellier, Roubaix and Nantes and caveat on accompanying service changes.",
+      "access_limit": "Municipal examples, no individual attendance panel or design that isolates hours from building and staffing changes.",
+      "evidence_chain": "france-senat-library-hours-review",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1740Z-O01",
+      "source_id": "S20261218T1740Z-S01",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "reported implementation",
+      "locator": "Synopsis, Customers and How is the new approach being sustained?",
+      "evidence_kind": "documented implementation and monitoring account",
+      "observation": "Sutton reports a 63% increase in opening hours across eight libraries after deploying self-access. The pilot reached current users for registration. Visits were monitored and reportedly trended upward, but the account supplies no historical-user split.",
+      "interpretation": "Opening more hours is an implementation output, upward visits a use signal, and expanding reach to previously absent residents is a distinct hypothesis.",
+      "limits": "No counterfactual, unique-visitor linkage or separation of additive versus shifted visits.",
+      "context": "English local authority with eight libraries.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "pilot",
+        "rollout",
+        "monitoring"
+      ],
+      "methods": [
+        "pilot deployment",
+        "aggregate visits monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "staffed and self-access hours"
+      ],
+      "tools": [
+        "self-access system"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement gap"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1740Z-O02",
+      "source_id": "S20261218T1740Z-S01",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "reported implementation",
+      "locator": "Preparation, Customers, and Lessons learned",
+      "evidence_kind": "reported consultation and access check",
+      "observation": "Over 1,100 survey responses included 79% support and 10% expressing concerns about staff interaction or digital skills. Sutton Mencap undertook a mystery-shopper exercise; staff helped induct customers during the launch month. Unstaffed access had induction and age conditions.",
+      "interpretation": "Consultation sentiment, observed access barriers and who is eligible to enter should not be collapsed into one access outcome.",
+      "limits": "The report does not name who completed the survey, publish subgroup access success or reproduce the mystery-shopper findings.",
+      "context": "Same Sutton self-access programme.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "consultation",
+        "access testing",
+        "induction"
+      ],
+      "methods": [
+        "public survey",
+        "mystery-shopper evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "pilot alongside public engagement and accessibility testing"
+      ],
+      "tools": [],
+      "signals": [
+        "access concern",
+        "workaround"
+      ],
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1740Z-O03",
+      "source_id": "S20261218T1740Z-S02",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "reported implementation",
+      "locator": "Results, Outcomes & Impacts",
+      "evidence_kind": "programme implementation counts",
+      "observation": "The case reports that 2,439 Offaly library members (21.5%) enrolled in the self-access offer and 30,741 visits occurred outside regular hours in 2017, including holiday periods when the libraries previously closed. It also says the scheme attracted new or returning customers, without giving a measured breakdown.",
+      "interpretation": "Attendance in newly available slots is real utilization, but a membership signup share and a visit count cannot identify how many entrants were previously absent.",
+      "limits": "The published account does not identify repeat people, prior attendance, changes in staffed-hour visits, or a matched comparison branch.",
+      "context": "Libraries in Offaly, Ireland, extended self-access.",
+      "regions": [
+        "Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "access extension",
+        "registration",
+        "evaluation"
+      ],
+      "methods": [
+        "sign-up count",
+        "visit counting by opening period"
+      ],
+      "frameworks_or_combinations": [
+        "programme reach reported separately from visit volume"
+      ],
+      "tools": [
+        "self-service lending system"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement gap"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1740Z-O04",
+      "source_id": "S20261218T1740Z-S03",
+      "research_types": [
+        "service evaluation",
+        "applied research"
+      ],
+      "technology_maturity": "reported implementation",
+      "locator": "Fréquentation et diversification des publics; réorganisation des missions",
+      "evidence_kind": "official review of municipal case reports",
+      "observation": "The Senate report cites Roubaix attendance rising 50% alongside a move from 41 to 50 weekly hours. It compares mean visits per hour on the new Sunday slot with Saturday in Montpellier (700 versus 450). It also describes qualitative examples of new publics and changes to service organization alongside hours.",
+      "interpretation": "Hours, visits per hour and unique previously absent people answer different questions; wider service changes can contribute to the observed difference.",
+      "limits": "Descriptive examples and hearings, no independent person-level switch analysis or attribution of visit changes to hours alone.",
+      "context": "French municipal library programme review.",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "activities": [
+        "evaluation",
+        "comparing service configurations"
+      ],
+      "methods": [
+        "administrative attendance comparison",
+        "programme case review"
+      ],
+      "frameworks_or_combinations": [
+        "coverage hours, utilization and audience accounts"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "attribution concern"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate to a non-library service where first-time versus returning users can be observed independently, or to an operational audit that finds a visitation counter or registration rule changed the measured denominator."
+}
