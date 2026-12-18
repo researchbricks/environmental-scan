@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1220Z",
+  "scheduled_for": "2026-12-18T12:20:00Z",
+  "recorded_at": "2026-12-18T12:21:03.818Z",
+  "note_path": "rounds/ongoing/2026-12-18/1220Z.md",
+  "status": "evidence",
+  "question": "What made historians abandon generic image-handling methods after fieldwork, and what did the specialist workflow leave unresolved?",
+  "queries": [
+    "digital humanities project we switched from transkribus manual transcription abandoned case study handwriting small archive failed accuracy",
+    "Transkribus archivio abbiamo abbandonato trascrizione automatica revisione progetto esperienza archivisti manoscritti",
+    "digital humanities project postmortem we switched from OpenRefine Tropy workflow historical photographs archive case study",
+    "oral history small archive switched software OHMS transcription manual researchers time pilot failed"
+  ],
+  "screened": [
+    {
+      "candidate": "Institutional original of Van Herck post",
+      "url": "https://dhh.uni.lu/2019/05/23/annotating-sources-digital-asset-management-for-historians/",
+      "reason": "Not accessible through this route. Author's stable republished article inspected and registered once."
+    },
+    {
+      "candidate": "DataScribe Bills of Mortality case study",
+      "url": "https://www.datascribe.tech/casestudies/DataScribe_BillsOfMortality_CaseStudy.pdf",
+      "reason": "Same project; no separate evidence record from the search lead."
+    },
+    {
+      "candidate": "Jayme Kurland's digital-history reflection",
+      "url": "https://jaymekurland.com/musings-on-digital-history/databases-and-digitization-using-online-tools-for-historical-research/",
+      "reason": "Direct full-text find failed; snippets not counted."
+    },
+    {
+      "candidate": "Italian Vittorio Alfieri handwriting comparison",
+      "url": "https://digitalia.cultura.gov.it/digitalia/en/article/view/3079",
+      "reason": "Search lead not inspected; handwriting accuracy is distinct from image management."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1220Z-S01",
+      "key": "https://unravelingdh.wordpress.com/2019/05/23/annotating-sources-digital-asset-management-for-historians/",
+      "url": "https://unravelingdh.wordpress.com/2019/05/23/annotating-sources-digital-asset-management-for-historians/",
+      "title": "Annotating Sources: Digital Asset Management for Historians",
+      "type": "practitioner project blog",
+      "reporter_role": "Sytze Van Herck, historian recording material computing history",
+      "published": "2019-05-23",
+      "accessed": "2026-12-18",
+      "scope_read": "Sections 1–4, with description of archive selection spreadsheet, on-site capture, failed renaming, annotation and limits",
+      "access_limit": "Self-report from one historian; original institutional copy inaccessible; software features described as of the account",
+      "evidence_chain": "van-herck-material-computing-history-archive",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1220Z-S02",
+      "key": "https://tropy.org/blog/guest-post-using-tropy-to-collect-and-process-images",
+      "url": "https://tropy.org/blog/guest-post-using-tropy-to-collect-and-process-images",
+      "title": "Guest Post: Using Tropy to Collect and Process Images",
+      "type": "product-hosted practitioner account",
+      "reporter_role": "David McKenzie, part-time history doctoral researcher and museum professional",
+      "published": "2018-03-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Taking A Lot of Photos; What I Did Before Tropy; Exploring Options; Import Workflow; future plans",
+      "access_limit": "Guest testimony hosted by tool producer, only initial two-box import described in detail",
+      "evidence_chain": "mckenzie-baldwin-dissertation-files",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1220Z-S03",
+      "key": "https://deathbynumbers.org/methodologies/from-archival-sources-to-computational-analysis-part-one/",
+      "url": "https://deathbynumbers.org/methodologies/from-archival-sources-to-computational-analysis-part-one/",
+      "title": "From Archival Sources to Computational Analysis, Part One",
+      "type": "practitioner project blog",
+      "reporter_role": "Megan Brett and Megan Mitchell, project team members processing the archival images",
+      "published": "2022-04-25",
+      "accessed": "2026-12-18",
+      "scope_read": "Full methodology installment, figure and preparation stages, through the CSV handoff",
+      "access_limit": "Team account from a centre involved in developing the tool; this installment stops at prepared handoff",
+      "evidence_chain": "death-by-numbers-bills-of-mortality",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1220Z-O01",
+      "source_id": "S20261218T1220Z-S01",
+      "locator": "§§1–3",
+      "evidence_kind": "firsthand workflow account",
+      "observation": "Faced with ten boxes per day, Van Herck narrowed the queue using a spreadsheet and tracked capture with checkboxes. Renaming images by computer model disrupted their order; folder tags were difficult to export. The eventual Tropy workflow retained originals in their folders.",
+      "interpretation": "The mundane planning and backup workflow remained useful; the later tool selection was about preserving order while making a collection searchable.",
+      "limits": "Does not establish time saved or compare retrieval rates; an institution-specific access cap is not general.",
+      "context": "Material history of computing, working across museums and archives",
+      "regions": [
+        "United States",
+        "United Kingdom",
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical research",
+        "digital humanities"
+      ],
+      "activities": [
+        "scoping",
+        "field capture",
+        "file organization"
+      ],
+      "methods": [
+        "archival source photography",
+        "metadata annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "spreadsheet",
+        "camera",
+        "external drive",
+        "Tropy"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported project",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1220Z-O02",
+      "source_id": "S20261218T1220Z-S02",
+      "locator": "Exploring Options and Import Workflow",
+      "evidence_kind": "firsthand workflow account",
+      "observation": "McKenzie tried Scrivener for image sorting, PDFs and Zotero as document containers, then used Tropy to group sets of page photographs and batch-record shared archive metadata. He still had no consistent document boundary when one page contained more than one text.",
+      "interpretation": "The structure needed to group photographs is a scholarly judgment, not just automatic deduplication.",
+      "limits": "Firsthand but tool-hosted; the detailed import covers two boxes, not the whole corpus or a completed citation handoff.",
+      "context": "Part-time doctoral historical work on commercial expansion, archival claim files",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical research",
+        "digital humanities"
+      ],
+      "activities": [
+        "literature and source management",
+        "grouping",
+        "annotation"
+      ],
+      "methods": [
+        "archival source photography",
+        "metadata annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Scrivener",
+        "PDF",
+        "Zotero",
+        "Tropy"
+      ],
+      "signals": [
+        "abandonment",
+        "positive experience",
+        "unmet need"
+      ],
+      "technology_maturity": "used in a reported project",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1220Z-O03",
+      "source_id": "S20261218T1220Z-S03",
+      "locator": "Preparing Digital Images for Import into Omeka S",
+      "evidence_kind": "firsthand workflow account",
+      "observation": "The project team recorded rights and identifiers in Tropy, paired front and back photographs of weekly bills (sometimes with additional shots of information obscured by the binding), then exported one CSV row per bill for the next ingestion stage.",
+      "interpretation": "Keeping a checkable route to the original source may be more important than showcasing rich public metadata, and grouping needs knowledge of capture order.",
+      "limits": "Team reports a staged procedure; no comparison against generic software, independent audit, or measured export error rates.",
+      "context": "Research on early modern London's Bills of Mortality",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical research",
+        "digital humanities"
+      ],
+      "activities": [
+        "digitization",
+        "data preparation",
+        "handoff"
+      ],
+      "methods": [
+        "archival source photography",
+        "metadata annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Tropy",
+        "CSV",
+        "Omeka S",
+        "DataScribe"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": "used in a reported project",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Move out of archival image handling. Look for an independent or voluntary team that reduced or abandoned planned primary research because of costs, recruitment, or lack of usable data."
+}
