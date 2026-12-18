@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1050Z",
+  "scheduled_for": "2026-12-18T10:50:00Z",
+  "recorded_at": "2026-12-18T10:51:48.952Z",
+  "note_path": "rounds/ongoing/2026-12-18/1050Z.md",
+  "status": "evidence",
+  "question": "What changes when behavioral researchers collect volunteered platform records instead of treating a survey as the whole sample?",
+  "queries": [
+    "data donation Netflix study Van Es actual data donation dropout log measures survey self report time television Netflix downloads researchers methods experience",
+    "data donation TikTok Instagram uncertainty data quality self-report compare platform archive survey participants dropout measurement research Boeschoten process study",
+    "datadonatie onderzoek platform data downloaden ervaringen deelnemers mislukt redenen wetenschappelijke studie Nederland digitale sporen vragenlijst",
+    "\"Meaningful informed consent?\" \"2540915\" data donation interviews participant full pdf university",
+    "data donation stepped process reduce nonresponse randomized participant experienced data donation helpdesk participant task Port compare survey alternative Pfiffner Friemel",
+    "Hase Haim 2024 data donations experiment societal relevance randomized response actual data donation incentive study full text",
+    "Anything You Would Like to Share Evaluating a Data Donation Application in a Survey and Field Study Welbers DOI full text pdf participants data donation 2024",
+    "\"Exploring VoD Services through Data Donations\" 7629 doi media industries van Es Nguyen",
+    "\"Anything you would like to share\" Welbers field lab drop out 2024 pdf data donation"
+  ],
+  "screened": [
+    {
+      "candidate": "Binge-Watching Netflix? Insights from Data Donations",
+      "url": "https://doi.org/10.17645/mac.9362",
+      "reason": "Related publication by overlapping authors; not assumed to be independent of the Netflix collection."
+    },
+    {
+      "candidate": "Meaningful informed consent? Participant experience",
+      "url": "https://doi.org/10.1080/1369118X.2025.2540915",
+      "reason": "Relevant lead, but this pass did not retrieve full methods through the publisher."
+    },
+    {
+      "candidate": "D3I completed-project summary",
+      "url": "https://datadonation.eu/prepare-a-study/completed-projects/",
+      "reason": "Directory summary, not separate empirical corroboration."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1050Z-S01",
+      "key": "doi:10.3998/mij.7629",
+      "url": "https://research-portal.uu.nl/files/273857989/mij-7629-van_es.pdf",
+      "title": "Exploring VoD Services through Data Donations: A View from Netflix",
+      "type": "scientific publication",
+      "reporter_role": "media researchers reporting their own data collection",
+      "published": "2025-02-14",
+      "accessed": "2026-12-18",
+      "scope_read": "Privacy-preserving collection, pp. 208–210 study and preprocessing, Figure 1 and Table 1.",
+      "access_limit": "No individual exports or consent records accessed; exploratory single-country panel subset.",
+      "evidence_chain": "van-es-et-al-netflix-nl-viewing-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1050Z-S02",
+      "key": "doi:10.5117/ccr2024.2.5.welb",
+      "url": "https://pure.uva.nl/ws/files/197420845/CCR2024.2.5.WELB.pdf",
+      "title": "Anything you would like to share: Evaluating a data donation application in a survey and field study",
+      "type": "scientific publication",
+      "reporter_role": "researchers who built and trialed their own application",
+      "published": "2024",
+      "accessed": "2026-12-18",
+      "scope_read": "Survey and field methods, Figure 2, dropout reasons, Figure 3 application logs and field results, pp. 8–17.",
+      "access_limit": "Partly missing logs; festival and survey recruited differently, not randomized between modes.",
+      "evidence_chain": "welbers-et-al-google-osd2f-survey-and-festival-modes",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "behavioral",
+        "survey research"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus voluntary data donation"
+      ],
+      "technology_maturity": "used in a reported study",
+      "id": "S20261218T1050Z-O01",
+      "source_id": "S20261218T1050Z-S01",
+      "locator": "pp. 208–209; Figure 1",
+      "evidence_kind": "Dutch video-on-demand audience panel",
+      "context": [
+        "recruitment",
+        "data collection"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [],
+      "activities": [
+        "survey",
+        "data donation"
+      ],
+      "methods": [
+        "Port"
+      ],
+      "tools": [
+        "positive experience",
+        "concern"
+      ],
+      "signals": "The study asked 401 participants to provide data after a survey; 126 donated. It used plain-language instructions, visuals and recruitment-panel helpdesk support.",
+      "observation": "Record the donor denominator separately from the volume of media events.",
+      "interpretation": "The authors suggest multiple steps and delays as causes of dropout; the contribution of any one barrier or remedy was not isolated.",
+      "limits": "mixed"
+    },
+    {
+      "research_types": [
+        "behavioral",
+        "survey research"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus voluntary data donation"
+      ],
+      "technology_maturity": "used in a reported study",
+      "id": "S20261218T1050Z-O02",
+      "source_id": "S20261218T1050Z-S01",
+      "locator": "pp. 209–210; Figure 1 and Table 1",
+      "evidence_kind": "Exploratory analysis of donated platform viewing records",
+      "context": [
+        "data cleaning",
+        "operationalization"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [],
+      "activities": [
+        "external metadata enrichment",
+        "sensitivity check"
+      ],
+      "methods": [
+        "platform export",
+        "title metadata"
+      ],
+      "tools": [
+        "workaround",
+        "concern"
+      ],
+      "signals": "The team excluded trailers, grouped episode records into shows, added runtimes and defined completed views and sessions. Table 1 shows that changing the episode threshold changed the reported session share substantially.",
+      "observation": "Platform traces still require construct definitions; a recorded interaction is not the same as a completed viewing or a directly observed session.",
+      "interpretation": "Results are tied to the authors' rules and donor sample, not the general platform population.",
+      "limits": "challenges"
+    },
+    {
+      "research_types": [
+        "behavioral",
+        "survey research"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus voluntary data donation"
+      ],
+      "technology_maturity": "used in a reported study",
+      "id": "S20261218T1050Z-O03",
+      "source_id": "S20261218T1050Z-S02",
+      "locator": "Figure 2; pp. 10–16; field study results",
+      "evidence_kind": "Separate online survey and staffed festival data donation work",
+      "context": [
+        "recruitment",
+        "support",
+        "attrition analysis"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [],
+      "activities": [
+        "process logging",
+        "questions to non-completers",
+        "assisted collection"
+      ],
+      "methods": [
+        "open-source donation application"
+      ],
+      "tools": [
+        "concern",
+        "workaround",
+        "positive experience"
+      ],
+      "signals": "435 of 3,652 survey completers donated; 326 of 349 consenting field questionnaire participants completed the process. Survey non-completers reported both not wanting to share and difficulty or effort.",
+      "observation": "Support is a credible way to reduce practical friction when wanted, but respecting a decline is not a technical problem to solve.",
+      "interpretation": "Recruitment, participant composition and context differed, logs were incomplete, and staff/equipment limited field capacity. Counts are not an effect estimate of assistance.",
+      "limits": "mixed"
+    }
+  ],
+  "next_gap": "Seek one worked comparison where a self-report and a donated record measured a genuinely common construct, and another where a survey or interview was preferable because the trace could not capture intent."
+}
