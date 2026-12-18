@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2050Z",
+  "scheduled_for": "2026-12-18T20:50:00Z",
+  "recorded_at": "2026-12-18T20:50:56.231Z",
+  "note_path": "rounds/ongoing/2026-12-18/2050Z.md",
+  "status": "evidence",
+  "question": "How do archaeology teams distinguish negative results from missing records and from an observation that did not answer the original question?",
+  "queries": [
+    "archeologia Polska negatywne wyniki badań archeologicznych dokumentacja raport brak znalezisk repozytorium badania terenowe",
+    "Česko archeologický negativní výsledek výzkumu dokumentace nález archeologická mapa evidence negativní",
+    "site:archeologickamapa.cz negativní výsledek nález terénní archeologie evidence",
+    "site:nid.pl negatywny wynik badań archeologicznych dokumentacja brak odkryć badania archeologiczne",
+    "site:digiarchiv.aiscr.cz \"negativní zjištění\" archeologický \"sonda\"",
+    "site:digiarchiv.aiscr.cz \"negativní\" \"bez nálezů\" archeologický výzkum",
+    "site:arub.cz \"negativní výsledek\" \"sondy\" archeologický výzkum nebyly"
+  ],
+  "screened": [
+    {
+      "candidate": "AMČR example indexed as negative",
+      "url": "https://digiarchiv.aiscr.cz/id/C-202302314A",
+      "reason": "Search index returned metadata but the item itself had no readable lines on open. The record was not counted as inspected."
+    },
+    {
+      "candidate": "NID conservation guidance",
+      "url": "https://samorzad.nid.pl/baza_wiedzy/warunki-w-pozwoleniach-na-prowadzenie-badan-archeologicznych/",
+      "reason": "Located as guidance but not evidence of current handoff completion; use the underlying audit instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2050Z-S01",
+      "key": "https://amcr-help.aiscr.cz/slovnik/",
+      "url": "https://amcr-help.aiscr.cz/slovnik/",
+      "title": "AMČR glossary: negative findings",
+      "type": "official system documentation",
+      "reporter_role": "Czech Archaeological Map maintainers",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Sections on documentation units, project documentation and negative findings",
+      "access_limit": "Documentation describes intended representation, not prevalence or correct use.",
+      "evidence_chain": "amcr-negative-records",
+      "related_ids": [
+        "S20261218T2050Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T2050Z-S02",
+      "key": "https://digiarchiv.aiscr.cz/home",
+      "url": "https://digiarchiv.aiscr.cz/home",
+      "title": "AMČR Digital Archive: public launch entry and archive scope",
+      "type": "official release ledger",
+      "reporter_role": "Czech Archaeological Map archive operator",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Archive description and 5 June 2017 historical launch entry",
+      "access_limit": "Historical omission, not a current completeness claim; the current negative-record corpus not counted.",
+      "evidence_chain": "amcr-negative-records",
+      "related_ids": [
+        "S20261218T2050Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T2050Z-S03",
+      "key": "https://arub.cz/wp-content/uploads/08_pv_36_1991_ruzne.pdf",
+      "url": "https://arub.cz/wp-content/uploads/08_pv_36_1991_ruzne.pdf",
+      "title": "Výsledky leteckého snímkování na Moravě v letech 1990 až 1991",
+      "type": "firsthand field-research report",
+      "reporter_role": "Institute field archaeologist reporting aerial survey and tests",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Article from printed p. 95; paired ground checks, printed p. 96; synthesis and author",
+      "access_limit": "Survey dates are distinct from the scan upload date. Later planned follow-up not traced.",
+      "evidence_chain": "moravia-aerial-ground-checks",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2050Z-S04",
+      "key": "https://www.nik.gov.pl/najnowsze-informacje-o-wynikach-kontroli/ochrona-zabytkow.html",
+      "url": "https://www.nik.gov.pl/najnowsze-informacje-o-wynikach-kontroli/ochrona-zabytkow.html",
+      "title": "Dziurawa ochrona zabytków archeologicznych",
+      "type": "official audit results",
+      "reporter_role": "Poland Supreme Audit Office",
+      "published": "2018-10-02",
+      "accessed": "2026-12-18",
+      "scope_read": "Audit scope, file sample, missing field documentation/handoff results, recommendations",
+      "access_limit": "Historic administrative sample; absence of transfer confirmation does not show that no transfer occurred.",
+      "evidence_chain": "poland-nik-deposit-handoff",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2050Z-S05",
+      "key": "https://www.archeologia.uw.edu.pl/7-konferencja-naukowa-wydzialu-archeologii-uw-przeszlosc-ma-przyszlosc/rozne-oblicza-archeologii-archiwalnej-ii/",
+      "url": "https://www.archeologia.uw.edu.pl/7-konferencja-naukowa-wydzialu-archeologii-uw-przeszlosc-ma-przyszlosc/rozne-oblicza-archeologii-archiwalnej-ii/",
+      "title": "Różne oblicza archeologii archiwalnej II: researcher abstracts",
+      "type": "firsthand conference abstracts",
+      "reporter_role": "Museum and university archaeologists describing reuse of field archives",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Kraszewo and Święcica abstracts with field notes and missing drawings in context",
+      "access_limit": "Abstracts only; recovered notes and resulting publication were not inspected separately.",
+      "evidence_chain": "warsaw-archival-reconstruction",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2050Z-O01",
+      "source_id": "S20261218T2050Z-S01",
+      "locator": "Glossary: Negativní zjištění, lines 147–149",
+      "evidence_kind": "documented representation",
+      "observation": "The Czech map represents a negative observation for a documentation unit inspected with archaeological methods, rather than as an omitted record. Its manual describes overlaying units representing local findings on a largely negative action area.",
+      "interpretation": "A result needs both method and scope; a field need not be forced into one binary project label.",
+      "limits": "Documentation shows supported representation, not users' uptake or actual completeness.",
+      "context": "national archaeology data maintainers",
+      "regions": [
+        "Czechia"
+      ],
+      "languages": [
+        "Czech"
+      ],
+      "research_types": [
+        "archaeological research and stewardship"
+      ],
+      "activities": [
+        "data modelling",
+        "record negative evidence"
+      ],
+      "methods": [
+        "spatial units",
+        "negative finding terminology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Archaeological Map of the Czech Republic"
+      ],
+      "signals": [
+        "mixed results within one investigation",
+        "scope"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T2050Z-O02",
+      "source_id": "S20261218T2050Z-S02",
+      "locator": "Digital Archive release history, 5 June 2017 entry",
+      "evidence_kind": "reported publication gap",
+      "observation": "The operator reported that the archive's initial set of known excavations after 2000 temporarily excluded negative field results and data from several districts still being processed.",
+      "interpretation": "A dataset can have a formal slot for absence and still fail to publish important classes of records.",
+      "limits": "Historic release note; not evidence of present-day gaps or of deliberate suppression.",
+      "context": "national digital archive release",
+      "regions": [
+        "Czechia"
+      ],
+      "languages": [
+        "Czech"
+      ],
+      "research_types": [
+        "archaeological research and stewardship"
+      ],
+      "activities": [
+        "publish inventory",
+        "document coverage"
+      ],
+      "methods": [
+        "dataset release ledger"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Digital Archive AMČR"
+      ],
+      "signals": [
+        "publication coverage",
+        "temporal limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2050Z-O03",
+      "source_id": "S20261218T2050Z-S03",
+      "locator": "Printed p. 96: two ground-check examples",
+      "evidence_kind": "reported observations and bounded result",
+      "observation": "Two test trenches did not explain a cropmark even though one yielded unrelated Neolithic features. In a separate case, ground testing intersected a ditch after geophysical detection, but a ceramic fragment did not provide a precise date.",
+      "interpretation": "An unsuccessful test of the target explanation can coexist with a find; identifying a feature is also different from dating it.",
+      "limits": "Two cases in one field report. Future monitoring at the first site was proposed, not verified here.",
+      "context": "aerial archaeology and field verification team",
+      "regions": [
+        "Czechia"
+      ],
+      "languages": [
+        "Czech"
+      ],
+      "research_types": [
+        "archaeological research and stewardship"
+      ],
+      "activities": [
+        "compare observations",
+        "interpret field results"
+      ],
+      "methods": [
+        "aerial photography",
+        "test trenching",
+        "geophysics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "aerial and ground survey records"
+      ],
+      "signals": [
+        "unexplained observation",
+        "method combination",
+        "dating uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2050Z-O04",
+      "source_id": "S20261218T2050Z-S04",
+      "locator": "Audit scope and findings, lines 54–70",
+      "evidence_kind": "official audit result",
+      "observation": "The audit describes tracing 320 case files through eight regional offices and 14 receiving institutions in the wider audit. It reports no documented confirmation of deposit transfers for more than 65% of the audited investigations; some museums counted decisions, not objects.",
+      "interpretation": "The absence of a handoff receipt differs from an absent find, and differently defined counts cannot be combined.",
+      "limits": "Not a national rate; the auditors proposed an information system but this record does not evaluate implementation.",
+      "context": "construction archaeology regulators, auditors and repositories",
+      "regions": [
+        "Poland"
+      ],
+      "languages": [
+        "Polish"
+      ],
+      "research_types": [
+        "archaeological research and stewardship"
+      ],
+      "activities": [
+        "audit transfers",
+        "reconcile counts"
+      ],
+      "methods": [
+        "case-file review",
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "field inventories",
+        "deposit protocols"
+      ],
+      "signals": [
+        "missing provenance",
+        "count meaning"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2050Z-O05",
+      "source_id": "S20261218T2050Z-S05",
+      "locator": "Czarnecka abstract, paragraphs on Kraszewo and Święcica",
+      "evidence_kind": "reported archival reuse",
+      "observation": "The presenter reports that recovering some field notes enabled publication of previously stored materials in one case. In the other, surviving records supported resolving a stratigraphic interpretation despite missing drawings and a short earlier summary.",
+      "interpretation": "Existing archives can enable substantive reanalysis without requiring a complete set or a new platform, although missing components constrain it.",
+      "limits": "Conference abstract, not independent checking of the archive or subsequent publication.",
+      "context": "museum archaeology and university archive",
+      "regions": [
+        "Poland"
+      ],
+      "languages": [
+        "Polish"
+      ],
+      "research_types": [
+        "archaeological research and stewardship"
+      ],
+      "activities": [
+        "recover records",
+        "reinterpret",
+        "publish"
+      ],
+      "methods": [
+        "archival reconstruction",
+        "stratigraphic interpretation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper field records",
+        "archival inventory"
+      ],
+      "signals": [
+        "reused old evidence",
+        "partial documentation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek contemporary data reuse that includes both recorded negative observations and unknown coverage, or an audit that follows the same survey metadata through reuse. Rotate to another sector before deepening."
+}
