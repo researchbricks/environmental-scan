@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1020Z",
+  "scheduled_for": "2026-12-18T10:20:00Z",
+  "recorded_at": "2026-12-18T10:21:30.407Z",
+  "note_path": "rounds/ongoing/2026-12-18/1020Z.md",
+  "status": "evidence",
+  "question": "What search work does an information specialist own, and which part has actually been tested with automation?",
+  "queries": [
+    "university information specialist systematic reviews job description translate searches peer review evidence synthesis job vacancy research librarian searches PRESS official",
+    "systematic review search strategy peer review PRESS empirical study librarians peer review missed terms findings translation case report systematic search error study",
+    "bibliothécaire spécialiste information offre emploi revues systématiques stratégies recherche documentaire PRESS traduction équations bibliothécaire",
+    "\"information specialist\" \"systematic reviews\" \"job description\" site:jobs.ac.uk",
+    "\"information specialist\" \"systematic reviews\" vacancy \"search strategies\" NHS jobs university",
+    "systematic review search strategy peer review effect retrieved studies validation librarian journal primary observational PRESS search error",
+    "university information specialist job systematic reviews search strategy recruiter evidence synthesis vacancy information scientist Cochrane universities",
+    "systematic review information specialist librarian vacancy evidence synthesis searching systematic reviews site:ac.uk job",
+    "translating search strategies systematic reviews Polyglot Search Translator randomized trial time error Clark 2020 primary paper",
+    "\"information specialist\" \"systematic reviews\" job vacancy NHS Jobs knowledge evidence search",
+    "\"information specialist\" \"evidence synthesis\" vacancy search strategies Cochrane job site:cochrane.org",
+    "site:jobs.nhs.uk \"literature searches\" \"systematic reviews\" specialist",
+    "Clark Polyglot search translator randomized trial results 31 16 minutes jmla.2020.834 PDF researchgate"
+  ],
+  "screened": [
+    {
+      "candidate": "Cochrane searching chapter",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+      "reason": "Already in original 02A and provides guidelines rather than an observed translation comparison."
+    },
+    {
+      "candidate": "PMC and author repository copies of the Clark trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7069833/",
+      "reason": "Same trial and publication; readable journal full text used, no challenge was solved."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1020Z-S01",
+      "key": "url:https://austria.cochrane.org/sites/austria.cochrane.org/files/uploads/inline-files/information-specialist-evsynth.pdf",
+      "url": "https://austria.cochrane.org/sites/austria.cochrane.org/files/uploads/inline-files/information-specialist-evsynth.pdf",
+      "title": "Information Specialist for Evidence Synthesis",
+      "type": "archived job posting",
+      "reporter_role": "employer describing expected responsibilities",
+      "published": "2024, application deadline stated 2024-05-31",
+      "accessed": "2026-12-18",
+      "scope_read": "Both PDF pages, duties, cooperation and qualifications.",
+      "access_limit": "Historical vacancy, not a time diary, seniority distribution or evidence of actual execution.",
+      "evidence_chain": "krems-evidence-synthesis-information-specialist-2024-posting",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1020Z-S02",
+      "key": "doi:10.5195/jmla.2020.834",
+      "url": "https://jmla.mlanet.org/ojs/jmla/article/download/834/1070?inline=1",
+      "title": "Improving the translation of search strategies using the Polyglot Search Translator: a randomized controlled trial",
+      "type": "scientific publication",
+      "reporter_role": "library and evidence-synthesis researchers including the tool developer",
+      "published": "2020-04",
+      "accessed": "2026-12-18",
+      "scope_read": "Trial Methods, Results, error table, retrieval outcome, Discussion and conflicts.",
+      "access_limit": "Historic version, test tasks from biomedical reviews, developer involvement; no audit of full review conclusions.",
+      "evidence_chain": "polyglot-search-translator-randomized-translation-trial",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "systematic review",
+        "evidence synthesis"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T1020Z-O01",
+      "source_id": "S20261218T1020Z-S01",
+      "locator": "Job description, pp. 1–2",
+      "evidence_kind": "stated employer expectations",
+      "context": "Part-time evidence-synthesis role supported by senior specialists at an Austrian university",
+      "regions": [
+        "Austria"
+      ],
+      "languages": [],
+      "activities": [
+        "scope negotiation",
+        "search design",
+        "peer review",
+        "documentation",
+        "teaching"
+      ],
+      "methods": [
+        "systematic searching",
+        "search strategy peer review"
+      ],
+      "tools": [
+        "MEDLINE",
+        "reference management software"
+      ],
+      "signals": [
+        "need"
+      ],
+      "observation": "The employer expected the specialist to negotiate the question with the wider team, design and update searches, peer review, document and teach, with senior specialist support.",
+      "interpretation": "Database syntax conversion is one bounded task within the role; not all research work is execution.",
+      "limits": "One advertised role. The document does not establish how time was spent, whether the role was filled or how common the responsibilities are.",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "research_types": [
+        "systematic review",
+        "evidence synthesis"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "tested with actual review strings in published benchmark",
+      "id": "S20261218T1020Z-O02",
+      "source_id": "S20261218T1020Z-S02",
+      "locator": "Methods; Results; Discussion",
+      "evidence_kind": "randomized task comparison",
+      "context": "Sixteen participants completed translations of review search strings with and without a specialist conversion tool",
+      "regions": [],
+      "languages": [],
+      "activities": [
+        "translate search syntax",
+        "check errors",
+        "test retrieval"
+      ],
+      "methods": [
+        "randomized task comparison",
+        "manual translation baseline"
+      ],
+      "tools": [
+        "Polyglot Search Translator",
+        "bibliographic databases"
+      ],
+      "signals": [
+        "positive experience",
+        "concern",
+        "existing solution"
+      ],
+      "observation": "Assisted translations averaged 31 versus 45 minutes and 8.6 versus 14.6 detected errors. The test did not establish a retrieval-count advantage; one database pairing was not faster and checked translations still contained errors.",
+      "interpretation": "An existing targeted tool reduced work on this task, but faster translation and fewer detected errors do not establish completeness of retrieved evidence.",
+      "limits": "Sixteen translators, variable times and retrieval counts, older tool and limited formats. Not a comparison of final included studies or conclusions.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a peer reviewer’s worked example that changes one term or field and traces whether that correction recovers an eligible study, not merely more records."
+}
