@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2120Z",
+  "scheduled_for": "2026-12-18T21:20:00Z",
+  "recorded_at": "2026-12-18T21:20:34.884Z",
+  "note_path": "rounds/ongoing/2026-12-18/2120Z.md",
+  "status": "evidence",
+  "question": "When several agricultural labs submit results for comparable samples, how do organisers decide what is a meaningful disagreement, a reporting error or insufficient evidence to score?",
+  "queries": [
+    "ring trial interlaboratory comparison failed method sample preparation revised protocol soil labs South Africa proficiency round author report",
+    "ensaio proficiência interlaboratorial solos Brasil protocolo material amostra relatório discrepâncias laboratórios análise preparação",
+    "interlaboratório análise solo Brasil discrepância método laboratórios ensaio proficiência suspensão método controle qualidade resultados Embrapa",
+    "South Africa soil laboratory proficiency testing disagreements methods samples trial report laboratories analytical Agriculture"
+  ],
+  "screened": [
+    {
+      "candidate": "PAQLF Embrapa overview",
+      "url": "https://www.embrapa.br/web/solos/paqlf",
+      "reason": "Programme overview surfaced but no executed correction or ranking series from this source was taken through to evidence."
+    },
+    {
+      "candidate": "South African soil-test methods advice",
+      "url": "https://soilhealth.co.za/wp-content/uploads/2024/11/Soil-test-reports.pdf",
+      "reason": "Candidate discussing a competing cause; preferred the direct IAC user example and a separate scheme operator's account, not the excerpt."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2120Z-S01",
+      "key": "doi:10.1590/0034-737x201663030014",
+      "url": "https://doi.org/10.1590/0034-737x201663030014",
+      "title": "Avaliação de um programa interlaboratorial de controle de qualidade de resultados de análise de solo",
+      "type": "empirical re-analysis article",
+      "reporter_role": "Agricultural researchers analysing ROLAS-RS/SC network data",
+      "published": "2016",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods, 25 labs and 48 samples, alternative scoring procedures, results and Table 6 discussion",
+      "access_limit": "2009 programme data; proposed changes are not evaluated adoption; no certified ground truth for these samples.",
+      "evidence_chain": "rolas-2009-score-reanalysis",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2120Z-S02",
+      "key": "https://lab.iac.sp.gov.br/Publicacao/Relatorio_ProgLab_5-2025.pdf",
+      "url": "https://lab.iac.sp.gov.br/Publicacao/Relatorio_ProgLab_5-2025.pdf",
+      "title": "Ensaio de Proficiência IAC – Relatório 5/2025",
+      "type": "official round report",
+      "reporter_role": "IAC soil proficiency-test coordinators",
+      "published": "2025-11",
+      "accessed": "2026-12-18",
+      "scope_read": "Pages 1–4, methods, edit window, acceptance ranges, small submission count, confidentiality and appeals",
+      "access_limit": "Limited to the reported round scope. Unit mistakes are coordinator inference; no appealed result or later correction examined.",
+      "evidence_chain": "iac-soil-round-and-interpretation",
+      "related_ids": [
+        "S20261218T2120Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T2120Z-S03",
+      "key": "https://www.iac.sp.gov.br/produtoseservicos/analisedosolo/diferencas.php",
+      "url": "https://www.iac.sp.gov.br/produtoseservicos/analisedosolo/diferencas.php",
+      "title": "Análise de solo: Diferenças aceitáveis ou erros de laboratórios?",
+      "type": "firsthand example in extension note",
+      "reporter_role": "IAC soil researchers and programme staff",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Three-lab farmer example and discussion of interpretation classes and heterogeneity",
+      "access_limit": "Illustrative comparison without raw sample split records, reference values or observed farmer decision.",
+      "evidence_chain": "iac-soil-round-and-interpretation",
+      "related_ids": [
+        "S20261218T2120Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T2120Z-S04",
+      "key": "https://sagl.co.za/the-how-and-why-of-proficiency-testing-schemes/",
+      "url": "https://sagl.co.za/the-how-and-why-of-proficiency-testing-schemes/",
+      "title": "The How And Why Of Proficiency Testing Schemes",
+      "type": "practitioner account",
+      "reporter_role": "Southern African Grain Laboratory general manager",
+      "published": "2020-09",
+      "accessed": "2026-12-18",
+      "scope_read": "Survey of prospective participants, homogeneity, assigned values, coded method reports and responsibilities",
+      "access_limit": "Programme author account; no recipient lab investigation or improved agreement measured here.",
+      "evidence_chain": "sagl-grain-proficiency",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2120Z-O01",
+      "source_id": "S20261218T2120Z-S01",
+      "locator": "Methods and Table 6 discussion, lines 118–122 and 199–205",
+      "evidence_kind": "measured retrospective comparison",
+      "observation": "Researchers re-analysed 10,800 determinations from 25 labs and 48 samples. Under their alternative per-attribute grading, only five of the 19 overall-seal recipients avoided any attribute below B.",
+      "interpretation": "Annual summaries can hide uneven competence by measurement; store the criterion and the disaggregated result as well as the seal.",
+      "limits": "One historical network year; alternative scoring does not show real-world accuracy or changed outcomes. The assigned centre was not a certified value.",
+      "context": "network evaluators and soil labs",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "applied analytical quality assurance"
+      ],
+      "activities": [
+        "compare scoring methods",
+        "review results"
+      ],
+      "methods": [
+        "retrospective data analysis",
+        "attribute-level grading"
+      ],
+      "frameworks_or_combinations": [
+        "interlaboratory proficiency testing"
+      ],
+      "tools": [],
+      "signals": [
+        "masked variation",
+        "alternative scoring"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2120Z-O02",
+      "source_id": "S20261218T2120Z-S02",
+      "locator": "Round report p. 4, special determinations",
+      "evidence_kind": "documented withheld calculation",
+      "observation": "The organisers report only six labs sending enzyme results, including three for acid phosphatase. They published means and standard deviations rather than applying the routine scoring analysis, despite prior training and a revised protocol.",
+      "interpretation": "A failed threshold for scoring is not an all-clear, nor proof that no lab performed the assay; the limited result is still reportable.",
+      "limits": "No participation denominator for that optional set established and no interviews about low uptake.",
+      "context": "organisers in a proficiency round",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "applied analytical quality assurance"
+      ],
+      "activities": [
+        "decide what to score",
+        "report sample size"
+      ],
+      "methods": [
+        "interlaboratory comparison",
+        "descriptive summaries"
+      ],
+      "frameworks_or_combinations": [
+        "interlaboratory proficiency testing"
+      ],
+      "tools": [],
+      "signals": [
+        "insufficient coverage",
+        "optional measurement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T2120Z-O03",
+      "source_id": "S20261218T2120Z-S02",
+      "locator": "Round report pp. 2–4, checking, results and appeals",
+      "evidence_kind": "reported administrative problem and available workaround",
+      "observation": "Participants can revise entered results up to the deadline. The report notes anomalous submissions and suggests some may be unit mistakes rather than analytical failures. It describes an appeals route.",
+      "interpretation": "Data-entry checks, measurement quality and disputes about scoring are separate tasks involving different owners.",
+      "limits": "No traceback to an actual wrong unit, revised result or resolved appeal was inspected.",
+      "context": "soil lab submitters and reviewing coordinators",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "applied analytical quality assurance"
+      ],
+      "activities": [
+        "submit",
+        "validate",
+        "dispute grades"
+      ],
+      "methods": [
+        "coded reporting",
+        "deadline-bound correction"
+      ],
+      "frameworks_or_combinations": [
+        "interlaboratory proficiency testing"
+      ],
+      "tools": [],
+      "signals": [
+        "suspected unit error",
+        "editable submission"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2120Z-O04",
+      "source_id": "S20261218T2120Z-S03",
+      "locator": "Extension note, first example and discussion around lines 85–103",
+      "evidence_kind": "reported field-user question and contextual interpretation",
+      "observation": "The institute describes a farmer comparing three lab reports for one sample and being concerned by the variation. The researchers show how different numerical readings can be close in practical interpretation, while allowing that some variation may be too high.",
+      "interpretation": "A numerical discrepancy and a decision-relevant discrepancy need separate interpretation. Field sampling can be a competing explanation.",
+      "limits": "The note does not document the actual action the farmer took or identify which lab was correct.",
+      "context": "farmer, testing labs and extension researchers",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "applied analytical quality assurance"
+      ],
+      "activities": [
+        "compare reports",
+        "interpret for practical decision"
+      ],
+      "methods": [
+        "paired-result example",
+        "interpretation thresholds"
+      ],
+      "frameworks_or_combinations": [
+        "interlaboratory proficiency testing"
+      ],
+      "tools": [],
+      "signals": [
+        "decision relevance",
+        "sampling uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2120Z-O05",
+      "source_id": "S20261218T2120Z-S04",
+      "locator": "Sections on measuring individual performance and overall evaluation, lines 253–274",
+      "evidence_kind": "reported operating method and assignment of responsibility",
+      "observation": "The organiser reports sending comparable specimens, deriving assigned values from submissions for analytical results, and returning coded comparisons with method descriptions. The participant is expected to investigate any atypical result, including reporting, method, calibration and training.",
+      "interpretation": "Shared samples and coded feedback support diagnosis but do not by themselves prove correction or arbitrate between all methods.",
+      "limits": "Different sample material from soil cases. No anonymised before/after investigation, calibration result or disagreement resolved was available here.",
+      "context": "grain and oilseed programme coordinator and lab participants",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied analytical quality assurance"
+      ],
+      "activities": [
+        "design comparison",
+        "share deviations",
+        "investigate cause"
+      ],
+      "methods": [
+        "homogeneity verification",
+        "consensus assignment",
+        "coded reporting"
+      ],
+      "frameworks_or_combinations": [
+        "interlaboratory proficiency testing"
+      ],
+      "tools": [],
+      "signals": [
+        "local responsibility",
+        "benchmarking"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a participating lab publishing a before/after discrepancy investigation and a re-run, including whether the error was material, analytical, or clerical. Rotate across lab contexts before another soil search."
+}
