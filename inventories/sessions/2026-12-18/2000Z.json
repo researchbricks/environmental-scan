@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2000Z",
+  "scheduled_for": "2026-12-18T20:00:00Z",
+  "recorded_at": "2026-12-18T20:01:18.078Z",
+  "note_path": "rounds/ongoing/2026-12-18/2000Z.md",
+  "status": "evidence",
+  "question": "What connects a timestamped data-cleaning demonstration to the exact exercise and its evidence trail, and which links remain unverified?",
+  "queries": [
+    "Galaxy Training Network video transcript timestamps captions tutorial input workflow hands on training workshop video notes Galaxy training",
+    "research data management workshop transcript 00:00 exercise data download video OpenRefine transcript data cleaning training",
+    "site:training.galaxyproject.org video subtitles training transcript workflow tutorial captions Galaxy",
+    "site:mountainscholar.org \"Data cleaning using OpenRefine\" \"2/13/2018\" \"FACFLIBR\"",
+    "Cornell CCSS Open Refine workshop video transcript exercise file transcript digital data 2021 OpenRefine",
+    "OpenRefine training 2018 2016 Colorado State Magle OpenRefine workshop video transcript data mistakes alternate files",
+    "\"Portal rodents\" \"scientificName\" OpenRefine data carpentry rodents csv Tobin Magle Rodent Survey scientificName 35000",
+    "Colorado State \"Rodent Survey\" \"Data and Donuts\" OpenRefine Tobin Magle data file scientificName",
+    "\"UC-Practice-2c-OpenRefine.csv\" GitHub gbif training data mobilization"
+  ],
+  "screened": [
+    {
+      "candidate": "Cornell CCSS 2021 OpenRefine workshop",
+      "url": "https://events.cornell.edu/event/ccss_workshop_open_refine",
+      "reason": "Event and linked video landing page opened, but transcript body and original CSV could not be inspected with the research tool."
+    },
+    {
+      "candidate": "Alternative Portal rodent lessons",
+      "reason": "Similar columns and lessons do not establish exact versions. No substitute CSV counted as the CSU input."
+    },
+    {
+      "candidate": "Galaxy Training Network generated caption workflow",
+      "url": "https://training.galaxyproject.org/training-material/topics/contributing/tutorials/slides-with-video/tutorial.html",
+      "reason": "Guide read; generation from aligned slide narration is a useful separate lead, but no particular cue/file pair inspected for this pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2000Z-S01",
+      "key": "https://mountainscholar.org/items/7ca42a64-443a-4f8a-a058-75148d84f1b8",
+      "url": "https://mountainscholar.org/items/7ca42a64-443a-4f8a-a058-75148d84f1b8",
+      "title": "Data cleaning using OpenRefine, 2018 archive record",
+      "type": "institutional audiovisual catalogue",
+      "reporter_role": "Colorado State University Libraries",
+      "published": "2018-02-13",
+      "accessed": "2026-12-18",
+      "scope_read": "Files, date, repeat-session description, accessibility and handle",
+      "access_limit": "No separate exercise archive listed on this item; video playback was not checked.",
+      "evidence_chain": "csu-data-donuts-openrefine-editions",
+      "related_ids": [
+        "S20261218T2000Z-S02",
+        "S20261218T2000Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T2000Z-S02",
+      "key": "https://api.mountainscholar.org/server/api/core/bitstreams/ee31986f-edb2-486d-85cc-e462f9c8e4cc/content",
+      "url": "https://api.mountainscholar.org/server/api/core/bitstreams/ee31986f-edb2-486d-85cc-e462f9c8e4cc/content",
+      "title": "Transcription of Data cleaning using OpenRefine, 2/13/2018",
+      "type": "institution-hosted timestamped technical transcript",
+      "reporter_role": "Tobin Magle, data-management specialist; archived by CSU Libraries",
+      "published": "2024-11",
+      "accessed": "2026-12-18",
+      "scope_read": "Timestamped contents 00:00–31:20 including project preview, intentional split failure, undo and export",
+      "access_limit": "Unedited Konch AI transcript created in 2024; timestamps, cells, and exact spoken wording not independently checked against the MP4. Demo not executed.",
+      "evidence_chain": "csu-data-donuts-openrefine-editions",
+      "related_ids": [
+        "S20261218T2000Z-S01",
+        "S20261218T2000Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T2000Z-S03",
+      "key": "https://mountainscholar.org/items/cdce81d7-62a4-436c-bc08-47cf1e3836f9",
+      "url": "https://mountainscholar.org/items/cdce81d7-62a4-436c-bc08-47cf1e3836f9",
+      "title": "Data cleaning using OpenRefine, 2017 archive record",
+      "type": "institutional audiovisual catalogue with companion notes",
+      "reporter_role": "Colorado State University Libraries and Tobin Magle",
+      "published": "2017-03-28",
+      "accessed": "2026-12-18",
+      "scope_read": "Item file manifest and linked speaker notes on slides 4–11, including the Rodent Survey exercise",
+      "access_limit": "The ZIP and shortened data link did not open in the research tool. The filename's 2016 date does not establish version identity.",
+      "evidence_chain": "csu-data-donuts-openrefine-editions",
+      "related_ids": [
+        "S20261218T2000Z-S01",
+        "S20261218T2000Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T2000Z-S04",
+      "key": "https://training.gbif.org/en/data-mobilization/management",
+      "url": "https://training.gbif.org/en/data-mobilization/management",
+      "title": "GBIF Data Management: OpenRefine and Exercise 2c",
+      "type": "first-party course material",
+      "reporter_role": "GBIF training team; Nestor Beltran and contributors; narration by Laura Anne Russell",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "OpenRefine transcript, Exercises 2b and 2c, download labels and validation resources",
+      "access_limit": "Transcript is slide-indexed not timestamped; subtitles listed but not played. The CSV URL did not open in the research tool.",
+      "evidence_chain": "gbif-data-mobilisation-openrefine-exercise-2c",
+      "related_ids": [
+        "S20261218T2000Z-S05"
+      ]
+    },
+    {
+      "id": "S20261218T2000Z-S05",
+      "key": "https://training.gbif.org/en/data-mobilization/_attachments/OpenRefine-Exercise2c-EN.pdf",
+      "url": "https://training.gbif.org/en/data-mobilization/_attachments/OpenRefine-Exercise2c-EN.pdf",
+      "title": "Biodiversity Data Mobilization – Data Cleaning – OpenRefine Exercise",
+      "type": "published instructional artifact",
+      "reporter_role": "GBIF Biodiversity Data Mobilization course authors",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Exercise pp. 3–9 on input, faceting and duplicate records, and p. 14 on export",
+      "access_limit": "Worked instructions and screenshots, not downloadable CSV verification or field research outcomes. No workflow executed.",
+      "evidence_chain": "gbif-data-mobilisation-openrefine-exercise-2c",
+      "related_ids": [
+        "S20261218T2000Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2000Z-O01",
+      "source_id": "S20261218T2000Z-S01",
+      "locator": "Archive files, dates and handle",
+      "evidence_kind": "publisher catalogue record",
+      "observation": "The 2018 item identifies the video and unedited transcript by corresponding named files and lists dates of three course editions. It has no quickstart ZIP in its file list.",
+      "interpretation": "A title identifies the course series, not the particular recording or the complete set of assets. The file names identify the pairing more strongly than the title.",
+      "limits": "Neither file's media playback, captions or rendering inside an analysis tool was checked.",
+      "context": "US university library recording catalogue.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research data methods training"
+      ],
+      "activities": [
+        "identify recording",
+        "pair transcript"
+      ],
+      "methods": [
+        "item-level descriptive metadata"
+      ],
+      "frameworks_or_combinations": [
+        "instructional media plus exercise artifacts"
+      ],
+      "tools": [
+        "Mountain Scholar"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T2000Z-O02",
+      "source_id": "S20261218T2000Z-S02",
+      "locator": "01:49–03:36; 09:25–13:11; 25:21–31:20",
+      "evidence_kind": "publisher-hosted transcript of a demonstration",
+      "observation": "The transcript describes correcting a CSV preview before saving, keeping the original scientific-name column while diagnosing a split that produced four instead of two columns, and separating an exported edit history, a full project archive, and a final table.",
+      "interpretation": "A textual tutorial can expose why a researcher paused, undid or retained an original field; the final output alone does not capture those choices.",
+      "limits": "The unedited transcript contains ambiguous wording in some passages; no exact string or data result used as verification. The JSON history or exact training CSV was not independently recovered.",
+      "context": "Recorded library workshop using a teaching version of ecological observations.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research data methods training"
+      ],
+      "activities": [
+        "trace intermediate decisions",
+        "preserve source column",
+        "hand over transformations"
+      ],
+      "methods": [
+        "worked failure and recovery",
+        "timed transcript",
+        "separate process and output exports"
+      ],
+      "frameworks_or_combinations": [
+        "instructional media plus exercise artifacts"
+      ],
+      "tools": [
+        "OpenRefine",
+        "Konch AI",
+        "PDF"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2000Z-O03",
+      "source_id": "S20261218T2000Z-S03",
+      "locator": "Archive files and description; notes Slides 4–11",
+      "evidence_kind": "publisher catalogue and companion material",
+      "observation": "The 2017 item has a separate video and one exercise ZIP whose filename includes 2016. Its notes identify the Rodent Survey and describe the same whitespace/split exercise with slide locators, not time ranges.",
+      "interpretation": "Across repeat workshops, matching content does not prove that the ZIP or video is byte-for-byte identical. The older archive gives a plausible lead, not a substitute for an exact 2018 input.",
+      "limits": "ZIP/shortened link did not open here; the course metadata itself says the date on the 2017 video should be corrected.",
+      "context": "Earlier session in the same Data and Donuts series.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research data methods training"
+      ],
+      "activities": [
+        "locate companion materials",
+        "differentiate course releases"
+      ],
+      "methods": [
+        "catalogue comparison",
+        "slide-locator inspection"
+      ],
+      "frameworks_or_combinations": [
+        "instructional media plus exercise artifacts"
+      ],
+      "tools": [
+        "Mountain Scholar",
+        "PDF"
+      ],
+      "signals": [
+        "measurement limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T2000Z-O04",
+      "source_id": "S20261218T2000Z-S04",
+      "locator": "OpenRefine presentation and Exercise 2c",
+      "evidence_kind": "first-party course packaging",
+      "observation": "GBIF offers an embedded OpenRefine presentation with French and Spanish subtitles, an English slide-indexed transcript and a downloadable MP4 for which it explicitly says subtitles are not available. The next exercise names a separate CSV and instructions PDF.",
+      "interpretation": "Offline access, caption access and practice data access can be different capabilities within one course package.",
+      "limits": "The subtitle and video claims are publisher description only; no timing check. The linked CSV URL did not render here.",
+      "context": "International biodiversity data training.",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research data methods training"
+      ],
+      "activities": [
+        "choose learning format",
+        "locate input data"
+      ],
+      "methods": [
+        "parallel media formats",
+        "named exercise assets"
+      ],
+      "frameworks_or_combinations": [
+        "instructional media plus exercise artifacts"
+      ],
+      "tools": [
+        "Vimeo",
+        "CSV",
+        "OpenRefine"
+      ],
+      "signals": [
+        "existing solution",
+        "access constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T2000Z-O05",
+      "source_id": "S20261218T2000Z-S05",
+      "locator": "Exercises 2–5 and export section",
+      "evidence_kind": "published instructional artifact",
+      "observation": "Exercise 2c shows how to identify duplicate occurrence identifiers and asks learners to apply corrected assignments based on a stated check with the transcribers, rather than treating a duplicate flag as an automatic correction. It separately explains exporting selected rows versus exporting the project.",
+      "interpretation": "A lesson can distinguish tool-generated flags, evidence from an external actor and different handoff artifacts without demonstrating that learners make those distinctions unaided.",
+      "limits": "The check is part of the teaching scenario; no real person was contacted and the original CSV was not independently recovered.",
+      "context": "Worked example in the same GBIF course.",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research data methods training"
+      ],
+      "activities": [
+        "identify duplicates",
+        "validate correction",
+        "export result"
+      ],
+      "methods": [
+        "duplicate detection",
+        "domain/source check in a teaching scenario"
+      ],
+      "frameworks_or_combinations": [
+        "instructional media plus exercise artifacts"
+      ],
+      "tools": [
+        "OpenRefine",
+        "exercise PDF"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek one exercise with an actual caption sidecar and a small source artifact whose version and contents can both be inspected, then test the documentary relationship rather than assuming it from a course title."
+}
