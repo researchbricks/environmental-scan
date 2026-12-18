@@ -1,6 +1,6 @@
 # Scan progress
 
-Status: IN PROGRESS
+Status: COMPLETE
 
 Start with 01A. Follow [PLAN.md](PLAN.md) in order. READY means the repository is prepared. It says nothing about whether a scheduler is active. Set status to IN PROGRESS after the first completed round. Respect PAUSED and COMPLETE.
 
@@ -40,3 +40,4 @@ Start with 01A. Follow [PLAN.md](PLAN.md) in order. READY means the repository i
 | [13B](rounds/13B.md) | 2026-12-18 | [ONS overlap comparison](https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/updatetocomparabilitybetweenthetelephoneoperatedcrimesurveyforenglandandwalesandthefacetofacecrimesurveyforenglandandwales/2022-10-27); [Insee redesign pilot](https://www.insee.fr/fr/information/5398681) | Keeping a comparator let teams leave an explicit trend break or estimate a correction; it did not identify every cause of the difference. | 14A: Find a real migration with a named task checked before and after. |
 | [14A](rounds/14A.md) | 2026-12-18 | [REFI-QDA transfer cases](https://doi.org/10.17169/fqs-21.2.3439) | A transfer enabled recoding but merged some references; a two-code query now also returned overlapping text. | 14B: Seek a successful downstream handoff using ordinary files or established tools without moving the editable project. |
 | [14B](rounds/14B.md) | 2026-12-18 | [Sciences Po seminar on the dissertation reuse](https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/metsem15.pdf); [beQuali methods dossier](https://bequali.fr/media/ckeditor/uploads/2015/10/16/cdsp_bequali_sp3_ese.pdf); [UK Data Service teaching case](https://ukdataservice.ac.uk/case-study/being-a-doctor-the-data-life-cycle-of-an-archived-qualitative-study/) | Archived interviews supported real reuse without an editable-project transfer; contextual documentation and teaching were part of the work. | 15: Synthesize findings, document limitations and verify completion. |
+| [15](analyses/findings.md) | 2026-12-18 | [Twenty mapping and six depth records](#completed-rounds); no new external sources | Six themes connect roles, methods, handoffs and tools, with counterexamples, interview questions and limits. | Scan complete. No further scheduled research. |
