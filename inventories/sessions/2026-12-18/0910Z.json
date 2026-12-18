@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T0910Z",
+  "scheduled_for": "2026-12-18T09:10:00Z",
+  "recorded_at": "2026-12-18T09:11:52.896Z",
+  "note_path": "rounds/ongoing/2026-12-18/0910Z.md",
+  "status": "evidence",
+  "question": "What can a public pilot evaluation still report when its planned comparison and primary collection channel are unusable?",
+  "queries": [
+    "France évaluation expérimentation Oui Pub ADEME bilan collectivités OUI PUB tonnages données arrêt généralisation groupe comparaison 2025",
+    "collectivité évaluation expérimentation Oui Pub Bordeaux Grenoble données réduction prospectus bilan enquête suivi alternative Stop Pub",
+    "évaluation expérimentation Oui Pub rapport parlementaire généralisation pas d'effet groupe témoin ADEME",
+    "\"Oui Pub\" \"groupe témoin\" ADEME évaluation tonnages bilan collectivités PDF",
+    "Dunkerque Bordeaux \"Oui Pub\" bilan expérimentation tonnages rapport collectivités ADEME",
+    "ADEME étude STOP PUB autocollant enquête 2021 efficacité 57 % pas disparition totale site ademe étude méthode"
+  ],
+  "screened": [
+    {
+      "candidate": "IGEDD copies with session IDs and alternate ministry host",
+      "url": "https://webissimo.developpement-durable.gouv.fr/IMG/pdf/evaluation_socio-economique_de_l_experimentation__cle0baa8d.pdf",
+      "reason": "Same evaluation report; kept one canonical PDF."
+    },
+    {
+      "candidate": "Cap'Com and Que Choisir coverage of Oui Pub",
+      "url": "https://www.cap-com.org/actualit%C3%A9s/le-oui-pub-est-abandonne-retour-au-stop-pub",
+      "reason": "Newswire/press summaries and cited numbers not counted as independent evidence of effects."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T0910Z-S01",
+      "key": "url:https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0012851/014520-01_rapport_publi%C3%A9.pdf",
+      "url": "https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0012851/014520-01_rapport_publi%C3%A9.pdf",
+      "title": "Évaluation socio-économique de l’expérimentation « Oui Pub »",
+      "type": "government research report",
+      "reporter_role": "government evaluation mission (IGEDD)",
+      "published": "2024-10",
+      "accessed": "2026-12-18",
+      "scope_read": "Printed pp. 6, 14–17 and annex 7.8 locator; evidence collection and comparison choice.",
+      "access_limit": "No respondent-level data; self-reported enterprise observations and administrative coverage limits.",
+      "evidence_chain": "fr-oui-pub-2022-2025",
+      "related_ids": [
+        "S20261218T0910Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T0910Z-S02",
+      "key": "url:https://www.ecologie.gouv.fr/politiques-publiques/lexperimentation-oui-pub",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/lexperimentation-oui-pub",
+      "title": "L’expérimentation Oui Pub",
+      "type": "government implementation account",
+      "reporter_role": "French ecology ministry, programme sponsor",
+      "published": "2025-05-27 updated",
+      "accessed": "2026-12-18",
+      "scope_read": "Opening outcome and programme geography and dates.",
+      "access_limit": "Official explanation for policy choice; not an independent effect estimate.",
+      "evidence_chain": "fr-oui-pub-2022-2025",
+      "related_ids": [
+        "S20261218T0910Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T0910Z-S03",
+      "key": "url:https://librairie.ademe.fr/consommer-autrement/4309-imprimes-publicitaires-sans-adresse-et-bilan-stop-pub.html",
+      "url": "https://librairie.ademe.fr/consommer-autrement/4309-imprimes-publicitaires-sans-adresse-et-bilan-stop-pub.html",
+      "title": "Imprimés publicitaires sans adresse et bilan STOP PUB",
+      "type": "public agency survey report",
+      "reporter_role": "ADEME reporting household survey results",
+      "published": "2021",
+      "accessed": "2026-12-18",
+      "scope_read": "Report slides pp. 60–61; comparison of perceived flyer reduction and satisfaction among 275 label users.",
+      "access_limit": "Retrospective self-report, not measured waste or randomized comparison.",
+      "evidence_chain": "fr-stop-pub-ademe-household-survey-2020",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "context": "French public environmental policy evaluation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T0910Z-O01",
+      "source_id": "S20261218T0910Z-S01",
+      "locator": "pp. 14–16",
+      "evidence_kind": "firsthand evaluator method report",
+      "observation": "The evaluators formed similar non-pilot areas but considered sector samples insufficient and used a national descriptive comparison instead.",
+      "interpretation": "Keep the planned and actual comparators distinct in the record.",
+      "limits": "Voluntary sites and a national comparison do not isolate a causal effect.",
+      "assumption_relation": "challenges",
+      "activities": [
+        "comparison",
+        "evaluation"
+      ],
+      "methods": [
+        "comparative descriptive analysis"
+      ],
+      "tools": [],
+      "signals": [
+        "workaround"
+      ]
+    },
+    {
+      "context": "French public environmental policy evaluation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T0910Z-O02",
+      "source_id": "S20261218T0910Z-S01",
+      "locator": "pp. 10, 15–17",
+      "evidence_kind": "firsthand evaluator method report",
+      "observation": "A secure web form elicited too few usable business responses for statistical analysis despite reminders. The evaluators used interviews and field visits alongside available statistics, some of which arrived too late.",
+      "interpretation": "A confidential tool can meet a stated requirement but still fail to supply evidence in time.",
+      "limits": "Do not infer whether confidentiality, burden or incentives caused the nonresponse.",
+      "assumption_relation": "challenges",
+      "activities": [
+        "data collection",
+        "stakeholder research"
+      ],
+      "methods": [
+        "questionnaire",
+        "interviews",
+        "site visits",
+        "administrative statistics"
+      ],
+      "tools": [
+        "Démarches simplifiées"
+      ],
+      "signals": [
+        "unmet need",
+        "workaround"
+      ]
+    },
+    {
+      "context": "French public environmental policy evaluation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T0910Z-O03",
+      "source_id": "S20261218T0910Z-S02",
+      "locator": "opening statement updated May 2025",
+      "evidence_kind": "official decision account",
+      "observation": "The ministry reported that it did not pursue national rollout after a time-limited pilot in 14 voluntary territories, citing mixed evidence and existing changes in advertising.",
+      "interpretation": "The decision is observable separately from the evidence about harms or benefits.",
+      "limits": "The ministry's explanation is not proof of no impact or of a single causal driver of the decision.",
+      "assumption_relation": "not-applicable",
+      "activities": [
+        "policy decision",
+        "pilot evaluation"
+      ],
+      "methods": [],
+      "tools": [],
+      "signals": [
+        "abandonment"
+      ]
+    },
+    {
+      "context": "French public environmental policy evaluation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": null,
+      "id": "S20261218T0910Z-O04",
+      "source_id": "S20261218T0910Z-S03",
+      "locator": "pp. 60–61",
+      "evidence_kind": "survey self-report",
+      "observation": "Among 275 users of the prior opt-out sticker, 38% reported total disappearance of flyers and 40% a substantial but incomplete reduction.",
+      "interpretation": "The established alternative could help some recipients without eliminating all flyers.",
+      "limits": "Self-reported change among users of the sticker, not a contemporaneous control for the opt-in pilot.",
+      "assumption_relation": "mixed",
+      "activities": [
+        "recipient feedback",
+        "evaluation"
+      ],
+      "methods": [
+        "household survey"
+      ],
+      "tools": [
+        "mailbox sticker"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ]
+    }
+  ],
+  "next_gap": "Seek a local or recipient-led evaluation in another region where the planned comparison survived, and inspect what made participation and measurement feasible."
+}
