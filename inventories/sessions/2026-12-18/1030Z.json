@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1030Z",
+  "scheduled_for": "2026-12-18T10:30:00Z",
+  "recorded_at": "2026-12-18T10:30:54.689Z",
+  "note_path": "rounds/ongoing/2026-12-18/1030Z.md",
+  "status": "evidence",
+  "question": "What do laboratory teams keep on paper after adopting an electronic notebook?",
+  "queries": [
+    "electronic lab notebook pilot academic research small laboratories users paper notebook continued actual diary comparative pilot user feedback electronic laboratory notebooks adoption firsthand study",
+    "cahier laboratoire électronique retour expérience chercheurs pilote papier abandon usage enquête laboratoire cahier de laboratoire électronique",
+    "site:reddit.com laboratory electronic lab notebook paper stopped using lab notebook lab workflow colleagues eLabFTW experienced",
+    "electronic lab notebook pilot implementation academic research paper notebooks resistance refusal academic lab first hand evaluation electronic lab notebooks user study open source pilot university users paper",
+    "site:reddit.com/r/labrats electronic lab notebook paper writing export labarchives paper switched back",
+    "\"cahier de laboratoire électronique\" \"retour d'expérience\" laboratoire eLabFTW français usage papier utilisateur",
+    "electronic lab notebook pilot user experience adopted paper workload academic lab first hand evaluation ELN 2020 2024 study interview adoption",
+    "why paper notebooks laboratory scientists electronic lab notebook returned paper notebook r/labrats Reddit field notes sketches",
+    "cahier laboratoire électronique retour expérience CNRS INRAE utilisateurs laboratoire eLabFTW retour usage"
+  ],
+  "screened": [
+    {
+      "candidate": "ScienceDirect version of Walsh and Cho",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2472630322016181",
+      "reason": "Same six-month trial and survey; counted once."
+    },
+    {
+      "candidate": "INRAE electronic notebook FAQ",
+      "url": "https://elabftw.inrae.fr/faq/",
+      "reason": "Explains institutional permission and intended features, not observed use or successful handover."
+    },
+    {
+      "candidate": "Vendor material on paper and electronic notebooks",
+      "url": "https://www.scinote.net/blog/paper-and-electronic-lab-notebooks-can-work-together/",
+      "reason": "Not counted as independent evidence of an adoption outcome."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1030Z-S01",
+      "key": "doi:10.1177/2211068212471834",
+      "url": "https://journals.sagepub.com/doi/10.1177/2211068212471834",
+      "title": "Using Evernote as an Electronic Lab Notebook in a Translational Science Laboratory",
+      "type": "scientific publication",
+      "reporter_role": "researchers reporting their own implementation and a voluntary student survey",
+      "published": "2013 journal issue",
+      "accessed": "2026-12-18",
+      "scope_read": "Materials and Methods, Results, Table 1 and implementation discussion.",
+      "access_limit": "Single lab, 4 participating researchers, survey self-selection, no independent timing or handoff test.",
+      "evidence_chain": "walsh-cho-nyu-evernote-trial-and-notebook-survey",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1030Z-S02",
+      "key": "reddit:t3_1oult9h",
+      "url": "https://www.reddit.com/r/labrats/comments/1oult9h/do_people_still_use_paper_lab_notebooks/",
+      "title": "Do people still use paper lab notebooks?",
+      "type": "public discussion",
+      "reporter_role": "self-described laboratory workers and managers",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Visible replies about paper uploads after digitization, spreadsheet and file-reference handoff, and startup printed protocols.",
+      "access_limit": "Pseudonymous workflow reports; no records inspected or identities independently verified.",
+      "evidence_chain": "labrats-paper-lab-notebooks-discussion",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "research_types": [
+        "applied",
+        "laboratory"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "used and reported in specific historical workflows",
+      "id": "S20261218T1030Z-O01",
+      "source_id": "S20261218T1030Z-S01",
+      "locator": "Materials and Methods; Results; Table 1",
+      "evidence_kind": "firsthand workflow report",
+      "context": "Four academic lab researchers trialing a general-purpose notebook for six months",
+      "regions": [
+        "United States"
+      ],
+      "languages": [],
+      "activities": [
+        "experiment documentation",
+        "sharing",
+        "retrieval"
+      ],
+      "methods": [],
+      "tools": [
+        "Evernote",
+        "tablet drawing tools",
+        "snapshots"
+      ],
+      "signals": [
+        "positive experience",
+        "workaround"
+      ],
+      "observation": "Researchers retained the existing lab-notebook entry structure in software and imported images or drawings where freehanding in the notebook was not easy. They valued search and sharing.",
+      "interpretation": "A general-purpose digital notebook can cover part of the role without replacing every input method.",
+      "limits": "Small self-reported trial and voluntary corroborating survey; tool history, not current suitability or a controlled comparison.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "research_types": [
+        "applied",
+        "laboratory"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "used and reported in specific historical workflows",
+      "id": "S20261218T1030Z-O02",
+      "source_id": "S20261218T1030Z-S02",
+      "locator": "Replies describing paper reference plus files and manager's photo-upload workaround",
+      "evidence_kind": "firsthand workflow report",
+      "context": "Differently resourced labs; paper capture alongside shared digital storage",
+      "regions": [],
+      "languages": [],
+      "activities": [
+        "documentation",
+        "handoff",
+        "file linking"
+      ],
+      "methods": [],
+      "tools": [
+        "paper notebook",
+        "spreadsheet",
+        "shared drive"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "observation": "One commenter reports handing over a paper notebook that points to named result files in a companion digital copy. A self-described manager with staff who kept paper asked for notebook photos in shared storage.",
+      "interpretation": "A named companion file or scan can bridge paper and storage, but the receiving researcher still needs the identifiers and context.",
+      "limits": "No recipient tested recovery. The reports describe different labs, not the same team's workflow.",
+      "assumption_relation": "mixed"
+    },
+    {
+      "research_types": [
+        "applied",
+        "laboratory"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "used and reported in specific historical workflows",
+      "id": "S20261218T1030Z-O03",
+      "source_id": "S20261218T1030Z-S02",
+      "locator": "Startup reply about printed protocols and electronic status",
+      "evidence_kind": "firsthand workflow report",
+      "context": "Self-described startup laboratory with tablets and a digital notebook",
+      "regions": [],
+      "languages": [],
+      "activities": [
+        "protocol use",
+        "status reporting"
+      ],
+      "methods": [],
+      "tools": [
+        "printed protocol",
+        "electronic lab notebook"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "observation": "A commenter said protocols were often printed and annotated by hand while the electronic system was marked done.",
+      "interpretation": "A completed digital status need not establish that the bench annotations reached the shared record.",
+      "limits": "The author did not say no annotations were ever transferred. The status/annotation gap is an inference from this account, not an audit.",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a new lab member's verified attempt to reconstruct a specific prior run from paper annotations and digital files, including whether the original author was needed."
+}
