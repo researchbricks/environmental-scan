@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1630Z",
+  "scheduled_for": "2026-12-18T16:30:00Z",
+  "recorded_at": "2026-12-18T16:31:02.937Z",
+  "note_path": "rounds/ongoing/2026-12-18/1630Z.md",
+  "status": "evidence",
+  "question": "When an oral history archive adds time-linked audio, what does it gain, and why might it still need a separate printable transcript?",
+  "queries": [
+    "oral history archive researcher reused OHMS timestamp transcript access firsthand case indexed video quote link migration evidence archive",
+    "OHMS oral history migration old interviews transcript timecode issues case study interviews researchers public access",
+    "archivos historia oral transcripción sincronización marcas tiempo repositorio entrevista reutilización investigador caso",
+    "oral history digital archive interface user study finding specific moment transcript timestamps interview transcript usability research",
+    "oral history metadata synchronizer user study usability evaluation locate audio searchable transcript user test OHMS researchers retention",
+    "site:oral-history.digital Oral History Digital use by participants user evaluation trial playback timestamp interview research usability",
+    "\"On designing an oral history search system\" full text author PDF oral history interviews use search segment tasks",
+    "\"Upload Transcript\" \"Oral-History.Digital\" subtitles timecode video webvtt"
+  ],
+  "screened": [
+    {
+      "candidate": "Oral-History.Digital captioned upload tutorial",
+      "url": "https://www.oral-history.digital/en/hilfe-neu/hilfe-erschliessen/ohd_tutorial_6/index.html",
+      "reason": "Help text and the video's announced subtitles were visible, but subtitle cues were not exposed; not counted as inspected video evidence."
+    },
+    {
+      "candidate": "Dartmouth Digital History Initiative OHMS collaboration",
+      "url": "https://ddhi.dartmouth.edu/current-work-ddhi-ohms-collaboration",
+      "reason": "Describes future implementation; not inspected to measured recipient behavior."
+    },
+    {
+      "candidate": "Yiddish Book Center user guide",
+      "url": "https://www.yiddishbookcenter.org/collections/oral-histories/wexler-oral-history-project-user-guide",
+      "reason": "Adjacent documentation, not used as evidence of retrieval or successful migration."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1630Z-S01",
+      "key": "https://reviews.americanarchivist.org/2016/07/02/oral-history-metadata-synchronizer-ohms/",
+      "url": "https://reviews.americanarchivist.org/2016/07/02/oral-history-metadata-synchronizer-ohms/",
+      "title": "Oral History Metadata Synchronizer (OHMS)",
+      "type": "firsthand professional software review",
+      "reporter_role": "Erin Lawrimore, university archivist and adopting collection steward",
+      "published": "2016",
+      "accessed": "2026-12-18",
+      "scope_read": "Pilot, production throughput, printable-PDF tradeoff, linked catalogue items, and reported user response.",
+      "access_limit": "Staff account; no separate user-test record, playback recheck or enduring link verification.",
+      "evidence_chain": "uncg-ohms-oral-history-adoption",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1630Z-S02",
+      "key": "doi:10.1108/jd-10-2016-0121",
+      "url": "https://strathprints.strath.ac.uk/60251/1/Fraser_Halvey_JD_2017_On_designing_an_oral_history_search_system.pdf",
+      "title": "On designing an oral history search system",
+      "type": "scientific publication",
+      "reporter_role": "Walker (Fraser on deposited manuscript) and Halvey, researchers interviewing archive and public users",
+      "published": "2017",
+      "accessed": "2026-12-18",
+      "scope_read": "Methods and Table 1, results on accessibility and primary tasks, and discussion of existing tools.",
+      "access_limit": "Small Scottish qualitative sample; stated behavior/preferences and observations during research sessions, not task performance analysis.",
+      "evidence_chain": "walker-halvey-oral-history-co-design",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1630Z-S03",
+      "key": "https://www.oral-history.digital/en/hilfe/ohd_tutorial_interviewansicht/index.html",
+      "url": "https://www.oral-history.digital/en/hilfe/ohd_tutorial_interviewansicht/index.html",
+      "title": "Oral-History.Digital: Interview view",
+      "type": "official platform user guide",
+      "reporter_role": "Portal maintainers documenting the interview view",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Playing recordings, copying a position, segment-link notes, and time-coded transcript/translation prerequisites.",
+      "access_limit": "Documented features only; link replay after moving media or permissions changes was not tested.",
+      "evidence_chain": "oral-history-digital-position-links",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1630Z-O01",
+      "source_id": "S20261218T1630Z-S01",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Greensboro pilot and production workflow",
+      "evidence_kind": "firsthand institutional adoption and recipient feedback account",
+      "observation": "Without timestamps, researchers had trouble locating audio for quotations found in PDFs; audio had been available by request. The archive piloted synchronization on 25 interviews and reported 48 online by December 2015. Staff say students took just over one work hour per recorded hour to index and sync, and some largely undergraduate users preferred the synchronized view.",
+      "interpretation": "Time-linked playback can remove a retrieval barrier while shifting work upstream to archive processing.",
+      "limits": "Staff-reported preference, not survey outcomes, a timed retrieval benchmark or complete cost of preparing each interview.",
+      "context": "University of North Carolina at Greensboro institutional oral history collection.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "indexing",
+        "preservation",
+        "retrieval"
+      ],
+      "methods": [
+        "pilot deployment",
+        "timed indexing",
+        "quality control"
+      ],
+      "frameworks_or_combinations": [
+        "archivist QC after student indexing and synchronization"
+      ],
+      "tools": [
+        "OHMS",
+        "CONTENTdm"
+      ],
+      "signals": [
+        "frustration",
+        "positive experience",
+        "processing burden"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1630Z-O02",
+      "source_id": "S20261218T1630Z-S01",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "CONTENTdm integration workaround",
+      "evidence_kind": "firsthand abandoned implementation alternative",
+      "observation": "The archive rejected its planned single compound record once it found its CONTENTdm configuration would not accept a PDF in that structure. It kept the printable transcript and the embedded-player interview as two searchable records linked via the Related field. The reviewer was unsure whether the custom embed would survive later upgrades.",
+      "interpretation": "Duplicated search entries were a deliberate preservation of printing plus playback, not evidence that the underlying interview was duplicated.",
+      "limits": "This is a past installation, not current product-wide functionality or evidence that links survived a later migration.",
+      "context": "Same Greensboro archive implementation.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "archive implementation",
+        "document delivery"
+      ],
+      "methods": [
+        "trial integration",
+        "relationship metadata"
+      ],
+      "frameworks_or_combinations": [
+        "separate presentation records with reciprocal links"
+      ],
+      "tools": [
+        "OHMS",
+        "CONTENTdm",
+        "PDF"
+      ],
+      "signals": [
+        "abandonment",
+        "workaround",
+        "upgrade concern"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1630Z-O03",
+      "source_id": "S20261218T1630Z-S02",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Research design; Accessibility and engagement",
+      "evidence_kind": "qualitative co-design and user account",
+      "observation": "Five sets of focus groups and interviews used the Framework Approach with grounded-theory elements. Participants favored transcripts or timed indices for initial searching. One professional described needing printable text for writing, but sound or video excerpts for presenting to others.",
+      "interpretation": "What counts as useful retrieval varies by the job after discovery; playback and print can complement rather than substitute for each other.",
+      "limits": "Geographically bounded and mostly exploratory; these accounts do not measure throughput or prove adoption of a particular interface.",
+      "context": "Scottish public and professional stakeholder groups.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "activities": [
+        "search",
+        "reuse",
+        "presentation"
+      ],
+      "methods": [
+        "focus groups",
+        "co-design interviews",
+        "framework analysis"
+      ],
+      "frameworks_or_combinations": [
+        "text for initial discovery and writing; recordings for sharing excerpts"
+      ],
+      "tools": [],
+      "signals": [
+        "access need",
+        "task tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1630Z-O04",
+      "source_id": "S20261218T1630Z-S03",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Playing audio or video recordings; Transcripts and translations",
+      "evidence_kind": "official capability documentation",
+      "observation": "The current guide distinguishes bookmarking an interview, copying a specific player position and linking a text segment; synchronized transcript and translation require archive-supplied timecodes. Some archives expose metadata only.",
+      "interpretation": "A portable passage reference, media alignment and permission to play it are three separate capabilities.",
+      "limits": "No new account, restricted item, clicked jump or persistence after migration was tested.",
+      "context": "German cross-archive oral history portal with English documentation.",
+      "regions": [
+        "Germany"
+      ],
+      "activities": [
+        "citation",
+        "retrieval",
+        "controlled access"
+      ],
+      "methods": [
+        "position link",
+        "aligned interview indexing"
+      ],
+      "frameworks_or_combinations": [
+        "interview identity and separate segment/timestamp link"
+      ],
+      "tools": [
+        "Oral-History.Digital"
+      ],
+      "signals": [
+        "existing solution",
+        "access limit"
+      ],
+      "technology_maturity": "available documentation",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek an independent recipient's verified use of a passage-level citation after a real archive transfer, including whether the recording edition/time origin remained stable, or rotate to a different research phase."
+}
