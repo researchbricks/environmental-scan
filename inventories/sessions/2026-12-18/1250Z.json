@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1250Z",
+  "scheduled_for": "2026-12-18T12:50:00Z",
+  "recorded_at": "2026-12-18T12:50:29.925Z",
+  "note_path": "rounds/ongoing/2026-12-18/1250Z.md",
+  "status": "evidence",
+  "question": "What kinds of workplace feedback do inexpensive scale models and screen-based simulations actually elicit?",
+  "queries": [
+    "\"power of the dollhouse\" full text university 1:16 344 354 workstation user evaluation pdf",
+    "industrial ergonomics scale mock-up virtual user evaluation workstation full scale paper open access shop floor comparison operators simulation",
+    "ergonomie simulation maquette modélisation poste de travail salariés comparaison maquette carton recherche intervention retour expérience",
+    "participatory mock-up workshops hospital full scale low fidelity physical model study participants actual design changes open access",
+    "site:ergonomie-self.org Gaston Elipot Leduc Innover intervention ergonomique intégration simulation numérique 2012"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier Österman et al. analysis of the ship workstation",
+      "reason": "The article explicitly says it reuses the same dataset; not separate corroboration."
+    },
+    {
+      "candidate": "French proceedings mirror",
+      "url": "https://www.ergonomie-self.org/wp-content/uploads/2021/01/Self-2012-Actes.pdf#page=85",
+      "reason": "Same paper; inspected text, used targeted proceedings link as canonical."
+    },
+    {
+      "candidate": "Collaborative human-centered design of manufacturing tasks",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212827124007467",
+      "reason": "Candidate recent technology; full outcome comparison not inspected in this slot."
+    },
+    {
+      "candidate": "Comparing three participatory hospital simulations",
+      "url": "https://backend.orbit.dtu.dk/ws/files/130796876/ACE_ODAM_2017_Comparing_simulation_methods.pdf",
+      "reason": "Left as lead to avoid drawing conclusions from snippets or returning to the recent healthcare sample."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1250Z-S01",
+      "key": "doi:10.1016/j.ergon.2018.09.005",
+      "url": "https://research.chalmers.se/en/publication/505140",
+      "title": "The power of the dollhouse: Comparing the use of full-scale, 1:16-scale and virtual 3D-models for user evaluation of workstation design",
+      "type": "scientific publication",
+      "reporter_role": "Lars-Ola Bligård, Cecilia Berlin and Cecilia Österman, design and human-factors researchers",
+      "published": "2018",
+      "accessed": "2026-12-18",
+      "scope_read": "University publication record and article text in author-attributed full-text rendering: focus group and analysis method, §§3.1–3.4, Tables 2–7, discussion",
+      "access_limit": "One representative-user evaluation of a fictive proposal; coded mentions rather than adoption or operational validation",
+      "evidence_chain": "bligard-osterman-ship-workstation-model-comparison",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1250Z-S02",
+      "key": "https://www.ergonomie-self.org/wp-content/uploads/2015/09/2012-Lyon-La-conduite-de-l-innovation-pour-le-travail.pdf#page=80",
+      "url": "https://www.ergonomie-self.org/wp-content/uploads/2015/09/2012-Lyon-La-conduite-de-l-innovation-pour-le-travail.pdf#page=80",
+      "title": "Innover dans l’intervention ergonomique : intégration de la simulation numérique dans la démarche de conception",
+      "type": "conference research article",
+      "reporter_role": "Samuel Gaston, Ludovic Elipot and Sylvain Leduc, consultancy and university ergonomics practitioners",
+      "published": "2012",
+      "accessed": "2026-12-18",
+      "scope_read": "SELF proceedings pp. 80–87: design of simulation, intervention stages Table 1, benefits, limits and discussion",
+      "access_limit": "Practice report on one intervention and broader practitioner reflection, no measured post-change performance",
+      "evidence_chain": "self2012-gaston-elipot-leduc-control-room-ergonomics",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1250Z-O01",
+      "source_id": "S20261218T1250Z-S01",
+      "locator": "§2, Tables 2–3",
+      "evidence_kind": "coded comparison of participant comments",
+      "observation": "In six groups evaluating a proposed ship workstation, full-scale plywood, 1:16 paperboard and on-screen CAD elicited 57, 40 and 14 coded suggestions for design changes. The small physical model particularly elicited comments about collaboration and working with computers or maps; full-scale elicited more about moving bodily and sightlines.",
+      "interpretation": "The least expensive model was not established, but the simpler miniature elicited feedback on activities that generic visual accuracy alone would not capture.",
+      "limits": "Counts are coded instances across questionnaires and discussion, not distinct validated changes. No actual operational outcome or equal ability to manipulate every model.",
+      "context": "Representative ship workstation users, Swedish university-led design evaluation",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory design",
+        "ergonomics"
+      ],
+      "activities": [
+        "prototype evaluation",
+        "coding"
+      ],
+      "methods": [
+        "scenario-based evaluation",
+        "focus group",
+        "questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "individual questionnaire followed by focus group"
+      ],
+      "tools": [
+        "plywood mock-up",
+        "paperboard model",
+        "CAD",
+        "Dedoose"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1250Z-O02",
+      "source_id": "S20261218T1250Z-S01",
+      "locator": "§3.4 and discussion",
+      "evidence_kind": "reported participant judgment",
+      "observation": "Participants saw electronic distribution as an advantage of CAD, although unfamiliar controls got in the way. Some found the miniature more cramped than the full-size model.",
+      "interpretation": "A model can work well for exchanging drawings across sites but poorly for eliciting situated feedback in a moderated comparison.",
+      "limits": "No actual remote-delivery evaluation or cost comparison. Scale impressions are participant judgments from this one test.",
+      "context": "Same workstation evaluation",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory design",
+        "ergonomics"
+      ],
+      "activities": [
+        "workshop facilitation",
+        "model selection"
+      ],
+      "methods": [
+        "comparative prototype evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "individual questionnaire followed by focus group"
+      ],
+      "tools": [
+        "1:16 paperboard model",
+        "CAD"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1250Z-O03",
+      "source_id": "S20261218T1250Z-S02",
+      "locator": "Table 1 and Limits, pp. 84–86",
+      "evidence_kind": "reported intervention workflow",
+      "observation": "Practitioners used little or no model during diagnosis and initial needs work, sketched broad zones, then used detailed 3D for alternative layouts and the handoff. They reported that the facilitator operated the model, so participant ideas had to be expressed verbally for edits.",
+      "interpretation": "Independent of resolution, control of the representation influences whose observations can be expressed; editable digital models had a role without replacing direct work analysis.",
+      "limits": "No controlled comparison of manipulation or evidence that proposed touch interaction resolves it. No performance effect measured.",
+      "context": "French-language account of redesign of an operator control room; worksite location not established",
+      "regions": [],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "participatory design",
+        "ergonomics"
+      ],
+      "activities": [
+        "work diagnosis",
+        "co-design",
+        "requirements handoff"
+      ],
+      "methods": [
+        "participatory simulation",
+        "iterative scenario development"
+      ],
+      "frameworks_or_combinations": [
+        "work analysis followed by participant scenario workshops and requirements handoff"
+      ],
+      "tools": [
+        "Visio",
+        "SketchUp",
+        "annotated views"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": "used in a reported evaluation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Move to evidence from creative practice or independent teams away from spatial models: seek a versioned notebook, worked video or project report that documents comparing alternative methods before deciding whether to continue an investigation."
+}
