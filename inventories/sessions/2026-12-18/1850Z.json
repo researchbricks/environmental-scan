@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1850Z",
+  "scheduled_for": "2026-12-18T18:50:00Z",
+  "recorded_at": "2026-12-18T18:50:53.444Z",
+  "note_path": "rounds/ongoing/2026-12-18/1850Z.md",
+  "status": "evidence",
+  "question": "What does a timed GIS walkthrough actually hand over, and where can learners still fail to open the needed inputs?",
+  "queries": [
+    "tutoriel QGIS données exercice chapitres vidéo 00:00 télécharger données formateur SIG",
+    "tutorial QGIS español transcripción minuto archivos datos ejercicio capítulos descargar clase SIG",
+    "NASA ARSET transcript timestamp downloadable exercise data training GIS flood QGIS Spanish transcript",
+    "QGIS ZnpLycMWAIs contextualisation manuel données vidéo enseignant 1.3",
+    "QGIS tutorial broken download missing data training manual exercise resolved issue QGIS sample dataset",
+    "site:appliedsciences.nasa.gov ARSET Introduction Demonstration STREAM water quality 2026 QGIS training"
+  ],
+  "screened": [
+    {
+      "candidate": "NASA ARSET and iHeart transcripts",
+      "reason": "Search leads only; no matching publisher cue and exercise artifact independently verified."
+    },
+    {
+      "candidate": "Paris-Saclay QGIS course page",
+      "url": "https://ecampus.paris-saclay.fr/course/section.php?id=232219&lang=fr",
+      "reason": "Index inspected; not enough to verify a specific time-coded prompt against an accessible exact data artifact."
+    },
+    {
+      "candidate": "ULiège video subtitles, PDF inline URL in section 7.1, and archive members",
+      "reason": "Caption track and actual archive contents not inspected. The PDF inline URL looked ambiguous in extracted text; screenshot access failed, so matching relies on the explicit video table, not a claim of a broken link."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1850Z-S01",
+      "key": "https://orbi.uliege.be/handle/2268/190559",
+      "url": "https://orbi.uliege.be/handle/2268/190559",
+      "title": "Initiation à QGIS - Travaux pratiques sur les Systèmes d'Information Géographique - SIG",
+      "type": "publisher course notes and data listing",
+      "reporter_role": "Antoine Denis, Université de Liège instructor",
+      "published": "2026-11-02",
+      "accessed": "2026-12-18",
+      "scope_read": "ORBi file manifest and abstract; companion manual table p. 11 and contextualisation pp. 33 onward",
+      "access_limit": "PDF text and manifest read; zip members, actual file hashes and opening in QGIS not verified.",
+      "evidence_chain": "uliege-arlon-qgis-contextualisation-1",
+      "related_ids": [
+        "S20261218T1850Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1850Z-S02",
+      "key": "youtube:ZnpLycMWAIs",
+      "url": "https://www.youtube.com/watch?v=ZnpLycMWAIs",
+      "title": "FORMATION SIG QGIS : Contextualisation 1 : Découverte, navigation, gestion interface projet QGIS !",
+      "type": "publisher-authored video chapter metadata",
+      "reporter_role": "Tutoriels SIG et télédétection channel",
+      "published": "2024-09-06",
+      "accessed": "2026-12-18",
+      "scope_read": "Publisher’s description and chapter labels 00:00:00–01:22:45; cross-checked training title and video ID against ORBi PDF table",
+      "access_limit": "Timestamped chapter markers, not transcript or timed captions; playback and alignment not tested.",
+      "evidence_chain": "uliege-arlon-qgis-contextualisation-1",
+      "related_ids": [
+        "S20261218T1850Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1850Z-S03",
+      "key": "github:qgis/qgis#56721",
+      "url": "https://github.com/qgis/QGIS/issues/56721",
+      "title": "Error message when trying to follow training tutorial",
+      "type": "public learner issue and replies",
+      "reporter_role": "QGIS learners and reporting maintainers",
+      "published": "2024-03-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Opening report, March 2024 exchange, February and June 2026 workaround replies, open status",
+      "access_limit": "Reporter and later learners use different QGIS versions; no independent screen-recording review or verified root cause.",
+      "evidence_chain": "qgis-official-training-adding-layers-mac-56721",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1850Z-S04",
+      "key": "https://lists.osgeo.org/pipermail/qgis-community-team/2016-August/004762.html",
+      "url": "https://lists.osgeo.org/pipermail/qgis-community-team/2016-August/004762.html",
+      "title": "[Qgis-community-team] Fwd: missing data for tutorial 9.4 in training manual",
+      "type": "public mailing-list exchange",
+      "reporter_role": "Learner’s forwarded report and community-team replies",
+      "published": "2016-08-30",
+      "accessed": "2026-12-18",
+      "scope_read": "Quoted initial August 29 report and subsequent replies on dataset repository content",
+      "access_limit": "Historical archived report; did not inspect the old ZIP or linked issue resolution.",
+      "evidence_chain": "qgis-2016-training-manual-missing-lesson94",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1850Z-O01",
+      "source_id": "S20261218T1850Z-S01",
+      "locator": "ORBi files; course PDF pp. 11 and 33",
+      "evidence_kind": "published instructional artifact",
+      "observation": "The instructor’s repository separately lists the full current data archive, per-exercise archives and a distinctly marked older training archive. The first exercise names the relative data folder and the project Decouverte projet QGIS.qgz; the PDF’s video list gives the same video ID as the channel description.",
+      "interpretation": "The sequence, exact exercise project and downloadable data are separately addressable parts of one teaching package.",
+      "limits": "The package contents and data identities are described, not independently unpacked; newer-version compatibility was not tested.",
+      "context": "Introductory environmental GIS exercise, Arlon campus.",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "geospatial methods training"
+      ],
+      "activities": [
+        "distribute training materials",
+        "identify project dependency"
+      ],
+      "methods": [
+        "worked example",
+        "guided exercise"
+      ],
+      "frameworks_or_combinations": [
+        "video plus manual plus paired data archive"
+      ],
+      "tools": [
+        "QGIS",
+        "ORBi"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1850Z-O02",
+      "source_id": "S20261218T1850Z-S02",
+      "locator": "Description chapters 00:01:43, 00:04:17, 00:11:00, 00:22:19",
+      "evidence_kind": "published chapter metadata",
+      "observation": "The channel labels the objective/data overview at 00:01:43, opening the project at 00:04:17, project structure at 00:11:00 and manipulating data files at 00:22:19. The description sends learners to a separate introduction for download and setup.",
+      "interpretation": "Published markers can locate different phases without implying the video carries all setup instructions or a readable transcript.",
+      "limits": "Chapter text is not caption text; cue playback, spoken words, and adherence by learners were unverified.",
+      "context": "French-language video paired with a beginner practice project.",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "geospatial methods training"
+      ],
+      "activities": [
+        "navigate instructional material",
+        "prepare exercise"
+      ],
+      "methods": [
+        "timestamped chapter indexing",
+        "worked example"
+      ],
+      "frameworks_or_combinations": [
+        "linked tutorial series"
+      ],
+      "tools": [
+        "YouTube",
+        "QGIS"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1850Z-O03",
+      "source_id": "S20261218T1850Z-S03",
+      "locator": "Issue body and replies of 6 March 2024, 4 February and 12 June 2026",
+      "evidence_kind": "firsthand learner reports",
+      "observation": "A learner reported a rejected shapefile after downloading exercise data. Initial exchange required a directly attached recording because sending it by email had not published it on the issue. Two later learners reported success after different changes: bundling shapefile components as a ZIP and moving the exercise-data directory out of Downloads.",
+      "interpretation": "Similar failure text did not establish a missing file or shared cause; moving the data and changing packaging are separately reported fixes. The evidence handoff was another obstacle.",
+      "limits": "No common cause identified from replies; no general fix or release independently demonstrated. This is the official QGIS training manual, not the Arlon course.",
+      "context": "Public software help while following versioned GIS training.",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "geospatial methods training"
+      ],
+      "activities": [
+        "load exercise layer",
+        "share diagnostic evidence",
+        "recover access"
+      ],
+      "methods": [
+        "guided exercise",
+        "peer troubleshooting"
+      ],
+      "frameworks_or_combinations": [
+        "workaround reporting"
+      ],
+      "tools": [
+        "QGIS",
+        "GitHub"
+      ],
+      "signals": [
+        "workaround",
+        "frustration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1850Z-O04",
+      "source_id": "S20261218T1850Z-S04",
+      "locator": "Forwarded learner message and community reply",
+      "evidence_kind": "firsthand learner report and contributor response",
+      "observation": "A learner reported that a linked training archive lacked the inputs for lesson 9.4. One community contributor said the new data repository cleaned existing material and added no files, then linked a still-open-at-the-time troubleshooting trail without reporting a completed resolution.",
+      "interpretation": "A broken handoff can concern packaging completeness rather than local file location; an archive link alone cannot demonstrate that the expected inputs are included.",
+      "limits": "Historical and not replicated; the reply does not establish whether the ticket was fixed later.",
+      "context": "Official tutorial materials distributed through archives, August 2016.",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "geospatial methods training"
+      ],
+      "activities": [
+        "retrieve input files",
+        "report missing training data"
+      ],
+      "methods": [
+        "teaching exercise",
+        "mailing-list troubleshooting"
+      ],
+      "frameworks_or_combinations": [
+        "versioned data distribution"
+      ],
+      "tools": [
+        "QGIS",
+        "OSGeo mailing list"
+      ],
+      "signals": [
+        "unmet need",
+        "frustration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a practiced workflow outside GIS with an original timestamped transcript and downloadable matching artifact whose contents can be inspected without running code; do not infer playback synchronisation from chapter labels."
+}
