@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1640Z",
+  "scheduled_for": "2026-12-18T16:40:00Z",
+  "recorded_at": "2026-12-18T16:41:01.632Z",
+  "note_path": "rounds/ongoing/2026-12-18/1640Z.md",
+  "status": "evidence",
+  "question": "What identifies a passage when an archived interview has multiple recordings, a transcript and a repeated segment?",
+  "queries": [
+    "site:aaa.si.edu Nell Blaine \"8401\" \"8402\" oral history transcript 00:47:59",
+    "site:digital.library.unt.edu \"Arthur Oviedo\" \"Has Transcription\" 845079 845116",
+    "oral history media citation timestamp track boundaries edition persistent identifiers archival transcription \"transcript\" volumes",
+    "oral history cite timecode video excerpt edited recording oral history archive correlation persistent url multiple tracks recipient",
+    "site:digital.library.unt.edu metapth845116 \"Is Transcription of\" Terry Moore Arthur Oviedo",
+    "site:si.edu AAADCD_oh_212221 \"6 digital wav files\" Smithsonian Nell Blaine",
+    "\"metapth845116\" \"Is Transcription of\""
+  ],
+  "screened": [
+    {
+      "candidate": "BBC example clip target",
+      "url": "https://www.connectedhistoriesofthebbc.org/play/?id=68&part=1&start=402.15&end=497.96",
+      "reason": "The guide documents the parameters; the player endpoint could not be opened here, so no successful playback or timing test is claimed."
+    },
+    {
+      "candidate": "UNT transcript endpoint",
+      "url": "https://digital.library.unt.edu/ark:/67531/metapth845116/",
+      "reason": "Direct open was inconsistent in this run. The sound item's working metadata and the library's documented reciprocal relationship were inspected; not a new verification of the full reciprocal path."
+    },
+    {
+      "candidate": "Baylor Time Coding & Indexing",
+      "url": "https://library.web.baylor.edu/sites/g/files/ecbvkj1806/files/2024-12/15_time_coding_indexing.pdf",
+      "reason": "General time-coding instructional lead; not counted as archive migration evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1640Z-S01",
+      "key": "https://www.aaa.si.edu/download_pdf_transcript/ajax?record_id=edanmdm-AAADCD_oh_212221",
+      "url": "https://www.aaa.si.edu/download_pdf_transcript/ajax?record_id=edanmdm-AAADCD_oh_212221",
+      "title": "Nell Blaine interview, edited archival transcript",
+      "type": "primary archival transcript",
+      "reporter_role": "Smithsonian Archives of American Art editors who retranscribed the interview",
+      "published": "2023",
+      "accessed": "2026-12-18",
+      "scope_read": "Preface and selected end-of-track/page 47 passages as exposed by the archive's indexed excerpt.",
+      "access_limit": "Audio not played. The original PDF URL did not load directly here; excerpt text and catalogue metadata, not waveform proof.",
+      "evidence_chain": "smithsonian-blaine-transcript-212221",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1640Z-S02",
+      "key": "https://digital.library.unt.edu/ark:/67531/metapth845079/",
+      "url": "https://digital.library.unt.edu/ark:/67531/metapth845079/",
+      "title": "Oral History Interview with Arthur Oviedo, sound item",
+      "type": "primary archive item metadata",
+      "reporter_role": "UNT Digital Library and Lee College",
+      "published": "2001-04-16",
+      "accessed": "2026-12-18",
+      "scope_read": "Sound record, ARK identifiers and typed Has Transcription link.",
+      "access_limit": "No listening, cue-level join or independent check of post-transfer persistence.",
+      "evidence_chain": "unt-oviedo-oral-history-pair",
+      "related_ids": [
+        "S20261218T1640Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T1640Z-S03",
+      "key": "https://www.library.unt.edu/metadata/guides/interviews.html",
+      "url": "https://www.library.unt.edu/metadata/guides/interviews.html",
+      "title": "UNT oral history metadata guidelines",
+      "type": "archive relationship standard",
+      "reporter_role": "UNT Libraries metadata staff",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Relationship table on recording, transcript, alternate format, version and partial derivatives; Oviedo example.",
+      "access_limit": "Institutional guidance and illustrated records, not audit of every item or recommendation outside the institution.",
+      "evidence_chain": "unt-oviedo-oral-history-pair",
+      "related_ids": [
+        "S20261218T1640Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1640Z-S04",
+      "key": "https://connectedhistoriesofthebbc.org/citations.php",
+      "url": "https://connectedhistoriesofthebbc.org/citations.php",
+      "title": "Connected Histories of the BBC: Citation Guide",
+      "type": "archive citation and software guide",
+      "reporter_role": "Connected Histories of the BBC project team",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Citation guide and embedded interface help on clip links, CSV and transcript types.",
+      "access_limit": "Published examples, not verified playback, access from a new session or long-term URL stability.",
+      "evidence_chain": "connected-histories-bbc-clip-citations",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1640Z-O01",
+      "source_id": "S20261218T1640Z-S01",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "archiving",
+        "citation",
+        "retrieval"
+      ],
+      "locator": "Preface and PDF p. 47, end of track 8401 and next-track editorial note",
+      "evidence_kind": "inspectable primary archival transcript",
+      "observation": "The printed time reads 00:47:59.61 immediately before the end of track 8401 and resumes at 00:00:05.85 on the next track. The editor notes the following segment at roughly 00:32–02:17 repeats part of the end of 8401. The repository says the audio was digitised into six WAV files and retranscribed in 2023.",
+      "interpretation": "A time value or matching sentence cannot by itself uniquely identify a passage across track resets or repeated content.",
+      "limits": "Printed times and editorial annotation only. The six-file set was not mapped to transcript tracks; exact audiovisual offsets or excerpt equivalence not tested.",
+      "context": "Smithsonian Archives of American Art, digitised historical interview.",
+      "regions": [
+        "United States"
+      ],
+      "methods": [
+        "document inspection",
+        "transcript revision",
+        "recording digitisation"
+      ],
+      "frameworks_or_combinations": [
+        "archival interview with separate tracks and edited transcript"
+      ],
+      "tools": [
+        "WAV",
+        "PDF"
+      ],
+      "signals": [
+        "locator ambiguity",
+        "traceability"
+      ],
+      "technology_maturity": "documented archival artifact",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T1640Z-O02",
+      "source_id": "S20261218T1640Z-S02",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "archiving",
+        "citation",
+        "retrieval"
+      ],
+      "locator": "Sound item: Identifier, Relationships and Related Items",
+      "evidence_kind": "inspectable public record",
+      "observation": "The audio item identifies its own ARK and explicitly refers to a different transcript ARK under Has Transcription, preserving separate artifact identities for the interview.",
+      "interpretation": "Typed item relationships support correct record navigation without asserting that a page number yields a time in the sound file.",
+      "limits": "The sound item's markup was read; cue navigation and post-transfer persistence were not checked.",
+      "context": "Lee College oral history in the UNT Digital Library.",
+      "regions": [
+        "United States"
+      ],
+      "methods": [
+        "archival item description"
+      ],
+      "frameworks_or_combinations": [
+        "distinct sound and transcript identifiers"
+      ],
+      "tools": [
+        "ARK",
+        "UNT Digital Library"
+      ],
+      "signals": [
+        "existing solution",
+        "traceability"
+      ],
+      "technology_maturity": "available implementation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1640Z-O03",
+      "source_id": "S20261218T1640Z-S03",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "archiving",
+        "citation",
+        "retrieval"
+      ],
+      "locator": "Relation guidance and interview example table",
+      "evidence_kind": "official archival metadata guidance",
+      "observation": "UNT's guide gives reciprocal transcription relationships for the pair and distinguishes same-format versions, different formats, translations and edited or partial derivatives.",
+      "interpretation": "Time-linked playback requires a more specific relationship than merely classifying two records as versions of an interview.",
+      "limits": "Does not establish that all records follow the guide or that joins exist at passage level.",
+      "context": "UNT archival metadata practice, documented with the same interview pair.",
+      "regions": [
+        "United States"
+      ],
+      "methods": [
+        "typed relationship assignment"
+      ],
+      "frameworks_or_combinations": [
+        "transcription, format, version and derivative relations"
+      ],
+      "tools": [
+        "ARK"
+      ],
+      "signals": [
+        "existing solution",
+        "provenance"
+      ],
+      "technology_maturity": "available documentation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1640Z-O04",
+      "source_id": "S20261218T1640Z-S04",
+      "research_types": [
+        "oral history",
+        "digital humanities"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "archiving",
+        "citation",
+        "retrieval"
+      ],
+      "locator": "Audio/Video; Speech-to-Text; Clips manager",
+      "evidence_kind": "published interface and citation documentation",
+      "observation": "The guide's clip example encodes an interview identifier, part number, start and end times. It describes exporting annotated links through CSV and distinguishes citing original media or a manually created transcript from using machine text solely for discovery.",
+      "interpretation": "An explicit part resolves one ambiguity; it is not evidence that the underlying part's version or timeline cannot change.",
+      "limits": "The clip endpoint did not load in the scan. No audio, clip boundary, recipient permissions or reproducibility after archive transfer verified.",
+      "context": "Historical broadcast oral history archive, UK.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "methods": [
+        "media passage citation",
+        "keyword finding aid"
+      ],
+      "frameworks_or_combinations": [
+        "part-specific media links and alternative page citations"
+      ],
+      "tools": [
+        "CSV",
+        "timecoded media URLs"
+      ],
+      "signals": [
+        "existing solution",
+        "access or preservation limit"
+      ],
+      "technology_maturity": "available documentation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate away from interviews and electronic archives. Seek a documented teaching, workshop or field-training example in which a learner failed at a realistic task and a facilitator changed the instructions or demonstration."
+}
