@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1400Z",
+  "scheduled_for": "2026-12-18T14:00:00Z",
+  "recorded_at": "2026-12-18T14:01:13.304Z",
+  "note_path": "rounds/ongoing/2026-12-18/1400Z.md",
+  "status": "evidence",
+  "question": "What does a captured analysis run let someone repeat, and what still needs a different analysis to test?",
+  "queries": [
+    "timestamp transcript \"we ended up\" research software project open science reproducibility R podcast research data 00:",
+    "\"00:15\" \"research\" \"transcript\" R podcast data science qualitative research workflow reproducible team project",
+    "research workflow actual replication \"transcript\" \"00:10\" reproducibility podcast data science preregistration failed research",
+    "FieldTrip reproducescript Mats van Es JOSS analysis executed automatic reproducibility paper DOI",
+    "Many analysts one data set soccer 29 teams Silberzahn Nosek data analysis result official article 20 9"
+  ],
+  "screened": [
+    {
+      "candidate": "Rogue Scholar archive of JOSSCast",
+      "url": "https://rogue-scholar.org/records/7p76n-6yb87",
+      "reason": "Same transcript; used DOI for identity, publisher blog as the link."
+    },
+    {
+      "candidate": "Idea Machines interview with Brian Nosek",
+      "url": "https://ideamachinespodcast.com/brian-0",
+      "reason": "Direct transcript lookup failed. Used the published research paper rather than the search extract."
+    },
+    {
+      "candidate": "Many Analysts corrigendum copy",
+      "url": "https://psych.princeton.edu/sites/g/files/toruqf1646/files/documents/Corrigendum%20Many%20Analysts%20One%20Data%20Set%20Silberzahn%20etal%202018_0.pdf",
+      "reason": "Correction concerns attribution of earlier publicity, not an independent analysis or numerical change used here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1400Z-S01",
+      "key": "doi:10.59349/4pk73-a2h25",
+      "url": "https://blog.joss.theoj.org/2024/05/josscast-9-reproducibility-in-neuroscience",
+      "title": "JOSSCast #9: Reproducibility in Neuroscience – Mats van Es on FieldTrip reproducescript",
+      "type": "published podcast transcript",
+      "reporter_role": "Mats van Es, neuroscientist and feature developer interviewed for JOSSCast",
+      "published": "2024-05-02",
+      "accessed": "2026-12-18",
+      "scope_read": "Publisher-hosted English transcript 03:11–11:42, 13:07–18:26 and 18:53–21:28; timestamps supplied by publisher, production method not stated",
+      "access_limit": "Self-report at interview date; no audio check or independent uptake evidence",
+      "evidence_chain": "fieldtrip-reproducescript-van-es-2024",
+      "related_ids": [
+        "S20261218T1400Z-S02"
+      ]
+    },
+    {
+      "id": "S20261218T1400Z-S02",
+      "key": "doi:10.21105/joss.05566",
+      "url": "https://joss.theoj.org/papers/10.21105/joss.05566",
+      "title": "Reducing the efforts to create reproducible analysis code with FieldTrip",
+      "type": "scientific publication",
+      "reporter_role": "Mats van Es and colleagues, software authors",
+      "published": "2024",
+      "accessed": "2026-12-18",
+      "scope_read": "Feature mechanism, worked three-function example and generated script/files, pp. 3–5",
+      "access_limit": "Author demonstration, not run here, does not establish capture of arbitrary external functions or use by other labs",
+      "evidence_chain": "fieldtrip-reproducescript-van-es-2024",
+      "related_ids": [
+        "S20261218T1400Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T1400Z-S03",
+      "key": "doi:10.1177/2515245917747646",
+      "url": "https://journals.sagepub.com/doi/10.1177/2515245917747646",
+      "title": "Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",
+      "type": "scientific publication",
+      "reporter_role": "Raphael Silberzahn and colleagues, study coordinators and participating analysts",
+      "published": "2018",
+      "accessed": "2026-12-18",
+      "scope_read": "Study design, data description, main findings Tables 3–4 and correction provenance",
+      "access_limit": "One analytical task; does not establish a uniquely correct model, causal claim or independent replicate data",
+      "evidence_chain": "silberzahn-many-analysts-soccer",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1400Z-O01",
+      "source_id": "S20261218T1400Z-S01",
+      "locator": "03:11–05:50; 08:15–09:03; 13:07–14:30; 16:17",
+      "evidence_kind": "timestamped developer account",
+      "observation": "Van Es attributed the feature to local scripts and dependencies that were hard to reuse. At interview he reported no use on a new research problem that he knew of; he had switched to Python after leaving the institute and described concise configuration in his new lab.",
+      "interpretation": "A demonstrated or integrated feature can address a real problem without established uptake; adoption is tied to actual runtime and lab workflow.",
+      "limits": "First-person recollection, not an adoption census. Transcript not checked against audio. Do not infer current use.",
+      "context": "FieldTrip development in the Netherlands and subsequent Oxford methods-lab practice",
+      "regions": [
+        "Netherlands",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational neuroscience",
+        "research software development"
+      ],
+      "activities": [
+        "software development",
+        "analysis handoff",
+        "documentation"
+      ],
+      "methods": [
+        "run capture",
+        "configuration-driven pipeline"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "FieldTrip",
+        "MATLAB",
+        "Python",
+        "MNE-Python"
+      ],
+      "signals": [
+        "need",
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": "available and demonstrated at time of report",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1400Z-O02",
+      "source_id": "S20261218T1400Z-S02",
+      "locator": "pp. 3–5, worked pipeline",
+      "evidence_kind": "reported software demonstration",
+      "observation": "The worked example shows the toolbox generating a standard script, intermediate inputs and outputs, and a hash manifest from a simple original with three FieldTrip calls.",
+      "interpretation": "A recipient can inspect artifact identity as well as read instructions, but a trace of what executed does not explain why a parameter was chosen.",
+      "limits": "Not independently run. Example illustrates supported calls, not external scripts, install portability or exact replication under a different environment.",
+      "context": "FieldTrip reproducible pipeline worked example",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational neuroscience",
+        "research software development"
+      ],
+      "activities": [
+        "configuration",
+        "execution capture",
+        "reproduction"
+      ],
+      "methods": [
+        "artifact hashing",
+        "capture of intermediate state"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "FieldTrip",
+        "MATLAB"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "available and demonstrated at time of report",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1400Z-O03",
+      "source_id": "S20261218T1400Z-S03",
+      "locator": "Main findings, Tables 3–4; data description",
+      "evidence_kind": "reported parallel analysis comparison",
+      "observation": "Twenty-nine teams with 61 analysts used the same soccer data and question. They reported 21 covariate combinations; 20 teams reported a significant positive association and nine did not.",
+      "interpretation": "Replaying a chosen pipeline does not test the sensitivity of the result to other defensible choices. A methods handoff may need alternatives and rationales as well as executable artifacts.",
+      "limits": "One observational dataset, recruited analysts and task; non-significant is not proof of no association; no causal finding asserted here.",
+      "context": "Multiple teams analysing disciplinary outcomes in four European soccer leagues",
+      "regions": [
+        "England",
+        "Germany",
+        "France",
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "quantitative"
+      ],
+      "activities": [
+        "modelling",
+        "review",
+        "sensitivity assessment"
+      ],
+      "methods": [
+        "crowdsourced parallel analysis",
+        "statistical model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "used in a reported study",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a project whose unaffiliated recipient actually attempted to rerun an artifact, with a record of what ran, what had to be reconstructed, and what remained unknown."
+}
