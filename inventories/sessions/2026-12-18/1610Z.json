@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1610Z",
+  "scheduled_for": "2026-12-18T16:10:00Z",
+  "recorded_at": "2026-12-18T16:11:39.464Z",
+  "note_path": "rounds/ongoing/2026-12-18/1610Z.md",
+  "status": "evidence",
+  "question": "When website analytics tools change, do analysts keep separate series, join them at a date, or preserve them in a separate store?",
+  "queries": [
+    "independent agency Google Analytics GA4 Universal Analytics actual migration client comparison historical sessions documented same website levels case study marketing analytics measuring methodology break",
+    "GA4 migration case study stopped comparing Universal Analytics attribution first person agency conversion reports data not comparable",
+    "migration GA4 retour expérience agence séries analytics sessions comparaison données historiques agence étude cas",
+    "GA4 migración experiencia agencia datos comparativos no comparables UA casos export históricos",
+    "site:support.google.com analytics GA4 Universal Analytics compare metric users sessions conversions different metrics"
+  ],
+  "screened": [
+    {
+      "candidate": "War Child UK migration",
+      "url": "https://www.platypusdigital.com/case-studies/migrating-war-child-uk-from-universal-analytics-to-google-analytics-4/",
+      "reason": "Adjacent agency account of a tracking deployment; not additional evidence of a pairwise historical validation."
+    },
+    {
+      "candidate": "GA4 and budget attribution",
+      "url": "https://medium.com/@novavibe799/the-ga4-migration-nearly-killed-our-attribution-model-heres-what-we-rebuilt-b4b4ff0a4dff",
+      "reason": "Search lead not inspected to outcome or attribution; not counted."
+    },
+    {
+      "candidate": "Stirling Brandworks historical retention",
+      "url": "https://ga4experts.com/case-studies/stirling-brandworks/",
+      "reason": "Search lead only, not treated as independent migration validation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1610Z-S01",
+      "key": "https://ixd.prattsi.org/2023/05/leveraging-two-versions-of-google-analytics-to-boost-engagement-with-smithsonian-associates-pages-products/",
+      "url": "https://ixd.prattsi.org/2023/05/leveraging-two-versions-of-google-analytics-to-boost-engagement-with-smithsonian-associates-pages-products/",
+      "title": "Leveraging Two Versions of Google Analytics to Boost Engagement with Smithsonian Associates Pages & Products",
+      "type": "course-based client research case",
+      "reporter_role": "Pratt project team reporting its own evaluation and dashboard work",
+      "published": "2023-05",
+      "accessed": "2026-12-18",
+      "scope_read": "Project kickoff, historical analysis scope, dual dashboard build, handoff and recipient reply as quoted by the team.",
+      "access_limit": "Dashboard screenshots and written account, not live query validation or confirmed ongoing recipient use.",
+      "evidence_chain": "pratt-smithsonian-associates-dual-analytics",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1610Z-S02",
+      "key": "https://improveandgrow.com/analytics-tracking/our-migration-to-google-analytics-4/",
+      "url": "https://improveandgrow.com/analytics-tracking/our-migration-to-google-analytics-4/",
+      "title": "Embracing the Future of Website Analytics: Our Migration to Google Analytics 4",
+      "type": "commercial practitioner case",
+      "reporter_role": "Improve & Grow agency staff describing client implementations",
+      "published": "2023",
+      "accessed": "2026-12-18",
+      "scope_read": "Lack of historical data, third-party compatibility, event counting and reporting cutover.",
+      "access_limit": "No raw metrics, adjustment equation or evidence of cross-version equivalence across clients.",
+      "evidence_chain": "improve-grow-ua-ga4-client-cutover",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1610Z-S03",
+      "key": "https://inmarketingwetrust.com.au/results/moving-from-google-analytics-to-matomo-and-saving-historical-data-for-globus/",
+      "url": "https://inmarketingwetrust.com.au/results/moving-from-google-analytics-to-matomo-and-saving-historical-data-for-globus/",
+      "title": "Moving from Google Analytics to Matomo and Saving Historical Data for Globus",
+      "type": "commercial implementation case",
+      "reporter_role": "In Marketing We Trust staff reporting their own client implementation",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Client context, setup, role split across Matomo and Google Analytics and claimed results.",
+      "access_limit": "Supplier case; no private data, definition matching, recipient behavior or benefit measurement inspected.",
+      "evidence_chain": "globus-analytics-matomo-history",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1610Z-S04",
+      "key": "https://support.google.com/analytics/answer/9408920",
+      "url": "https://support.google.com/analytics/answer/9408920",
+      "title": "[GA4] Differences in user counts",
+      "type": "vendor metric documentation",
+      "reporter_role": "Google Analytics support",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Official difference list for identity, user focus, reporting coverage, filters and estimation.",
+      "access_limit": "Documents semantics, not an observed amount of bias or an audit of any client implementation.",
+      "evidence_chain": "google-analytics-user-count-semantics",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1610Z-O01",
+      "source_id": "S20261218T1610Z-S01",
+      "research_types": [
+        "applied",
+        "digital analytics"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Investigating User Journeys & Ecommerce Experience; Building Dual GA4 / UA Dashboards",
+      "evidence_kind": "firsthand evaluation and handoff account",
+      "observation": "The team analyzed March 2022–March 2023 using predominantly Universal Analytics, where ecommerce history remained, and made separate UA and GA4 Looker pages for handoff. The GA4 view used engaged sessions while the UA view retained revenue and product history. The client thanked the team and said they intended to apply the work.",
+      "interpretation": "Keeping side-by-side views can preserve differences in what each stream covers without claiming numerical equivalence. An acknowledgment is not later use.",
+      "limits": "Student project report; no client usage log, successful tracking cutover, or independent replay verified. The author's description of bounce rate reflects their situation and is not current product guidance.",
+      "context": "US course-based evaluation for Smithsonian Associates' educational product storefront.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "analysis",
+        "reporting",
+        "handoff"
+      ],
+      "methods": [
+        "web analytics",
+        "dashboard comparison"
+      ],
+      "frameworks_or_combinations": [
+        "parallel source-specific views"
+      ],
+      "tools": [
+        "Universal Analytics",
+        "Google Analytics 4",
+        "Looker Studio"
+      ],
+      "signals": [
+        "existing solution",
+        "data coverage gap"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1610Z-O02",
+      "source_id": "S20261218T1610Z-S02",
+      "research_types": [
+        "applied",
+        "digital analytics"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Lack of Historical Data; Differences in Event Counting Methods; Updated Reporting",
+      "evidence_kind": "firsthand agency implementation account",
+      "observation": "The agency intended to build a year of GA4 data from June 2022, but third-party booking and ecommerce integrations were not uniformly ready. Repeated confirmation pages could be counted multiple times under its new setup, so it enabled once-per-session counts where applicable. Client reporting displays UA through June 30 and GA4 from July 1, 2023, to retain year-on-year reporting.",
+      "interpretation": "Starting collection early is not equivalent to obtaining full usable overlap. A continuous display is not proof of a continuous measure.",
+      "limits": "No count of missed events, client-level matched comparisons or conversion calibration before the cutover provided.",
+      "context": "Digital marketing agency reporting for seasonal client businesses.",
+      "regions": [
+        "United States"
+      ],
+      "activities": [
+        "parallel tracking",
+        "validation",
+        "reporting"
+      ],
+      "methods": [
+        "year-over-year trend reporting",
+        "conversion counting"
+      ],
+      "frameworks_or_combinations": [
+        "date-cutover join with configuration changes"
+      ],
+      "tools": [
+        "Universal Analytics",
+        "Google Analytics 4",
+        "third-party ecommerce systems"
+      ],
+      "signals": [
+        "workaround",
+        "comparability concern"
+      ],
+      "technology_maturity": "reported implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1610Z-O03",
+      "source_id": "S20261218T1610Z-S03",
+      "research_types": [
+        "applied",
+        "digital analytics"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Setup and results",
+      "evidence_kind": "firsthand supplier case account",
+      "observation": "The implementing team says it consolidated historical and newly collected data for 52 sites using Matomo while retaining Google Analytics as the primary source for reporting marketing initiatives. The aim was to retain a pre-pandemic baseline while providing accessible views.",
+      "interpretation": "Archive consolidation, operational measurement and decision reporting may remain separate jobs even after changing tools.",
+      "limits": "No metric-by-metric equivalence test or comparison of decisions before and after the migration is published.",
+      "context": "Travel group with geographically distributed sites; analytics supplier reporting own deployment.",
+      "regions": [
+        "International"
+      ],
+      "activities": [
+        "archive preservation",
+        "migration",
+        "reporting"
+      ],
+      "methods": [
+        "historical benchmark",
+        "dual-system analytics"
+      ],
+      "frameworks_or_combinations": [
+        "continuity store with parallel marketing reporting source"
+      ],
+      "tools": [
+        "Matomo",
+        "Google Analytics"
+      ],
+      "signals": [
+        "existing solution",
+        "data portability"
+      ],
+      "technology_maturity": "reported implementation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261218T1610Z-O04",
+      "source_id": "S20261218T1610Z-S04",
+      "research_types": [
+        "applied",
+        "digital analytics"
+      ],
+      "languages": [
+        "English"
+      ],
+      "locator": "Official Differences in user counts list",
+      "evidence_kind": "vendor documentation of metric scope",
+      "observation": "Google documents that the systems can differ by which identities are counted, active versus total users, which streams are included and properties of the counting method.",
+      "interpretation": "Matching chart labels and exported column types do not define a valid cross-version user-count series.",
+      "limits": "No estimate of any specific case discrepancy; support page is not evidence that these exact differences drove the cases above.",
+      "context": "Google Analytics documentation for migration-era comparison.",
+      "regions": [],
+      "activities": [
+        "metric definition",
+        "quality assurance"
+      ],
+      "methods": [
+        "semantic comparability check"
+      ],
+      "frameworks_or_combinations": [
+        "definitions per tool and configuration"
+      ],
+      "tools": [
+        "Universal Analytics",
+        "Google Analytics 4"
+      ],
+      "signals": [
+        "comparability warning"
+      ],
+      "technology_maturity": "available documentation",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a buyer or recipient rather than an implementation agency: an independently authored case of abandoning a research repository, panel or analysis dashboard after use, and what the team retained."
+}
