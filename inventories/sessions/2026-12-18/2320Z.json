@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T2320Z",
+  "scheduled_for": "2026-12-18T23:20:00Z",
+  "recorded_at": "2026-12-18T23:21:08.350Z",
+  "note_path": "rounds/ongoing/2026-12-18/2320Z.md",
+  "status": "evidence",
+  "question": "How amateur observers and archive staff distinguish a surprising observation, a diagnosed measurement problem, and an unresolved result.",
+  "queries": [
+    "site:aavso.org observing forum newsletter amateur astronomy observing stories",
+    "astronomie amateur revue association rencontres astronomie participative observations forum France Québec",
+    "site:forums.aavso.org discrepant observation observer comparison star chart correction data visual negative",
+    "site:astrosurf.com/forums observation étoile variable correction erreur magnitude comparaison rapport observations amateur",
+    "site:aavso.org data validation corrected observation amateur discrepancy removed magnitude observer analysis published",
+    "AAVSO forum Betelgeuse visual observations different color comparison observer site:forums.aavso.org",
+    "Betelgeuse great dimming AAVSO amateur photometry measured visual instrument bias primary study Dupree Guinan dust temperature comparison",
+    "AAVSO discrepant observation observer wrong star reporting forum site:aavso.org OR site:forums.aavso.org",
+    "Malatesta 238 250 The AAVSO Data Validation Project filetype:pdf site:aavso.org"
+  ],
+  "screened": [
+    {
+      "candidate": "Astrosurf Bételgeuse discussion",
+      "url": "https://www.astrosurf.com/topic/123954-b%C3%A9telgeuse-faiblit/",
+      "reason": "Search result helped redirect exploration to unexpectedly different estimates, but opening the thread failed. No cited evidence was taken from the snippet."
+    },
+    {
+      "candidate": "AAVSO Validation Project website",
+      "url": "https://mintaka.aavso.org/aavso-validation-project/",
+      "reason": "Same project as Malatesta et al.; not counted independently."
+    },
+    {
+      "candidate": "National repository copy of Betelgeuse Great Dimming paper",
+      "url": "https://doi.org/10.3847/1538-4357/ac7853",
+      "reason": "Potential independent research-use contrast, but link from an individual community submission to a finding not established in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T2320Z-S01",
+      "key": "https://archive.aavso.org/should-i-post-bad-estimates/",
+      "url": "https://archive.aavso.org/should-i-post-bad-estimates/",
+      "title": "Should I post “bad” estimates?",
+      "type": "public practitioner forum thread",
+      "reporter_role": "Self-described new volunteer observer and responding AAVSO-affiliated and other observers",
+      "published": "2014-05-29",
+      "accessed": "2026-12-18",
+      "scope_read": "Opening question and public replies about independent estimates, time checks and a misidentified comparison star",
+      "access_limit": "No confirmation that the opening observations were submitted, or files to verify them",
+      "evidence_chain": "aavso-forum-may2014-discrepant-visual-estimates",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2320Z-S02",
+      "key": "https://archive.aavso.org/yz-ret-mgab-v202-strange-behaviour-or-wrong-photometry/",
+      "url": "https://archive.aavso.org/yz-ret-mgab-v202-strange-behaviour-or-wrong-photometry/",
+      "title": "YZ Ret – MGAB-V202 – Strange behaviour or wrong photometry?",
+      "type": "public practitioner forum thread",
+      "reporter_role": "New contributor reporting their checks; community reviewer reporting the upload problem",
+      "published": "2022-10",
+      "accessed": "2026-12-18",
+      "scope_read": "Initial observation, replies, update about image upload and final correction report",
+      "access_limit": "FITS data and database history not independently inspected",
+      "evidence_chain": "aavso-forum-oct2022-yzret-photometry",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2320Z-S03",
+      "key": "https://www.aavso.org/sites/default/files/webpublications/ejaavso/v34n2/238.pdf",
+      "url": "https://www.aavso.org/sites/default/files/webpublications/ejaavso/v34n2/238.pdf",
+      "title": "The AAVSO Data Validation Project",
+      "type": "primary data stewardship paper",
+      "reporter_role": "Malatesta, Beck, Menali and Waagen, AAVSO validation team",
+      "published": "2006",
+      "accessed": "2026-12-18",
+      "scope_read": "pp. 238–240: scope, discrepancy disposition and staff workflow",
+      "access_limit": "Historic project team report, not a check of present-day archive behaviour",
+      "evidence_chain": "aavso-2002-historical-validation-project",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T2320Z-S04",
+      "key": "https://aavso.org/blog/no-it-didnt-erupt-yet-how-aavso-is-vetting-t-crb-data/",
+      "url": "https://aavso.org/blog/no-it-didnt-erupt-yet-how-aavso-is-vetting-t-crb-data/",
+      "title": "No, it didn’t erupt yet. How AAVSO is vetting T CrB data",
+      "type": "first-person institutional case narrative",
+      "reporter_role": "Brian Kloppenborg, AAVSO staff involved in the incident checks",
+      "published": "2024-09-17",
+      "accessed": "2026-12-18",
+      "scope_read": "Introduction and first of three cases, with illustrative figure caption",
+      "access_limit": "Drawings are illustrative, not preserved screenshots; no original images or logs inspected",
+      "evidence_chain": "aavso-tcrb-false-alert-vetting-2024",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T2320Z-O01",
+      "source_id": "S20261218T2320Z-S01",
+      "locator": "Opening post; peer replies, 29 May–6 June",
+      "evidence_kind": "reported worry and methodological disagreement",
+      "observation": "A new observer considered withholding three unusually different visual estimates, but weather prevented immediate rechecking. Replies distinguished checking identity and time from suppressing an unusual estimate simply because of consensus. One peer reported checking existing data after observing; another described avoiding prior measurements even from their own last session.",
+      "interpretation": "The order of checking matters for independence. Do not equate discomfort with a diagnosed error, or after-the-fact suggestions with observed submission behaviour.",
+      "limits": "No confirmed cause or follow-through for the three estimates; the replies give practices and arguments, not measured error rates.",
+      "context": "Volunteer variable-star observing",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative practitioner evidence"
+      ],
+      "activities": [
+        "submission",
+        "peer review"
+      ],
+      "methods": [
+        "visual estimation",
+        "comparison with prior observations"
+      ],
+      "frameworks_or_combinations": [
+        "independent measurement"
+      ],
+      "tools": [
+        "charts",
+        "light-curve generator"
+      ],
+      "signals": [
+        "disagreement",
+        "uncertainty"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2320Z-O02",
+      "source_id": "S20261218T2320Z-S02",
+      "locator": "10–11 October replies on images and final update",
+      "evidence_kind": "reported diagnostic episode",
+      "observation": "The contributor tried changing the reference star and checking target identity. A community reviewer reported that the first uploads could not be saved because the service was out of disk space. After re-uploading and finding a similar issue on another target near the same sensor defect, the contributor reported deleting the suspect records and intended to avoid that telescope.",
+      "interpretation": "Record suggested causes, a replicated symptom, the result-handling decision, and the interrupted review path separately.",
+      "limits": "The repeat observation strengthens but does not prove the sensor explanation. Deletion is self-reported, and later telescope selection was not checked.",
+      "context": "Amateur photometry and community review",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied observational research"
+      ],
+      "activities": [
+        "troubleshooting",
+        "correction"
+      ],
+      "methods": [
+        "cross-target comparison",
+        "peer review"
+      ],
+      "frameworks_or_combinations": [
+        "iterative diagnosis"
+      ],
+      "tools": [
+        "FITS",
+        "VPhot"
+      ],
+      "signals": [
+        "reported deletion",
+        "upload workaround",
+        "suspected artifact"
+      ],
+      "assumption_relation": "mixed",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2320Z-O03",
+      "source_id": "S20261218T2320Z-S03",
+      "locator": "Introduction, pp. 238–239",
+      "evidence_kind": "reported archive correction results",
+      "observation": "The team reports flagging 633,126 discrepant records and repairing 441,879 by reconciling digitised fields to original observer reports. Unresolved points were marked and retained, though not routinely distributed.",
+      "interpretation": "There can be a sound, existing institutional workflow in which the source copy governs repair and exceptional records remain available. Flagged, corrected and routinely distributed are separate states.",
+      "limits": "Project-period totals; the figures do not prove which of the unresolved observations were mistaken or that all correction causes were the same.",
+      "context": "Historical AAVSO variable-star archive",
+      "regions": [
+        "United States",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "archival data validation"
+      ],
+      "activities": [
+        "review",
+        "correction"
+      ],
+      "methods": [
+        "source reconciliation",
+        "human adjudication"
+      ],
+      "frameworks_or_combinations": [
+        "discrepancy policy"
+      ],
+      "tools": [
+        "observer reports",
+        "digital archive"
+      ],
+      "signals": [
+        "existing solution",
+        "retained uncertainty"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    },
+    {
+      "id": "S20261218T2320Z-O04",
+      "source_id": "S20261218T2320Z-S04",
+      "locator": "First reported vetting case",
+      "evidence_kind": "reported multimethod cross-check",
+      "observation": "An observer suggested a sudden brightening, while a later visual report and some other channels did not support it. Staff and the contributor traced inconsistent channel labels to a stopped filter wheel, checking image clues as well as hardware. The contributor removed the suspect observations according to the report.",
+      "interpretation": "Independent-instrument disagreement prompted investigation rather than automatic rejection. The root cause resulted from inspecting data and equipment together.",
+      "limits": "An incident account, not a rate or prospective comparison; the graphs are illustrative reconstructions and the original observations were not inspected here.",
+      "context": "AAVSO staff and volunteer observing campaign",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational incident analysis"
+      ],
+      "activities": [
+        "triage",
+        "verification"
+      ],
+      "methods": [
+        "cross-instrument comparison",
+        "image review"
+      ],
+      "frameworks_or_combinations": [
+        "multi-method validation"
+      ],
+      "tools": [
+        "light-curve viewer",
+        "camera"
+      ],
+      "signals": [
+        "positive verification practice",
+        "reported removal"
+      ],
+      "assumption_relation": "challenges",
+      "technology_maturity": null
+    }
+  ],
+  "next_gap": "Seek a documented case from another amateur observing network where a discordant observation survived review and changed a scientific interpretation, with an explicit provenance link to the original observation. Rotate to another community before following."
+}
