@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T1550Z",
+  "scheduled_for": "2026-12-18T15:50:00Z",
+  "recorded_at": "2026-12-18T15:51:22.561Z",
+  "note_path": "rounds/ongoing/2026-12-18/1550Z.md",
+  "status": "evidence",
+  "question": "How do field teams keep reference measurements usable when site conditions, recording equipment or spatial coverage change?",
+  "queries": [
+    "field instrument calibration video transcript \"calibration\" \"transcript\" USGS water quality timestamps field",
+    "site:gov field sampling \"video transcript\" calibration instrument failure water turbidity",
+    "field methods technical video with transcript \"00:00\" calibration fisheries survey underwater video NOAA",
+    "captioned training video transcript methodology field soil sampling equipment \"transcript\" extension",
+    "USGS field report continuous water quality optical nitrate sensor fouling lab samples absorbance correction lost data field NitraLED calibration EXO nitrate",
+    "continuous water quality data report calibration drift fouling deletion USGS dataset optical nitrate 2024 site:usgs.gov",
+    "site:usgs.gov video \"Transcript\" water sample monitor data collection equipment \"calibration\"",
+    "site:noaa.gov video \"transcript\" field monitoring research survey \"calibrate\"",
+    "\"Sampling the Mississippi\" Mike Manning David Burt USGS video captions download"
+  ],
+  "screened": [
+    {
+      "candidate": "YSI site-specific correction demonstration",
+      "url": "https://www.ysi.com/exo-university/video/exo-nitraled-site-specific-correction",
+      "reason": "Direct transcript access failed; contents not counted."
+    },
+    {
+      "candidate": "Penn State soil sampling demonstration",
+      "url": "https://extension.psu.edu/how-to-take-a-soil-sample",
+      "reason": "Direct transcript access failed; contents not counted."
+    },
+    {
+      "candidate": "Susquehanna River Story",
+      "url": "https://www.usgs.gov/media/files/susquehanna-river-story-transcript-and-references",
+      "reason": "Inspected the introduction and hydrology sections; narrated synthesis rather than the field operation sought."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T1550Z-S01",
+      "key": "https://www.usgs.gov/media/videos/sampling-mississippi",
+      "url": "https://www.usgs.gov/media/videos/sampling-mississippi",
+      "title": "Sampling the Mississippi",
+      "type": "producer-hosted video transcript",
+      "reporter_role": "USGS field crew, on-site explanations recorded for the video",
+      "published": "2012-08-12",
+      "accessed": "2026-12-18",
+      "scope_read": "Read the complete production transcript (8:43 total duration) through its indexed presentation; checked the live media record.",
+      "access_limit": "No time-coded cues, caption provenance or synchronized playback verified. The legacy transcript URL did not load directly.",
+      "evidence_chain": "usgs-mississippi-boat-sampling-demonstration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1550Z-S02",
+      "key": "https://nrtwq.usgs.gov/pdfs/06889110/pdfs/mas_p00631_0.pdf",
+      "url": "https://nrtwq.usgs.gov/pdfs/06889110/pdfs/mas_p00631_0.pdf",
+      "title": "Model Archival Summary for Nitrate plus Nitrite at Soldier Creek near Corning",
+      "type": "government model archive report",
+      "reporter_role": "USGS monitoring and model team",
+      "published": "2025",
+      "accessed": "2026-12-18",
+      "scope_read": "Sampling details, paired model-calibration dataset, and quality-assurance decisions.",
+      "access_limit": "Single site and model period; raw inputs and substitution sensitivity not independently tested.",
+      "evidence_chain": "usgs-soldier-creek-nox-calibration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T1550Z-S03",
+      "key": "https://www.fisheries.noaa.gov/inport/item/38776",
+      "url": "https://www.fisheries.noaa.gov/inport/item/38776",
+      "title": "NEPR Ground Validation Points 2015",
+      "type": "government dataset lineage",
+      "reporter_role": "NOAA NCCOS mapping field team and partners",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Purpose, completeness, positional accuracy and lineage for habitat mapping.",
+      "access_limit": "Both stratified selection and manual draft-map placements are described; exact relationship or per-point label not verified.",
+      "evidence_chain": "noaa-nepr-habitat-mapping",
+      "related_ids": [
+        "S20261218T1550Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T1550Z-S04",
+      "key": "https://www.fisheries.noaa.gov/inport/item/38773",
+      "url": "https://www.fisheries.noaa.gov/inport/item/38773",
+      "title": "NEPR Accuracy Assessment Points 2015",
+      "type": "government dataset lineage",
+      "reporter_role": "NOAA NCCOS, Puerto Rico natural resources staff and contractors",
+      "published": null,
+      "accessed": "2026-12-18",
+      "scope_read": "Purpose, spatial quality and lineage for subsequent map assessment.",
+      "access_limit": "Underlying recordings and numerical accuracy estimates not inspected; no independent annotation audit.",
+      "evidence_chain": "noaa-nepr-habitat-mapping",
+      "related_ids": [
+        "S20261218T1550Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T1550Z-O01",
+      "source_id": "S20261218T1550Z-S01",
+      "research_types": [
+        "environmental field research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "collection",
+        "quality assurance"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Producer transcript, boat tracking through composite explanation; duration 8:43, no individual cue times",
+      "evidence_kind": "firsthand field narration in video transcript",
+      "observation": "The crew describes electronically logging a boat's Doppler measurements and position, then taking water through the vertical and compositing with samples from other positions across the Mississippi. They distinguish this snapshot from a surface dip.",
+      "interpretation": "A reference observation has a spatial footprint and sampling design, not just a time and a value.",
+      "limits": "Transcript text only; no time-coded on-screen steps, measurements, or independently validated equivalence to another method.",
+      "context": "USGS large-river water quality collection near the Yazoo confluence.",
+      "regions": [
+        "United States"
+      ],
+      "methods": [
+        "moving-boat water sampling",
+        "depth integration",
+        "cross-section compositing"
+      ],
+      "frameworks_or_combinations": [
+        "position and flow tracking with physical water collection"
+      ],
+      "tools": [
+        "acoustic Doppler current profiler",
+        "GPS",
+        "bag sampler"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261218T1550Z-O02",
+      "source_id": "S20261218T1550Z-S02",
+      "research_types": [
+        "environmental field research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "collection",
+        "quality assurance"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Model-Calibration Dataset and Quality-Assurance and Quality-Control",
+      "evidence_kind": "documented field-data reconciliation",
+      "observation": "The model used 34 matched lab and sensor comparisons. On six dates technicians used field readings because the telemetry series had been deleted after a controller/logger mismatch; continuous collection resumed after the equipment link was repaired. A poorly mixed visit and a visit with the monitor removed for ice were excluded instead. Statistical outliers without identified collection or processing error were retained.",
+      "interpretation": "A missing telemetry value, an unrepresentative field reading and an unusual but valid measurement are different states; recorded diagnosis changes the defensible treatment.",
+      "limits": "One site; how much the six substitutions changed the final model was not independently tested. Does not recreate the missing continuous record.",
+      "context": "Soldier Creek, Kansas; paired field instrumentation and lab samples collected 2021–2024.",
+      "regions": [
+        "United States"
+      ],
+      "methods": [
+        "field and laboratory matching",
+        "site-specific model calibration",
+        "inclusion and exclusion review"
+      ],
+      "frameworks_or_combinations": [
+        "discrete lab measurements and continuous surrogate with documented fallback"
+      ],
+      "tools": [
+        "water-quality monitor",
+        "nitrate-plus-nitrite sensor",
+        "telemetry logger",
+        "R"
+      ],
+      "signals": [
+        "workaround",
+        "abandonment",
+        "quality concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1550Z-O03",
+      "source_id": "S20261218T1550Z-S03",
+      "research_types": [
+        "environmental field research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "collection",
+        "quality assurance"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Quality and Lineage: Ground Validation Field Missions",
+      "evidence_kind": "dataset lineage record",
+      "observation": "NOAA staff used positioned field video, linking GPS records and video with calibrated timestamps, to extract observations for habitat map classification. The lineage also reports manually targeted draft-map signatures and extra useful points, alongside a stratified-selection step.",
+      "interpretation": "Some observed points were selected for interpretive coverage; without point-level selection metadata, do not assume all records belong to one probability sample.",
+      "limits": "Timing alignment described, not tested; precise selection status of individual records not verified.",
+      "context": "Benthic habitat mapping in Puerto Rico's Northeast Reserve.",
+      "regions": [
+        "Puerto Rico"
+      ],
+      "methods": [
+        "underwater video observation",
+        "field reference-point selection"
+      ],
+      "frameworks_or_combinations": [
+        "positioned footage used to develop map classes"
+      ],
+      "tools": [
+        "GPS",
+        "underwater video"
+      ],
+      "signals": [
+        "traceability",
+        "sampling concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261218T1550Z-O04",
+      "source_id": "S20261218T1550Z-S04",
+      "research_types": [
+        "environmental field research"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "collection",
+        "quality assurance"
+      ],
+      "technology_maturity": "demonstrated use",
+      "locator": "Purpose, positional accuracy and lineage for accuracy-assessment field mission",
+      "evidence_kind": "dataset lineage record",
+      "observation": "An additional dataset documents stratified reference locations and field videos analysed to assess thematic accuracy of mapped habitat polygons. Points are documented as approximate centroids of video transits, rather than exact locations of everything observed.",
+      "interpretation": "Reference footage used to create a map and footage used to assess it have distinct roles. Point geometry can simplify the measurement footprint.",
+      "limits": "Does not establish the numeric map accuracy, that every point in the two datasets is disjoint, or independent observers; same project chain.",
+      "context": "Puerto Rico mapping team and partner agency assessing benthic habitat polygons.",
+      "regions": [
+        "Puerto Rico"
+      ],
+      "methods": [
+        "stratified point selection",
+        "thematic accuracy assessment",
+        "video interpretation"
+      ],
+      "frameworks_or_combinations": [
+        "separate documented mapping and assessment roles"
+      ],
+      "tools": [
+        "GPS",
+        "underwater video",
+        "GIS"
+      ],
+      "signals": [
+        "traceability",
+        "spatial limit"
+      ],
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Rotate to a non-environmental setting and seek a timed transcript, recipient-led archive reuse or a published example of leaving data unmerged rather than treating a reference as interchangeable."
+}
