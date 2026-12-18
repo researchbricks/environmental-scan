@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261218T0940Z",
+  "scheduled_for": "2026-12-18T09:40:00Z",
+  "recorded_at": "2026-12-18T09:40:41.072Z",
+  "note_path": "rounds/ongoing/2026-12-18/0940Z.md",
+  "status": "evidence",
+  "question": "How does an offline field team get the updated working copy and its attachments onto the desktop?",
+  "queries": [
+    "QField archaeology daily merge offline Hualfin Argentina Fieldwork Assisted by Mobile GIS Fabrega Lynch",
+    "QField projet importé copie fichier modifications perdues retour ordinateur terrain recovered working copy 3356",
+    "archaeology excavation QField synchronisation end of day mobile data Italy Greece Rossi fieldwork workflow",
+    "QField terrain synchronisation copie administrative techniciens télécom Valérian Lebert transfert Android"
+  ],
+  "screened": [
+    {
+      "candidate": "QField product page on archaeology and anthropology",
+      "url": "https://qfield.org/solutions/archaeology-and-anthropology/",
+      "reason": "Capability description, not independent evidence of a completed transfer."
+    },
+    {
+      "candidate": "QField issue 7479",
+      "url": "https://github.com/opengisch/QField/issues/7479",
+      "reason": "The reported incident and a maintainer's separately reproduced path should not be collapsed into a confirmed recovery; not used in this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261218T0940Z-S01",
+      "key": "doi:10.1017/aap.2022.2",
+      "url": "https://doi.org/10.1017/aap.2022.2",
+      "title": "Archaeological Survey Supported by Mobile GIS",
+      "type": "scientific publication",
+      "reporter_role": "fieldwork collaborators describing their project",
+      "published": "2022",
+      "accessed": "2026-12-18",
+      "scope_read": "Fieldwork Assisted by Mobile GIS; Discussion and Conclusion.",
+      "access_limit": "No raw device files or independent timing/coverage check.",
+      "evidence_chain": "hualfin-valley-archaeological-survey-mobile-gis",
+      "related_ids": [
+        "S20261218T0940Z-S03"
+      ]
+    },
+    {
+      "id": "S20261218T0940Z-S02",
+      "key": "github:opengisch/qfield/issues/3356",
+      "url": "https://github.com/opengisch/QField/issues/3356",
+      "title": "QField desktop/cable offline mapping: unable to extract updated shapefile",
+      "type": "GitHub issue",
+      "reporter_role": "plot survey practitioner; product contributor reply",
+      "published": "2022-09-20",
+      "accessed": "2026-12-18",
+      "scope_read": "Issue report; October 3 reply; October 22 recovery confirmation.",
+      "access_limit": "Historical version, no independent test or evidence of Windows causation.",
+      "evidence_chain": "qfield-3356-working-copy-recovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261218T0940Z-S03",
+      "key": "doi:10.1017/aap.2025.10143",
+      "url": "https://doi.org/10.1017/aap.2025.10143",
+      "title": "Let's Dig with QField!",
+      "type": "scientific publication",
+      "reporter_role": "author describing two field implementations",
+      "published": "2026-04-13",
+      "accessed": "2026-12-18",
+      "scope_read": "On-Field Testing and QField On-Field Recording Workflow, step 5.",
+      "access_limit": "No measured loss-rate or performance comparison against cable transfer.",
+      "evidence_chain": "rossi-2024-italy-greece-excavation-field-tests",
+      "related_ids": [
+        "S20261218T0940Z-S01"
+      ]
+    },
+    {
+      "id": "S20261218T0940Z-S04",
+      "key": "url:https://geotribu.fr/articles/2022/2022-05-24_releve_terrain_qfield/",
+      "url": "https://geotribu.fr/articles/2022/2022-05-24_releve_terrain_qfield/",
+      "title": "Effectuer un relevé de terrain avec QGIS et QField",
+      "type": "practitioner blog",
+      "reporter_role": "telecom field-mapping practitioner",
+      "published": "2022-05-24; updated 2025-04-01",
+      "accessed": "2026-12-18",
+      "scope_read": "Gestion de la synchronisation des projets, Syncthing and Git subsections.",
+      "access_limit": "Historical tool setup; qualitative operational account, not measured reliability.",
+      "evidence_chain": "lebert-telecom-qfield-sync",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261218T0940Z-O01",
+      "source_id": "S20261218T0940Z-S01",
+      "locator": "Fieldwork Assisted by Mobile GIS; Discussion",
+      "evidence_kind": "firsthand fieldwork account",
+      "context": "Five archaeologists with phones, no mobile signal",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "survey",
+        "field recording",
+        "destination merge"
+      ],
+      "methods": [
+        "mobile GIS survey",
+        "daily desktop merge"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "QField",
+        "QGIS"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": "historical deployment or firsthand use",
+      "observation": "The team captured linked photos and features offline, merged the five device datasets in QGIS daily and refreshed the working copies before further work.",
+      "interpretation": "An existing desktop merge can work without live sync but still requires someone to manage the transfer.",
+      "limits": "No controlled comparison or independent audit of avoided repeats and omissions.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T0940Z-O02",
+      "source_id": "S20261218T0940Z-S02",
+      "locator": "Opening issue; October 3 contributor reply; October 22 author confirmation",
+      "evidence_kind": "participant-reported recovery",
+      "context": "Cable transfer of a mobile survey project and edited plot polygons",
+      "regions": [],
+      "languages": [],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "field recording",
+        "handoff",
+        "file recovery"
+      ],
+      "methods": [
+        "copy comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "QField",
+        "QGIS",
+        "Android working copy"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "historical deployment or firsthand use",
+      "observation": "The reporter carried back a folder without the new edits while the phone still displayed them. They confirmed recovering the edited shapefile in the app's separate imported project.",
+      "interpretation": "A missing update on the desktop need not mean the underlying work was lost. Surface which copy was actually edited.",
+      "limits": "One historical incident; no evidence here of OS causation or present behavior.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T0940Z-O03",
+      "source_id": "S20261218T0940Z-S03",
+      "locator": "On-Field Testing and QField On-Field Recording Workflow step 5",
+      "evidence_kind": "firsthand fieldwork account",
+      "context": "Two stratigraphic excavation teams trialing mobile recording",
+      "regions": [
+        "Italy",
+        "Greece"
+      ],
+      "languages": [],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "field recording",
+        "synchronization"
+      ],
+      "methods": [
+        "offline entry",
+        "end-of-day sync"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "QField",
+        "QFieldCloud"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "historical deployment or firsthand use",
+      "observation": "Both teams intentionally deferred sync to a strong connection at the end of the day, including the team with mobile data available.",
+      "interpretation": "Immediate updates are not always the workflow goal; make the state before and after the planned sync legible.",
+      "limits": "Authors' rationale was risk reduction; no observed comparative loss-rate estimate.",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261218T0940Z-O04",
+      "source_id": "S20261218T0940Z-S04",
+      "locator": "Gestion de la synchronisation des projets",
+      "evidence_kind": "firsthand practitioner report",
+      "context": "Field mapping for a telecom deployment; technicians and administrator",
+      "regions": [],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "field recording",
+        "handoff",
+        "workflow maintenance"
+      ],
+      "methods": [
+        "folder sync",
+        "per-device consolidation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "QField",
+        "Git",
+        "Syncthing"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "historical deployment or firsthand use",
+      "observation": "The author described moving from separate folder/photo transfer to per-tablet branches and a simple technician interface. Server maintenance remained an admin burden, and app storage changes later invalidated the described approach on newer releases.",
+      "interpretation": "A simple screen may conceal operational work; record who owns maintenance and what version constraints accompany a handoff.",
+      "limits": "Historical write-up and qualitative assessment, not current setup advice or proof of relative reliability.",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a file-level check that proves both one named edit and its linked attachment arrived; in another setting look for explicit confirmation from the receiving analyst."
+}
