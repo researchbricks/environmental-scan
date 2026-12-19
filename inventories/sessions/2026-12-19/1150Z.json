@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1150Z",
+  "scheduled_for": "2026-12-19T11:50:00Z",
+  "recorded_at": "2026-12-19T11:50:31.403Z",
+  "note_path": "rounds/ongoing/2026-12-19/1150Z.md",
+  "status": "evidence",
+  "question": "What does testing a plain-Japanese municipal document reveal about reading a notice versus navigating the service it describes?",
+  "queries": [
+    "やさしい日本語 自治体 外国人 実験 理解度 比較 役所 情報 調査",
+    "easy Japanese municipal notices foreign residents comprehension study experiment original translation Japanese",
+    "plain language field experiment Japan public information easy Japanese comprehension no effect native nonnative counterexample",
+    "神戸市 やさしい日本語 実証実験 104名 31 56 市 発表",
+    "やさしい日本語 市役所 神戸 理解度 実験 報告 104 pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Tokyo 2025 Easy Japanese notification survey",
+      "url": "https://tabunka.tokyo-tsunagari.or.jp/info/2025/05/07.html",
+      "reason": "Checked scope; reported wishes and needs, not observed completion or the same document."
+    },
+    {
+      "candidate": "Kobe City foreign residents meeting minutes",
+      "url": "https://www.city.kobe.lg.jp/documents/8423/gijiroku2.pdf",
+      "reason": "Screened same municipal exercise and advisory discussion; not a new experiment."
+    },
+    {
+      "candidate": "NEWS WEB EASY reading comprehension trial",
+      "url": "https://cir.nii.ac.jp/crid/1571417127819309184",
+      "reason": "Separate news context; bibliographic abstract only at screening, not used as a service-completion case."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1150Z-S01",
+      "key": "https://withnews.jp/article/f0210212005qq000000000000000W0fo11101qq000022530A",
+      "url": "https://withnews.jp/article/f0210212005qq000000000000000W0fo11101qq000022530A",
+      "title": "日本語上級者の「N1」でもわからない文書って？ #役所をやさしく",
+      "type": "firsthand municipal research account",
+      "reporter_role": "Kobe City plain-Japanese project team, co-edited with Withnews reporters",
+      "published": "2021-02-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Test results, iteration, proficiency breakdown, sample illustrations and comments described by staff.",
+      "access_limit": "Original-first order and repeated questions, one excluded multi-answer item, bundled changes and smaller follow-up sample; no service completion test.",
+      "evidence_chain": "kobe-city-2021-plain-japanese-comprehension",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1150Z-S02",
+      "key": "https://www.nihongo-ews.mext.go.jp/contents_files/download/?cfid=347&content_id=820",
+      "url": "https://www.nihongo-ews.mext.go.jp/contents_files/download/?cfid=347&content_id=820",
+      "title": "Kobe YWCA project report: plain-Japanese municipal documents",
+      "type": "firsthand community programme report",
+      "reporter_role": "Kobe YWCA programme team; hosted by Japanese education ministry",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Project objectives, municipal-facing work, outputs and improvements; checked March 2015 metadata for companion prototype booklet.",
+      "access_limit": "No observed end-to-end use of the trial document reported. Local office cooperation; separate earlier project rather than independent replication of the later test.",
+      "evidence_chain": "kobe-ywca-2014-15-plain-japanese-notification",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1150Z-O01",
+      "source_id": "S20261219T1150Z-S01",
+      "locator": "正答率は1.5倍; 日本語のレベルと比べても",
+      "evidence_kind": "reported comprehension comparison",
+      "observation": "104 learners from 11 schools read the regular municipal text first, then the simplified version and answered the same questions both times. Overall accuracy rose from 44% to 65% after exclusion of a multi-answer item. The beginner-level figures remained around half even with the modified text.",
+      "interpretation": "Rewording can help without being enough for every reader; test performance should not be equated to successful form submission.",
+      "limits": "Tests bundled shorter text, reading aids and illustrations; same questions and fixed order allow a practice effect; students are not a representative sample of residents.",
+      "context": "Kobe municipal administrative notices.",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "public-service comprehension evaluation"
+      ],
+      "activities": [
+        "test comprehension",
+        "compare document versions"
+      ],
+      "methods": [
+        "repeated reading assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "original document",
+        "illustrated plain-language copy"
+      ],
+      "signals": [
+        "positive experience",
+        "remaining barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1150Z-O02",
+      "source_id": "S20261219T1150Z-S01",
+      "locator": "ひと手間が大事",
+      "evidence_kind": "reported iterative design",
+      "observation": "After reader and teacher feedback, the team restored an explicit actor where short text had omitted it and simplified a colour-heavy graphic. A one-school retest of 32 learners was reported separately at 81% correct.",
+      "interpretation": "Shorter text can lose the responsibility needed for action. User feedback can point to the missing relation, not just difficult vocabulary.",
+      "limits": "The new 81% figure and earlier 65% involved different reported cohorts/versions; they do not isolate the effect of the two edits.",
+      "context": "Reader and teacher feedback on municipal materials.",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "public-service comprehension evaluation"
+      ],
+      "activities": [
+        "revise document",
+        "retest"
+      ],
+      "methods": [
+        "comment-led revision",
+        "comprehension questions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "municipal document"
+      ],
+      "signals": [
+        "unexpected barrier",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1150Z-O03",
+      "source_id": "S20261219T1150Z-S02",
+      "locator": "取組1 §9② and §10②; prototype catalogue",
+      "evidence_kind": "reported prototype and follow-up gap",
+      "observation": "The YWCA team interviewed ward counter staff and floor guides about where a resident begins, which questions are asked and which notification form applies. It produced a trial guide and said workplace monitoring and revision remained to be done.",
+      "interpretation": "The document is part of a navigation and conversation workflow. Staff inquiry can make that workflow visible, but is not a substitute for observing whether residents complete it.",
+      "limits": "No published user completion result; not the same study as the later reading comparison.",
+      "context": "Kobe community organisation and district staff preparing a notification-form guide.",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "community service design inquiry"
+      ],
+      "activities": [
+        "scope workflow",
+        "prototype",
+        "handoff"
+      ],
+      "methods": [
+        "staff interviews",
+        "iterative document prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "plain-language guide"
+      ],
+      "signals": [
+        "unfinished evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a municipal redesign tested while residents carry out a real or realistically simulated service, including where they find the form and what help remains necessary."
+}
