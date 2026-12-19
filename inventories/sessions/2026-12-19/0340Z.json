@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0340Z",
+  "scheduled_for": "2026-12-19T03:40:00Z",
+  "recorded_at": "2026-12-19T03:41:12.988Z",
+  "note_path": "rounds/ongoing/2026-12-19/0340Z.md",
+  "status": "evidence",
+  "question": "What happens when journals give authors a configurable reporting checklist versus sending specific requests from a reporting specialist?",
+  "queries": [
+    "editorial research reporting checklist randomized trial peer review incomplete reporting intervention journal IICARus authors checklist study editorial assistant",
+    "randomised trial journal reviewers CONSORT checklist completeness authors WebCONSORT trial peer review only randomized results",
+    "WebCONSORT trial full text 27894295 no important improvement 45 journals percentage 2016 PMC"
+  ],
+  "screened": [
+    {
+      "candidate": "CONSORT 2025 statement",
+      "url": "https://www.bmj.com/content/389/bmj-2024-081123",
+      "reason": "Scope guidance surfaced, not evidence of an intervention at a journal for this comparison."
+    },
+    {
+      "candidate": "IICARus",
+      "url": "https://doi.org/10.1186/s41073-019-0069-3",
+      "reason": "Separate reporting framework and setting; not counted or used for technical research details."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0340Z-S01",
+      "key": "doi:10.1186/s12916-016-0736-x",
+      "url": "https://link.springer.com/article/10.1186/s12916-016-0736-x",
+      "title": "Impact of a web-based tool (WebCONSORT) to improve the reporting of randomised trials",
+      "reporter_role": "Hopewell and colleagues, study team recruiting biomedical journals",
+      "published": "2016-11-28",
+      "scope_read": "Design, exclusions, primary reporting score and extension selection",
+      "access_limit": "Only eligible revised reports analyzed; control had a flow-diagram generator; no direct expert-check comparison",
+      "evidence_chain": "webconsort-2016-editorial-trial",
+      "type": "primary randomized editorial study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0340Z-S02",
+      "key": "doi:10.1136/bmjopen-2020-036799",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7239541/",
+      "title": "Effect of an editorial intervention to improve the completeness of reporting of randomised trials",
+      "reporter_role": "BMJ Open trial team, including specialist preparing the editorial reports",
+      "published": "2020-05-18",
+      "scope_read": "Eligibility, expert workflow, duplicate blinded scoring, missing-revision handling and intervention time",
+      "access_limit": "One journal, 24 manuscripts, eight items, some outcome imputation; no measured long-run editorial staffing cost",
+      "evidence_chain": "bmj-open-2020-reporting-expert-trial",
+      "type": "primary randomized editorial study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0340Z-O01",
+      "source_id": "S20261219T0340Z-S01",
+      "locator": "Methods and primary results",
+      "evidence_kind": "primary randomized process evaluation",
+      "observation": "In 46 recruiting journals, 324 manuscripts were allocated and 197 eligible reports were analyzed. A customised WebCONSORT checklist compared with a flow-diagram tool yielded an estimated 0.04 difference in the proportion of guideline items reported, CI −0.02 to 0.10.",
+      "interpretation": "Generating a more targeted form did not establish an improvement within this design; manuscript eligibility and the control capability matter.",
+      "limits": "Many post-allocation exclusions; estimates are imprecise and do not rule out a modest positive effect.",
+      "context": "Biomedical journal editorial workflow",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "editorial workflow evaluation"
+      ],
+      "activities": [
+        "configuring reporting documents"
+      ],
+      "methods": [
+        "randomized intervention",
+        "blinded reporting assessment"
+      ],
+      "frameworks_or_combinations": [
+        "CONSORT reporting assessment"
+      ],
+      "tools": [
+        "WebCONSORT",
+        "flow-diagram generator"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "tested",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0340Z-O02",
+      "source_id": "S20261219T0340Z-S01",
+      "locator": "Results on extension selection",
+      "evidence_kind": "primary randomized process evaluation",
+      "observation": "Around a quarter of analysed manuscripts had an incorrect or omitted extension selection when authors registered.",
+      "interpretation": "The tool depends on a classification step upstream of generating the checklist.",
+      "limits": "This figure does not show whether correcting the classification would improve the paper.",
+      "context": "Biomedical journal editorial workflow",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "editorial workflow evaluation"
+      ],
+      "activities": [
+        "selecting applicable guidance"
+      ],
+      "methods": [
+        "randomized intervention",
+        "blinded reporting assessment"
+      ],
+      "frameworks_or_combinations": [
+        "CONSORT reporting assessment"
+      ],
+      "tools": [
+        "WebCONSORT"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "tested",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0340Z-O03",
+      "source_id": "S20261219T0340Z-S02",
+      "locator": "Objective, design and results",
+      "evidence_kind": "primary randomized process evaluation",
+      "observation": "A specialist compared eight checklist items to the manuscript and returned issue-specific requests. The estimated difference was 1.43 of eight items after the first revision (95% CI 0.31–2.58); mean specialist time was 87 minutes (SD 42).",
+      "interpretation": "Manuscript-specific checking is a distinct workflow from accepting a submitted form; its measured effort is relevant to workload.",
+      "limits": "One journal, small sample, imputed outcomes for some manuscripts, no verification of research conduct or direct contrast with WebCONSORT.",
+      "context": "Biomedical journal editorial workflow",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "editorial workflow evaluation"
+      ],
+      "activities": [
+        "checking manuscript evidence and writing feedback"
+      ],
+      "methods": [
+        "randomized intervention",
+        "blinded reporting assessment"
+      ],
+      "frameworks_or_combinations": [
+        "CONSORT reporting assessment"
+      ],
+      "tools": [
+        "CONSORT checklist",
+        "manuscript tracking system"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "tested",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a small journal outside clinical publishing that checked what editors actually changed after introducing a reporting requirement, including workload and accepted exceptions."
+}
