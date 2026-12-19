@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1750Z",
+  "scheduled_for": "2026-12-19T17:50:00Z",
+  "recorded_at": "2026-12-19T17:50:57.039Z",
+  "note_path": "rounds/ongoing/2026-12-19/1750Z.md",
+  "status": "evidence",
+  "question": "When travel diaries and automatic trip detection disagree, what does follow-up establish about the apparent omissions?",
+  "queries": [
+    "travel diary GPS matched same participants trips missed short trips  compare participant prompted recall independent GPS field study travel survey reports",
+    "walking cycling travel diary automatic GPS prompted recall compare missed trips primary study false trip detection manual travel survey",
+    "doi 10.1016/j.trip.2021.100501 author 2021 Oslo app travel behaviour"
+  ],
+  "screened": [
+    "UK feasibility and Australian travel-survey reports were leads, not counted. Preferred Chicago's follow-up that explicitly checked false detections and category mismatches and the Norway comparison that reported both directions of disagreement.",
+    "Read aggregate reports only; no individual routes or timestamps copied or inspected."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1750Z-S01",
+      "key": "https://www.nlr.gov/media/docs/libraries/tsdc/cmap-regional-travel-survey-final-report.pdf",
+      "url": "https://www.nlr.gov/media/docs/libraries/tsdc/cmap-regional-travel-survey-final-report.pdf",
+      "title": "Chicago Regional Household Travel Inventory: GPS Final Report",
+      "type": "commissioned primary research report",
+      "reporter_role": "NuStats and GeoStats, survey and data processing contractors reporting to the Chicago Metropolitan Agency for Planning",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Study Methods, Trip Under-Reporting and Prompted Recall Survey, Tables 15–17 and in-vehicle follow-up results",
+      "access_limit": "Fieldwork dates confirmed as 2007; report date not verified on the copy. Follow-up excluded some heavily mismatched households and did not verify every trip.",
+      "evidence_chain": "chicago-travel-tracker-2007-household-gps-comparison",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1750Z-S02",
+      "key": "doi:10.1016/j.trip.2021.100501",
+      "url": "https://doi.org/10.1016/j.trip.2021.100501",
+      "title": "App-based automatic collection of travel behaviour: A field study comparison with self-reported behaviour",
+      "type": "peer-reviewed primary field survey comparison",
+      "reporter_role": "Ingeborg Storesund Hesjevoll, Aslak Fyhri and Alice Ciccone, Norwegian transport researchers",
+      "published": "2021",
+      "accessed": "2026-12-19",
+      "scope_read": "Study design and sample, sections 3.2 and 3.3, Tables 3 and 8, and limitations; authors verified via the institute record",
+      "access_limit": "No independent complete trip record, and participants were disproportionately experienced cyclists. Direct event verification differs from comparison of mode totals or presence.",
+      "evidence_chain": "norway-sensedat-2018-app-survey-comparison",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1750Z-O01",
+      "source_id": "S20261219T1750Z-S01",
+      "locator": "Prompted Recall Survey, in-vehicle effort; Table 17 and following results",
+      "evidence_kind": "primary methods comparison",
+      "observation": "In Chicago, 33 of 47 invited households returned a prompted survey covering 55 suspected missing trips. Participants identified seven as not genuine stops or trips, and a file review found two train-station trips were already recorded under transit access.",
+      "interpretation": "A data-stream mismatch can be a false detection, a record filed under another category, or an omission. Review should not begin by counting every mismatch as forgotten behavior.",
+      "limits": "Cases with many suspected missing trips could be excluded. These proportions are for a selected, responding follow-up subset and do not estimate the error rate across all trips.",
+      "context": "Chicago household travel fieldwork, in-vehicle GPS and telephone diary follow-up",
+      "regions": [
+        "Chicago",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport research",
+        "survey methods"
+      ],
+      "activities": [
+        "align trips",
+        "follow up discrepancies",
+        "check alternative record location"
+      ],
+      "methods": [
+        "GPS-elicited follow-up",
+        "log matching",
+        "file review"
+      ],
+      "frameworks_or_combinations": [
+        "diary, instrumented record and prompted follow-up"
+      ],
+      "tools": [
+        "vehicle GPS",
+        "computer-assisted telephone interviewing"
+      ],
+      "signals": [
+        "false positive",
+        "classification mismatch",
+        "selective follow-up"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1750Z-O02",
+      "source_id": "S20261219T1750Z-S01",
+      "locator": "Trip Under-Reporting, Tables 15 and 16",
+      "evidence_kind": "primary methods comparison",
+      "observation": "The in-vehicle comparison showed 1,398 GPS trips and 1,341 telephone-reported trips; the wearable comparison showed 769 detected trips and 796 telephone-reported trips. Authors proposed carrying compliance as one reason for the reversed direction.",
+      "interpretation": "Automatic capture still depends on deployment and participant behavior. Net totals can hide unmatched records going both ways.",
+      "limits": "The device and samples differed, so the change cannot isolate the effect of form factor or establish that a participant forgot the device.",
+      "context": "Chicago in-vehicle and on-person substudies",
+      "regions": [
+        "Chicago",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport research",
+        "survey methods"
+      ],
+      "activities": [
+        "compare coverage",
+        "diagnose missing capture"
+      ],
+      "methods": [
+        "parallel diary and GPS logging"
+      ],
+      "frameworks_or_combinations": [
+        "diary, instrumented record and prompted follow-up"
+      ],
+      "tools": [
+        "vehicle logger",
+        "wearable GPS",
+        "telephone diary"
+      ],
+      "signals": [
+        "deployment constraint",
+        "aggregate can hide mismatches"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1750Z-O03",
+      "source_id": "S20261219T1750Z-S02",
+      "locator": "Results sections 3.2 and 3.3; Table 8",
+      "evidence_kind": "primary methods comparison",
+      "observation": "In the Norwegian comparison the app recorded more overall activity than the one-day diary but not for public transport. In the weekly comparison, app-only cycling reports were more frequent than survey-only cycling; for walking, survey-only reports were more frequent than app-only.",
+      "interpretation": "Modality and time window change the direction of disagreement; more app records overall do not make automated collection universally more complete.",
+      "limits": "The study compares apps and reports, not a fully observed ground truth. Most participants had access to bicycles and many cycled frequently; walking and cycling record differences are not evidence of intent.",
+      "context": "Parallel automatic app and survey data for participants in three Norwegian cities, 2018",
+      "regions": [
+        "Norway"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport research",
+        "survey methods"
+      ],
+      "activities": [
+        "compare by transport mode",
+        "compare time windows"
+      ],
+      "methods": [
+        "one-day diary",
+        "weekly recall",
+        "app survey correspondence"
+      ],
+      "frameworks_or_combinations": [
+        "parallel self-report and passive measurement"
+      ],
+      "tools": [
+        "sense.dat smartphone app",
+        "web survey"
+      ],
+      "signals": [
+        "mode-specific disagreement",
+        "scope sensitivity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek an observational study that reports the marginal cost and remaining disagreement after a targeted follow-up with participants, including cases the team could not resolve."
+}
