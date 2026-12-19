@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2210Z",
+  "scheduled_for": "2026-12-19T22:10:00Z",
+  "recorded_at": "2026-12-19T22:10:59.036Z",
+  "note_path": "rounds/ongoing/2026-12-19/2210Z.md",
+  "status": "evidence",
+  "question": "How do paleoclimate synthesis teams distinguish two archived copies of one record from separate measurements or alternative processing?",
+  "queries": [
+    "paleoclimate data compilation duplicates archived records same core duplicate versions dataset removed paleoclimate original publication synthesis PAGES2k SISAL NOAA metadata duplicate records",
+    "research compilation duplicate records originally same sample database species observations GBIF duplicate specimens original dataset cross repository analytical article how detect duplicates"
+  ],
+  "screened": [
+    "GBIF documentation and palaeobiology guidance were screened but not retained as evidence about these syntheses. The retained papers describe actual ingest and curation; the underlying downloads and notebook results were not independently rerun."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2210Z-S01",
+      "key": "doi:10.5194/essd-18-1185-2026",
+      "url": "https://essd.copernicus.org/articles/18/1185/2026/essd-18-1185-2026.html",
+      "title": "A database of databases for Common Era paleoclimate applications",
+      "type": "journal data descriptor",
+      "reporter_role": "Researchers building the DoD2k synthesis",
+      "published": "2026-02-11",
+      "accessed": "2026-12-19",
+      "scope_read": "Sections 2.3–2.6 and 3.1, duplicate diagnostics, operator choices and retained counts",
+      "access_limit": "Decision rules tailored to this release; independent completeness and duplicate testing not performed",
+      "evidence_chain": "evans-et-al-2026-dod2k",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2210Z-S02",
+      "key": "doi:10.5194/essd-12-1053-2020",
+      "url": "https://essd.copernicus.org/articles/12/1053/2020/",
+      "title": "Integrating palaeoclimate time series with rich metadata for uncertainty modelling: strategy and documentation of the PalMod 130k marine palaeoclimate data synthesis",
+      "type": "journal data descriptor",
+      "reporter_role": "Researchers compiling marine sediment core records",
+      "published": "2020",
+      "accessed": "2026-12-19",
+      "scope_read": "Sections 2.1–2.3 on discovery, matching, metadata and chronology",
+      "access_limit": "Compilation restricted by public availability, readable files and comparable depth/age record",
+      "evidence_chain": "jonkers-et-al-2020-palmod130k",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2210Z-O01",
+      "source_id": "S20261219T2210Z-S01",
+      "locator": "§§2.3–2.6, 3.1",
+      "evidence_kind": "documented curation workflow",
+      "observation": "DoD2k combined metadata and time-series comparison to flag potential duplicates. Operators could keep either, keep both, remove both or create a composite. Its release contained 4,781 records compared with 5,147 before screening, and the workflow retained decision details.",
+      "interpretation": "Candidates and resolutions are separate objects. The count difference is not a count of one-to-one redundant copies because the procedure can composite or exclude pairs.",
+      "limits": "One synthesis with tailored rules; no claim that resulting groupings are error-free.",
+      "context": "Synthesis across five Common Era paleoclimate databases",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data synthesis",
+        "paleoclimate research"
+      ],
+      "activities": [
+        "flag candidate pairs",
+        "review identities",
+        "record disposition"
+      ],
+      "methods": [
+        "metadata comparison",
+        "time-series comparison",
+        "manual review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "notebooks",
+        "duplicate decision field"
+      ],
+      "signals": [
+        "ambiguous duplicate",
+        "audit trail"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2210Z-O02",
+      "source_id": "S20261219T2210Z-S01",
+      "locator": "§2.4, alternate tree-ring chronologies",
+      "evidence_kind": "documented source-selection choice",
+      "observation": "For some records with identical metadata but nonidentical series, the team preferred the alternative standardized tree-ring series because the underlying procedure required at least eight replicates and a complete reference interval. This often produced a shorter record.",
+      "interpretation": "Source selection can favor a specified quality criterion while sacrificing time coverage. A common identity is not proof of identical values.",
+      "limits": "A project-specific rationale does not establish that the chosen series is better for every downstream question.",
+      "context": "Synthesis across five Common Era paleoclimate databases",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data synthesis",
+        "paleoclimate research"
+      ],
+      "activities": [
+        "compare processing",
+        "choose version"
+      ],
+      "methods": [
+        "rule-based selection",
+        "metadata review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "proxy time series"
+      ],
+      "signals": [
+        "same metadata different values",
+        "coverage tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2210Z-O03",
+      "source_id": "S20261219T2210Z-S02",
+      "locator": "§§2.2.1–2.2.3",
+      "evidence_kind": "documented curation practice",
+      "observation": "PalMod brought in data from PANGAEA and NOAA NCEI, merged records assigned unambiguously to the same core, and manually checked naming variants and coordinates. It preserved original parameter names and source identifiers. Data without an unambiguous mapping to depth were not retained in the synthesis.",
+      "interpretation": "A single physical core can have multiple legitimate measurements as well as duplicate time series. Archive identifiers, measurement purpose and processing status need separate links.",
+      "limits": "Synthesis criteria limited the site names examined and could miss related records. Changed chronology was intended to make records comparable, not demonstrated to make every age estimate better.",
+      "context": "Marine sediment time-series synthesis",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data synthesis",
+        "paleoclimate research"
+      ],
+      "activities": [
+        "ingest repositories",
+        "resolve core identities",
+        "align time series",
+        "retain provenance"
+      ],
+      "methods": [
+        "manual site reconciliation",
+        "source citation",
+        "metadata standardization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "PANGAEA",
+        "NOAA NCEI",
+        "R"
+      ],
+      "signals": [
+        "physical sample identity",
+        "irreconcilable time scale"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a source-pair example outside earth science where an unresolved identity match was explicitly kept separate and later resolved using original collection documentation."
+}
