@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1700Z",
+  "scheduled_for": "2026-12-19T17:00:00Z",
+  "recorded_at": "2026-12-19T17:01:08.651Z",
+  "note_path": "rounds/ongoing/2026-12-19/1700Z.md",
+  "status": "evidence",
+  "question": "What does apparent overlap mean when two homelessness counts differ in time window, coverage or classification?",
+  "queries": [
+    "homeless point in time count shelter street service based estimate duplicate overlap survey capture recapture empirical field study homeless census distinct survey methods",
+    "homeless enumeration street service capture recapture Toronto shelter street overlap methods original study service based Norway"
+  ],
+  "screened": [
+    "Reviewed U.S. and Singapore primary reports only for aggregate methods and results; no individual or site-level records collected.",
+    "Toronto repeated sighting study and HUD guidance were leads, not counted as confirmation. Singapore offers a contrast in preventing duplicate accumulation, not an estimate of person-level overlap."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1700Z-S01",
+      "key": "doi:10.1016/j.jue.2023.103559",
+      "url": "https://doi.org/10.1016/j.jue.2023.103559",
+      "title": "The size and Census coverage of the U.S. homeless population",
+      "type": "peer-reviewed primary record comparison",
+      "reporter_role": "Bruce Meyer, Angela Wyse and Kevin Corinth, research team analyzing restricted official data",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "University-hosted journal PDF, abstract, data and enumeration description, Sections 5.3–5.4 and relevant discussion",
+      "access_limit": "Only aggregate published results read, not person-level data. The Census–shelter microdata comparison covers two cities; the 2010 within-Census overlap analysis is broader.",
+      "evidence_chain": "meyer-wyse-corinth-us-homeless-census-coverage-2010",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1700Z-S02",
+      "key": "https://lkyspp.nus.edu.sg/docs/default-source/faculty-publications/homeless-in-singapore.pdf",
+      "url": "https://lkyspp.nus.edu.sg/docs/default-source/faculty-publications/homeless-in-singapore.pdf",
+      "title": "Homeless in Singapore: Results from a Nationwide Street Count",
+      "type": "university primary fieldwork report",
+      "reporter_role": "Ng Kok Hoe, field study lead at the National University of Singapore, with NGO and volunteer fieldworkers",
+      "published": "2019",
+      "accessed": "2026-12-19",
+      "scope_read": "Executive summary, Method including cumulative and single-night protocols, Findings and Table 2",
+      "access_limit": "No person-level overlap demonstrated across rounds; selected-zone results are not an independent census or evidence about individual participants.",
+      "evidence_chain": "ng-singapore-2019-nationwide-street-count",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1700Z-O01",
+      "source_id": "S20261219T1700Z-S01",
+      "locator": "Section 5.4 and Table 9; Census enumeration description",
+      "evidence_kind": "published record-linkage estimates",
+      "observation": "The authors estimated that 21–24% of people recorded in shelters in the 2010 U.S. Census also had a housed record; the estimated overlap was 29–35% for people recorded at targeted outdoor locations. Census operations checked duplicates within service-based enumeration, but not all duplicates between shelters and other enumeration operations.",
+      "interpretation": "Overlap is sensitive to which operations shared a matching rule and does not prove that the two statuses were simultaneously true. A count combining files needs a defined reference time and account of which overlaps remain unresolved.",
+      "limits": "These are conditional estimates for people appearing in named Census categories, not an estimate of people missed by both approaches. Matching uncertainty and the extended reporting window remain relevant.",
+      "context": "Historical U.S. Census: service-based enumeration and housed records",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "population measurement",
+        "social policy research"
+      ],
+      "activities": [
+        "audit overlap",
+        "compare collection operations"
+      ],
+      "methods": [
+        "record linkage",
+        "aggregate overlap estimation"
+      ],
+      "frameworks_or_combinations": [
+        "comparison across enumeration workflows"
+      ],
+      "tools": [
+        "restricted administrative data",
+        "Census records"
+      ],
+      "signals": [
+        "double-count risk",
+        "time-window mismatch"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1700Z-O02",
+      "source_id": "S20261219T1700Z-S01",
+      "locator": "Abstract; Section 5.3 classification comparison",
+      "evidence_kind": "published classification comparison",
+      "observation": "In their shelter-record linkage analysis, the researchers concluded that over 90% of people in shelters appeared somewhere in the Census, while many were listed as housed or in other group quarters rather than as sheltered.",
+      "interpretation": "Whether a record exists and whether it appears under the expected category are different audit checks. Different facility classifications are a plausible source of disagreement.",
+      "limits": "Shelter linkage evidence draws on Los Angeles and Houston; not an equivalent coverage estimate for unsheltered people or a finding about every record discrepancy.",
+      "context": "Historical shelter-register and census comparison",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "population measurement",
+        "social policy research"
+      ],
+      "activities": [
+        "check population coverage",
+        "reconcile definitions"
+      ],
+      "methods": [
+        "record linkage",
+        "classification comparison"
+      ],
+      "frameworks_or_combinations": [
+        "government data source comparison"
+      ],
+      "tools": [
+        "restricted administrative data",
+        "Census records"
+      ],
+      "signals": [
+        "classification mismatch"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1700Z-O03",
+      "source_id": "S20261219T1700Z-S02",
+      "locator": "Method and Findings, Table 2",
+      "evidence_kind": "published fieldwork design and coverage summary",
+      "observation": "Singapore researchers used a broad cumulative sweep and then prioritized selected zones for a single-night count. All 145 zones with at least two observations were revisited, 24 of 51 one-observation zones were revisited, and no zero-observation zones were revisited. Selected areas contained 97% of the earlier observations; the author did not extrapolate the second count.",
+      "interpretation": "The earlier sweep helped deploy scarce volunteers without merging individual observations across rounds. The 97% figure measures coverage of earlier observations by selected areas, not coverage of all people on the second night.",
+      "limits": "The second count was conditioned on the first. The reports do not match individuals across rounds or rule out activity in areas omitted on count night.",
+      "context": "Volunteer-assisted Singapore street count in 2019",
+      "regions": [
+        "Singapore"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "population measurement",
+        "social policy research"
+      ],
+      "activities": [
+        "plan field coverage",
+        "choose revisit locations",
+        "prevent conflation of counts"
+      ],
+      "methods": [
+        "cumulative observation sweep",
+        "selected-zone single-night observation"
+      ],
+      "frameworks_or_combinations": [
+        "two-stage geographic fieldwork"
+      ],
+      "tools": [
+        "fieldworker observation form",
+        "zone maps"
+      ],
+      "signals": [
+        "resource constraint",
+        "selection dependence"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek an unrelated research setting where competing classification rules were tested by independent reviewers and the team documented what happened to unresolved records."
+}
