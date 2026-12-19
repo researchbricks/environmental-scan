@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2310Z",
+  "scheduled_for": "2026-12-19T23:10:00Z",
+  "recorded_at": "2026-12-19T23:10:55.330Z",
+  "note_path": "rounds/ongoing/2026-12-19/2310Z.md",
+  "status": "evidence",
+  "question": "How do teams document which claims, tables and decisions did or did not change after a correction?",
+  "queries": [
+    "official dataset error correction downstream report no change corrected data revisions census redistricting statistics republication research independent analysis",
+    "official statistics corrections users reissued data downstream decision report corrected error no impact case analysis university government erratum",
+    "economic historical dataset coding error corrected downstream comment authors results unchanged replication published data paper correction",
+    "Listo Saberian Thivierge 2023 replication Popov De Haas 2025 full pdf reply replication journal EBRD rounding standard errors data clustering"
+  ],
+  "screened": [
+    "Official policy pages excluded as workflow prescriptions. The working-paper version of the reply is not counted in addition to the journal reply. Generic replication overviews and trade press were not used as case evidence."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2310Z-S01",
+      "key": "https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/I4R_Discussion_Paper_Series/095_I4R_Listo_Saberian_Thivierge.pdf",
+      "url": "https://www.rwi-essen.de/fileadmin/user_upload/RWI/Publikationen/I4R_Discussion_Paper_Series/095_I4R_Listo_Saberian_Thivierge.pdf",
+      "title": "Finance and Green Growth: A Comment on De Haas and Popov (2023)",
+      "reporter_role": "Ariel Listo, Soodeh Saberian and Vincent Thivierge, external replication team",
+      "published": "2023-12",
+      "scope_read": "Conclusion and robustness sections 4–5; corrected Tables 1–2 and source identification",
+      "access_limit": "One economics study; code not rerun in this scan.",
+      "type": "replication-report",
+      "evidence_chain": "finance-green-growth-replication",
+      "accessed": "2026-12-19",
+      "related_ids": [
+        "S20261219T2310Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T2310Z-S02",
+      "key": "doi:10.1093/ej/ueae107",
+      "url": "https://ralphdehaas.com/wp-content/uploads/2025/02/Reply_EJ_DHP.pdf",
+      "title": "A Reply to Listo, Saberian and Thivierge (2023)",
+      "reporter_role": "Ralph De Haas and Alexander Popov, authors of the study under review",
+      "published": "2025-01-27",
+      "scope_read": "Journal extract and author-hosted published reply, sections 1, 5 and 6",
+      "access_limit": "Direct response, not independent outcome evaluation; no check of original article or package revisions.",
+      "type": "author-response",
+      "evidence_chain": "finance-green-growth-replication",
+      "accessed": "2026-12-19",
+      "related_ids": [
+        "S20261219T2310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T2310Z-S03",
+      "key": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/methodologies/qualityassuranceofadministrativedatausedintheukpublicsectorfinancesfeb2017",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/methodologies/qualityassuranceofadministrativedatausedintheukpublicsectorfinancesfeb2017",
+      "title": "Quality assurance of administrative data used in the UK public sector finances: Feb 2017",
+      "reporter_role": "Office for National Statistics, producer of statistical bulletins",
+      "published": "2017-02",
+      "scope_read": "Official account section 1.5, reporting 2014–16 errors and corrections",
+      "access_limit": "Producer assessment; no independent check of stakeholder behavior.",
+      "type": "producer-report",
+      "evidence_chain": "ons-public-fiscal-statistics-2014-2016",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2310Z-O01",
+      "source_id": "S20261219T2310Z-S01",
+      "locator": "Sections 4–5, corrected Tables 1–2",
+      "evidence_kind": "reported-practice",
+      "observation": "The external team reported that correcting errors in the released materials reduced the magnitude and precision of some central estimates. It tested model and sample choices separately; corrected results were qualitatively similar across the specific checks reported.",
+      "interpretation": "Identify corrections that recover intended analysis separately from alternative legitimate specifications or sample definitions.",
+      "limits": "No independent rerun or conclusion about the broader theory.",
+      "context": "Economics replication",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative economics",
+        "replication"
+      ],
+      "activities": [
+        "reuse",
+        "correction"
+      ],
+      "methods": [
+        "reproduction",
+        "robustness checks"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "changed estimates",
+        "same direction under specified checks"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2310Z-O02",
+      "source_id": "S20261219T2310Z-S02",
+      "locator": "Sections 1, 5–6",
+      "evidence_kind": "reported-practice",
+      "observation": "Original authors acknowledged stale main text after tables changed during review and a coding mistake. They reported re-downloading source data during package preparation but not removing a line excluding a country after its data became available. In their reply they showed revised estimates and judged their main result still meaningful but smaller.",
+      "interpretation": "A refresh of source coverage does not automatically remove analysis choices made for the older file. A later author reply can explicitly document a change and a retained interpretation.",
+      "limits": "Original article and package not inspected for a reciprocal link or replacement. Authors' assessment, not an independent adjudication.",
+      "context": "Economics journal reply",
+      "regions": [
+        "Belgium",
+        "Germany",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative economics",
+        "replication"
+      ],
+      "activities": [
+        "author response",
+        "dependency review"
+      ],
+      "methods": [
+        "re-estimation",
+        "matched sample comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "stale analysis choice",
+        "changed magnitude",
+        "retained interpretation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2310Z-O03",
+      "source_id": "S20261219T2310Z-S03",
+      "locator": "Section 1.5, September and October 2016 descriptions",
+      "evidence_kind": "reported-practice",
+      "observation": "ONS reported correcting detailed annex tables in September without affecting four headline fiscal measures. A separate October error affected published headline measures; the agency reissued the bulletin and contacted stakeholders after judging decision impacts unlikely.",
+      "interpretation": "A data-impact finding can be documented separately from an expectation about what downstream decision-makers will do.",
+      "limits": "No recipient decisions or comparative uptake verified; figure amounts not used as financial advice.",
+      "context": "Official statistical production",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics"
+      ],
+      "activities": [
+        "table repair",
+        "stakeholder notification"
+      ],
+      "methods": [
+        "quality assurance",
+        "scope of impact assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "bounded correction",
+        "notified recipients"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a non-academic recipient showing which version of a corrected figure went into a real briefing or decision and what they changed or kept."
+}
