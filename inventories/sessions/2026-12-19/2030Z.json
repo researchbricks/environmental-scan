@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2030Z",
+  "scheduled_for": "2026-12-19T20:30:00Z",
+  "recorded_at": "2026-12-19T20:31:00.317Z",
+  "note_path": "rounds/ongoing/2026-12-19/2030Z.md",
+  "status": "evidence",
+  "question": "How well does the format of an evidence summary carry meaning to recipients, immediately and after a delay?",
+  "queries": [
+    "Summary of Findings tables systematic reviews randomized user test understanding time Schunemann Rosenbaum comprehension plain language results randomized clinical research communication not recommendations",
+    "evidence brief format recipient understanding timing policy maker randomized plain language systematic review summary decision comprehension study eye tracking"
+  ],
+  "screened": [
+    "Cochrane summary-table and plain-language trials were screened as nearby evidence. This session retained the study with a delayed no-materials test and a distinct study of icon meaning. Both retained studies share researchers but not participants or experiments. No clinical or policy recommendation is inferred."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2030Z-S01",
+      "key": "doi:10.1098/rsos.190876",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7137953/",
+      "title": "Risk communication in tables versus text: a registered report randomized trial on 'fact boxes'",
+      "type": "journal article",
+      "reporter_role": "University evidence-communication and risk-literacy researchers",
+      "published": "2020-03-25",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods and results, including the follow-up procedure and Table 2",
+      "access_limit": "Two study topics and simulated choices, not actual recipient decisions; follow-up attrition",
+      "evidence_chain": "brick-mcdowell-freeman-2020-fact-box-experiment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2030Z-S02",
+      "key": "doi:10.1017/bpp.2020.54",
+      "url": "https://www.cambridge.org/core/journals/behavioural-public-policy/article/communicating-evidence-in-icons-and-summary-formats-for-policymakers-what-works/FA38A3685AF18896A7EEFC90FC403D1A",
+      "title": "Communicating evidence in icons and summary formats for policymakers: what works?",
+      "type": "journal article",
+      "reporter_role": "University evidence-communication researchers testing policy toolkit icons",
+      "published": "2021-04-16",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods, comprehension results and preference results",
+      "access_limit": "Out-of-context images; survey samples; not a test of live bounded decisions",
+      "evidence_chain": "brick-freeman-2021-what-works-icons",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2030Z-O01",
+      "source_id": "S20261219T2030Z-S01",
+      "locator": "Abstract and results; Table 2",
+      "evidence_kind": "randomized format comparison",
+      "observation": "Among 2,305 baseline participants, tabular facts improved immediate comprehension relative to equivalent text (d = 0.39). Of 1,666 follow-up completers, recall without the summary after about six weeks averaged 29.8% with tables and 27.7% with text.",
+      "interpretation": "The immediate format advantage was larger than the later recall advantage. Evaluate knowing how to look something up separately from later recollection.",
+      "limits": "72.3% follow-up retention; two topics and questionnaire outcomes, with no tracking of how an actual decision-maker revisited or acted on the source.",
+      "context": "Online experimental evidence summaries, two topics",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research communication",
+        "recipient comprehension"
+      ],
+      "activities": [
+        "summarize evidence",
+        "test immediate comprehension",
+        "test delayed recall"
+      ],
+      "methods": [
+        "randomized factorial experiment",
+        "longitudinal online survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "fact box",
+        "text"
+      ],
+      "signals": [
+        "format effect",
+        "small delayed difference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2030Z-O02",
+      "source_id": "S20261219T2030Z-S02",
+      "locator": "Comprehension; Table 4 and Figure 3",
+      "evidence_kind": "measured comprehension",
+      "observation": "Across 252 general-public participants and 452 What Works Centre users, overall comprehension of main unlabeled icons was below 50%. Evidence-quality icons generally did worse than effectiveness icons; a lock was commonly read as data security.",
+      "interpretation": "The target concept can be mistaken before the reader evaluates a particular outcome. A symbol is not self-explanatory simply because it is already used.",
+      "limits": "The test intentionally removed contextual labels; it did not measure the same icons in their normal toolkits or test whether adding labels would improve decision quality.",
+      "context": "Test of UK What Works Centre graphics and evidence priorities",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research communication",
+        "recipient comprehension"
+      ],
+      "activities": [
+        "read evidence display",
+        "identify intended concept"
+      ],
+      "methods": [
+        "survey",
+        "objective icon interpretation task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "unlabeled policy icons"
+      ],
+      "signals": [
+        "concept confusion",
+        "context withheld"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2030Z-O03",
+      "source_id": "S20261219T2030Z-S02",
+      "locator": "Preferences for information; Table 5",
+      "evidence_kind": "reported preference",
+      "observation": "Both samples prioritized effectiveness and evidence quality; within the What Works Centre sample policymakers next prioritized financial cost and possible harms, whereas practitioners sought more detail about evidence quality.",
+      "interpretation": "A recipient's desired information and their observed ability to decode its representation are separate measures.",
+      "limits": "Self-reported ranking, not observed selection in a real policy decision or evidence that these priorities drove action.",
+      "context": "Test of UK What Works Centre graphics and evidence priorities",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research communication",
+        "recipient comprehension"
+      ],
+      "activities": [
+        "elicitation of information requirements"
+      ],
+      "methods": [
+        "ranking task",
+        "subgroup comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "survey"
+      ],
+      "signals": [
+        "role-specific information requests",
+        "use unverified"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek an author-to-decision-maker handoff where the format version, preparation cost and observed return to the source are all recorded."
+}
