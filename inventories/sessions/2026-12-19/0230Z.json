@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0230Z",
+  "scheduled_for": "2026-12-19T02:30:00Z",
+  "recorded_at": "2026-12-19T02:31:25.786Z",
+  "note_path": "rounds/ongoing/2026-12-19/0230Z.md",
+  "status": "evidence",
+  "question": "What can library staff learn from a seating sweep that existing administrative counts do not show, and where does the sweep also fall short?",
+  "queries": [
+    "academic library seating sweeps time lapse survey observation discrepancy studying library space seating sweeps results Fox",
+    "public library seating sweeps observational behavior seat occupancy surveys student library usage primary research study seating sweeps self report"
+  ],
+  "screened": [
+    {
+      "candidate": "Gifu Media Cosmos observational study",
+      "url": "https://www.jstage.jst.go.jp/article/aija/87/792/87_295/_article/-char/en",
+      "reason": "Publisher opening failed; not counted from abstract."
+    },
+    {
+      "candidate": "Beyond Seating Sweeps furniture pilot",
+      "url": "https://doi.org/10.1080/01930826.2026.2745655",
+      "reason": "Abstract surfaced; insufficient context for an outcome claim."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0230Z-S01",
+      "key": "https://www2.epl.ca/public-files/reports/seating_sweeps_public_report.pdf",
+      "url": "https://www2.epl.ca/public-files/reports/seating_sweeps_public_report.pdf",
+      "title": "Seating Sweeps Report",
+      "reporter_role": "Edmonton Public Library research interns and staff",
+      "published": null,
+      "scope_read": "Methods, location codes, teen area, study rooms and branch comparisons",
+      "access_limit": "Temporary observation windows with observer-assigned ages; no unique patron counts",
+      "evidence_chain": "edmonton-public-library-seating-sweeps",
+      "type": "primary institutional observation study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0230Z-S02",
+      "key": "https://www.libraryassessment.org/wp-content/uploads/bm~doc/109-dominguez-2016.pdf",
+      "url": "https://www.libraryassessment.org/wp-content/uploads/bm~doc/109-dominguez-2016.pdf",
+      "title": "Library Snapshot Day, or The 5 W’s",
+      "reporter_role": "Dominguez and colleagues, Florida International University library staff",
+      "published": "2016",
+      "scope_read": "Design, observation, comments, systems data and findings",
+      "access_limit": "Intensive three-hour snapshot, no longitudinal check",
+      "evidence_chain": "fiu-green-library-snapshot-day",
+      "type": "primary institutional observation study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0230Z-O01",
+      "source_id": "S20261219T0230Z-S01",
+      "locator": "Methods and locations",
+      "evidence_kind": "institutional method and observation report",
+      "observation": "Edmonton's observers used handheld forms and exported data to Excel; similar location labels represented differently arranged areas at different branches.",
+      "interpretation": "An easy collection workflow does not make physical categories comparable across sites.",
+      "limits": "Overlap and local adjacency made some cross-branch comparisons unsuitable.",
+      "context": "Public library branches",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "branch mapping"
+      ],
+      "methods": [
+        "seating sweep"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "SurveyMonkey",
+        "Excel"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0230Z-O02",
+      "source_id": "S20261219T0230Z-S01",
+      "locator": "Teen area and study rooms",
+      "evidence_kind": "institutional method and observation report",
+      "observation": "Staff had said teens rarely used the teen zones. The sweep recorded 181 of 1,056 sightings classified as teen there, while 181 of 556 zone sightings were classified teen. Long-stay study-room users appeared on successive sweeps.",
+      "interpretation": "Who occupies a zone and where a cohort goes are distinct denominators. A sweep is a sighting, not a unique-person count.",
+      "limits": "Ages estimated visually; no denominator of unique visits or total interest in a seat.",
+      "context": "Public library branches",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "checking staff expectations"
+      ],
+      "methods": [
+        "seating sweep"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "handheld form"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0230Z-O03",
+      "source_id": "S20261219T0230Z-S02",
+      "locator": "Methodology and findings",
+      "evidence_kind": "institutional method and observation report",
+      "observation": "FIU reported 4,100 observations and 280 comments during its study, with circulation extracts alongside them. Bound periodicals had no browse metric, and observers did not see use in the three-hour window.",
+      "interpretation": "A short sweep supplies a bounded observation where the system was silent; neither silence warrants claiming there is no demand.",
+      "limits": "No estimate of use outside the window or verification of actual collection change.",
+      "context": "Academic library space",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "collection-use assessment"
+      ],
+      "methods": [
+        "seating sweep"
+      ],
+      "frameworks_or_combinations": [
+        "observational checklist with comment boards and systems data"
+      ],
+      "tools": [
+        "observational checklist",
+        "comment board",
+        "library system extracts"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0230Z-O04",
+      "source_id": "S20261219T0230Z-S02",
+      "locator": "Findings and observations",
+      "evidence_kind": "institutional method and observation report",
+      "observation": "Staff reported some eight-seat tables held only two or three solo users during the snapshot, while groups used table space differently. The team had initially focused on food-rule enforcement, then reconsidered its approach.",
+      "interpretation": "Nominal seating capacity and usable seats for particular activities may differ, and local practice can matter more than a new tool.",
+      "limits": "No repeated occupancy track or measured outcome from a later redesign.",
+      "context": "Academic library space",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "space planning"
+      ],
+      "methods": [
+        "seating sweep"
+      ],
+      "frameworks_or_combinations": [
+        "observational checklist with comment boards and systems data"
+      ],
+      "tools": [
+        "observational checklist",
+        "comment board"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a public-space team that repeated its snapshot after an actual change and checked whose needs were left unmeasured."
+}
