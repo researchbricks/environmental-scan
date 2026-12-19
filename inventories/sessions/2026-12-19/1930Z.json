@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1930Z",
+  "scheduled_for": "2026-12-19T19:30:00Z",
+  "recorded_at": "2026-12-19T19:30:48.825Z",
+  "note_path": "rounds/ongoing/2026-12-19/1930Z.md",
+  "status": "evidence",
+  "question": "What documents show that an updated drawing was used, rather than merely approved, copied or sent?",
+  "queries": [
+    "construction drawing revision site team wrong revision document control interviews case study construction drawing latest version field research rework BIM open access",
+    "engineering change notification downstream manufacturing outdated drawings shop floor case study interviews engineering change management receiving departments published case",
+    "BIM design change communication actual case issue log site drawing revised construction team RFI revision research case PDF",
+    "site:designsociety.org 35080 Mahlamaki The Value of Design Information in Collaborative Design Networks"
+  ],
+  "screened": [
+    "Vendor success stories and revision-control guides describe intended controls but do not give enough independent evidence of which version a recipient used. The UBC renovation paper was screened as a related indirect-model-use case; it was not needed for this comparison. No original project records or drawings were collected."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1930Z-S01",
+      "key": "https://iced.designsociety.org/download-publication/35080/The%2Bvalue%2Bof%2Bdesign%2Binformation%2Bin%2Bcollaborative%2Bdesign%2Bnetworks",
+      "url": "https://iced.designsociety.org/download-publication/35080/The%2Bvalue%2Bof%2Bdesign%2Binformation%2Bin%2Bcollaborative%2Bdesign%2Bnetworks",
+      "title": "The value of design information in collaborative design networks",
+      "type": "conference paper",
+      "reporter_role": "Aalto University researcher interviewing design, change-management and supply-network roles",
+      "published": "2013",
+      "accessed": "2026-12-19",
+      "scope_read": "Conference PDF, abstract and sections 3, 4.1 and 4.2",
+      "access_limit": "Case-level transmittal logs and drawing pairs not public in the paper",
+      "evidence_chain": "mahlamaki-2013-four-design-networks",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1930Z-S02",
+      "key": "doi:10.3390/buildings16183676",
+      "url": "https://www.mdpi.com/2075-5309/16/18/3676",
+      "title": "Stage-Conditioned Organization–Data Connections in Collaborative Decision Events: Evidence from a Supertall Building Project",
+      "type": "journal article",
+      "reporter_role": "Project-organization and university coauthors reconstructing decision events",
+      "published": "2026-09-15",
+      "accessed": "2026-12-19",
+      "scope_read": "Full-text sections 2.4, 3.2–3.3, 4.5 and Appendix B event table",
+      "access_limit": "Public paper reconstructs the events; no original drawing pair or recipient-signed transmittal verified",
+      "evidence_chain": "su-2026-xiamen-building-decision-archive",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1930Z-O01",
+      "source_id": "S20261219T1930Z-S01",
+      "locator": "§§3, 4.1",
+      "evidence_kind": "reported experience",
+      "observation": "In one of four investigated design networks a customer asked which drawing version the supplier had used after a year of manufacturing; the report says this exposed a change that had not been communicated.",
+      "interpretation": "A source-side revision and recipient-side version in use can be different states.",
+      "limits": "One anonymized incident from a study using interviews and some documents; specific drawing identifiers, physical impact and the contents of the underlying records are not shown.",
+      "context": "Cross-company collaborative product design",
+      "regions": [
+        "Finland",
+        "Austria",
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied organizational research"
+      ],
+      "activities": [
+        "retrieve drawing",
+        "exchange change",
+        "check version"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "document review",
+        "multiple-case study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "separate product-data repositories"
+      ],
+      "signals": [
+        "uncommunicated update",
+        "downstream version check"
+      ],
+      "technology_maturity": "deployed practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1930Z-O02",
+      "source_id": "S20261219T1930Z-S01",
+      "locator": "§4.2",
+      "evidence_kind": "reported workaround",
+      "observation": "In a separate example a supplier could not sift through a daily automated alert carrying many attachments. Customer product managers instead emailed the change requests judged relevant.",
+      "interpretation": "Delivery can still leave selection work undone; a human intermediary can target relevant changes.",
+      "limits": "No measured time savings or evidence that these messages led to implementation; no rate across networks.",
+      "context": "Cross-company change request distribution",
+      "regions": [
+        "Finland",
+        "Austria",
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied organizational research"
+      ],
+      "activities": [
+        "filter alerts",
+        "route change requests"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "multiple-case study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "automatic mailer",
+        "email"
+      ],
+      "signals": [
+        "information overload",
+        "human filtering"
+      ],
+      "technology_maturity": "deployed practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1930Z-O03",
+      "source_id": "S20261219T1930Z-S02",
+      "locator": "§§2.4, 3.2, 4.5; EVT-012",
+      "evidence_kind": "documented event reconstructed by researchers",
+      "observation": "The project team reconciled base-building drawings, fit-out drawings, changes and installed conditions, reassigned responsibilities, revised the controlled drawings, then used the updated material in construction briefings and acceptance inspections.",
+      "interpretation": "This shows a downstream use record beyond notification or a repository update. A corresponding research handoff might log the evidence version cited at the actual review.",
+      "limits": "One selected event reconstructed from internal project materials; the public paper is not direct confirmation of the versions seen by every recipient or every inspection outcome.",
+      "context": "Mixed-use building design and construction coordination",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied organizational research"
+      ],
+      "activities": [
+        "compare drawings",
+        "assign responsibility",
+        "update drawing register",
+        "brief recipients",
+        "inspect installed work"
+      ],
+      "methods": [
+        "archival document review",
+        "embedded single-case study",
+        "event reconstruction"
+      ],
+      "frameworks_or_combinations": [
+        "event-level evidence-to-judgment and decision-to-controlled-information coding"
+      ],
+      "tools": [
+        "controlled drawings",
+        "change records",
+        "building information modeling"
+      ],
+      "signals": [
+        "documented downstream use",
+        "controlled update"
+      ],
+      "technology_maturity": "deployed practice",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Look next outside construction and manufacturing for a recipient-maintained revision record that identifies which source version was actually applied, or a case where recipients deliberately kept an older version with a documented reason."
+}
