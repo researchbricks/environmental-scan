@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1030Z",
+  "scheduled_for": "2026-12-19T10:30:00Z",
+  "recorded_at": "2026-12-19T10:31:08.998Z",
+  "note_path": "rounds/ongoing/2026-12-19/1030Z.md",
+  "status": "evidence",
+  "question": "What changes when researchers compare online survey panels using different eligibility criteria and different measures of response quality?",
+  "queries": [
+    "online research panels comparative same survey quality prescreened prolific mturk cloudresearch participants attention actual study comparison repeat studies primary Peer 2022"
+  ],
+  "screened": [
+    {
+      "candidate": "Prolific summary of comparative study",
+      "reason": "Vendor summary, not counted as primary empirical evidence for this session."
+    },
+    {
+      "candidate": "Peer et al. data quality of platforms and panels",
+      "reason": "Related primary study located; not retained without inspecting the full comparisons in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1030Z-S01",
+      "key": "doi:10.1371/journal.pone.0279720",
+      "url": "https://doi.org/10.1371/journal.pone.0279720",
+      "title": "Data quality in online human-subjects research: Comparisons between MTurk, Prolific, CloudResearch, Qualtrics, and SONA",
+      "type": "peer-reviewed survey methods comparison",
+      "reporter_role": "Douglas, Ewell and Brauer, behavioral research methods investigators",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "Public full text, participant recruitment, measures, interpretation and limitations",
+      "access_limit": "Single historical fielding and differing eligibility; data checks not rerun",
+      "evidence_chain": "douglas-ewell-brauer-five-panel-comparison",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1030Z-S02",
+      "key": "doi:10.3758/s13428-019-01273-7",
+      "url": "https://link.springer.com/article/10.3758/s13428-019-01273-7",
+      "title": "Online panels in social science research: Expanding sampling methods beyond Mechanical Turk",
+      "type": "peer-reviewed sampling comparison",
+      "reporter_role": "Chandler and coauthors including platform-affiliated researchers",
+      "published": "2019-09-11",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher HTML, study design, participation in screener and downstream comparisons, general discussion",
+      "access_limit": "Historical sample and platform-specific implementation; no participant records accessed",
+      "evidence_chain": "chandler-primepanels-mturk-2019",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1030Z-O01",
+      "source_id": "S20261219T1030Z-S01",
+      "context": "United States behavioral online panel research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "online recruitment evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "comparative sampling and measurement"
+      ],
+      "technology_maturity": "established",
+      "locator": "Recruitment and Discussion",
+      "evidence_kind": "documented recruitment difference",
+      "observation": "The team could impose a prior-survey experience prerequisite on three panel sources but not one commercial comparator. Discussion explicitly limits the conclusions to researchers using comparable recruitment criteria and notes possible population shifts over time.",
+      "interpretation": "A platform label can conceal differences in recruited populations and experience. Document eligibility separately from tool identity.",
+      "limits": "No identical-eligibility arm, no current verification of platform settings or rates, and no causal isolation of panel effect.",
+      "activities": [
+        "sampling",
+        "reporting eligibility"
+      ],
+      "methods": [
+        "cross-panel survey"
+      ],
+      "tools": [
+        "panel recruitment",
+        "participant screener"
+      ],
+      "signals": [
+        "comparison boundary",
+        "changing population"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1030Z-O02",
+      "source_id": "S20261219T1030Z-S01",
+      "context": "United States behavioral online panel research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "online recruitment evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "comparative sampling and measurement"
+      ],
+      "technology_maturity": "established",
+      "locator": "Methods and Discussion of data quality and representativeness",
+      "evidence_kind": "reported distinction between measured outcomes",
+      "observation": "The study assessed several response properties including meaningful answers and consistency of responses. The team treated demographic representativeness as a separate question, saying repeated work would be needed for firmer conclusions.",
+      "interpretation": "Quality of recorded answers and whom the answers represent should not share a single pass or rank.",
+      "limits": "Metrics reflect study-defined constructs and one fielding; no conclusions about a particular participant's intent or future survey performance.",
+      "activities": [
+        "evaluating responses",
+        "interpreting sample coverage"
+      ],
+      "methods": [
+        "multi-measure comparison",
+        "sample description"
+      ],
+      "tools": [
+        "study questionnaire"
+      ],
+      "signals": [
+        "construct boundary"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1030Z-O03",
+      "source_id": "S20261219T1030Z-S02",
+      "context": "United States behavioral online panel research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "online recruitment evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "comparative sampling and measurement"
+      ],
+      "technology_maturity": "established",
+      "locator": "Results: Screener questions and Data quality measures",
+      "evidence_kind": "reported comparison by screening outcome",
+      "observation": "The researchers arranged for people to continue after the initial screening task for study purposes, so they could compare outcomes for those who passed and those who did not. The paper describes differences in later measures and reports that conclusions about one panel's larger experimental effects depended on screening.",
+      "interpretation": "A setup that observes excluded strata can reveal how a comparison changes across denominators, rather than treating a difference as a fixed property of the provider.",
+      "limits": "Non-random selection into passing, affiliated authors and historically specific panels; effect size is not a truth criterion, and findings do not establish current detection or evasion behavior.",
+      "activities": [
+        "evaluating exclusions",
+        "checking sensitivity"
+      ],
+      "methods": [
+        "panel comparison",
+        "subgroup analysis"
+      ],
+      "tools": [
+        "recruitment panel",
+        "survey"
+      ],
+      "signals": [
+        "selection sensitivity",
+        "measurement boundary"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a study that repeats the same recruitment and response measures at two times and reports where the conclusions change."
+}
