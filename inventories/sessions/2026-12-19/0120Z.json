@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0120Z",
+  "scheduled_for": "2026-12-19T01:20:00Z",
+  "recorded_at": "2026-12-19T01:21:07.070Z",
+  "note_path": "rounds/ongoing/2026-12-19/0120Z.md",
+  "status": "evidence",
+  "question": "How tabletop designers use different amounts of help to learn whether a problem belongs to the rules, the game, or the test setup.",
+  "queries": [
+    "independent boardgame design newsletter playtesting diaries forum tabletop design festival design blog",
+    "diseño juegos mesa autores diario desarrollo prototipos festival blog comunidad playtesting juegos España",
+    "board game blind playtest design diary rules players misinterpreted revised actual print and play no designer independently",
+    "diario diseñador juego mesa testeo ciego reglamento prueba jugar sin autor cambios"
+  ],
+  "screened": [
+    {
+      "candidate": "Koi design diary discussion",
+      "url": "https://boardgamegeek.com/thread/3548548/designer-diary-pt-1-and-pt2",
+      "reason": "Original route gave no readable body; thread snippets and linked video not counted."
+    },
+    {
+      "candidate": "Blind playtesting reconsidered",
+      "url": "https://boardgamegeek.com/blog/7313/blogpost/103146/blind-playtesting-reconsidered",
+      "reason": "No readable full page; not used for a claim about feedback quality."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0120Z-S01",
+      "key": "https://www.mindmidden.com/p/blind-playtesting-in-game-design",
+      "url": "https://www.mindmidden.com/p/blind-playtesting-in-game-design",
+      "title": "Blind Playtesting in Game Design",
+      "type": "firsthand designer newsletter",
+      "reporter_role": "Manda Shafer, designer describing tests of her own prototype",
+      "published": "2026-10-04",
+      "accessed": "2026-12-19",
+      "scope_read": "Observation, coaching and changes sections, and public discussion container",
+      "access_limit": "Practitioner account of a small meetup test; no public follow-up results or independently coded session logs",
+      "evidence_chain": "shafer-community-cats-2026-blind-playtest",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0120Z-S02",
+      "key": "https://www.sjsu.edu/anthropology/docs/projectfolder/MockelJamieson_FunAndGames.pdf",
+      "url": "https://www.sjsu.edu/anthropology/docs/projectfolder/MockelJamieson_FunAndGames.pdf",
+      "title": "It’s Not All Fun and Games; Sometimes It’s Just Games: Creating Video Essays to Teach Ethnographic Methods to Tabletop Game Designers",
+      "type": "primary participant-observation graduate report",
+      "reporter_role": "Jamieson Mockel, research participant and amateur designer",
+      "published": "2020-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Abstract, playtesting episodes pp. 39–41",
+      "access_limit": "Local cases and self-observation; no controlled comparison of assisted with unassisted play",
+      "evidence_chain": "mockel-2020-tabletop-ethnography",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0120Z-S03",
+      "key": "https://www.verkami.com/projects/23147-on-the-origin-of-species-lusitania/blog/40745-diario-del-disenador-capitulo-1",
+      "url": "https://www.verkami.com/projects/23147-on-the-origin-of-species-lusitania/blog/40745-diario-del-disenador-capitulo-1",
+      "title": "Diario del diseñador. Capítulo 1",
+      "type": "firsthand designer diary with player reply",
+      "reporter_role": "Gerard Ascensi and Ferran Renalias, co-designers; one meetup player commenting",
+      "published": "2019-05-31",
+      "accessed": "2026-12-19",
+      "scope_read": "Embedded update #02, first prototype and its single public comment; unrelated campaign comments excluded",
+      "access_limit": "Retrospective crowdfunding account; stages and impressions not a comparative assessment",
+      "evidence_chain": "renalias-ascensi-origin-species-diary",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0120Z-O01",
+      "source_id": "S20261219T0120Z-S01",
+      "locator": "Observation and coaching sections",
+      "evidence_kind": "reported test incident",
+      "observation": "A participant set up a solo prototype incorrectly. The designer waited to see whether they noticed, then corrected the setup after play started. Separately, four of six games ran out of one resource; the designer says prior strategy hints had hidden that issue and reconsidered the supply.",
+      "interpretation": "Tag which part happened before and after the facilitator stepped in. The setup error and the balance signal are not automatically the same problem.",
+      "limits": "No controlled comparison with coached play, and a game count is not necessarily a count of distinct people.",
+      "context": "Independent tabletop game design and playtesting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "formative product research"
+      ],
+      "activities": [
+        "prototyping",
+        "test interpretation"
+      ],
+      "methods": [
+        "observe before helping",
+        "prototype trials"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and playtesting"
+      ],
+      "tools": [
+        "prototype",
+        "rulebook"
+      ],
+      "signals": [
+        "designer assistance",
+        "observed error"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0120Z-O02",
+      "source_id": "S20261219T0120Z-S01",
+      "locator": "When to Stop section",
+      "evidence_kind": "reported revision and proposed retest",
+      "observation": "The designer reports changing some formatting and sending just the rulebook for people to try on their own after the partly observed tests.",
+      "interpretation": "A revision and a distribution step are not proof that the next reader understood it.",
+      "limits": "No returns or later results reported in the post; test still pending as described.",
+      "context": "Independent tabletop game design and playtesting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "formative product research"
+      ],
+      "activities": [
+        "prototyping",
+        "test interpretation"
+      ],
+      "methods": [
+        "rulebook revision",
+        "remote try-out"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and playtesting"
+      ],
+      "tools": [
+        "prototype",
+        "rulebook"
+      ],
+      "signals": [
+        "pending retest"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0120Z-O03",
+      "source_id": "S20261219T0120Z-S02",
+      "locator": "pp. 39–41, contrasting episode reports",
+      "evidence_kind": "reported participant observations",
+      "observation": "The researcher describes early prototypes that needed repeated spoken explanation and one instance of a broken card rule fixed mid-test so play could continue. Another designer with a more developed draft sometimes directed questions back to the rulebook to test the writing rather than supplying the answer.",
+      "interpretation": "Guided play is useful for some early tests; an unassisted rules test addresses a different question. Mid-session changes make it important to note which version each group played.",
+      "limits": "The report is an ethnography, not a head-to-head comparison or test of tutorial effectiveness.",
+      "context": "Independent tabletop game design and playtesting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participant ethnography"
+      ],
+      "activities": [
+        "prototyping",
+        "test interpretation"
+      ],
+      "methods": [
+        "participant observation",
+        "playtest debrief"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and playtesting"
+      ],
+      "tools": [
+        "prototype",
+        "rulebook"
+      ],
+      "signals": [
+        "working early-stage alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0120Z-O04",
+      "source_id": "S20261219T0120Z-S03",
+      "locator": "Update #02 and reply below it",
+      "evidence_kind": "reported design trial and recipient impression",
+      "observation": "The co-designers describe testing an early prototype with placeholder resource names before settling the theme. A meetup participant’s public reply reports enjoying a version they played, without establishing whether it was the same early version or taught by its designers.",
+      "interpretation": "An informal positive reaction is an experience record, not a verified test of the earliest prototype or rule self-sufficiency.",
+      "limits": "Two author voices share one project; the single reply has no stated test protocol or denominator.",
+      "context": "Independent tabletop game design and playtesting",
+      "regions": [
+        "Spain",
+        "United Kingdom"
+      ],
+      "languages": [
+        "Spanish",
+        "Catalan"
+      ],
+      "research_types": [
+        "practitioner design diary"
+      ],
+      "activities": [
+        "prototyping",
+        "test interpretation"
+      ],
+      "methods": [
+        "early prototype trial",
+        "public reply"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and playtesting"
+      ],
+      "tools": [
+        "prototype",
+        "rulebook"
+      ],
+      "signals": [
+        "positive experience",
+        "unknown version"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a written tester report linked to two dated rulebook versions with a verified retest and evidence of what a new group still could not do."
+}
