@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1140Z",
+  "scheduled_for": "2026-12-19T11:40:00Z",
+  "recorded_at": "2026-12-19T11:40:44.350Z",
+  "note_path": "rounds/ongoing/2026-12-19/1140Z.md",
+  "status": "evidence",
+  "question": "How do observers, task logs and location traces disagree when construction teams document progress?",
+  "queries": [
+    "construction progress documentation site photos manual records validation field study percentage missing activities daily site progress photos case study",
+    "construction site daily report versus direct observation case study workflow progress tracking workers photographs active observation comparing manual record",
+    "construction progress monitoring point clouds field comparison manual inspection occlusion validation negative results work in progress hidden",
+    "Takt Production Monitoring and Control in Apartment Renovation Projects Aalto Tetik 92 pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Construction Site Progress Tracking Case Study",
+      "url": "https://emilda.co/case-studies/construction-site-progress-tracking/",
+      "reason": "Vendor workflow account surfaced in screening; did not use for independent evidence of measurement accuracy."
+    },
+    {
+      "candidate": "Improving progress monitoring by fusing point clouds, semantic data and computer vision",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0926580519309975",
+      "reason": "Useful follow-up for visual obstruction, not the current comparison of task records, presence and collection work."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1140Z-S01",
+      "key": "doi:10.3389/fbuil.2021.661166",
+      "url": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2021.661166/full",
+      "title": "Using Real-Time Indoor Resource Positioning to Track the Progress of Tasks in Construction Sites",
+      "type": "primary construction field study",
+      "reporter_role": "Jianyu Zhao, Ergo Pikas, Olli Seppänen and Antti Peltokorpi, field investigators",
+      "published": "2021-04-29",
+      "accessed": "2026-12-19",
+      "scope_read": "Case methods, task-time validation and Tables 4–6, discussion of presence and output.",
+      "access_limit": "Single project, schedule-dependent task inference, partly retrospective self-reports and sensor gaps; not independent measurement of completed work.",
+      "evidence_chain": "zhao-task-presence-site-case",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1140Z-S02",
+      "key": "doi:10.3390/buildings11030092",
+      "url": "https://researchportal.tuni.fi/en/publications/takt-production-monitoring-and-control-in-apartment-renovation-pr/",
+      "title": "Takt Production Monitoring and Control in Apartment Renovation Projects",
+      "type": "primary construction field study",
+      "reporter_role": "Kimmo Keskiniva, Arto Saari and Juha-Matti Junnonen; lead author participated with foremen",
+      "published": "2021-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Action research methods and paper/digital monitoring pp. 6, 8–10; limitations and conclusions pp. 14–16.",
+      "access_limit": "One renovation case, evolving rollout, no controlled estimate of time saved or validated status accuracy.",
+      "evidence_chain": "keskiniva-renovation-takt-monitoring-case",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1140Z-O01",
+      "source_id": "S20261219T1140Z-S01",
+      "locator": "Validation of Task Times Against Workers’ Self-Report Data; Tables 4–5",
+      "evidence_kind": "reported paired comparison",
+      "observation": "Staff entered starts and finishes directly or told a manager who entered them; some entries were made retrospectively. For one task, the report showed a whole-day window while the sensor record included gaps.",
+      "interpretation": "The two records can disagree because a task span is not continuous presence; who entered the log is relevant when reconciling timestamps.",
+      "limits": "An unobserved signal may be missing rather than absent. Neither series establishes how much work was completed or its quality.",
+      "context": "Task-sequenced renovation work.",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied construction field study"
+      ],
+      "activities": [
+        "progress measurement",
+        "data entry"
+      ],
+      "methods": [
+        "work records compared to sensor traces"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "SiteDrive",
+        "indoor positioning"
+      ],
+      "signals": [
+        "coverage limit"
+      ],
+      "technology_maturity": "field tested",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1140Z-O02",
+      "source_id": "S20261219T1140Z-S01",
+      "locator": "Validation section; workflow visualization exclusion",
+      "evidence_kind": "documented exclusion",
+      "observation": "Researchers excluded one floor from the later visualization/analysis after five of seven compared tasks missed the study's four-hour agreement boundary. They had observed some receivers being unplugged during an accuracy test but could not establish how long this had happened.",
+      "interpretation": "Unavailability of the recording instrument and absence of work remain different explanations; retaining an excluded-unit note prevents interpreting a clean plot as full coverage.",
+      "limits": "Neither source was an independent gold standard; mechanism and duration of missingness were not established for all gaps.",
+      "context": "Same renovation pilot; grouped floor outcome without participant-level detail.",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied construction field study"
+      ],
+      "activities": [
+        "validate and exclude records"
+      ],
+      "methods": [
+        "disagreement review",
+        "observation of collection setup"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "indoor positioning"
+      ],
+      "signals": [
+        "unresolved discrepancy"
+      ],
+      "technology_maturity": "field tested",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1140Z-O03",
+      "source_id": "S20261219T1140Z-S02",
+      "locator": "Paper and digital monitoring pp. 8–10; conclusions pp. 14–16",
+      "evidence_kind": "firsthand process change",
+      "observation": "A researcher walked the site and consulted workers. Paper data then had to be copied into a schedule-comparison spreadsheet. The team moved entry to a tablet during the project while continuing to enter observed work status manually and comparing it to the schedule digitally.",
+      "interpretation": "Automating copying and comparison can leave the collection and diagnosis work human, rather than replacing it with a proxy.",
+      "limits": "The paper walk was roughly an hour for one 40-apartment example and variable; no matched digital timing or attribution of delay reduction to the application.",
+      "context": "Action research in an apartment refurbishment project.",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied construction field study"
+      ],
+      "activities": [
+        "observe work",
+        "document status",
+        "compare to plan"
+      ],
+      "methods": [
+        "site walk and conversation",
+        "action research"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper form",
+        "spreadsheet",
+        "tablet"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "field tested",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a project where the same completed installation was checked against a contemporaneous record and an independent physical or acceptance inspection."
+}
