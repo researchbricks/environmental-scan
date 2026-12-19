@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1230Z",
+  "scheduled_for": "2026-12-19T12:30:00Z",
+  "recorded_at": "2026-12-19T12:31:11.760Z",
+  "note_path": "rounds/ongoing/2026-12-19/1230Z.md",
+  "status": "evidence",
+  "question": "What does agreement between simultaneous field observers establish about busy public spaces and about the attributes they record together?",
+  "queries": [
+    "SOPARC park interobserver reliability simultaneous observers crowded obscured count different observation zone field reliability validation",
+    "park observations SOPARC interobserver reliability low agreement overcrowding simultaneous observers counterexample study",
+    "\"System for Observing Play and Recreation in Communities\" McKenzie 2006 RAND pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "McKenzie et al. in PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2957838/",
+      "reason": "Browse check did not display the full article in this access path; used the public author-posted manuscript of the same article, not a second source."
+    },
+    {
+      "candidate": "Validation of a New Counter for Direct Observation of Physical Activity in Parks",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4679727/",
+      "reason": "Instrument variation for follow-up; methods and outcome not inspected in this slot."
+    },
+    {
+      "candidate": "How much observation is enough?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3689589/",
+      "reason": "Sampling cadence question, not used as evidence for joint observation accuracy."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1230Z-S01",
+      "key": "doi:10.1123/jpah.3.s1.s208",
+      "url": "https://doi.org/10.1123/jpah.3.s1.s208",
+      "title": "System for Observing Play and Recreation in Communities (SOPARC): Reliability and Feasibility Measures",
+      "type": "primary field-method study",
+      "reporter_role": "McKenzie et al., method developers at San Diego State University and RAND",
+      "published": "2006-02",
+      "accessed": "2026-12-19",
+      "scope_read": "Author manuscript pp. 2–4 (target areas and protocol), pp. 7–9 (results, exact count comparison and separate sweeps)",
+      "access_limit": "Eight large Los Angeles parks in clement weather. Aggregate field counts; does not establish duration, unique users or person-level agreement.",
+      "evidence_chain": "soparc-mckenzie-los-angeles",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1230Z-S02",
+      "key": "doi:10.1186/s12889-019-8107-0",
+      "url": "https://link.springer.com/article/10.1186/s12889-019-8107-0",
+      "title": "Use of SOPARC to assess physical activity in parks: do race/ethnicity, contextual conditions, and settings of the target area, affect reliability?",
+      "type": "primary field-method study",
+      "reporter_role": "Marquet et al., PARC3 study researchers",
+      "published": "2019-12-23",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods and reliability measures; Results Tables 1 and 3–4 as described in text; discussion and conclusions",
+      "access_limit": "Selected NYC areas and seasons; paired human judgments, no independent identity reference; reported agreement tolerance is not exact agreement in all areas.",
+      "evidence_chain": "parc3-marquet-nyc-2017",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1230Z-O01",
+      "source_id": "S20261219T1230Z-S01",
+      "locator": "Author manuscript pp. 3 and 8",
+      "evidence_kind": "measured interobserver reliability",
+      "observation": "The development team compared 472 paired observations across 125 target areas. Count correlation was 0.99 for each group reported; requiring exact counts instead gave over 84% agreement for both groups.",
+      "interpretation": "Agreement metrics do different work: totals can rise together even when pairs do not match exactly.",
+      "limits": "Paired observers could share omissions. Scan-based counts are not counts of unique visitors or duration.",
+      "context": "Los Angeles public park scans in eight parks.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "method validation"
+      ],
+      "activities": [
+        "field collection",
+        "reliability assessment"
+      ],
+      "methods": [
+        "direct observation",
+        "paired count comparison"
+      ],
+      "frameworks_or_combinations": [
+        "SOPARC structured observation"
+      ],
+      "tools": [
+        "observation form",
+        "target-area map"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement limit"
+      ],
+      "technology_maturity": "measured field use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1230Z-O02",
+      "source_id": "S20261219T1230Z-S01",
+      "locator": "Author manuscript p. 8",
+      "evidence_kind": "reported adaptation with measured scope",
+      "observation": "The team tried several recording protocols and split attribute coding into separate visual sweeps. It could no longer link activity to age or race/ethnicity at the person level. Aggregate totals were 16,244 and 16,048 for the two sets of variables.",
+      "interpretation": "Separating work can reduce recording load and preserve totals while making a later join invalid.",
+      "limits": "Near-equal totals do not prove correspondence. Movement or occlusion between sweeps are possible explanations, not item-by-item adjudications.",
+      "context": "Same Los Angeles development study.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "method validation"
+      ],
+      "activities": [
+        "field collection",
+        "reliability assessment"
+      ],
+      "methods": [
+        "sequential sweep",
+        "field tallying"
+      ],
+      "frameworks_or_combinations": [
+        "SOPARC structured observation"
+      ],
+      "tools": [
+        "observation form",
+        "target-area map"
+      ],
+      "signals": [
+        "workaround",
+        "lost linkage"
+      ],
+      "technology_maturity": "reported field use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1230Z-O03",
+      "source_id": "S20261219T1230Z-S02",
+      "locator": "Reliability measures; Results and Discussion",
+      "evidence_kind": "measured agreement under field conditions",
+      "observation": "The NYC team gathered 4,725 paired observations with a modified form. Their analysis excluded empty areas; for areas where either observer counted at least 11 people they accepted a discrepancy up to 10% as agreement. Agreement was generally harder above five observed people, and varied by setting and activity categories.",
+      "interpretation": "A headline reliability result can hide weaker agreement in precisely the busier settings where an analysis may need detail.",
+      "limits": "No reference counts or self-reported identities establish accuracy; the comparison is not a controlled test of the revised form against the original.",
+      "context": "20 New York City parks in spring and summer 2017, with repeated paired scans.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "method validation"
+      ],
+      "activities": [
+        "field collection",
+        "reliability assessment"
+      ],
+      "methods": [
+        "paired observation",
+        "stratified agreement analysis"
+      ],
+      "frameworks_or_combinations": [
+        "SOPARC structured observation"
+      ],
+      "tools": [
+        "observation form",
+        "target-area map"
+      ],
+      "signals": [
+        "measurement limit",
+        "context dependence"
+      ],
+      "technology_maturity": "measured field use",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a public-space field audit that checks shared observer blind spots against an independent reference, with an explicit account of who or what that reference also misses."
+}
