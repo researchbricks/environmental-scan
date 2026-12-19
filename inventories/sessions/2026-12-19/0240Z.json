@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0240Z",
+  "scheduled_for": "2026-12-19T02:40:00Z",
+  "recorded_at": "2026-12-19T02:40:35.589Z",
+  "note_path": "rounds/ongoing/2026-12-19/0240Z.md",
+  "status": "evidence",
+  "question": "When volunteer transcribers recover historical weather observations, what makes a copied number reusable and what still limits the resulting dataset?",
+  "queries": [
+    "local amateur weather historical observation blog community newsletter lost diaries archive storm local climate history coding records",
+    "railway historical society newsletter volunteer research timetable corrections public archives amateur",
+    "historical weather data rescue retain original transcription observer station changed metadata citizen science DRAW published validation errors buddy comparison historical climate data"
+  ],
+  "screened": [
+    {
+      "candidate": "Railway & Canal Historical Society groups",
+      "url": "https://rchs.org.uk/special-interest-groups/",
+      "reason": "Initial venue only; no practice outcome used."
+    },
+    {
+      "candidate": "McGill DRAW practitioner accounts",
+      "url": "https://www.historicalclimatology.com/projects/bringing-past-weather-observations-into-current-climate-change-research-the-mcgill-draw-data-rescue-archives-and-weather-project",
+      "reason": "Useful lead but not assessed as a separate outcome in this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0240Z-S01",
+      "key": "https://www.realclimate.org/index.php/archives/2011/04/rescuing-data/",
+      "url": "https://www.realclimate.org/index.php/archives/2011/04/rescuing-data/",
+      "title": "Rescuing data…",
+      "type": "firsthand practitioner blog",
+      "reporter_role": "Vicky Slonosky, historical climatologist and volunteer coordinator",
+      "published": "2011-04-07",
+      "accessed": "2026-12-19",
+      "scope_read": "Personal workflow, Canadian volunteer project, comments on observation practice",
+      "access_limit": "Illustrative examples from the organiser; no independent correction audit",
+      "evidence_chain": "slonosky-2011-weather-diary-rescue",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0240Z-S02",
+      "key": "doi:10.1038/s41597-025-06036-y",
+      "url": "https://www.nature.com/articles/s41597-025-06036-y",
+      "title": "Transcribing historical Canadian weather data",
+      "type": "primary data paper",
+      "reporter_role": "Project authors documenting Canadian historical weather transcription",
+      "published": "2026",
+      "accessed": "2026-12-19",
+      "scope_read": "Data exports and technical validation; York Factory example",
+      "access_limit": "Data paper, not independently rerun; material overlap with earlier diary work not verified",
+      "evidence_chain": "canadian-historical-weather-transcription",
+      "related_ids": [
+        "S20261219T0240Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T0240Z-S03",
+      "key": "doi:10.1002/gdj3.70056",
+      "url": "https://rmets.onlinelibrary.wiley.com/doi/full/10.1002/gdj3.70056",
+      "title": "Weather Rescue at Sea: Recovering Historical Weather Observations From 19th Century British Naval Ships",
+      "type": "primary data paper",
+      "reporter_role": "Teleti and colleagues, volunteer transcription project researchers",
+      "published": "2026-03-06",
+      "accessed": "2026-12-19",
+      "scope_read": "Dataset coverage, validation discussion and comparison to ICOADS",
+      "access_limit": "One historical interval and collection; coverage and density not measures of accuracy",
+      "evidence_chain": "weather-rescue-at-sea-2026",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0240Z-O01",
+      "source_id": "S20261219T0240Z-S01",
+      "locator": "Blog account of margin notes and volunteer onboarding",
+      "evidence_kind": "firsthand report",
+      "observation": "Slonosky describes discovering margin notes about moves or replacement instruments after transcribing and checking readings. Volunteers used per-diary spreadsheets, images and a readme in Dropbox rather than one universal form.",
+      "interpretation": "Legibility of a measurement and comparability of events it describes are separate; late-discovered context can trigger rework even if transcription was correct.",
+      "limits": "Illustrative account; no count of corrections or measured spreadsheet advantage.",
+      "context": "Historical weather data rescue",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical climatology",
+        "archives"
+      ],
+      "activities": [
+        "reconstructing measurement context"
+      ],
+      "methods": [
+        "manual transcription and archival cross-reference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "spreadsheet",
+        "Dropbox",
+        "scanned images"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0240Z-O02",
+      "source_id": "S20261219T0240Z-S02",
+      "locator": "Data Export files; Technical Validation step 1",
+      "evidence_kind": "primary implementation study",
+      "observation": "The team describes inspecting transcribed rows against page images for shifts and repetitions, and exporting original-unit register CSVs separately from standardized exchange outputs.",
+      "interpretation": "A standard table can be useful without taking the place of the record that a specialist uses to check transcription.",
+      "limits": "Page concordance cannot test the historical instrument. No direct comparison with spreadsheet-only work.",
+      "context": "Historical weather data rescue",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical climatology",
+        "archives"
+      ],
+      "activities": [
+        "validating and exporting records"
+      ],
+      "methods": [
+        "page-image comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "transcription application",
+        "CSV",
+        "Station Exchange Format"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0240Z-O03",
+      "source_id": "S20261219T0240Z-S03",
+      "locator": "Fig. 7 and paragraph before it",
+      "evidence_kind": "primary implementation study",
+      "observation": "For the reported 1860s marine air-temperature comparison, the rescue data provide about 11,000 monthly observations with under 2% of ocean grid cells covered, versus about 9,000 and about 20% for ICOADS.",
+      "interpretation": "A project can raise the number of readings without supplying wider coverage; geographic distribution is a separate outcome.",
+      "limits": "Paper’s comparison, not a reconstruction test or representation of all historical marine weather.",
+      "context": "Historical weather data rescue",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical climatology",
+        "archives"
+      ],
+      "activities": [
+        "checking coverage"
+      ],
+      "methods": [
+        "gridded comparison with existing data"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ICOADS"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a historical archive outside climatology where a recipient can show a particular analytical decision changed after rechecking a margin or overlooked metadata field."
+}
