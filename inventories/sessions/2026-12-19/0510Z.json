@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0510Z",
+  "scheduled_for": "2026-12-19T05:10:00Z",
+  "recorded_at": "2026-12-19T05:11:22.085Z",
+  "note_path": "rounds/ongoing/2026-12-19/0510Z.md",
+  "status": "evidence",
+  "question": "What work turns local dialect collections into cross-searchable evidence, and which original distinctions remain important?",
+  "queries": [
+    "community dialect dictionary volunteer local words dialect archive blog contributor corrections crowdsourcing regional glossary Dutch dialect project vrijwilligers dialect woordenboek",
+    "Chambers 2019 designing virtual research environment Southern Dutch dialect lexicological research dictionary concept merge 2019 DSDD user research"
+  ],
+  "screened": [
+    {
+      "candidate": "Limburgish Corpus volunteer opportunities",
+      "reason": "Discovery venue; invitation lists intended roles but was not used as evidence of work completed."
+    },
+    {
+      "candidate": "DSDD interactive about page",
+      "url": "https://dsdd.ivdnt.org/DSDD/about",
+      "reason": "Direct browser text rendered a JavaScript notice; no working search or map test claimed."
+    },
+    {
+      "candidate": "Later DSDD virtual research environment paper",
+      "reason": "Relevant follow-up, not double counted from catalogue description."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0510Z-S01",
+      "key": "https://dijk92.be/lokale-dialecten-gaan-digitaal",
+      "url": "https://dijk92.be/lokale-dialecten-gaan-digitaal",
+      "title": "Lokale dialecten gaan digitaal",
+      "reporter_role": "Dijk92, heritage partner reporting its dictionary digitisation work",
+      "published": null,
+      "scope_read": "Project account and named list of ten editions",
+      "access_limit": "No entry-level check or separate audit of completeness",
+      "evidence_chain": "wnd-regional-dictionary-digitisation",
+      "type": "primary lexicographic project account",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0510Z-S02",
+      "key": "https://www.variaties.be/portfolio-item/de-woordenbank/",
+      "url": "https://www.variaties.be/portfolio-item/de-woordenbank/",
+      "title": "De Woordenbank",
+      "reporter_role": "Variaties vzw, project operator explaining volunteer work",
+      "published": null,
+      "scope_read": "Project description, two search directions and editorial transformation",
+      "access_limit": "Operator description; no demonstrated evaluation of search or normalization accuracy",
+      "evidence_chain": "wnd-regional-dictionary-digitisation",
+      "type": "primary lexicographic project account",
+      "accessed": "2026-12-19",
+      "related_ids": [
+        "S20261219T0510Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T0510Z-S03",
+      "key": "https://office.clarin.eu/v/CE-2018-1292-CLARIN2018_ConferenceProceedings.pdf",
+      "url": "https://office.clarin.eu/v/CE-2018-1292-CLARIN2018_ConferenceProceedings.pdf#page=141",
+      "title": "Sustaining the Dictionary of Southern Dutch Dialects (DSDD): a case study for CLARIN and DARIAH",
+      "reporter_role": "Van Keymeulen, Chambers, De Tier and colleagues, DSDD project researchers",
+      "published": "2018",
+      "scope_read": "Proceedings pp. 132–135, concept selection and alignment, source storage and tool choice",
+      "access_limit": "Infrastructure design case; no controlled evaluation of research retrieval; separate corpus from WND project despite overlapping actors",
+      "evidence_chain": "dsdd-concept-alignment",
+      "type": "primary lexicographic project account",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0510Z-O01",
+      "source_id": "S20261219T0510Z-S01",
+      "locator": "Werden gedigitaliseerd",
+      "evidence_kind": "primary implementation or project report",
+      "observation": "Dijk92 reports ten local dictionaries included in the Woordenbank after digitisation with volunteers and lists their titles and places.",
+      "interpretation": "A collection-level inventory preserves which printed source a merged search may draw from.",
+      "limits": "The account records ten named additions, not their entry-level completeness or accessibility of individual originals.",
+      "context": "Dialect lexicography and heritage infrastructure",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "lexicography",
+        "digital humanities"
+      ],
+      "activities": [
+        "documenting ingested sources"
+      ],
+      "methods": [
+        "dictionary digitization and curation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "print dictionary",
+        "Woordenbank"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0510Z-O02",
+      "source_id": "S20261219T0510Z-S02",
+      "locator": "Projectomschrijving",
+      "evidence_kind": "primary implementation or project report",
+      "observation": "Volunteers normalize headwords towards recognisable Dutch forms and supply standard-language meanings for discovery in both directions.",
+      "interpretation": "Normalization creates a new retrieval layer rather than a new linguistic observation.",
+      "limits": "No study comparing searches or verifying transformations entry by entry.",
+      "context": "Dialect lexicography and heritage infrastructure",
+      "regions": [
+        "Belgium and Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "lexicography",
+        "digital humanities"
+      ],
+      "activities": [
+        "normalizing for search"
+      ],
+      "methods": [
+        "dictionary digitization and curation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Woordenbank"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0510Z-O03",
+      "source_id": "S20261219T0510Z-S03",
+      "locator": "§§3.1–3.2 concept selection and alignment",
+      "evidence_kind": "primary implementation or project report",
+      "observation": "The project sampled 1,500 concepts to identify editorial mismatches, including separate versus merged notions for ant terms. Editors documented resolutions, retained separately stored underlying data and adapted INT’s Lex’it rather than building a new alignment tool.",
+      "interpretation": "An existing tool allowed link-making; human decisions about what is equivalent remained a documented layer.",
+      "limits": "The proceedings describe an ongoing design, not proven cross-project retrieval improvement or an independently checked final merge.",
+      "context": "Dialect lexicography and heritage infrastructure",
+      "regions": [
+        "Belgium and Netherlands"
+      ],
+      "languages": [
+        "Dutch",
+        "English"
+      ],
+      "research_types": [
+        "lexicography",
+        "digital humanities"
+      ],
+      "activities": [
+        "aligning research vocabularies"
+      ],
+      "methods": [
+        "comparative concept alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lex’it",
+        "source data exports"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a published dialect research task that follows one aligned concept through to the local source and reports what could not be recovered."
+}
