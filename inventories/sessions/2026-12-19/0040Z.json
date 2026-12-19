@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0040Z",
+  "scheduled_for": "2026-12-19T00:40:00Z",
+  "recorded_at": "2026-12-19T00:41:09.740Z",
+  "note_path": "rounds/ongoing/2026-12-19/0040Z.md",
+  "status": "evidence",
+  "question": "How volunteer archive work moves from editing and review to discoverable publication, and what remains when the task workspace closes.",
+  "queries": [
+    "heemkunde lokale geschiedenis Nederland Vlaanderen vrijwilligers tijdschrift genealogie familie archief blog onderzoek",
+    "genealogy local history society blog newsletter researcher volunteers archive public case histories",
+    "site:histories.be vrijwilligers transcriptie handschrift correcties index archief afgekeurd moeilijk",
+    "velehanden controle vrijwilligers fout index transcriptie archief evaluatie dubbel invoer handschrift",
+    "citizen history crowdsourced transcription archival disagreements volunteers consensus measured historical documents primary report",
+    "\"Creating an audience\" Surinamese slave registers crowdsourcing repository Radboud 2019 PDF",
+    "Library of Congress By the People retirement transcript published Concordia site:loc.gov crowdsourcing completed campaign retirement"
+  ],
+  "screened": [
+    {
+      "candidate": "Surinamese slave registers crowd project",
+      "url": "https://doi.org/10.1080/01615440.2019.1590268",
+      "reason": "Full-text route unavailable; not counted on the strength of indexed material."
+    },
+    {
+      "candidate": "Familiekunde Vlaanderen volunteer groups",
+      "url": "https://www.fv-kempen.be/werkgroepen/",
+      "reason": "Starting venue; no measured release, search or review outcome entered."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0040Z-S01",
+      "key": "https://blogs.loc.gov/thesignal/2023/05/btp-retirements/",
+      "url": "https://blogs.loc.gov/thesignal/2023/05/btp-retirements/",
+      "title": "The crowdsourced transcription lifecycle – from conception to retirement",
+      "type": "firsthand institutional blog",
+      "reporter_role": "Lauren Algee, Library of Congress collections specialist and project community manager",
+      "published": "2023-05-16",
+      "accessed": "2026-12-19",
+      "scope_read": "Lifecycle, review, export and retirement sections; list of first retired campaigns",
+      "access_limit": "Programme account; retention and publication verified separately for one example only",
+      "evidence_chain": "loc-by-the-people-retirement-2023",
+      "related_ids": [
+        "S20261219T0040Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T0040Z-S02",
+      "key": "https://www.loc.gov/item/mss86262001/",
+      "url": "https://www.loc.gov/item/mss86262001/",
+      "title": "Georgia O’Keeffe correspondence: letters to Henwar Rodakiewicz, 1929–1932",
+      "type": "public archival record",
+      "reporter_role": "Library of Congress Manuscript Division, publishing institution",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Public item header, images, transcript link and online-formats metadata",
+      "access_limit": "Link present; no claim of byte completeness or review of personal correspondence",
+      "evidence_chain": "loc-by-the-people-retirement-2023",
+      "related_ids": [
+        "S20261219T0040Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T0040Z-S03",
+      "key": "https://www.lwl.org/waa-download/archivpflege/heft80/44-49_zeeland_fleurbaay.pdf",
+      "url": "https://www.lwl.org/waa-download/archivpflege/heft80/44-49_zeeland_fleurbaay.pdf",
+      "title": "Velehanden.nl: what does it take to make a crowd?",
+      "type": "firsthand archival symposium report",
+      "reporter_role": "Van Zeeland and Fleurbaay, Amsterdam City Archives project practitioners",
+      "published": "2014",
+      "accessed": "2026-12-19",
+      "scope_read": "pp. 46–49: recruitment, facilitator contact, double entry and partial weekly publication",
+      "access_limit": "Practitioner account of the early system; no test of current site behaviour or error rates",
+      "evidence_chain": "amsterdam-velehanden-early-indexing",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0040Z-O01",
+      "source_id": "S20261219T0040Z-S01",
+      "locator": "The Life of a Transcription",
+      "evidence_kind": "documented review and publication",
+      "observation": "Library managers describe volunteer transcription followed by at least one other volunteer’s review, sometimes repeated. Staff review and publication follow. As of the May 2023 account, the project reported about 643,000 transcriptions completed but over 147,000 published on the main site.",
+      "interpretation": "A completed transcription and a published one are different states; a review queue can exist between them.",
+      "limits": "Historical counts, not current progress or an independent quality audit.",
+      "context": "Volunteer transcription and archival search",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory archival research"
+      ],
+      "activities": [
+        "review and publication"
+      ],
+      "methods": [
+        "consensus review",
+        "export"
+      ],
+      "frameworks_or_combinations": [
+        "transcription-to-publication workflow"
+      ],
+      "tools": [
+        "Concordia",
+        "TXT",
+        "CSV"
+      ],
+      "signals": [
+        "publication lag"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0040Z-O02",
+      "source_id": "S20261219T0040Z-S01",
+      "locator": "A retirement well-earned; campaign list",
+      "evidence_kind": "reported platform change",
+      "observation": "The first ten retired campaigns had completed publication. Staff removed the duplicated working images and transcripts from the transcription database while retaining contribution metrics and programme landing pages with links. They packaged bulk data separately from the page text.",
+      "interpretation": "Retiring a work queue need not mean taking evidence offline. Preserve pointers to what moved.",
+      "limits": "Performance improvement was an aim, not measured here; no whole-campaign completeness audit.",
+      "context": "Volunteer transcription and archival search",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory archival research"
+      ],
+      "activities": [
+        "archival operations"
+      ],
+      "methods": [
+        "migration",
+        "retirement"
+      ],
+      "frameworks_or_combinations": [
+        "transcription-to-publication workflow"
+      ],
+      "tools": [
+        "Concordia",
+        "catalogue"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0040Z-O03",
+      "source_id": "S20261219T0040Z-S02",
+      "locator": "Item header: 17 images and Transcript: TEXT",
+      "evidence_kind": "directly inspected public result",
+      "observation": "The collection item linked from the retirement account exposes both a sequence of manuscript images and a transcript link in its public record.",
+      "interpretation": "This verifies one destination retains a route to both evidence and text, not just a campaign status.",
+      "limits": "No claim that all 17 images have equivalent text or that another researcher retrieved the exact passage they needed.",
+      "context": "Volunteer transcription and archival search",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory archival research"
+      ],
+      "activities": [
+        "public discovery"
+      ],
+      "methods": [
+        "publication verification"
+      ],
+      "frameworks_or_combinations": [
+        "transcription-to-publication workflow"
+      ],
+      "tools": [
+        "catalogue",
+        "transcript link"
+      ],
+      "signals": [
+        "positive example"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0040Z-O04",
+      "source_id": "S20261219T0040Z-S03",
+      "locator": "VeleHanden.nl; control tool and index workflow",
+      "evidence_kind": "reported alternative workflow",
+      "observation": "Amsterdam practitioners report that two people independently index most genealogy scans, a controller checks entries against the scan, and the archive added newly indexed names weekly to a work-in-progress index.",
+      "interpretation": "Searchable partial releases are an alternative to waiting for campaign completion. Independent duplicate entry is also a different kind of check from sequential review.",
+      "limits": "The report describes historical practice, not a measured error comparison with the Library of Congress model.",
+      "context": "Volunteer transcription and archival search",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory archival research"
+      ],
+      "activities": [
+        "archival indexing"
+      ],
+      "methods": [
+        "double entry",
+        "controller review",
+        "rolling release"
+      ],
+      "frameworks_or_combinations": [
+        "transcription-to-publication workflow"
+      ],
+      "tools": [
+        "VeleHanden",
+        "public index"
+      ],
+      "signals": [
+        "existing alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek one external recipient who used a retired project’s published text and could reproduce the image match or report a correction, preferably in a small independent archive."
+}
