@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1610Z",
+  "scheduled_for": "2026-12-19T16:10:00Z",
+  "recorded_at": "2026-12-19T16:11:59.166Z",
+  "note_path": "rounds/ongoing/2026-12-19/1610Z.md",
+  "status": "evidence",
+  "question": "What distinguishes measured geological interpretation uncertainty from the uncertainty perceived by a reader of the resulting graphic?",
+  "queries": [
+    "geology drill core field log interobserver agreement geologists same core qualitative logging lithology study disagreement",
+    "geological mapping geologists compare same exposure different mapping interpretations field methods inter observer geology study",
+    "\"Can uncertainty in geological cross-section interpretations be quantified\" Lark pdf open BGS Glasgow Manchester 2018 1087"
+  ],
+  "screened": [
+    {
+      "candidate": "USGS Field Description of the Scientific and Locational Accuracy of Geologic Features",
+      "url": "https://pubs.usgs.gov/of/2002/of02-370/soller1.html",
+      "reason": "Useful reporting guidance but retained empirical tests of reader interpretation and withheld reference instead."
+    },
+    {
+      "candidate": "Geophysical borehole logging for control of driller’s records",
+      "url": "https://link.springer.com/article/10.1007/s13201-013-0097-y",
+      "reason": "Different workflow about reconciling records; not counted as a cross-section reader or withholding experiment."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1610Z-S01",
+      "key": "doi:10.1007/s41651-020-00071-6",
+      "url": "https://link.springer.com/article/10.1007/s41651-020-00071-6",
+      "title": "Imaging the Subsurface: How Different Visualizations of Cross-sections Affect the Sense of Uncertainty",
+      "type": "primary empirical methods study",
+      "reporter_role": "Ane Bang-Kittilsen and Terje Midtbø, geovisualization researchers",
+      "published": "2021-01-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Full publisher article, pilot, randomised visual presentations, outcomes and commentary",
+      "access_limit": "Experimental images without legends and online participants; judged uncertainty, not correctness or actual planning behavior",
+      "evidence_chain": "bang-kittilsen-midtbø-geologic-visualization-experiment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1610Z-S02",
+      "key": "doi:10.1130/ges01510.1",
+      "url": "https://www.nottingham.ac.uk/research/beacons-of-excellence/future-food/publications/documents/food-for-health-publications/randle-et-al.-2019-uncertainty-in-geological-interpretations...-geosphere-151.pdf",
+      "title": "Can uncertainty in geological cross-section interpretations be quantified and predicted?",
+      "type": "primary empirical methods study",
+      "reporter_role": "Charles H. Randle, Clare E. Bond, R. Murray Lark and Alison A. Monaghan, geoscience study investigators",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Institution-hosted publisher PDF, data allocation and interpretation, error modelling results and cross-site discussion",
+      "access_limit": "Glasgow and Manchester used different geologists, section structures and held-out locations; no all-raters same-blind-hole agreement estimate",
+      "evidence_chain": "randle-bond-glasgow-manchester-cross-section-validation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1610Z-O01",
+      "source_id": "S20261219T1610Z-S01",
+      "locator": "Method part 1; dashed-line comparison, Fig. 5 and Table 3; dotted-line comparison, Fig. 6",
+      "evidence_kind": "reported experimental result",
+      "observation": "The team presented different renderings of the same cross-section and points. A dashed boundary affected perceived uncertainty in one graphic and appeared to affect ratings of another point in that graphic. A different graphic’s dotted-line and question-mark variants did not yield a statistically significant distinction.",
+      "interpretation": "A cue meant to be local can change the reading of nearby data. Not every conventional cue did so in this test.",
+      "limits": "One web experiment, no legend, deliberately simplified images; the dotted-line case does not establish equivalence, and local effect is not accuracy against a geological reference.",
+      "context": "Geological cross-section interpretation by readers",
+      "regions": [
+        "Norway-led study",
+        "international online sample"
+      ],
+      "languages": [
+        "Norwegian",
+        "English"
+      ],
+      "research_types": [
+        "geovisualization research",
+        "information design evaluation"
+      ],
+      "activities": [
+        "interpreting evidence",
+        "assessing uncertainty"
+      ],
+      "methods": [
+        "randomised rendering comparison",
+        "certainty slider"
+      ],
+      "frameworks_or_combinations": [
+        "visualisation and behavioural response task"
+      ],
+      "tools": [
+        "web experiment",
+        "visual analogue scale"
+      ],
+      "signals": [
+        "visual cue effect",
+        "null result"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1610Z-O02",
+      "source_id": "S20261219T1610Z-S01",
+      "locator": "Method pilot and part 2; results by knowledge and symbols; participant comments",
+      "evidence_kind": "reported experimental result",
+      "observation": "Think-aloud feedback led researchers to clarify that their question concerned a specific point. In the main study experts more often chose dashed lines for uncertain location, while some non-experts chose the blurred line. Some experts asked for drilling data and other evidence behind the drawing.",
+      "interpretation": "Self-reported intuitiveness, cue recognition and ability to inspect evidence are different properties of a handoff.",
+      "limits": "Symbol choice is not measured downstream correct interpretation; study did not test a real planning decision or reuse outcome.",
+      "context": "Geological cross-section interpretation by readers",
+      "regions": [
+        "Norway-led study",
+        "international online sample"
+      ],
+      "languages": [
+        "Norwegian",
+        "English"
+      ],
+      "research_types": [
+        "geovisualization research",
+        "information design evaluation"
+      ],
+      "activities": [
+        "interpreting evidence",
+        "assessing uncertainty"
+      ],
+      "methods": [
+        "think-aloud pilot",
+        "symbol choice task"
+      ],
+      "frameworks_or_combinations": [
+        "visualisation and behavioural response task"
+      ],
+      "tools": [
+        "web experiment",
+        "visual analogue scale"
+      ],
+      "signals": [
+        "participant feedback",
+        "source visibility concern"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1610Z-O03",
+      "source_id": "S20261219T1610Z-S02",
+      "locator": "Allocation of data; single-parameter models; intersecting-section analysis",
+      "evidence_kind": "reported experimental result",
+      "observation": "In Glasgow and Manchester, geologists each got a partially overlapping set of borehole records with a different batch withheld. Nearest-borehole distance was informative in one Glasgow analysis but not in Manchester; there proximity to an intersecting section was informative in the tested model.",
+      "interpretation": "A local validation result need not transfer to a different dataset or geometry. Holding out observations documents what was predicted rather than simply copied from source data.",
+      "limits": "The same withheld borehole was only evaluated once, so this is not a matched rater-agreement comparison. Observations lie along selected sections; the models do not establish causal reasons for the site difference.",
+      "context": "Geological data interpretation and held-out reference checks",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "geoscience research",
+        "model validation"
+      ],
+      "activities": [
+        "interpreting evidence",
+        "assessing uncertainty"
+      ],
+      "methods": [
+        "held-out validation",
+        "cross-section comparison"
+      ],
+      "frameworks_or_combinations": [
+        "geologist interpretation and held-out measurement"
+      ],
+      "tools": [
+        "GSI3D",
+        "shared drive"
+      ],
+      "signals": [
+        "local reference",
+        "limited transfer"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a recipient-side example in a documented geoscience handoff where seeing source observations or alternate interpretations actually changed a decision, not just uncertainty rating."
+}
