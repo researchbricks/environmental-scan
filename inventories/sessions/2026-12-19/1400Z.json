@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1400Z",
+  "scheduled_for": "2026-12-19T14:00:00Z",
+  "recorded_at": "2026-12-19T14:02:37.318Z",
+  "note_path": "rounds/ongoing/2026-12-19/1400Z.md",
+  "status": "evidence",
+  "question": "What decisions did physical and digital prototypes support in these accounts, and did reviewers see the same version?",
+  "queries": [
+    "independent board game design diary playtest prototypes designer newsletter",
+    "boardgame design convention playtest diary prototype design boardgamegeek participant",
+    "board game designer diary publisher playtest tabletop simulator physical prototype signed physical costs testing case designer"
+  ],
+  "screened": [
+    {
+      "candidate": "Tricky Treats diary",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/178369/designer-diary-tricky-treats-or-the-lessons-ive-l",
+      "reason": "Search excerpt prompted the pivot, but article returned no readable lines; not used as evidence."
+    },
+    {
+      "candidate": "Chronocritters BoardGameGeek edition",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/189113/designer-and-developers-diary-chronocritters",
+      "reason": "Unreadable here; title-matched accessible edition used as one source, not two."
+    },
+    {
+      "candidate": "Hack-a-Pad diary index",
+      "url": "https://wannabeboardgamedesigner.com/board-games/hack-a-pad/hack-a-pad-design-diary/",
+      "reason": "Readable diary index, but no direct cross-recipient comparison in the index."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1400Z-S01",
+      "key": "https://boardgameslive.games/designer-diary-paddy/",
+      "url": "https://boardgameslive.games/designer-diary-paddy/",
+      "title": "Designer Diary: Paddy",
+      "type": "design diary",
+      "reporter_role": "Alberto Camaño Pascual, game designer",
+      "published": "2025-11-23",
+      "accessed": "2026-12-19",
+      "scope_read": "2019 prototypes, 2021 redesign, 2022 physical pitch, 2023 digital tests and 2025 manufacture",
+      "access_limit": "Retrospective promotional account; no price quotes, session logs or measured diversity",
+      "evidence_chain": "paddy-board-game-development",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1400Z-S02",
+      "key": "https://boardgameslive.games/designer-and-developers-diary-chronocritters/",
+      "url": "https://boardgameslive.games/designer-and-developers-diary-chronocritters/",
+      "title": "Designer and Developer’s Diary: Chronocritters",
+      "type": "joint design and development diary",
+      "reporter_role": "Tristan Geeraert, designer, and Vladimír Suchý, developer/publisher",
+      "published": "2026-09-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Designer’s publisher search through contract decision and developer’s subsequent tests and calendar",
+      "access_limit": "Joint retrospective; other recipient speaks only through designer; underlying logs not public",
+      "evidence_chain": "chronocritters-board-game-development",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1400Z-S03",
+      "key": "https://dicetowerdish.com/2021/06/26/phil-walker-harding-part-4-summer-camps-and-smallworld-contests/",
+      "url": "https://dicetowerdish.com/2021/06/26/phil-walker-harding-part-4-summer-camps-and-smallworld-contests/",
+      "title": "Phil Walker-Harding part 4: Summer Camps and Smallworld Contests",
+      "type": "interview transcript",
+      "reporter_role": "Phil Walker-Harding, designer, interviewed by Dice Tower Dish",
+      "published": "2021-06-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Pandemic playtest discussion, including two distinct prototype cases",
+      "access_limit": "Host reports AI-assisted transcription; project versions and later outcomes not linked",
+      "evidence_chain": "walker-harding-dice-tower-dish-interview",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1400Z-O01",
+      "source_id": "S20261219T1400Z-S01",
+      "locator": "December 2021; March–November 2022; May–December 2023",
+      "evidence_kind": "reported experience",
+      "observation": "Camaño reports reducing size and component count after publisher production-cost feedback, retesting the new physical version, then using a Tabletop Simulator build for later joint tests with a broader mix of profiles.",
+      "interpretation": "Production viability and test reach were distinct jobs; neither medium was used for every decision.",
+      "limits": "No actual cost deltas or demographic breakdown; signing also followed contact at a fair, so cannot attribute it to component reduction.",
+      "context": "Tabletop prototype evaluation and design decisions",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based design research"
+      ],
+      "activities": [
+        "prototype iteration",
+        "playtesting",
+        "decision handoff"
+      ],
+      "methods": [
+        "prototype comparison",
+        "iterative playtest"
+      ],
+      "frameworks_or_combinations": [
+        "physical and digital prototyping"
+      ],
+      "tools": [
+        "Tabletop Simulator",
+        "physical prototype"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience",
+        "production constraints"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1400Z-O02",
+      "source_id": "S20261219T1400Z-S02",
+      "locator": "Contacting the publisher; developer’s diary opening",
+      "evidence_kind": "reported experience",
+      "observation": "Geeraert reports showing an earlier four-worker build online to a publisher that offered a contract. Another publisher requested printable files, assembled and tested physically, and proposed a reduction. Its developer separately confirms the physical request and subsequent testing in the same joint account.",
+      "interpretation": "Feedback can diverge because recipient, decision criteria and prototype version differ; medium cannot be isolated.",
+      "limits": "No matched comparison of media or contemporaneous decision logs; two authors on one project do not establish independent corroboration.",
+      "context": "Tabletop prototype evaluation and design decisions",
+      "regions": [
+        "Belgium/Czechia publisher context"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based design research"
+      ],
+      "activities": [
+        "prototype iteration",
+        "playtesting",
+        "decision handoff"
+      ],
+      "methods": [
+        "prototype comparison",
+        "iterative playtest"
+      ],
+      "frameworks_or_combinations": [
+        "physical and digital prototyping"
+      ],
+      "tools": [
+        "Tabletop Simulator",
+        "printable prototype files"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution",
+        "version uncertainty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1400Z-O03",
+      "source_id": "S20261219T1400Z-S03",
+      "locator": "Virtual playtesting section, two adjacent prototype examples",
+      "evidence_kind": "reported experience",
+      "observation": "Walker-Harding says an in-person trial exposed cumbersome piece handling in a previously virtual-only game. On a different card game he kept the Tabletopia version current while the physical build went stale for months because tweaking digitally was easier.",
+      "interpretation": "A physical check can reveal a hidden issue, while a digital prototype can legitimately be the authoritative working version for a different test.",
+      "limits": "Self-report about two unnamed games; no test counts, controlled comparison or final outcomes.",
+      "context": "Tabletop prototype evaluation and design decisions",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based design research"
+      ],
+      "activities": [
+        "prototype iteration",
+        "playtesting",
+        "decision handoff"
+      ],
+      "methods": [
+        "prototype comparison",
+        "iterative playtest"
+      ],
+      "frameworks_or_combinations": [
+        "physical and digital prototyping"
+      ],
+      "tools": [
+        "Tabletop Simulator",
+        "Tabletopia",
+        "physical prototype"
+      ],
+      "signals": [
+        "positive experience",
+        "workaround",
+        "deferred activity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a playtest log where the same version goes to two media or two recipients, with what each tester could actually do and observe."
+}
