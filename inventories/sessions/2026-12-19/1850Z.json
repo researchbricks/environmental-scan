@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1850Z",
+  "scheduled_for": "2026-12-19T18:50:00Z",
+  "recorded_at": "2026-12-19T18:51:00.079Z",
+  "note_path": "rounds/ongoing/2026-12-19/1850Z.md",
+  "status": "evidence",
+  "question": "What does offering an alternate survey channel change about initiation, completion and field costs?",
+  "queries": [
+    "randomized survey web accessibility alternative telephone option response rates mixed mode accessibility low literacy field experiment survey completion mode choice",
+    "respondent completion accessible questionnaire easy read audio randomized survey pilot participants intellectual disability completion accommodations self report comparison",
+    "Facilitating the Inclusion of Adults with Intellectual Disability as Direct Respondents in Research strategies trust accessibility engagement DOI publisher"
+  ],
+  "screened": [
+    "The direct self-report accessibility article was located, but full methods were not readable here; not counted. The two retained cases measure channel choice and completion, not the exact effects of disability-specific accommodations or individual reasons for declining."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1850Z-S01",
+      "key": "https://www.pewresearch.org/methods/2021/08/25/how-call-in-options-affect-address-based-web-surveys/",
+      "url": "https://www.pewresearch.org/methods/2021/08/25/how-call-in-options-affect-address-based-web-surveys/",
+      "title": "How Call-In Options Affect Address-Based Web Surveys",
+      "type": "primary survey feasibility study by a research organization",
+      "reporter_role": "Ashley Amaya, Pew Research Center survey methodologist reporting the test",
+      "published": "2021-08-25",
+      "accessed": "2026-12-19",
+      "scope_read": "Design summary, logistical challenges, mode participation and completion discussion",
+      "access_limit": "English-language address sample; mode self-selected and incentives differed; only questionnaire length randomized within the call-in mode. No alternative-mode-only control for net coverage.",
+      "evidence_chain": "pew-2021-address-sample-inbound-ivr-feasibility",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1850Z-S02",
+      "key": "doi:10.1093/jssam/smae021",
+      "url": "https://academic.oup.com/jssam/article/12/3/593/7660237",
+      "title": "Should We Offer Web, Paper, or Both? A Comparison of Single- and Mixed-Response Mode Treatments in a Mail Survey",
+      "type": "peer-reviewed primary randomized survey mode experiment",
+      "reporter_role": "Rebecca L. Medway and Rachel T. Horwitz, survey methodologists",
+      "published": "2024-04-30",
+      "accessed": "2026-12-19",
+      "scope_read": "Study design and cost methods, results Tables 4 and 6, subgroup conclusions",
+      "access_limit": "Field costs include only postage and incentives; paper-only and web alternatives are not disability-specific accommodations; prior survey sample can underrepresent nonrespondents to that survey.",
+      "evidence_chain": "medway-horwitz-ntews-survey-mode-experiment-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1850Z-O01",
+      "source_id": "S20261219T1850Z-S01",
+      "locator": "Design summary and mode participation results",
+      "evidence_kind": "primary field feasibility results",
+      "observation": "Pew mailed 10,000 addresses an invitation offering web or automated call-in. Among 1,332 completed responses, 82 used call-in. After screening in, 95% of web participants completed compared with 80% in the call-in long form and 89% in the call-in short form; length was randomized within call-in.",
+      "interpretation": "An alternate route can be used and still lose participants before completion. A shorter instrument is a change to the effort asked of callers, not the same intervention as offering a phone channel.",
+      "limits": "Web versus call-in is self-selection with different completion incentives. No observed counterfactual for how many of the 82 would have answered online, and no explanation for every breakoff.",
+      "context": "March 2021 U.S. address-based general population survey test",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "participation and accessibility"
+      ],
+      "activities": [
+        "offer alternate participation",
+        "track starts and completions"
+      ],
+      "methods": [
+        "inbound automated phone survey",
+        "nested random assignment"
+      ],
+      "frameworks_or_combinations": [
+        "mode choice plus nested questionnaire-length experiment"
+      ],
+      "tools": [
+        "web questionnaire",
+        "interactive voice response"
+      ],
+      "signals": [
+        "breakoff",
+        "selection versus completion"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1850Z-O02",
+      "source_id": "S20261219T1850Z-S02",
+      "locator": "Results Table 4; discussion of response mode",
+      "evidence_kind": "primary randomized survey experiment",
+      "observation": "In a five-treatment experiment, final rates were 28.5% for sequential web then mail, 22.7% paper only, and 26.6% web only. The sequential arm differed from paper only but not significantly from web only in the authors' adjusted comparison.",
+      "interpretation": "An additional channel's value depends on how and when it is offered. A higher point estimate than web-only is not demonstrated superiority here; paper-only was also not a reliable stand-in for people thought less comfortable online.",
+      "limits": "Not a disability-specific sample or proof of coverage equivalence; the sample was drawn from earlier survey respondents.",
+      "context": "2022 U.S. training, education and workforce survey experiment",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "participation and accessibility"
+      ],
+      "activities": [
+        "compare invitation protocols",
+        "assess response rates"
+      ],
+      "methods": [
+        "random assignment",
+        "response propensity analysis"
+      ],
+      "frameworks_or_combinations": [
+        "randomized multi-arm survey administration"
+      ],
+      "tools": [
+        "paper mail questionnaire",
+        "web survey"
+      ],
+      "signals": [
+        "ordinary alternatives",
+        "no demonstrated difference"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1850Z-O03",
+      "source_id": "S20261219T1850Z-S02",
+      "locator": "§2.2.4 and Results Table 6",
+      "evidence_kind": "primary randomized survey experiment",
+      "observation": "Recorded postage plus incentive cost per response was $78.49 for web only, $87.71 for sequential web-mail, and $124.62 for immediate choice without a special web incentive. Cost comparisons were not statistically tested.",
+      "interpretation": "Timing an alternative can reduce specific field costs versus offering it immediately while retaining that route. These costs should not stand in for participant burden, staff labor or full operating cost.",
+      "limits": "Printing, assembly, sorting and other labor were not available; financial amounts describe this historical experiment, not procurement estimates.",
+      "context": "Field cost comparison within the same randomized survey",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "participation and accessibility"
+      ],
+      "activities": [
+        "account for field costs",
+        "compare mode timing"
+      ],
+      "methods": [
+        "cost-per-response accounting"
+      ],
+      "frameworks_or_combinations": [
+        "randomized multi-arm survey administration"
+      ],
+      "tools": [
+        "field postage records",
+        "incentive records"
+      ],
+      "signals": [
+        "partial burden measurement",
+        "resource constraints"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a participatory survey with a full contact-to-completion flow and reported reasons for nonparticipation, alongside a test of an accommodation intended to address those reasons."
+}
