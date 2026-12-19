@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1050Z",
+  "scheduled_for": "2026-12-19T10:50:00Z",
+  "recorded_at": "2026-12-19T10:51:14.950Z",
+  "note_path": "rounds/ongoing/2026-12-19/1050Z.md",
+  "status": "evidence",
+  "question": "Which work does a curation time figure include, and when does recording curation costs become a separate measurable task?",
+  "queries": [
+    "time motion study research data management documenting dataset effort data curation researchers log time metadata empirical",
+    "data curators labour time study hands-on data curation minutes dataset repository documentation empirical",
+    "research data management time diaries data cleaning coding invisible work research project empirical documentation efficient reuse counterexample"
+  ],
+  "screened": [
+    {
+      "candidate": "Measuring the time spent on data curation (GESIS)",
+      "url": "https://doi.org/10.1108/JD-08-2021-0167",
+      "reason": "Already covered at 10:20; not registered again."
+    },
+    {
+      "candidate": "Daily life in the Open Biologist’s second job, as a Data Curator",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11445645/",
+      "reason": "Screened discussion for timing examples; not inventoried because this session separates operational staffing figures from the usability of cost collection."
+    },
+    {
+      "candidate": "Good enough practices in scientific computing",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5480810/",
+      "reason": "General guidance, not a measured comparison of the cost-reporting task."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1050Z-S01",
+      "key": "doi:10.2218/ijdc.v13i1.616",
+      "url": "https://ijdc.net/index.php/ijdc/article/view/616",
+      "title": "Data Curation Network: A Cross-Institutional Staffing Model for Curating Research Data",
+      "type": "primary planning and methods paper",
+      "reporter_role": "Johnston et al., Data Curation Network planners and research data service staff",
+      "published": "2018-12-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Planning methodology pp. 129–130, proposed workflow and staffing pp. 133–134, assessment plan pp. 135–136.",
+      "access_limit": "Reports local 2016–17 tracking, not a result of the later shared service; distribution and cost boundaries are not specified in the timing paragraph.",
+      "evidence_chain": "dcn-2016-17-campus-planning-metrics",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1050Z-S02",
+      "key": "https://www.4cproject.eu/news-and-comment/4c-blog/171-shaping-the-curation-costs-exchange-sharing-your-feedback-by-magdalena-getler/",
+      "url": "https://www.4cproject.eu/news-and-comment/4c-blog/171-shaping-the-curation-costs-exchange-sharing-your-feedback-by-magdalena-getler/",
+      "title": "Shaping the Curation Costs Exchange: sharing your feedback",
+      "type": "firsthand project usability report",
+      "reporter_role": "Magdalena Getler, Digital Curation Centre, University of Edinburgh; project evaluator",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "November–December 2014 study context, scripted tasks, completion and time tables, assessment and future plans.",
+      "access_limit": "Five budget-experienced users in a simulated task; project-reported interface change without a measured retest in the article. Exact publication date not established.",
+      "evidence_chain": "4c-ccex-2014-cost-tool-usability",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1050Z-O01",
+      "source_id": "S20261219T1050Z-S01",
+      "locator": "Methodology; p. 134 unit-time paragraph",
+      "evidence_kind": "reported operational measurement",
+      "observation": "Planning-phase local tracking found about two curator hours per dataset on average, with cases below one hour and above eight.",
+      "interpretation": "A count of curated datasets can hide substantial variation in staff time.",
+      "limits": "The paper does not establish a general benchmark, elapsed time until release or all labour contributed by depositors.",
+      "context": "Six US university data services during a network planning phase.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research support evaluation"
+      ],
+      "activities": [
+        "curation",
+        "budgeting"
+      ],
+      "methods": [
+        "operational metrics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1050Z-O02",
+      "source_id": "S20261219T1050Z-S01",
+      "locator": "pp. 133–136 workflow, staffing and assessment",
+      "evidence_kind": "proposed organisational solution",
+      "observation": "The planners proposed that a curator with appropriate expertise handle referrals from the local service, with the local curator receiving questions and changes. Their capacity example used 160 curator hours per month to project 80 datasets at the planning mean.",
+      "interpretation": "The response to an expertise bottleneck can be shared staffing rather than replacement of existing tools.",
+      "limits": "The throughput figure is a projection; this source does not establish realised capacity or improvement over local workflows.",
+      "context": "Proposed US cross-institutional data service.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research support planning"
+      ],
+      "activities": [
+        "staffing",
+        "handoff",
+        "curation"
+      ],
+      "methods": [
+        "capacity projection"
+      ],
+      "frameworks_or_combinations": [
+        "local triage plus specialist referral"
+      ],
+      "tools": [],
+      "signals": [
+        "suggested solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1050Z-O03",
+      "source_id": "S20261219T1050Z-S02",
+      "locator": "Task 3, Tables 1–3; Future plans",
+      "evidence_kind": "observed task outcomes and separately reported barrier",
+      "observation": "In a simulated dataset-and-cost entry task three of five users succeeded. Across all five attempts mean time was 755 seconds, the longest of six tested tasks. The evaluator separately reports difficulty obtaining real submissions, citing financial sensitivity and lack of central support to obtain costs.",
+      "interpretation": "Recording the cost of curation has its own workload, and access to the underlying figures can be a distinct constraint from form usability.",
+      "limits": "Task time measures simulated entry, not data curation or the effort to obtain actual figures. The stated field barriers were not independently tested.",
+      "context": "Edinburgh-led project test with budget-experienced users and a fictitious deposit.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "usability evaluation"
+      ],
+      "activities": [
+        "cost reporting",
+        "data entry"
+      ],
+      "methods": [
+        "scripted task observation",
+        "task timing"
+      ],
+      "frameworks_or_combinations": [
+        "task success plus time"
+      ],
+      "tools": [
+        "Curation Costs Exchange Cost Comparison Tool"
+      ],
+      "signals": [
+        "concern",
+        "organisational barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a repository that measured whether pooled specialist review reduced queue time or shifted work back to local staff after launch."
+}
