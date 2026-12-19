@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0150Z",
+  "scheduled_for": "2026-12-19T01:50:00Z",
+  "recorded_at": "2026-12-19T01:50:28.018Z",
+  "note_path": "rounds/ongoing/2026-12-19/0150Z.md",
+  "status": "evidence",
+  "question": "What survives from quick field jottings to shared notes, and when do ethnographers prefer ordinary paper, delayed writing or more visible digital capture?",
+  "queries": [
+    "ethnographie carnets de terrain apprentis ethnographes notes terrain formation difficultés participation étude France",
+    "field notes novice ethnographers jottings research methods small team fieldnotes writing delay observation empirical study",
+    "field notes ethnography handwritten jottings useful comparison shared field notes team fieldwork primary study Jenkins Emerson teaching fieldnotes",
+    "\"On the value of using shorthand notation\" fulltext pdf",
+    "\"Implementing insider ethnography\" Angotti Sennott DOI 2014"
+  ],
+  "screened": [
+    {
+      "candidate": "Oxford fieldnotes chapter on rapid teams",
+      "url": "https://doi.org/10.1093/oso/9780190862268.003.0006",
+      "reason": "Abstract only in retrieved item; not counted."
+    },
+    {
+      "candidate": "Writing Ethnographic Fieldnotes publisher description",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/W/bo12182616.html",
+      "reason": "Instructional book description, not a new field case."
+    },
+    {
+      "candidate": "Lönngren publisher and institutional copies",
+      "url": "https://doi.org/10.1080/17457823.2020.1746917",
+      "reason": "Publisher retrieval failed, same paper read via university-hosted full PDF, one source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0150Z-S01",
+      "key": "doi:10.1177/1468794114543402",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4593513/",
+      "title": "Implementing insider ethnography: lessons from the Public Conversations about HIV/AIDS project in rural South Africa",
+      "type": "primary methodological fieldwork account",
+      "reporter_role": "Nicole Angotti and Christie Sennott, investigators who trained and coordinated local ethnographers",
+      "published": "2014-07-23",
+      "accessed": "2026-12-19",
+      "scope_read": "Recruitment, Jot–Write–Review, ethics, quality checks and discussion",
+      "access_limit": "Team process described by investigators; no independent comparison with recorded conversations",
+      "evidence_chain": "agincourt-public-conversations-ethnography",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0150Z-S02",
+      "key": "doi:10.1177/23333936231193885",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10492461/",
+      "title": "The Social Relations of Ethnographic Fieldwork: Access, Ethics and Research Governance",
+      "type": "primary methodological fieldwork account",
+      "reporter_role": "Shobha Nepali and colleagues, practitioner fieldwork and methodological reflection",
+      "published": "2023-09-08",
+      "accessed": "2026-12-19",
+      "scope_read": "Study and access context, short conversations, writing fieldnotes, interviewing",
+      "access_limit": "Retrospective assessment in one clinical project; no count of missed observations during breaks",
+      "evidence_chain": "nepali-australia-nursing-ethnography",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0150Z-S03",
+      "key": "doi:10.1080/17457823.2020.1746917",
+      "url": "https://www.diva-portal.org/smash/get/diva2%3A1428641/FULLTEXT01.pdf",
+      "title": "On the value of using shorthand notation in ethnographic fieldwork",
+      "type": "primary methodological fieldwork account",
+      "reporter_role": "Johanna Lönngren, ethnographer studying Swedish higher education",
+      "published": "2020-03-28",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods and Fig. 1; field examples on confidentiality and rapport; conclusion",
+      "access_limit": "Self-study of one project plus literature, with author translations; no comparative accuracy or confidentiality testing",
+      "evidence_chain": "lonngren-swedish-shorthand-fieldnotes",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0150Z-O01",
+      "source_id": "S20261219T0150Z-S01",
+      "locator": "Capturing a conversation; Practice and feedback",
+      "evidence_kind": "firsthand methodological account",
+      "observation": "Local ethnographers produced different jottings after watching the same setting for ten minutes. The team expanded notes within a target of 24 hours and marked interpretation separately; difficult Shangaan expressions could remain with an explanation.",
+      "interpretation": "An initial jot is an observer’s recall cue; comparison and review can expose differences without treating them as errors.",
+      "limits": "One training exercise; not a controlled comparison of information captured or accuracy.",
+      "context": "Rural community fieldwork",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English",
+        "Shangaan"
+      ],
+      "research_types": [
+        "ethnography"
+      ],
+      "activities": [
+        "training",
+        "note review"
+      ],
+      "methods": [
+        "shared observation exercise"
+      ],
+      "frameworks_or_combinations": [
+        "Jot–Write–Review"
+      ],
+      "tools": [
+        "pocket notebook"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0150Z-O02",
+      "source_id": "S20261219T0150Z-S01",
+      "locator": "Ensuring data quality",
+      "evidence_kind": "firsthand methodological account",
+      "observation": "Fieldworkers said detailed writing competed with the end of their workday and domestic work. The investigators revised the monthly target from 30 handwritten pages to a 23–27 page range and used monthly reviews to clarify language and context.",
+      "interpretation": "Reducing a production target was a staffing response, not a feature change. Analyst access to a scanned note did not replace access to the observer’s local knowledge.",
+      "limits": "No measured time savings or independent assessment of how the change affected completeness.",
+      "context": "Rural community fieldwork",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English",
+        "Shangaan"
+      ],
+      "research_types": [
+        "ethnography"
+      ],
+      "activities": [
+        "workload adjustment",
+        "handoff"
+      ],
+      "methods": [
+        "monthly review"
+      ],
+      "frameworks_or_combinations": [
+        "Jot–Write–Review"
+      ],
+      "tools": [
+        "handwritten notes",
+        "scanned copies"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0150Z-O03",
+      "source_id": "S20261219T0150Z-S02",
+      "locator": "Short Conversations With Participants During Observations; Writing Fieldnotes",
+      "evidence_kind": "firsthand methodological account",
+      "observation": "Early ward observations were written in breaks rather than in front of nurses. Meetings allowed immediate writing; as trust grew, the notebook also became easier to use in the ward. When busy conditions precluded clarifying questions, the researcher sometimes jotted questions for later.",
+      "interpretation": "The timing of note-taking differed within a single tool and site; there is a tradeoff between visible writing, delayed recall and access to what happens while away.",
+      "limits": "The authors did not measure what was lost, or isolate growing trust from other changes.",
+      "context": "Clinical work ethnography",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ethnography"
+      ],
+      "activities": [
+        "observation",
+        "clarification"
+      ],
+      "methods": [
+        "observation plus short conversations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "notebook"
+      ],
+      "signals": [
+        "workaround",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0150Z-O04",
+      "source_id": "S20261219T0150Z-S03",
+      "locator": "Methods, Fig. 1; effects on confidentiality and rapport",
+      "evidence_kind": "firsthand methodological account",
+      "observation": "Lönngren typically expanded Swedish shorthand into digital notes by the next day. One published example keeps uncertainty about which student spoke. In a separate tutorial, she typed to blend in and noticed a risk of others seeing what she wrote.",
+      "interpretation": "Changing capture medium can reduce one kind of disruption while increasing visibility; a fuller note need not conceal what the researcher cannot reconstruct.",
+      "limits": "No verified data exposure or measured accuracy difference; shorthand is not a confidentiality guarantee.",
+      "context": "Higher-education classroom ethnography",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Swedish",
+        "English"
+      ],
+      "research_types": [
+        "ethnography"
+      ],
+      "activities": [
+        "note expansion",
+        "source attribution"
+      ],
+      "methods": [
+        "participant observation",
+        "reflexive coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Melin shorthand",
+        "laptop",
+        "MaxQDA"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a francophone or Dutch small-team ethnography that documents a recipient actually reusing another observer's notes, including what they could not reconstruct."
+}
