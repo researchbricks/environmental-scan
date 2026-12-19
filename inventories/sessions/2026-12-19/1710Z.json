@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1710Z",
+  "scheduled_for": "2026-12-19T17:10:00Z",
+  "recorded_at": "2026-12-19T17:11:21.337Z",
+  "note_path": "rounds/ongoing/2026-12-19/1710Z.md",
+  "status": "evidence",
+  "question": "Which archaeological artifact labels become more consistent with shared references, and how do teams report cases that remain uncertain?",
+  "queries": [
+    "archaeological ceramic classification interobserver agreement blind analysts ambiguous undecided sherd published comparison classification archaeological lithic interobserver",
+    "archaeology interobserver ambiguity classification pottery typology unidentified observer variation pilot archaeologists study independent"
+  ],
+  "screened": [
+    "The Qesem Cave blind sorting report was found in the publisher abstract; it anchors on one author, and details of how disputed pieces were handled were not verified, so it was not counted.",
+    "General ceramic handbooks and literature syntheses were excluded in favor of observed tests. The Heilen and Altschul author-posted version and publisher record are one source."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1710Z-S01",
+      "key": "doi:10.1017/aap.2025.8",
+      "url": "https://doi.org/10.1017/aap.2025.8",
+      "title": "Creating Standardized Guides for Pottery Temper Characterization",
+      "type": "peer-reviewed primary methods study",
+      "reporter_role": "Lindsay C. Bloch, Erin S. Nelson, Neill J. Wallis and Ashley M. Rutkoski, archaeological materials researchers and guide developers",
+      "published": "2025-12-17",
+      "accessed": "2026-12-19",
+      "scope_read": "Guide preparation, initial results, survey methods, results including Fig. 7 and Tables 2–3, and discussion",
+      "access_limit": "Author consensus was the scoring reference, not independent material verification for each image. Online task used sequential conditions.",
+      "evidence_chain": "bloch-et-al-pensacola-shell-temper-reference-guide-test",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1710Z-S02",
+      "key": "doi:10.7183/2326-3768.1.2.121",
+      "url": "https://doi.org/10.7183/2326-3768.1.2.121",
+      "title": "The Accuracy and Adequacy of In-Field Artifact Analysis: An Experimental Test at Two Archaeological Sites in the Western United States",
+      "type": "peer-reviewed primary methods experiment",
+      "reporter_role": "Michael Heilen and Jeffrey H. Altschul, applied archaeologists conducting an artifact-recording comparison",
+      "published": "2013",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher issue record and coauthor-posted full text: design, assessment method, Table 4 and assessment results",
+      "access_limit": "Two sites; laboratory classifications assumed most credible, not an independently proven reference; sample size limited comparisons for rare classes.",
+      "evidence_chain": "heilen-altschul-two-site-artifact-analysis-comparison",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1710Z-O01",
+      "source_id": "S20261219T1710Z-S01",
+      "locator": "Survey Methodology; Survey Results, Questions 2A and 5, Figure 7",
+      "evidence_kind": "primary methods comparison",
+      "observation": "In a sequential online test, a repeated image's shape label matched the authors' expected answer for 50% of respondents with no self-reported experience before reference images and 81% with reference images. On a separate guided item only 32% correctly selected the size of shell voids.",
+      "interpretation": "The guide can help particular attributes without replacing skill for others. Keep the tool's apparent help attached to the exact decision, not to an overall label of usable or unusable.",
+      "limits": "Sequence, repeated exposure and source images were not fully controlled; no claim of causal improvement of that size or transfer to routine physical material handling.",
+      "context": "Test of a reference guide for shell-tempered archaeological pottery",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "archaeological materials research",
+        "methods evaluation"
+      ],
+      "activities": [
+        "design reference materials",
+        "compare classification performance"
+      ],
+      "methods": [
+        "visual calibration",
+        "sequential test"
+      ],
+      "frameworks_or_combinations": [
+        "prepared physical references plus sequential visual assessment"
+      ],
+      "tools": [
+        "image reference charts",
+        "Qualtrics"
+      ],
+      "signals": [
+        "effective existing aid",
+        "task-specific difficulty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1710Z-O02",
+      "source_id": "S20261219T1710Z-S01",
+      "locator": "Survey Methodology; Survey Results, Figure 7 and density discussion",
+      "evidence_kind": "primary methods comparison",
+      "observation": "The developers used coauthor consensus to define expected responses, reported no consensus for four of 14 responses, and marked these items in the results. Many of the disagreements concerned density. They reported increased confidence with guides but still documented difficult attributes.",
+      "interpretation": "A reference answer can itself be uncertain. Retaining flagged reference disagreements avoids silently translating greater confidence or an agreed practice into verified accuracy.",
+      "limits": "The 4/14 concerns reference agreement among authors, not the percentage of respondent classifications found unresolved. No downstream adjudication of individual archaeological finds was tested.",
+      "context": "Visual guide development and marking of unsettled answer keys",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "archaeological materials research",
+        "methods evaluation"
+      ],
+      "activities": [
+        "define scoring reference",
+        "flag reference disagreement"
+      ],
+      "methods": [
+        "author consensus",
+        "item-level reporting"
+      ],
+      "frameworks_or_combinations": [
+        "prepared physical references plus sequential visual assessment"
+      ],
+      "tools": [
+        "annotated survey results"
+      ],
+      "signals": [
+        "reference uncertainty",
+        "confidence versus correctness"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1710Z-O03",
+      "source_id": "S20261219T1710Z-S02",
+      "locator": "Assessment methods, Table 4 and Assessment Results",
+      "evidence_kind": "primary methods comparison",
+      "observation": "In the two-site comparison, fine ceramic or lithic types agreed across analyses only about half the time, less than broader categories. Photographs showed greater repeatability than field readings in the pilot, but rare types were still often misclassified against the hands-on laboratory reference.",
+      "interpretation": "A broad category can remain usable when a finer label is not, and repeated use of a stable artifact image does not make the finer label more accurate.",
+      "limits": "Lab judgments were treated as the best available reference, not established ground truth; sample and analysts were site-specific. No across-the-board policy on how to assign ambiguous records was evaluated.",
+      "context": "Applied archaeology records compared in the field, from photographs and in a lab",
+      "regions": [
+        "Western United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "archaeological materials research",
+        "methods evaluation"
+      ],
+      "activities": [
+        "recode recorded artifacts",
+        "compare levels of detail"
+      ],
+      "methods": [
+        "comparison to best available reference",
+        "agreement analysis"
+      ],
+      "frameworks_or_combinations": [
+        "field assessment versus photo and laboratory review"
+      ],
+      "tools": [
+        "field forms",
+        "digital photographs",
+        "laboratory examination"
+      ],
+      "signals": [
+        "precision versus validity",
+        "rare labels"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a project whose schema kept a coarse agreed label and competing fine classifications, then test from a published account whether a later recipient could use or resolve the underlying evidence."
+}
