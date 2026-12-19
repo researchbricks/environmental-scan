@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0700Z",
+  "scheduled_for": "2026-12-19T07:00:00Z",
+  "recorded_at": "2026-12-19T07:00:39.890Z",
+  "note_path": "rounds/ongoing/2026-12-19/0700Z.md",
+  "status": "evidence",
+  "question": "What can a draft comparison document about feedback use, and what remains invisible if reviewers' comments are the starting point?",
+  "queries": [
+    "peer assessment calibration exemplars feedback actual revision student study blind reviewed writing no effect comparison rubric grading peer feedback",
+    "estudio evaluación entre pares universidad comentarios revisión informe laboratorio efecto calificación rúbrica artículo español",
+    "peer comments implemented revision writing Cho MacArthur Schunn study paper peer feedback implemented revisions full text",
+    "online peer feedback explained implemented comments peer writing revision comments not implemented patchan schunn full paper"
+  ],
+  "screened": [
+    {
+      "candidate": "ASEE in-class peer review work in progress",
+      "reason": "Located in initial search but did not inspect adequate follow-up results."
+    },
+    {
+      "candidate": "Wu and Schunn, From Plans to Actions",
+      "url": "https://eric.ed.gov/?id=EJ1303023",
+      "reason": "Abstract surfaced; retained two full-text designs instead of counting an abstract-level comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0700Z-S01",
+      "key": "doi:10.3389/fpsyg.2021.739962",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.739962/full",
+      "title": "Understanding the Difference Between Self-Feedback and Peer Feedback: A Comparative Study of Their Effects on Undergraduate Students' Writing Improvement",
+      "type": "peer-reviewed classroom study",
+      "reporter_role": "Lu, Zhu and Cheong, educational writing researchers",
+      "published": "2021-09-13",
+      "accessed": "2026-12-19",
+      "scope_read": "Study and Methods (task, procedure and coding), Results including Table 1, and limitations",
+      "access_limit": "Article text; student drafts and datasets not independently checked",
+      "evidence_chain": "lu-zhu-cheong-hk-abstract-feedback",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0700Z-S02",
+      "key": "doi:10.1080/02602938.2018.1499075",
+      "url": "https://www.lrdc.pitt.edu/Schunn/papers/Gao-Schunn-YuAEHE.pdf",
+      "title": "The alignment of written peer feedback with draft problems and its impact on revision in peer assessment",
+      "type": "peer-reviewed classroom study",
+      "reporter_role": "Gao, Schunn and Yu, applied linguistics and learning researchers",
+      "published": "2018-09-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Author-hosted publisher PDF, abstract, draft and feedback coding, Table 2, results and limitations",
+      "access_limit": "No independent rescoring or access to student drafts",
+      "evidence_chain": "gao-schunn-yu-efl-literature-review-feedback",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0700Z-O01",
+      "source_id": "S20261219T0700Z-S01",
+      "locator": "Methods, feedback implementation coding",
+      "evidence_kind": "reported coding procedure",
+      "observation": "Two coders compared first and final drafts with Microsoft Word, ignored formatting, and linked related text changes to comment units. They excluded comments coded as vague when implementation could not be determined.",
+      "interpretation": "A document comparison and a manual link can support bounded evidence of uptake without a specialist research platform. Some feedback is not observable in a diff.",
+      "limits": "Coding is not observed author intent. Exclusions and ignored formatting change the denominator and what counts as evidence.",
+      "context": "116 Hong Kong university students writing research abstracts",
+      "regions": [
+        "Hong Kong"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "educational research",
+        "writing evaluation"
+      ],
+      "activities": [
+        "document comparison",
+        "tracing feedback"
+      ],
+      "methods": [
+        "content coding",
+        "paired draft comparison"
+      ],
+      "frameworks_or_combinations": [
+        "feedback compared with document traces"
+      ],
+      "tools": [
+        "Microsoft Word"
+      ],
+      "signals": [
+        "existing solution",
+        "unobservable uptake"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0700Z-O02",
+      "source_id": "S20261219T0700Z-S01",
+      "locator": "Table 1; Methods; limitations",
+      "evidence_kind": "reported paired comparison",
+      "observation": "Per student the paper reports average counts of 3.77 implemented self-feedback units and 2.86 peer-feedback units. The same students completed both steps in a fixed sequence, self before peer.",
+      "interpretation": "Source identity and order matter before comparing uptake: later feedback can encounter problems the writer considered earlier.",
+      "limits": "No counterbalanced order or isolated effect of one feedback mode; uptake counts are not proportion of all ideas addressed, or evidence that changes were beneficial.",
+      "context": "University academic writing course",
+      "regions": [
+        "Hong Kong"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "educational research",
+        "writing evaluation"
+      ],
+      "activities": [
+        "interpreting uptake",
+        "comparing workflows"
+      ],
+      "methods": [
+        "sequential within-class comparison"
+      ],
+      "frameworks_or_combinations": [
+        "feedback compared with document traces"
+      ],
+      "tools": [
+        "rubric",
+        "comment units"
+      ],
+      "signals": [
+        "order sensitivity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0700Z-O03",
+      "source_id": "S20261219T0700Z-S02",
+      "locator": "Draft coding, Feedback coding, Results and Discussion",
+      "evidence_kind": "reported gap between problem inventory and comments",
+      "observation": "Two expert language teachers coded draft problems in two versions from 21 selected students, and coded 84 anonymous reviews comprising 1,289 idea units. The study found reviewers' coverage did not align with problem frequencies, with relatively more comments on easier issues among those examined.",
+      "interpretation": "Starting with draft problems reveals gaps that a feedback-only inventory cannot register. More visible repair can coexist with unaddressed difficult problems.",
+      "limits": "Selected sample in one course, emphasis on substance and higher-level prose, with low-level prose excluded from further analysis. Comment frequency and repair association are not causal proof.",
+      "context": "English literature-review classroom task in China",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "educational research",
+        "writing evaluation"
+      ],
+      "activities": [
+        "establishing a baseline",
+        "peer feedback",
+        "revision evaluation"
+      ],
+      "methods": [
+        "expert draft coding",
+        "comment-to-problem comparison"
+      ],
+      "frameworks_or_combinations": [
+        "feedback compared with document traces"
+      ],
+      "tools": [
+        "rubric",
+        "draft versions"
+      ],
+      "signals": [
+        "overlooked problems",
+        "partial repair"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a documented review outside coursework where a recipient explicitly rejects or postpones a comment and the later artifact can be checked against the reason."
+}
