@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1940Z",
+  "scheduled_for": "2026-12-19T19:40:00Z",
+  "recorded_at": "2026-12-19T19:40:45.031Z",
+  "note_path": "rounds/ongoing/2026-12-19/1940Z.md",
+  "status": "evidence",
+  "question": "How do implementation researchers distinguish a planned curriculum from what teachers actually deliver, and how do they test whether local adaptations help?",
+  "queries": [
+    "education curriculum implementation teachers adapted materials intentionally retained old curriculum teacher observed adaptations case study logs classroom enacted curriculum research",
+    "curriculum adaptation teachers retained previous curriculum implementation reform teachers observational findings enacted official documented lessons open access",
+    "implementation fidelity teacher curriculum adaptation observation logs core components curriculum teachers study enactment education open access"
+  ],
+  "screened": [
+    "The Turkish/Swedish article surfaced a possible example of deliberate blending of old and new; the full publisher text did not open for verification. The two retained studies instead give inspectable evidence of changed implementation and bounded evidence about outcomes; neither provides a recipient-maintained revision log."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1940Z-S01",
+      "key": "https://www.educationaldesigner.org/ed/volume5/issue19/article81/",
+      "url": "https://www.educationaldesigner.org/ed/volume5/issue19/article81/",
+      "title": "Teacher Adaptations in the Implementation of a Co-Designed Curriculum",
+      "type": "journal article",
+      "reporter_role": "Researcher and curriculum co-designer",
+      "published": "2025-09",
+      "accessed": "2026-12-19",
+      "scope_read": "Full-text methods, results and Tables 1, 3 and 4",
+      "access_limit": "Single focal teacher; no effectiveness estimate for individual substitutions",
+      "evidence_chain": "coenraad-2025-talking-techquity",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1940Z-S02",
+      "key": "doi:10.3102/0002831217717692",
+      "url": "https://files.eric.ed.gov/fulltext/EJ1162351.pdf",
+      "title": "Scaffolding Fidelity and Adaptation in Educational Program Implementation: Experimental Evidence From a Literacy Intervention",
+      "type": "journal article",
+      "reporter_role": "University researchers testing literacy program implementation",
+      "published": "2017-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Published PDF methods, Tables 1 and 5, and discussion",
+      "access_limit": "Results compare assigned implementation packages, not isolated lesson modifications",
+      "evidence_chain": "quinn-kim-2017-reads",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1940Z-O01",
+      "source_id": "S20261219T1940Z-S01",
+      "locator": "Methods, Table 1",
+      "evidence_kind": "documented research method",
+      "observation": "Coenraad identified 16 critical components from design discussions and artifacts, then compared coded plans with classroom observation notes. Teacher interviews were also coded to understand enactment and reasons for changes.",
+      "interpretation": "A component-level comparison can preserve what a revision actually changed instead of labelling an entire protocol as followed or not followed.",
+      "limits": "One analysis by a designer-participant; observations covered sampled periods rather than all classes.",
+      "context": "Co-designed middle-school computing curriculum",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education research",
+        "implementation research"
+      ],
+      "activities": [
+        "define protocol components",
+        "compare planned and enacted practice"
+      ],
+      "methods": [
+        "artifact review",
+        "observation",
+        "interview",
+        "coding"
+      ],
+      "frameworks_or_combinations": [
+        "Innovation Implementation Framework",
+        "Factors Framework"
+      ],
+      "tools": [
+        "lesson plans",
+        "field notes"
+      ],
+      "signals": [
+        "traceable adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1940Z-O02",
+      "source_id": "S20261219T1940Z-S01",
+      "locator": "Results, Table 3",
+      "evidence_kind": "observed adaptation",
+      "observation": "The focal teacher had helped design the materials and adapted 11 of the 16 designated components during implementation. For example, the open-ended project was replaced by further individual work on the scaffolded project.",
+      "interpretation": "Involvement at design time did not eliminate classroom adaptation; some changes replace an activity rather than simply shorten it.",
+      "limits": "No controlled outcome comparison for that substitution or general rate across co-designers.",
+      "context": "Co-designed middle-school computing curriculum",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education research",
+        "implementation research"
+      ],
+      "activities": [
+        "teach",
+        "substitute planned activity"
+      ],
+      "methods": [
+        "classroom observation",
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "Innovation Implementation Framework"
+      ],
+      "tools": [
+        "project materials",
+        "lesson plans"
+      ],
+      "signals": [
+        "intentional substitution",
+        "co-designer adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1940Z-O03",
+      "source_id": "S20261219T1940Z-S02",
+      "locator": "Methods and Table 5",
+      "evidence_kind": "experimental result",
+      "observation": "After school-level assignment to Core or Adaptive READS, the reported reading posttest contrast was about +0.23 SD among students of teachers with prior Core experience and about −0.06 SD (not significant) among students of teachers new to READS. The interaction was statistically significant.",
+      "interpretation": "The results challenge a blanket assumption that a more flexible protocol gives the same benefit to every implementer.",
+      "limits": "One program and school sample. This was an interaction with prior experience, not a separate arm assigned to a full two-year sequence. The packages included different support and training, so an effect cannot be assigned to any single edit.",
+      "context": "Literacy intervention in 27 North Carolina schools",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education research",
+        "implementation research"
+      ],
+      "activities": [
+        "implement protocol",
+        "compare outcomes"
+      ],
+      "methods": [
+        "cluster randomization",
+        "subgroup interaction",
+        "reading assessment"
+      ],
+      "frameworks_or_combinations": [
+        "scaffolded implementation"
+      ],
+      "tools": [
+        "scripted lessons",
+        "grade-level working groups",
+        "reading test"
+      ],
+      "signals": [
+        "prior experience",
+        "structured adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek implementers' own before-and-after records documenting what they retained, removed or substituted and why, ideally outside education."
+}
