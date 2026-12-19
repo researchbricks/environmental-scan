@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1020Z",
+  "scheduled_for": "2026-12-19T10:20:00Z",
+  "recorded_at": "2026-12-19T10:20:50.116Z",
+  "note_path": "rounds/ongoing/2026-12-19/1020Z.md",
+  "status": "evidence",
+  "question": "What work do time logs and curator accounts make visible when survey data are prepared for reuse, and where do those records still underdescribe the work?",
+  "queries": [
+    "data curation invisible work repository time tracking curators actual tasks study data curation network time log empirical pre release datasets",
+    "research data steward survey hidden effort qualitative data curation annotations workload measured repository curation time case study France",
+    "Measuring the time spent on data curation GESIS doi median Meitinger Borschewski full PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "IASSIST conference version of GESIS pilot",
+      "reason": "Same work, not counted independently."
+    },
+    {
+      "candidate": "ICPSR worklog classification companion",
+      "reason": "Related method report, not a second independent estimate of repository task durations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1020Z-S01",
+      "key": "doi:10.1108/jd-08-2021-0167",
+      "url": "https://doi.org/10.1108/JD-08-2021-0167",
+      "title": "Measuring the time spent on data curation",
+      "type": "peer-reviewed repository pilot study",
+      "reporter_role": "Study authors and participating GESIS archive staff measuring documented curation work",
+      "published": "2022",
+      "accessed": "2026-12-19",
+      "scope_read": "Full article task definitions and tables, sample description, time comparisons, curator focus group and limitations",
+      "access_limit": "Three study series and eight complete time profiles; no analysis from raw time sheets",
+      "evidence_chain": "gesis-2016-17-curation-time-pilot",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1020Z-S02",
+      "key": "doi:10.1145/3555139",
+      "url": "https://doi.org/10.1145/3555139",
+      "title": "The craft and coordination of data curation: complicating “workflow” views of data science",
+      "type": "peer-reviewed repository case study",
+      "reporter_role": "Thomer and coauthors including repository collaborators",
+      "published": "2022-11",
+      "accessed": "2026-12-19",
+      "scope_read": "University copy of publisher PDF, worklog and interviews, category assignment, Table 2 and limitations",
+      "access_limit": "Indirect observations and interviews at one repository; no access to actual worklogs or staff records used",
+      "evidence_chain": "icpsr-thomer-craft-coordination-curation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1020Z-O01",
+      "source_id": "S20261219T1020Z-S01",
+      "research_types": [
+        "research support evaluation",
+        "data curation study"
+      ],
+      "frameworks_or_combinations": [
+        "work records combined with curator accounts"
+      ],
+      "technology_maturity": "established",
+      "locator": "Data description; Tables 2 and 5",
+      "evidence_kind": "documented work-time sample",
+      "observation": "The pilot logged cleaning on ten datasets from three multi-wave studies; documentation duration was not available for two datasets. In the eight complete profiles, labels and checks of skipped-question logic took substantial shares of cleaning time.",
+      "interpretation": "A simple stage label hides distinct verification tasks, and missing documentation time must not be interpreted as no documentation work.",
+      "limits": "Small pilot, many well-prepared submissions, experienced curators and nonuniform time availability; not a default time estimate for any dataset.",
+      "context": "GESIS quantitative social science survey archival workflows",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "cleaning",
+        "documentation",
+        "tracking effort"
+      ],
+      "methods": [
+        "staff time logs",
+        "task categorisation"
+      ],
+      "tools": [
+        "work-time records",
+        "survey files"
+      ],
+      "signals": [
+        "unrecorded work",
+        "staff effort"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1020Z-O02",
+      "source_id": "S20261219T1020Z-S01",
+      "research_types": [
+        "research support evaluation",
+        "data curation study"
+      ],
+      "frameworks_or_combinations": [
+        "work records combined with curator accounts"
+      ],
+      "technology_maturity": "established",
+      "locator": "Curator focus group and discussion",
+      "evidence_kind": "reported reuse practice",
+      "observation": "Curators said familiarity and repeated variables made follow-up waves easier to check; they reused or adapted prior scripts and checks when available. They qualified the amount of reuse by similarity, elapsed time and who worked on the earlier wave.",
+      "interpretation": "An ordinary saved script can carry work from one wave to another; an earlier dataset's existence alone is not enough to transfer context.",
+      "limits": "Reported explanation not an experiment isolating learning or a tool effect; later waves may differ in substantive complexity.",
+      "context": "GESIS archive staff repeating survey curation",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "reusing prior work",
+        "checking changes"
+      ],
+      "methods": [
+        "focus group",
+        "cross-wave comparison"
+      ],
+      "tools": [
+        "prior scripts",
+        "checking routines"
+      ],
+      "signals": [
+        "existing solution",
+        "transfer limit"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1020Z-O03",
+      "source_id": "S20261219T1020Z-S02",
+      "research_types": [
+        "research support evaluation",
+        "data curation study"
+      ],
+      "frameworks_or_combinations": [
+        "work records combined with curator accounts"
+      ],
+      "technology_maturity": "established",
+      "locator": "Methods worklog coding and limitations; Findings introduction",
+      "evidence_kind": "logged and reported curation work",
+      "observation": "The ICPSR study used curator reports and Jira worklogs. It coded actions such as communication and documentation and found typical sequences alongside substantial variability in local work. No direct observation was conducted; the worklog classifier reports 0.75 accuracy.",
+      "interpretation": "A log records work entered and interpretable through the coding scheme, not all invisible activity. Interviews add explanations about coordination and judgment.",
+      "limits": "Single mature institution, indirect measures, and a fallible classifier; no independent time-and-motion or downstream reuse test.",
+      "context": "ICPSR repository curation teams",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "coordinating curation",
+        "recording work",
+        "describing workflows"
+      ],
+      "methods": [
+        "interviews",
+        "worklog classification"
+      ],
+      "tools": [
+        "Jira",
+        "task classification"
+      ],
+      "signals": [
+        "coordination effort",
+        "measurement limit"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a data handoff where the sender and curator separately recorded time spent answering clarification requests and the recipient tested what could be reused."
+}
