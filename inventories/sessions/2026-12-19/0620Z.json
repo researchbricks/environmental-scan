@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0620Z",
+  "scheduled_for": "2026-12-19T06:20:00Z",
+  "recorded_at": "2026-12-19T06:21:03.927Z",
+  "note_path": "rounds/ongoing/2026-12-19/0620Z.md",
+  "status": "evidence",
+  "question": "What do observed furniture-prototype or assembly sessions reveal that preference ratings or a designer's assumption of self-explanation do not, and was the resulting handoff checked?",
+  "queries": [
+    "estudio caso prueba usuarios instrucciones montaje papel producto industria mueble evaluación errores instrucciones fabricante montaje usabilidad",
+    "assembly instructions user test furniture printed instructions comparison errors real participants paper animation Agrawala manufacturer research flat pack",
+    "manual de montagem mobiliário teste usabilidade instruções estudo erros participantes manual impresso Brasil",
+    "\"Identification and validation of cognitive design principles\" Heiser DOI 2004",
+    "site:diposit.ub.edu diseño \"mueble transformable\" \"organización del espacio interior\" taburetes"
+  ],
+  "screened": [
+    {
+      "candidate": "Brazilian furniture manual study",
+      "url": "https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/44606",
+      "reason": "Publisher landing page inaccessible in reader; no claims registered from search snippets."
+    },
+    {
+      "candidate": "Designing Effective Step-By-Step Assembly Instructions",
+      "url": "https://graphics.stanford.edu/papers/assembly_instructions/",
+      "reason": "Stage 4 companion to the same TV stand research program, not counted as an independent test."
+    },
+    {
+      "candidate": "Performance differences between instructions on paper vs digital glasses",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33839525/",
+      "reason": "Located as a format-contrast lead; did not inspect full methods and results in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0620Z-S01",
+      "key": "https://diposit.ub.edu/server/api/core/bitstreams/b06567b2-1742-48b3-bb5e-14886cd041b6/content",
+      "url": "https://diposit.ub.edu/server/api/core/bitstreams/b06567b2-1742-48b3-bb5e-14886cd041b6/content",
+      "title": "Trabajo Final de Grado: modular furniture design dossier",
+      "type": "design project report",
+      "reporter_role": "Design student and prototype author, University of Barcelona",
+      "published": "2018-06",
+      "accessed": "2026-12-19",
+      "scope_read": "Title and abstract; printed pp. 34–35, 57–59 and conclusion",
+      "access_limit": "PDF accessible; participant recordings and recipient recheck of manual not established in sections read",
+      "evidence_chain": "ub-bordachenkov-modular-furniture-2018",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0620Z-S02",
+      "key": "doi:10.1145/989863.989917",
+      "url": "https://graphics.stanford.edu/papers/assembly_instructions_study/assemblyuserstudy.pdf",
+      "title": "Identification and Validation of Cognitive Design Principles for Automated Generation of Assembly Instructions",
+      "type": "conference paper",
+      "reporter_role": "University and industry authors who ran the cognitive-design studies",
+      "published": "2004-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Introduction, Stages 1–3, Stage 4 overview, Stage 5 methodology and results, Figure 10, conclusion",
+      "access_limit": "Author-hosted full paper; ACM page unavailable through web reader",
+      "evidence_chain": "heiser-tv-stand-assembly-study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0620Z-O01",
+      "source_id": "S20261219T0620Z-S01",
+      "locator": "Printed pp. 34–35",
+      "evidence_kind": "researcher-reported observation",
+      "observation": "The designer filmed two small-model trials with convenience groups. In the adult-group session, the author describes an initial set of three familiar configurations and little early exploration; the group did experiment more later. The author cites the underexplored configurations as a reason to add examples.",
+      "interpretation": "A group assembling a workable arrangement is not the same as discovering other possible uses; the documented prototype observation changed the scope of the intended handoff.",
+      "limits": "Group sizes not specified in these sections; convenience groups differed in more than age; the author selected which observations to report; scale and facilitation can influence behavior.",
+      "context": "University of Barcelona student-led household furniture prototype",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "applied design",
+        "exploratory research"
+      ],
+      "activities": [
+        "prototyping",
+        "observation",
+        "design revision"
+      ],
+      "methods": [
+        "group prototype trial",
+        "video review"
+      ],
+      "frameworks_or_combinations": [
+        "prototype observation to design revision"
+      ],
+      "tools": [
+        "scale model",
+        "video camera"
+      ],
+      "signals": [
+        "observed problem",
+        "reported workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0620Z-O02",
+      "source_id": "S20261219T0620Z-S01",
+      "locator": "Printed pp. 57–59",
+      "evidence_kind": "documented design decision",
+      "observation": "The dossier describes putting basic assembly instructions on the underside of the seat and placing example configurations on the project site. Its final prototype discussion describes the designer's further full-size tests, not a repeat recipient task test of either instruction placement.",
+      "interpretation": "The handoff can use two channels for different goals without an integrated system; documentation of the decision is not verification of use.",
+      "limits": "The designer's remarks about paper manuals being lost and expected benefits of placement are rationales, not measured outcomes here; no verified site use, sales, or later user result.",
+      "context": "University of Barcelona student-led household furniture prototype",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "applied design"
+      ],
+      "activities": [
+        "instruction design",
+        "handoff",
+        "prototyping"
+      ],
+      "methods": [
+        "design case documentation"
+      ],
+      "frameworks_or_combinations": [
+        "point-of-use instructions with separate examples"
+      ],
+      "tools": [
+        "physical label",
+        "project website"
+      ],
+      "signals": [
+        "proposed solution",
+        "unverified outcome"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0620Z-O03",
+      "source_id": "S20261219T0620Z-S02",
+      "locator": "Stages 2–3; Stage 5 procedure and Figure 10",
+      "evidence_kind": "experimental measurement",
+      "observation": "The study separated preference ratings from use. After noticing earlier participants relied on the completed stand photo, the researchers withheld it from the final test. Thirty undergraduates were randomized equally across generated, factory, or highly rated hand-drawn instruction sets; mean times reported were 10.2, 16.04, and 18.9 minutes, respectively.",
+      "interpretation": "A recipient performance check provides a different result from ratings and can reveal competition from a supplemental artifact. Keeping the changed test context explicit makes it possible to interpret the comparison.",
+      "limits": "One TV stand, ten people per condition, no finished-product photo; compares whole instruction sets, not automation or a single design feature in isolation, and does not measure typical home use.",
+      "context": "Stanford and Microsoft Research applied cognitive design study",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research",
+        "experimental research"
+      ],
+      "activities": [
+        "instruction design",
+        "user testing",
+        "measurement"
+      ],
+      "methods": [
+        "preference rating",
+        "randomized between-group comparison",
+        "task timing"
+      ],
+      "frameworks_or_combinations": [
+        "elicitation to preference to task validation"
+      ],
+      "tools": [
+        "assembly diagrams",
+        "prototype diagram generator"
+      ],
+      "signals": [
+        "observed problem",
+        "successful tested solution"
+      ],
+      "technology_maturity": "evaluated research prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a paid product-support team with a documented second-round recipient check after a specific change, ideally comparing support requests or independently observed tasks without equating the two."
+}
