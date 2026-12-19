@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2120Z",
+  "scheduled_for": "2026-12-19T21:20:00Z",
+  "recorded_at": "2026-12-19T21:21:10.311Z",
+  "note_path": "rounds/ongoing/2026-12-19/2120Z.md",
+  "status": "evidence",
+  "question": "Who actually does the research work when local markets start collecting their own metrics, and which work gets deferred?",
+  "queries": [
+    "site:farmersmarketcoalition.org market managers lessons reports volunteers stories market practice",
+    "site:sustainweb.org street markets market traders case practice interviews community market organisers",
+    "farmers market metrics pilot volunteer data collection data entry vendor sales refusal Food Metrics research findings Wolnik independent evaluation rapid market assessment counts weather"
+  ],
+  "screened": [
+    "Used a Farmers Market Coalition update to find the original pilot report, not as an independent replication. Handbooks and reporting templates were not counted as evidence of actual use. The Virginia coordinator and coalition paper are conservatively grouped as one program chain. No vendor records or private sales were accessed."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2120Z-S01",
+      "key": "https://farmersmarketcoalition.org/virginia-market-managers-make-time-data-collection/",
+      "url": "https://farmersmarketcoalition.org/virginia-market-managers-make-time-data-collection/",
+      "title": "Virginia Market Managers Make Time for Data Collection",
+      "type": "practitioner account",
+      "reporter_role": "Virginia Farmers Market Association network and metrics coordinator",
+      "published": "2017-07-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Full article: recruitment of seven markets and initial metrics",
+      "access_limit": "Early-stage account, outcomes or changes in vendor consent not verified",
+      "evidence_chain": "fmc-indicators-metrics-development",
+      "related_ids": [
+        "S20261219T2120Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T2120Z-S02",
+      "key": "doi:10.5304/jafscd.2019.08c.003",
+      "url": "https://farmersmarketevaluation.org/wp-content/uploads/2024/05/17-Scalable-Tools-FMC.pdf",
+      "title": "Designing an effective, scalable data collection tool to measure farmers market impacts",
+      "type": "project-authored journal commentary",
+      "reporter_role": "Farmers Market Coalition program team",
+      "published": "2019 issue, online 2018-12-15",
+      "accessed": "2026-12-19",
+      "scope_read": "Pilot methods, data entry and vendor response, pp. 14–16 and disclosures",
+      "access_limit": "Named pilot sites selected for learning, not population sample; developers characterize own program",
+      "evidence_chain": "fmc-indicators-metrics-development",
+      "related_ids": [
+        "S20261219T2120Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T2120Z-S03",
+      "key": "doi:10.5304/jafscd.2019.091.011",
+      "url": "https://ageconsearch.umn.edu/record/360066/files/687.pdf",
+      "title": "The Farmers Market Metrics Project: A research brief on scalable data collection in the Minneapolis-St. Paul Metro",
+      "type": "journal research brief",
+      "reporter_role": "University researchers and regional program partners",
+      "published": "2019-06-16",
+      "accessed": "2026-12-19",
+      "scope_read": "pp. 70–73, collection design, staffing, expansion and grant sustainability",
+      "access_limit": "No controlled comparison against volunteer model; title on index differs from corrected PDF front matter",
+      "evidence_chain": "peterson-nowak-2019-twin-cities-fm360",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2120Z-O01",
+      "source_id": "S20261219T2120Z-S01",
+      "locator": "Pilot sign-up and initial scope",
+      "evidence_kind": "reported practitioner decision",
+      "observation": "Seven Virginia markets joined a pilot. The coordinator described mixed vendor reactions to collecting sales and said the first year would focus on easier measures including visitor counts, travel distance and acres cultivated.",
+      "interpretation": "The planned inventory reflects what can be collected and explained in a first season, not only what the organization values.",
+      "limits": "Stated first-year focus and future feedback plan; no confirmed adoption or sales participation improvement.",
+      "context": "Market-led evaluation associated with Farmers Market Coalition",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory evaluation",
+        "community operational research"
+      ],
+      "activities": [
+        "recruit markets",
+        "prioritize feasible metrics"
+      ],
+      "methods": [
+        "practitioner reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "existing vendor applications",
+        "market counts"
+      ],
+      "signals": [
+        "deferred metric",
+        "mixed response"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2120Z-O02",
+      "source_id": "S20261219T2120Z-S02",
+      "locator": "pp. 14–16, pilot collection, data entry and vendor response",
+      "evidence_kind": "reported implementation experience",
+      "observation": "All nine markets in the reported Indicators pilot enlisted volunteers to collect. Three had difficulty staffing all selected collection days and chose other days. Most missed some data-entry deadlines; the authors report staff time, portal problems and incomplete or incorrect volunteer entry among the explanations.",
+      "interpretation": "Recruiting collectors did not guarantee completion of entry. When staffing changes a collection day, the sample can also change.",
+      "limits": "Own-program report; no role-specific time log, no isolated cause and no estimate of the resulting sample bias.",
+      "context": "Market-led evaluation associated with Farmers Market Coalition",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory evaluation",
+        "community operational research"
+      ],
+      "activities": [
+        "staff fieldwork",
+        "reschedule collection",
+        "enter and check data"
+      ],
+      "methods": [
+        "pilot feedback",
+        "implementation reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "protocol packets",
+        "data-entry portal"
+      ],
+      "signals": [
+        "shifted sample",
+        "administrative burden"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2120Z-O03",
+      "source_id": "S20261219T2120Z-S03",
+      "locator": "pp. 70–73, collection and sustainability discussion",
+      "evidence_kind": "documented alternative practice",
+      "observation": "A separate Twin Cities team assigned collection and entry to a trained university-managed crew. It asked vendors for prior-season sales bands, with selected vendors offered a stipend to report weekly sales. The authors report expansion from 12 to 53 markets by 2018 and uncertainty beyond the grant.",
+      "interpretation": "A common method can move work off vendors and managers while retaining central staffing and funding dependencies.",
+      "limits": "Different project designs and settings; expansion is not proof of greater accuracy, lower total cost or sustained use.",
+      "context": "University, city and market partnership in Minneapolis–St. Paul",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory evaluation",
+        "community operational research"
+      ],
+      "activities": [
+        "staff fieldwork centrally",
+        "survey vendors",
+        "manage database"
+      ],
+      "methods": [
+        "field counts",
+        "vendor surveys",
+        "regional partnership"
+      ],
+      "frameworks_or_combinations": [
+        "FM360",
+        "Rapid Market Assessment"
+      ],
+      "tools": [
+        "sales range categories",
+        "dot surveys"
+      ],
+      "signals": [
+        "paid coordination",
+        "post-grant uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a project that measured how much work a community data-collection workflow moved from local managers to sponsoring researchers, including after grant support ended."
+}
