@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1820Z",
+  "scheduled_for": "2026-12-19T18:20:00Z",
+  "recorded_at": "2026-12-19T18:20:52.648Z",
+  "note_path": "rounds/ongoing/2026-12-19/1820Z.md",
+  "status": "evidence",
+  "question": "What tasks do people complete when they find public data, and which claims of reuse stop at a proxy?",
+  "queries": [
+    "open government data portal usability test tasks dataset reuse participants download analysis think aloud empirical data journalists dataset selection task",
+    "research data repository reuse observed task usability test scientists dataset search retrieval decision data discovery formally open data primary field"
+  ],
+  "screened": [
+    "The 41-portal dataset represents another basic benchmark, not additional evidence that real downstream decisions were made. Policy documents were not counted as primary observed use.",
+    "The two selected studies use different definitions and participants. Neither fully meets the stronger target of two recipients independently completing a real decision from the same file."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1820Z-S01",
+      "key": "doi:10.1007/s00799-021-00303-0",
+      "url": "https://link.springer.com/article/10.1007/s00799-021-00303-0",
+      "title": "Data-Seeking Behaviour in the Social Sciences",
+      "type": "peer-reviewed primary observational usability study",
+      "reporter_role": "Thomas Krämer and colleagues at GESIS, screen-observation and interview researchers",
+      "published": "2021",
+      "accessed": "2026-12-19",
+      "scope_read": "Sections 3 and 4, §6.3.3, relevance assessment and methods limitations",
+      "access_limit": "12 participants, 10 codable screen sessions; simulated data search and follow-up interview, not longitudinal use or a randomized portal comparison.",
+      "evidence_chain": "gesis-kramer-social-science-data-seeking-observation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1820Z-S02",
+      "key": "doi:10.1108/ajim-02-2018-0026",
+      "url": "https://doi.org/10.1108/AJIM-02-2018-0026",
+      "title": "Usability evaluation of open data portals: Evaluating data discoverability, accessibility, and reusability from a stakeholders’ perspective",
+      "type": "peer-reviewed primary user task benchmark",
+      "reporter_role": "Renáta Máchová, Miloslav Hub and Martin Lněnička, researchers designing and evaluating data portal tasks",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Author-posted article: framework dimensions, pilot/test procedure, Table 3 and data request results",
+      "access_limit": "Staged portal tasks with one site per participant; request-feature access is not a completed reuse project or downstream decision test.",
+      "evidence_chain": "machova-hub-lnenicka-five-government-portals-user-tasks",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1820Z-O01",
+      "source_id": "S20261219T1820Z-S01",
+      "locator": "§§3.2–4, interaction paths",
+      "evidence_kind": "observed behavior in a staged task",
+      "observation": "Among ten usable screen sessions, eight searches began at Google and two at Google Scholar. After that start, some went directly to a project page, others to a data portal, and several returned to general search.",
+      "interpretation": "Discovery measurements confined to one portal cannot tell where the user began or which alternate routes they tried. Ordinary search and project pages are working alternatives for finding candidates.",
+      "limits": "Open-ended but simulated task with twelve recruited social scientists, two screen recordings not codable; not an estimate of all searches or completed uses.",
+      "context": "German-speaking social science researchers using usual devices or settings",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "research_types": [
+        "observational information behavior",
+        "usability research"
+      ],
+      "activities": [
+        "find data",
+        "follow references"
+      ],
+      "methods": [
+        "screen recording",
+        "think-aloud",
+        "interaction coding"
+      ],
+      "frameworks_or_combinations": [
+        "think-aloud observation plus semi-structured interview"
+      ],
+      "tools": [
+        "Google",
+        "Google Scholar",
+        "project sites",
+        "data portals"
+      ],
+      "signals": [
+        "existing workflow",
+        "multi-venue search"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1820Z-O02",
+      "source_id": "S20261219T1820Z-S01",
+      "locator": "§6.3.3 and relevance assessment §6.4",
+      "evidence_kind": "observed actions with separate user feedback",
+      "observation": "Participants downloaded questionnaires, publications or data-related files while some candidates were still unassessed. Upon closer inspection some datasets were judged unsuitable; participants used metadata such as period, sample and how a measure was collected to assess fit.",
+      "interpretation": "A download can be temporary staging rather than adoption. Capture the reason a file was rejected as well as that it was retrieved.",
+      "limits": "The study observes search and reports perceived criteria, not publication outcomes or whether downstream decisions improved.",
+      "context": "Simulated data search for participants' research contexts",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "German",
+        "English"
+      ],
+      "research_types": [
+        "observational information behavior",
+        "usability research"
+      ],
+      "activities": [
+        "retain candidates",
+        "evaluate fitness",
+        "reject unsuitable data"
+      ],
+      "methods": [
+        "observational tasks",
+        "semi-structured interviews"
+      ],
+      "frameworks_or_combinations": [
+        "think-aloud observation plus semi-structured interview"
+      ],
+      "tools": [
+        "questionnaires",
+        "codebooks",
+        "downloaded files"
+      ],
+      "signals": [
+        "download proxy",
+        "selection rationale"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1820Z-O03",
+      "source_id": "S20261219T1820Z-S02",
+      "locator": "Usability test methods; Results, data requests discussion",
+      "evidence_kind": "task benchmark result and interpretation by authors",
+      "observation": "In the five-portal test, the Canadian portal had dataset-request status and voting features, but participants had difficulty finding or completing the related tasks. The researchers pointed to a buried link. Their framework treated feedback and request capabilities as dimensions of reusability.",
+      "interpretation": "Feature availability, ability to find a feature, and successful reuse of data belong at different levels. The authors' explanation about link placement is a lead rather than an isolated experimental effect.",
+      "limits": "Different participants tested each portal; link position was not experimentally manipulated. Portal versions are historical, and no dataset-based external decision was tested.",
+      "context": "National open-data portal usability benchmark",
+      "regions": [
+        "Australia",
+        "Canada",
+        "India",
+        "United Kingdom",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational information behavior",
+        "usability research"
+      ],
+      "activities": [
+        "test task completion",
+        "evaluate portal functions"
+      ],
+      "methods": [
+        "scenario-based usability testing",
+        "feature benchmark"
+      ],
+      "frameworks_or_combinations": [
+        "scenario tasks plus portal feature benchmark"
+      ],
+      "tools": [
+        "national open data portals",
+        "request lists and status"
+      ],
+      "signals": [
+        "feature presence versus task completion"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an operational or civic data reuse case whose recipient published both the output and the exclusions made after inspecting the original dataset, rather than a platform benchmark."
+}
