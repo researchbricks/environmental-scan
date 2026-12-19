@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1010Z",
+  "scheduled_for": "2026-12-19T10:10:00Z",
+  "recorded_at": "2026-12-19T10:11:20.210Z",
+  "note_path": "rounds/ongoing/2026-12-19/1010Z.md",
+  "status": "evidence",
+  "question": "What research lets a product team put an idea on hold, and what decision rationale remains unavailable when a pilot stops?",
+  "queries": [
+    "product team \"decided not to build\" \"user research\" company product discovery prototype no feature actual case",
+    "product company \"decided not to ship\" \"experiment\" customers results feature design blog product rollout null experiment",
+    "Firefox Tab Center Test Pilot retirement graduation report Tab Center experiment lessons results metrics sidebar 2017 not ship github Mozilla"
+  ],
+  "screened": [
+    {
+      "candidate": "Wayfair consultancy case",
+      "reason": "Page did not open; no outcomes extracted from search snippets."
+    },
+    {
+      "candidate": "Mozilla Test Pilot overview",
+      "reason": "Framework background, not independent outcome evidence for the same programme."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1010Z-S01",
+      "key": "https://www.zoracabrera.com/work/2025-novice-investors-concept-test/",
+      "url": "https://www.zoracabrera.com/work/2025-novice-investors-concept-test/",
+      "title": "Testing potential solutions for novice investors",
+      "type": "firsthand product researcher portfolio case",
+      "reporter_role": "Zoraida Cabrera-Mieles, UX researcher on the product team",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Public project overview, planning, recruitment, analysis, delivery and impact sections; author dates the project to 2025",
+      "access_limit": "Company and concepts redacted by source; no independent release or cost data",
+      "evidence_chain": "cabrera-mieles-concept-triage-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1010Z-S02",
+      "key": "https://blog.mozilla.org/ux/2017/07/toward-making-user-research-more-open/",
+      "url": "https://blog.mozilla.org/ux/2017/07/toward-making-user-research-more-open/",
+      "title": "Toward Making User Research More Open",
+      "type": "firsthand product research team article",
+      "reporter_role": "Sharon Bautista, Mozilla Firefox UX reporting Test Pilot practice",
+      "published": "2017-07-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Public sections on existing feedback, discontinued experiment and dissemination; discussion of limitations on sharing",
+      "access_limit": "No Tab Center final evaluation, decision meeting or participant-level data consulted",
+      "evidence_chain": "mozilla-testpilot-public-research-practice-2017",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1010Z-O01",
+      "source_id": "S20261219T1010Z-S01",
+      "research_types": [
+        "commercial product discovery",
+        "UX research"
+      ],
+      "frameworks_or_combinations": [
+        "bounded product decision evidence"
+      ],
+      "technology_maturity": "prototype",
+      "locator": "Plan Research; Recruit Participants; Conduct Research & Analysis",
+      "evidence_kind": "reported concept screening design",
+      "observation": "Two researchers tested six descriptions without visuals with 16 panel recruits, eight per set of three. They used consistent prompts, asked people to explain the ideas, and used usefulness ratings for qualitative reasoning rather than a quantitative rank.",
+      "interpretation": "Screening for comprehension and resonance can work with a cheaper artifact and a narrower claim than measuring preference across all concepts.",
+      "limits": "Small panel and incomplete exposure across concepts; no observed use, representative demand or cross-group rank.",
+      "context": "Redacted commercial product discovery for novice users",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "screening concepts",
+        "analysing reasons"
+      ],
+      "methods": [
+        "unmoderated concept review",
+        "think-aloud",
+        "qualitative rating interpretation"
+      ],
+      "tools": [
+        "UserTesting",
+        "spreadsheet",
+        "Miro"
+      ],
+      "signals": [
+        "low-fidelity workaround",
+        "bounded outcome"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1010Z-O02",
+      "source_id": "S20261219T1010Z-S01",
+      "research_types": [
+        "commercial product discovery",
+        "UX research"
+      ],
+      "frameworks_or_combinations": [
+        "bounded product decision evidence"
+      ],
+      "technology_maturity": "prototype",
+      "locator": "Delivered insights; Impact",
+      "evidence_kind": "reported decision and follow-through",
+      "observation": "The researcher reports that the team used move forward, revise and hold dispositions. Several ideas were deprioritised, including one already being scoped; one of the considered concepts was revised, tested for usability and put into development.",
+      "interpretation": "A research deliverable can specify which evidence warrants a pause without turning the hold into a definitive verdict that nobody needs the concept.",
+      "limits": "Self-reported portfolio outcome; no independent product decision record, concept identities, cost savings or launch verified.",
+      "context": "Product team planning and handoff",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "reporting",
+        "prioritising",
+        "pausing work"
+      ],
+      "methods": [
+        "recommendation matrix",
+        "design handoff"
+      ],
+      "tools": [
+        "recommendation table",
+        "response clips"
+      ],
+      "signals": [
+        "reported no-go",
+        "reported follow-up"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1010Z-O03",
+      "source_id": "S20261219T1010Z-S02",
+      "research_types": [
+        "commercial product discovery",
+        "UX research"
+      ],
+      "frameworks_or_combinations": [
+        "bounded product decision evidence"
+      ],
+      "technology_maturity": "prototype",
+      "locator": "What we already do in the open; Transparency beyond code",
+      "evidence_kind": "reported feedback on ending a pilot",
+      "observation": "The Test Pilot team reports hearing from users after they learned support for the Tab Center experiment was ending. It describes sharing metrics for graduating experiments and says some qualitative research was not widely shared because of privacy constraints.",
+      "interpretation": "A public feedback trail reveals that some users objected to discontinuation, not which evidence actually drove the decision. Public availability of one kind of artifact is not complete decision provenance.",
+      "limits": "Historical team account, not a population survey, not a complete record of deliberation, and no claim about modern Firefox.",
+      "context": "Firefox Test Pilot product research and publishing",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "handling feedback",
+        "ending a pilot",
+        "publishing research"
+      ],
+      "methods": [
+        "public response collection",
+        "graduation reporting"
+      ],
+      "tools": [
+        "public issue tracker",
+        "forum",
+        "blog"
+      ],
+      "signals": [
+        "dissent visible",
+        "decision rationale incomplete"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a product experiment with a dated stop decision and a public experiment record showing that the chosen outcome was insufficient to proceed."
+}
