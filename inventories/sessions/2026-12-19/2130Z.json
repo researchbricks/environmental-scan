@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2130Z",
+  "scheduled_for": "2026-12-19T21:30:00Z",
+  "recorded_at": "2026-12-19T21:30:51.855Z",
+  "note_path": "rounds/ongoing/2026-12-19/2130Z.md",
+  "status": "evidence",
+  "question": "What happens to volunteer research effort when a funding source ends, and how sensitive are cost comparisons to the work included?",
+  "queries": [
+    "citizen science project cost time staff volunteer coordination cost comparison monitoring paid professional published field cost volunteer citizen science evaluation no free labor",
+    "volunteer citizen science project after funding ended collection sustained coordination costs project paper environmental monitoring grant ends volunteers continuation evidence",
+    "\"Trends, challenges, and responses\" Alabama Water Watch Deutsch funding full journal volunteer"
+  ],
+  "screened": [
+    "Screened general citizen-science guidance and other cost models; retained the program with recorded post-grant operation and a field campaign with a documented staff-time and recruitment cost model. No present-day costs or post-study status inferred."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2130Z-S01",
+      "key": "doi:10.5751/es-07578-200314",
+      "url": "https://pdfs.semanticscholar.org/b266/94362e5baa95dd72b89593af072e70a0f693.pdf",
+      "title": "Trends, challenges, and responses of a 20-year, volunteer water monitoring program in Alabama",
+      "type": "journal article",
+      "reporter_role": "Program-affiliated university researchers",
+      "published": "2015",
+      "accessed": "2026-12-19",
+      "scope_read": "Article PDF methods, Figure 2 and phases III–IV and institutional transition",
+      "access_limit": "Program archive up to 2013, retrospective; DOI landing did not open, published PDF was readable",
+      "evidence_chain": "deutsch-ruiz-cordova-2015-alabama-water-watch",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2130Z-S02",
+      "key": "doi:10.3389/feart.2019.00046",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00046/full",
+      "title": "Soda Bottle Science—Citizen Science Monsoon Precipitation Monitoring in Nepal",
+      "type": "journal article",
+      "reporter_role": "University and nonprofit field-research team",
+      "published": "2019",
+      "accessed": "2026-12-19",
+      "scope_read": "Recruitment and motivation results, Tables 3 and 4, and cost-per-observation discussion",
+      "access_limit": "One five-month campaign; different recruitment and support make payment effects non-isolated",
+      "evidence_chain": "davids-et-al-2019-nepal-monsoon",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2130Z-O01",
+      "source_id": "S20261219T2130Z-S01",
+      "locator": "Phase IV and Institutional transition",
+      "evidence_kind": "recorded program transition",
+      "observation": "After Alabama Water Watch lost its principal grant after 2010, remaining funds were stretched, staffing fell to 2.9 FTE at its low point, travel and services were reduced, and the university later increased salary support through a different institutional home.",
+      "interpretation": "Continuation was institutional substitution, not evidence that volunteer effort replaced all paid functions or that operations became self-sustaining.",
+      "limits": "Three post-grant years within the study, no isolated counterfactual and no participant-side accounting for all work transferred.",
+      "context": "Longitudinal community monitoring program",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "environmental field research"
+      ],
+      "activities": [
+        "fund monitoring",
+        "coordinate volunteers",
+        "rehouse program"
+      ],
+      "methods": [
+        "longitudinal program records",
+        "staff FTE tracking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "program database",
+        "budget records"
+      ],
+      "signals": [
+        "funding substitution",
+        "reduced services"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2130Z-O02",
+      "source_id": "S20261219T2130Z-S01",
+      "locator": "Phase IV; Figure 2 and Table 2",
+      "evidence_kind": "recorded monitoring indicators",
+      "observation": "Groups dropping out rose from six in 2011 to twelve in 2013, while several aggregate indicators, including records per monitor and active sites, stayed relatively stable compared with the preceding phase. The program had ended its free supply service.",
+      "interpretation": "A stable top-line total can conceal loss or replacement of contributors. Lost supplies may matter, but the timing alone does not establish cause.",
+      "limits": "Reported group counts and aggregate indicator trends have different denominators. No individual causal link was demonstrated.",
+      "context": "Longitudinal community monitoring program",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "environmental field research"
+      ],
+      "activities": [
+        "track participation",
+        "compare periods",
+        "monitor site coverage"
+      ],
+      "methods": [
+        "longitudinal program records"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "program database"
+      ],
+      "signals": [
+        "attrition concealed by aggregates",
+        "support withdrawn"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2130Z-O03",
+      "source_id": "S20261219T2130Z-S02",
+      "locator": "Recruitment results; Tables 3–4; Cost per Observation",
+      "evidence_kind": "reported rates and estimated costs",
+      "observation": "The Nepal campaign modeled a median program-side cost of US$0.47 per observation for both volunteer and paid participants, with considerable within-group variation. From May to September the number active fell 66% among volunteers and 5% among paid contributors.",
+      "interpretation": "A payment budget and a per-observation cost are not equivalent, and equal median costs need not mean equal retention or equivalent work.",
+      "limits": "Recruitment routes, follow-up intensity and circumstances differed across groups; some costs were modeled and volunteer opportunity costs were not monetized in that comparison.",
+      "context": "Five-month monsoon rain monitoring campaign",
+      "regions": [
+        "Nepal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "environmental field research"
+      ],
+      "activities": [
+        "recruit observers",
+        "follow up",
+        "estimate cost",
+        "track participation"
+      ],
+      "methods": [
+        "field campaign",
+        "cost modeling",
+        "activity logs"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "monitoring submissions",
+        "cost tables"
+      ],
+      "signals": [
+        "staff time",
+        "different attrition"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a project measuring participant time as well as staff time, with costs and retention tracked after a planned change rather than inferred from a single campaign."
+}
