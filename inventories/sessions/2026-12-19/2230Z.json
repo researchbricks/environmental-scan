@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2230Z",
+  "scheduled_for": "2026-12-19T22:30:00Z",
+  "recorded_at": "2026-12-19T22:31:09.252Z",
+  "note_path": "rounds/ongoing/2026-12-19/2230Z.md",
+  "status": "evidence",
+  "question": "When two archive images look alike, how do researchers distinguish the same photo, the same work, a different part or a separate copy?",
+  "queries": [
+    "museum attribution conflicting artwork authorship catalog uncertain linked data provenance multiple opinions case study Zeri photo archive attribution disagreement",
+    "art history attribution disputed painting catalog database competing attributions provenance research Zeri HiCO examples contradictory evidence"
+  ],
+  "screened": [
+    "Screened general attribution ontology and provenance guidance. Resig's author-site copy and journal version are one source. The project issue was read through its resolution comments; no inference that closure verifies the public interface."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2230Z-S01",
+      "key": "https://github.com/ArtResearch/artresearch.net/issues/273",
+      "url": "https://github.com/ArtResearch/artresearch.net/issues/273",
+      "title": "Zeri original record: 2 works in one?",
+      "type": "public issue discussion",
+      "reporter_role": "Aggregation contributor and collection-side respondents",
+      "published": "2021-09-10",
+      "accessed": "2026-12-19",
+      "scope_read": "Issue opening, cross-collection comparisons, field mapping discussion and closure",
+      "access_limit": "Current indexed data and implemented interface behavior not tested",
+      "evidence_chain": "pharos-zeri-double-sided-issue273",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2230Z-S02",
+      "key": "https://journalofdigitalhumanities.org/3-2/using-computer-vision-to-increase-the-research-potential-of-photo-archives-by-john-resig/",
+      "url": "https://journalofdigitalhumanities.org/3-2/using-computer-vision-to-increase-the-research-potential-of-photo-archives-by-john-resig/",
+      "title": "Using Computer Vision to Increase the Research Potential of Photo Archives",
+      "type": "journal case study",
+      "reporter_role": "Researcher comparing image matches in the Frick Photoarchive",
+      "published": "2014",
+      "accessed": "2026-12-19",
+      "scope_read": "Implementation, review dimensions and Results; examples of ambiguity, copies and conservation",
+      "access_limit": "Single collection and reported judgment; no broad precision estimate",
+      "evidence_chain": "resig-2014-frick-photoarchive",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2230Z-O01",
+      "source_id": "S20261219T2230Z-S01",
+      "locator": "Issue opening and 10 September replies",
+      "evidence_kind": "documented resolution of interpretation",
+      "observation": "A contributor thought an aggregated Zeri record contained two works. A respondent identified it as a double-sided painting. The thread points to Marburg showing one side and RKD describing the two sides in separate records connected by a physical relation.",
+      "interpretation": "Record boundaries can reflect different cataloguing choices rather than a faulty identity match.",
+      "limits": "The thread supplies a contributor account and source pointers, not a physical object inspection or population estimate.",
+      "context": "PHAROS cross-archive artwork aggregation",
+      "regions": [
+        "Italy",
+        "Germany",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "digital humanities",
+        "collection documentation"
+      ],
+      "activities": [
+        "compare source records",
+        "resolve suspected duplication"
+      ],
+      "methods": [
+        "cross-collection comparison",
+        "issue discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Zeri catalogue",
+        "Marburg catalogue",
+        "RKD records"
+      ],
+      "signals": [
+        "one object multiple sides",
+        "record granularity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2230Z-O02",
+      "source_id": "S20261219T2230Z-S01",
+      "locator": "16 September and 11 October comments; issue closure",
+      "evidence_kind": "documented mapping proposal",
+      "observation": "The verso information was in Zeri’s photo detail field, which could also describe cropping or pre-restoration state. Contributors discussed adding the field and representing the object as a work with parts.",
+      "interpretation": "Origin and meaning of a field matter: one input string may contain several separate descriptions, and it should not be automatically treated as an identity decision.",
+      "limits": "The issue closed in 2022 without an associated pull request visible in the thread. Current display and downstream use were not checked.",
+      "context": "PHAROS cross-archive artwork aggregation",
+      "regions": [
+        "Italy",
+        "Germany",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "digital humanities",
+        "collection documentation"
+      ],
+      "activities": [
+        "interpret source field",
+        "propose data representation"
+      ],
+      "methods": [
+        "issue-based collaborative review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "photo detail field",
+        "GitHub issue"
+      ],
+      "signals": [
+        "overloaded metadata",
+        "closure not implementation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2230Z-O03",
+      "source_id": "S20261219T2230Z-S02",
+      "locator": "Implementation and Results: Copies, Conservation, Ambiguous Images",
+      "evidence_kind": "documented human review of candidate matches",
+      "observation": "Resig categorized 446 newly matched image pairs along separate work, photograph and metadata dimensions. The review found separate artworks that were copies, images of one work before and after conservation, and pairs with ambiguous metadata. The categorized sets were passed to archive researchers.",
+      "interpretation": "High visual similarity can be useful evidence for a relationship other than duplicate identity; flagging candidates can help without forcing a merge.",
+      "limits": "Lead author's categories and archive handoff are documented, not a complete adjudication log or visibility test in a public catalogue.",
+      "context": "Italian anonymous art photographs at the Frick Photoarchive",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "digital humanities",
+        "collection documentation"
+      ],
+      "activities": [
+        "generate image candidates",
+        "categorize separate relations",
+        "hand off for review"
+      ],
+      "methods": [
+        "image similarity",
+        "manual case classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MatchEngine",
+        "paired catalogue review"
+      ],
+      "signals": [
+        "copy not same work",
+        "unresolved metadata"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a working collection display where multiple contested interpretations remain accessible and downstream users are observed noticing or missing the distinction."
+}
