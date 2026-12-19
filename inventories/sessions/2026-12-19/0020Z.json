@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0020Z",
+  "scheduled_for": "2026-12-19T00:20:00Z",
+  "recorded_at": "2026-12-19T00:21:31.145Z",
+  "note_path": "rounds/ongoing/2026-12-19/0020Z.md",
+  "status": "evidence",
+  "question": "How library researchers separate unanswered chat sessions, referrals, and the decision to keep or discontinue a reference service.",
+  "queries": [
+    "library virtual reference chat transcript analysis changed staffing reference referral closed unanswered longitudinal academic libraries usability primary study",
+    "biblioteca servicio referencia virtual análisis conversaciones chat desistimiento derivación evaluación estudio caso bibliotecarios",
+    "library reference chat referral actual follow up analysis transcript help answered users pilot staffing reference desk primary study",
+    "\"Standing By to Help\" \"Transforming Online Reference\" pdf Maloney Kemp repository",
+    "\"A multiple-case study investigation of the discontinuation of nine chat reference services\" pdf Radford full text"
+  ],
+  "screened": [
+    {
+      "candidate": "Odum Library coding study",
+      "url": "https://digitalcommons.kennesaw.edu/glq/vol63/iss1/8/",
+      "reason": "Public abstract found; full PDF endpoint could not be opened here."
+    },
+    {
+      "candidate": "Early Tennessee chat evaluation",
+      "url": "https://www.tnla.org/page/306",
+      "reason": "Full page unavailable; indexed excerpts not counted."
+    },
+    {
+      "candidate": "ResearchGate copy of Wikoff",
+      "url": "https://www.researchgate.net/publication/239780280_Reference_Transaction_Handoffs_Factors_Affecting_the_Transition_from_Chat_to_E-mail",
+      "reason": "Same work, publisher PDF used instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0020Z-S01",
+      "key": "https://www.journals.ala.org/rusq/article/download/3104/3202",
+      "url": "https://www.journals.ala.org/rusq/article/download/3104/3202",
+      "title": "Reference Transaction Handoffs: Factors Affecting the Transition from Chat to E-mail",
+      "type": "primary library service research",
+      "reporter_role": "Nora Wikoff, reference librarian and transcript researcher",
+      "published": "2008",
+      "accessed": "2026-12-19",
+      "scope_read": "pp. 230 and 237–238: design, reasons logged, referral and time sections",
+      "access_limit": "Historical subset of unfinished exchanges; later replies and satisfaction not verified",
+      "evidence_chain": "wikoff-2005-ncknows-handoffs",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0020Z-S02",
+      "key": "doi:10.1016/j.lisr.2006.10.001",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0740818806001022",
+      "title": "A multiple-case study investigation of the discontinuation of nine chat reference services",
+      "type": "primary library service research",
+      "reporter_role": "Radford and Kern, interviewing library decision makers and examining records",
+      "published": "2006",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher abstract, introduction, method and case previews",
+      "access_limit": "Only public sections accessible; no individual causal ranking or all-service denominator inferred",
+      "evidence_chain": "radford-kern-nine-discontinued-chats",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0020Z-S03",
+      "key": "doi:10.1016/j.acalib.2015.08.018",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0099133315001767",
+      "title": "Standing By to Help: Transforming Online Reference with a Proactive Chat System",
+      "type": "primary library service research",
+      "reporter_role": "UT San Antonio library researchers reporting their service implementation",
+      "published": "2015-11",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher abstract, introduction and implementation preview",
+      "access_limit": "Open preview only; reported volume not independently replicated or matched to answer quality",
+      "evidence_chain": "utsa-proactive-chat-2013-2014",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0020Z-O01",
+      "source_id": "S20261219T0020Z-S01",
+      "locator": "Design and reasons sessions ended",
+      "evidence_kind": "coded transcripts",
+      "observation": "Wikoff analysed unfinished NCknows exchanges from January–February 2005, coding question negotiation and stated reasons sessions ended. Reasons included users running out of time, users thinking they had or would not get an answer, and librarians assisting other patrons.",
+      "interpretation": "A closed chat does not document a single reason. Preserve whether a reason was stated, inferred or missing.",
+      "limits": "This is a selected unfinished set, not the distribution of underlying causes across all enquiries.",
+      "context": "Academic, public or consortium library reference",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "reference evaluation"
+      ],
+      "activities": [
+        "service evaluation",
+        "research support"
+      ],
+      "methods": [
+        "content analysis",
+        "interview completeness"
+      ],
+      "frameworks_or_combinations": [
+        "virtual reference evaluation"
+      ],
+      "tools": [
+        "chat transcripts"
+      ],
+      "signals": [
+        "unresolved exchange"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0020Z-O02",
+      "source_id": "S20261219T0020Z-S01",
+      "locator": "Referral and time sections, pp. 237–238",
+      "evidence_kind": "coded referrals and possible confound",
+      "observation": "The analyst reports 32 transactions where staff thought a patron’s home library was better placed to answer. In 56 sessions that ended early while librarians were assisting others, 22 occurred from 7 to 8 p.m. The author notes that the raw evening rise may reflect higher traffic.",
+      "interpretation": "A referral reflects access to local expertise; it is not itself a verified completed answer. Compare hourly failures against all enquiries before ranking shifts.",
+      "limits": "Raw timing counts are not rates and the later destination or response was not verified here.",
+      "context": "Academic, public or consortium library reference",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service handoff"
+      ],
+      "activities": [
+        "service evaluation",
+        "research support"
+      ],
+      "methods": [
+        "referral coding",
+        "hourly tally"
+      ],
+      "frameworks_or_combinations": [
+        "virtual reference evaluation"
+      ],
+      "tools": [
+        "chat transcript",
+        "email option"
+      ],
+      "signals": [
+        "workload",
+        "referral"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0020Z-O03",
+      "source_id": "S20261219T0020Z-S02",
+      "locator": "Abstract; case previews",
+      "evidence_kind": "reported abandonment and alternative explanations",
+      "observation": "The researchers examined nine discontinued services: five academic, one public and three consortial. They report funding as the leading reason among those cases, followed by low volume. They also report staffing, software and differences between partner institutions as reasons.",
+      "interpretation": "Closing a service is not a technical failure alone. A restart intention needs different evidence from a restart.",
+      "limits": "Closed cases were selected on the outcome; decision-maker reports cannot establish likelihood of closure for other libraries.",
+      "context": "Academic, public or consortium library reference",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "organisational case research"
+      ],
+      "activities": [
+        "service evaluation",
+        "research support"
+      ],
+      "methods": [
+        "structured interviews",
+        "document review"
+      ],
+      "frameworks_or_combinations": [
+        "virtual reference evaluation"
+      ],
+      "tools": [
+        "project reports"
+      ],
+      "signals": [
+        "abandonment",
+        "organisational barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0020Z-O04",
+      "source_id": "S20261219T0020Z-S03",
+      "locator": "Abstract and introduction",
+      "evidence_kind": "reported sustained use contrast",
+      "observation": "After marketing reportedly changed desk use but not chat, UT San Antonio launched context-sensitive chat and reported 340% more chat questions from 2013 to 2014, with later growth as staffing increased.",
+      "interpretation": "A viable alternative existed in another setting; volume alone does not distinguish uptake from who benefited and whether their questions were resolved.",
+      "limits": "Bundled interface, staffing and time changes prevent attributing growth to one element. Data on patrons who declined or never saw prompts not verified.",
+      "context": "Academic, public or consortium library reference",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation"
+      ],
+      "activities": [
+        "service evaluation",
+        "research support"
+      ],
+      "methods": [
+        "before-and-after activity counts"
+      ],
+      "frameworks_or_combinations": [
+        "virtual reference evaluation"
+      ],
+      "tools": [
+        "proactive web chat"
+      ],
+      "signals": [
+        "positive use",
+        "unmeasured outcome"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a non-US library study linking the referral to a verified response, later appointment or recipient outcome, or a head-to-head answer-quality comparison of live chat and desk service."
+}
