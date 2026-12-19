@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2100Z",
+  "scheduled_for": "2026-12-19T21:00:00Z",
+  "recorded_at": "2026-12-19T21:00:55.985Z",
+  "note_path": "rounds/ongoing/2026-12-19/2100Z.md",
+  "status": "evidence",
+  "question": "How can a reader trace a rejected proposal, evidence cited in the decision, and later amendments to the accepted alternative?",
+  "queries": [
+    "Python PEP 722 723 rejected same problem decision rationale competing inline script dependency metadata user changed feedback Python discuss PEP 723 final",
+    "site:peps.python.org PEP 722 723 rejected superseded Python inline script metadata discussion authors decision",
+    "PEP 723 January 8 Brett Cannon no pyproject script separate accepted 40418 82"
+  ],
+  "screened": [
+    "Used the January resolution and packaging-guide history for cross-checking timestamps and amendments, not as independent replications. No package code was run. Tool-support statements and status labels do not establish adoption."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2100Z-S01",
+      "key": "https://peps.python.org/pep-0722/",
+      "url": "https://peps.python.org/pep-0722/",
+      "title": "PEP 722 – Dependency specification for single-file scripts",
+      "type": "proposal record",
+      "reporter_role": "Proposal author and PEP editors",
+      "published": "2023-07-19",
+      "accessed": "2026-12-19",
+      "scope_read": "Header, motivation and rejected-ideas discussion",
+      "access_limit": "Preserved rejected proposal, not a record of all earlier edits",
+      "evidence_chain": "python-peps-722-723-2023-2024",
+      "related_ids": [
+        "S20261219T2100Z-S02",
+        "S20261219T2100Z-S04"
+      ]
+    },
+    {
+      "id": "S20261219T2100Z-S02",
+      "key": "https://peps.python.org/pep-0723/",
+      "url": "https://peps.python.org/pep-0723/",
+      "title": "PEP 723 – Inline script metadata",
+      "type": "proposal record",
+      "reporter_role": "Proposal author, editors and delegate",
+      "published": "2023-08-04",
+      "accessed": "2026-12-19",
+      "scope_read": "Header, rationale, rejected ideas and resolution link",
+      "access_limit": "Current final text rather than a snapshot of the October conditional acceptance",
+      "evidence_chain": "python-peps-722-723-2023-2024",
+      "related_ids": [
+        "S20261219T2100Z-S01",
+        "S20261219T2100Z-S04"
+      ]
+    },
+    {
+      "id": "S20261219T2100Z-S03",
+      "key": "https://discuss.python.org/t/pep-722-and-pep-723-user-study-discussion/34871/",
+      "url": "https://discuss.python.org/t/pep-722-and-pep-723-user-study-discussion/34871/",
+      "title": "PEP 722 and PEP 723 User Study Discussion",
+      "type": "public primary research report and replies",
+      "reporter_role": "User researcher, community participants and proposal authors",
+      "published": "2023-09-27",
+      "accessed": "2026-12-19",
+      "scope_read": "Recruitment profile, concept-test findings and public replies about sample and scope",
+      "access_limit": "Three beginner participants plus educator feedback; no task-performance comparison or prevalence estimate",
+      "evidence_chain": "python-peps-722-723-2023-2024",
+      "related_ids": [
+        "S20261219T2100Z-S04"
+      ]
+    },
+    {
+      "id": "S20261219T2100Z-S04",
+      "key": "https://discuss.python.org/t/pep-722-723-decision/36763",
+      "url": "https://discuss.python.org/t/pep-722-723-decision/36763",
+      "title": "PEP 722/723 decision",
+      "type": "public decision thread",
+      "reporter_role": "Decision delegate and proposal authors",
+      "published": "2023-10-21",
+      "accessed": "2026-12-19",
+      "scope_read": "Opening decision and responses from both authors",
+      "access_limit": "Conditional decision; final specification was published later",
+      "evidence_chain": "python-peps-722-723-2023-2024",
+      "related_ids": [
+        "S20261219T2100Z-S01",
+        "S20261219T2100Z-S02",
+        "S20261219T2100Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2100Z-O01",
+      "source_id": "S20261219T2100Z-S03",
+      "locator": "Opening post; author reply at post 9",
+      "evidence_kind": "reported concept test",
+      "observation": "Three relatively new developers considered both proposals. The study reports that the simpler syntax felt more familiar and the unfamiliar structured syntax did not necessarily rule it out; participants differed on whether they themselves needed a runtime-version field. The researcher explained that two anticipated participants did not complete recruitment.",
+      "interpretation": "A small, scoped study can surface counterexamples to a supposed blocker without establishing which proposal all users prefer.",
+      "limits": "Hypothetical and concept feedback, no successful script handoff or prevalence measured; beginners were deliberately selected.",
+      "context": "Open Python packaging standards process",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "standards governance"
+      ],
+      "activities": [
+        "recruit target users",
+        "compare concepts",
+        "clarify sample"
+      ],
+      "methods": [
+        "exploratory sessions",
+        "concept testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Python Enhancement Proposals archive",
+        "Python Discourse"
+      ],
+      "signals": [
+        "contradictory reactions",
+        "bounded sample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2100Z-O02",
+      "source_id": "S20261219T2100Z-S04",
+      "locator": "Opening decision and replies by both authors",
+      "evidence_kind": "documented decision and acknowledgment",
+      "observation": "The delegate cited the user study when treating the learning burden of structured syntax as manageable, alongside documentation and tooling considerations. Both authors responded publicly; the rejected proposal's author acknowledged the decision and discussed transition costs.",
+      "interpretation": "This is a trace of qualitative evidence entering a decision, not evidence that the study alone determined it or that both authors agreed with every condition.",
+      "limits": "One named decision; later implementations and workflow effects were not checked.",
+      "context": "Open Python packaging standards process",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "standards governance"
+      ],
+      "activities": [
+        "weigh evidence",
+        "record decision",
+        "acknowledge decision"
+      ],
+      "methods": [
+        "decision-record reading",
+        "public reply comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Python Enhancement Proposals archive",
+        "Python Discourse"
+      ],
+      "signals": [
+        "recipient cites research",
+        "other decision reasons"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2100Z-O03",
+      "source_id": "S20261219T2100Z-S02",
+      "locator": "Headers of PEPs 722 and 723; final resolution; history in packaging guide",
+      "evidence_kind": "documented supersession and later amendment",
+      "observation": "The archive retains PEP 722 as rejected and explicitly superseded by PEP 723, and PEP 723 links back as its replacement. The October decision was conditional; the January final version retained structured inline metadata but renamed the block and dropped the proposed run table.",
+      "interpretation": "A stable cross-link tells readers what replaced an item; dated decision records distinguish conditions at one point from what ended up in the final specification.",
+      "limits": "This was replacement, not a claim that the competing texts were merged. Archive status is not a measure of adoption.",
+      "context": "Open Python packaging standards process",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "standards governance"
+      ],
+      "activities": [
+        "preserve rejected proposal",
+        "link replacement",
+        "finalize amendment"
+      ],
+      "methods": [
+        "document/version comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Python Enhancement Proposals archive",
+        "Python Discourse"
+      ],
+      "signals": [
+        "supersession provenance",
+        "provisional vs final"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek another decision record where the same recipient explicitly explains which qualitative result changed a criterion, not merely which option they voted for."
+}
