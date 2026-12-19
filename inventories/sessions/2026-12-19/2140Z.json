@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2140Z",
+  "scheduled_for": "2026-12-19T21:40:00Z",
+  "recorded_at": "2026-12-19T21:41:01.530Z",
+  "note_path": "rounds/ongoing/2026-12-19/2140Z.md",
+  "status": "evidence",
+  "question": "How do studies estimate the work of public research partners and staff without mistaking missing records for zero time or zero cost?",
+  "queries": [
+    "patient public involvement in research trial measured time researchers patient partners hours costs log public involvement cost case study UK reimbursement study",
+    "community based participatory research study recorded hours community partners researcher costs time log compensation comparison research project time burden"
+  ],
+  "screened": [
+    "Cost accounts of research subject recruitment were screened out: this session concerns public contributors working with research teams, not recruited study subjects. Neither retained study tests retention caused by a change in compensation. No current pay guidance inferred."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2140Z-S01",
+      "key": "doi:10.3310/hsdr02360",
+      "url": "https://uwe-repository.worktribe.com/OutputFile/811194",
+      "title": "Public involvement in research: assessing impact through a realist evaluation",
+      "type": "research report",
+      "reporter_role": "Evaluation team collecting researcher and research-partner resource records",
+      "published": "2014-10",
+      "accessed": "2026-12-19",
+      "scope_read": "Economic methods and analysis, Tables 4–6, discussion and resource diary instructions",
+      "access_limit": "Two-week snapshot; some partner information supplied by staff; projections are not paid totals",
+      "evidence_chain": "evans-et-al-2014-public-involvement",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2140Z-S02",
+      "key": "doi:10.1186/s40900-018-0100-8",
+      "url": "https://researchinvolvement.biomedcentral.com/track/pdf/10.1186/s40900-018-0100-8",
+      "title": "The extent, quality and impact of patient and public involvement in primary care research: a mixed methods study",
+      "type": "journal article",
+      "reporter_role": "Primary-care researchers auditing records and surveying investigators",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Figure 3, report vs plan comparison, and financial costs section",
+      "access_limit": "Incomplete annual and final reports; small investigator survey; no longitudinal partner time logs",
+      "evidence_chain": "blackburn-et-al-2018-involvement-audit",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2140Z-O01",
+      "source_id": "S20261219T2140Z-S01",
+      "locator": "Economic methods; completed resource logs, pp. 82–83",
+      "evidence_kind": "documented cost method and coverage",
+      "observation": "The team used resource diaries for a two-week snapshot and priced reported time separately from expenditure. It received four directly completed public-partner diaries; some other partner information came via researchers and two cases had no partner nominee.",
+      "interpretation": "A staff record of a partner's costs is a proxy, not the same evidence as a partner's own record. Short captured periods and projected annual totals should stay separate.",
+      "limits": "Small selected set; a nominated partner is not representative of all contributors. The snapshot can miss sporadic or seasonal work.",
+      "context": "Eight UK public research involvement case studies",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "public involvement evaluation"
+      ],
+      "activities": [
+        "log team and partner activity",
+        "estimate costs",
+        "project to longer period"
+      ],
+      "methods": [
+        "resource diaries",
+        "case comparison",
+        "cost projection"
+      ],
+      "frameworks_or_combinations": [
+        "realist evaluation",
+        "economic resource costing"
+      ],
+      "tools": [
+        "resource diary",
+        "support helpline"
+      ],
+      "signals": [
+        "partner-side missingness",
+        "modeled vs cash cost"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2140Z-O02",
+      "source_id": "S20261219T2140Z-S01",
+      "locator": "Economic analysis, pp. 83–84",
+      "evidence_kind": "reported activity and funding consequence",
+      "observation": "Staff work included preparing papers, processing expenses, writing notes and following up, while partners prepared and attended meetings and wrote updates. In one case the team sought extra grant money for planned partner travel after the original grant underestimated resources.",
+      "interpretation": "The labor of enabling involvement extends beyond meeting attendance, and the budget can omit activities that happen later.",
+      "limits": "Reported within a study of selected projects; not a current pay benchmark or proof that extra funding was awarded.",
+      "context": "Eight UK public research involvement case studies",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "public involvement evaluation"
+      ],
+      "activities": [
+        "prepare",
+        "coordinate travel",
+        "reimburse",
+        "report back"
+      ],
+      "methods": [
+        "resource logs",
+        "case interviews"
+      ],
+      "frameworks_or_combinations": [
+        "realist evaluation",
+        "economic resource costing"
+      ],
+      "tools": [
+        "grant budgets",
+        "meeting records"
+      ],
+      "signals": [
+        "coordination work",
+        "budget mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2140Z-O03",
+      "source_id": "S20261219T2140Z-S02",
+      "locator": "Figure 3; The financial costs of PPI",
+      "evidence_kind": "recorded missingness and reported difficulty",
+      "observation": "Of 179 projects, the plan-to-report comparison was unclear for 44. Separately, seven of 15 surveyed principal investigators reported difficulty providing public-involvement costs, and free text indicated a lack of cost records.",
+      "interpretation": "A blank report cannot reliably distinguish no involvement from unreported involvement. Researcher cost recall is not a substitute for partner-side time logs.",
+      "limits": "Documentation audit plus small investigator sample; incomplete projects can have activities pending, and the reported costs were not independently reconstructed.",
+      "context": "UK primary care research portfolio",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "public involvement evaluation"
+      ],
+      "activities": [
+        "audit plans vs reports",
+        "survey investigators"
+      ],
+      "methods": [
+        "document audit",
+        "investigator questionnaire"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "grant applications",
+        "annual/final reports"
+      ],
+      "signals": [
+        "missing rather than zero",
+        "different denominators"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a comparison that tracks the same types of contributors before and after a compensation or support change, including unpaid preparation and those who withdraw."
+}
