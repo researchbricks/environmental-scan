@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2200Z",
+  "scheduled_for": "2026-12-19T22:00:00Z",
+  "recorded_at": "2026-12-19T22:00:50.599Z",
+  "note_path": "rounds/ongoing/2026-12-19/2200Z.md",
+  "status": "evidence",
+  "question": "What happens to amateur astronomy observations after submission, and what provenance is needed to reuse or recalibrate them?",
+  "queries": [
+    "site:aavso.org observer story variable star collaboration professional amateur campaign observing workflow",
+    "site:britastro.org variable star observers campaign analysis notes members observing reports",
+    "amateur variable star archive duplicate observations AAVSO BAA light curves systematic telescope filter combined visual photometric observations attribution paper variable star",
+    "CG Draconis Maxim Usatov Shears amateur variable stars 2023 observations dataset excluded data sampling coverage",
+    "Usatov Shears CG Dra eclipsing dwarf nova light curve 2023 doi data archival 2005 31 outbursts"
+  ],
+  "screened": [
+    "Used AAVSO observer and methods pages to locate practice contexts and followed a BAA campaign profile to its paper, not counted as a replication. Historical service descriptions are not current interoperability tests. No observation archives were exported or independently compared."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2200Z-S01",
+      "key": "https://britastro.org/forums/topic/where-do-the-observations-go",
+      "url": "https://britastro.org/forums/topic/where-do-the-observations-go",
+      "title": "Where do the observations go?",
+      "type": "professional-amateur forum discussion",
+      "reporter_role": "Contributing observer and BAA database manager",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Question and database manager’s reply; related moderator comments",
+      "access_limit": "Historical operational testimony; no row-level cross-repository test",
+      "evidence_chain": "baa-photometry-archive-provenance",
+      "related_ids": [
+        "S20261219T2200Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T2200Z-S02",
+      "key": "https://britastro.org/2019/enhancements-to-the-baa-photometry-database",
+      "url": "https://britastro.org/2019/enhancements-to-the-baa-photometry-database",
+      "title": "Enhancements to the BAA Photometry Database",
+      "type": "practitioner release note",
+      "reporter_role": "BAA photometry database manager",
+      "published": "2019-01-13",
+      "accessed": "2026-12-19",
+      "scope_read": "Historic-observation recalculation section and TZ And example",
+      "access_limit": "One demonstration; no independent check of physical brightness or how often metadata is missing",
+      "evidence_chain": "baa-photometry-archive-provenance",
+      "related_ids": [
+        "S20261219T2200Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T2200Z-S03",
+      "key": "doi:10.1002/asna.20220113",
+      "url": "https://arxiv.org/abs/2301.05870",
+      "title": "Outburst Behaviour of the Dwarf Nova CG Draconis",
+      "type": "research article and author preprint",
+      "reporter_role": "Campaign observers and analysts",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "Open preprint §2.1, Figure 1 and acknowledgments; journal DOI cross-check",
+      "access_limit": "Analytic corpus not independently reconstructed; archive overlap and completeness not checked",
+      "evidence_chain": "usatov-shears-2023-cg-draconis",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2200Z-O01",
+      "source_id": "S20261219T2200Z-S01",
+      "locator": "Observer question and database manager reply",
+      "evidence_kind": "reported experience and practice",
+      "observation": "A long-time contributor asked how submitted observations were used. The database manager described quarterly copies to AAVSO, reported that researchers commonly downloaded records without direct contact, and said the BAA retained chart and comparison-star detail beyond the shared representation.",
+      "interpretation": "A contributor may not see reuse even when it happens, and an external copy need not carry every field from the archive of origin.",
+      "limits": "Historical thread; no views or downloads linked to an individual record, no claim of current parity.",
+      "context": "Amateur astronomy contribution and photometry archive",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "participatory research"
+      ],
+      "activities": [
+        "submit observation",
+        "mirror archive",
+        "reuse data"
+      ],
+      "methods": [
+        "practitioner account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA database",
+        "AAVSO archive"
+      ],
+      "signals": [
+        "reuse visibility",
+        "partial metadata transfer"
+      ],
+      "technology_maturity": "deployed practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2200Z-O02",
+      "source_id": "S20261219T2200Z-S02",
+      "locator": "Recalculation section; TZ And example",
+      "evidence_kind": "reported feature and demonstration",
+      "observation": "The archive manager showed a light-curve dip around a chart change disappearing when historical observations were recalculated with modern comparison-star magnitudes. Some rows cannot be recalculated if reference stars are absent from the newer chart.",
+      "interpretation": "The original and recalculated values are versions of related evidence, not independent observations. A stable time index is not enough to reproduce the calibration.",
+      "limits": "One example and a maintainer account; does not show recalculation improves all curves.",
+      "context": "Amateur astronomy contribution and photometry archive",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "participatory research"
+      ],
+      "activities": [
+        "preserve reference chart",
+        "recalculate observations",
+        "compare series"
+      ],
+      "methods": [
+        "side-by-side curve comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA light-curve tools",
+        "comparison-star chart"
+      ],
+      "signals": [
+        "original vs derived",
+        "partial recalculability"
+      ],
+      "technology_maturity": "deployed practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2200Z-O03",
+      "source_id": "S20261219T2200Z-S03",
+      "locator": "§2.1, Figure 1 and acknowledgments",
+      "evidence_kind": "documented research use",
+      "observation": "The campaign paper presents 27,436 observations over about 195 days and 106 recorded eclipses. Most measurements came from the authors’ telescope, with added observations from named BAA contributors. The authors describe selection, quality checks and submission to both BAA and AAVSO archives.",
+      "interpretation": "A published use trace can credit contributing observers without implying equal contribution, continuous coverage or two independent datasets.",
+      "limits": "No row-level comparison of what the authors submitted to the two repositories or every campaign contribution.",
+      "context": "British Astronomical Association 2022 CG Draconis campaign",
+      "regions": [
+        "Spain",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "participatory research"
+      ],
+      "activities": [
+        "collect photometry",
+        "quality-check",
+        "combine contributions",
+        "publish analysis"
+      ],
+      "methods": [
+        "campaign observation",
+        "photometric quality review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA and AAVSO archives"
+      ],
+      "signals": [
+        "directly documented use",
+        "shared source duplication risk"
+      ],
+      "technology_maturity": "deployed practice",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a public example in which one submitted record appears at two archival destinations and a downstream researcher shows how they detect a copy, a recalibration or a genuinely independent observation."
+}
