@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0450Z",
+  "scheduled_for": "2026-12-19T04:50:00Z",
+  "recorded_at": "2026-12-19T04:50:27.228Z",
+  "note_path": "rounds/ongoing/2026-12-19/0450Z.md",
+  "status": "evidence",
+  "question": "How do volunteer litter surveys tell the difference between inconsistent observers and objects that are systematically harder to see?",
+  "queries": [
+    "citizen science beach litter cleanup survey volunteers protocol compare trained observers classifications marine litter empirical monitoring misclassification study"
+  ],
+  "screened": [
+    {
+      "candidate": "Australian marine debris researcher/volunteer comparison",
+      "reason": "Useful contrast across routines, not counted from the article preview."
+    },
+    {
+      "candidate": "Ten-year British beach litter assessment",
+      "reason": "Outcome and coverage lead, not read in context for this method comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0450Z-S01",
+      "key": "doi:10.1007/s10661-026-16194-0",
+      "url": "https://link.springer.com/article/10.1007/s10661-026-16194-0",
+      "title": "Data quality remains consistent between volunteer scientific background, training, and experience levels, whilst single-use pollution detectability varies in Trash Free Trails citizen science surveys",
+      "reporter_role": "Jasmine Scott-Dickins and colleagues, field-method researchers",
+      "published": "2026",
+      "scope_read": "Methods, activities, group comparisons, detectability and site/season limits",
+      "access_limit": "Small self-selected volunteer groups; seeded transects at one site and period; no equivalence claim",
+      "evidence_chain": "trash-free-trails-wales-volunteer-measurement",
+      "type": "primary field-method evaluation",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0450Z-S02",
+      "key": "https://marinedebris.noaa.gov/monitoring/examining-observer-bias-marine-debris-data-collected-citizen-scientists",
+      "url": "https://marinedebris.noaa.gov/monitoring/examining-observer-bias-marine-debris-data-collected-citizen-scientists",
+      "title": "Examining Observer Bias in Marine Debris Data Collected by Citizen Scientists",
+      "reporter_role": "NOAA Marine Debris Program and University of Washington COASST field trial team",
+      "published": null,
+      "scope_read": "Official project account of seeded trials, comparisons and updated protocol; last updated March 2026",
+      "access_limit": "Does not publish effect sizes or an independent subsequent data-quality evaluation on this page",
+      "evidence_chain": "noaa-coasst-shoreline-observer-trials",
+      "type": "primary field-method evaluation",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0450Z-O01",
+      "source_id": "S20261219T0450Z-S01",
+      "locator": "Methods and background/training results",
+      "evidence_kind": "primary methods evaluation",
+      "observation": "In Wales, 20 volunteers in four groups took part in the main group comparisons. Two additional participants contributed to detection analysis. The authors report no statistically significant effect of experience, scientific background or online training on the measured survey outcomes.",
+      "interpretation": "This local experiment did not establish that adding training changes performance, which is not the same as proving equivalence.",
+      "limits": "Small cells, self-selected groups and one season; no broad causal comparison of all training types.",
+      "context": "Volunteer litter monitoring",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "field methods evaluation"
+      ],
+      "activities": [
+        "checking measurement and detection"
+      ],
+      "methods": [
+        "seeded transect and categorisation exercise"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "volunteer protocol"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0450Z-O02",
+      "source_id": "S20261219T0450Z-S01",
+      "locator": "Detection findings and limitations",
+      "evidence_kind": "primary methods evaluation",
+      "observation": "Detectability varied by item type across the seeded tasks. The authors note the autumn forest floor may make some items harder to find.",
+      "interpretation": "Even consistent classification among observers cannot repair missing objects that nobody notices.",
+      "limits": "One site, season and mock setting; no correction estimate for the wider real-world data.",
+      "context": "Volunteer litter monitoring",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "field methods evaluation"
+      ],
+      "activities": [
+        "checking measurement and detection"
+      ],
+      "methods": [
+        "comparison with seeded item inventory"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "known reference set"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0450Z-O03",
+      "source_id": "S20261219T0450Z-S02",
+      "locator": "Field trial and protocol changes",
+      "evidence_kind": "primary methods evaluation",
+      "observation": "NOAA and COASST varied walking patterns and one, two or three active observers, using known amounts of litter in Washington shoreline tests. NOAA says it simplified walking patterns and limited active searchers in its updated protocol.",
+      "interpretation": "Checking the process against a known set led to a nonsoftware workflow revision.",
+      "limits": "Official project report, not a published effect size or verified improvement in subsequent routine records.",
+      "context": "Volunteer litter monitoring",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "field methods evaluation"
+      ],
+      "activities": [
+        "checking measurement and detection"
+      ],
+      "methods": [
+        "staged shoreline field trial"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "known reference set",
+        "shoreline protocol"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for multi-site, post-protocol-update results that ask whether detection of less visible categories actually improved during real surveys."
+}
