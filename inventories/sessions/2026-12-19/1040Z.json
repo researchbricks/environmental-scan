@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1040Z",
+  "scheduled_for": "2026-12-19T10:40:00Z",
+  "recorded_at": "2026-12-19T10:40:54.557Z",
+  "note_path": "rounds/ongoing/2026-12-19/1040Z.md",
+  "status": "evidence",
+  "question": "What do type designers learn by changing the text used to test a font, and what is still unproven about real reading?",
+  "queries": [
+    "type designers practitioners blog collaborative font testing field notes type specimen typography script community type design letters unfamiliar reader project",
+    "typography type design community blog typeface testing actual reading children prototype field multilingual legibility feedback practitioner",
+    "sign painters lettering community workshop archive practitioners restoration lettering historical signage documentation blog",
+    "low vision children typeface reading same preferred typeface tests reading speed Ann Bessemans Matilda empirical design testing"
+  ],
+  "screened": [
+    {
+      "candidate": "Sign-painting guild and archive articles",
+      "reason": "Exploratory venues surfaced but not followed after pivoting to controlled and self-directed text proofs."
+    },
+    {
+      "candidate": "Font preference intervention index entry",
+      "reason": "Not retained without inspecting full methods; no clinical or accessibility recommendation inferred."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1040Z-S01",
+      "key": "https://www.smashingmagazine.com/2019/01/designing-handwriting-modern-digital-font/",
+      "url": "https://www.smashingmagazine.com/2019/01/designing-handwriting-modern-digital-font/",
+      "title": "Designing A Font Based On Old Handwriting",
+      "type": "firsthand design article",
+      "reporter_role": "Type designer reporting own work on P22 Marcel Script",
+      "published": "2019-01",
+      "accessed": "2026-12-19",
+      "scope_read": "Public article's source-to-glyph examples and Test As You Go section",
+      "access_limit": "Designer observation only; no external reading or language validation",
+      "evidence_chain": "p22-marcel-script-designer-proofing",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1040Z-S02",
+      "key": "https://www.typoday.in/2014/spk_papers14/bessemans_ann-typo14.pdf",
+      "url": "https://www.typoday.in/2014/spk_papers14/bessemans_ann-typo14.pdf",
+      "title": "Matilda: A Typeface for Children with Low Vision",
+      "type": "conference paper reporting design research",
+      "reporter_role": "Ann Bessemans, type designer and legibility researcher",
+      "published": "2014",
+      "accessed": "2026-12-19",
+      "scope_read": "PDF §§2–7, experimental and qualitative design, note 9, reported results and development statement",
+      "access_limit": "Conference summary of specific tasks; final typeface in development at publication, no independent current test",
+      "evidence_chain": "bessemans-matilda-typoday-2014",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1040Z-O01",
+      "source_id": "S20261219T1040Z-S01",
+      "research_types": [
+        "practice-led design research",
+        "typographic evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "different evidence channels in type testing"
+      ],
+      "technology_maturity": "prototype",
+      "locator": "Test As You Go",
+      "evidence_kind": "firsthand designer observation",
+      "observation": "The designer describes previewing the handwritten-source font before the alphabet was complete and using sample text in a language unfamiliar to the designer; unusual combinations made uneven shapes or spacing easier for the designer to notice.",
+      "interpretation": "Changing a test stimulus can reveal defects an experienced maker overlooks. This is a useful local proofing technique, not evidence that native readers find the text legible.",
+      "limits": "One reported workflow, no reader sample or measured change in recognition.",
+      "context": "Commercial lettering-to-typeface design",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "proofing",
+        "iterating glyphs"
+      ],
+      "methods": [
+        "partial prototype",
+        "visual comparison"
+      ],
+      "tools": [
+        "printed specimens",
+        "screen previews"
+      ],
+      "signals": [
+        "existing workaround",
+        "narrow evidence"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1040Z-O02",
+      "source_id": "S20261219T1040Z-S02",
+      "research_types": [
+        "practice-led design research",
+        "typographic evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "different evidence channels in type testing"
+      ],
+      "technology_maturity": "prototype",
+      "locator": "§5, note 9 and Figs. 1–2",
+      "evidence_kind": "documented mixed-method design",
+      "observation": "The study used briefly shown nonwords and error counts for a constrained decoding check. In a separate component, beginning readers ranked print specimens and discussed their judgments with the designer.",
+      "interpretation": "Removing meaning helps isolate a decoding task; preference and dialogue add a different view. Neither is identical to normal reading of a page.",
+      "limits": "Specified recruiting settings and beginning readers for this study; no general outcome claim for other tasks or users.",
+      "context": "Type research with beginning readers recruited in Belgium and the Netherlands",
+      "regions": [
+        "Belgium",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "measuring decoding",
+        "eliciting preferences"
+      ],
+      "methods": [
+        "brief screen presentation",
+        "printed specimen ranking",
+        "dialogue"
+      ],
+      "tools": [
+        "computer presentation",
+        "printouts"
+      ],
+      "signals": [
+        "method combination",
+        "scope limit"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1040Z-O03",
+      "source_id": "S20261219T1040Z-S02",
+      "research_types": [
+        "practice-led design research",
+        "typographic evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "different evidence channels in type testing"
+      ],
+      "technology_maturity": "prototype",
+      "locator": "§§6–7, Matilda development statement",
+      "evidence_kind": "reported design transfer and unresolved test",
+      "observation": "The report says existing-font and variant comparisons informed the Matilda design along with designer judgment. It describes the resulting family as still in development and ready for further legibility research.",
+      "interpretation": "Evidence guiding parameters and evidence verifying a new combined design should remain separately attributable.",
+      "limits": "No completed final-product validation established by this paper; no advice to choose a font for any reader.",
+      "context": "Research-informed font development",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "transferring evidence to design",
+        "reporting next evaluation"
+      ],
+      "methods": [
+        "parameter comparison",
+        "iterative design"
+      ],
+      "tools": [
+        "font prototypes"
+      ],
+      "signals": [
+        "evidence gap",
+        "reported design outcome"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a type design team that later tested the released font both in a controlled decoding task and in ordinary use, with the original benchmark retained."
+}
