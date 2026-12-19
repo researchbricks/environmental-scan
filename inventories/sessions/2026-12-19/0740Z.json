@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0740Z",
+  "scheduled_for": "2026-12-19T07:40:00Z",
+  "recorded_at": "2026-12-19T07:40:48.190Z",
+  "note_path": "rounds/ongoing/2026-12-19/0740Z.md",
+  "status": "evidence",
+  "question": "What can a second multilingual listener recover from research audio, and which limits originate in the interview rather than the transcript?",
+  "queries": [
+    "multilingual qualitative interview interpreter role audio translated transcript errors original bilingual transcript empirical same interviews qualitative analysis study",
+    "interprète entretien recherche qualitative traduction données analyse comparaison retranscription bilingue étude terrain interprète recherche",
+    "Cambridge Tong Sims-Gould S0714980820000100 published online 2020 date five languages"
+  ],
+  "screened": [
+    {
+      "candidate": "Working With Asian Language Interpreters in Qualitative Research",
+      "url": "https://doi.org/10.1177/1049732318809352",
+      "reason": "Located as a possible next comparison; did not inspect the full study here."
+    },
+    {
+      "candidate": "French-language interpreting-methods overview",
+      "reason": "Located as context; not used in place of original comparative cases."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0740Z-S01",
+      "key": "doi:10.1186/1471-2458-5-71",
+      "url": "https://link.springer.com/article/10.1186/1471-2458-5-71",
+      "title": "International public health research involving interpreters: a case study from Bangladesh",
+      "type": "peer-reviewed field methods case",
+      "reporter_role": "Pitchforth and van Teijlingen, study interviewer and research author",
+      "published": "2005-06-28",
+      "accessed": "2026-12-19",
+      "scope_read": "Case report, changes to interpreting model, transcription comparison, discussion",
+      "access_limit": "Researcher field notes and report only; no raw recordings accessed or participant information extracted",
+      "evidence_chain": "pitchforth-bangladesh-interpreter-case",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0740Z-S02",
+      "key": "doi:10.1017/s0714980820000100",
+      "url": "https://www.cambridge.org/core/journals/canadian-journal-on-aging-la-revue-canadienne-du-vieillissement/article/conducting-a-mixedmethods-study-with-older-adults-in-five-languages-lessons-from-the-field/9623AE896A287D10D43B4C17A96A4C98",
+      "title": "Conducting a Mixed-Methods Study with Older Adults in Five Languages: Lessons from the Field",
+      "type": "peer-reviewed research methods note",
+      "reporter_role": "Tong and Sims-Gould, mixed-methods study team",
+      "published": "2020-06-19",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher PDF pp. 325–328, Wave 2, transcription QA, team roles and Figure 3; publisher listing verified date",
+      "access_limit": "Subset QA reported by authors; underlying audio, transcripts and coding not accessed",
+      "evidence_chain": "tong-sims-gould-vancouver-mobility-five-languages",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0740Z-O01",
+      "source_id": "S20261219T0740Z-S01",
+      "locator": "Case study and Transcribing, interpreting and translating",
+      "evidence_kind": "reported field adaptation and comparison",
+      "observation": "The researcher adapted the interview to give the interpreter a more active role and reported better flow but less control. A separate bilingual interpreter transcribed four taped interviews; comparison with the study interpreter's English versions found differences in specificity and emphasis, though the team judged them similar enough for its study.",
+      "interpretation": "Separate how questions and rapport shape what was said from how recorded content is rendered later. A second version can flag meaning shifts without being an absolute reference.",
+      "limits": "Small subset, researcher-reported judgment, no general accuracy rate or coding replication; cannot recover what was not asked.",
+      "context": "Bangladesh field research on experiences of public health services",
+      "regions": [
+        "Bangladesh"
+      ],
+      "languages": [
+        "Bengali",
+        "English"
+      ],
+      "research_types": [
+        "cross-language research",
+        "qualitative field methods"
+      ],
+      "activities": [
+        "interviewing",
+        "checking translation"
+      ],
+      "methods": [
+        "field notes",
+        "paired translation comparison"
+      ],
+      "frameworks_or_combinations": [
+        "interpreted interview and bilingual audio check"
+      ],
+      "tools": [
+        "audio recording",
+        "English translations"
+      ],
+      "signals": [
+        "method adaptation",
+        "meaning discrepancy"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0740Z-O02",
+      "source_id": "S20261219T0740Z-S02",
+      "locator": "Wave 2 and Including the Interpreters as Co-researchers, pp. 326–327",
+      "evidence_kind": "reported practice",
+      "observation": "The authors describe interpreters maintaining their more formal role in seated interviews but initiating questions and discussions in walks. They also report budgeting paid pre-reading and meeting with interpreters in advance.",
+      "interpretation": "The relevant research role varies within a project. Treat who asked a question as provenance, not simply as a property of the transcript's language.",
+      "limits": "No experimental estimate that the mode itself caused the difference, or that more participation improved the data.",
+      "context": "Vancouver community mobility study with seated and optional walking interviews",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin",
+        "Punjabi",
+        "Hindi"
+      ],
+      "research_types": [
+        "cross-language research",
+        "qualitative field methods"
+      ],
+      "activities": [
+        "field interviewing",
+        "research team preparation"
+      ],
+      "methods": [
+        "seated interview",
+        "walking interview",
+        "team briefing"
+      ],
+      "frameworks_or_combinations": [
+        "interpreted interview and bilingual audio check"
+      ],
+      "tools": [
+        "interview guide",
+        "multilingual audio"
+      ],
+      "signals": [
+        "role change",
+        "preparation time"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0740Z-O03",
+      "source_id": "S20261219T0740Z-S02",
+      "locator": "Data Transcription and Analysis, p. 327",
+      "evidence_kind": "reported QA finding",
+      "observation": "The project used an English-only transcriber for interpreted sessions, then had multilingual research assistants not present in the interviews listen to original recordings and review selected transcripts. The paper reports minor omissions and one substantive untranslated passage, which was discussed with the interpreter.",
+      "interpretation": "A polished transcription of interpretation can still omit original-language speech. Bilingual audio review checks a layer beyond written-text quality and can expose scope judgments.",
+      "limits": "Subset check only; no verified all-transcript error rate or proof of effect on analysis. No sensitive example content needed here.",
+      "context": "Vancouver mobility study with multilingual audit and English transcripts",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin",
+        "Punjabi",
+        "Hindi"
+      ],
+      "research_types": [
+        "cross-language research",
+        "qualitative field methods"
+      ],
+      "activities": [
+        "transcription",
+        "quality control"
+      ],
+      "methods": [
+        "audio-to-transcript comparison",
+        "bilingual review"
+      ],
+      "frameworks_or_combinations": [
+        "interpreted interview and bilingual audio check"
+      ],
+      "tools": [
+        "original audio",
+        "English transcripts"
+      ],
+      "signals": [
+        "existing human check",
+        "omission"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a multilingual study where authors re-coded selected passages after finding differences and checked whether a reported result changed."
+}
