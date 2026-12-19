@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1350Z",
+  "scheduled_for": "2026-12-19T13:50:00Z",
+  "recorded_at": "2026-12-19T13:50:39.173Z",
+  "note_path": "rounds/ongoing/2026-12-19/1350Z.md",
+  "status": "evidence",
+  "question": "How did scenario-planning teams distinguish workshop satisfaction, later reuse and proposed follow-up that did not happen?",
+  "queries": [
+    "scenario planning qualitative stakeholder narratives decision use case foresight backcasting actual follow up evaluation city plans workshop policy no impact",
+    "foresight scenario workshop scenario planning stories used decision evaluation case study participants report public primary",
+    "\"sustaining scenarios\" Flint no uptake implementation \"rapid scenario planning\" Blekinge regional impact follow up planning documents"
+  ],
+  "screened": [
+    {
+      "candidate": "Government Futures Toolkit",
+      "url": "https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html",
+      "reason": "Methods guidance; no specific follow-up pattern extracted."
+    },
+    {
+      "candidate": "Toyama backcasting case",
+      "url": "https://doi.org/10.1002/ffo2.141",
+      "reason": "Potential contrasting immediate evaluation, not inspected to outcome depth."
+    },
+    {
+      "candidate": "East African mobility planning framework",
+      "url": "https://doi.org/10.3389/frsc.2025.1706672",
+      "reason": "Separate implementation lead; no individual case or underlying outcome records verified in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1350Z-S01",
+      "key": "doi:10.1007/s11625-026-01863-3",
+      "url": "https://link.springer.com/article/10.1007/s11625-026-01863-3",
+      "title": "Sustaining scenarios: researcher-practitioner reflections on extending research beyond project boundaries",
+      "type": "primary community-engaged follow-up study",
+      "reporter_role": "Flint researchers and community coauthors, including workshop designers and practitioner partners",
+      "published": "2026",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods on paper survey and reflective writing; immediate survey; themes on usable products, decisions and limits; discussion",
+      "access_limit": "13/19 immediate survey; six of eight invited community leaders contributed later accounts; no independent outcome or causal attribution.",
+      "evidence_chain": "flint-scenario-planning-2022-23",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1350Z-S02",
+      "key": "doi:10.3390/su12176928",
+      "url": "https://www.mdpi.com/2071-1050/12/17/6928",
+      "title": "‘Rapid Scenario Planning’ to Support a Regional Sustainability Transformation Vision: A Case Study from Blekinge, Sweden",
+      "type": "primary regional planning case study",
+      "reporter_role": "Research team that designed the workshop and interviewed the regional project manager",
+      "published": "2020",
+      "accessed": "2026-12-19",
+      "scope_read": "Introduction, process rationale, §§3.3.1–3.3.2 and discussion of roles and preparation",
+      "access_limit": "One regional recipient interview, participant survey and researcher reflection; no independent check of resulting policy enactment or costs.",
+      "evidence_chain": "region-blekinge-strukturbild-rapid-scenario",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1350Z-O01",
+      "source_id": "S20261219T1350Z-S01",
+      "locator": "Methods and results: immediate survey; Theme 5",
+      "evidence_kind": "survey responses and reported downstream use",
+      "observation": "Thirteen of 19 attendees returned the immediate paper survey. One year later six of eight invited community leaders supplied written reflections. One later account described using community priorities from the workshops as a lens for evaluating projects.",
+      "interpretation": "An immediate judgement of usefulness and a later account of using a criterion are different observations. Keeping both produces a clearer trail.",
+      "limits": "Later respondents were purposively selected partners and not a matched cohort. No project scoring document or decision counterfactual was examined.",
+      "context": "Community-engaged food-system scenarios in Flint, Michigan.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community-engaged research",
+        "follow-up evaluation"
+      ],
+      "activities": [
+        "facilitation",
+        "evaluation",
+        "handoff"
+      ],
+      "methods": [
+        "paper survey",
+        "reflective writing",
+        "collaborative analysis"
+      ],
+      "frameworks_or_combinations": [
+        "participatory scenario planning",
+        "longitudinal follow-up"
+      ],
+      "tools": [
+        "scenario workbook",
+        "MAXQDA"
+      ],
+      "signals": [
+        "reported use",
+        "selection limit"
+      ],
+      "technology_maturity": "reported reuse",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1350Z-O02",
+      "source_id": "S20261219T1350Z-S01",
+      "locator": "Theme 7: potential next steps and limitations",
+      "evidence_kind": "reported non-implementation",
+      "observation": "A participant reported that an idea for repeating workshops across the community did not take off, despite the workbook being freely available and some community partners being trained. They cited limited capacity and knowledge of how to use the tools.",
+      "interpretation": "Public availability of reusable materials and isolated reuse do not establish that wider replication took place. Organisational capacity can limit it.",
+      "limits": "Reported reason from a participant, not a population survey or direct audit of every partner's ability to run another workshop.",
+      "context": "Same Flint programme, one-year reflections.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "implementation evaluation"
+      ],
+      "activities": [
+        "knowledge transfer",
+        "replication"
+      ],
+      "methods": [
+        "reflective writing"
+      ],
+      "frameworks_or_combinations": [
+        "workbook plus facilitator training"
+      ],
+      "tools": [
+        "public workbook"
+      ],
+      "signals": [
+        "abandoned follow-up",
+        "capacity barrier"
+      ],
+      "technology_maturity": "reported non-implementation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1350Z-O03",
+      "source_id": "S20261219T1350Z-S02",
+      "locator": "§3.3.2 regional project manager interview; Discussion",
+      "evidence_kind": "recipient-reported practice",
+      "observation": "The regional project manager says scenarios fed later stakeholder meetings and helped define a desired direction, with another sustainable scenario retained for exploration. Some workshop survey responses asked for more concrete proposals. The researchers describe substantial preparation for the one-day event.",
+      "interpretation": "A workshop can serve the vision-setting step without supplying an implementation roadmap or reducing overall effort.",
+      "limits": "One recipient interview conducted by the workshop researchers. No later budget, statutory plan, or measured resource change checked.",
+      "context": "Regional sustainable development strategy formation in Blekinge.",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory planning",
+        "case study"
+      ],
+      "activities": [
+        "visioning",
+        "evaluation",
+        "evidence use"
+      ],
+      "methods": [
+        "scenario workshop",
+        "participant survey",
+        "recipient interview"
+      ],
+      "frameworks_or_combinations": [
+        "rapid scenario planning",
+        "ABCD strategic development"
+      ],
+      "tools": [
+        "scenario matrix",
+        "summary report"
+      ],
+      "signals": [
+        "reported reuse",
+        "remaining need"
+      ],
+      "technology_maturity": "reported planning use",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for a recipient-authored strategy or allocation record with a traceable scenario-derived criterion, plus a competing criterion that did not survive."
+}
