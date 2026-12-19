@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0850Z",
+  "scheduled_for": "2026-12-19T08:50:00Z",
+  "recorded_at": "2026-12-19T08:50:33.217Z",
+  "note_path": "rounds/ongoing/2026-12-19/0850Z.md",
+  "status": "evidence",
+  "question": "What work happens between finding a shared materials instrument and actually getting usable access or support?",
+  "queries": [
+    "shared instrumentation facility materials microscopy users survey training access actual survey case study core facility user canceled bookings research resources XRD",
+    "research shared instrumentation facility case study users scheduling staff method development microscopy training qualitative study publication instrument time no show"
+  ],
+  "screened": [
+    {
+      "candidate": "Alabama Materials Institute training page",
+      "reason": "Located as a policy example, not evidence of booking, training or research outcomes."
+    },
+    {
+      "candidate": "Laboratory case reports in biological fields",
+      "reason": "Not retained. Scope limited to non-biological materials research support and organisational processes."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0850Z-S01",
+      "key": "doi:10.17226/11336",
+      "url": "https://www.nationalacademies.org/read/11336/chapter/4",
+      "title": "Midsize Facilities: The Infrastructure for Materials Research — Key Features and Capabilities of Midsize Facilities",
+      "type": "committee report with original questionnaires",
+      "reporter_role": "National Research Council committee reporting facilities and user questionnaires",
+      "published": "2006",
+      "accessed": "2026-12-19",
+      "scope_read": "Chapter 2 user, access, training, outreach and user comments sections",
+      "access_limit": "Historical questionnaire evidence, modest user response and inconsistent definitions across facilities; no current access claims",
+      "evidence_chain": "nrc-materials-midsize-facilities-surveys-2006",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0850Z-S02",
+      "key": "doi:10.1557/mrs.2020.130",
+      "url": "https://doi.org/10.1557/mrs.2020.130",
+      "title": "Shared instrumentation facilities: Benefiting researchers and universities, and sustaining research excellence",
+      "type": "practitioner feature based on workshop and examples",
+      "reporter_role": "Materials research facility leaders synthesizing a 2018 workshop and examples at their institutions",
+      "published": "2020-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Case for shared facilities, operating components, maximising impact, directory example and acknowledgments",
+      "access_limit": "Workshop observations and specific institutional example, not a representative survey or outcome evaluation",
+      "evidence_chain": "nsf-shared-facility-operations-workshop-2018-mrs",
+      "related_ids": [
+        "S20261219T0850Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0850Z-O01",
+      "source_id": "S20261219T0850Z-S01",
+      "locator": "Users and User Comments",
+      "evidence_kind": "questionnaire findings",
+      "observation": "The committee reports users finding facilities through colleagues at conferences and asking for better service discovery. Respondents also emphasised capabilities, proximity and staff advice; the committee notes travel barriers even at facilities without instrument charges.",
+      "interpretation": "Better discovery can make a facility visible while leaving travel, cost or support as the binding barrier.",
+      "limits": "Historical, modest user response and no measured effect of a directory or current travel constraints.",
+      "context": "United States shared instrumentation for materials research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research infrastructure evaluation",
+        "practice report"
+      ],
+      "activities": [
+        "discovering research resources",
+        "assessing access"
+      ],
+      "methods": [
+        "facilities questionnaire",
+        "user questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "shared facility support"
+      ],
+      "tools": [
+        "word of mouth",
+        "conference network"
+      ],
+      "signals": [
+        "discovery concern",
+        "nontechnical barrier"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0850Z-O02",
+      "source_id": "S20261219T0850Z-S01",
+      "locator": "Users: Access, Training and Operating Hours",
+      "evidence_kind": "reported facility arrangements",
+      "observation": "The report distinguishes simple self-directed use, supervised training followed by access, and staff operation of some instruments. It also distinguishes reservation access from proposal-screened use in selected cases.",
+      "interpretation": "Availability, authorisation, ability to carry out the task and support are separate eligibility states, not one calendar field.",
+      "limits": "Arrangements reported across varying facilities; no claim about current policies or instrument operating procedures.",
+      "context": "United States shared instrumentation for materials research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research infrastructure evaluation",
+        "practice report"
+      ],
+      "activities": [
+        "training",
+        "reservation",
+        "staff-operated service"
+      ],
+      "methods": [
+        "institutional questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "shared facility support"
+      ],
+      "tools": [
+        "reservation systems"
+      ],
+      "signals": [
+        "role division",
+        "access boundary"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0850Z-O03",
+      "source_id": "S20261219T0850Z-S02",
+      "locator": "Maximizing impact; acknowledgments; reference 1",
+      "evidence_kind": "reported implementation example",
+      "observation": "The authors describe a national materials research facility directory model inspiring a local UCSB equipment database. They separately describe staff roles in communicating capabilities, training users, and maintaining tools.",
+      "interpretation": "A directory is implemented discovery infrastructure, not evidence that scheduling, training, or interpretation is handled. A staff role may still be essential even if the listings are complete.",
+      "limits": "Examples from workshop participants and authors; no before/after discovery rate. This source cites the earlier NRC report and should not be counted as independent confirmation of its survey.",
+      "context": "United States shared instrumentation for materials research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research infrastructure evaluation",
+        "practice report"
+      ],
+      "activities": [
+        "tool discovery",
+        "support",
+        "maintenance"
+      ],
+      "methods": [
+        "workshop-based reporting",
+        "institutional case"
+      ],
+      "frameworks_or_combinations": [
+        "shared facility support"
+      ],
+      "tools": [
+        "national directory",
+        "local equipment database"
+      ],
+      "signals": [
+        "existing solution",
+        "unverified outcome"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a materials facility with a reported before/after check of a scheduling or support change that distinguishes filled calendar time from usable research output."
+}
