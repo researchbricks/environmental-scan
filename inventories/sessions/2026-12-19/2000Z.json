@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2000Z",
+  "scheduled_for": "2026-12-19T20:00:00Z",
+  "recorded_at": "2026-12-19T20:01:09.295Z",
+  "note_path": "rounds/ongoing/2026-12-19/2000Z.md",
+  "status": "evidence",
+  "question": "In rehearsal, when does replay help investigate a problem, and when is a cue intentionally left responsive to live action?",
+  "queries": [
+    "site:prosoundweb.com live sound festival production practitioner lessons case festival crew",
+    "site:theatrecrafts.com stage management practitioner production theatre research notes experiences",
+    "site:institute-of-theatre-consultants.com practitioners theatre stage management production experiences",
+    "theater stage management coordination ethnography prompt book rehearsal cue records study CSCW live performance",
+    "live performance stage managers handover prompt script situated collaboration rehearsal fieldwork observations stage production cues CSCW"
+  ],
+  "screened": [
+    "Practitioner general-advice pieces and theatre handbooks were used for discovery, not as evidence of actual compliance. Technical console configuration and the original recordings were not collected. The theatre study cites an earlier paper from the same rehearsal process; it was not counted as independent."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2000Z-S01",
+      "key": "https://www.prosoundweb.com/diary-of-a-festival-mixing-monitors-at-meloije-morja-in-sonca-in-slovenija/",
+      "url": "https://www.prosoundweb.com/diary-of-a-festival-mixing-monitors-at-meloije-morja-in-sonca-in-slovenija/",
+      "title": "Diary Of A Festival: Mixing Monitors At Meloije Morja In Sonca In Slovenija",
+      "type": "practitioner trade article",
+      "reporter_role": "Festival monitor engineer describing own work",
+      "published": "2021-10-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Preparation, Setup Day, Rehearsal Day, Performance Day and After The Show",
+      "access_limit": "No raw mixes, notes, independent attendee report or subsequent reuse shown",
+      "evidence_chain": "stefancic-2021-mms-monitor-diary",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2000Z-S02",
+      "key": "doi:10.1007/s10746-023-09672-8",
+      "url": "https://link.springer.com/article/10.1007/s10746-023-09672-8",
+      "title": "Cueing in Theatre: Timing and Temporal Variance in Rehearsals of Scene Transitions",
+      "type": "journal article",
+      "reporter_role": "Researcher observing professional actors and a director",
+      "published": "2023-04-20",
+      "accessed": "2026-12-19",
+      "scope_read": "Data and Method, extracts 1 and 3, Concluding Discussion",
+      "access_limit": "One production; published close analysis of three transitions; all underlying video not inspected",
+      "evidence_chain": "norrthon-2023-riksteatern-scene-transitions",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2000Z-O01",
+      "source_id": "S20261219T2000Z-S01",
+      "locator": "Rehearsal Day",
+      "evidence_kind": "reported experience",
+      "observation": "After a performer complained their monitor sound differed, the engineer could not hear that change via his own pack. They used rehearsal multitrack playback on stage to try the song again. The engineer suspected a volume difference without confirming it.",
+      "interpretation": "Recorded material can support a retest without resolving which link in the listening setup caused the reported difference.",
+      "limits": "Crew member's account only. The recording is not an independent trace of the performer's listening position or device setting.",
+      "context": "Stage monitoring at a televised music festival",
+      "regions": [
+        "Slovenia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner investigation"
+      ],
+      "activities": [
+        "compare reported experience",
+        "replay",
+        "retest with recipient"
+      ],
+      "methods": [
+        "practitioner comparison",
+        "rehearsal replay"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "multitrack",
+        "monitor pack"
+      ],
+      "signals": [
+        "observer vs recipient experience",
+        "cause not verified"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2000Z-O02",
+      "source_id": "S20261219T2000Z-S01",
+      "locator": "After The Show",
+      "evidence_kind": "reported practice",
+      "observation": "The engineer backed up the recordings and wrote a separate technical retrospective explaining the issues and possible remedies for a future edition.",
+      "interpretation": "A reusable package may need both the record and separate notes about what it can demonstrate.",
+      "limits": "Neither next-year use nor transfer to a different crew member was documented.",
+      "context": "Stage monitoring at a televised music festival",
+      "regions": [
+        "Slovenia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner investigation"
+      ],
+      "activities": [
+        "archive",
+        "write retrospective",
+        "prepare handoff"
+      ],
+      "methods": [
+        "practitioner documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "recordings",
+        "technical notes"
+      ],
+      "signals": [
+        "handoff prepared",
+        "reuse unknown"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T2000Z-O03",
+      "source_id": "S20261219T2000Z-S02",
+      "locator": "Data and Method; extracts 1 and 3a–3c; Concluding Discussion",
+      "evidence_kind": "video-ethnographic observation",
+      "observation": "The ensemble chose an actor's visible action over a fixed count or recorded music for one entrance. In another transition the actor did not enter at the agreed instant, but a colleague sustained an onstage action until the entrance. The revised sequence was also seen in later rehearsals and on opening night.",
+      "interpretation": "Keeping the intended sequence can depend on flexibility in execution rather than exact adherence to timestamps.",
+      "limits": "Three illustrated transitions from one production; authors did not test audience judgement or generalize to all crew roles.",
+      "context": "Professional theatre rehearsals at Riksteatern",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "performance research",
+        "video ethnography"
+      ],
+      "activities": [
+        "calibrate cue",
+        "rehearse a transition",
+        "compare later enactment"
+      ],
+      "methods": [
+        "video ethnography",
+        "multimodal conversation analysis"
+      ],
+      "frameworks_or_combinations": [
+        "ethnomethodological conversation analysis"
+      ],
+      "tools": [
+        "CLAN",
+        "ELAN",
+        "multicamera video"
+      ],
+      "signals": [
+        "cue anchored to action",
+        "timing buffer",
+        "retained sequence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a documented transfer to a replacement operator or performer: what they recovered from the cue sheet or replay alone, and what they still had to learn from another person."
+}
