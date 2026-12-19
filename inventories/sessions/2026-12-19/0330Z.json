@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0330Z",
+  "scheduled_for": "2026-12-19T03:30:00Z",
+  "recorded_at": "2026-12-19T03:30:29.761Z",
+  "note_path": "rounds/ongoing/2026-12-19/0330Z.md",
+  "status": "evidence",
+  "question": "How do evaluators distinguish knowing about training, attending it, and giving a reason for not attending?",
+  "queries": [
+    "adult training nonparticipants interviewed study reasons did not attend workplace short course evaluation nonattendees evidence research paid staff",
+    "agricultural extension workshop non participants interviewed attendance constraints programme evaluation farmer training quantitative study"
+  ],
+  "screened": [
+    {
+      "candidate": "Kenya agricultural extension trial",
+      "url": "https://academic.oup.com/erae/article/47/1/95/5259178",
+      "reason": "Useful lead for nonattendance and peer exposure; data and comparison not reviewed in context here."
+    },
+    {
+      "candidate": "OECD low proficiency working paper",
+      "reason": "Different wave; did not pool reports of barriers across instruments."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0330Z-S01",
+      "key": "doi:10.1111/ecin.13111",
+      "url": "https://doi.org/10.1111/ecin.13111",
+      "title": "Informing employees in small and medium-sized firms about training: Results of a randomized field experiment",
+      "reporter_role": "Van den Berg, Dauth, Homrighausen and Stephan, field experiment researchers",
+      "published": "2023",
+      "scope_read": "Abstract, survey and register analysis, Table 3 and discussion of nonparticipants",
+      "access_limit": "The experiment randomly assigns mailings, not reading or attendance; registers do not measure unsubsidized training",
+      "evidence_chain": "wegebaU-brochure-field-experiment",
+      "type": "primary randomized field experiment",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0330Z-S02",
+      "key": "https://www.oecd.org/en/publications/oecd-skills-outlook-2025_26163cd3-en/full-report/how-learning-evolves-across-the-life-course_7abab55b.html",
+      "url": "https://www.oecd.org/en/publications/oecd-skills-outlook-2025_26163cd3-en/full-report/how-learning-evolves-across-the-life-course_7abab55b.html",
+      "title": "How learning evolves across the life course",
+      "reporter_role": "OECD analysts reporting their Survey of Adult Skills analysis",
+      "published": "2025",
+      "scope_read": "Sections 3.6.1 and 3.6.5–6; response definitions and barrier follow-up",
+      "access_limit": "Reported preferences and barriers, not verified lack of opportunity or a causal program comparison",
+      "evidence_chain": "oecd-piaac-2023-adult-learning-demand",
+      "type": "primary survey analysis",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0330Z-O01",
+      "source_id": "S20261219T0330Z-S01",
+      "locator": "Abstract; survey and register results",
+      "evidence_kind": "primary field experiment or follow-up survey",
+      "observation": "The mailing experiment increased awareness of the German training program. The registers did not show a detectable increase in program take-up; surveyed younger employees in the mailing arm reported more participation in other training.",
+      "interpretation": "Information delivered, information remembered and service taken up are different outcomes. A register may be adequate for take-up of its own service but blind to substitution.",
+      "limits": "Participation in unsubsidized training was self-reported rather than visible in the register.",
+      "context": "Adult training in small and medium-sized firms",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "adult learning research"
+      ],
+      "activities": [
+        "measuring awareness and attendance"
+      ],
+      "methods": [
+        "randomized mailing; administrative register and survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "printed brochure",
+        "register"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0330Z-O02",
+      "source_id": "S20261219T0330Z-S01",
+      "locator": "Table 3 panel IV; discussion of nonparticipants",
+      "evidence_kind": "primary field experiment or follow-up survey",
+      "observation": "Workers not training reported financial concerns but also that qualifications were sufficient or that they learned what they needed at work. Time was cited more often by older mailed participants in that follow-up subgroup.",
+      "interpretation": "A participant can report a satisfactory alternative, not just a barrier. Reasons elicited after assignment can also depend on what the person has learned or who remains in the subgroup.",
+      "limits": "Nonattendance is not randomized; subgroup comparisons after the intervention are not general estimates of causal barriers.",
+      "context": "Adult training in small and medium-sized firms",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "adult learning research"
+      ],
+      "activities": [
+        "eliciting reasons"
+      ],
+      "methods": [
+        "follow-up questionnaire"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "survey"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0330Z-O03",
+      "source_id": "S20261219T0330Z-S02",
+      "locator": "§3.6.5 and barrier follow-up",
+      "evidence_kind": "primary survey analysis",
+      "observation": "The 2023 survey asked people whether they wanted training they had not taken. A negative answer among attendees can mean no further unmet demand; among nonattendees it records no stated interest, including the possibility of unrecognized demand. Barrier questions follow stated interest.",
+      "interpretation": "A barrier distribution is conditioned on how the survey asks about interest; a nonparticipant need not have answered the reasons question.",
+      "limits": "Self-reported desire in a survey period, not proof of choice under a real offer or a count of all structural barriers.",
+      "context": "Adult educational participation",
+      "regions": [
+        "Multiple OECD countries"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "adult learning research"
+      ],
+      "activities": [
+        "defining the eligible follow-up"
+      ],
+      "methods": [
+        "survey with conditional items"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "questionnaire"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for a provider that changed how it scheduled or offered training after reaching nonattendees and compared take-up under the new offer."
+}
