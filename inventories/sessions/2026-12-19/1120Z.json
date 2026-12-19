@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1120Z",
+  "scheduled_for": "2026-12-19T11:20:00Z",
+  "recorded_at": "2026-12-19T11:21:02.804Z",
+  "note_path": "rounds/ongoing/2026-12-19/1120Z.md",
+  "status": "evidence",
+  "question": "Reuse of subtitles across different edits of the same recording: what can be recovered, what is deliberately skipped, and who checks the new pairing?",
+  "queries": [
+    "independent translator community blog professional translators research workflow translator terminology practitioner account ProZ ATA",
+    "\"Re-conforming existing subtitles to a new cut\" Zemturis",
+    "subtitle reconform version update saved existing subtitles changed video official case report practitioner manual cue alignment transcript old edit decision",
+    "automatic subtitle realignment different cuts edited video versions subtitles evaluation broadcast matching paper red bee"
+  ],
+  "screened": [
+    {
+      "candidate": "ProZ blog guest article on re-conforming existing subtitles",
+      "url": "https://prozblog.com/",
+      "reason": "Headline prompted the pivot; substantive article and comments not accessible from the returned page; not used as evidence."
+    },
+    {
+      "candidate": "Why Reformatting is the Best Way to Edit Existing Captions and Subtitles",
+      "url": "https://www.3playmedia.com/blog/why-reformatting-is-the-best-way-to-edit-existing-captions-and-subtitles/",
+      "reason": "Read scope distinction between minor edits and reconforming; no named measured case, and generic vendor timing claim excluded."
+    },
+    {
+      "candidate": "Editing automatic captions, University of Edinburgh",
+      "url": "https://information-services.ed.ac.uk/sites/default/files/2025-01/Quick%20Reference%20Card%20for%20editing%20captions%20in%20Media%20Hopper%20Replay.pdf",
+      "reason": "Caption-only versioning on its own does not verify correspondence after a picture edit."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1120Z-S01",
+      "key": "https://protyposis.net/blog/automatic-subtitle-synchronization-for-edited-tv-productions/",
+      "url": "https://protyposis.net/blog/automatic-subtitle-synchronization-for-edited-tv-productions/",
+      "title": "Automatic subtitle synchronization for edited TV productions",
+      "type": "firsthand developer case",
+      "reporter_role": "Mario Guggenberger, developer of the broadcaster prototype",
+      "published": "2021-10-21",
+      "accessed": "2026-12-19",
+      "scope_read": "Problem Description, Existing Solutions, Fingerprinting Algorithm Selection, Prototype and Conclusion.",
+      "access_limit": "Unnamed broadcaster and same evaluation/validation dataset; no quantified independent test or production adoption.",
+      "evidence_chain": "guggenberger-german-broadcaster-reconform-poc",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1120Z-S02",
+      "key": "https://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP323.pdf",
+      "url": "https://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP323.pdf",
+      "title": "Automatic recovery and verification of subtitles for large collections of video clips",
+      "type": "primary broadcaster R&D evaluation",
+      "reporter_role": "Mike Armstrong, BBC Research & Development",
+      "published": "2016-09",
+      "accessed": "2026-12-19",
+      "scope_read": "Background, scope §3, verification §7, results and discussion §§8–10.",
+      "access_limit": "Output rate for a specific historical corpus; not blind viewer assessment or deployment evidence.",
+      "evidence_chain": "bbc-whp323-bitesize-subtitle-recovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1120Z-S03",
+      "key": "https://enuncia.global/a-video-changed-after-subtitling-how-to-scope-the-retiming-work/",
+      "url": "https://enuncia.global/a-video-changed-after-subtitling-how-to-scope-the-retiming-work/",
+      "title": "A video changed after subtitling: how to scope the retiming work",
+      "type": "provider operational guidance",
+      "reporter_role": "Enuncia Global, subtitling and localization provider",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Full article, assessment card and checks before deliverable handoff.",
+      "access_limit": "Proposed workflow; no named case, outcome comparison or verified publication date on page.",
+      "evidence_chain": "enuncia-subtitle-revision-scope-guidance",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1120Z-O01",
+      "source_id": "S20261219T1120Z-S01",
+      "locator": "Problem Description, Existing Solutions and Conclusion",
+      "evidence_kind": "firsthand prototype account",
+      "observation": "The broadcaster previously transferred subtitles manually. The prototype mapped retained segments between versions and could write an edit list or an adjusted subtitle file. The developer notes repeated short clips and cut boundaries as unresolved and says the prototype omitted cut-overlapping text if it would display for less than two seconds.",
+      "interpretation": "A seemingly successful alignment can omit records by design; retained video ranges and omitted cue text are not equivalent outcomes.",
+      "limits": "Prototype evaluated and validated on the same broadcaster data with no quantitative accuracy or audience test in the account.",
+      "context": "Unidentified German public broadcaster working from different cuts.",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied broadcast research"
+      ],
+      "activities": [
+        "reuse",
+        "alignment",
+        "quality review"
+      ],
+      "methods": [
+        "paired-cut comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Aurio",
+        "edit decision list",
+        "EBU-TT"
+      ],
+      "signals": [
+        "workaround",
+        "unresolved edge case"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1120Z-O02",
+      "source_id": "S20261219T1120Z-S02",
+      "locator": "§3; §§7–8, Figure 2 and Table 1",
+      "evidence_kind": "reported corpus test",
+      "observation": "BBC R&D focused automated recovery on clips lifted directly from broadcast. It generated subtitle output meeting its internal checks for 3,508 of 7,509 Bitesize clips (46.7%); some clips passed audio matching but failed text checks.",
+      "interpretation": "A candidate source match and permission to reuse its timed text are separate. A conservative gate can intentionally trade lower coverage for fewer mismatches.",
+      "limits": "Yield is not accuracy or accessibility; thresholds were adjusted on borderline cases and material with new or re-edited content could fail.",
+      "context": "BBC archive-to-web recovery prototype.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied broadcast research"
+      ],
+      "activities": [
+        "archive retrieval",
+        "verification"
+      ],
+      "methods": [
+        "corpus evaluation",
+        "audio and text match"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "archive subtitles",
+        "subtitle recovery prototype"
+      ],
+      "signals": [
+        "existing solution",
+        "coverage limit"
+      ],
+      "technology_maturity": "evaluated prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1120Z-O03",
+      "source_id": "S20261219T1120Z-S03",
+      "locator": "Video-change assessment card; Agree the review boundary; Deliver an identifiable final pair",
+      "evidence_kind": "suggested operational workflow",
+      "observation": "The provider proposes retaining the previous approved picture/subtitle pair, logging old and new locations per change with review owner and language impact, and distinguishing retimed, retranslated and replayed material before delivering a revised pair.",
+      "interpretation": "A small ordinary record could let the next reviewer tell what has actually been checked without treating a partial check as approval of the whole new cut.",
+      "limits": "This is a suggested procedure, not evidence that a team adopted it, saved time or caught more errors.",
+      "context": "Provider guidance for editors, language providers and content owners.",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "workflow design"
+      ],
+      "activities": [
+        "scope revision",
+        "handoff",
+        "playback verification"
+      ],
+      "methods": [
+        "change log",
+        "bounded review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "assessment card",
+        "delivery manifest"
+      ],
+      "signals": [
+        "suggested solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a documented recipient check comparing whole-cut playback with a changed-region review, including whether omitted captions were later caught."
+}
