@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1330Z",
+  "scheduled_for": "2026-12-19T13:30:00Z",
+  "recorded_at": "2026-12-19T13:30:43.087Z",
+  "note_path": "rounds/ongoing/2026-12-19/1330Z.md",
+  "status": "evidence",
+  "question": "What do independent known-event checks and secondary audio review validate in paired field observations?",
+  "queries": [
+    "bird point count simultaneous human observer autonomous acoustic recorder visual detections silent birds missed paired field study",
+    "bird surveys paired audio recorder observer better detection differences visual point count independent reference field study counterexample",
+    "\"Experimental test of birdcall detection\" Yip human autonomous recorder full text broadcast experienced novice"
+  ],
+  "screened": [
+    {
+      "candidate": "Vold et al. tundra bird monitoring",
+      "url": "https://doi.org/10.1002/wsb.785",
+      "reason": "Additional natural comparison, not used without detailed reading."
+    },
+    {
+      "candidate": "Darras et al. paired recorder meta-analysis",
+      "url": "https://doi.org/10.1111/1365-2664.13229",
+      "reason": "Potential overlap with primary projects; not recounted as an independent experiment."
+    },
+    {
+      "candidate": "Method choice shapes bird species lists",
+      "url": "https://doi.org/10.1007/s10661-026-16282-1",
+      "reason": "Related lead on review boundaries; not read to evidence depth."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1330Z-S01",
+      "key": "doi:10.1002/ece3.4775",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.4775",
+      "title": "Experimental test of birdcall detection by autonomous recorder units and by human observers using broadcast",
+      "type": "primary field experiment",
+      "reporter_role": "Isabel Castro et al., ecology and statistics researchers",
+      "published": "2019",
+      "accessed": "2026-12-19",
+      "scope_read": "Experimental design §2.1, results by trials and listening stations, discussion of common limitations",
+      "access_limit": "Known playback events, limited call repertoire and setting; does not detect silent live animals or validate natural field abundance estimates.",
+      "evidence_chain": "castro-nz-birdcall-broadcast",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1330Z-S02",
+      "key": "doi:10.1093/ornithapp/duaf049",
+      "url": "https://academic.oup.com/condor/article/127/4/1/8222742",
+      "title": "Humans outperform Merlin Sound ID in field-based point-count surveys",
+      "type": "primary field comparison",
+      "reporter_role": "Goodman et al., ornithology field study team",
+      "published": "2025-08-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Field and analytical methods, Table 1, same-time device comparison and discussion",
+      "access_limit": "Ten points in one Maine forest, two human observers, several devices/software versions, acoustic review cannot verify visual or inaudible events.",
+      "evidence_chain": "goodman-maine-merlin-paired-2023",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1330Z-O01",
+      "source_id": "S20261219T1330Z-S01",
+      "locator": "§2.1; results and discussion on station effects",
+      "evidence_kind": "controlled field comparison",
+      "observation": "The investigators used a scheduled playback log as a reference for simultaneous human and recorder detection. Both methods struggled at one valley station; recorders had more variation between individual units, and some exceeded the humans on playback detections.",
+      "interpretation": "A reference that is independent of the two listening streams can identify common misses. An alternative device is not automatically an independent coverage layer.",
+      "limits": "Broadcast sound is known to have been emitted, not known to be physically audible at each station. Does not test shared misses of silent birds or field species classification.",
+      "context": "Controlled New Zealand field broadcast for three nocturnal species.",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field ecology",
+        "method validation"
+      ],
+      "activities": [
+        "instrument validation",
+        "field collection"
+      ],
+      "methods": [
+        "known-event playback",
+        "paired observation"
+      ],
+      "frameworks_or_combinations": [
+        "scheduled reference plus two detection streams"
+      ],
+      "tools": [
+        "acoustic recorder",
+        "reference log"
+      ],
+      "signals": [
+        "shared blind spot",
+        "positive counterexample"
+      ],
+      "technology_maturity": "measured field comparison",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1330Z-O02",
+      "source_id": "S20261219T1330Z-S02",
+      "locator": "Analytical methods and Table 1",
+      "evidence_kind": "paired observation with reviewer assessment",
+      "observation": "Across 144 paired counts, observers reported 382 species-by-count detections and Merlin reported 222 before review. A local expert reviewed the audio, but human visual and acoustically unverifiable reports were treated as correct under the study's convention.",
+      "interpretation": "A reviewer can distinguish supported audio detections from some misidentifications, but scoring rules matter when one stream contributes evidence unavailable to the reviewer.",
+      "limits": "Counts are not numbers of individual birds or estimates of recall. Audio review is not an independent census and cannot confirm the accepted visual or inaudible reports.",
+      "context": "Short paired point counts at ten points in one Maine forest.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field ecology",
+        "method validation"
+      ],
+      "activities": [
+        "validation",
+        "data adjudication"
+      ],
+      "methods": [
+        "paired observation",
+        "expert audio review"
+      ],
+      "frameworks_or_combinations": [
+        "field observations plus review of captured audio"
+      ],
+      "tools": [
+        "Merlin Sound ID",
+        "recording",
+        "spectrogram"
+      ],
+      "signals": [
+        "reference coverage limit",
+        "measurement distinction"
+      ],
+      "technology_maturity": "measured field use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1330Z-O03",
+      "source_id": "S20261219T1330Z-S02",
+      "locator": "Results: Differences in Detection Between Devices",
+      "evidence_kind": "measured disagreement",
+      "observation": "At 70 point counts with two devices running concurrently, raw lists differed at 40 counts; after review-based false-positive removals lists still differed at 26.",
+      "interpretation": "Running the same application twice does not guarantee a repeatable field list. The correction step does not turn a single modality into independent ground truth.",
+      "limits": "Several devices and versions were in use; the comparison does not isolate a device, microphone or software cause or enumerate common misses.",
+      "context": "Same Maine field comparison.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field ecology",
+        "method validation"
+      ],
+      "activities": [
+        "repeatability check",
+        "data cleaning"
+      ],
+      "methods": [
+        "concurrent device comparison",
+        "expert review"
+      ],
+      "frameworks_or_combinations": [
+        "parallel capture before and after review"
+      ],
+      "tools": [
+        "Merlin Sound ID",
+        "portable devices"
+      ],
+      "signals": [
+        "disagreement",
+        "residual omissions"
+      ],
+      "technology_maturity": "measured field use",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Look for a study covering non-acoustic presence with an independent reference, or a method that explicitly estimates what two co-located observers both miss."
+}
