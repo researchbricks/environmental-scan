@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0030Z",
+  "scheduled_for": "2026-12-19T00:30:00Z",
+  "recorded_at": "2026-12-19T00:31:26.336Z",
+  "note_path": "rounds/ongoing/2026-12-19/0030Z.md",
+  "status": "evidence",
+  "question": "When inexpensive air sensors leave a controlled test, how do researchers establish which patterns remain usable and which claims do not transfer?",
+  "queries": [
+    "low cost particulate air quality citizen science sensor calibration transfer sites failed humidity study collocation real deployment EPA community primary",
+    "capteurs participatifs particules calibration réseau citoyens co implantation résultats étude France capteurs mobilité air",
+    "\"community\" \"capteurs\" \"mesures participatives\" qualité air Atmo rapport expérimentation microcapteurs mesures",
+    "Madelin \"Quel est ton air\" \"station portative\" 2016 HAL CIST communication pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Southampton author correction",
+      "url": "https://www.nature.com/articles/s41598-020-74312-5",
+      "reason": "Checked an acknowledgement change; same study, not separately counted."
+    },
+    {
+      "candidate": "Maribor personal exposure field test",
+      "url": "https://doi.org/10.1088/2515-7620/ae02ef",
+      "reason": "Full-text route failed; search excerpts not counted."
+    },
+    {
+      "candidate": "Baltimore network calibration",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7480820/",
+      "reason": "Opened route returned only an access challenge; no findings taken from snippets."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0030Z-S01",
+      "key": "doi:10.5194/amt-11-4605-2018",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6781239/",
+      "title": "Long-term evaluation of air sensor technology under ambient conditions in Denver, Colorado",
+      "type": "primary field comparison",
+      "reporter_role": "CAIRSENSE sensor evaluation team",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Study overview, figure captions and conclusions on trends",
+      "access_limit": "Single collocation site for the campaign; comparisons to other cities are not randomly assigned",
+      "evidence_chain": "cairsense-denver-field-2015-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0030Z-S02",
+      "key": "doi:10.1038/s41598-019-43716-3",
+      "url": "https://www.nature.com/articles/s41598-019-43716-3",
+      "title": "Long-term field comparison of multiple low-cost particulate matter sensors in an outdoor urban environment",
+      "type": "primary field comparison",
+      "reporter_role": "Bulot and colleagues, urban monitoring researchers",
+      "published": "2019-05-16",
+      "accessed": "2026-12-19",
+      "scope_read": "Corrected article abstract and methods context; checked 2020 correction scope",
+      "access_limit": "Nearby reference station is not identical to a sensor physically at each school; no dataset rerun",
+      "evidence_chain": "bulot-2019-southampton-schools-sensors",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0030Z-S03",
+      "key": "https://www.academia.edu/70737066/Actes_de_la_conf%C3%A9rence_SAGEO2016_Spatial_Analysis_and_GEOmatics",
+      "url": "https://www.academia.edu/70737066/Actes_de_la_conf%C3%A9rence_SAGEO2016_Spatial_Analysis_and_GEOmatics",
+      "title": "Mesures participatives de l’exposition individuelle à la pollution de l’air",
+      "type": "firsthand conference proceedings case",
+      "reporter_role": "Madelin, Duché and Dupuis, geographers and FabLab collaborators",
+      "published": "2016",
+      "accessed": "2026-12-19",
+      "scope_read": "SAGEO proceedings pp. 508–512, sensor choice and workshop context",
+      "access_limit": "Public copy of author paper; mixed initial tests rather than a longitudinal accuracy or audience-outcome study",
+      "evidence_chain": "madelin-2016-quel-est-ton-air",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0030Z-O01",
+      "source_id": "S20261219T0030Z-S01",
+      "locator": "Conclusions; campaign scope",
+      "evidence_kind": "measured prototype comparisons",
+      "observation": "The Denver team ran nine device types in triplicate alongside reference monitors for more than six months. Same-model devices often tracked one another more closely than they tracked the reference, and long-term field performance was below laboratory comparisons.",
+      "interpretation": "Repeatability across identical units is a different check from accuracy against a reference.",
+      "limits": "The report’s separate city comparisons are not a controlled test of why performance changes.",
+      "context": "Urban environmental measurement research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field validation"
+      ],
+      "activities": [
+        "measurement",
+        "method evaluation"
+      ],
+      "methods": [
+        "replicate measurement",
+        "collocation"
+      ],
+      "frameworks_or_combinations": [
+        "controlled versus field assessment"
+      ],
+      "tools": [
+        "low-cost monitors",
+        "reference monitors"
+      ],
+      "signals": [
+        "transfer limitation"
+      ],
+      "technology_maturity": "field evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0030Z-O02",
+      "source_id": "S20261219T0030Z-S01",
+      "locator": "Interpretation of Figures 4–5; conclusions",
+      "evidence_kind": "contrasting observed patterns",
+      "observation": "For one model, wind-direction patterns resembled the regulatory monitor while daily concentration patterns did not. The authors report that the temperature and humidity checks did not explain this within their analysis.",
+      "interpretation": "A good comparison for one analytic use does not certify another. Retain the null explanation check instead of assuming humidity explains every failure.",
+      "limits": "The mechanism remained unresolved; similarity by wind direction is not verified identification of a pollution source.",
+      "context": "Urban environmental measurement research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field validation"
+      ],
+      "activities": [
+        "measurement",
+        "method evaluation"
+      ],
+      "methods": [
+        "stratified comparison",
+        "alternative explanation checks"
+      ],
+      "frameworks_or_combinations": [
+        "controlled versus field assessment"
+      ],
+      "tools": [
+        "reference monitor",
+        "wind records"
+      ],
+      "signals": [
+        "contradictory result"
+      ],
+      "technology_maturity": "field evaluation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0030Z-O03",
+      "source_id": "S20261219T0030Z-S02",
+      "locator": "Abstract; published update and correction",
+      "evidence_kind": "measured comparison with distinct baseline",
+      "observation": "The Southampton team placed three boxes at each of two schools for about a year, using four sensor models. Correlations against a nearby background station ranged roughly 0.61–0.88. The authors report that sensor series could capture some short events when paired with wind data. The separate 2020 notice changes an acknowledgement, not those results.",
+      "interpretation": "A nearby station and a long field window help interpret trends, but a different monitoring location can record a different local event. A later correction also needs its own scope.",
+      "limits": "Correlation is not agreement in concentration or a verified exposure measure; no long-term comparison of non-participants or uses.",
+      "context": "Urban environmental measurement research",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field validation"
+      ],
+      "activities": [
+        "measurement",
+        "method evaluation"
+      ],
+      "methods": [
+        "two-site deployment",
+        "reference comparison"
+      ],
+      "frameworks_or_combinations": [
+        "controlled versus field assessment"
+      ],
+      "tools": [
+        "particulate sensors",
+        "weather observations"
+      ],
+      "signals": [
+        "positive use",
+        "comparator limit"
+      ],
+      "technology_maturity": "field evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0030Z-O04",
+      "source_id": "S20261219T0030Z-S03",
+      "locator": "Proceedings sensor selection and workshop context",
+      "evidence_kind": "reported prototype trade-off",
+      "observation": "The French team compared three sensors in controlled and outdoor conditions and reports mixed findings, including noise and differences among sensors. It still described an initial workshop prototype for participatory monitoring, while reserving judgement on the reliability of the readings.",
+      "interpretation": "Educational or participatory value can be plausible without qualifying the dataset for quantitative exposure comparisons.",
+      "limits": "Initial workshop and engineering account, no estimated learning gain or external validation of participant measurements.",
+      "context": "Urban environmental measurement research",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "participatory method development"
+      ],
+      "activities": [
+        "measurement",
+        "method evaluation"
+      ],
+      "methods": [
+        "prototype comparison",
+        "workshop"
+      ],
+      "frameworks_or_combinations": [
+        "controlled versus field assessment"
+      ],
+      "tools": [
+        "low-cost sensor",
+        "participatory map"
+      ],
+      "signals": [
+        "prototype use",
+        "reported quality concern"
+      ],
+      "technology_maturity": "demonstrated prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a new-site transfer test with an independently measured comparison and a documented practical decision to keep, narrow or stop a measurement. Rotate away from environmental sensors first."
+}
