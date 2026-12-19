@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1410Z",
+  "scheduled_for": "2026-12-19T14:10:00Z",
+  "recorded_at": "2026-12-19T14:10:51.962Z",
+  "note_path": "rounds/ongoing/2026-12-19/1410Z.md",
+  "status": "evidence",
+  "question": "What survives when farmer, researcher or consumer ratings answer different questions in crop evaluation?",
+  "queries": [
+    "participatory variety selection farmers researchers Ghana farmers rankings yield early maturity results disagreement field trials",
+    "participatory variety selection women men farmer preferences yield Nepal Ethiopia trial researcher ranked open access results",
+    "farmers evaluate same bean varieties trader preferences participatory field trials Uganda ranking results"
+  ],
+  "screened": [
+    {
+      "candidate": "Uganda bean selection, repository and Wiley versions",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/pbr.12594",
+      "reason": "Same work in multiple results; not counted, preferred direct contrast between concrete field ranking and a pretested hypothetical instrument."
+    },
+    {
+      "candidate": "Adu et al., northern Ghana maize",
+      "url": "https://link.springer.com/article/10.1007/s13593-021-00708-w",
+      "reason": "Inspected the abstract; retained the study with an explicit same-option opposing group rank and an agreement case."
+    },
+    {
+      "candidate": "Nchanji et al., Uganda value chain",
+      "url": "https://www.nature.com/articles/s41599-026-07472-w",
+      "reason": "Publisher returned partial text under a cookies redirect; no result extracted for this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1410Z-S01",
+      "key": "doi:10.3923/ja.2011.68.73",
+      "url": "https://scialert.net/fulltext/?doi=ja.2011.68.73",
+      "title": "Participatory Evaluation of Drought Tolerant Maize Varieties using Mother-Baby Trial Model: A Case Study in the Forest-Savannah Transition Zone of Ghana",
+      "type": "primary research article",
+      "reporter_role": "Henry Asumadu, M. B. Ewool and K. Obeng-Antwi, CSIR-Crops Research Institute researchers",
+      "published": "2011-09-27",
+      "accessed": "2026-12-19",
+      "scope_read": "Full text methods on site and farmer involvement, field-day results, ranking discussion and recommendation",
+      "access_limit": "Rank comparison checked against narrative and table descriptions; no ballots, minutes of release decision or adoption follow-up",
+      "evidence_chain": "ghana-transition-zone-maize-2009-asumadu",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1410Z-S02",
+      "key": "doi:10.1186/s40066-024-00466-4",
+      "url": "https://link.springer.com/article/10.1186/s40066-024-00466-4",
+      "title": "Evaluating consumer preferences for reduced cooking time, taste and colour of beans in rural and urban communities in Uganda",
+      "type": "primary research article",
+      "reporter_role": "Robert Asiimwe and colleagues, agricultural and market researchers",
+      "published": "2024-05-02",
+      "accessed": "2026-12-19",
+      "scope_read": "Choice design, sampling, trade-off interpretation, concluding limitations and Appendix B",
+      "access_limit": "Hypothetical combinations; no real purchases, preparation logs or individual responses checked",
+      "evidence_chain": "uganda-beans-choice-experiment-2020-21",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1410Z-O01",
+      "source_id": "S20261219T1410Z-S01",
+      "locator": "Methods, field days; Discussion, Tables 7–8; abstract recommendation",
+      "evidence_kind": "field study result and reported recommendation",
+      "observation": "In a 2009 Ghana field evaluation, invited farmers examined researcher-managed plots before harvest and ranked by their own criteria. In the four-option early group, researchers put the highest-yielding option first, while farmers put it last; in the five-option medium group, the two complete orderings agreed. The authors report recommending the yield-leading early option and the agreed medium option for release.",
+      "interpretation": "Keeping the two orders and criteria preserves both a substantive disagreement and a counterexample to inevitable disagreement. The recommendation is visible, but not the final committee decision or how it weighed the farmers’ reasons.",
+      "limits": "One season across three communities; averages of about 25 attendees per field day. Pre-harvest impressions and measured yield are different evidence, not a same-criteria reliability test. Authors speculate about familiarity; it was not independently isolated.",
+      "context": "Agricultural field-day and trial evaluation",
+      "regions": [
+        "Ghana"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "agricultural extension research",
+        "participatory research"
+      ],
+      "activities": [
+        "field evaluation",
+        "recommendation"
+      ],
+      "methods": [
+        "participant ranking",
+        "measured outcomes"
+      ],
+      "frameworks_or_combinations": [
+        "researcher-managed central trial and farmer-managed satellite trials"
+      ],
+      "tools": [
+        "Genstat"
+      ],
+      "signals": [
+        "different evaluation criteria",
+        "recorded disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1410Z-O02",
+      "source_id": "S20261219T1410Z-S02",
+      "locator": "Methods, selection and pretest; Appendix B, cooking time",
+      "evidence_kind": "elicited responses and reported study procedure",
+      "observation": "Uganda interviewers used pretested illustrated cards for hypothetical choices. The team reports converting displayed cooking minutes into equivalent charcoal-stove loads after consultation and pilot work because respondents had difficulty relating to exact minutes.",
+      "interpretation": "The translation is a practical elicitation adaptation, but it can make time and fuel expenditures hard to separate.",
+      "limits": "Fuel type and stove use vary by setting; the mapping is not a measured energy saving for each participant or a controlled estimate of a display effect.",
+      "context": "Household interviews on hypothetical food products",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "English",
+        "local dialects, unspecified in methods excerpt"
+      ],
+      "research_types": [
+        "stated-preference market research"
+      ],
+      "activities": [
+        "instrument pretesting",
+        "preference elicitation"
+      ],
+      "methods": [
+        "discrete choice experiment",
+        "stakeholder consultation"
+      ],
+      "frameworks_or_combinations": [
+        "consultation and illustrated choice experiment"
+      ],
+      "tools": [
+        "illustrated choice cards"
+      ],
+      "signals": [
+        "workaround",
+        "interpretation constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1410Z-O03",
+      "source_id": "S20261219T1410Z-S02",
+      "locator": "Methods, sampling and choice scenario; discussion and conclusions",
+      "evidence_kind": "elicited responses and reported study procedure",
+      "observation": "The 1,152-household survey presented seven hypothetical choice sets per respondent. The model indicated taste and reduced cooking time mattered in non-growing households; growers generally placed production attributes above consumption attributes except for taste. The authors explicitly call for actual-choice data once corresponding products exist.",
+      "interpretation": "A concept comparison can expose differences between respondent roles without establishing what those roles would buy, use or pay for.",
+      "limits": "Not a tasting or a purchase test. Selected high-production villages/wards and model-derived segments limit what the proportions mean beyond the sample.",
+      "context": "Household interviews on hypothetical food products",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "English",
+        "local dialects, unspecified in methods excerpt"
+      ],
+      "research_types": [
+        "stated-preference market research"
+      ],
+      "activities": [
+        "preference modeling",
+        "validation planning"
+      ],
+      "methods": [
+        "latent class analysis",
+        "discrete choice experiment"
+      ],
+      "frameworks_or_combinations": [
+        "selection task and modeled segments"
+      ],
+      "tools": [
+        "illustrated choice cards"
+      ],
+      "signals": [
+        "different evaluation criteria",
+        "unverified adoption"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Trace a release committee or buyer decision back to the disagreement and verify if a lower-preference option was adopted, rejected, or simply not available."
+}
