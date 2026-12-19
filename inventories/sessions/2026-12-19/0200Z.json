@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0200Z",
+  "scheduled_for": "2026-12-19T02:00:00Z",
+  "recorded_at": "2026-12-19T02:01:29.034Z",
+  "note_path": "rounds/ongoing/2026-12-19/0200Z.md",
+  "status": "evidence",
+  "question": "What does a community seed library learn from a return, a restocking donation or a report without a return?",
+  "queries": [
+    "civic science practitioner blog seed saving orchard local varieties community newsletter field experiences",
+    "community seed library forum newsletter heirloom seed growers participatory plant breeding local archives blog",
+    "community seed library low return rates evaluation seeds returned donation volunteers documentation academic study public libraries",
+    "seed library tracking returned seeds low returns Canadian seed library survey librarian interviews lending return evaluation"
+  ],
+  "screened": [
+    {
+      "candidate": "Seed Librarians' UpBeet Forum",
+      "url": "https://seedlibraries.groups.io/g/main/messages?expanded=1&msgnum=494",
+      "reason": "Discovery venue; no contribution-level claim used."
+    },
+    {
+      "candidate": "Community Seed Groups / Richmond response",
+      "url": "https://doi.org/10.5334/cstp.406",
+      "reason": "A counterexample lead for community distribution, but no verified peer circulation or return measurement used in this slot."
+    },
+    {
+      "candidate": "Going to Seed estimate",
+      "reason": "Advocacy material with return estimates surfaced; not used as a comparable denominator or counted source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0200Z-S01",
+      "key": "https://fortbragglibrary.org/seed-library-newsletter/",
+      "url": "https://fortbragglibrary.org/seed-library-newsletter/",
+      "title": "Seed Library Newsletter",
+      "type": "practitioner newsletter",
+      "reporter_role": "Fort Bragg seed library team",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Grow Out Program section and adjoining newsletter context",
+      "access_limit": "Records a requested label and information sheet, not compliance or outcomes",
+      "evidence_chain": "fort-bragg-library-seed-newsletter",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0200Z-S02",
+      "key": "doi:10.1007/s10460-017-9826-4",
+      "url": "https://www.cityfarmer.info/wp-content/uploads/2017/09/soleri2017CA_seed_libraries.pdf",
+      "title": "Civic seeds: new institutions for seed systems and communities, a 2016 survey of California seed libraries",
+      "type": "primary interview study",
+      "reporter_role": "Daniela Soleri, researcher interviewing library managers",
+      "published": "2017",
+      "accessed": "2026-12-19",
+      "scope_read": "Study overview, seed stock movement, table 6 and discussion of indicators",
+      "access_limit": "Managers interviewed; differing reporting denominators; no systematic follow-up of borrowed seeds",
+      "evidence_chain": "soleri-california-seed-libraries-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0200Z-S03",
+      "key": "https://ddbotgarden.bc.ca/seed-library",
+      "url": "https://ddbotgarden.bc.ca/seed-library",
+      "title": "Prince George Community Seed Library",
+      "type": "practitioner programme documentation",
+      "reporter_role": "David Douglas Botanical Garden Society and library partners",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "2026 catalogue context; use instructions and FAQ on non-return and returns",
+      "access_limit": "States intended survey and intake setup; no public respondent counts or outcomes checked",
+      "evidence_chain": "prince-george-community-seed-library",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0200Z-O01",
+      "source_id": "S20261219T0200Z-S01",
+      "locator": "Grow Out Program",
+      "evidence_kind": "practitioner documentation",
+      "observation": "The newsletter requests a field information sheet recording how and where the donated material was grown and asks for uncertainty to be noted on return packets in specified cases.",
+      "interpretation": "The sample alone would not bring back all the context the next recipient needs; a paper label is one low-cost way to carry it.",
+      "limits": "Requested procedure, not evidence that labels were consistently present or sufficient.",
+      "context": "Community seed library",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "informal community documentation"
+      ],
+      "activities": [
+        "documenting provenance"
+      ],
+      "methods": [
+        "practitioner guidance"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "information sheet",
+        "packet label"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0200Z-O02",
+      "source_id": "S20261219T0200Z-S02",
+      "locator": "Table 6 and discussion immediately below it",
+      "evidence_kind": "primary interview findings",
+      "observation": "The 2016 study interviewed managers at 45 libraries; the subset of 27 with an overall return-rate value averaged 6%, with median 4% and range 0–28%. The article flags a lack of systematic tracking after borrowing.",
+      "interpretation": "A low return count is compatible with unobserved use beyond the library. It is not evidence that those uses occurred or that low returns are harmless.",
+      "limits": "Per-library rates for a subset, not a pooled participant-level return estimate; borrowing and returning counts use other denominators.",
+      "context": "Community seed library",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic institution evaluation"
+      ],
+      "activities": [
+        "evaluating follow-up"
+      ],
+      "methods": [
+        "manager interviews and descriptive tabulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "inventory records"
+      ],
+      "signals": [
+        "unmet need",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0200Z-O03",
+      "source_id": "S20261219T0200Z-S02",
+      "locator": "Seeds in California seed libraries and how they move",
+      "evidence_kind": "primary interview findings",
+      "observation": "The study distinguishes donations entering the collection and material returned after borrowing. Some libraries withheld returned material over quality concerns; 8 of 36 reported some form of quality testing.",
+      "interpretation": "Received back, checked, and available again are separate record states.",
+      "limits": "Manager report and different denominator from return-rate table; no systematic verification of the released packets.",
+      "context": "Community seed library",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic institution evaluation"
+      ],
+      "activities": [
+        "assessing returned artifacts"
+      ],
+      "methods": [
+        "manager interviews and descriptive tabulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "inventory records"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0200Z-O04",
+      "source_id": "S20261219T0200Z-S03",
+      "locator": "Borrowing instructions; FAQ on inability to return seed",
+      "evidence_kind": "practitioner documentation",
+      "observation": "Organisers distinguish a check-out record, a labeled return, a commercial replacement, and an intended confidential survey for people unable to return seed.",
+      "interpretation": "Collecting an explanation separately can preserve a report even when no object comes back; replacement can maintain stock without showing what happened to the loan.",
+      "limits": "Public documentation does not show whether the survey ran or linked responses to checkouts or improved stock.",
+      "context": "Community seed library",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "informal community documentation"
+      ],
+      "activities": [
+        "separating outcomes and non-response"
+      ],
+      "methods": [
+        "borrower survey design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "check-out record",
+        "packet label",
+        "confidential survey"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a tool-lending library or other community collection that actually followed up non-returners, with both a denominator and participant accounts."
+}
