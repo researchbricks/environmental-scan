@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2330Z",
+  "scheduled_for": "2026-12-19T23:30:00Z",
+  "recorded_at": "2026-12-19T23:31:08.458Z",
+  "note_path": "rounds/ongoing/2026-12-19/2330Z.md",
+  "status": "evidence",
+  "question": "How can a delayed test separate practiced performance, retention, transfer and quick relearning?",
+  "queries": [
+    "procedural skills training fade feedback retention transfer vocational task same participants delayed test randomized study motor learning manual skill",
+    "vocational training feedback manual task delayed retention test apprenticeship tool feedback fading randomized retention self controlled nonmedical",
+    "motor learning woodworking assembly knowledge of results feedback frequency retention transfer physical training study delayed",
+    "\"102165\" McKay motor learning full pdf preprint relative feedback frequency 2022",
+    "\"Faded Versus Increasing Feedback\" 2009 study full pdf task transfer",
+    "\"acquisition\" \"retention\" \"transfer\" \"assembly\" manual task training guided feedback delayed vocational participants study"
+  ],
+  "screened": [
+    "Meta-analysis abstract considered to broaden search but not counted as primary evidence of a particular task. Older vocational assembly record lacked inspectable methods in PubMed. No genuine apprenticeship repeated follow-up meeting all criteria was verified; laboratory studies are comparisons, not substitutes."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2330Z-S01",
+      "key": "doi:10.3758/bf03193378",
+      "url": "https://link.springer.com/content/pdf/10.3758/BF03193378.pdf",
+      "title": "Skill training, retention, and transfer: The effects of a concurrent secondary task",
+      "type": "research-article",
+      "reporter_role": "Alice F. Healy and colleagues, university experimental psychologists",
+      "published": "2005-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Experiment 2 methods, results and Fig. 4, pp. 1463–1467",
+      "access_limit": "48 psychology students, fixed rotation to conditions, narrow laboratory timing task; feedback retained at retest",
+      "evidence_chain": "healy-timing-concurrent-task-2005",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2330Z-S02",
+      "key": "doi:10.1080/08959280802541013",
+      "url": "https://www.researchgate.net/publication/232990477_Faded_Versus_Increasing_Feedback_Task_Variability_Trajectories_and_Transfer_of_Training",
+      "title": "Faded Versus Increasing Feedback, Task Variability Trajectories, and Transfer of Training",
+      "type": "research-article",
+      "reporter_role": "Jodi S. Goodman and Robert E. Wood, study authors; author-uploaded full text",
+      "published": "2009-01-14",
+      "accessed": "2026-12-19",
+      "scope_read": "Participants, experiment and task, Time 2, transfer outcomes, discussion; publisher abstract checked",
+      "access_limit": "US undergraduate simulation; attrition and exploratory subgroup modeling; chance of different task exposure",
+      "evidence_chain": "goodman-wood-management-transfer-2009",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2330Z-O01",
+      "source_id": "S20261219T2330Z-S01",
+      "locator": "Experiment 2, Method; Figure 4",
+      "evidence_kind": "measured-result",
+      "observation": "For 48 students, mean timing error was nearly unchanged one week later in the same concurrent-task condition (.166 to .167), but increased for groups that changed conditions (.144 to .244). Feedback was present in training and retesting blocks.",
+      "interpretation": "A successful delayed test in a familiar context is not evidence that the gain transfers to a changed context or persists without feedback.",
+      "limits": "Means across groups, timed interval task and fixed rotation allocation. Not a real workplace or causal estimate of feedback withdrawal.",
+      "context": "Laboratory interval production",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioral experiment"
+      ],
+      "activities": [
+        "skill evaluation",
+        "retest"
+      ],
+      "methods": [
+        "delayed test",
+        "same versus switched context"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "retention",
+        "weak transfer",
+        "support retained"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2330Z-O02",
+      "source_id": "S20261219T2330Z-S01",
+      "locator": "Experiment 2, Retention and Transfer, p. 1466",
+      "evidence_kind": "measured-result",
+      "observation": "Switch groups later reached approximately the levels of same-condition groups after a full retraining session, despite no detected transfer on the first block and no evidence of faster relearning than initial training.",
+      "interpretation": "A late retest score can mask failure to carry learning into the first encounter with changed conditions.",
+      "limits": "First block contained repeated trials and feedback. Not an unaided first-attempt measure.",
+      "context": "Laboratory interval production",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioral experiment"
+      ],
+      "activities": [
+        "skill evaluation",
+        "retest"
+      ],
+      "methods": [
+        "test block comparison",
+        "retraining"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "relearning differs from retention"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2330Z-O03",
+      "source_id": "S20261219T2330Z-S02",
+      "locator": "Participants; Time 2 Transfer Period; Results and Discussion",
+      "evidence_kind": "measured-result",
+      "observation": "Of 136 randomized trainees 125 returned after two days. The more demanding management simulation retained routine outcome feedback but removed supplemental guidance. Authors reported different patterns across favorable and unfavorable conditions rather than uniform transfer improvement with faded guidance.",
+      "interpretation": "Log what support actually disappeared and what situations participants had already experienced; avoid a single score obscuring different demands.",
+      "limits": "Simulated management, not a practical trade; outcomes partly discussed via exploratory trajectories. Does not establish workforce effectiveness or complete independence.",
+      "context": "Furniture-factory management simulation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioral experiment"
+      ],
+      "activities": [
+        "skill evaluation",
+        "retest"
+      ],
+      "methods": [
+        "randomized guidance schedule",
+        "delayed contextual transfer"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "partial support withdrawal",
+        "exposure diversity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a workplace training assessment with a delayed practical task, distinguish what supervisors assisted with and keep first attempt separate from coached repetitions."
+}
