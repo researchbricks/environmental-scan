@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0500Z",
+  "scheduled_for": "2026-12-19T05:00:00Z",
+  "recorded_at": "2026-12-19T05:00:43.670Z",
+  "note_path": "rounds/ongoing/2026-12-19/0500Z.md",
+  "status": "evidence",
+  "question": "When evaluators taste the same coffees, what distinguishes an expert grade, a descriptive profile and a consumer preference?",
+  "queries": [
+    "blind sensory coffee consumer cupping trained untrained panel repeatability sensory preference quality test price label tasting peer reviewed full text",
+    "\"Quality does not sell itself\" 205 coffee pdf Aarhus blind taste coffee institutional full text",
+    "\"Comparison of Results from Cupping\" coffee pdf K-State Di Donfrancesco 13 sensory full"
+  ],
+  "screened": [
+    {
+      "candidate": "Do consumers perceive sensory differences by knowing information about coffee quality?",
+      "url": "https://doi.org/10.1016/j.lwt.2020.110778",
+      "reason": "Additional candidate for label effects; not used from abstract."
+    },
+    {
+      "candidate": "Instrument-based coffee evaluation review",
+      "reason": "Review lead, not counted as primary empirical evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0500Z-S01",
+      "key": "doi:10.1111/joss.12104",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/joss.12104",
+      "title": "Comparison of Results from Cupping and Descriptive Sensory Analysis of Colombian Brewed Coffee",
+      "reporter_role": "Di Donfrancesco, Gutierrez Guzman and Chambers, sensory researchers",
+      "published": "2014-08-14",
+      "scope_read": "Primary article and author-hosted full-text sections on panels, attributes and comparison",
+      "access_limit": "Small panels and 13 products from one Colombian region; no independent criterion for universal quality",
+      "evidence_chain": "huila-coffee-cupping-vs-descriptive-panel",
+      "type": "primary sensory evaluation study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0500Z-S02",
+      "key": "doi:10.1108/bfj-03-2016-0127",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0007070X16000513",
+      "title": "Quality does not sell itself",
+      "reporter_role": "Giacalone and colleagues, consumer sensory researchers",
+      "published": "2016",
+      "scope_read": "Design, product-method note, and blind preference and price identification results",
+      "access_limit": "Two products with different preparation parameters; no behavioural sales or independent expertise validation",
+      "evidence_chain": "giacalone-blind-coffee-preference",
+      "type": "primary sensory evaluation study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0500Z-O01",
+      "source_id": "S20261219T0500Z-S01",
+      "locator": "Panels and descriptive comparison",
+      "evidence_kind": "primary sensory experiment",
+      "observation": "Four certified cuppers and six trained descriptive panellists assessed the same 13 coffees from Huila. The descriptive team used a shared lexicon, the cuppers both graded and supplied tasting notes. The methods gave limited overlap.",
+      "interpretation": "A purchasing grade and a profile of named attributes need not be substitutable even when testing the same inputs.",
+      "limits": "Differences bundle assessor role, instructions and coding conventions; not a controlled test of lexical training alone.",
+      "context": "Coffee sensory evaluation",
+      "regions": [
+        "United States and Colombia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "sensory research",
+        "product evaluation"
+      ],
+      "activities": [
+        "matching evaluation frame"
+      ],
+      "methods": [
+        "paired product comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "shared lexicon",
+        "cupping scorecard"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0500Z-O02",
+      "source_id": "S20261219T0500Z-S01",
+      "locator": "Cupper notes comparison",
+      "evidence_kind": "primary sensory experiment",
+      "observation": "Of 59 terms in the cuppers’ notes, four were used by more than two assessors for a single product.",
+      "interpretation": "A shared numerical grade is not proof of agreement on free-text descriptors.",
+      "limits": "This is a specific term-use threshold in a small set of tasters, not a result about all descriptive categories or accuracy.",
+      "context": "Coffee sensory evaluation",
+      "regions": [
+        "United States and Colombia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "sensory research",
+        "product evaluation"
+      ],
+      "activities": [
+        "comparing assessors’ descriptions"
+      ],
+      "methods": [
+        "descriptor comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "tasting notes"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0500Z-O03",
+      "source_id": "S20261219T0500Z-S02",
+      "locator": "Blind tasting and later price-identification question",
+      "evidence_kind": "primary sensory experiment",
+      "observation": "Among 205 inexperienced tasters, preferences were roughly evenly divided between the two tested products and identification of the more expensive one was not better than chance. The price comparison question followed the initial preference judgment.",
+      "interpretation": "Liking a sample, correctly guessing a market cue and meeting an industry quality criterion are different outcomes.",
+      "limits": "Two products with preparation adaptations; no causal test of branding or actual purchases, and no broad inference about sensory expertise.",
+      "context": "Coffee sensory evaluation",
+      "regions": [
+        "Denmark"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "sensory research",
+        "product evaluation"
+      ],
+      "activities": [
+        "eliciting consumer preference"
+      ],
+      "methods": [
+        "blind paired tasting and price identification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "coded samples",
+        "consumer questionnaire"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for sensory practitioners outside coffee who measured whether adopting a shared lexicon changed agreement after retraining, including what was lost in free description."
+}
