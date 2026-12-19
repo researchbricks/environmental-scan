@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0650Z",
+  "scheduled_for": "2026-12-19T06:50:00Z",
+  "recorded_at": "2026-12-19T06:51:04.129Z",
+  "note_path": "rounds/ongoing/2026-12-19/0650Z.md",
+  "status": "evidence",
+  "question": "How can the order of a soundwalk and the roles used to document it change what the research record represents?",
+  "queries": [
+    "qualitative research soundwalk sound map residents comparison sound measurements urban park ambisonic field research soundwalk Spanish estudio paisaje sonoro",
+    "soundwalk repeated urban park study soundscape measurement soundwalk participants differences weather noise levels not correlation primary research",
+    "\"caminata sonora\" \"paisaje sonoro\" parque usuarios estudio resultados medición México artículo",
+    "\"paseos sonoros\" \"paisaje sonoro\" parque percepción mediciones participantes estudio España Chile artículo"
+  ],
+  "screened": [
+    {
+      "candidate": "PMC mirror of Sun et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9869071/",
+      "reason": "Access challenge on open; publisher full text used instead and counted once."
+    },
+    {
+      "candidate": "Granada municipal soundwalk programme announcement",
+      "reason": "Announcement located but not used as evidence of actual outcomes."
+    },
+    {
+      "candidate": "Elche ISO-method companion",
+      "reason": "Same wider event; not followed as an independent replication."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0650Z-S01",
+      "key": "doi:10.3389/fpsyg.2022.1096952",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.1096952/full",
+      "title": "Soundwalk path affecting soundscape assessment in urban parks",
+      "type": "peer-reviewed field and laboratory study",
+      "reporter_role": "Sun, Meng, Yang and Wu, architecture and human settlements researchers",
+      "published": "2023-01-09",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher main text, methods §§2.3–2.4, results including Figs. 8–9, discussion and conclusion",
+      "access_limit": "PMC mirror challenged by access screen; full publisher main text accessible without it",
+      "evidence_chain": "sun-harbin-park-soundwalk",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0650Z-S02",
+      "key": "https://documentacion.sea-acustica.es/publicaciones/Cuenca23/Abs_43.pdf",
+      "url": "https://documentacion.sea-acustica.es/publicaciones/Cuenca23/Abs_43.pdf",
+      "title": "Resultados del paseo sonoro con el Método Daumal realizado en el Tecniacústica 2022. El paisaje sonoro de la Dama de Elche",
+      "type": "conference project report",
+      "reporter_role": "Daumal, Vida, Ausejo and Herguedas, organisers and acoustic researchers",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "Abstract, §§1–4 (roles, route and Table 1), §6 survey results and closing discussion",
+      "access_limit": "Conference PDF; event attendance is given including guides, not a clean item-level survey denominator; individual survey responses not inspected",
+      "evidence_chain": "tecniacustica-elche-daumal-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0650Z-O01",
+      "source_id": "S20261219T0650Z-S01",
+      "locator": "§2.3, contrast paths, Figure 8",
+      "evidence_kind": "reported field comparison",
+      "observation": "Forty volunteers were asked to complete five paths with at-location ratings and an overall rating after each path. On the noisy-to-quiet contrast, the reported mean comfort was 0.5 points higher on a five-point scale than for quiet-to-noisy, despite no median difference.",
+      "interpretation": "A final rating is not just a summary of unordered point measurements; keep path direction, timing of response and distinct outcome summaries.",
+      "limits": "One park and a young volunteer sample; the field comparison combines order and endpoint experience and should not be read as a universal correction.",
+      "context": "Harbin urban park field soundwalk",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research",
+        "environmental perception"
+      ],
+      "activities": [
+        "study design",
+        "field measurement",
+        "comparison"
+      ],
+      "methods": [
+        "soundwalk",
+        "paired rating comparison"
+      ],
+      "frameworks_or_combinations": [
+        "structured soundwalk with comparative records"
+      ],
+      "tools": [
+        "five-point ratings"
+      ],
+      "signals": [
+        "order sensitivity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0650Z-O02",
+      "source_id": "S20261219T0650Z-S01",
+      "locator": "§2.4 and discussion",
+      "evidence_kind": "reported laboratory design",
+      "observation": "The researchers used recorded site clips in controlled listening sequences, moving a high- or low-rated clip within a sequence built from repeated reference clips, to check a candidate explanation prompted by the field ratings.",
+      "interpretation": "A spatial survey can prompt a more constrained comparison, but the follow-up answers a narrower question about sequenced recordings.",
+      "limits": "Edited listening is not a second natural walk; same study chain, not independent evidence about actual park use.",
+      "context": "Harbin field-to-laboratory sequence",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research",
+        "environmental perception"
+      ],
+      "activities": [
+        "follow-up experiment",
+        "stimulus preparation"
+      ],
+      "methods": [
+        "binaural recording",
+        "controlled listening"
+      ],
+      "frameworks_or_combinations": [
+        "structured soundwalk with comparative records"
+      ],
+      "tools": [
+        "binaural recorder",
+        "audio editing",
+        "ratings"
+      ],
+      "signals": [
+        "method adaptation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0650Z-O03",
+      "source_id": "S20261219T0650Z-S02",
+      "locator": "§§1–4 and §6, Table 1",
+      "evidence_kind": "reported procedure and role separation",
+      "observation": "The Elche organisers describe roles for an active listener, a guide and a recorder; the recorder transcribed what the listener described, could prompt description and noted contextual observations. Staff also measured levels at eight points, and the event used an end survey. The paper reports 28 attendees including guides.",
+      "interpretation": "The route sheet, instrument series and questionnaire refer to the same event but differ in whose account they contain and how it was produced.",
+      "limits": "Attendance is not an item response count; facilitated descriptions were not independent unprompted accounts. This was an awareness event, not a controlled comparison showing durable learning or the best measurement method.",
+      "context": "Elche acoustics congress event with volunteer and professional roles",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "field research",
+        "environmental perception"
+      ],
+      "activities": [
+        "recording observations",
+        "field measurement",
+        "evaluation"
+      ],
+      "methods": [
+        "guided soundwalk",
+        "instrumented measurements",
+        "post-event questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "structured soundwalk with comparative records"
+      ],
+      "tools": [
+        "route sheet",
+        "sound-level meter",
+        "questionnaire"
+      ],
+      "signals": [
+        "multi-role recording",
+        "method limitation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a field study that counters route-order effects with independently recorded repeat walks, and documents which costs made that feasible or impractical."
+}
