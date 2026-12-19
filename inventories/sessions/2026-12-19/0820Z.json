@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0820Z",
+  "scheduled_for": "2026-12-19T08:20:00Z",
+  "recorded_at": "2026-12-19T08:21:30.454Z",
+  "note_path": "rounds/ongoing/2026-12-19/0820Z.md",
+  "status": "evidence",
+  "question": "What becomes checkable after a building handover, and who can ask the design team to revisit the assumptions behind an estimate?",
+  "queries": [
+    "post completion evaluation project handover user facilities management design assumptions seasonal commissioning case study soft landings actual independent evaluation BSRIA building feedback handover",
+    "retour d'expérience évaluation après livraison bâtiment usagers suivi guide transmission projet réception Cerema enquête études cas",
+    "post occupancy evaluation measured design actual commissioning office building performance occupant feedback control assumptions case study two years post handover paper primary measured difference non-domestic probE"
+  ],
+  "screened": [
+    {
+      "candidate": "BSRIA Soft Landings and RIBA Handover guides",
+      "reason": "Located as framework context; not counted as direct evidence of a particular achieved outcome or current contractual requirement."
+    },
+    {
+      "candidate": "Predicted vs. actual energy performance of non-domestic buildings",
+      "url": "https://doi.org/10.1016/j.apenergy.2011.11.075",
+      "reason": "Separate literature lead; no claims taken without deeper examination in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0820Z-S01",
+      "key": "doi:10.3390/su9081345",
+      "url": "https://www.mdpi.com/2071-1050/9/8/1345",
+      "title": "Realising Operational Energy Performance in Non-Domestic Buildings: Lessons Learnt from Initiatives Applied in Cambridge",
+      "type": "peer-reviewed building case analysis",
+      "reporter_role": "Ray Pritchard and Scott Kelly, researchers analysing building-use data and estimate history",
+      "published": "2017-08-01",
+      "accessed": "2026-12-19",
+      "scope_read": "Methodology, Results §§4.1–4.2, Figures 1–3 and Discussion",
+      "access_limit": "Contracts and revision requests were unavailable to authors; no raw meter or building operations data checked here",
+      "evidence_chain": "pritchard-kelly-cambridge-ifm-post-handover",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0820Z-S02",
+      "key": "https://www.betterbuildingspartnership.co.uk/workspace-collaborates-soft-landings-brickfields",
+      "url": "https://www.betterbuildingspartnership.co.uk/workspace-collaborates-soft-landings-brickfields",
+      "title": "Workspace Collaborates on Soft Landings at Brickfields",
+      "type": "member industry case report",
+      "reporter_role": "Better Buildings Partnership reporting a member development and design-team activities",
+      "published": "2020-06-02",
+      "accessed": "2026-12-19",
+      "scope_read": "Situation, Actions, Financial and Benefits sections",
+      "access_limit": "Member case, no independent end-of-aftercare evidence or quantified before/after energy results recorded",
+      "evidence_chain": "workspace-brickfields-soft-landings",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0820Z-O01",
+      "source_id": "S20261219T0820Z-S01",
+      "locator": "Results §4.1 and Figs. 1–2",
+      "evidence_kind": "reported measurement reconciliation",
+      "observation": "The authors describe the primary electricity total as 15% lower than summed sub-meter readings over their comparison window. They presented unadjusted readings and a lower adjusted series, excluded an atypical first-year occupancy period and noted that the design logbook did not include certain measured loads.",
+      "interpretation": "The later recipient needs both a scope mapping and an uncertainty record; meter output is not automatically a definitive comparison with the estimate.",
+      "limits": "One building; the adjustment is a sensitivity bound in the paper, not independently established true consumption or proof of a fault's cause.",
+      "context": "University of Cambridge office and laboratory building",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied evaluation",
+        "post-occupancy research"
+      ],
+      "activities": [
+        "benchmarking",
+        "measuring use",
+        "reconciling data"
+      ],
+      "methods": [
+        "meter-series review",
+        "scope comparison"
+      ],
+      "frameworks_or_combinations": [
+        "handover and aftercare review"
+      ],
+      "tools": [
+        "building logbook",
+        "main and sub-meters"
+      ],
+      "signals": [
+        "measurement discrepancy",
+        "documented uncertainty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0820Z-O02",
+      "source_id": "S20261219T0820Z-S01",
+      "locator": "Results §4.2 and Fig. 3",
+      "evidence_kind": "reported chronology",
+      "observation": "University Estate requested revised estimates while the design team was still engaged in aftercare. The second estimate remained low despite available measurements; a further revision in April 2011 was reported to resolve the mismatch nearly two years after first occupancy.",
+      "interpretation": "An accountable recipient and a mechanism to re-request a check can matter. A revised estimate coming into line with use is not itself a reduction in use.",
+      "limits": "Underlying contract conditions and revision requests unavailable to authors; no causal estimate of contractual effect or improvement to actual performance from this revision.",
+      "context": "University of Cambridge estate handover and aftercare",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied evaluation",
+        "post-occupancy research"
+      ],
+      "activities": [
+        "re-requesting analysis",
+        "verifying revised estimates"
+      ],
+      "methods": [
+        "timeline comparison",
+        "document review"
+      ],
+      "frameworks_or_combinations": [
+        "handover and aftercare review"
+      ],
+      "tools": [
+        "successive estimates",
+        "meter series"
+      ],
+      "signals": [
+        "delayed resolution",
+        "retained responsibility"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0820Z-O03",
+      "source_id": "S20261219T0820Z-S02",
+      "locator": "Actions and Benefits",
+      "evidence_kind": "project-reported practice",
+      "observation": "The Brickfields case describes written aftercare responsibilities, pre-handover visits by facilities staff, and customer feedback on lighting behavior, sound and quiet work. Some responses were reportedly made where possible, and examples were passed to later projects.",
+      "interpretation": "A recipient can help formulate the questions before handover and keep a route for reporting a problem afterward, without requiring the same technical measurement used in the other case.",
+      "limits": "Member narrative with examples and stated aims, not a controlled comparison, independently measured improvement or proof of the complete aftercare outcome.",
+      "context": "Commercial office development and facility management",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied evaluation",
+        "post-occupancy research"
+      ],
+      "activities": [
+        "handoff",
+        "feedback collection",
+        "aftercare"
+      ],
+      "methods": [
+        "site walkthroughs",
+        "customer feedback",
+        "assignment of roles"
+      ],
+      "frameworks_or_combinations": [
+        "handover and aftercare review"
+      ],
+      "tools": [
+        "project specifications",
+        "operations records"
+      ],
+      "signals": [
+        "existing feedback route",
+        "unverified outcome"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a handover where the original team had actually dispersed and a named recipient could or could not recover the assumptions without requesting a new revision."
+}
