@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1210Z",
+  "scheduled_for": "2026-12-19T12:10:00Z",
+  "recorded_at": "2026-12-19T12:11:00.766Z",
+  "note_path": "rounds/ongoing/2026-12-19/1210Z.md",
+  "status": "evidence",
+  "question": "When libraries pay per use, what did pilot teams measure, and what actually drove a stop or continuation decision?",
+  "queries": [
+    "paid public service pilot evaluation discontinued fee decision not continue subscription pilot library legal advice evaluation",
+    "service pilot evaluation not continued cost low uptake paid subscription public programme pilot decision evaluation",
+    "pilote service payant bilan expérimentation non reconduit faible utilisation décision service public",
+    "library ebook database pilot cancelled subscription low usage university library trial not renew evidence minutes",
+    "library demand driven acquisition pilot discontinued cost evaluation journal article pay per view ended",
+    "museum admission fee trial abandoned evaluation council admissions pilot charge minutes"
+  ],
+  "screened": [
+    {
+      "candidate": "LTD multimodal pilot guidance",
+      "url": "https://www.ltd.org/files/library/06-ltd-mms-pilot-guidancev5.pdf",
+      "reason": "Process guidance, not an observed decision; also overlaps existing transport coverage."
+    },
+    {
+      "candidate": "Huddersfield patron-driven acquisition",
+      "url": "https://doi.org/10.1629/uksg.173",
+      "reason": "Additional continuation lead; not read to evidence depth this slot."
+    },
+    {
+      "candidate": "Wales integrated skills pilot",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2019-08/111206EvalIntSkillsHealthCheckProcessPilotsen.pdf",
+      "reason": "Referral-based withdrawal surfaced, but paid access conditions and decision context not inspected."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1210Z-S01",
+      "key": "https://cdlib.org/services/collections/licensed/projects-pilots-and-studies/systemwide-dda-demand-driven-acquisition-pilot-2013-2015/",
+      "url": "https://cdlib.org/services/collections/licensed/projects-pilots-and-studies/systemwide-dda-demand-driven-acquisition-pilot-2013-2015/",
+      "title": "Systemwide DDA (Demand Driven Acquisition) Pilot, 2013–2015",
+      "type": "institutional pilot record",
+      "reporter_role": "California Digital Library, operating consortium; reports task-force recommendation and Shared Content Leadership Group approval",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "2016 update, pilot goal, summary, assessment plan and timeline",
+      "access_limit": "Summary only; underlying final assessment and counterfactual cost series not inspected; 2025 site update not treated as pilot date.",
+      "evidence_chain": "uc-ebrary-systemwide-dda-2014-2015",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1210Z-S02",
+      "key": "doi:10.3163/1536-5050.102.3.009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4076128/",
+      "title": "Breaking inertia: increasing access to journals during a period of declining budgets: a case study",
+      "type": "primary case study",
+      "reporter_role": "Rick L. Fought, library electronic and collection services department head",
+      "published": "2014-07",
+      "accessed": "2026-12-19",
+      "scope_read": "Methodology, Outcomes with Table 1 values reported in prose, Discussion and Conclusion",
+      "access_limit": "One institution; before/after catalogs not comparable at title level; vendor logs lacked Cancel clicks and distinct users per repeated article access.",
+      "evidence_chain": "uthsc-hsl-wiley-ppv-2012",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1210Z-O01",
+      "source_id": "S20261219T1210Z-S01",
+      "locator": "2016 update; Summary and Timeline",
+      "evidence_kind": "institutional decision record",
+      "observation": "CDL reported substantial usage interest and access to titles from 63 university presses. The task force cited uncertainty in the model and rising short-term loan prices in recommending closure; the leadership group approved ending the pilot on 31 December 2015.",
+      "interpretation": "A positive demand signal can coexist with an explicit decision not to continue buying under the same terms.",
+      "limits": "Summary does not isolate a cost threshold, report full price sensitivity, or establish which titles remained usable after closure.",
+      "context": "Nine-campus University of California consortium; ebook pilot with short-term lending before shared purchase.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program evaluation",
+        "research support"
+      ],
+      "activities": [
+        "procurement",
+        "decision-making"
+      ],
+      "methods": [
+        "usage analysis",
+        "cost review"
+      ],
+      "frameworks_or_combinations": [
+        "short-term loan followed by purchase"
+      ],
+      "tools": [
+        "catalogue",
+        "ebook platform"
+      ],
+      "signals": [
+        "abandonment",
+        "price uncertainty"
+      ],
+      "technology_maturity": "pilot ended",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1210Z-O02",
+      "source_id": "S20261219T1210Z-S02",
+      "locator": "Methodology; Outcomes, Table 1 and title decisions",
+      "evidence_kind": "measured before/after and reported decision",
+      "observation": "The first trial year logged 12,761 article accesses across 764 journals and $156,322.25 in token spending. The previous subscription subtotal was about 3,068 downloads across 24 journals and $147,999. The library used title-level costs to add 14 subscriptions and moved two low-use titles to pay-per-view; none of the initial 24 cancellations returned in that group of 14.",
+      "interpretation": "Pay-per-use can act as a way to learn which resources deserve a fixed subscription, rather than replacing subscriptions altogether.",
+      "limits": "Catalog size and years differed; not a controlled comparison of the same access offer or a measure of satisfaction, unique readership or full cost.",
+      "context": "University of Tennessee Health Science Center library; library-paid Wiley article access.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program evaluation",
+        "research support"
+      ],
+      "activities": [
+        "collection development",
+        "measurement"
+      ],
+      "methods": [
+        "transaction analysis",
+        "before/after comparison"
+      ],
+      "frameworks_or_combinations": [
+        "pay-per-use with title-level subscription threshold"
+      ],
+      "tools": [
+        "vendor usage report",
+        "library link resolver"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": "reported live trial",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1210Z-O03",
+      "source_id": "S20261219T1210Z-S02",
+      "locator": "Methodology confirmation screen; Outcomes repeated access",
+      "evidence_kind": "reported measurement limitation",
+      "observation": "The library retained a screen telling readers that it paid for access, but the vendor did not report Cancel clicks. Its logs also did not show whether repeat access to an article came from the same reader or different readers.",
+      "interpretation": "A supplier's billing events support financial decisions but leave some attempted use and unmet demand invisible.",
+      "limits": "Cannot infer abandonment from the pop-up, intent from repeat charges, or whether the reported choice changed behaviour.",
+      "context": "Same library and pilot as previous row.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "measurement",
+        "service design"
+      ],
+      "methods": [
+        "transaction analysis"
+      ],
+      "frameworks_or_combinations": [
+        "evaluation with incomplete event logging"
+      ],
+      "tools": [
+        "vendor usage report",
+        "confirmation screen"
+      ],
+      "signals": [
+        "measurement gap"
+      ],
+      "technology_maturity": "reported use",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a case that measures what readers could still retrieve after a licensed pilot ended, not merely whether the pilot funding stopped."
+}
