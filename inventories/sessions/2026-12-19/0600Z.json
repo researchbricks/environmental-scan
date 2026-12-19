@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0600Z",
+  "scheduled_for": "2026-12-19T06:00:00Z",
+  "recorded_at": "2026-12-19T06:00:56.881Z",
+  "note_path": "rounds/ongoing/2026-12-19/0600Z.md",
+  "status": "evidence",
+  "question": "How do accessibility researchers compare automated checks, independent human review and observed task barriers?",
+  "queries": [
+    "accessibility evaluation automated tools versus blind users actual task usability empirical study web barrier audit human study comparison PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "ScreenAudit",
+      "url": "https://doi.org/10.1145/3706598.3713797",
+      "reason": "A more recent benchmark with expert labels, not counted from preview or treated as measuring the same user-task outcome."
+    },
+    {
+      "candidate": "Coverage of web accessibility guidelines provided by automated checking tools",
+      "reason": "Tool-focused candidate, not read in appropriate depth for this question."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0600Z-S01",
+      "key": "https://www.cs.cmu.edu/~io/publications/chi05-web-accessibility.pdf",
+      "url": "https://www.cs.cmu.edu/~io/publications/chi05-web-accessibility.pdf",
+      "title": "Is Your Web Page Accessible? A Comparative Study of Methods for Assessing Web Page Accessibility for the Blind",
+      "reporter_role": "Jennifer Mankoff, Holly E. Fait and Tu Tran, evaluation method researchers",
+      "published": "2005",
+      "scope_read": "Study design, baseline and comparison groups, limitations and discussion",
+      "access_limit": "Historical scanner and web tasks; small reviewer groups; test baseline not a census of all barriers",
+      "evidence_chain": "mankoff-2005-accessibility-methods",
+      "type": "primary accessibility evaluation study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0600Z-S02",
+      "key": "doi:10.1145/2207676.2207736",
+      "url": "https://www.firah.org/upload/notices3/2012/2207676-2207736.pdf",
+      "title": "Guidelines are Only Half of the Story: Accessibility Problems Encountered by Blind Users on the Web",
+      "reporter_role": "Christopher Power, André Pimenta Freire, Helen Petrie and David Swallow, task study and guideline mapping team",
+      "published": "2012",
+      "scope_read": "Methods, observed problem instances, and mapping against WCAG 2.0",
+      "access_limit": "Task and sample bound, historical guideline and sites, no estimate of modern automated tool performance",
+      "evidence_chain": "power-2012-accessibility-problem-mapping",
+      "type": "primary accessibility evaluation study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0600Z-O01",
+      "source_id": "S20261219T0600Z-S01",
+      "locator": "Comparison methods and discussion",
+      "evidence_kind": "primary methods comparison",
+      "observation": "The researchers compared a lab baseline of blind users performing tasks with web developers inspecting the tasks, developers using screen readers, one automated tool, and remote blind reviewers. Independent evaluators as a group found more than individual evaluators in their tested conditions.",
+      "interpretation": "The kinds of barriers that surface depend on evaluator role and task evidence, rather than one consistent stream of findings.",
+      "limits": "Historical sites, one scanner and small groups; the study does not rank newer tools.",
+      "context": "Task-based web accessibility evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "methods comparison"
+      ],
+      "activities": [
+        "finding and validating task barriers"
+      ],
+      "methods": [
+        "comparing automated and human review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader",
+        "automated checker"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0600Z-O02",
+      "source_id": "S20261219T0600Z-S01",
+      "locator": "Discussion: limits of individual evaluation",
+      "evidence_kind": "primary methods comparison",
+      "observation": "The authors report fewer false positives from individual developer reviewers using a screen reader within this comparison, and that simple task-based developer review without it still found some critical problems seen in the lab baseline.",
+      "interpretation": "An ordinary manual review can add evidence to a checklist without standing in for relevant users.",
+      "limits": "False positive status depended on the study’s baseline and comparison definitions.",
+      "context": "Task-based web accessibility evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "methods comparison"
+      ],
+      "activities": [
+        "finding and validating task barriers"
+      ],
+      "methods": [
+        "comparing what evaluators flag"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader",
+        "task script"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0600Z-O03",
+      "source_id": "S20261219T0600Z-S02",
+      "locator": "Methods and WCAG 2.0 coverage analysis",
+      "evidence_kind": "primary methods comparison",
+      "observation": "Thirty-two blind participants encountered 1,383 problem instances across tasks on 16 sites. The authors mapped 50.4% of instances to criteria in WCAG 2.0.",
+      "interpretation": "Guideline coverage of a recorded task problem is not the same as the chance an automated tool detects it, or proof that a criterion-level fix solves it.",
+      "limits": "Counts are problem instances from the tested sites and tasks, not unique barriers or a contemporary failure rate.",
+      "context": "Task-based web accessibility evaluation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "methods comparison"
+      ],
+      "activities": [
+        "finding and validating task barriers"
+      ],
+      "methods": [
+        "task-based evaluation and criterion mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "WCAG 2.0",
+        "task script"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a recent before/after retest with participants with disabilities after team fixes, distinguishing checker status and user task completion."
+}
