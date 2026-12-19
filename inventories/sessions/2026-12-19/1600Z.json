@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1600Z",
+  "scheduled_for": "2026-12-19T16:00:00Z",
+  "recorded_at": "2026-12-19T16:01:51.370Z",
+  "note_path": "rounds/ongoing/2026-12-19/1600Z.md",
+  "status": "evidence",
+  "question": "What changes when different people judge the same violin from under the ear and across a room, and how do makers reconcile that in practice?",
+  "queries": [
+    "luthier violin maker workshop diary acoustics violin society maker article blog workshop making testing",
+    "violin makers association newsletter workshop research luthier benchtop diary archive discussion",
+    "violin playing listening workshop adjustment musicians sound perception disagreement soloists projection hearing separate listener Fritz player violin same instrument study PNAS"
+  ],
+  "screened": [
+    {
+      "candidate": "The BC Sound Post newsletter index",
+      "url": "https://violinmakersbc.ca/newsletters/",
+      "reason": "Discovery venue; link list by itself not evidence of a test or its outcome."
+    },
+    {
+      "candidate": "A workshop facility to measure violin family acoustics",
+      "url": "https://pocketmags.com/ca/the-strad-magazine/june-2024-and-accessories-2024-guide/articles/a-workshop-facility-to-measure-violin-family-acoustics",
+      "reason": "Setup article teaser does not establish how disagreement was resolved; focused on observed interactions and blinded comparisons."
+    },
+    {
+      "candidate": "Fritz et al., PMC edition",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5448217/",
+      "reason": "Browser challenge in that view; publisher PDF read and registered once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1600Z-S01",
+      "key": "doi:10.1017/sas.2026.10054",
+      "url": "https://www.cambridge.org/core/journals/signs-and-society/article/timbre-beyond-words-communication-about-sound-in-a-violin-crafters-workshop/3ADE5413E95D1D6D8A08ABD22140FCF5",
+      "title": "Timbre Beyond Words: Communication about Sound in a Violin Crafter’s Workshop",
+      "type": "primary empirical study",
+      "reporter_role": "Juliet Pascal Glazer, anthropologist and the violinist in the session",
+      "published": "2026-07-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher paper, fieldwork position, first transcript segment, discussion of re-description and conclusion",
+      "access_limit": "One recorded workshop session analyzed; author is participant and no independent acoustic calibration or follow-up",
+      "evidence_chain": "glazer-boston-luthier-situated-timbre-2022",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1600Z-S02",
+      "key": "doi:10.1073/pnas.1619443114",
+      "url": "https://www.pnas.org/content/pnas/114/21/5395.full.pdf",
+      "title": "Listener evaluations of new and Old Italian violins",
+      "type": "primary empirical study",
+      "reporter_role": "Claudia Fritz, Joseph Curtin, Jacques Poitevineau and Fan-Chia Tao, acoustics, making and evaluation researchers",
+      "published": "2017-05-08",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher PDF and conclusion on paired listener/player judgements, conditions, and alternative interpretations of preference",
+      "access_limit": "Selected violins, players and halls; no universal quality ranking, and Paris projection versus New York preference are distinct settings",
+      "evidence_chain": "fritz-curtin-hall-listener-evaluation-2017",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1600Z-O01",
+      "source_id": "S20261219T1600Z-S01",
+      "locator": "Introduction; Table 1 and discussion after line 6",
+      "evidence_kind": "documented participant-observer interaction",
+      "observation": "While playing a scale in the workshop, Glazer heard a metallic quality on the lowest string that the luthier said she did not hear from across the room. They treated hearing position as one possible explanation, not a confirmed diagnosis.",
+      "interpretation": "Two roles can legitimately report different qualities of the same event. Keep the listener position and role next to the report rather than treating one answer as a correction to the other.",
+      "limits": "One participant-observer session on one instrument. No separate test of hearing position or underlying sound source.",
+      "context": "Western classical violin perception and evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "linguistic anthropology",
+        "craft ethnography"
+      ],
+      "activities": [
+        "eliciting sensory description",
+        "evaluation"
+      ],
+      "methods": [
+        "participant observation",
+        "dialogue transcription"
+      ],
+      "frameworks_or_combinations": [
+        "situated practice and interaction analysis"
+      ],
+      "tools": [
+        "session recording and transcript"
+      ],
+      "signals": [
+        "different observation vantage",
+        "alternative explanation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1600Z-O02",
+      "source_id": "S20261219T1600Z-S01",
+      "locator": "Introduction; transcript discussion of naming the sound",
+      "evidence_kind": "documented participant-observer interaction",
+      "observation": "The player refined the description toward a hiss and demonstrated it by playing again. They alternated playing, talking and adjustment, and the author reports eventual agreement that the tone was preferable to them.",
+      "interpretation": "A term can become useful through demonstration and an agreed practical outcome without becoming a stable, comparable unit across sessions.",
+      "limits": "Their judgement was not blind or measured, and the session does not isolate which adjustment made the difference.",
+      "context": "Western classical violin perception and evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "linguistic anthropology",
+        "craft ethnography"
+      ],
+      "activities": [
+        "eliciting sensory description",
+        "evaluation"
+      ],
+      "methods": [
+        "iterative assessment",
+        "demonstration and retest"
+      ],
+      "frameworks_or_combinations": [
+        "situated practice and interaction analysis"
+      ],
+      "tools": [
+        "session recording and transcript"
+      ],
+      "signals": [
+        "positive experience",
+        "situated terminology"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1600Z-O03",
+      "source_id": "S20261219T1600Z-S02",
+      "locator": "Blind hall comparisons; results and conclusion comparing player and listener viewpoints",
+      "evidence_kind": "reported comparison result",
+      "observation": "In the Paris hall comparison, approximately 70% of projection estimates made by players in the hall agreed with listener judgements; private-session estimates agreed less well with later hall judgements. In the separate New York task the paper reports much stronger player–audience agreement about preference.",
+      "interpretation": "Who hears from where and whether they are judging projection or preference changes the comparison. The preference result is a counterexample to treating all player judgements as poor proxies.",
+      "limits": "Different task, the two settings are not directly interchangeable, and agreement is not a measure of absolute acoustic quality or every instrument’s playability.",
+      "context": "Western classical violin perception and evaluation",
+      "regions": [
+        "France",
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "psychoacoustics",
+        "performance evaluation"
+      ],
+      "activities": [
+        "eliciting sensory description",
+        "evaluation"
+      ],
+      "methods": [
+        "blinded paired comparison",
+        "role comparison"
+      ],
+      "frameworks_or_combinations": [
+        "blinded playing and listener judgements"
+      ],
+      "tools": [
+        "acoustically transparent screen"
+      ],
+      "signals": [
+        "metric specificity",
+        "context-dependent agreement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a repeated craft-assessment series that records each role’s judgement, exact observation conditions and whether a shared term survives use at a second session."
+}
