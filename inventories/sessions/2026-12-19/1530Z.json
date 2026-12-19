@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1530Z",
+  "scheduled_for": "2026-12-19T15:30:00Z",
+  "recorded_at": "2026-12-19T15:32:03.680Z",
+  "note_path": "rounds/ongoing/2026-12-19/1530Z.md",
+  "status": "evidence",
+  "question": "What do product teams do with experiment evidence when a favorable estimate looks untrustworthy or a protected metric raises a concern?",
+  "queries": [
+    "online controlled experiments winning metric decision did not ship guardrail real example experimentation platform Microsoft Bing LinkedIn published case study negative decision",
+    "randomized controlled experiment product team chose not to launch guardrail user satisfaction example A/B test engineering blog real experiment Netflix Microsoft",
+    "site:netflixtechblog.com experiment did not ship failed launch A/B case not launch experiment data decision Netflix or site:engineering.atspotify.com did not launch experiment guardrail case"
+  ],
+  "screened": [
+    {
+      "candidate": "Spotify Risk-Aware Product Decisions",
+      "url": "https://www.engineering.atspotify.com/2024/3/risk-aware-product-decisions-in-a-b-tests-with-multiple-metrics",
+      "reason": "Useful stated rule but no specific launch disposition in inspected portion."
+    },
+    {
+      "candidate": "Netflix Culture of Learning GitHub mirror",
+      "url": "https://github.com/weisberg/knowledge_base_public/blob/main/wiki/03m.-The-Role-of-Null-Results-in-Mature-Experimentation-Programs-Netflix-A-Culture-of-Learning.md",
+      "reason": "Mirror of a different company essay on null results; preferred scoped case with an observed metric change."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1530Z-S01",
+      "key": "https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-post-experiment-stage/",
+      "url": "https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-post-experiment-stage/",
+      "title": "Patterns of Trustworthy Experimentation: Post-Experiment Stage",
+      "type": "first-party experimentation practice report",
+      "reporter_role": "Widad Machmouchi and Somit Gupta, Microsoft Experimentation Platform",
+      "published": "2021-12-24",
+      "accessed": "2026-12-19",
+      "scope_read": "Scorecard verification sections, Bing menu retest, and reporting/archive practices",
+      "access_limit": "Selected retrospective example, no group sizes, original effect sizes or causal diagnosis",
+      "evidence_chain": "microsoft-bing-menu-rerandomization-example",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1530Z-S02",
+      "key": "https://medium.com/airbnb-engineering/designing-experimentation-guardrails-ed6a976ec669",
+      "url": "https://medium.com/airbnb-engineering/designing-experimentation-guardrails-ed6a976ec669",
+      "title": "Designing Experimentation Guardrails",
+      "type": "first-party experimentation practice report",
+      "reporter_role": "Tatiana Xifara, Reid Andersen, Kathy Yang and Ali Rauh, Airbnb experimentation staff",
+      "published": "2021-01-27",
+      "accessed": "2026-12-19",
+      "scope_read": "Decision flow, three guardrails, stated exceptions and historical monthly outcomes",
+      "access_limit": "Historical agency self-report; flagged experiments only, no individual decisions or counterfactual",
+      "evidence_chain": "airbnb-experiment-guardrails-2019-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1530Z-S03",
+      "key": "https://netflixtechblog.com/sequential-a-b-testing-keeps-the-world-streaming-netflix-part-1-continuous-data-cba6c7ed49df",
+      "url": "https://netflixtechblog.com/sequential-a-b-testing-keeps-the-world-streaming-netflix-part-1-continuous-data-cba6c7ed49df",
+      "title": "Sequential A/B Testing Keeps the World Streaming Netflix: Part 1, Continuous Data",
+      "type": "first-party experimentation practice report",
+      "reporter_role": "Michael Lindon and colleagues, Netflix experimentation practitioners",
+      "published": "2024-02-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Monitoring setup, cross-quantile comparison and release-test case; visible top-level comments",
+      "access_limit": "Absolute delays and final release disposition not shown for featured case",
+      "evidence_chain": "netflix-continuous-canary-play-delay-case",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1530Z-O01",
+      "source_id": "S20261219T1530Z-S01",
+      "locator": "When in Doubt, Reproduce Results",
+      "evidence_kind": "reported organizational practice and test outcome",
+      "observation": "A rarely used Bing date-filter menu produced an unexpectedly large favorable satisfaction signal. The team reports rerunning with newly randomized users and higher traffic. In the second test almost all engagement metrics were flat; the team says it shipped the change.",
+      "interpretation": "The available favorable result was not taken as sufficient evidence of a benefit, yet shipping was still consistent with the original goal of avoiding new problems.",
+      "limits": "No counts, confidence intervals, equivalence assessment or verified explanation for the first lift.",
+      "context": "Product release experimentation at a large online service",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "product experimentation"
+      ],
+      "activities": [
+        "checking test evidence",
+        "launch review"
+      ],
+      "methods": [
+        "A/B test",
+        "rerun with new random assignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unreplicated result",
+        "reported release"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1530Z-O02",
+      "source_id": "S20261219T1530Z-S02",
+      "locator": "Introducing the Experiment Guardrails System; Final Thoughts",
+      "evidence_kind": "reported organizational practice and test outcome",
+      "observation": "Airbnb’s 2021 report says harm or insufficient precision on designated measures could trigger stakeholder review before launch. The authors report about 25 flagged experiments per month, of which about 80% eventually launched and about five were stopped.",
+      "interpretation": "A flagged finding changes who must discuss the decision; it does not necessarily veto rollout. Uncertainty and observed decline should remain distinguishable in an experiment log.",
+      "limits": "No denominator of all tested experiments suitable for estimating a stop rate, no case-by-case rationale, and no evidence that the five would otherwise have shipped.",
+      "context": "Product release experimentation at a large online service",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "product experimentation"
+      ],
+      "activities": [
+        "checking test evidence",
+        "launch review"
+      ],
+      "methods": [
+        "A/B test",
+        "guardrail review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported decisions",
+        "existing workflow"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1530Z-O03",
+      "source_id": "S20261219T1530Z-S03",
+      "locator": "Sections 4–5, safe rollout case; public responses",
+      "evidence_kind": "reported organizational practice and test outcome",
+      "observation": "Netflix’s example reported a shift in playback delay, including relative increases of at least 0.5% at the median and 1% at the 75th percentile, with the sequential distribution test reaching its stated threshold after roughly a minute. A visible reader asks whether the metric is relevant for a login-only change.",
+      "interpretation": "A fast alert substantiates a difference in the measured distribution, not final decision or sufficiency of this metric for unrelated changes.",
+      "limits": "No absolute latency, identified release disposition, or login experiment. The reader’s question is not evidence that the design missed a problem.",
+      "context": "Product release experimentation at a large online service",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "product experimentation"
+      ],
+      "activities": [
+        "checking test evidence",
+        "launch review"
+      ],
+      "methods": [
+        "A/B test",
+        "sequential distribution comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "fast detection",
+        "metric scope question"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a public decision record from a smaller organisation that explicitly rejects a finding, names the competing reason and records whether the change actually ships."
+}
