@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1830Z",
+  "scheduled_for": "2026-12-19T18:30:00Z",
+  "recorded_at": "2026-12-19T18:31:08.261Z",
+  "note_path": "rounds/ongoing/2026-12-19/1830Z.md",
+  "status": "evidence",
+  "question": "How did downstream users turn public inspection records into different research datasets, and what was outside their remit?",
+  "queries": [
+    "data journalism food inspection records analysis methodology excluded duplicate restaurant code inspection newspaper open data methodology",
+    "public data journalism data cleaning methodology restaurant food inspections excluded records data analysis reporter county comparison",
+    "Philadelphia Inquirer Clean Plates database methodology inspection story how we built Clean Plates data Inquirer Philadelphia 2013"
+  ],
+  "screened": [
+    "Excluded the developer's claim of a regulatory response because it was not needed to establish use and no direct evidence of causation was checked.",
+    "Excluded classroom-style tutorials. The newsroom and university paper share a Philadelphia data chain; the two are distinct stages, not independent measurements. NYC is a methodological contrast, not a replication."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1830Z-S01",
+      "key": "https://www.inquirer.com/philly/health/special_reports/clean-plates/20150111_How_clean_is_your_favorite_Philadelphia_restaurant_.html",
+      "url": "https://www.inquirer.com/philly/health/special_reports/clean-plates/20150111_How_clean_is_your_favorite_Philadelphia_restaurant_.html",
+      "title": "How clean is your favorite Philadelphia restaurant?",
+      "type": "original newsroom data reporting and launch account",
+      "reporter_role": "Don Sapatkin, Philadelphia Inquirer reporter on the newsroom's Clean Plates project",
+      "published": "2015-01-11",
+      "accessed": "2026-12-19",
+      "scope_read": "Public report, description of corpus and CleanPlates searchable reports section",
+      "access_limit": "Newsroom's account of its own dataset, not an external accuracy audit or observed reader decision.",
+      "evidence_chain": "philadelphia-clean-plates-inspection-record-pipeline",
+      "related_ids": [
+        "S20261219T1830Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T1830Z-S02",
+      "key": "doi:10.1177/0033354916687741",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5349477/",
+      "title": "Inspection Frequency, Sociodemographic Factors, and Food Safety Violations in Chain and Nonchain Restaurants, Philadelphia, Pennsylvania, 2013-2014",
+      "type": "peer-reviewed primary secondary-data analysis",
+      "reporter_role": "Sarah E. Leinwand, Karen Glanz, Brendan T. Keenan and Charles C. Branas, public health researchers reusing newsroom-compiled records",
+      "published": "2017",
+      "accessed": "2026-12-19",
+      "scope_read": "Abstract, Methods, Table 1 and limitations; review of facility, geography and inspection exclusions",
+      "access_limit": "Historical observational analysis. Reuse documented by the paper; it does not establish whether personal contact was unnecessary or whether all underlying events were recorded.",
+      "evidence_chain": "philadelphia-clean-plates-inspection-record-pipeline",
+      "related_ids": [
+        "S20261219T1830Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T1830Z-S03",
+      "key": "doi:10.1017/s1368980019002982",
+      "url": "https://doi.org/10.1017/S1368980019002982",
+      "title": "Government data v. ground observation for food-environment assessment: businesses missed and misreported by city and state inspection records",
+      "type": "peer-reviewed primary data coverage comparison",
+      "reporter_role": "Sean C. Lucan and colleagues conducting and reporting field observations",
+      "published": "2019-11-04",
+      "accessed": "2026-12-19",
+      "scope_read": "Abstract, Methods for the strict/lenient comparison, Results and coverage discussion including Tables 3 and 5",
+      "access_limit": "Two sampled areas; timing, business categories and match rules matter. Not an accuracy check on Philadelphia's database.",
+      "evidence_chain": "lucan-nyc-food-outlet-records-ground-observation-2015",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1830Z-O01",
+      "source_id": "S20261219T1830Z-S01",
+      "locator": "Opening description and CleanPlates searchable reports section",
+      "evidence_kind": "newsroom's direct account of its own work",
+      "observation": "The newsroom reported indexing nearly 70,000 Philadelphia inspection reports covering a range of facility types, with a public searchable interface alongside its reporting.",
+      "interpretation": "The outlet built a retrieval layer over administrative reports. The presence of an interface establishes neither completeness nor what readers did next.",
+      "limits": "Aggregate news account. No reader behavior or independent coverage check was reported.",
+      "context": "Philadelphia newsroom public inspection-data project",
+      "regions": [
+        "Philadelphia",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic data research",
+        "administrative-record reuse"
+      ],
+      "activities": [
+        "compile records",
+        "publish retrieval interface"
+      ],
+      "methods": [
+        "public records compilation",
+        "data journalism"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CleanPlates"
+      ],
+      "signals": [
+        "existing solution",
+        "access proxy"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1830Z-O02",
+      "source_id": "S20261219T1830Z-S02",
+      "locator": "Methods, Data Sources; Table 1",
+      "evidence_kind": "downstream published analysis",
+      "observation": "A university team identified Clean Plates as its data source and restricted the analysis to 2013–14 routine inspections of eat-in or takeout restaurants. It excluded other facilities and airport records that could not be matched to the intended census geography, then reported results for 6,340 routine inspections across 4,586 restaurants.",
+      "interpretation": "This is documented reuse, not a download proxy. A second team reused a resource built for public lookup but assembled a narrower analytic population and disclosed why.",
+      "limits": "Different dates, inspection types and facilities make the newsroom's count and analytical sample noncomparable as attrition rates. No measured decision or causal effect of inspection frequency is inferred.",
+      "context": "Restaurant inspection frequency study joined to Census block group data",
+      "regions": [
+        "Philadelphia",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic data research",
+        "administrative-record reuse"
+      ],
+      "activities": [
+        "reuse public records",
+        "apply inclusion rules",
+        "join to a second source"
+      ],
+      "methods": [
+        "secondary data analysis",
+        "geographic linkage"
+      ],
+      "frameworks_or_combinations": [
+        "public inspection records joined to census geography"
+      ],
+      "tools": [
+        "CleanPlates",
+        "ACS block-group data"
+      ],
+      "signals": [
+        "observed downstream reuse",
+        "scope restrictions"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1830Z-O03",
+      "source_id": "S20261219T1830Z-S03",
+      "locator": "Abstract; results, Table 3 and business-category comparison",
+      "evidence_kind": "published coverage check with ground observation",
+      "observation": "For sampled NYC areas the strict business-name comparison found records for 37% of observed food/drink businesses in the Bronx and 58% on the Upper East Side. Lenient matching by business type raised these to 40% and 60%. Some entire observed business categories were absent from the source.",
+      "interpretation": "More flexible matching can address spelling or classification differences without repairing coverage outside the collection mandate. Fitness changes when the question expands from inspected establishments to all places selling food or drink.",
+      "limits": "Sampled street segments, locality and period only. Field observations have limits; these numbers do not estimate completeness of Clean Plates or broader food safety.",
+      "context": "2015 observations in two New York City areas against government inspection files",
+      "regions": [
+        "New York City",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic data research",
+        "administrative-record reuse"
+      ],
+      "activities": [
+        "check coverage",
+        "compare matching rules",
+        "identify out-of-frame cases"
+      ],
+      "methods": [
+        "systematic ground observation",
+        "strict and lenient matching"
+      ],
+      "frameworks_or_combinations": [
+        "secondary data validation against field observation"
+      ],
+      "tools": [
+        "government inspection datasets"
+      ],
+      "signals": [
+        "structural coverage gap",
+        "match sensitivity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a documented reuse case in which a recipient changed or dropped an intended output after finding that relevant categories never entered the original administrative dataset."
+}
