@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2350Z",
+  "scheduled_for": "2026-12-19T23:50:00Z",
+  "recorded_at": "2026-12-19T23:50:36.908Z",
+  "note_path": "rounds/ongoing/2026-12-19/2350Z.md",
+  "status": "evidence",
+  "question": "When two workplace observers score the same footage, does their evidence support consistent ranking, exact agreement, or change detection?",
+  "queries": [
+    "inter rater reliability vocational practical skill performance exam same video raters pastry carpentry automotive empirical study",
+    "inter rater reliability craft assessment video hands on skills blind independent ratings manufacturing construction feedback study",
+    "music performance assessor discrepancies same video inter rater reliability school rubric study open access visual audio scoring",
+    "\"Inter- and intra-rater reliability of the OCRA checklist method\" full text pdf repository 103003",
+    "Paulsen Schwatka Gober 2014 hand activity appliance manufacturing 4480210 DOI"
+  ],
+  "screened": [
+    "Medical-procedure and music studies not counted in this workplace-method comparison. Earlier automotive test did not have two independent examiners per station. The OCRA citations and thesis are not counted as independent of the study."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2350Z-S01",
+      "key": "doi:10.1016/j.ergon.2013.10.001",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4480210/",
+      "title": "Inter-rater reliability of cyclic and non-cyclic task assessment using the hand activity level in appliance manufacturing",
+      "type": "research-article",
+      "reporter_role": "Robert Paulsen and colleagues, occupational ergonomics researchers",
+      "published": "2014-01",
+      "scope_read": "Full article methods, results and limitations, with PubMed DOI cross-check",
+      "access_limit": "Single facility; subset with two scores; correlation not absolute agreement",
+      "evidence_chain": "paulsen-appliance-work-hal",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2350Z-S02",
+      "key": "doi:10.1016/j.apergo.2019.103025",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003687019302339",
+      "title": "Inter- and intra-rater reliability of the OCRA checklist method in video-recorded manual work tasks",
+      "type": "research-article",
+      "reporter_role": "Ida-Märta Rhén and Mikael Forsman, occupational ergonomics researchers",
+      "published": "2020-01-10",
+      "scope_read": "Publisher abstract and public methods/results snippets, author repository metadata and thesis study synopsis",
+      "access_limit": "Full journal article not verified as accessible; small set of ten tasks; some missing ratings replaced",
+      "evidence_chain": "rhen-forsman-ocra-task-reliability",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2350Z-O01",
+      "source_id": "S20261219T2350Z-S01",
+      "locator": "Methods 2.2, Results 3.1–3.2",
+      "evidence_kind": "measured-result",
+      "observation": "Of 1,072 recorded appliance-work tasks, 214 used for rater training or with only one rating were excluded. Raters independently scored the same preselected segments, and weighted correlations were .69 for cyclic and .68 for non-cyclic tasks.",
+      "interpretation": "Correlated ordering need not mean identical scores or equal validity for intervention evaluation.",
+      "limits": "787 cyclic vs 71 non-cyclic tasks; the latter estimate is less precise. One facility and no intervention tested.",
+      "context": "Video-based assessment of manual work",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "occupational ergonomics",
+        "measurement research"
+      ],
+      "activities": [
+        "video annotation",
+        "rating reliability"
+      ],
+      "methods": [
+        "paired video ratings",
+        "Pearson correlation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "hand activity scale"
+      ],
+      "signals": [
+        "selection",
+        "correlation not agreement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2350Z-O02",
+      "source_id": "S20261219T2350Z-S02",
+      "locator": "Publisher results and abstract",
+      "evidence_kind": "measured-result",
+      "observation": "Eleven ergonomists assessed ten recorded manual tasks twice. Exact agreement across five levels was 39% between observers and 45% within observers; linearly weighted kappas were .43 and .52 respectively.",
+      "interpretation": "Near disagreements and same-person repeatability answer different questions; exact levels may vary even if ordered agreement is moderate.",
+      "limits": "Small selected set; evidence does not establish that the categories detect actual intervention effects.",
+      "context": "Video-based assessment of manual work",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "occupational ergonomics",
+        "measurement research"
+      ],
+      "activities": [
+        "video annotation",
+        "rating reliability"
+      ],
+      "methods": [
+        "repeated independent ratings",
+        "weighted kappa"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OCRA checklist"
+      ],
+      "signals": [
+        "criterion-level disagreement",
+        "repeatability"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2350Z-O03",
+      "source_id": "S20261219T2350Z-S02",
+      "locator": "Publisher results paragraph",
+      "evidence_kind": "measured-result",
+      "observation": "The authors reported 41 missing ratings in 2,310 rating entries replaced by a group median, including 38 in the first session and three in the second.",
+      "interpretation": "Missing judgments and imputed judgments should remain distinguishable in a research record.",
+      "limits": "The public evidence checked does not isolate how different handling of missing entries would change agreement estimates.",
+      "context": "Video-based assessment of manual work",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "occupational ergonomics",
+        "measurement research"
+      ],
+      "activities": [
+        "video annotation",
+        "rating reliability"
+      ],
+      "methods": [
+        "missing-value imputation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OCRA checklist"
+      ],
+      "signals": [
+        "imputation provenance",
+        "missing rating"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a live-field decision with a retained disagreement and determine whether visibility, rubric interpretation or sampling of work explains it, without assuming agreement is ground truth."
+}
