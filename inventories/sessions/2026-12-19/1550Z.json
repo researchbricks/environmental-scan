@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1550Z",
+  "scheduled_for": "2026-12-19T15:50:00Z",
+  "recorded_at": "2026-12-19T15:51:25.759Z",
+  "note_path": "rounds/ongoing/2026-12-19/1550Z.md",
+  "status": "evidence",
+  "question": "What counts as new information in a qualitative collection: a new label, another dimension, or an answer that probing made possible?",
+  "queries": [
+    "qualitative interviews empirical code saturation meaning saturation Hennink first study code meaning 9 16 24 article full text",
+    "qualitative saturation empirical analysis interview order focus groups random sequence sample size code saturation meaning saturation primary study"
+  ],
+  "screened": [
+    {
+      "candidate": "Hennink and Kaiser, systematic review of empirical tests",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34785096/",
+      "reason": "Broad review led back to the primary comparisons; its recommended ranges are not treated as an independent test."
+    },
+    {
+      "candidate": "Hennink et al. PMC manuscript",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9359070/",
+      "reason": "Browser challenge on inspected route; same author manuscript read via institutional repository and counted once."
+    },
+    {
+      "candidate": "What Influences Saturation? Estimating Sample Sizes in Focus Group Research",
+      "url": "https://journals.sagepub.com/doi/10.1177/1049732318821692",
+      "reason": "Potential extension on group composition, not a like-for-like interview test in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1550Z-S01",
+      "key": "doi:10.1177/1049732316665344",
+      "url": "https://escholarship.org/uc/item/2q0136v7",
+      "title": "Code Saturation Versus Meaning Saturation: How Many Interviews Are Enough?",
+      "type": "primary empirical methods study",
+      "reporter_role": "Monique M. Hennink, Bonnie N. Kaiser and Vincent C. Marconi, qualitative methods study authors",
+      "published": "2016-09-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Institutional author manuscript, analysis procedures, code development and definition changes, and meaning trajectories",
+      "access_limit": "Single bounded set of 25 retrospective care interviews; run-specific terminology and analytic decisions",
+      "evidence_chain": "hennink-kaiser-marconi-code-meaning-25-interviews",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1550Z-S02",
+      "key": "doi:10.1371/journal.pone.0198606",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198606",
+      "title": "Open-ended interview questions and saturation",
+      "type": "primary empirical methods study",
+      "reporter_role": "Susan C. Weller, Ben Vickers and colleagues, free-list methodology researchers",
+      "published": "2018-06-20",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher methods, response-limit comparison, salience results, tables and discussion",
+      "access_limit": "Historical datasets with heterogeneous administration; truncate actual lists, not a randomised comparison of different interviewer behavior",
+      "evidence_chain": "weller-vickers-28-free-list-datasets",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1550Z-O01",
+      "source_id": "S20261219T1550Z-S01",
+      "locator": "Results part I; Figures 2–3; code-definition changes",
+      "evidence_kind": "reported methods comparison",
+      "observation": "In 25 in-depth interviews, 91% of the final code inventory had appeared by interview nine in actual order, 87% when reviewed in a shuffled order. Four further codes appeared after nine, and the coding team recorded changes to the definitions as distinct events.",
+      "interpretation": "A plateau in new labels can coexist with novel concepts and changes to what existing labels cover. Code-order sensitivity can be checked without implying that one shuffled sequence establishes invariance.",
+      "limits": "Order, codebook and definitions belong to one research team and study. Nine was not the actual end of collection and is not a general threshold.",
+      "context": "Methods reanalysis of bounded qualitative care interviews",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "codebook maintenance",
+        "coverage check"
+      ],
+      "methods": [
+        "sequential code tracking",
+        "order sensitivity check"
+      ],
+      "frameworks_or_combinations": [
+        "qualitative coding and codebook-change tracking"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "late conceptual codes"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1550Z-O02",
+      "source_id": "S20261219T1550Z-S01",
+      "locator": "Meaning saturation part II; Figure 5",
+      "evidence_kind": "reported methods comparison",
+      "observation": "Tracking dimensions within selected codes showed conceptual cases reaching the authors’ meaning criterion in interviews 16–24, while at least one selected code did not reach it in the available data.",
+      "interpretation": "A project can already name an issue without understanding the range of ways it is experienced. Tracking counterexamples or variations separately helps show what remains unresolved.",
+      "limits": "Selected code subset in one health-interview corpus; no proof of eventual completeness or suitability for inductive approaches that do not use code saturation.",
+      "context": "Methods reanalysis of bounded qualitative care interviews",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "conceptual interpretation",
+        "within-code comparison"
+      ],
+      "methods": [
+        "meaning trajectory analysis"
+      ],
+      "frameworks_or_combinations": [
+        "qualitative coding and codebook-change tracking"
+      ],
+      "tools": [],
+      "signals": [
+        "coverage limit",
+        "method distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1550Z-O03",
+      "source_id": "S20261219T1550Z-S02",
+      "locator": "Materials and methods; Tables 3 and 4; discussion",
+      "evidence_kind": "reported methods comparison",
+      "observation": "The authors examined 28 sets across 18 topics and retrospectively cut free lists to three replies. This made a less-than-one-new-item criterion arrive earlier while yielding fewer items. For the first ten interviews, 26 of 28 full-list examples retrieved at least 95% of the study’s sampled salient set; limiting to three replies captured about 53% of salient items overall.",
+      "interpretation": "A quiet accumulation curve can reflect a shallow instrument rather than a small domain. The right comparison is what became observable under the given prompts.",
+      "limits": "Salience here was defined from mentions in full lists at sample size 20, not importance to a decision, ground truth or transfer to narrative interviews. Truncation does not establish how respondents behave when explicitly limited.",
+      "context": "Cross-dataset analysis of open-ended free lists",
+      "regions": [],
+      "languages": [
+        "English and Spanish among datasets",
+        "English publication"
+      ],
+      "research_types": [
+        "qualitative methods research"
+      ],
+      "activities": [
+        "instrument design",
+        "data reanalysis"
+      ],
+      "methods": [
+        "free listing",
+        "retrospective list truncation"
+      ],
+      "frameworks_or_combinations": [
+        "free-list field data and quantitative comparisons"
+      ],
+      "tools": [],
+      "signals": [
+        "elicitation limit",
+        "coverage-versus-depth tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a qualitative study that prospectively records when each new participant group changes a concept or adds a counterexample, including a comparison where counts and interpretation both stay stable."
+}
