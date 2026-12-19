@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1510Z",
+  "scheduled_for": "2026-12-19T15:10:00Z",
+  "recorded_at": "2026-12-19T15:11:28.526Z",
+  "note_path": "rounds/ongoing/2026-12-19/1510Z.md",
+  "status": "evidence",
+  "question": "What counts as an observed vendor when urban enumeration must span both places and hours, and when should researchers decline to build a more precise map?",
+  "queries": [
+    "street vendors census repeated survey time location sampling enumeration undercount street vending India official market research methodology study mobile vendors",
+    "informal workers street vendors enumeration census different time location sampling field study Bangkok Mexico survey mobile street vendors",
+    "\"Street vendors as actors of a sustainable food system\" Pozos Espinosa open pdf uni repository",
+    "\"Assessing mobile food vendors\" 372 38 2013 DOI Bronx Lucan full methods"
+  ],
+  "screened": [
+    {
+      "candidate": "WIEGO Street Trader Census technical briefing",
+      "url": "https://www.wiego.org/sites/default/files/publications/files/Roever_WIEGO_TB2.pdf",
+      "reason": "Useful methods guidance, not evidence that a specific inclusion rule worked in a field deployment."
+    },
+    {
+      "candidate": "Lucan et al., Bronx mobile food vendor study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23891280/",
+      "reason": "Abstract checked; prioritised two other regions and an explicit field safety decision rather than another canvass result."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1510Z-S01",
+      "key": "doi:10.1002/geo2.152",
+      "url": "https://www.researchgate.net/publication/384299625_Street_vendors_as_actors_of_a_sustainable_food_system-The_case_of_Mexico_City",
+      "title": "Street vendors as actors of a sustainable food system—The case of Mexico City",
+      "type": "primary field study",
+      "reporter_role": "Louise Guibrunet and colleagues, field study authors",
+      "published": "2024",
+      "accessed": "2026-12-19",
+      "scope_read": "Readable journal PDF copy; sections 3.1–3.5 and 4.1 on sample, visits, record linkage, and results",
+      "access_limit": "Two selected municipalities; no evening visits; underlying point data not collected for this scan",
+      "evidence_chain": "guibrunet-mexico-city-street-food-2021-22",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1510Z-S02",
+      "key": "https://dlab.berkeley.edu/news/enumeration-informal-work",
+      "url": "https://dlab.berkeley.edu/news/enumeration-informal-work",
+      "title": "Enumeration of Informal Work",
+      "type": "first-person research reflection",
+      "reporter_role": "Irene Farah, doctoral field researcher",
+      "published": "2022-03-01",
+      "accessed": "2026-12-19",
+      "scope_read": "Full researcher reflection, especially methodological, political and ethical barriers",
+      "access_limit": "Interview sample and estimates not reported in this reflection; own interpretation and contemplated techniques",
+      "evidence_chain": "farah-mexico-city-informal-work-reflection",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1510Z-S03",
+      "key": "https://yuvaindia.org/from-the-archives-the-1998-tiss-yuva-report-on-census-survey-of-hawkers-on-bmc-lands/",
+      "url": "https://yuvaindia.org/from-the-archives-the-1998-tiss-yuva-report-on-census-survey-of-hawkers-on-bmc-lands/",
+      "title": "From the Archives: The 1998 TISS-YUVA Report on Census Survey of Hawkers on BMC Lands",
+      "type": "organisation retrospective",
+      "reporter_role": "Siddharth KJ, writing for YUVA, one of the organisations that conducted the survey",
+      "published": "2023-12-27",
+      "accessed": "2026-12-19",
+      "scope_read": "Full organisational retrospective of 1997 survey scope and reported counts",
+      "access_limit": "Original survey instrument and field records not reviewed; retrospective, not a population figure for all Mumbai lands or any current year",
+      "evidence_chain": "tiss-yuva-bmc-land-hawker-survey-1997",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1510Z-O01",
+      "source_id": "S20261219T1510Z-S01",
+      "locator": "Sections 3.2–3.3, block sample and fieldwork",
+      "evidence_kind": "reported field method",
+      "observation": "Researchers sampled 360 and 350 blocks in two Mexico City municipalities and made repeated morning and afternoon passes. They explicitly omitted dinnertime visits because of fieldworker safety and report that this undercounts the absolute number of stalls and mobile vendors.",
+      "interpretation": "A representative sample of blocks is not automatically a representative sample of trading times, and a safety choice can be a real documented boundary.",
+      "limits": "Two selected municipalities, approved access in surveyed areas, and no direct interviews in that fieldwork. The magnitude of the evening shortfall was not estimated.",
+      "context": "Urban research on informal trading in public space",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "urban field research",
+        "informal economy research"
+      ],
+      "activities": [
+        "fieldwork design",
+        "observational mapping"
+      ],
+      "methods": [
+        "repeat passes",
+        "area sampling"
+      ],
+      "frameworks_or_combinations": [
+        "field observation and source reconciliation"
+      ],
+      "tools": [
+        "QField",
+        "Excel",
+        "QGIS"
+      ],
+      "signals": [
+        "field safety trade-off",
+        "time-coverage limitation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1510Z-O02",
+      "source_id": "S20261219T1510Z-S01",
+      "locator": "Section 3.4 and Table 2, data preparation",
+      "evidence_kind": "reported workflow",
+      "observation": "The team manually removed suspected duplicate observations, supplemented weekly street markets with an official list and treated each weekly market as one outlet. It excluded directory stall records from the vendor count rather than stacking a partially overlapping set onto observed stalls.",
+      "interpretation": "An official source can improve one part of a denominator and still be unsuitable for merging another; a counted outlet does not always mean an individual worker.",
+      "limits": "No reported sensitivity test of ambiguous matches. Registry and field coverage differ and the market-unit rule does not count individual stalls inside each listed market.",
+      "context": "Urban research on informal trading in public space",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "urban field research",
+        "informal economy research"
+      ],
+      "activities": [
+        "deduplication",
+        "record integration"
+      ],
+      "methods": [
+        "manual review",
+        "unit definition"
+      ],
+      "frameworks_or_combinations": [
+        "field observation and source reconciliation"
+      ],
+      "tools": [
+        "QField",
+        "Excel",
+        "QGIS"
+      ],
+      "signals": [
+        "workaround",
+        "partial overlap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1510Z-O03",
+      "source_id": "S20261219T1510Z-S02",
+      "locator": "Methodological, political and ethical barriers",
+      "evidence_kind": "reported experience",
+      "observation": "Farah describes interviews that prompted her to abandon a proposed commuting analysis and focus on vendor organisation. She records concerns about counting a shared stall as a person and exposing identifying work or home information through an open map.",
+      "interpretation": "Switching the question can be a responsible outcome when the available observable does not fit the phenomenon and publication could expose participants.",
+      "limits": "Researcher reflection without interview counts or evidence of widespread outcomes; proposed image enumeration and community control are not deployed results in this account.",
+      "context": "Urban research on informal trading in public space",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "urban field research",
+        "informal economy research"
+      ],
+      "activities": [
+        "research reframing",
+        "privacy assessment"
+      ],
+      "methods": [
+        "in-depth interviews",
+        "practice reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "abandoned direction",
+        "ethical barrier"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1510Z-O04",
+      "source_id": "S20261219T1510Z-S03",
+      "locator": "Paragraphs on October–November 1997 fieldwork and counts",
+      "evidence_kind": "retrospective survey result",
+      "observation": "The surveying organisation retrospectively reports 102,401 vendors enumerated across 23 Mumbai wards on municipal land, with 5.5% reportedly holding a vending licence. The study also made ward maps.",
+      "interpretation": "A licensure register and a place-based count can describe different populations; the municipality’s land boundary is part of the denominator.",
+      "limits": "Historical, not verified against the original schedules or an independent administrative register, and the denominator excludes land outside the stated remit.",
+      "context": "Urban research on informal trading in public space",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "urban field research",
+        "informal economy research"
+      ],
+      "activities": [
+        "census design",
+        "boundary definition"
+      ],
+      "methods": [
+        "enumeration",
+        "ward mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "registry coverage limit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a consented, aggregate-only re-enumeration study that checks how the denominator changes across time windows without publishing identifiable vendor locations."
+}
