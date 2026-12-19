@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1340Z",
+  "scheduled_for": "2026-12-19T13:40:00Z",
+  "recorded_at": "2026-12-19T13:40:34.752Z",
+  "note_path": "rounds/ongoing/2026-12-19/1340Z.md",
+  "status": "evidence",
+  "question": "When accessibility evaluators use lighter checks, which kinds of problems do they find or miss relative to a user-task baseline, and how do practitioners describe the tradeoff?",
+  "queries": [
+    "web accessibility user testing blind users expert evaluation compared unique problems automated site test study first hand",
+    "manual accessibility evaluation blind participants automated tools false negatives task study accessibility counterexample user testing",
+    "\"Is your web page accessible?\" Mankoff Fait Tran 10.1145 screen reader evaluation"
+  ],
+  "screened": [
+    {
+      "candidate": "Benchmarking web accessibility evaluation tools",
+      "url": "https://ro.ecu.edu.au/ecuworks2013/236/",
+      "reason": "Criteria-focused benchmark; not counted without full comparison read."
+    },
+    {
+      "candidate": "Coverage of web accessibility guidelines provided by automated checking tools",
+      "url": "https://doi.org/10.1007/s10209-025-01263-x",
+      "reason": "Potential overlap with the previous criteria-coverage inquiry; no new observation extracted."
+    },
+    {
+      "candidate": "Disability Rights Commission report",
+      "url": "https://disability-studies.leeds.ac.uk/wp-content/uploads/sites/40/library/DRC-Web-FI.pdf",
+      "reason": "Additional historical lead, not read at report depth in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1340Z-S01",
+      "key": "doi:10.1145/1054972.1054979",
+      "url": "https://www.cs.cmu.edu/~io/publications/old-pubs/chi05-web-accessibility.pdf",
+      "title": "Is your web page accessible? A comparative study of methods for assessing web page accessibility for the blind",
+      "type": "primary method comparison",
+      "reporter_role": "Jennifer Mankoff, Holly Fait and Tu Tran, HCI researchers",
+      "published": "2005-04",
+      "accessed": "2026-12-19",
+      "scope_read": "Author-hosted CHI manuscript, baseline and comparative methods, Figs. 1–3, qualitative feedback and discussion",
+      "access_limit": "Four historic sites/tasks; WCAG 1.0 and one automated checker; lab baseline was itself finite; remote and lab groups and reporting differed.",
+      "evidence_chain": "mankoff-chi05-accessibility-baseline",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1340Z-S02",
+      "key": "doi:10.1007/s10209-025-01210-w",
+      "url": "https://link.springer.com/article/10.1007/s10209-025-01210-w",
+      "title": "Evaluating and monitoring digital accessibility: practitioners’ perspectives on challenges and opportunities",
+      "type": "primary survey and interview research",
+      "reporter_role": "Digital accessibility study researchers, reporting practitioners’ accounts",
+      "published": "2025",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher §§3.1–3.3 and §4.2.3; automated and manual checking, example of failing search interaction",
+      "access_limit": "27 survey replies recruited through communities and professional networks, six self-selected follow-up interviews; no observed comparative timing or validated compliance scores.",
+      "evidence_chain": "uaist-2025-accessibility-practitioners-01210",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1340Z-O01",
+      "source_id": "S20261219T1340Z-S01",
+      "locator": "Baseline study and comparative results, Figs. 1–3",
+      "evidence_kind": "measured method comparison",
+      "observation": "Using four tasks, the team compared lighter techniques against a lab-derived set of experienced barriers and a separate guideline-issue measure. The single automated tool found 2.5% of the empirical baseline and 26% of the guideline issues as defined in the study, but did flag table issues not found in the developer-plus-screen-reader condition.",
+      "interpretation": "A checker's useful flags may not be the same as barriers faced by participants; methods can be complementary without sharing endpoints.",
+      "limits": "Historical checker and four tasks; denominators are study-defined and do not estimate modern detection rates, complete conformance or universal task success.",
+      "context": "Web accessibility comparison, four sites, WCAG 1.0 era.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method comparison",
+        "accessibility research"
+      ],
+      "activities": [
+        "test planning",
+        "evaluation"
+      ],
+      "methods": [
+        "task-based lab baseline",
+        "automated checking",
+        "expert review"
+      ],
+      "frameworks_or_combinations": [
+        "empirical and criteria comparison"
+      ],
+      "tools": [
+        "Bobby 4.0",
+        "screen reader"
+      ],
+      "signals": [
+        "coverage limit",
+        "complementary check"
+      ],
+      "technology_maturity": "historical evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1340Z-O02",
+      "source_id": "S20261219T1340Z-S01",
+      "locator": "Qualitative feedback and Discussion",
+      "evidence_kind": "observed reporting difference and proposed explanation",
+      "observation": "Remote experienced screen-reader users working from their own environments reported fewer details than the lab groups. The authors suggest the remote group's expertise might let them work around problems, and flag the data collection difference as a confound.",
+      "interpretation": "Reports can differ because users are good at compensating or because the reporting setup loses evidence, not just because the method cannot detect obstacles.",
+      "limits": "Not a randomised comparison of the same users or a causal test of remoteness, skill or severity.",
+      "context": "Same historical comparison.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method comparison"
+      ],
+      "activities": [
+        "recruitment",
+        "evidence capture"
+      ],
+      "methods": [
+        "remote self-report",
+        "lab observation"
+      ],
+      "frameworks_or_combinations": [
+        "non-equivalent groups"
+      ],
+      "tools": [
+        "screen reader",
+        "remote written report"
+      ],
+      "signals": [
+        "report detail",
+        "possible workaround"
+      ],
+      "technology_maturity": "historical evaluation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1340Z-O03",
+      "source_id": "S20261219T1340Z-S02",
+      "locator": "§§3.1–3.3 and §4.2.3",
+      "evidence_kind": "practitioner reported experience",
+      "observation": "Interviewees described automation as useful for large collections when expert time was constrained. One described an iPhone search control that did not activate despite a high conformance figure quoted by developers.",
+      "interpretation": "Priority and user-task consequence can be lost when a result is handed off as an aggregate number. Scanning many pages may still be useful as an entry point.",
+      "limits": "The search example and score are an interview account, not independently reproduced. The survey and interview recruitment do not establish prevalence or quantify effort savings.",
+      "context": "International accessibility evaluation practitioners surveyed in 2023.",
+      "regions": [
+        "Australia",
+        "Croatia",
+        "Estonia",
+        "Germany",
+        "India",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner research",
+        "accessibility evaluation"
+      ],
+      "activities": [
+        "screening",
+        "monitoring",
+        "handoff"
+      ],
+      "methods": [
+        "online survey",
+        "semi-structured interview",
+        "reflexive thematic analysis"
+      ],
+      "frameworks_or_combinations": [
+        "automated triage and manual checking"
+      ],
+      "tools": [
+        "accessibility checker",
+        "mobile device"
+      ],
+      "signals": [
+        "existing solution",
+        "task blocker"
+      ],
+      "technology_maturity": "reported use",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a retest in which a team fixed checker-reported issues, then had intended users retry the blocked task, with false alarms and remaining problems retained."
+}
