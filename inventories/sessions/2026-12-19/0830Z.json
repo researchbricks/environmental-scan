@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0830Z",
+  "scheduled_for": "2026-12-19T08:30:00Z",
+  "recorded_at": "2026-12-19T08:30:43.836Z",
+  "note_path": "rounds/ongoing/2026-12-19/0830Z.md",
+  "status": "evidence",
+  "question": "What do teams translate for cross-language qualitative analysis, and what evidence shows that interpretation rather than just wording changed?",
+  "queries": [
+    "\"Working With Asian Language Interpreters\" reinterpreted findings themes full text Macquarie",
+    "qualitative interview independently translated transcripts compare analysis themes differences changed results comparative published research two coders cross language",
+    "\"Methodology for Analyzing Qualitative Data in Multiple Languages\" Dolan PMC full text codes themes original language",
+    "Wagenaar Kieslich collaborative comparisons 100172 doi ssmqr Chen Li 1471-2288-8-44 authors date"
+  ],
+  "screened": [
+    {
+      "candidate": "Methodology for Analyzing Qualitative Data in Multiple Languages",
+      "url": "https://doi.org/10.1097/NNR.0000000000000673",
+      "reason": "University and index abstracts located; not counted without full methods read."
+    },
+    {
+      "candidate": "Bangladesh interpreter case",
+      "url": "https://doi.org/10.1186/1471-2458-5-71",
+      "reason": "Already collected at 07:40; reused as context only, no duplicate record."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0830Z-S01",
+      "key": "doi:10.1186/1471-2288-8-44",
+      "url": "https://link.springer.com/article/10.1186/1471-2288-8-44",
+      "title": "Language and rigour in qualitative research: Problems and principles in analyzing data collected in Mandarin",
+      "type": "peer-reviewed methods account with applied example",
+      "reporter_role": "Bilingual qualitative study researchers describing analysis of Mandarin interviews",
+      "published": "2008",
+      "accessed": "2026-12-19",
+      "scope_read": "Background, analysis and publication suggested solutions, Chongqing case example and discussion",
+      "access_limit": "Authors' reported clarification and discussion, not independent recoding of parallel corpora",
+      "evidence_chain": "chongqing-mandarin-qualitative-analysis-methods",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0830Z-S02",
+      "key": "doi:10.1016/j.ssmqr.2022.100172",
+      "url": "https://irihs.ihs.ac.at/id/eprint/6328/1/wagenaar-kieslich-et-al-2022-collaborative-comparisons-pragmatist-approach-towards-designing-large-scale.pdf",
+      "title": "Collaborative comparisons: A pragmatist approach towards designing large-scale, comparative qualitative research",
+      "type": "peer-reviewed methods study with firsthand consortium report",
+      "reporter_role": "Wagenaar, Kieslich, Hangel, Zimmermann and Prainsack describing SolPan research",
+      "published": "2022",
+      "accessed": "2026-12-19",
+      "scope_read": "PDF worked example of comparison, organization, coding workflow, limitations and conclusion/footnote 9",
+      "access_limit": "Consortium report; no paired full translation arm, no raw interviews inspected",
+      "evidence_chain": "solpan-collaborative-comparisons-807-interviews",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0830Z-O01",
+      "source_id": "S20261219T0830Z-S01",
+      "locator": "Suggested solutions, team pattern analysis",
+      "evidence_kind": "reported interpretive clarification",
+      "observation": "After initial categorisation, the team compared English translations of selected extracts from two bilingual researchers and discussed differences. In cross-team analysis it clarified which expense participants were referring to in accounts of treatment costs, distinguishing standard treatment from additional products.",
+      "interpretation": "Resolving what a category refers to can change a substantive interpretation without changing the general label. The discrepancy was clarified in team analysis, not merely by improving grammar.",
+      "limits": "The authors do not show a blinded same-corpus comparison or establish that a specific translation alone caused the initial ambiguity.",
+      "context": "Chongqing study team analyzing interview accounts",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "research_types": [
+        "cross-language research",
+        "qualitative analysis"
+      ],
+      "activities": [
+        "coding",
+        "translation review",
+        "interpretation"
+      ],
+      "methods": [
+        "case matrix",
+        "parallel excerpt translation",
+        "team discussion"
+      ],
+      "frameworks_or_combinations": [
+        "local-language analysis and cross-team interpretation"
+      ],
+      "tools": [
+        "matrix",
+        "selected extracts"
+      ],
+      "signals": [
+        "resolved ambiguity",
+        "context-dependent interpretation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0830Z-O02",
+      "source_id": "S20261219T0830Z-S02",
+      "locator": "Worked example and conclusion, including footnote 9",
+      "evidence_kind": "reported division of analytic labor",
+      "observation": "Country teams analysed data in the language of origin, shared English thematic memos, discussed patterns across teams, and then translated selected quotes into a joint table. The authors report 807 interviews across nine countries and three periods for the wider consortium.",
+      "interpretation": "Translating the layer needed for comparison, rather than every source transcript, is a documented alternative to giving the whole team one fully translated corpus.",
+      "limits": "Totals describe the wider project, not the selected theme table alone. No experimental comparison establishes equivalent coverage or better validity.",
+      "context": "SolPan multi-country qualitative project",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English",
+        "multiple local languages"
+      ],
+      "research_types": [
+        "cross-language research",
+        "qualitative analysis"
+      ],
+      "activities": [
+        "local coding",
+        "cross-country comparison",
+        "translation"
+      ],
+      "methods": [
+        "shared topic guide",
+        "country memos",
+        "joint excerpt table"
+      ],
+      "frameworks_or_combinations": [
+        "local-language analysis and cross-team interpretation"
+      ],
+      "tools": [
+        "qualitative analysis software",
+        "memos",
+        "table"
+      ],
+      "signals": [
+        "existing workflow",
+        "selective translation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0830Z-O03",
+      "source_id": "S20261219T0830Z-S02",
+      "locator": "Research organization and sampling sections",
+      "evidence_kind": "reported project coordination",
+      "observation": "The consortium used an analysis group with country representation, worked with a common coding setup and let country-specific experiences inform it. Authors describe local staffing and language constraints as relevant to which fields of comparison were feasible.",
+      "interpretation": "Common codes can coordinate activity without making source-language access or contextual interpretation interchangeable. A staffing constraint can decide what gets translated or studied.",
+      "limits": "Researchers' retrospective explanation of one consortium, not an estimate of workload savings or agreement rates.",
+      "context": "SolPan co-ordination of country teams",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English",
+        "multiple local languages"
+      ],
+      "research_types": [
+        "cross-language research",
+        "qualitative analysis"
+      ],
+      "activities": [
+        "organising teams",
+        "updating coding scheme",
+        "planning coverage"
+      ],
+      "methods": [
+        "local analytic leadership",
+        "cross-team review"
+      ],
+      "frameworks_or_combinations": [
+        "local-language analysis and cross-team interpretation"
+      ],
+      "tools": [
+        "coding scheme",
+        "coordination meetings"
+      ],
+      "signals": [
+        "resource constraint",
+        "role division"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a parallel same-corpus coding study with full text that details a theme retained or lost under translation, rather than inferring it from a workflow description."
+}
