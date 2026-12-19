@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0750Z",
+  "scheduled_for": "2026-12-19T07:50:00Z",
+  "recorded_at": "2026-12-19T07:50:56.429Z",
+  "note_path": "rounds/ongoing/2026-12-19/0750Z.md",
+  "status": "evidence",
+  "question": "What counts as a journey in a regional diary or fare record, and how do observation and reporting rules constrain comparisons?",
+  "queries": [
+    "transit smart card travel diary compare journey same respondents transfer walking not captured public transport primary research observed travel survey agency report",
+    "enkät resedagbok kollektivtrafik biljettdata resor jämförelse studie resvaneundersökning Stockholm smartkort",
+    "A Smart Card Transaction Travel Diary Assess Accuracy Montréal Household Travel Survey full pdf 2015 authors polytechnique conclusion smart card transfers trips",
+    "public transport smartcard counting boardings compare travel diary transfer primary transit aggregate diary exclude short walk study full pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Montréal ScienceDirect HTML",
+      "reason": "Page did not open; original publisher PDF read, no mirror counted separately."
+    },
+    {
+      "candidate": "UK National Travel Survey technical report",
+      "url": "https://department-for-transport.github.io/NTS_Technical_Report_2024/chapter3.html",
+      "reason": "Located as a diary design contrast; not retained as evidence in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0750Z-S01",
+      "key": "doi:10.1016/j.trpro.2015.12.030",
+      "url": "https://doi.org/10.1016/j.trpro.2015.12.030",
+      "title": "A smart card transaction “travel diary” to assess the accuracy of the Montréal household travel survey",
+      "type": "conference research article",
+      "reporter_role": "Spurr, Chu, Chapleau and Piché, metropolitan transport and university analysts",
+      "published": "2015",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher PDF, abstract, data source definitions, aggregate scope, §§5–6",
+      "access_limit": "Single-day preliminary analysis; raw records and individual travel examples not needed or reproduced",
+      "evidence_chain": "spurr-montreal-travel-survey-validation-2013",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0750Z-S02",
+      "key": "https://www.regionstockholm.se/49e914/contentassets/d6c4da12e11843c0ab8249c297dfd8fe/resvaneundersokning_for_stockholmsregionen_2024.pdf",
+      "url": "https://www.regionstockholm.se/49e914/contentassets/d6c4da12e11843c0ab8249c297dfd8fe/resvaneundersokning_for_stockholmsregionen_2024.pdf",
+      "title": "Resvaneundersökning för Stockholmsregionen 2024",
+      "type": "regional transport survey report",
+      "reporter_role": "Region Stockholm transport administration and survey team",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Definitions p. 4, methods summary §2.3 and §3 p. 11, methods overview and appendix headings",
+      "access_limit": "Published report only; no individual diary traces used or weighting independently reproduced",
+      "evidence_chain": "region-stockholm-rvu-2024",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0750Z-O01",
+      "source_id": "S20261219T0750Z-S01",
+      "locator": "Data definitions, §§5–6",
+      "evidence_kind": "reported aggregate scope and measurement limit",
+      "observation": "The paper describes fare validations as partial observations of transit use, including transfers that do not generate a validation. In its one-day pilot roughly half of surveyed transit users had at least one candidate card record. The authors report candidate examples consistent with accurate reporting, omitted journey portions, or reporting typical rather than actual travel.",
+      "interpretation": "A fare record can flag a discrepancy, but being observable through the system is not the same as being a complete or confirmed trip history.",
+      "limits": "Candidate associations are not necessarily correct; restricted coverage and a few illustrative examples cannot give frequencies or establish who erred.",
+      "context": "Montréal household travel survey and fare data methodological study",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "measuring journeys",
+        "checking coverage",
+        "interpreting disagreement"
+      ],
+      "methods": [
+        "travel survey",
+        "administrative description",
+        "bounded comparison"
+      ],
+      "frameworks_or_combinations": [
+        "comparison of observation units"
+      ],
+      "tools": [
+        "fare records"
+      ],
+      "signals": [
+        "partial observation",
+        "uncertain attribution"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0750Z-O02",
+      "source_id": "S20261219T0750Z-S02",
+      "locator": "Definitions, p. 4",
+      "evidence_kind": "documented survey definition",
+      "observation": "The region defines a trip as a purpose-linked movement and uses a respondent-selected main mode for reporting where several modes were used. Its average trips per person per day includes people who took no trips.",
+      "interpretation": "The same journey can contribute to one mode category or to several legs, depending on the reporting unit. A boarding count does not reproduce this denominator.",
+      "limits": "A reporting definition, not an empirically measured recall error or complete sequence of legs.",
+      "context": "Region Stockholm day diary and modal reporting",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Swedish"
+      ],
+      "research_types": [
+        "transport research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "questionnaire design",
+        "classification",
+        "reporting"
+      ],
+      "methods": [
+        "one-day travel diary",
+        "respondent-selected main mode"
+      ],
+      "frameworks_or_combinations": [
+        "comparison of observation units"
+      ],
+      "tools": [
+        "regional survey"
+      ],
+      "signals": [
+        "measurement boundary",
+        "existing practice"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0750Z-O03",
+      "source_id": "S20261219T0750Z-S02",
+      "locator": "§2.3 and §3, p. 11",
+      "evidence_kind": "documented reporting practice",
+      "observation": "The regional report says cells with fewer than 100 answers are not shown because of uncertainty. Respondents aged 86–95 are included in totals but not shown as a separate age group because of low sample size.",
+      "interpretation": "A published table may omit a subgroup estimate without excluding the group's responses. Small-cell suppression and group inclusion need distinct flags.",
+      "limits": "Rules describe the published report, not (by themselves) bias correction, privacy guarantees or current mode shares.",
+      "context": "Regional transport survey publication",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Swedish"
+      ],
+      "research_types": [
+        "transport research",
+        "measurement evaluation"
+      ],
+      "activities": [
+        "reporting",
+        "documenting limitations"
+      ],
+      "methods": [
+        "descriptive statistics",
+        "minimum-cell reporting"
+      ],
+      "frameworks_or_combinations": [
+        "comparison of observation units"
+      ],
+      "tools": [
+        "public statistical report"
+      ],
+      "signals": [
+        "uncertainty",
+        "suppressed breakdown"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek an aggregate transport evaluation that publishes trip, leg and boarding definitions together and explicitly checks how a service decision changes under each."
+}
