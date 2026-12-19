@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0400Z",
+  "scheduled_for": "2026-12-19T04:00:00Z",
+  "recorded_at": "2026-12-19T04:01:34.830Z",
+  "note_path": "rounds/ongoing/2026-12-19/0400Z.md",
+  "status": "evidence",
+  "question": "When walking routes are checked by volunteers and map reusers, what does each record establish about the drawn line, a field observation and a reviewed usable route?",
+  "queries": [
+    "OpenStreetMap community blog footpath trail mapping survey discrepancy missing path mapper field notes discussion foot access maps local project",
+    "community walking routes mapping field volunteer blog trail audit routes openstreetmap community newsletter",
+    "Slow Ways route verification three positive reviews route inaccessible reviewer route review Slow Ways first hand verification rural routes"
+  ],
+  "screened": [
+    {
+      "candidate": "Missing Maps local mapper stories",
+      "url": "https://missingmaps.org/blog/2021/05/26/community-mapping/",
+      "reason": "Initial venue, no relevant claim used without inspecting corresponding trail report."
+    },
+    {
+      "candidate": "How to fail at Slow Ways",
+      "url": "https://stories.slowways.org/how-to-fail-at-slow-ways/",
+      "reason": "Full opening failed; not counted."
+    },
+    {
+      "candidate": "Land access allegation in OpenStreetMap reply",
+      "reason": "Not independently confirmed, not used as a legal or current access claim."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0400Z-S01",
+      "key": "https://community.openstreetmap.org/t/walking-route-relations-with-large-gaps-a-list-if-anyone-fancies-some/148755",
+      "url": "https://community.openstreetmap.org/t/walking-route-relations-with-large-gaps-a-list-if-anyone-fancies-some/148755",
+      "title": "Walking route relations with large gaps",
+      "reporter_role": "A walking directory operator and OpenStreetMap community replies",
+      "published": "2026-10-13",
+      "accessed": "2026-12-19",
+      "scope_read": "Original comparison, replies and author clarification of source material",
+      "access_limit": "Reported discrepancies, no independent geometry, field or fix verification",
+      "evidence_chain": "adventure-on-foot-2026-route-checks",
+      "related_ids": [],
+      "type": "firsthand community discussion"
+    },
+    {
+      "id": "S20261219T0400Z-S02",
+      "key": "https://help.openstreetmap.org/questions/84145/how-to-report-missing-footpaths/",
+      "url": "https://help.openstreetmap.org/questions/84145/how-to-report-missing-footpaths/",
+      "title": "How to report missing footpaths",
+      "reporter_role": "Kent contributor and mapper describing a 2016 survey with map comparison",
+      "published": "2022-04-10",
+      "accessed": "2026-12-19",
+      "scope_read": "Original question, top response with dated field examples, follow-up comments",
+      "access_limit": "Archived thread; observations from one area and historical date; not current status",
+      "evidence_chain": "osm-help-kent-survey-vs-definitive-line",
+      "related_ids": [],
+      "type": "firsthand community discussion"
+    },
+    {
+      "id": "S20261219T0400Z-S03",
+      "key": "https://buildstories.slowways.org/slow-ways-update-in-maps/",
+      "url": "https://buildstories.slowways.org/slow-ways-update-in-maps/",
+      "title": "Slow Ways update in 15 Maps!",
+      "reporter_role": "Dan Raven-Ellison, project organiser reporting aggregate network progress",
+      "published": "2026-07-31",
+      "accessed": "2026-12-19",
+      "scope_read": "Review scoring and separate survey status, network figures and example long journey",
+      "access_limit": "Project-reported rollup and counts; not spot-checked for reviewer independence or accessibility",
+      "evidence_chain": "slow-ways-2026-review-and-survey-ledger",
+      "related_ids": [],
+      "type": "primary project progress report"
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0400Z-O01",
+      "source_id": "S20261219T0400Z-S01",
+      "locator": "Posts 1, 2 and 4",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "A directory maintainer compared route relations with publishers’ lines and separated missing sections, alignment differences and metadata errors. A reply distinguished desk-checkable metadata from alignment requiring more evidence, such as signage.",
+      "interpretation": "Publishing a useful discrepancy can be a result independent of editing upstream or checking the path in person.",
+      "limits": "Does not establish that the comparison source is current or that anyone fixed the listed issues.",
+      "context": "Volunteer mapping and walking route documentation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic mapping and field validation"
+      ],
+      "activities": [
+        "checking an upstream record"
+      ],
+      "methods": [
+        "route relation and publisher comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenStreetMap",
+        "published route data"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0400Z-O02",
+      "source_id": "S20261219T0400Z-S02",
+      "locator": "Top reply and follow-up",
+      "evidence_kind": "firsthand practitioner report",
+      "observation": "An archived answer shows the mapper’s route observations alongside definitive lines; examples include a field-edge difference, an unmarked extent and a locked first gate at survey time.",
+      "interpretation": "A verified drawing and a time-stamped field observation can disagree because they answer different questions.",
+      "limits": "One reported 2016 survey, no present-day access or legal conclusion.",
+      "context": "Volunteer mapping and walking route documentation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic mapping and field validation"
+      ],
+      "activities": [
+        "annotating field discrepancies"
+      ],
+      "methods": [
+        "on-site observation and map comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenStreetMap",
+        "local authority map"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0400Z-O03",
+      "source_id": "S20261219T0400Z-S03",
+      "locator": "Project status and 117-route example",
+      "evidence_kind": "project operational report",
+      "observation": "In one assembled 117-segment walk, the organiser reports 79% reviewed, 43% verified and 23% surveyed. At network scale the July report scores agreement that a route belongs in the network separately from an accessibility survey, with possible negative review points.",
+      "interpretation": "Peer endorsement and documented terrain or access attributes are separate information layers; no flags can also mean no check.",
+      "limits": "Project statistics, not an independent route safety or usability audit; not a current headcount.",
+      "context": "Volunteer mapping and walking route documentation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic mapping and field validation"
+      ],
+      "activities": [
+        "rolling up review and survey coverage"
+      ],
+      "methods": [
+        "volunteer peer review and accessibility survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Slow Ways"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for a group that explicitly rechecked a public asset after a flagged change and linked the original report, dated field check and final public status."
+}
