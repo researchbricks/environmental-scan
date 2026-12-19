@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0420Z",
+  "scheduled_for": "2026-12-19T04:20:00Z",
+  "recorded_at": "2026-12-19T04:21:13.618Z",
+  "note_path": "rounds/ongoing/2026-12-19/0420Z.md",
+  "status": "evidence",
+  "question": "How do teams check whether readers notice and understand qualifications attached to published statistics, rather than only liking or trusting the presentation?",
+  "queries": [
+    "experiment communicating uncertainty official statistics public comprehension unemployment numerical range trust van der bles UK primary study results",
+    "communicating uncertainty official statistics users visual intervals experimental study census trust charts Netherlands"
+  ],
+  "screened": [
+    {
+      "candidate": "Communicating Data Uncertainty: Multi-Wave Experimental Evidence for UK GDP",
+      "reason": "Potential corroboration; not read in sufficient methodological detail here."
+    },
+    {
+      "candidate": "PubMed Central copy of BBC experiment paper",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7149229/",
+      "reason": "Browser challenge on mirror; original journal PDF read and counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0420Z-S01",
+      "key": "doi:10.1073/pnas.1913678117",
+      "url": "https://www.pnas.org/content/pnas/117/14/7672.full.pdf",
+      "title": "The effects of communicating uncertainty on public trust in facts and numbers",
+      "reporter_role": "Van der Bles and colleagues, methods researchers working with BBC News",
+      "published": "2020-03-23",
+      "scope_read": "Experiments overview and experiment 5: BBC labor statistics conditions, results and methods",
+      "access_limit": "Readers opted into responses; trust and perceived uncertainty measures are not observed decisions",
+      "evidence_chain": "vanderbles-bbc-uncertainty-field-experiment",
+      "type": "primary communication user research",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0420Z-S02",
+      "key": "https://www.cbs.nl/-/media/_pdf/2026/45/meertens-et-al-2026-statistical-communication.pdf",
+      "url": "https://www.cbs.nl/-/media/_pdf/2026/45/meertens-et-al-2026-statistical-communication.pdf",
+      "title": "Past insights and future innovations in statistical communication design: towards cognitive friendly statistics",
+      "reporter_role": "Vivian Meertens and colleagues, Statistics Netherlands user research team",
+      "published": "2026-10",
+      "scope_read": "Pop-up evaluations, occupational visual and legend, pp. 13–16",
+      "access_limit": "Qualitative tests; group counts are not reported consistently enough in viewed sections for a single prevalence denominator",
+      "evidence_chain": "cbs-meertens-2026-statistical-communication-user-evaluation",
+      "type": "primary communication user research",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0420Z-O01",
+      "source_id": "S20261219T0420Z-S01",
+      "locator": "Experiment 5 results and Fig. 7",
+      "evidence_kind": "primary field experiment",
+      "observation": "In the BBC field experiment, an explicit numerical range made respondents perceive more uncertainty than a point presentation without uncertainty, while the tests found no detectable difference in trust in the number or source. The estimate label alone did not show the same signalling effect.",
+      "interpretation": "Notice of uncertainty and trust are separable outcomes. A documented effect on one does not establish a change in the other.",
+      "limits": "One article and opt-in ratings, not a demonstration of correct numerical interpretation or later choices.",
+      "context": "Communication of official statistics",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research communication evaluation"
+      ],
+      "activities": [
+        "testing statistical presentation"
+      ],
+      "methods": [
+        "field experiment on published news"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "article text",
+        "numerical range"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0420Z-O02",
+      "source_id": "S20261219T0420Z-S02",
+      "locator": "Methods for pop-up evaluation",
+      "evidence_kind": "primary usability findings",
+      "observation": "Statistics Netherlands teams asked readers to browse and mark what drew attention before interview probes and small interpretation tasks.",
+      "interpretation": "Separating spontaneous attention from prompted reading can reveal a problem that respondents do not mention when asked only for opinions.",
+      "limits": "One set of selected visuals and evaluation participants; no large-sample prevalence or experimental estimate.",
+      "context": "Communication of official statistics",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch",
+        "English"
+      ],
+      "research_types": [
+        "research communication evaluation"
+      ],
+      "activities": [
+        "testing statistical presentation"
+      ],
+      "methods": [
+        "cognitive interview and observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "printed booklet",
+        "probing protocol"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0420Z-O03",
+      "source_id": "S20261219T0420Z-S02",
+      "locator": "Occupational chart, Fig. 4 and pp. 14–15",
+      "evidence_kind": "primary usability findings",
+      "observation": "Some readers appreciated the palette and icons but encountered the legend late. Other readers reported colour or symbol interpretation trouble, including pupils who did not reliably identify the symbols.",
+      "interpretation": "A pleasant appearance is not evidence that the reader found the reference needed to interpret the number.",
+      "limits": "Observed and reported difficulties were not a controlled comparison of legend placement; no demonstrated effect of redesign.",
+      "context": "Communication of official statistics",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch",
+        "English"
+      ],
+      "research_types": [
+        "research communication evaluation"
+      ],
+      "activities": [
+        "testing statistical presentation"
+      ],
+      "methods": [
+        "observational usability evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "two-page infographic",
+        "legend"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a public information team that retested a revised legend or uncertainty label with a concrete interpretation task and reported who still could not interpret it."
+}
