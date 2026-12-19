@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-19/0730Z.json",
+  "checkpoint": "a3c2ea53b660191d15afb93cecd2b6f196cc3dcb",
+  "reason": "Correct shifted metadata fields while preserving the original observation, source attribution and evidence.",
+  "corrections": [
+    {
+      "observation_id": "S20261219T0730Z-O02",
+      "replace": {
+        "languages": [
+          "English"
+        ],
+        "activities": [
+          "choosing a default",
+          "documenting limitations"
+        ],
+        "methods": [
+          "prototype comparison",
+          "context-of-use review"
+        ],
+        "tools": [
+          "brief and detailed guidance variants"
+        ],
+        "signals": [
+          "untested audience",
+          "remaining need"
+        ],
+        "assumption_relation": "challenges"
+      }
+    }
+  ]
+}
