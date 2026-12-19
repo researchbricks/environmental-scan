@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0640Z",
+  "scheduled_for": "2026-12-19T06:40:00Z",
+  "recorded_at": "2026-12-19T06:40:35.849Z",
+  "note_path": "rounds/ongoing/2026-12-19/0640Z.md",
+  "status": "evidence",
+  "question": "What becomes visible when an assessment starts at a decision rather than a delivered research output, and what can neither approach establish?",
+  "queries": [
+    "Newson rvab017 research policy 148 forward backward attribution research impact New South Wales decision makers funding constraints full text",
+    "case study backward tracing policy decision no evidence no use genetic research difference grey literature Newson rvab017 negative case existing funding"
+  ],
+  "screened": [
+    {
+      "candidate": "Looking both ways, Newson et al. (2018)",
+      "url": "https://doi.org/10.1186/s12961-018-0310-4",
+      "reason": "Same team's methodological review, not assessed in full or counted as a separate outcome case."
+    },
+    {
+      "candidate": "Paperity and indexing records",
+      "reason": "Mirrors or index records of the same article, not distinct evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0640Z-S01",
+      "key": "doi:10.1093/reseval/rvab017",
+      "url": "https://doi.org/10.1093/reseval/rvab017",
+      "title": "Looking for evidence of research impact and use: A qualitative study of an Australian research-policy system",
+      "type": "peer-reviewed empirical study",
+      "reporter_role": "Newson and coauthors, research impact evaluators at the University of Sydney and the Australian Prevention Partnership Centre",
+      "published": "2021-08-20",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher text §§2.1–2.2, Tables 1–2, §3.1 and Table 4, §3.2.3.5, §4.1 and conclusions; publisher PDF used to verify Table 4",
+      "access_limit": "Article text and table accessible via publisher PDF and HTML representation; underlying interviews not consulted",
+      "evidence_chain": "newson-nsw-research-policy-tracing-2000-2015",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0640Z-O01",
+      "source_id": "S20261219T0640Z-S01",
+      "locator": "§2.1, §3.1.1–3.1.2, Tables 2 and 4",
+      "evidence_kind": "reported classification results",
+      "observation": "The team studied 148 of 357 identified projects in its forward assessment, comparing published projects with researcher and decision-maker interviews and policy documents. It classified 23 as having evidence of conceptual or instrumental impact, 28 as awareness without demonstrated influence, and 97 as neither identified.",
+      "interpretation": "Keep evidenced awareness distinct from evidenced influence. Absence of either in this study is a trace result, not a confirmed account of what everyone did.",
+      "limits": "Publication and project-type restrictions, selected projects, incomplete retrospective recall and a fixed observation window. Percentages are not transferable to UX research.",
+      "context": "NSW state research-policy system for childhood obesity prevention, 2000–2015",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research impact assessment",
+        "qualitative policy research"
+      ],
+      "activities": [
+        "following research after delivery",
+        "classification"
+      ],
+      "methods": [
+        "interviewing",
+        "policy document review"
+      ],
+      "frameworks_or_combinations": [
+        "forward tracing",
+        "backward tracing",
+        "document and interview triangulation"
+      ],
+      "tools": [
+        "policy documents",
+        "interview transcripts"
+      ],
+      "signals": [
+        "evidence boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0640Z-O02",
+      "source_id": "S20261219T0640Z-S01",
+      "locator": "§2.2, §3.2.3.5 and §4.1",
+      "evidence_kind": "reported comparison of methods",
+      "observation": "The team also started from three policy initiatives and reconstructed inputs from decision-maker interviews and documents. This found influential commissioned syntheses, many outside the peer-reviewed publication scope, as well as broader bodies of knowledge not traceable to a single source.",
+      "interpretation": "A decision-led inquiry can recover inputs a delivered-output inventory was never designed to contain. It need not make influence attributable to one report.",
+      "limits": "Only three retrospective cases; overlap with the forward investigation and shared data mean these aren't independent replications. Specific original sources could be unresolvable.",
+      "context": "NSW state research-policy system for childhood obesity prevention, 2000–2015",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research impact assessment",
+        "qualitative policy research"
+      ],
+      "activities": [
+        "reconstructing decision history",
+        "evidence discovery"
+      ],
+      "methods": [
+        "retrospective case comparison",
+        "timeline reconstruction"
+      ],
+      "frameworks_or_combinations": [
+        "forward tracing",
+        "backward tracing",
+        "document and interview triangulation"
+      ],
+      "tools": [
+        "policy documents",
+        "interview transcripts"
+      ],
+      "signals": [
+        "untracked input",
+        "indirect use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0640Z-O03",
+      "source_id": "S20261219T0640Z-S01",
+      "locator": "§3.2.3.5, Table 5",
+      "evidence_kind": "reported alternative explanation",
+      "observation": "The authors describe an instance of research known to decision-makers but not followed locally, where existing funding commitments to alternatives explained non-adoption in their analysis.",
+      "interpretation": "This is a counterexample to treating every non-use trace as a retrieval or presentation problem. Recognized evidence may not be actionable for reasons outside the information system.",
+      "limits": "Retrospective explanation in a bounded context, not a causal audit of all decisions and not evidence about the UX lead or its proposed trial.",
+      "context": "NSW state research-policy system for childhood obesity prevention, 2000–2015",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research impact assessment",
+        "qualitative policy research"
+      ],
+      "activities": [
+        "decision-making",
+        "investigating non-use"
+      ],
+      "methods": [
+        "contextual policy case analysis"
+      ],
+      "frameworks_or_combinations": [
+        "forward tracing",
+        "backward tracing",
+        "document and interview triangulation"
+      ],
+      "tools": [
+        "policy documents",
+        "interview transcripts"
+      ],
+      "signals": [
+        "organisational barrier",
+        "contrary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for a comparable private-sector or community decision case where the recipient independently identifies the material they actually consulted and a dated record can check their account."
+}
