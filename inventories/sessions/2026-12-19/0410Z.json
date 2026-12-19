@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0410Z",
+  "scheduled_for": "2026-12-19T04:10:00Z",
+  "recorded_at": "2026-12-19T04:10:56.479Z",
+  "note_path": "rounds/ongoing/2026-12-19/0410Z.md",
+  "status": "evidence",
+  "question": "What evidence distinguishes reading a research brief, changing a belief and implementing a decision?",
+  "queries": [
+    "policy brief full systematic review randomized trial decision makers systematic review summary evidence improved knowledge policy Dobbins Beynon field study",
+    "policy makers evidence briefs randomized field study access full policy brief user decision research utilization primary study",
+    "Beynon Masset 2013 policy brief randomized experiment agricultural systematic review beliefs actions full text Dobbins knowledge translation 2009",
+    "Brazilian municipalities evidence policy experiment mayors policy adoption research evidence tax reminder Hjort Moreira Rao Santini 2021 full paper"
+  ],
+  "screened": [
+    {
+      "candidate": "Campbell evidence-summary review",
+      "reason": "Used to locate candidates, not counted as primary evidence."
+    },
+    {
+      "candidate": "Full report by Beynon et al. and Masset journal article",
+      "reason": "Same experiment, not two chains."
+    },
+    {
+      "candidate": "Brazilian working paper and published article",
+      "reason": "Same evidence chain, used working paper for scope and methods and publication for identity."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0410Z-S01",
+      "key": "doi:10.1080/19439342.2012.759257",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/19439342.2012.759257",
+      "title": "What is the impact of a policy brief? Results of an experiment in research dissemination",
+      "reporter_role": "Masset, Gaarder, Beynon and Chapoy, experiment team",
+      "published": "2013-02-15",
+      "scope_read": "Original article abstract and authors’ full 2012 project report: methods, prior beliefs, attrition and follow-up actions",
+      "access_limit": "Self-selected audience and survey attrition; self-reported follow-up is not administrative evidence of decisions",
+      "evidence_chain": "masset-beynon-policy-brief-experiment",
+      "type": "primary randomized dissemination study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0410Z-S02",
+      "key": "doi:10.1257/aer.20190830",
+      "url": "https://pubs.aeaweb.org/doi/abs/10.1257/aer.20190830",
+      "title": "How Research Affects Policy: Experimental Evidence from 2,150 Brazilian Municipalities",
+      "reporter_role": "Hjort, Moreira, Rao and Santini, field experiment team",
+      "published": "2021",
+      "scope_read": "Published abstract and authors’ full working paper sections 4.3–4.5 on design, survey and adoption",
+      "access_limit": "Bundled live event and written brief; reported implementation checked by surveys of informed officials, no audit for every municipality",
+      "evidence_chain": "hjort-brazil-municipal-research-adoption",
+      "type": "primary randomized dissemination study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0410Z-O01",
+      "source_id": "S20261219T0410Z-S01",
+      "locator": "Methods and belief outcomes; action follow-up",
+      "evidence_kind": "primary dissemination experiment",
+      "observation": "Across versions of the agricultural research brief and a placebo topic, some respondents with no prior opinion formed one, while the article found no evidence of changes to prior beliefs. Follow-ups asked recipients about intended actions and later about actions taken.",
+      "interpretation": "Formation of an opinion, a stated plan and reported action should not be stored as the same outcome.",
+      "limits": "Survey respondents were a selected group, later waves had attrition, and action was self-reported.",
+      "context": "Development research communication",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research use evaluation"
+      ],
+      "activities": [
+        "checking evidence uptake"
+      ],
+      "methods": [
+        "randomized brief versions and follow-up surveys"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "policy brief",
+        "questionnaire"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0410Z-O02",
+      "source_id": "S20261219T0410Z-S02",
+      "locator": "§4.3–4.4, experimental design and adoption measure",
+      "evidence_kind": "primary dissemination experiment",
+      "observation": "The adoption experiment randomized invitations among mayors at a convention. Those attending could hear a presentation, ask questions and take home a brief with references. Later investigators contacted municipal officials, reaching at least one in 81% of sampled municipalities.",
+      "interpretation": "The intervention made research actionable at a particular occasion and outcome checks reached a different operational role from the original audience.",
+      "limits": "The written brief was not assigned separately; a reported implementation is not a full administrative audit.",
+      "context": "Municipal policy adoption",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research use evaluation"
+      ],
+      "activities": [
+        "checking evidence uptake"
+      ],
+      "methods": [
+        "randomized encouragement with follow-up interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "presentation",
+        "written research brief"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0410Z-O03",
+      "source_id": "S20261219T0410Z-S02",
+      "locator": "Adoption results; instrumented comparison and appendices",
+      "evidence_kind": "primary dissemination experiment",
+      "observation": "The authors estimated about a ten-percentage-point increase in reminder adoption associated with attendance instrumented by invitation, with follow-up 15–24 months later.",
+      "interpretation": "A specific low-cost decision outcome can move when the knowledge package changes, without showing that a searchable evidence system was necessary.",
+      "limits": "Estimate is not the fraction of all mailed invitees implementing or the effect of brief format alone; does not establish effects of unrelated policies.",
+      "context": "Municipal policy adoption",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research use evaluation"
+      ],
+      "activities": [
+        "checking evidence uptake"
+      ],
+      "methods": [
+        "instrumented attendance analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "survey of officials"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a case with direct document evidence of how an ordinary report was retrieved during a named decision, plus a matched account from the researcher about what they thought happened."
+}
