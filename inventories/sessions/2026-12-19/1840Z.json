@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1840Z",
+  "scheduled_for": "2026-12-19T18:40:00Z",
+  "recorded_at": "2026-12-19T18:41:31.804Z",
+  "note_path": "rounds/ongoing/2026-12-19/1840Z.md",
+  "status": "evidence",
+  "question": "When researchers test accessibility, which barriers arise from the research setup itself rather than the product under study?",
+  "queries": [
+    "site:gameaccessibilityguidelines.com case studies playtest disabled player developers interview",
+    "site:ablegamers.org research developer player playtest blog",
+    "site:gamedeveloper.com game accessibility user research practitioner testing blind gamers interview",
+    "accessible playtesting methods disabled players research test accessibility disabled player research accommodations study game playtest researchers remote blind game design papers",
+    "accessible research sessions disabled participants case study remote usability games playtest method game researcher accommodations recruitment findings"
+  ],
+  "screened": [
+    "Game Accessibility Guidelines served as a discovery venue, not as evidence of a test outcome.",
+    "The Player Research case was visible in the search listing but the full article returned a gate; it was not counted. No participants or projects contacted."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1840Z-S01",
+      "key": "https://www.gamedeveloper.com/design/deep-dive-designing-for-accessibility-in-the-forest-cathedral",
+      "url": "https://www.gamedeveloper.com/design/deep-dive-designing-for-accessibility-in-the-forest-cathedral",
+      "title": "Deep Dive: Building a robust accessibility toolbox with The Forest Cathedral",
+      "type": "first-person industry case study",
+      "reporter_role": "Brian Wilson, game creator, and Britt Dye, accessibility and usability specialist",
+      "published": "2022-12-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Timeline, initial review and recruitment, playtest analysis, design decision and testing/retesting",
+      "access_limit": "Team account; small formative playtests, no independent participant retest or effect-size measurement reported.",
+      "evidence_chain": "whitethorn-forest-cathedral-accessibility-playtest",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1840Z-S02",
+      "key": "https://www.epicpeople.org/designing-conducting-inclusive-research/",
+      "url": "https://www.epicpeople.org/designing-conducting-inclusive-research/",
+      "title": "Designing and Conducting Inclusive Research: How a Global Technology Company and an Online Research Platform Partnered to Explore the Technology Experiences of Users who are Deaf and Hard of Hearing",
+      "type": "original industry ethnography case report",
+      "reporter_role": "Lenovo and dscout researchers, including the research platform provider",
+      "published": "2022",
+      "accessed": "2026-12-19",
+      "scope_read": "Recruitment, considerations of medium, collecting asynchronous data and hand-correction discussion; no participant details retained",
+      "access_limit": "Practitioner account of a particular historical platform configuration. No comparable burden or error-rate measurements; the authors are promoting their own work.",
+      "evidence_chain": "lenovo-dscout-inclusive-mobile-ethnography",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1840Z-S03",
+      "key": "https://uxinsight.org/accessibility-research-in-practice-what-bol-and-stichting-accessibility-learned/",
+      "url": "https://uxinsight.org/accessibility-research-in-practice-what-bol-and-stichting-accessibility-learned/",
+      "title": "Accessibility research in practice: what bol and Stichting Accessibility learned",
+      "type": "first-person cross-organisation research practice account",
+      "reporter_role": "Elisa Maira and Niels-Peter Foppen at bol with Veron Wormeester at Stichting Accessibility",
+      "published": "2026-06-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Steps 2–6 on recruitment, session setup, logistics, moderation and handoff",
+      "access_limit": "Combined retrospective account of multiple projects, no comparable failure rates across session formats and no causal test of two moderators or session length.",
+      "evidence_chain": "bol-stichting-accessibility-ux-practice",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1840Z-O01",
+      "source_id": "S20261219T1840Z-S01",
+      "locator": "Initial Testing; playtest results and retesting",
+      "evidence_kind": "first-person account of research practice",
+      "observation": "The team disclosed physical, cognitive and social demands during recruitment and made think-aloud optional. The expert review had already flagged rapid inputs; playtests located a concrete difficulty that remained even with an existing assist turned on. The developers chose a timing-related option and reported QA across levels.",
+      "interpretation": "An up-front accessibility review and observing actual use do complementary jobs. Removing a think-aloud requirement changes what evidence is available without showing fewer usability barriers.",
+      "limits": "No outcome comparison for alternative accommodations and no independent post-change player success reported. No inference from sensor use to a player's mental state.",
+      "context": "Indie game formative accessibility evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "applied user research"
+      ],
+      "activities": [
+        "recruit participants",
+        "observe play",
+        "communicate findings"
+      ],
+      "methods": [
+        "expert review",
+        "task observation",
+        "optional think-aloud",
+        "QA"
+      ],
+      "frameworks_or_combinations": [
+        "expert review followed by player observation and QA"
+      ],
+      "tools": [
+        "game build",
+        "multimodal recording"
+      ],
+      "signals": [
+        "research setup demand",
+        "residual product barrier"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1840Z-O02",
+      "source_id": "S20261219T1840Z-S02",
+      "locator": "Considerations and Concerns with Remote Design",
+      "evidence_kind": "first-person account of research practice",
+      "observation": "The team kept dscout for recruitment, scheduling and payment, but moved moderated calls to Zoom because the research tool did not accommodate the required simultaneous streams and captions. It arranged ASL interpreting and real-time captioning, and needed additional preparation for analysis.",
+      "interpretation": "Researchers can assemble an accessible workflow from ordinary and specialist tools instead of replacing all systems; doing so creates separate coordination and analysis work.",
+      "limits": "Historical configuration only; no estimate of incremental time or evidence that Zoom alone provided the accommodations.",
+      "context": "Corporate mobile ethnography with deaf and hard-of-hearing users",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "applied user research"
+      ],
+      "activities": [
+        "configure interviews",
+        "provide accommodations",
+        "prepare data"
+      ],
+      "methods": [
+        "accessible moderated interviews",
+        "interpreter and caption coordination"
+      ],
+      "frameworks_or_combinations": [
+        "asynchronous diary plus accommodated live interviews"
+      ],
+      "tools": [
+        "dscout",
+        "Zoom",
+        "ASL interpreting",
+        "CART"
+      ],
+      "signals": [
+        "ordinary workaround",
+        "additional research operations"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1840Z-O03",
+      "source_id": "S20261219T1840Z-S02",
+      "locator": "Data Collection, Collecting Asynchronous Data",
+      "evidence_kind": "first-person account of research practice",
+      "observation": "Some silent signed videos were treated as ineffective captures or upload errors by the platform because its quality check expected speech. The team reports re-upload prompts and extra work to caption and return signed recordings for analysis.",
+      "interpretation": "A recording quality rule can mistake a valid contribution for missing data. Record technical pass status and participant contribution status separately.",
+      "limits": "No count of unnecessary prompts, exclusions or participant dropout; does not establish how the platform behaves today.",
+      "context": "Asynchronous signed video diary collection",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "applied user research"
+      ],
+      "activities": [
+        "capture evidence",
+        "check upload validity",
+        "prepare signed media"
+      ],
+      "methods": [
+        "mobile diary",
+        "human translation and captioning"
+      ],
+      "frameworks_or_combinations": [
+        "asynchronous diary plus accommodated live interviews"
+      ],
+      "tools": [
+        "dscout video viewer"
+      ],
+      "signals": [
+        "false rejection",
+        "processing burden"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1840Z-O04",
+      "source_id": "S20261219T1840Z-S03",
+      "locator": "Research Setup and Logistics",
+      "evidence_kind": "first-person account of research practice",
+      "observation": "The researchers used participants’ own devices, two researchers per session and around 90 minutes. They reported that screen sharing in remote Zoom or Teams testing had itself been a barrier for some, and used alternatives such as calls or read-aloud consent where written channels were unsuitable.",
+      "interpretation": "The same general-purpose video tool that removes one barrier elsewhere can add a barrier for another task. The study activity and role should be specified rather than ranking platforms as globally accessible.",
+      "limits": "First-person retrospective accounts with no paired comparison, no quantified saved time and no general recommendation against remote work.",
+      "context": "Retail accessibility studies with a specialist partner",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "applied user research"
+      ],
+      "activities": [
+        "design session setup",
+        "moderate",
+        "support consent and recruitment"
+      ],
+      "methods": [
+        "own-device research",
+        "paired moderation",
+        "accessibility accommodations"
+      ],
+      "frameworks_or_combinations": [
+        "participant devices plus paired moderation"
+      ],
+      "tools": [
+        "participants’ assistive technology",
+        "Zoom",
+        "Teams",
+        "telephone"
+      ],
+      "signals": [
+        "contradictory case",
+        "nontechnical practice"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one study with participant-reported burdens and completion counts before and after a concrete accommodation, including people who declined or could not start."
+}
