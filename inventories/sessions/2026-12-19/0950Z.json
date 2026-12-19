@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0950Z",
+  "scheduled_for": "2026-12-19T09:50:00Z",
+  "recorded_at": "2026-12-19T09:51:50.982Z",
+  "note_path": "rounds/ongoing/2026-12-19/0950Z.md",
+  "status": "evidence",
+  "question": "When does better optical character recognition change perceived usefulness in archive search, and at which unit of comparison?",
+  "queries": [
+    "historical newspapers OCR errors affect keyword search actual experiment controlled OCR historical study search retrieval transcription correction effect digitisation full text primary",
+    "archives journaux numérisés reconnaissance optique caractères impact recherche résultats OCR Gallica évaluation recherche mots historique étude"
+  ],
+  "screened": [
+    {
+      "candidate": "Burchardt comparative archive audit",
+      "url": "https://doi.org/10.1515/jbwg-2023-0003",
+      "reason": "Already registered as S20261218T1100Z-S01. Reread as contrast; no duplicate source or observation retained."
+    },
+    {
+      "candidate": "Gallica search help and OCR reference guide",
+      "reason": "Primary guidance but not direct performance evidence; not counted as a trial."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0950Z-S01",
+      "key": "doi:10.1108/jd-01-2023-0002",
+      "url": "https://doi.org/10.1108/JD-01-2023-0002",
+      "title": "Optical character recognition quality affects subjective user perception of historical newspaper clippings",
+      "type": "peer-reviewed simulated search study",
+      "reporter_role": "Kettunen and coauthors, library and information retrieval researchers",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher HTML, interactive-search method, sample, query setup, statistical results and discussion",
+      "access_limit": "Convenience sample and simulated tasks; not representative of historians' work",
+      "evidence_chain": "kettunen-finnish-ocr-clipping-user-study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0950Z-O01",
+      "source_id": "S20261219T0950Z-S01",
+      "context": "Finnish historical newspaper search",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish",
+        "English"
+      ],
+      "research_types": [
+        "digital humanities",
+        "information retrieval evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "comparative archival quality checks"
+      ],
+      "technology_maturity": "established",
+      "locator": "§§4.2–4.5",
+      "evidence_kind": "reported simulated search design",
+      "observation": "Thirty-two users judged top results from two OCR versions of a Finnish newspaper collection, using both prepared and self-formulated queries in a simulated historical writing task.",
+      "interpretation": "Subjective usefulness is not recall or transcription accuracy; the exact reader task matters.",
+      "limits": "Convenience sample, mostly information science students and three teachers; one newspaper and no published historical work evaluated.",
+      "activities": [
+        "searching",
+        "judging usefulness"
+      ],
+      "methods": [
+        "simulated work task",
+        "graded relevance"
+      ],
+      "tools": [
+        "archive search interface"
+      ],
+      "signals": [
+        "task-specific metric"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0950Z-O02",
+      "source_id": "S20261219T0950Z-S01",
+      "context": "Finnish historical newspaper search",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish",
+        "English"
+      ],
+      "research_types": [
+        "digital humanities",
+        "information retrieval evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "comparative archival quality checks"
+      ],
+      "technology_maturity": "established",
+      "locator": "§5 signed-rank comparisons",
+      "evidence_kind": "reported mixed result",
+      "observation": "Higher-quality OCR received higher relevance ratings for individual clipping pairs under preset queries. The aggregated comparison across thirty topics was not statistically significant, and the self-formulated session did not show a statistically significant difference.",
+      "interpretation": "A benefit among paired documents should not be carried over automatically to topic-level or free-form searches.",
+      "limits": "The self-formulated session retrieved a different mix and longer clippings; non-detection does not establish equivalence.",
+      "activities": [
+        "interpreting metrics",
+        "checking generalisation"
+      ],
+      "methods": [
+        "paired document comparison",
+        "topic-level comparison"
+      ],
+      "tools": [
+        "two OCR versions",
+        "query logs"
+      ],
+      "signals": [
+        "mixed results",
+        "uncertain effect"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an archive where a researcher documented a missed result and quantified what browsing by issue or variant terms recovered."
+}
