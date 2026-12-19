@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0050Z",
+  "scheduled_for": "2026-12-19T00:50:00Z",
+  "recorded_at": "2026-12-19T00:50:57.568Z",
+  "note_path": "rounds/ongoing/2026-12-19/0050Z.md",
+  "status": "evidence",
+  "question": "How do time-use researchers separate who did an activity, how long it took, and whether it overlapped with something else?",
+  "queries": [
+    "time use diary recall comparison validation labour care work simultaneous activities women field study diary versus stylized developing countries respondent burden",
+    "encuesta uso del tiempo diario actividades simultáneas prueba piloto recuerdo España México metodología comparación entrevistas",
+    "\"Recording the time divide\" Malawi smartphone diary world bank working paper PDF simultaneous 15 minutes"
+  ],
+  "screened": [
+    {
+      "candidate": "World Bank working paper metadata",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099814102072416574",
+      "reason": "Same experimental project as the journal article and the working paper PDF read here; not separately counted."
+    },
+    {
+      "candidate": "UN time-use guidelines",
+      "url": "https://unstats.un.org/UNSDWebsite/demographic-social/time-use/guidelines/III/",
+      "reason": "Methods guidance, not a primary implementation result in this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0050Z-S01",
+      "key": "doi:10.1093/jae/ejag012",
+      "url": "https://documents1.worldbank.org/curated/en/099814102072416574/pdf/IDU195d006a6196d314cc21a96310b5efaaff3cd.pdf",
+      "title": "Recording the Time Divide: A Comparative Study of Smartphone- and Recall-Based Approaches to Time Use Measurement",
+      "type": "randomised survey-method study",
+      "reporter_role": "Kilic, Koolwal, Vundru and Daum, household survey researchers",
+      "published": "2026-09-15",
+      "accessed": "2026-12-19",
+      "scope_read": "2026 journal abstract and methods and interpretation in the earlier World Bank working paper",
+      "access_limit": "Self-reports on both arms; app, prompting, schedule and time resolution vary together",
+      "evidence_chain": "malawi-recording-time-divide",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0050Z-S02",
+      "key": "https://www.inegi.org.mx/rnm/index.php/catalog/1127",
+      "url": "https://www.inegi.org.mx/rnm/index.php/catalog/1127",
+      "title": "Encuesta Nacional sobre Uso del Tiempo 2024",
+      "type": "official design and fieldwork record",
+      "reporter_role": "INEGI and Instituto Nacional de las Mujeres, survey institutions",
+      "published": "2025-09-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Project identification, historical design, 2023 consultation and instrument pretest",
+      "access_limit": "Public catalogue not microdata; individual pilot change effects not verified",
+      "evidence_chain": "mexico-enut-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0050Z-S03",
+      "key": "https://www.ine.es/dyngs/Prensa/es/EET2025.htm",
+      "url": "https://www.ine.es/dyngs/Prensa/es/EET2025.htm",
+      "title": "Encuesta de Empleo del Tiempo, Año 2024–2025",
+      "type": "official methodology note accompanying results",
+      "reporter_role": "Spanish Instituto Nacional de Estadística, survey institution",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Methodological note on diary window, secondary activities and collection modes",
+      "access_limit": "Does not compare concurrent activities against an independent classifier or other instrument",
+      "evidence_chain": "spain-eet-2024-2025",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0050Z-O01",
+      "source_id": "S20261219T0050Z-S01",
+      "locator": "Working paper design; journal abstract",
+      "evidence_kind": "reported randomized instrument comparison",
+      "observation": "One arm used a continuous pictorial phone diary; the interview arm recalled 24 hours on three days during the reporting period, coded into 15-minute slots with up to two simultaneous activities. Both received a separate stylised seven-day module at the end.",
+      "interpretation": "The two arms vary the form, timing and granularity of response. Preserve the data collection settings without treating phone use as the only difference.",
+      "limits": "Self-report in both arms, not directly observed activity.",
+      "context": "Household time-use measurement",
+      "regions": [
+        "Malawi"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methods experiment"
+      ],
+      "activities": [
+        "design",
+        "comparison"
+      ],
+      "methods": [
+        "pictorial diary",
+        "recall interview"
+      ],
+      "frameworks_or_combinations": [
+        "randomized instrument package"
+      ],
+      "tools": [
+        "TimeTracker",
+        "questionnaire"
+      ],
+      "signals": [
+        "measurement constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0050Z-O02",
+      "source_id": "S20261219T0050Z-S01",
+      "locator": "Journal abstract and working paper interpretation",
+      "evidence_kind": "measured differences in reporting",
+      "observation": "The phone group reported more participation in employment and unpaid work, while the 24-hour recall arm reported longer average time across most activities. More than one third of phone-reported activities were shorter than the recall form’s minimum interval. The study also reported less overlap in recall.",
+      "interpretation": "Participation, minutes and simultaneous work can move in different directions. Apparent inactivity is not the same thing as unrecorded short activity.",
+      "limits": "Rounding is an authors’ explanation consistent with the designs, not independently identified across the full package; no ground-truth clock.",
+      "context": "Household time-use measurement",
+      "regions": [
+        "Malawi"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methods experiment"
+      ],
+      "activities": [
+        "comparison",
+        "interpretation"
+      ],
+      "methods": [
+        "mode comparison",
+        "interval analysis"
+      ],
+      "frameworks_or_combinations": [
+        "randomized survey experiment"
+      ],
+      "tools": [
+        "diary",
+        "interview codebook"
+      ],
+      "signals": [
+        "contradictory result",
+        "possible measurement error"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0050Z-O03",
+      "source_id": "S20261219T0050Z-S02",
+      "locator": "Project background, final paragraph on consultation and test",
+      "evidence_kind": "documented pretesting sequence",
+      "observation": "INEGI reports that proposals for the 2024 update went to public consultation in April–May 2023 and that a field test in November–December 2023 informed adjustments to the questionnaire.",
+      "interpretation": "Public input and a field test were separate steps. A trace from each suggestion to the accepted wording would require a decision record.",
+      "limits": "Catalogue does not show which proposal caused an item change or how it affected estimates.",
+      "context": "Household time-use measurement",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "national survey development"
+      ],
+      "activities": [
+        "consultation",
+        "pretesting"
+      ],
+      "methods": [
+        "public consultation",
+        "statistical pilot"
+      ],
+      "frameworks_or_combinations": [
+        "survey instrument revision"
+      ],
+      "tools": [
+        "questionnaire"
+      ],
+      "signals": [
+        "existing practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0050Z-O04",
+      "source_id": "S20261219T0050Z-S03",
+      "locator": "Methodological note, diary structure and periods",
+      "evidence_kind": "documented operational alternative",
+      "observation": "Spain’s 2024–2025 survey describes a selected 24-hour day from 04:00 to 04:00 with main and secondary activities, location, company and digital-device use. It lists phone, internet and personal collection, and a diary reference day one to seven days before interview.",
+      "interpretation": "A conventional national survey can explicitly capture secondary activity; a diary need not be real-time or phone-only.",
+      "limits": "No evidence that all modes saw identical reporting or that secondary activity covered all overlaps.",
+      "context": "Household time-use measurement",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "national time-use survey"
+      ],
+      "activities": [
+        "instrument design",
+        "collection"
+      ],
+      "methods": [
+        "household time diary",
+        "mixed modes"
+      ],
+      "frameworks_or_combinations": [
+        "official time-use framework"
+      ],
+      "tools": [
+        "activity grid"
+      ],
+      "signals": [
+        "existing alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a defined task in a short pilot where the reasons for missing repeated diary entries were actually checked, including people who discontinued participation and use without a device."
+}
