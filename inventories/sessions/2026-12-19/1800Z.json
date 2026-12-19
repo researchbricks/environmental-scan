@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1800Z",
+  "scheduled_for": "2026-12-19T18:00:00Z",
+  "recorded_at": "2026-12-19T18:01:26.046Z",
+  "note_path": "rounds/ongoing/2026-12-19/1800Z.md",
+  "status": "evidence",
+  "question": "How do workplace assessors use apprentices’ evidence records, and what cannot be recovered from the record alone?",
+  "queries": [
+    "site:blogs.lse.ac.uk business vocational apprentices learning workplace practitioner observations",
+    "site:ncver.edu.au apprenticeship workplace training stories practice employers research",
+    "site:woodworkersinstitute.com apprentice craft workshop learning observations interview",
+    "apprentices portfolio evidence training log signed off actual competence field study workplace assessment vocational apprentices employer logs qualitative",
+    "apprentices record book signed training log workplace assessment observation apprentice research evidence ethnography competency signoff",
+    "Nore Lahn 2014 Bridging Gap Work Education E portfolio 10.13152",
+    "Vaughan Gardiner Eyre A transformational system on-job assessment methods fieldwork 2012 apprentices visits"
+  ],
+  "screened": [
+    "Norwegian e-portfolio article already registered as S20261219T0250Z-S01; excluded duplicate observations. Regulatory guidance was excluded as no evidence of actual assessments.",
+    "The user-contributed Nunes lead was read in GitHub; the apprenticeship case is a different domain and does not verify the LinkedIn discussion or explain how its UX reports were used."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1800Z-S01",
+      "key": "https://www.nzcer.org.nz/sites/default/files/downloads/transforming-industry-led-assessment-of-on-job-learning-project-report.pdf",
+      "url": "https://www.nzcer.org.nz/sites/default/files/downloads/transforming-industry-led-assessment-of-on-job-learning-project-report.pdf",
+      "title": "A Transformational System for On-Job Assessment in the Building and Construction Industries",
+      "type": "primary field research report",
+      "reporter_role": "Karen Vaughan, Ben Gardiner and Jan Eyre, NZCER researchers collaborating with the industry training organisation",
+      "published": "2012-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Study selection and recruitment, Learners’ records and reflections, and assessor peer review of Training Plans",
+      "access_limit": "Five purposively recruited assessor teams with proficiency in the new system; sample records chosen by advisors to show variety, not a population survey or a blind handoff test.",
+      "evidence_chain": "nzcer-bcito-carpentry-on-job-assessment-2012",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1800Z-S02",
+      "key": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/traditional-trade-apprenticeships-learnings-from-the-field",
+      "url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/traditional-trade-apprenticeships-learnings-from-the-field",
+      "title": "Traditional trade apprenticeships: learnings from the field",
+      "type": "primary qualitative research report",
+      "reporter_role": "Josie Misko and Bridget Wibrow, vocational education researchers at NCVER",
+      "published": "2020-03-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Project page and report PDF: study design, South Australian apprentice focus groups and views on workplace and off-site learning, pp. 11–12, 27 and 33–34",
+      "access_limit": "Self-reported comparisons across different workplaces, not independent practical assessments or observation of matched tasks.",
+      "evidence_chain": "ncver-misko-wibrow-trade-apprenticeships-field-study-2020",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1800Z-O01",
+      "source_id": "S20261219T1800Z-S01",
+      "locator": "Learners’ records and reflections, pp. 39–41",
+      "evidence_kind": "field research report of observed artifacts and assessment practice",
+      "observation": "The researchers reviewed selected project-based and diary-based apprentice records, including ordinary scrapbooks with photos and annotations. Training advisors reported using such records to question apprentices about the work and decide whether to sign off or ask for more learning.",
+      "interpretation": "A portfolio item can be a prompt for judgement without itself being a competency verdict. The form of the record was not standardized in this case.",
+      "limits": "Advisors selected examples. No comparison shows which format produces better decisions, faster review or more accurate transfer.",
+      "context": "Carpentry training and assessment, with purposively selected advisor teams",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational education research",
+        "workplace assessment"
+      ],
+      "activities": [
+        "gather work evidence",
+        "review understanding"
+      ],
+      "methods": [
+        "portfolio review",
+        "probing questions"
+      ],
+      "frameworks_or_combinations": [
+        "portfolio evidence plus questioning and moderation"
+      ],
+      "tools": [
+        "project scrapbooks",
+        "diaries",
+        "photos"
+      ],
+      "signals": [
+        "ordinary tools",
+        "different evidence and outcome"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1800Z-O02",
+      "source_id": "S20261219T1800Z-S01",
+      "locator": "Assessor workshops and Training Plan discussion, pp. 58–59",
+      "evidence_kind": "researchers' workshop observations and attributed account",
+      "observation": "Assessors reviewed a selected exemplar and then critiqued one another's plans. They could challenge what the documents said but were not reviewing the original evidence; assessors subsequently explained their recording choices. One assessor reported a handoff problem when the reasoning had not been written down.",
+      "interpretation": "Peer review of a plan can uncover what another person needs, but assistance from the author is not proof of self-contained reuse. The absence of a reason can become visible only when someone else takes over.",
+      "limits": "Workshop examples and one reported problem; no independent downstream re-assessment or measured success rate of unassisted handoff.",
+      "context": "Moderation and assessor handoff in New Zealand construction training",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational education research",
+        "workplace assessment"
+      ],
+      "activities": [
+        "critique decision records",
+        "transfer assessment work"
+      ],
+      "methods": [
+        "peer moderation",
+        "document walkthrough"
+      ],
+      "frameworks_or_combinations": [
+        "portfolio evidence plus questioning and moderation"
+      ],
+      "tools": [
+        "Training Plans",
+        "workplace visit notes"
+      ],
+      "signals": [
+        "missing rationale",
+        "recipient readback",
+        "handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1800Z-O03",
+      "source_id": "S20261219T1800Z-S02",
+      "locator": "Study design pp. 11–12; apprentice perspectives pp. 27 and 33–34",
+      "evidence_kind": "reported apprentice experiences in focus groups",
+      "observation": "Carpentry and joinery apprentices described some workplace supervisors not explaining why a task was done a certain way. Some contrasted the pressure to get paid work right immediately with having time and materials to retry at college, while others reported less pressured workplaces.",
+      "interpretation": "A portfolio of completed jobs can show what someone produced without showing opportunities to retry or explain choices. The training setting matters independently of the recording format.",
+      "limits": "Carpentry and joinery group had ten participants in South Australia. Accounts varied, and reported conditions do not establish later differences in competence.",
+      "context": "Trade apprenticeship focus groups within a multi-state study",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational education research",
+        "workplace assessment"
+      ],
+      "activities": [
+        "compare learning conditions",
+        "surface missing context"
+      ],
+      "methods": [
+        "focus groups"
+      ],
+      "frameworks_or_combinations": [
+        "perspective comparison across training settings"
+      ],
+      "tools": [],
+      "signals": [
+        "workplace time pressure",
+        "physical materials",
+        "counterexample"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a documented assessor handoff where the successor evaluated a file before speaking to its original author and the discrepancy or successful recovery was recorded."
+}
