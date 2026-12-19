@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0810Z",
+  "scheduled_for": "2026-12-19T08:10:00Z",
+  "recorded_at": "2026-12-19T08:11:15.446Z",
+  "note_path": "rounds/ongoing/2026-12-19/0810Z.md",
+  "status": "evidence",
+  "question": "What prompts registrars to restore an original identifier, and how can a valid temporary record hide rather than resolve the duplicate?",
+  "queries": [
+    "museum collections duplicates object record distinguish duplicates catalog data cleaning accession number case study actual museum collection primary project",
+    "musée dédoublonnage notices inventaire objets musée fusion doublons récolement cas étude bilan numérisation"
+  ],
+  "screened": [
+    {
+      "candidate": "French Ministry of Culture collection inventory guidance",
+      "url": "https://www.culture.gouv.fr/thematiques/musees/pour-les-professionnels/conserver-et-gerer-les-collections/gerer-les-collections/inventorier-et-recoler-les-collections-des-musees-de-france?switchTo=fre-FR",
+      "reason": "Located as guidance, not equivalent to a documented reconciliation case; did not retain regulatory claims."
+    },
+    {
+      "candidate": "From mammoth task to mammoth tusk",
+      "url": "https://collectionstrust.org.uk/blog/from-mammoth-task-to-mammoth-tusk/",
+      "reason": "Located as a future process-scale comparison; not needed to document two checked object-match trails."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0810Z-S01",
+      "key": "https://source.museum.ie/en-IE/Collections-Research/Registration-Department/Registration-Blog/Match-making-Reuniting-objects-and-object-numbers",
+      "url": "https://source.museum.ie/en-IE/Collections-Research/Registration-Department/Registration-Blog/Match-making-Reuniting-objects-and-object-numbers",
+      "title": "Match making Reuniting objects and object numbers",
+      "type": "firsthand museum registration blog",
+      "reporter_role": "Faith Nolan, inventory assistant at the National Museum of Ireland",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "Definitions, temporary-register sections, matchmaking narrative, register figures and captions",
+      "access_limit": "Museum employee's case account; no audit of resulting searchable record performed",
+      "evidence_chain": "nmi-nolan-cast-object-number-recovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0810Z-S02",
+      "key": "https://si-siris.blogspot.com/2020/09/solving-inventory-problems-with.html",
+      "url": "https://si-siris.blogspot.com/2020/09/solving-inventory-problems-with.html",
+      "title": "Solving Inventory Problems with Archival Research",
+      "type": "firsthand museum collections blog",
+      "reporter_role": "National Museum of the American Indian collections staff, reporting the Retro-Accession Lot Project",
+      "published": "2020-09-08",
+      "accessed": "2026-12-19",
+      "scope_read": "Inventory context, both object recovery examples, catalogue-card and archive captions and closing discussion",
+      "access_limit": "Public narrative and reproductions, no examination of internal records or independent check of post-update search",
+      "evidence_chain": "nmai-retro-accession-lot-inventory-reconciliation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0810Z-O01",
+      "source_id": "S20261219T0810Z-S01",
+      "locator": "Temporary registers and Matchmaking, Figs. 2–4",
+      "evidence_kind": "firsthand reconciliation account",
+      "observation": "An inventory assistant examining a plaster cast noticed a plausible original number on the object, consulted its temporary register and tried two historical registers. The first yielded no matching entry; a second register gave a matching description. She reports updating the record and label.",
+      "interpretation": "A temporary record makes an unresolved object tractable; rejection of a plausible register and support from another are parts of the provenance of the eventual decision.",
+      "limits": "One documented reconciliation; the current public record, alias behavior and future retrieval not tested.",
+      "context": "Registration of an Irish museum cast collection",
+      "regions": [
+        "Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "collections research",
+        "archival research"
+      ],
+      "activities": [
+        "holding unresolved records",
+        "checking identifiers",
+        "updating records"
+      ],
+      "methods": [
+        "object inspection",
+        "historical register comparison"
+      ],
+      "frameworks_or_combinations": [
+        "physical and documentary reconciliation"
+      ],
+      "tools": [
+        "temporary register",
+        "physical inscription",
+        "catalogue"
+      ],
+      "signals": [
+        "successful reconciliation",
+        "existing ordinary workflow"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0810Z-O02",
+      "source_id": "S20261219T0810Z-S02",
+      "locator": "First recovery narrative and paired catalogue cards",
+      "evidence_kind": "firsthand archival case",
+      "observation": "An unnumbered figure previously received a new number because staff could not match it to missing inventory. A later archival scrapbook photograph led the team to a differently described catalogue record that also referenced a newspaper item; the museum reports that the missing and re-catalogued records described the same object.",
+      "interpretation": "A valid holding record can hide identity when descriptions diverge. Evidence from outside text similarity can connect the pair.",
+      "limits": "Historical case selected for a successful resolution; no measured error rate or exact database reconciliation behavior verified.",
+      "context": "National Museum of the American Indian retro-accession provenance project",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "collections research",
+        "archival research"
+      ],
+      "activities": [
+        "provenance research",
+        "record reconciliation"
+      ],
+      "methods": [
+        "archival image comparison",
+        "catalogue lookup"
+      ],
+      "frameworks_or_combinations": [
+        "physical and documentary reconciliation"
+      ],
+      "tools": [
+        "scrapbook image",
+        "catalogue cards",
+        "database"
+      ],
+      "signals": [
+        "successful recovery",
+        "lost cross-reference"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0810Z-O03",
+      "source_id": "S20261219T0810Z-S02",
+      "locator": "Second example, acquisition cards and missing-object inventory",
+      "evidence_kind": "firsthand archival case",
+      "observation": "In the same project a set of historic collector cards was first attributed to a documented acquisition. One unmatched illustrated record and a missing-object entry then led staff to an object held with unresolved inventory, recognised by shape and design.",
+      "interpretation": "Grouping documentary material by proven acquisition context made a candidate visible before inspecting unlinked objects. It adds a different route to discovery, not an independent institution.",
+      "limits": "The source describes the team's identification; no underlying provenance dispute independently adjudicated or current storage information needed.",
+      "context": "National Museum of the American Indian retro-accession provenance project",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "collections research",
+        "archival research"
+      ],
+      "activities": [
+        "archival attribution",
+        "reviewing unresolved entries"
+      ],
+      "methods": [
+        "collection context comparison",
+        "visual corroboration"
+      ],
+      "frameworks_or_combinations": [
+        "physical and documentary reconciliation"
+      ],
+      "tools": [
+        "historic collector cards",
+        "inventory entries"
+      ],
+      "signals": [
+        "successful staged check"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a collection team's record of a proposed link it rejected after inspecting the object, with enough detail to distinguish false matches from unresolved ones."
+}
