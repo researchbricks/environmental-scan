@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0440Z",
+  "scheduled_for": "2026-12-19T04:40:00Z",
+  "recorded_at": "2026-12-19T04:41:19.713Z",
+  "note_path": "rounds/ongoing/2026-12-19/0440Z.md",
+  "status": "evidence",
+  "question": "How do volunteer translation projects tell the difference between a translated draft, a reviewed artifact and a deliverable ready for readers or viewers?",
+  "queries": [
+    "community volunteer translation project blog peer translation corrections localization education translated subtitles open educational resources volunteer documentation",
+    "volunteer localization open course project translator blog translation community terminology corrections Mozilla Khan Academy free software education",
+    "volunteer translation localization terminology discussion rejected education translation subtitle learners terminology forum Khan Academy TED Amara actual correction blog translated release"
+  ],
+  "screened": [
+    {
+      "candidate": "Translation Commons volunteer roles",
+      "reason": "Discovery source, not a measured translation or review result."
+    },
+    {
+      "candidate": "TED volunteer workflow guidance",
+      "url": "https://www.ted.com/participate/translate/guidelines",
+      "reason": "Useful distinction between roles, but not a second source for the course outcome."
+    },
+    {
+      "candidate": "Research-publishing book chapter copies",
+      "reason": "ERIC and other accessible copies are one chapter and counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0440Z-S01",
+      "key": "https://files.eric.ed.gov/fulltext/ED596845.pdf",
+      "url": "https://files.eric.ed.gov/fulltext/ED596845.pdf",
+      "title": "Working with online communities: translating TED Talks",
+      "reporter_role": "Anna Comas-Quinn and Mara Fuertes Gutiérrez, organizers and case evaluators",
+      "published": "2019-07-26",
+      "scope_read": "Recruitment, activity workflow, facilitator and learner evaluation",
+      "access_limit": "Small self-selected course activity, no comparison of subtitle quality or end-user comprehension",
+      "evidence_chain": "open-university-ted-translation-course",
+      "type": "primary educational case report",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0440Z-S02",
+      "key": "https://tolgee.io/blog/case-study-community-driven-localization-at-scale---how-climate-fresk-manages-45-languages-with-volunteer-translators",
+      "url": "https://tolgee.io/blog/case-study-community-driven-localization-at-scale---how-climate-fresk-manages-45-languages-with-volunteer-translators",
+      "title": "Community-Driven Localization at Scale: How Climate Fresk Manages 45+ Languages with Volunteer Translators",
+      "reporter_role": "Climate Fresk implementation staff interviewed by their tool vendor",
+      "published": "2026",
+      "scope_read": "Spreadsheet-to-layout workflow, volunteer review and PDF generation sections",
+      "access_limit": "Vendor-published practitioner account; no independent quality or time measurements",
+      "evidence_chain": "climate-fresk-volunteer-localization",
+      "type": "firsthand practitioner interview in vendor account",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0440Z-O01",
+      "source_id": "S20261219T0440Z-S01",
+      "locator": "Recruitment and subtitling activity weeks 4–5",
+      "evidence_kind": "primary educational project observations",
+      "observation": "Fifteen of 41 course volunteers completed the subtitling activity; the course also offered other optional activities. The organizers inserted a private course peer review before community submission and supplied reviewers when language combinations were uneven.",
+      "interpretation": "A team can guarantee a local feedback path without gaining control of the downstream publication queue.",
+      "limits": "Completion count is for an optional activity, not 26 subtitle dropouts; no independent publication audit.",
+      "context": "Online volunteer subtitle translation course",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English",
+        "French",
+        "German",
+        "Spanish"
+      ],
+      "research_types": [
+        "workflow evaluation",
+        "community education"
+      ],
+      "activities": [
+        "adapting review workflow"
+      ],
+      "methods": [
+        "case study and participant feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Moodle",
+        "Amara"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0440Z-O02",
+      "source_id": "S20261219T0440Z-S01",
+      "locator": "Evaluation",
+      "evidence_kind": "primary educational project observations",
+      "observation": "Participants reported benefits from work on cultural references and subtitling but some wanted simpler platform and internal/external feedback steps.",
+      "interpretation": "An additional review path can solve one coordination problem and create another from the contributor’s point of view.",
+      "limits": "Self-selected learner and facilitator experiences, not a measure of translation quality or reviewer causality.",
+      "context": "Online volunteer subtitle translation course",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English",
+        "French",
+        "German",
+        "Spanish"
+      ],
+      "research_types": [
+        "workflow evaluation",
+        "community education"
+      ],
+      "activities": [
+        "evaluating contributor experience"
+      ],
+      "methods": [
+        "case study and participant feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Moodle",
+        "Amara"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0440Z-O03",
+      "source_id": "S20261219T0440Z-S02",
+      "locator": "Managing translations and generating multilingual content",
+      "evidence_kind": "firsthand workflow account",
+      "observation": "The localization team described copying text from Excel into slide templates previously. It now stores translations and review states separately from automatically generated workshop PDFs and typically requests a translator and a reviewer.",
+      "interpretation": "Packaging output and judging language suitability are separate jobs; the project still relies on people who use the material in the target language.",
+      "limits": "Participant account featured by vendor. No independent result comparing comprehension, coverage or-error rates, and no evidence that every locale used two reviewers.",
+      "context": "Volunteer localisation of workshop materials",
+      "regions": [
+        "France and international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "workflow evaluation",
+        "community education"
+      ],
+      "activities": [
+        "handing off translated material"
+      ],
+      "methods": [
+        "practitioner interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Excel",
+        "Google Slides",
+        "Tolgee",
+        "PDF"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "reported in use",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a translation recipient with a documented before/after comprehension check or a case where an approved draft had to be revised after actual workshop or viewer use."
+}
