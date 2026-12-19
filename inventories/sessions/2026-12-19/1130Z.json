@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1130Z",
+  "scheduled_for": "2026-12-19T11:30:00Z",
+  "recorded_at": "2026-12-19T11:31:03.524Z",
+  "note_path": "rounds/ongoing/2026-12-19/1130Z.md",
+  "status": "evidence",
+  "question": "When is a short work diary adequate, and what can direct observation or a different diary format reveal that it misses?",
+  "queries": [
+    "direct observation diaries vs system logs work sampling architecture engineering design ethnography software developers self report primary study work interruptions task switching",
+    "field study time diary compared direct observation workplace diary work sampling office architects project records ethnography",
+    "software developers work logs self report direct observation workday meetings offline time Meyer field observational study",
+    "Perry Staudenmayer Votta people organizations process improvement time diaries direct observation software developers granularity original pdf",
+    "IEEE 1994 Perry Staudenmayer Votta people organizations process improvement doi 11 4 36"
+  ],
+  "screened": [
+    {
+      "candidate": "Understanding and improving time usage in software development",
+      "url": "https://users.ece.utexas.edu/~perry/work/papers/trends-swp.pdf",
+      "reason": "Follow-on source points to the same Bell Labs research programme; not counted as independent."
+    },
+    {
+      "candidate": "Software Developers’ Perceptions of Productivity",
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/meyer-fse-2014.pdf",
+      "reason": "Separate observation and survey examined as a lead; the Bell Labs case offered an explicit paired diary/observer example."
+    },
+    {
+      "candidate": "How design engineers spend their time",
+      "url": "https://doi.org/10.1016/j.destud.2012.03.002",
+      "reason": "Relevant self-report work sampling lead but only abstract level inspected and no matched check established."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1130Z-S01",
+      "key": "doi:10.1109/52.300082",
+      "url": "https://users.ece.utexas.edu/~perry/work/papers/DP-94-sw.pdf",
+      "title": "People, Organizations, and Process Improvement",
+      "type": "primary field methods paper",
+      "reporter_role": "Dewayne Perry and Lawrence Votta, Bell Laboratories; Nancy Staudenmayer, MIT; study investigators",
+      "published": "1994-07",
+      "accessed": "2026-12-19",
+      "scope_read": "Calibration example Fig. 1, diary design pp. 39–40, observation design/results pp. 41–44.",
+      "access_limit": "Single large software setting, seven shadowed workers; sample comparison not an aggregate discrepancy rate.",
+      "evidence_chain": "bell-labs-1994-work-diary-calibration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1130Z-S02",
+      "key": "https://www.iier.org.au/iier22/duke.html",
+      "url": "https://www.iier.org.au/iier22/duke.html",
+      "title": "Joining the dots: Piloting the work diary as a data collection tool",
+      "type": "primary field methods paper",
+      "reporter_role": "Jennifer Duke, researcher and author of the school diary pilot",
+      "published": "2012",
+      "accessed": "2026-12-19",
+      "scope_read": "Purpose, format, preparation, pilot findings and revision; diary guide appendix.",
+      "access_limit": "One school pilot, author field notes and feedback; no matched-event comparison or later validation reported.",
+      "evidence_chain": "duke-2012-school-staff-diary-pilot",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1130Z-O01",
+      "source_id": "S20261219T1130Z-S01",
+      "locator": "pp. 39–40; Fig. 2 and Time-Diary Experiment",
+      "evidence_kind": "reported instrument iteration",
+      "observation": "Across the year-long diary study 13 developers used the evolving time card. The authors report that most completed the simpler form in two to three minutes per day versus five to ten for the earlier form, with roughly hourly resolution retained.",
+      "interpretation": "A short diary can be useful when the purpose is to distinguish broad work states or assignments, not reconstruct every interaction.",
+      "limits": "Completion times are reported in the study account, not a controlled comparison; coarse intervals cannot resolve brief events.",
+      "context": "Bell Labs software development departments.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industrial process field study"
+      ],
+      "activities": [
+        "pilot instrument",
+        "measure allocation"
+      ],
+      "methods": [
+        "daily work diary",
+        "form revision"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper time card"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1130Z-O02",
+      "source_id": "S20261219T1130Z-S01",
+      "locator": "Fig. 1; pp. 41–44 Direct Observation",
+      "evidence_kind": "shadowing and matched example",
+      "observation": "The illustration shows one diary entry versus 13 observer entries for one day. The seven-person observation study logged about 75 minutes per person per day of unplanned interpersonal interaction on average, including informal review and help from colleagues.",
+      "interpretation": "A coarse layer can retain the principal goal while omitting supporting work; not every diary/observer discrepancy is a misclassification.",
+      "limits": "That figure depicts one day. Observation only sampled terminal activities and the contact analysis excluded scheduled meetings, lab contacts and purely social exchanges.",
+      "context": "Seven developers, including five diarists, observed five days per person.",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industrial process field study"
+      ],
+      "activities": [
+        "validate record",
+        "observe collaboration"
+      ],
+      "methods": [
+        "direct observation",
+        "time sampling",
+        "matched example"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "observer notebooks",
+        "time diary"
+      ],
+      "signals": [
+        "missing detail"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1130Z-O03",
+      "source_id": "S20261219T1130Z-S02",
+      "locator": "Analysis and findings; Format; Recount and reflection; modifications",
+      "evidence_kind": "reported experience and research adaptation",
+      "observation": "In the school pilot, one staff member switched from written entries to end-of-day digital audio. Two consenting partners did not return diaries; their completion is unknown. The researcher added a place for intended versus enacted communication, following partner feedback.",
+      "interpretation": "Choice of recording format may make reflection possible, but does not restore unobserved episodes or justify treating non-return as no conversations.",
+      "limits": "Self-reported experience rather than independent equivalence test; no capture comparison for short interactions and no wider adoption claim.",
+      "context": "Australian school staff recording curriculum-related conversations; five-day pilot.",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education ethnographic pilot"
+      ],
+      "activities": [
+        "pilot instrument",
+        "reflect on workflow"
+      ],
+      "methods": [
+        "work diary",
+        "field notes",
+        "participant feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper diary",
+        "digital audio"
+      ],
+      "signals": [
+        "workaround",
+        "missing response",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a contemporary workplace study comparing benign aggregate project records with observed offline or cross-role help, without equating digital activity with output."
+}
