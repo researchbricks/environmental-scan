@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1650Z",
+  "scheduled_for": "2026-12-19T16:50:00Z",
+  "recorded_at": "2026-12-19T16:51:07.352Z",
+  "note_path": "rounds/ongoing/2026-12-19/1650Z.md",
+  "status": "evidence",
+  "question": "How do surveys detect activity that bypasses shared access points, and where does the comparison still fail?",
+  "queries": [
+    "recreational fisheries paired access point survey roving survey private access missed anglers survey field comparison mail diary survey coverage primary study",
+    "recreational fishing creel survey access point comparison offsite survey private access published study fishing effort bias",
+    "Lewin Weltersbach Haase 2021 fsab131 pdf Thuenen on site off site fisheries survey German Baltic results",
+    "\"Independent Estimates of Catch by Private and Public Access Fishers\" Maryland PDF blue crab author 2002"
+  ],
+  "screened": [
+    "Lewin et al. German Baltic cod comparison is already registered as S20261219T0350Z-S01. The comparison of reporting zero catches is not evidence that private access was counted; no duplicate record.",
+    "The National Academies and ICES documents were context, not counted as primary cases. The Maryland publisher supplied a full abstract only, not a basis for a detailed methods claim."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1650Z-S01",
+      "key": "doi:10.1093/icesjms/fsab095",
+      "url": "https://academic.oup.com/icesjms/article/78/5/1887/6290961",
+      "title": "Corroborating catch estimates to inform monitoring of a small-scale marine recreational fishery in a World Heritage property",
+      "type": "peer-reviewed primary methods comparison",
+      "reporter_role": "S. M. Taylor and colleagues, Western Australian government fisheries researchers",
+      "published": "2021-06-01",
+      "accessed": "2026-12-19",
+      "scope_read": "Abstract, Methods on supplementary access-point, aerial and phone-diary surveys, Results Tables 2–4 and Discussion",
+      "access_limit": "No independent trip census; estimates and model assumptions not independently rerun.",
+      "evidence_chain": "western-australia-shark-bay-fishing-survey-corroboration-2018",
+      "related_ids": [
+        "S20261219T1650Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T1650Z-S02",
+      "key": "doi:10.1080/00028487.2012.747447",
+      "url": "https://academic.oup.com/tafs/article-abstract/142/2/422/7831905",
+      "title": "Independent Estimates of Catch by Private and Public Access Fishers Avoid Between-Group Sources of Error in a Recreational Fishing Survey",
+      "type": "peer-reviewed primary survey analysis",
+      "reporter_role": "Julian R. Ashford, Cynthia M. Jones and Lynn Fegley, university and state fisheries researchers",
+      "published": "2013-02-01",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher's original abstract and bibliographic record only",
+      "access_limit": "Full methods, precision estimates and original completion report not independently checked. Use as a scoped contrast only.",
+      "evidence_chain": "maryland-blue-crab-private-public-access-2002",
+      "related_ids": [
+        "S20261219T1650Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1650Z-O01",
+      "source_id": "S20261219T1650Z-S01",
+      "locator": "Abstract; results, Table 3",
+      "evidence_kind": "published estimates from concurrent surveys",
+      "observation": "In the six-month overlap, the ramp-based estimate was 5,991 boat trips versus 8,880 in the phone-diary estimate. With an aerial supplement for boats using beaches in one area, it reached 8,627. Its relative standard error increased from 1.6% to 11.7%.",
+      "interpretation": "A narrow estimate can appear more precise precisely because the uncertainty of the omitted activity is not in it. The raw comparison and the corrected estimate answer different coverage questions.",
+      "limits": "Agreement is between estimates, not validation against complete trip records. The aerial supplement addressed one area and comparable months, not all access or timing gaps.",
+      "context": "Inner Shark Bay; concurrent survey window March–August 2018",
+      "regions": [
+        "Western Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "recreational fisheries monitoring",
+        "field survey methodology"
+      ],
+      "activities": [
+        "compare survey coverage",
+        "estimate activity"
+      ],
+      "methods": [
+        "ramp interviews",
+        "camera counts",
+        "aerial survey",
+        "phone diary"
+      ],
+      "frameworks_or_combinations": [
+        "comparison of concurrent samples with different coverage"
+      ],
+      "tools": [
+        "ramp cameras",
+        "telephone-assisted diary"
+      ],
+      "signals": [
+        "coverage gap",
+        "precision versus coverage"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1650Z-O02",
+      "source_id": "S20261219T1650Z-S01",
+      "locator": "Results, Table 4 and Pink snapper catch; Discussion",
+      "evidence_kind": "published estimates from concurrent surveys",
+      "observation": "After the aerial supplement, the estimate for pink snapper kept was 7% below the phone-diary estimate for that overlap, yet the total catch including releases was substantially higher than the diary estimate. For fine-grained stock estimates the diary sample was often not robust by the study's criteria.",
+      "interpretation": "A check can corroborate some metrics and scales without supporting nearby outcomes. Preserve kept and released outcomes separately.",
+      "limits": "This does not identify whether wording, memory, spatial assignment or another mechanism caused disagreement; point-estimate proximity is not equivalence.",
+      "context": "Inner Shark Bay catch estimates by species, outcome and scale",
+      "regions": [
+        "Western Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "recreational fisheries monitoring",
+        "field survey methodology"
+      ],
+      "activities": [
+        "compare outcomes",
+        "check subgroup estimates"
+      ],
+      "methods": [
+        "concurrent survey comparison",
+        "stock-level disaggregation"
+      ],
+      "frameworks_or_combinations": [
+        "comparison of concurrent samples with different coverage"
+      ],
+      "tools": [
+        "telephone-assisted diary"
+      ],
+      "signals": [
+        "metric-specific corroboration"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1650Z-O03",
+      "source_id": "S20261219T1650Z-S02",
+      "locator": "Publisher abstract",
+      "evidence_kind": "authors' abstract report",
+      "observation": "In the 2002 Maryland blue crab survey, private-waterfront households interviewed by phone and fishers sampled at public ramps produced distinct seasonal profiles: private catch was relatively steady from July to September, whereas the public-access series peaked in August.",
+      "interpretation": "Even estimates of timing can be distorted by treating a shared access site as a substitute for private access.",
+      "limits": "Abstract only; coverage and mode change together, so the source does not isolate a causal access effect from reporting and sampling choices.",
+      "context": "Maryland recreational blue crab survey, 2002",
+      "regions": [
+        "Maryland",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "recreational fisheries monitoring",
+        "field survey methodology"
+      ],
+      "activities": [
+        "contact separate access groups",
+        "compare seasonal profiles"
+      ],
+      "methods": [
+        "telephone interviews",
+        "public-ramp sampling"
+      ],
+      "frameworks_or_combinations": [
+        "separate access strata"
+      ],
+      "tools": [
+        "telephone survey"
+      ],
+      "signals": [
+        "nonexchangeable groups"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a non-fisheries team that estimates overlap between venue-based and off-site samples, and documents how it avoids counting people or events twice."
+}
