@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1420Z",
+  "scheduled_for": "2026-12-19T14:20:00Z",
+  "recorded_at": "2026-12-19T14:20:50.449Z",
+  "note_path": "rounds/ongoing/2026-12-19/1420Z.md",
+  "status": "evidence",
+  "question": "How did procurement recipients use different evaluations when comparing apparently comparable candidates?",
+  "queries": [
+    "education school district textbook adoption committee pilot teacher ratings rejected board materials curriculum board minutes pilot not selected",
+    "public sector procurement user testing evaluation report shortlist usability rejected software plain language case internal users",
+    "textbook adoption pilot teacher ratings recommendations board decision district curriculum finalists evaluation matrix",
+    "electronic health record procurement usability end user vendor testing scored actual selection NHS Norway case compared procurement shortlist study demonstration",
+    "\"Lessons learned from a comprehensive electronic patient record procurement process\" DOI 2019 authors"
+  ],
+  "screened": [
+    {
+      "candidate": "Lake Washington curriculum review and adoption",
+      "url": "https://www.lwsd.org/services/curriculum-instruction/curriculum-review-adoption",
+      "reason": "Committee evidence review is reported; did not trace a specific rejected alternative, and reviewed public summary only."
+    },
+    {
+      "candidate": "Competitive Usability Evaluation of Electronic Health Records, preliminary report",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34042791/",
+      "reason": "Same Lille case, explicitly cited by the full feasibility study; not counted as a separate sample."
+    },
+    {
+      "candidate": "Tyllinen et al. usability analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30741235/",
+      "reason": "Abstract supplies test differences but no trace into the procurement decision; not retained."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1420Z-S01",
+      "key": "doi:10.1007/s11606-023-08277-2",
+      "url": "https://link.springer.com/article/10.1007/s11606-023-08277-2",
+      "title": "Active Involvement of End-Users in an EHR Procurement Process: a Usability Walkthrough Feasibility Case Study",
+      "type": "primary case study",
+      "reporter_role": "Romaric Marcilly and colleagues, usability researchers and a hospital procurement participant",
+      "published": "2023-10-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Study context; walkthrough, analysis, all four results questions, and limitations",
+      "access_limit": "Single hospital; results used to screen, not independently linked to final procurement or deployment",
+      "evidence_chain": "lille-ehr-procurement-2020-walkthrough",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1420Z-S02",
+      "key": "doi:10.1136/bmjhci-2019-000020",
+      "url": "https://informatics.bmj.com/content/26/1/e000020.full",
+      "title": "Lessons learned from a comprehensive electronic patient record procurement process—implications for healthcare organisations",
+      "type": "primary case study",
+      "reporter_role": "W. Priestman and colleagues, procurement participants at Great Ormond Street Hospital and UCL",
+      "published": "2019-05-09",
+      "accessed": "2026-12-19",
+      "scope_read": "Procurement method; scoring comparison, site-visit risk treatment and reflections",
+      "access_limit": "Participant retrospective; no full weight matrix, supplier-level decision trail or later impact assessment reviewed",
+      "evidence_chain": "gosh-epr-procurement-priestman",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1420Z-O01",
+      "source_id": "S20261219T1420Z-S01",
+      "locator": "Walkthrough; Results question 1; principal findings",
+      "evidence_kind": "documented case study result",
+      "observation": "At the Lille teaching hospital, nine staff volunteers rated issues on three candidate systems after the vendors’ demonstrations. They identified 258 of 265 distinct issues in a combined staff-and-expert set; seven were expert-only. The authors report using walkthrough results to screen candidates for the later technical and economic phase.",
+      "interpretation": "The work supplied screening evidence, not just feedback. The reference set includes the detections being evaluated and cannot tell how many issues everyone missed.",
+      "limits": "User and expert roles were different, set not independent, sample small; the decision trail to final contract was not established.",
+      "context": "Pre-award evaluation of commercial hospital record systems",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "formative evaluation",
+        "procurement research"
+      ],
+      "activities": [
+        "test facilitation",
+        "shortlisting"
+      ],
+      "methods": [
+        "usability walkthrough",
+        "comparison set"
+      ],
+      "frameworks_or_combinations": [
+        "vendor demonstration, user walkthrough and technical-economic evaluation"
+      ],
+      "tools": [
+        "severity rubric"
+      ],
+      "signals": [
+        "positive experience",
+        "reference limit",
+        "reported evidence use"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1420Z-O02",
+      "source_id": "S20261219T1420Z-S01",
+      "locator": "Workshop design; Results question 4; limitations",
+      "evidence_kind": "documented case study result",
+      "observation": "Vendors received a scenario pack and sample dataset in advance. Some candidate tasks still could not be completed because the environments lacked required data or did not support the session as expected. The authors say preparation differences may have biased selection.",
+      "interpretation": "A common test script is not necessarily a common opportunity to attempt the task. Unattempted, failed and successful tasks need distinct statuses in a decision summary.",
+      "limits": "Prepared procurement configurations, not deployed systems; two vendors withdrew and reasons were incomplete. No correction for environment differences was measured.",
+      "context": "Pre-award evaluation of commercial hospital record systems",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "formative evaluation",
+        "procurement research"
+      ],
+      "activities": [
+        "evaluation preparation",
+        "test execution"
+      ],
+      "methods": [
+        "scenario-based assessment",
+        "deviation logging"
+      ],
+      "frameworks_or_combinations": [
+        "shared test brief plus candidate-specific environments"
+      ],
+      "tools": [
+        "written scenarios",
+        "test dataset"
+      ],
+      "signals": [
+        "observed problem",
+        "missing comparison"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1420Z-O03",
+      "source_id": "S20261219T1420Z-S02",
+      "locator": "Procurement method; results on scoring and site visits",
+      "evidence_kind": "documented case study result",
+      "observation": "Great Ormond Street Hospital’s procurement authors report around 90% adequate written specification responses for the two finalists. They used visits to peer sites to adjust other criteria with a negative risk score where actual use did not support the promised benefits, instead of treating written compliance as sufficient.",
+      "interpretation": "A written score can be retained as a qualification check while a different evidence stream changes the risk judgement. This is documented use by evaluators.",
+      "limits": "Some visits were supplier-nominated, so site configurations and examples need not compare cleanly. The publication does not demonstrate which specific visit changed the final award or report follow-up benefits.",
+      "context": "Pre-award evaluation of commercial hospital record systems",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "procurement research",
+        "implementation evaluation"
+      ],
+      "activities": [
+        "moderation",
+        "site visits",
+        "risk assessment"
+      ],
+      "methods": [
+        "supplier self-scoring",
+        "observational visits"
+      ],
+      "frameworks_or_combinations": [
+        "qualification threshold and multi-criteria procurement"
+      ],
+      "tools": [
+        "written requirements and scoring records"
+      ],
+      "signals": [
+        "reported evidence use",
+        "qualification threshold",
+        "workflow fit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a decision record that cites and explicitly discounts a test finding, including the authority and competing evidence behind that choice."
+}
