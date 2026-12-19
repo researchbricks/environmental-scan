@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0350Z",
+  "scheduled_for": "2026-12-19T03:50:00Z",
+  "recorded_at": "2026-12-19T03:50:31.868Z",
+  "note_path": "rounds/ongoing/2026-12-19/0350Z.md",
+  "status": "evidence",
+  "question": "When researchers check recreational fishing diaries with another collection method, do they recover missing submissions, different catch reports, or a different sample?",
+  "queries": [
+    "recreational fisheries creel survey diary access point comparison missed fishing trips self reporting counts primary empirical study",
+    "comparative angler logbook on site creel survey recall bias catch effort primary report study",
+    "\"Comparing on-site and off-site survey data\" 2528 DOI 2021 \"Combining Telephone Surveys\" Rocklin 2014 DOI",
+    "Rocklin combining telephone surveys fishing catches self-report France 2014 DOI PLOS 0087271"
+  ],
+  "screened": [
+    {
+      "candidate": "Catalan smartphone catch diary comparison",
+      "reason": "Useful current alternative but insufficient methods inspected here."
+    },
+    {
+      "candidate": "National Academies methods review",
+      "url": "https://www.nationalacademies.org/read/24640/chapter/4",
+      "reason": "Context only; no new observation counted from review."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0350Z-S01",
+      "key": "doi:10.1093/icesjms/fsab131",
+      "url": "https://academic.oup.com/icesjms/article/78/7/2528/6321555",
+      "title": "Comparing on-site and off-site survey data to investigate survey biases in recreational fisheries data",
+      "reporter_role": "Study authors conducting concurrent diary and access-point surveys",
+      "published": "2021-07-14",
+      "scope_read": "Statistical analysis, drop-out and refusal comparisons, discussion of zero catches by fishing platform",
+      "access_limit": "Different participant groups and fishing platforms; no unobserved-trip census",
+      "evidence_chain": "german-western-baltic-cod-diary-intercept",
+      "type": "primary field-method comparison",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0350Z-S02",
+      "key": "doi:10.1371/journal.pone.0087271",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3906171/",
+      "title": "Combining Telephone Surveys and Fishing Catches Self-Report: The French Sea Bass Recreational Fishery Assessment",
+      "reporter_role": "Delphine Rocklin and colleagues, survey and diary researchers",
+      "published": "2014-01-29",
+      "scope_read": "Sampling design, weighting, nonresponse and weekly-assisted subset",
+      "access_limit": "Only 14 accepted weekly contact; both sets self-reported and coastal sampling frame is incomplete",
+      "evidence_chain": "rocklin-french-sea-bass-diary-panel",
+      "type": "primary field-method comparison",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0350Z-O01",
+      "source_id": "S20261219T0350Z-S01",
+      "locator": "Non-response and drop-out; avidity bias discussion",
+      "evidence_kind": "primary methods comparison",
+      "observation": "Potential diarists who refused and diarists recruited from the telephone survey differed in prior angling frequency; those completing diaries were more frequent anglers, and local residence was associated with lower dropout.",
+      "interpretation": "A diary can capture some trip characteristics without representing how often the full target population fishes.",
+      "limits": "Completion and residence were observational, not assigned.",
+      "context": "Recreational fisheries survey",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey methodology",
+        "recreational fisheries assessment"
+      ],
+      "activities": [
+        "participant selection"
+      ],
+      "methods": [
+        "telephone recruitment and diary follow-up"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "angler diary",
+        "survey"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0350Z-O02",
+      "source_id": "S20261219T0350Z-S01",
+      "locator": "Discussion and Table 4",
+      "evidence_kind": "primary methods comparison",
+      "observation": "Boat diarists reported fewer zero-catch days than on-site boat anglers, whereas shore diarists reported more zero-catch days than on-site shore anglers. Platform-adjusted catch and release rates were in a similar range.",
+      "interpretation": "The direction of a missing-zero difference is not stable across the categories. The diary can still be useful for bounded estimates.",
+      "limits": "Concurrent collections were not a verification of the same complete set of trips.",
+      "context": "Recreational fisheries survey",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey methodology",
+        "recreational fisheries assessment"
+      ],
+      "activities": [
+        "checking outcome coverage"
+      ],
+      "methods": [
+        "diary and access-point intercept comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "angler diary",
+        "survey"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0350Z-O03",
+      "source_id": "S20261219T0350Z-S02",
+      "locator": "Sampling design and data quality; weekly contact subset",
+      "evidence_kind": "primary methods comparison",
+      "observation": "Fourteen of 47 invited panelists agreed to weekly assisted reporting. More diaries came back, but reported trips averaged 5.2 versus 4.9 per week and catches 1.98 versus 1.89 per trip in the assisted and comparison groups.",
+      "interpretation": "A reminder may improve returned material without clearly changing the point estimates obtained from that material.",
+      "limits": "Volunteer subset, small sizes and no independent ground truth; similar means do not establish equivalence.",
+      "context": "Recreational fisheries survey",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey methodology",
+        "recreational fisheries assessment"
+      ],
+      "activities": [
+        "improving diary returns"
+      ],
+      "methods": [
+        "weekly assisted reporting comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "angler diary",
+        "survey"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for a same-trip comparison that observes retained outcomes and separately records self-reported releases, or rotate to another area with analogous verified and unobserved outcomes."
+}
