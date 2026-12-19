@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2340Z",
+  "scheduled_for": "2026-12-19T23:40:00Z",
+  "recorded_at": "2026-12-19T23:41:23.534Z",
+  "note_path": "rounds/ongoing/2026-12-19/2340Z.md",
+  "status": "evidence",
+  "question": "How do workplace assessors combine direct observation, evidence supplied by learners, and proxy tests without treating them as interchangeable?",
+  "queries": [
+    "apprentices vocational practical assessment workplace assessor supervisor apprentice disagreement observation rubric same performance empirical study open access vocational education",
+    "workplace assessment vocational skills apprentices shadowing scoring trained assessor workplace evidence empirical comparative study Netherlands portfolio",
+    "apprentices formative assessment workplace apprenticeship video observation vocational mentor self assessment paired study field Norway"
+  ],
+  "screened": [
+    "OECD assessment policy and broad qualitative review used to locate candidate evidence, not counted as primary cases. No matched supported-to-unsupported assessment of the same task was verified.",
+    "NZCER report already registered at 18:00; reuse the source identifier only for the new repeated-visit observation."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2340Z-S02",
+      "key": "doi:10.1186/s40461-023-00153-x",
+      "url": "https://link.springer.com/article/10.1186/s40461-023-00153-x",
+      "title": "Digital measurement of hands-on performance? Ecological validation of a computer-based assessment of automotive repair skills",
+      "type": "research-article",
+      "reporter_role": "Stefan Hartmann, Emre Güzel and Tobias Gschwendtner, test validation researchers",
+      "published": "2023-12-06",
+      "scope_read": "Abstract, measurement design, discussion of limitations and final-exam comparison",
+      "access_limit": "Fixed order, differences in time limits, no dual examiners in validation, distinct exam comparison",
+      "evidence_chain": "hartmann-auto-video-validation",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2340Z-O01",
+      "source_id": "S20261219T1800Z-S01",
+      "locator": "Methods and Section 3, The walk-around",
+      "evidence_kind": "reported-observation",
+      "observation": "Researchers visited five assessment teams twice across 6–8 months. The site visits combined walk-and-talk observation, workbook review, questioning and later individual interviews with different team members.",
+      "interpretation": "Real work inspected after it was completed is not the same evidence as observing its production.",
+      "limits": "Visits timed to readiness and work feasible onsite, not repeated unaided tests of the same skill.",
+      "context": "Construction apprenticeship",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational assessment research"
+      ],
+      "activities": [
+        "evidence validation",
+        "assessment"
+      ],
+      "methods": [
+        "repeated site visits",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "work records"
+      ],
+      "signals": [
+        "assessor triangulation",
+        "repeat visit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2340Z-O02",
+      "source_id": "S20261219T2340Z-S02",
+      "locator": "Methods, Discussion and Relation to other validity evidence",
+      "evidence_kind": "measured-result",
+      "observation": "Paired judgments of scripted videos and hands-on performance generally correlated less than expected. One video score was more closely associated with a related station in a separate actual final exam (tau .41, 156 examinees) than in the validation comparison (tau .29).",
+      "interpretation": "Both the proxy and the comparison criterion need validation. A real-exam contrast is informative but not proof that stakes explain the difference.",
+      "limits": "The tasks and cohorts differed; validation stations had no second independent scorer, and time limits differed from video tasks.",
+      "context": "Automotive technician apprenticeship",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational assessment research"
+      ],
+      "activities": [
+        "evidence validation",
+        "assessment"
+      ],
+      "methods": [
+        "criterion comparison",
+        "human expert scoring"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "scripted video vignettes",
+        "hands-on station"
+      ],
+      "signals": [
+        "proxy limits",
+        "reference measurement uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an episode with two assessor judgments of the same independently captured work, and retain disagreements or missing view rather than only the consensus rating."
+}
