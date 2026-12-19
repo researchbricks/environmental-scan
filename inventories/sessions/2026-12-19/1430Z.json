@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1430Z",
+  "scheduled_for": "2026-12-19T14:30:00Z",
+  "recorded_at": "2026-12-19T14:31:26.660Z",
+  "note_path": "rounds/ongoing/2026-12-19/1430Z.md",
+  "status": "evidence",
+  "question": "What becomes comparable when trained sensory panels evaluate a common product set, and what remains site- or descriptor-specific?",
+  "queries": [
+    "sensory panel replicate assessors different laboratories evaluating same samples panel performance agreement product wine trained panel study",
+    "interlaboratory comparison sensory panels different countries same food samples common references calibration trained assessors published study",
+    "\"Comparison of sensory panels: a ring trial\" pdf downloadable authors",
+    "\"Training of a Dutch and Malaysian sensory panel\" pdf Wageningen 56 63 hours edepot",
+    "\"Understanding cultural differences across global descriptive sensory panels\" PDF Teagasc",
+    "Pey Sze Teo thesis taste profile 19 control foods Wageningen training of a Dutch and Malaysian sensory panel edepot dissertation filetype:pdf",
+    "\"Taste, Fat and Texture Database\" \"dans-xst-ughm\" taste Mars dataset"
+  ],
+  "screened": [
+    {
+      "candidate": "Comparison of sensory panels: a ring trial",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950329399000130",
+      "reason": "Useful contrast in search results but publisher page did not open in checked view; no outcomes extracted."
+    },
+    {
+      "candidate": "When ‘Stamppot’ meets ‘Nasi lemak’",
+      "url": "https://research.wur.nl/en/publications/when-stamppot-meets-nasi-lemak-dietary-taste-patterns-in-the-neth/",
+      "reason": "Same panel comparison in chapter 2 of thesis, confirmed at institution, with inaccessible PDF via search tool. Not counted twice."
+    },
+    {
+      "candidate": "Taste, Fat and Texture Database",
+      "url": "https://doi.org/10.17026/dans-xst-ughm",
+      "reason": "Catalogued same-project-related artifact; data files not inspected and not treated as underlying assessor-level scores."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1430Z-S01",
+      "key": "doi:10.1016/j.foodqual.2017.11.011",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950329317302914",
+      "title": "Training of a Dutch and Malaysian sensory panel to assess intensities of basic tastes and fat sensation of commonly consumed foods",
+      "type": "primary sensory panel comparison",
+      "reporter_role": "Pey Sze Teo and colleagues, university sensory and nutrition researchers",
+      "published": "2018-04",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher introduction, panel selection, summary results and discussion excerpt; WUR record checked",
+      "access_limit": "Public preview; complete tables and raw panel scores not reviewed",
+      "evidence_chain": "teo-dutch-malaysian-sensory-calibration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1430Z-S02",
+      "key": "doi:10.1016/j.foodqual.2025.105633",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950329325002083",
+      "title": "Understanding cultural differences across global descriptive sensory panels using Generalized Procrustes Analysis",
+      "type": "primary sensory panel comparison",
+      "reporter_role": "Huizi Yu, Beth Logan, Shun Xie and Ellena S. King, sensory researchers studying commercial panels",
+      "published": "2025-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher introduction, panel, lexicon, limitations and abstract of results",
+      "access_limit": "Public preview; full tables and distances not available in checked view",
+      "evidence_chain": "yu-mmr-six-panel-candy-comparison",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1430Z-O01",
+      "source_id": "S20261219T1430Z-S01",
+      "locator": "Abstract, introduction and reference-solutions results preview",
+      "evidence_kind": "reported comparison result",
+      "observation": "Fifteen Dutch and twenty Malaysian assessors completed 56–63 hours of shared-reference training. Both panels could discriminate the tested items and agreed after training on reference solutions, but not on every reference-food attribute. The authors report some significant differences among 19 control foods, usually under ten scale points.",
+      "interpretation": "Agreement on simple standards should not be used by itself to claim that panel scores are interchangeable on a complex food.",
+      "limits": "Two selected panels and a defined food set, not a population survey or an equivalence trial. Complete item-level results not reviewed.",
+      "context": "Cross-site sensory characterization, not consumer preference research",
+      "regions": [
+        "Netherlands",
+        "Malaysia"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "quantitative descriptive sensory analysis",
+        "method verification"
+      ],
+      "activities": [
+        "assessor training",
+        "calibration",
+        "quality control"
+      ],
+      "methods": [
+        "reference calibration",
+        "repeatability analysis"
+      ],
+      "frameworks_or_combinations": [
+        "reference solutions plus shared food controls"
+      ],
+      "tools": [
+        "Spectrum-inspired rating scale"
+      ],
+      "signals": [
+        "positive experience",
+        "transfer limit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1430Z-O02",
+      "source_id": "S20261219T1430Z-S02",
+      "locator": "Abstract; panel and lexicon snippets",
+      "evidence_kind": "reported comparison result",
+      "observation": "Six commercial panels assessed six strawberry milk candies. The panels generated their own vocabulary and scales; alignment of their data yielded similar overall product groupings driven by major attributes, but local fruit descriptors and several lower-intensity attributes still diverged.",
+      "interpretation": "A shared product map can be useful without treating each underlying descriptor or raw score as equivalent.",
+      "limits": "One product category and one commercial panel network, with a local partner in one region; the alignment is an analytic transformation, not an external ground truth.",
+      "context": "Cross-site sensory characterization, not consumer preference research",
+      "regions": [
+        "China",
+        "India",
+        "Netherlands",
+        "Singapore",
+        "United Kingdom",
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "commercial sensory research",
+        "method verification"
+      ],
+      "activities": [
+        "product characterization",
+        "cross-site comparison"
+      ],
+      "methods": [
+        "panel-generated lexicon",
+        "Generalized Procrustes Analysis"
+      ],
+      "frameworks_or_combinations": [
+        "local vocabulary and common projective mapping"
+      ],
+      "tools": [
+        "panel attribute scales"
+      ],
+      "signals": [
+        "existing solution",
+        "descriptor disagreement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1430Z-O03",
+      "source_id": "S20261219T1430Z-S02",
+      "locator": "Limitations preview",
+      "evidence_kind": "author-reported limitation",
+      "observation": "The authors explicitly flag potential flavour transfer from product packaging as external variation they could not separate from panel differences.",
+      "interpretation": "A nominally identical product set can cease to be an equivalent assessment artifact if handling differs. That is an alternative to attributing every residual difference to culture or language.",
+      "limits": "Packaging transfer was a potential confound, not experimentally isolated or measured in the public preview.",
+      "context": "Cross-site sensory characterization, not consumer preference research",
+      "regions": [
+        "China",
+        "India",
+        "Netherlands",
+        "Singapore",
+        "United Kingdom",
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "commercial sensory research",
+        "method verification"
+      ],
+      "activities": [
+        "sample logistics",
+        "interpretation"
+      ],
+      "methods": [
+        "limitations assessment"
+      ],
+      "frameworks_or_combinations": [
+        "cross-site common-item comparison"
+      ],
+      "tools": [],
+      "signals": [
+        "possible confound",
+        "sample comparability"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a public multisite test that documents shared lots and handling records and publishes item-level panel differences, so another analyst can separate sample and evaluator effects."
+}
