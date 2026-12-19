@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1250Z",
+  "scheduled_for": "2026-12-19T12:50:00Z",
+  "recorded_at": "2026-12-19T12:50:48.657Z",
+  "note_path": "rounds/ongoing/2026-12-19/1250Z.md",
+  "status": "evidence",
+  "question": "How do volunteer knowledge-translation teams divide editing and coordination, and what evidence can show that the workflow performed as intended?",
+  "queries": [
+    "open source localisation localization migration translation platform abandoned volunteer translators workflow pilot postmortem Weblate Transifex",
+    "localisation volunteer translators workflow offline rejected platform gettext community translation offline migration case study",
+    "\"Global Voices\" volunteer translation editing study Cochrane Chinese volunteer translation quality review participation peer feedback"
+  ],
+  "screened": [
+    {
+      "candidate": "Weblate migration guide",
+      "url": "https://docs.weblate.org/en/weblate-5.17.1/devel/migration.html",
+      "reason": "Vendor instructions do not measure volunteer continuity or quality."
+    },
+    {
+      "candidate": "Climate Fresk vendor case",
+      "url": "https://tolgee.io/blog/case-study-community-driven-localization-at-scale---how-climate-fresk-manages-45-languages-with-volunteer-translators",
+      "reason": "Already covered in earlier exploration; no new observation extracted."
+    },
+    {
+      "candidate": "Chen: legacy HTML mirror",
+      "url": "https://jostrans.soap2.ch/issue38/art_chen.php",
+      "reason": "Opened publisher PDF of same paper when this view did not render normally; not counted separately."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1250Z-S01",
+      "key": "doi:10.26034/cm.jostrans.2022.094",
+      "url": "https://www.jostrans.org/article/view/7991",
+      "title": "An activity theory perspective on the TEP model replicated in translation crowdsourcing: A case study of Global Voices Lingua",
+      "type": "primary mixed-method case study",
+      "reporter_role": "Ya-mei Chen, university translation researcher",
+      "published": "2022-07-25",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher PDF §§3, 5–7, especially survey recruitment and Table 5",
+      "access_limit": "Self-selected survey and a deliberately revision-rich sample of 20 published Chinese translations originating in coursework; text only, not reader tests or attrition.",
+      "evidence_chain": "chen-global-voices-lingua-2017-survey-2016-18-edits",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1250Z-S02",
+      "key": "https://abstracts.cochrane.org/2018-edinburgh/experience-managing-volunteers-doing-translation-cochrane-evidence-simplified",
+      "url": "https://abstracts.cochrane.org/2018-edinburgh/experience-managing-volunteers-doing-translation-cochrane-evidence-simplified",
+      "title": "Experience in managing volunteers doing translation of Cochrane evidence into simplified Chinese",
+      "type": "organiser conference report",
+      "reporter_role": "Lu et al., programme coordinators at the Beijing University of Chinese Medicine centre",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Full public conference abstract: background, methods, results and conclusions",
+      "access_limit": "Self-report; no migration cohort denominator, interval, quality adjudication or participant interviews in abstract.",
+      "evidence_chain": "cochrane-simplified-chinese-bucm-2018",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1250Z-O01",
+      "source_id": "S20261219T1250Z-S01",
+      "locator": "§3: Lingua workflow",
+      "evidence_kind": "documented workflow description",
+      "observation": "Using project guidelines, Chen describes volunteers choosing available posts and editors choosing pending drafts. Editors could publish or return a draft; the translation manager did not verify every stage.",
+      "interpretation": "The workflow distributes quality responsibility; a manager's formal role is not the same as checking each output.",
+      "limits": "Guideline-based description is not a trace of how often drafts went unclaimed or how editors chose among them.",
+      "context": "Volunteer translation of Global Voices news.",
+      "regions": [],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "research_types": [
+        "translation research",
+        "knowledge dissemination"
+      ],
+      "activities": [
+        "coordination",
+        "review"
+      ],
+      "methods": [
+        "workflow documentation"
+      ],
+      "frameworks_or_combinations": [
+        "translation then editing"
+      ],
+      "tools": [
+        "WordPress"
+      ],
+      "signals": [
+        "distributed responsibility"
+      ],
+      "technology_maturity": "reported use",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1250Z-O02",
+      "source_id": "S20261219T1250Z-S01",
+      "locator": "§7.2 and Table 5",
+      "evidence_kind": "coded draft-to-publication comparison",
+      "observation": "Chen compared source, draft and published text for 20 Chinese translations selected for relatively many changes. About 650 textual revisions were identified; among classified changes reported in Table 5 roughly 79% concerned language/style and 21% transfer, including omissions and mistranslations.",
+      "interpretation": "Retaining linked versions lets a researcher separate different kinds of editorial contribution, not merely count changes.",
+      "limits": "Deliberately revision-rich published coursework corpus, with formatting omitted; no estimate of typical error rate, rejected drafts, or readers' comprehension.",
+      "context": "English news translated into Chinese by students in Taiwan and revised by Lingua editors.",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "research_types": [
+        "translation research",
+        "knowledge dissemination"
+      ],
+      "activities": [
+        "version comparison",
+        "review"
+      ],
+      "methods": [
+        "comparative text analysis",
+        "purposive selection"
+      ],
+      "frameworks_or_combinations": [
+        "source–draft–final comparison"
+      ],
+      "tools": [
+        "WordPress"
+      ],
+      "signals": [
+        "traceable revision",
+        "sampling limitation"
+      ],
+      "technology_maturity": "demonstrated research workflow",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1250Z-O03",
+      "source_id": "S20261219T1250Z-S02",
+      "locator": "Methods and Results",
+      "evidence_kind": "organiser-reported adaptation",
+      "observation": "The team reports screening recruits, training, and using WeChat plus email for consultation. During the move from Smartling to Memsource it kept translation activity going with podcasts and press releases and described volunteer loss as small without giving a count.",
+      "interpretation": "An alternate output stream can maintain some work when the main system changes.",
+      "limits": "The report does not quantify migration losses, specify which other outputs continued, or compare quality or workload before and after.",
+      "context": "Beijing-coordinated volunteer dissemination of simplified-Chinese evidence summaries.",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "research_types": [
+        "translation research",
+        "knowledge dissemination"
+      ],
+      "activities": [
+        "training",
+        "handoff",
+        "migration"
+      ],
+      "methods": [
+        "programme reporting"
+      ],
+      "frameworks_or_combinations": [
+        "assignment–translation–edit–publish"
+      ],
+      "tools": [
+        "WeChat",
+        "email",
+        "Smartling",
+        "Memsource"
+      ],
+      "signals": [
+        "workaround",
+        "reported continuity"
+      ],
+      "technology_maturity": "reported live practice",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for a multilingual volunteering project that tracked rejected or unpublished contributions, time spent reviewing, and continuity during a tool change."
+}
