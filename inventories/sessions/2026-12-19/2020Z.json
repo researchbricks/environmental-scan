@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2020Z",
+  "scheduled_for": "2026-12-19T20:20:00Z",
+  "recorded_at": "2026-12-19T20:20:47.001Z",
+  "note_path": "rounds/ongoing/2026-12-19/2020Z.md",
+  "status": "evidence",
+  "question": "What do controlled handover tests reveal about the next person's understanding, and do the same findings survive rollout?",
+  "queries": [
+    "industrial control room shift handover written logs verbal handover study observed information recall experimental maintenance Lardner refinery",
+    "shift handover maintenance manufacturing written verbal experimental information transfer simulation engineering technicians study document handoff",
+    "knowledge transfer maintenance technicians manual expert explanation empirical field study troubleshooting paper machinery novice",
+    "\"Advantages of shift changeovers with meetings\" pdf Grusenmeyer full text handover Clot"
+  ],
+  "screened": [
+    "Le Bris et al. was screened as a related real-world shift-overlap study; differences in dialogue and synchronicity prevent treating it as an isolated format test. General safety guidance was not counted as primary evidence. The archived full NASA conference PDF did not open; use its primary abstract only."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2020Z-S01",
+      "key": "doi:10.1177/154193121005400502",
+      "url": "https://ntrs.nasa.gov/citations/20110008267",
+      "title": "Passing the Baton: An Experimental Study of Shift Handover",
+      "type": "conference paper",
+      "reporter_role": "Human-factors researchers at San Jose State University and NASA Ames",
+      "published": "2010",
+      "accessed": "2026-12-19",
+      "scope_read": "NASA archived author abstract and conference metadata",
+      "access_limit": "Full PDF did not open; task details and per-arm estimates not verified",
+      "evidence_chain": "parke-hobbs-kanki-2010-shift-simulation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2020Z-S02",
+      "key": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/white-papers/June%2011%202011%20-%20Structure%20Approach%20to%20Shift%20Handover%20Improves%20Situation%20Awareness%20White%20Paper.pdf",
+      "url": "https://process.honeywell.com/content/dam/process/en/documents/document-lists/doc_asm-consortium/white-papers/June%2011%202011%20-%20Structure%20Approach%20to%20Shift%20Handover%20Improves%20Situation%20Awareness%20White%20Paper.pdf",
+      "title": "Structured Approach to Shift Handover Improves Situation Awareness",
+      "type": "industry white paper",
+      "reporter_role": "Refinery and tool-vendor authors reporting a joint experiment and rollout",
+      "published": "2011",
+      "accessed": "2026-12-19",
+      "scope_read": "pp. 4–8, design, test plan, results and rollout notes",
+      "access_limit": "Vendor and operator coauthorship; raw scores and independent field outcomes not provided",
+      "evidence_chain": "thompson-plocher-2011-durban-logbook",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2020Z-O01",
+      "source_id": "S20261219T2020Z-S01",
+      "locator": "NASA abstract",
+      "evidence_kind": "experimental result",
+      "observation": "Fifty participants undertook a simulated industrial transfer task. Augmenting written communication with live discussion, audio or video each reduced task errors compared with written-only handover. Participants preferred live discussion.",
+      "interpretation": "In this experiment a recording conveyed useful context without live dialogue. Preference and task errors were separate outcomes.",
+      "limits": "No verified absolute error rates, pairwise modality differences, or evidence that these results transfer to real shift work.",
+      "context": "Simulated industrial shift handover",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "human-factors research"
+      ],
+      "activities": [
+        "receive handoff",
+        "apply transferred information"
+      ],
+      "methods": [
+        "experimental comparison",
+        "task errors",
+        "preference report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "written log",
+        "audio",
+        "video",
+        "live briefing"
+      ],
+      "signals": [
+        "alternative to live clarification",
+        "simulated task"
+      ],
+      "technology_maturity": "tested in simulation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2020Z-O02",
+      "source_id": "S20261219T2020Z-S02",
+      "locator": "Test Plan and Project Results, pp. 6–7",
+      "evidence_kind": "experimental result",
+      "observation": "Twenty operators formed ten pairs. The authors report better incoming summaries with checklist-guided logs (+9%) and more questions answered without consulting others (+8%); structured handovers took about a minute longer.",
+      "interpretation": "The receiving person's ability to explain the situation was measured separately from completeness of outgoing entries.",
+      "limits": "One site, small test and authors' reported scoring; the scenarios were constructed to include checklist categories and the new log came second within test pairs, leaving possible order effects.",
+      "context": "Durban refinery simulation and subsequent deployment account",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "human-factors research"
+      ],
+      "activities": [
+        "record state",
+        "send handoff",
+        "summarize as recipient"
+      ],
+      "methods": [
+        "paired simulation",
+        "structured comparison",
+        "scored summary"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "checklist-integrated logbook"
+      ],
+      "signals": [
+        "recipient understanding",
+        "time cost"
+      ],
+      "technology_maturity": "deployed following simulation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2020Z-O03",
+      "source_id": "S20261219T2020Z-S02",
+      "locator": "Project Results, p. 8",
+      "evidence_kind": "reported deployment experience",
+      "observation": "After rollout, the authors reported that the longer log had not become fully accepted as a handover tool and that operators made heavy use of the catch-all fields. A shorter handover-specific report was planned.",
+      "interpretation": "A favorable simulation does not establish that the written structure fits the actual routine. A catch-all may signal categorization mismatch or habit; the study does not settle why.",
+      "limits": "No measured adoption rate, no independent usage analysis and no verified deployment of the shorter report.",
+      "context": "Durban refinery simulation and subsequent deployment account",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "human-factors research"
+      ],
+      "activities": [
+        "adopt tool",
+        "enter unusual items",
+        "design shorter output"
+      ],
+      "methods": [
+        "post-rollout practitioner report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "electronic logbook",
+        "other fields"
+      ],
+      "signals": [
+        "rollout friction",
+        "planned change not verified"
+      ],
+      "technology_maturity": "deployed following simulation",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a nonindustrial research handoff comparing recipient understanding on delayed follow-up, including unresolved decisions and time spent creating the handoff."
+}
