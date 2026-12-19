@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0210Z",
+  "scheduled_for": "2026-12-19T02:10:00Z",
+  "recorded_at": "2026-12-19T02:11:19.738Z",
+  "note_path": "rounds/ongoing/2026-12-19/0210Z.md",
+  "status": "evidence",
+  "question": "When researchers measure app-delivery work, what is captured by trip, available-time and worker self-report records, and where does comparison break?",
+  "queries": [
+    "paid workers operational staff diaries versus dispatch records discrepancy time use field study truck delivery service work research",
+    "field study logistics drivers time diary interviews tracking delivery discrepancies unpaid time platform workers data records study",
+    "livraison livreurs étude journal temps travail attente déclarations données plateforme enquête livreurs",
+    "NYC DCWP delivery worker study app data on-call time engaged time cross app overlap restaurant workers minimum pay report methods worker survey"
+  ],
+  "screened": [
+    {
+      "candidate": "Santé-Course field survey",
+      "url": "https://www.ird.fr/une-enquete-scientifique-sur-la-sante-et-les-conditions-de-travail-des-livreurs-de-plateformes-en",
+      "reason": "Useful future comparison for in-person recruiting; not counted from announcement and snippets."
+    },
+    {
+      "candidate": "GDPoweR France report",
+      "reason": "Promising worker-provided record lead, not read in context or counted."
+    },
+    {
+      "candidate": "ARPE summary, survey launch and social reposts",
+      "reason": "Same survey as the full report; not separate counts."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0210Z-S01",
+      "key": "https://www.arpe.gouv.fr/wp-content/uploads/2026/11/ARPE_6t_Travailleurs_Plateformes_Enquete_quanti_VF_optimise.pdf",
+      "url": "https://www.arpe.gouv.fr/wp-content/uploads/2026/11/ARPE_6t_Travailleurs_Plateformes_Enquete_quanti_VF_optimise.pdf",
+      "title": "Enquête auprès des travailleurs des plateformes d’emploi",
+      "type": "commissioned primary worker survey",
+      "reporter_role": "6t-bureau de recherche, commissioned by ARPE",
+      "published": "2026",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods, privacy and voluntary participation, figures 49–50 and courier summary",
+      "access_limit": "Voluntary responses; daily work figure uses 922 of 1,319 courier respondents; no matched platform comparison",
+      "evidence_chain": "arpe-6t-2026-worker-questionnaire",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0210Z-S02",
+      "key": "https://www.arpe.gouv.fr/wp-content/uploads/2026/04/Rapport-ARPE-2026-_-indicateurs-dactivite-_-secteur-Livraison-_-vdef-1.pdf",
+      "url": "https://www.arpe.gouv.fr/wp-content/uploads/2026/04/Rapport-ARPE-2026-_-indicateurs-dactivite-_-secteur-Livraison-_-vdef-1.pdf",
+      "title": "Revenus et temps de travail : Analyse de l’activité des livreurs des plateformes de mobilité",
+      "type": "primary analysis of operator-reported aggregates",
+      "reporter_role": "ARPE, French authority analysing published operator indicators",
+      "published": "2026",
+      "accessed": "2026-12-19",
+      "scope_read": "Definitions and calculation limits, pp. 3–4; sections 2.1–2.2",
+      "access_limit": "Indicators describe platforms and completed service duration, not matched workdays or take-home wages",
+      "evidence_chain": "arpe-annual-delivery-operator-indicators-2026",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0210Z-S03",
+      "key": "https://www.nyc.gov/assets/dca/downloads/pdf/workers/Delivery-Worker-Study-November-2022.pdf",
+      "url": "https://www.nyc.gov/assets/dca/downloads/pdf/workers/Delivery-Worker-Study-November-2022.pdf",
+      "title": "A Minimum Pay Rate for App-Based Restaurant Delivery Workers in NYC",
+      "type": "primary administrative study and worker survey",
+      "reporter_role": "New York City Department of Consumer and Worker Protection, study team",
+      "published": "2022-11",
+      "accessed": "2026-12-19",
+      "scope_read": "§2 Sources and Methods, §4 time, Table 7 and footnote",
+      "access_limit": "2021 app and survey data used in a 2022 policy study; overlap estimate uses matched subset and extrapolation",
+      "evidence_chain": "nyc-dcwp-2022-delivery-worker-study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0210Z-O01",
+      "source_id": "S20261219T0210Z-S01",
+      "locator": "Fig. 49 and discussion after it; methods",
+      "evidence_kind": "survey response",
+      "observation": "The survey asked in-trip time and overall daily working time separately and consecutively. Reported overall daily work averaged 7.3 hours among 922 respondents who provided a value, of 1,319 total courier participants.",
+      "interpretation": "Two questions can expose a worker’s distinction between task execution and work as a whole; the wider category is not measured by the matching system.",
+      "limits": "Voluntary self-report, not a diary or switch-by-switch observation; no matched app records.",
+      "context": "App-based delivery work measurement",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "working conditions research"
+      ],
+      "activities": [
+        "questionnaire design"
+      ],
+      "methods": [
+        "voluntary online survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Sphinx iQ3"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0210Z-O02",
+      "source_id": "S20261219T0210Z-S02",
+      "locator": "Methodological limitations; §2.2",
+      "evidence_kind": "administrative indicator definition",
+      "observation": "ARPE reports post-delivery waiting until the next offer as a separate indicator. Its derived hourly gross revenue in trip divides mean receipts per job by mean duration per job, with no waiting between jobs or operating costs.",
+      "interpretation": "Existing operator summaries are useful if the question is how a within-platform in-trip measure changed, not what a person earned over an entire day.",
+      "limits": "Scope is platform-specific and cannot be equated to an hour of worker-reported time; the waiting indicator ends at offer, not necessarily acceptance.",
+      "context": "App-based delivery work measurement",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "working conditions research"
+      ],
+      "activities": [
+        "indicator construction"
+      ],
+      "methods": [
+        "secondary analysis of operator aggregates"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published aggregate indicators"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0210Z-O03",
+      "source_id": "S20261219T0210Z-S03",
+      "locator": "§2 sources and methods, pp. 3–4",
+      "evidence_kind": "administrative linkage and survey estimate",
+      "observation": "The department reports 219,787 accounts and 20.21 million account-hours in Q4 2021; adjusted estimates were 122,104 people and 17.16 million hours connected to at least one app.",
+      "interpretation": "A deliberate distinction between people, accounts and concurrent time materially changes what the totals describe.",
+      "limits": "The adjusted figures are estimates based on a linked subset and worker survey, not a census of distinct people or directly observed offline work.",
+      "context": "App-based delivery work measurement",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "working conditions research"
+      ],
+      "activities": [
+        "reconciling activity records"
+      ],
+      "methods": [
+        "administrative linkage and worker survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "app account records"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0210Z-O04",
+      "source_id": "S20261219T0210Z-S03",
+      "locator": "Table 7 and account-level footnote",
+      "evidence_kind": "administrative tabulation",
+      "observation": "At account level before overlap adjustment, 39% of logged hours were on-call; 12% of hours were in login sessions with no trip at all. The report classed waiting for preparation after accepting a job as trip time.",
+      "interpretation": "An offer-free or trip-free session can appear in one administrative frame and not another without a disagreement about completed deliveries.",
+      "limits": "Table 7 is not a worker-deduplicated distribution and does not show the fraction of people who worked without a delivery.",
+      "context": "App-based delivery work measurement",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "working conditions research"
+      ],
+      "activities": [
+        "time classification"
+      ],
+      "methods": [
+        "administrative log analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "app account records"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a diary and dispatch-log comparison for the same worker-days in a non-platform trade, with observed outcomes when staff correct one record."
+}
