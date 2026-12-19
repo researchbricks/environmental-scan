@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0720Z",
+  "scheduled_for": "2026-12-19T07:20:00Z",
+  "recorded_at": "2026-12-19T07:20:59.366Z",
+  "note_path": "rounds/ongoing/2026-12-19/0720Z.md",
+  "status": "evidence",
+  "question": "What do independent game makers learn when testers try to understand materials without coaching, and when does that task crowd out the play experience the team meant to study?",
+  "queries": [
+    "board game designers playtest diary tabletop game designer journal playtesting retrospective prototype community blind playtest",
+    "tabletop roleplaying independent game design playtest postmortem blog field notes rules test player observations",
+    "game preservation museum hobbyist community blog documenting unknown versions experiments collection",
+    "board game blind playtest design diary testing rulebook designer did not use feedback designer mixed rule change tabletop prototype example"
+  ],
+  "screened": [
+    {
+      "candidate": "BoardGameGeek Koi diary and linked video",
+      "reason": "Located as a possible contrast; linked recordings and replies not verified in this slot."
+    },
+    {
+      "candidate": "Tabletop creator tools workshop paper",
+      "reason": "Located as a research lead; no secondary claims taken from snippets."
+    },
+    {
+      "candidate": "Game preservation venues",
+      "reason": "Browsed as an initial avenue; moved to design testing after the unexpected rulebook example."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0720Z-S01",
+      "key": "https://hollandspiele.com/blogs/hollandazed-thoughts-ideas-and-miscellany/e-g",
+      "url": "https://hollandspiele.com/blogs/hollandazed-thoughts-ideas-and-miscellany/e-g",
+      "title": "e.g. (by Tom Russell)",
+      "type": "firsthand practitioner blog and comment thread",
+      "reporter_role": "Independent tabletop designer and blog commenters; post title attributes to Tom Russell",
+      "published": "2018-04-10",
+      "accessed": "2026-12-19",
+      "scope_read": "Full post and visible comments, including first-person responses about extended examples",
+      "access_limit": "Retrospective author narrative; no rulebook version corpus or session recordings consulted",
+      "evidence_chain": "russell-unpublished-eurogame-rulebook-rewrite",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0720Z-S02",
+      "key": "https://itch.io/blog/701979/playtesting-for-larps",
+      "url": "https://itch.io/blog/701979/playtesting-for-larps",
+      "title": "Playtesting for larps",
+      "type": "firsthand practitioner guide and case retrospective",
+      "reporter_role": "Callum Deery, larp organiser and games user researcher",
+      "published": "2024-03-22",
+      "accessed": "2026-12-19",
+      "scope_read": "Purpose, usability read-throughs, critical-facet tests, five-playtest case table, kit guide example and analysis section",
+      "access_limit": "Author's case report, not independent review; session-level participant records not inspected",
+      "evidence_chain": "deery-seventh-sun-live-roleplay-tests",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0720Z-O01",
+      "source_id": "S20261219T0720Z-S01",
+      "locator": "Opening case through rewrite and follow-up",
+      "evidence_kind": "first-person reported observation and redesign",
+      "observation": "An independent designer recalls that his publisher added examples after successive playtests; a later inexperienced group struggled to play using the expanded version without corrections. The designer rewrote the rules with fewer examples and reports the publisher, editor and groups found them easier, while a few additional examples were still needed.",
+      "interpretation": "Repeatedly adding what appears to be context can make a handoff harder to use; letting people work from the artifact exposes failures a facilitator might otherwise absorb.",
+      "limits": "Retrospective recollection, some events relayed by publisher, not a controlled comparison or independent confirmation of what caused the difficulty; the game did not go to market in this account.",
+      "context": "Independent tabletop design and small publisher development",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led design research",
+        "evaluative research"
+      ],
+      "activities": [
+        "playtesting",
+        "document revision"
+      ],
+      "methods": [
+        "unassisted playtest",
+        "retrospective account"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and usability checks"
+      ],
+      "tools": [
+        "printed rulebook",
+        "examples"
+      ],
+      "signals": [
+        "reported failure",
+        "simplification workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0720Z-O02",
+      "source_id": "S20261219T0720Z-S01",
+      "locator": "Visible comment thread, extended example discussion",
+      "evidence_kind": "reported practitioner experience",
+      "observation": "A commenter described writing a long tutorial, thinking it ready, and having a designer flag about eight items to amend before publication. The blog author replied that their own long examples also had needed last-minute corrections; other replies offered different views on how examples should be used.",
+      "interpretation": "An example is another maintained artifact, not just extra prose. A cross-check can catch a mismatch even when the contributor believes their walkthrough is dependable.",
+      "limits": "Comment is a firsthand report in the same discussion, not independent test evidence for the unnamed game. Do not pool it or infer audience effects.",
+      "context": "Public practitioner discussion about sample play documentation",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led design research",
+        "evaluative research"
+      ],
+      "activities": [
+        "document checking",
+        "editorial review"
+      ],
+      "methods": [
+        "practitioner account",
+        "creator review"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and usability checks"
+      ],
+      "tools": [
+        "tutorial",
+        "example of play"
+      ],
+      "signals": [
+        "maintenance burden",
+        "existing review practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0720Z-O03",
+      "source_id": "S20261219T0720Z-S02",
+      "locator": "Critical-facet system tests; Seventh Sun five-test retrospective",
+      "evidence_kind": "first-person reported method adaptation",
+      "observation": "The organiser reports five Seventh Sun playtests expanding from 10 people to 25. Without an earlier usability read-through, teams spent roughly the first hour of each session clarifying rules instead of immediately checking play dynamics. The retrospective pairs selected issues with changes by session.",
+      "interpretation": "A read-through and a situated playtest can answer separate questions. Scaling a test does not eliminate basic interpretation work; recording the facilitation helps explain what the test actually measured.",
+      "limits": "Post-hoc organiser account; attendance and selected changes do not quantify player benefit, establish the ideal order, or isolate why specific changes worked.",
+      "context": "Live-action roleplay development in the author's UK-oriented practice",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led design research",
+        "evaluative research"
+      ],
+      "activities": [
+        "planning tests",
+        "facilitation",
+        "recording revisions"
+      ],
+      "methods": [
+        "scenario-focused playtest",
+        "retrospective issue/change table"
+      ],
+      "frameworks_or_combinations": [
+        "iterative design and usability checks"
+      ],
+      "tools": [
+        "participant briefs",
+        "test log"
+      ],
+      "signals": [
+        "unplanned clarification",
+        "staged testing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a translation or accessibility playtest where a new group used the revised package without coaching and the published note identifies what the group still misunderstood."
+}
