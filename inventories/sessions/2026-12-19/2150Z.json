@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2150Z",
+  "scheduled_for": "2026-12-19T21:50:00Z",
+  "recorded_at": "2026-12-19T21:50:56.347Z",
+  "note_path": "rounds/ongoing/2026-12-19/2150Z.md",
+  "status": "evidence",
+  "question": "Does paying for each prompt change the number of records, the people who stay, or the quality of repeated self-reports?",
+  "queries": [
+    "randomized financial incentive EMA longitudinal ecological momentary assessment compliance participant burden hours experiment fixed contingent payment diary",
+    "experience sampling payments randomized study compliance 14 day daily diary incentive compensation response retention research methods participant burden",
+    "Giese König impact incentivization recruitment retention data quality ecological momentary assessments experimental study 2024 fixed payment full doi no differences",
+    "Hsieh Li Dey Forlizzi 2008 using visualizations to increase compliance experience sampling 23 full results participant control"
+  ],
+  "screened": [
+    "Screened a reinforcement trial that changed amount and payment timing rather than fixed versus contingent pay, and a visualization-only experiment. Retained directly comparable repeated-response studies. The newer study’s publisher and institutional summaries match; no participant data or full access requested."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2150Z-S01",
+      "key": "doi:10.36850/28b4-4f59",
+      "url": "https://journal.trialanderror.org/pub/incentivization-in-assessments/release/3",
+      "title": "The Impact of Incentivization on Recruitment, Retention, Data Quality, and Participant Characteristics in Ecological Momentary Assessments",
+      "type": "journal article",
+      "reporter_role": "University researchers testing incentives at invitation and during repeated sampling",
+      "published": "2024",
+      "accessed": "2026-12-19",
+      "scope_read": "Full-text methods, participant flow, recruitment and retention results, limitations",
+      "access_limit": "Smaller sample than planned, Android-only eligibility, short follow-up and tentative subgroup result",
+      "evidence_chain": "giese-konig-2024-ema-incentives",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2150Z-S02",
+      "key": "doi:10.3758/s13428-026-03164-0",
+      "url": "https://link.springer.com/article/10.3758/s13428-026-03164-0",
+      "title": "The effect of incentive type on data quality and quantity in an experience sampling study in a student population",
+      "type": "journal article",
+      "reporter_role": "University researchers testing payment and personalized feedback",
+      "published": "2026-09-23",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher abstract, metadata and institutional mirror abstract",
+      "access_limit": "Publisher full text subscription restricted; effect sizes and detailed retention not verified",
+      "evidence_chain": "pihlajamaki-et-al-2026-esm-incentives",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2150Z-O01",
+      "source_id": "S20261219T2150Z-S01",
+      "locator": "Statistical analysis and Sample description",
+      "evidence_kind": "measured study flow",
+      "observation": "The study reports 707 eligible pool members, 88 entry-questionnaire starts, 74 usable entry records and 69 participants with analyzable momentary responses. Some records failed linkage or were duplicates, distinct from later diary nonresponse.",
+      "interpretation": "Recruitment failure, technical linkage failure and missed prompts are distinct missing-data states.",
+      "limits": "Android requirement and limited funding restricted the sample. This flow is not a completion rate for the general population.",
+      "context": "One-week university study-pool recruitment and smartphone diary",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods",
+        "repeated self-report"
+      ],
+      "activities": [
+        "invite",
+        "link entry and app data",
+        "track inclusion"
+      ],
+      "methods": [
+        "factorial field experiment",
+        "participant flow accounting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Android app",
+        "entry questionnaire"
+      ],
+      "signals": [
+        "failed linkage",
+        "denominator change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2150Z-O02",
+      "source_id": "S20261219T2150Z-S01",
+      "locator": "Recruitment and Retention results",
+      "evidence_kind": "measured effects",
+      "observation": "In the 74-person entry sample, conditions did not clearly affect answered prompt counts or whether the final prompt was answered. A follow-up analysis restricted to the 69 people who supplied momentary data found tentative evidence that feedback reduced the rate of stopping among fixed-payment participants.",
+      "interpretation": "A finding about last answered prompt in a narrower sample is not a general effect on recruitment or completion.",
+      "limits": "Enrollment was below target; the interaction was unexpected and borderline, and restricting to respondents may change group composition.",
+      "context": "One-week university study-pool recruitment and smartphone diary",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods",
+        "repeated self-report"
+      ],
+      "activities": [
+        "manage retention",
+        "compare payment and feedback"
+      ],
+      "methods": [
+        "between-subjects factorial design",
+        "last-response survival analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "prompt logs"
+      ],
+      "signals": [
+        "conditional retention signal",
+        "no clear general effect"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2150Z-O03",
+      "source_id": "S20261219T2150Z-S02",
+      "locator": "Publisher abstract",
+      "evidence_kind": "reported comparative result",
+      "observation": "Across 192 students in three conditions, 14 days of nine daily prompts yielded higher compliance under pay per completed prompt than fixed pay with or without personalized feedback. The abstract reports no other detected effect, including on measured burden and careless responses.",
+      "interpretation": "Completion quantity is not evidence that the protocol was less burdensome or that responses were better.",
+      "limits": "Abstract only; no verified effect size, payer time, preparatory labor or generalization to non-students.",
+      "context": "Fourteen-day student experience-sampling study",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods",
+        "repeated self-report"
+      ],
+      "activities": [
+        "configure incentive",
+        "collect prompts",
+        "assess burden and quality"
+      ],
+      "methods": [
+        "three-condition study",
+        "retrospective and momentary outcomes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "experience-sampling prompts",
+        "personalized feedback"
+      ],
+      "signals": [
+        "more responses",
+        "no detected quality improvement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for repeated research outside student pools that records reasons for decline, preparation time and the cost of returning personalized feedback."
+}
