@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1310Z",
+  "scheduled_for": "2026-12-19T13:10:00Z",
+  "recorded_at": "2026-12-19T13:11:19.479Z",
+  "note_path": "rounds/ongoing/2026-12-19/1310Z.md",
+  "status": "evidence",
+  "question": "Can an external recipient's public record show what happened to a minority report between handoff and a subsequent decision or public instrument?",
+  "queries": [
+    "Yukon Legislative Assembly special committee electoral reform \"minority report\" citizens assembly ranked vote report response reasons",
+    "citizens assembly minority report addressed government response rejected minority recommendation committee official report",
+    "site:yukonassembly.ca \"Ranked Vote\" \"minority report\" 2025 Yukon Hansard",
+    "site:yukonassembly.ca electoral reform special committee final report 2025 2026 ranked vote plebiscite minority hybrid",
+    "site:yukonassembly.ca 2024 2025 motion plebiscite \"citizens’ assembly\" \"ranked\" hansard",
+    "site:electionsyukon.ca ranked vote plebiscite 2025 recommendation results decision official"
+  ],
+  "screened": [
+    {
+      "candidate": "Yukon Citizens’ Assembly final report",
+      "url": "https://www.yukoncitizensassembly.ca/wp-content/uploads/2024/10/YCAER-Final-Report-October-2024.pdf",
+      "reason": "Already registered as S20261219T1300Z-S02; used to distinguish upstream and downstream artifacts, not counted again."
+    },
+    {
+      "candidate": "Yukon 2023 committee release",
+      "url": "https://yukonassembly.ca/news/report-electoral-reform-released",
+      "reason": "Predates the citizen panel; cannot establish recipient use."
+    },
+    {
+      "candidate": "Chair’s retrospective account",
+      "url": "https://www.nationalcivicleague.org/ncr-article/applying-seven-principles-for-citizens-assemblies-to-the-yukon-citizens-assembly-on-electoral-reform/",
+      "reason": "Same case, producer perspective; not used as recipient evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1310Z-S01",
+      "key": "https://yukonassembly.ca/sites/default/files/hansard/35-1-216.pdf",
+      "url": "https://yukonassembly.ca/sites/default/files/hansard/35-1-216.pdf",
+      "title": "Yukon Legislative Assembly Hansard, 7 November 2024",
+      "type": "official recipient proceedings",
+      "reporter_role": "Yukon Legislative Assembly, recording questions by legislators and answers by panel witnesses",
+      "published": "2024-11-07",
+      "accessed": "2026-12-19",
+      "scope_read": "Committee of the Whole Motion No. 16 and witnesses' examination, printed pp. 6060–6062, in particular the minority report exchange",
+      "access_limit": "Evidence of public consultation by a recipient, not influence on every member or later choices.",
+      "evidence_chain": "yukon-electoral-reform-assembly-2024",
+      "related_ids": [
+        "S20261219T1300Z-S02",
+        "S20261219T1310Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T1310Z-S02",
+      "key": "https://electionsyukon.ca/en/plebiscite",
+      "url": "https://electionsyukon.ca/en/plebiscite",
+      "title": "Plebiscite – November 2025",
+      "type": "official downstream public instrument record",
+      "reporter_role": "Elections Yukon, administrator of the public vote",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Public ballot question, background, and FAQ 14 on why only the recommended alternative was on the ballot",
+      "access_limit": "Public-facing scope is not a trace of internal reasons; results boundary and subsequent implementation not analysed.",
+      "evidence_chain": "yukon-electoral-reform-assembly-2024",
+      "related_ids": [
+        "S20261219T1300Z-S02",
+        "S20261219T1310Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1310Z-O01",
+      "source_id": "S20261219T1310Z-S01",
+      "locator": "Hansard pp. 6061–6062, questions on the minority report",
+      "evidence_kind": "observed public citation",
+      "observation": "A legislator explicitly referred to the written minority report, read back its concluding expression of assent and asked the witnesses to explain the close first-choice vote and later tests of acceptance. A witness described the alternative and its trade-offs in response.",
+      "interpretation": "This is affirmative recipient use of a specific section. The oral handoff adds context and also foregrounds agreement rather than only explaining the losing option.",
+      "limits": "One documented exchange does not show how all legislators interpreted the reasoning, their private views, or whether the passage changed their later decisions.",
+      "context": "Formal testimony after a citizen panel had delivered its report.",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory research",
+        "research use tracing"
+      ],
+      "activities": [
+        "handoff",
+        "recipient use"
+      ],
+      "methods": [
+        "document tracing",
+        "public hearing analysis"
+      ],
+      "frameworks_or_combinations": [
+        "report plus witness questioning"
+      ],
+      "tools": [
+        "minority report",
+        "legislative transcript"
+      ],
+      "signals": [
+        "verified retrieval",
+        "selective emphasis"
+      ],
+      "technology_maturity": "demonstrated public use",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1310Z-O02",
+      "source_id": "S20261219T1310Z-S02",
+      "locator": "Plebiscite question and FAQ 14",
+      "evidence_kind": "observed downstream artifact",
+      "observation": "The public information page presents the then-existing system and the recommended alternative as the ballot choices. FAQ 14 points back to the panel's mandate to select one alternative and links the report. The minority hybrid was not itself a ballot option.",
+      "interpretation": "The scope of a downstream instrument can narrow what is actionable even when the recipient heard and the public can retrieve dissent.",
+      "limits": "This is not evidence that organisers ignored, considered privately, or expressly rejected the minority section. It does not show effects on voter choices.",
+      "context": "Same Yukon reform process; public instrument in November 2025.",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory research",
+        "research use tracing"
+      ],
+      "activities": [
+        "public communication",
+        "scope definition"
+      ],
+      "methods": [
+        "artifact comparison"
+      ],
+      "frameworks_or_combinations": [
+        "report-to-ballot trace"
+      ],
+      "tools": [
+        "election information page",
+        "public ballot"
+      ],
+      "signals": [
+        "scope constraint",
+        "downstream selection"
+      ],
+      "technology_maturity": "demonstrated public artifact",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "In a non-electoral setting, compare an ordinary report's delivery receipt with a recipient's explanation showing which evidence changed or did not change a substantive decision."
+}
