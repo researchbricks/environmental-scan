@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1910Z",
+  "scheduled_for": "2026-12-19T19:10:00Z",
+  "recorded_at": "2026-12-19T19:11:01.217Z",
+  "note_path": "rounds/ongoing/2026-12-19/1910Z.md",
+  "status": "evidence",
+  "question": "How do program evaluators distinguish referral receipt, connection to assistance and outcomes that remain unknown?",
+  "queries": [
+    "library social service referral follow up tracked outcomes unable to contact primary evaluation closed loop community information referral program",
+    "211 referral follow-up referral outcomes unable to reach social services randomized warm handoff follow-up public program study",
+    "\"Getting help from 2-1-1\" statewide study 1745 contacted follow up survey denominator abstract Missouri referral outcomes authors",
+    "\"Getting Inside Closed-Loop Referrals\" interviews 2025 authors actual findings number referral"
+  ],
+  "screened": [
+    "Library program guide and referral standards describe desired procedures, not observed outcomes; excluded. Used the original 2-1-1 abstract and indexed discussion, not a later vendor summary.",
+    "No personal referral records or case details collected. The two studies compare different sites, periods and service models."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1910Z-S01",
+      "key": "doi:10.1080/01488376.2015.1109576",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28260823/",
+      "title": "Getting Help from 2-1-1: A Statewide Study of Referral Outcomes",
+      "type": "peer-reviewed primary longitudinal service evaluation",
+      "reporter_role": "Sonia Boyum, Matthew W. Kreuter, Amy McQueen, Tess Thompson and Regina Greer; university and service researchers",
+      "published": "2016",
+      "accessed": "2026-12-19",
+      "scope_read": "Original abstract in publisher and PubMed; indexed article Discussion and referral-stage account",
+      "access_limit": "Full method and response flow could not be opened here. One-month outcomes self-reported, not confirmation of all referred or unreachable clients.",
+      "evidence_chain": "boyum-missouri-211-referral-follow-up",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1910Z-S02",
+      "key": "doi:10.1111/1475-6773.14451",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/1475-6773.14451",
+      "title": "Getting Inside Closed-Loop Referrals: Exploring the Patient Experience of Finding and Connecting to Social Care With a Community Resource Referral System Using a Community-Based Participatory Approach",
+      "type": "peer-reviewed primary participatory mixed-methods evaluation",
+      "reporter_role": "Anthony W. Olson and coauthors including community partners; researchers and people with lived experience co-developing evaluation",
+      "published": "2025",
+      "accessed": "2026-12-19",
+      "scope_read": "Introduction, Methods on evaluation design and recruitment, Results on experience measures and matched referral interviews",
+      "access_limit": "62 seeker survey respondents among 780 invited and only two complete same-referral triads. Not a complete follow-up census or a causal program-effect assessment.",
+      "evidence_chain": "olson-minnesota-resourceful-participatory-referral-evaluation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1910Z-O01",
+      "source_id": "S20261219T1910Z-S01",
+      "locator": "Original abstract and indexed Discussion",
+      "evidence_kind": "published one-month follow-up measures",
+      "observation": "In the Missouri 2-1-1 study of 1,235 callers, the authors reported much more frequent recall and contact attempts than assistance. Their discussion notes only about one in three callers who reached a referral reported receiving assistance and describes eligibility and lack of funds among reasons reported by callers.",
+      "interpretation": "An opened referral or successful connection is not a service receipt. Some leakage reflects resource constraints, not just missing status updates.",
+      "limits": "Reported by callers at one month; stages have different denominators. No full response flow verified here, and unresolved long-term outcomes are unknown.",
+      "context": "Historical statewide phone information and referral service",
+      "regions": [
+        "Missouri",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation",
+        "community-based research"
+      ],
+      "activities": [
+        "follow up referrals",
+        "distinguish outcome stages"
+      ],
+      "methods": [
+        "longitudinal survey",
+        "service outcome self-report"
+      ],
+      "frameworks_or_combinations": [
+        "longitudinal caller follow-up"
+      ],
+      "tools": [
+        "2-1-1 referral helpline"
+      ],
+      "signals": [
+        "nontechnical constraint",
+        "stage-specific outcome"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1910Z-O02",
+      "source_id": "S20261219T1910Z-S02",
+      "locator": "Methods and Results, response counts and same-referral interviews",
+      "evidence_kind": "published recruitment and matching counts",
+      "observation": "The team emailed 780 service seekers and 38 healthcare workers; 62 seekers and 14 workers responded. Interviews included six seekers, five healthcare helpers and representatives of two community organizations; only two referral cases had interview material linking all three roles.",
+      "interpretation": "Asking the three sides about the same referral is stronger for tracing a handoff, but scarce matches and nonresponse leave most individual experiences unknown. An absent interview is not an unsuccessful referral.",
+      "limits": "Do not subtract interview triads from survey denominators as if all were invited to the same phase. One regional program, no independent census.",
+      "context": "Resourceful community referral system participatory evaluation",
+      "regions": [
+        "Minnesota",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation",
+        "community-based research"
+      ],
+      "activities": [
+        "recruit across roles",
+        "match reports to a referral",
+        "track nonresponse"
+      ],
+      "methods": [
+        "survey",
+        "semi-structured interviews",
+        "matched-case comparison"
+      ],
+      "frameworks_or_combinations": [
+        "community-based participatory evaluation plus mixed methods"
+      ],
+      "tools": [
+        "Resourceful referral platform"
+      ],
+      "signals": [
+        "unknown outcome",
+        "recipient versus provider perspective"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1910Z-O03",
+      "source_id": "S20261219T1910Z-S02",
+      "locator": "Results, Table 2 and qualitative analysis",
+      "evidence_kind": "published comparison across respondent roles",
+      "observation": "Agreement differed by at least ten percentage points on eight of 11 co-developed experience questions. Workers reported higher agreement than seekers on seven of those eight; the largest gap related to helpfulness. Comparison is across respondent groups, not a paired estimate across all referrals.",
+      "interpretation": "Helper views and a system status should not substitute for the recipient's account of whether help was usable or worthwhile.",
+      "limits": "Small responding subgroups and descriptive gaps; no prevalence or effect of any platform feature inferred.",
+      "context": "Minnesota participatory measures of referral experience",
+      "regions": [
+        "Minnesota",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation",
+        "community-based research"
+      ],
+      "activities": [
+        "compare judgments across roles",
+        "develop outcome measures"
+      ],
+      "methods": [
+        "co-developed survey measures",
+        "descriptive comparison"
+      ],
+      "frameworks_or_combinations": [
+        "community-based participatory evaluation plus mixed methods"
+      ],
+      "tools": [
+        "Resourceful referral platform"
+      ],
+      "signals": [
+        "stakeholder disagreement",
+        "proxy limitation"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek an evaluation that distinguishes confirmed no assistance from no recorded outcome, then checks the missing records against a separate consented follow-up without counting them all as failures."
+}
