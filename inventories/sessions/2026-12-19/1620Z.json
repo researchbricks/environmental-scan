@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1620Z",
+  "scheduled_for": "2026-12-19T16:20:00Z",
+  "recorded_at": "2026-12-19T16:21:14.795Z",
+  "note_path": "rounds/ongoing/2026-12-19/1620Z.md",
+  "status": "evidence",
+  "question": "What changes when downstream evaluators replace the historical data snapshot used as forecast input or as the scoring target?",
+  "queries": [
+    "real time macroeconomic data vintage empirical forecast revised data results first release Philadelphia Fed Croushore Stark study forecast evaluation revision",
+    "economic policy research spreadsheet correction data revision replication original workbook Herndon Ash Pollin response case publicly accessible conclusion sensitivity",
+    "Golinelli Parigi real time squared GDP PDF Bank of Italy 2008 first release indicators out of sample"
+  ],
+  "screened": [
+    {
+      "candidate": "Croushore and Stark, A real-time data set for macroeconomists",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304407601000720",
+      "reason": "Dataset foundation read in overview; preferred downstream report evaluating forecasters against specific release vintages."
+    },
+    {
+      "candidate": "Philadelphia Fed dataset landing page",
+      "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/real-time-data-set-for-macroeconomists",
+      "reason": "Existing access route, not counted as another outcome or independent chain."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1620Z-S01",
+      "key": "https://www.philadelphiafed.org/the-economy/macroeconomics/realistic-evaluation-of-real-time-forecasts-in-the-survey-of-professional-forecasters",
+      "url": "https://www.philadelphiafed.org/the-economy/macroeconomics/realistic-evaluation-of-real-time-forecasts-in-the-survey-of-professional-forecasters",
+      "title": "Realistic Evaluation of Real-Time Forecasts in the Survey of Professional Forecasters",
+      "type": "primary methods evaluation report",
+      "reporter_role": "Tom Stark, Philadelphia Fed research economist",
+      "published": "2010-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Official report and PDF, forecast realization versions, benchmark inputs and Table 1 discussion",
+      "access_limit": "1985–2007 U.S. sample; error estimates depend on series, horizon and scoring target",
+      "evidence_chain": "stark-spf-vintage-evaluation-2010",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1620Z-S02",
+      "key": "doi:10.1016/j.ijforecast.2008.05.001",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0169207008000563",
+      "title": "Real-time squared: A real-time data set for real-time GDP forecasting",
+      "type": "primary forecasting-methods article",
+      "reporter_role": "Roberto Golinelli and Giuseppe Parigi, University of Bologna and Bank of Italy researchers",
+      "published": "2008-07",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher abstract and methods framing; full article copy on Italian vintage data, Table 2 design and findings",
+      "access_limit": "Model and period-specific historical tests; not an equivalence design or evidence about operational forecasting today",
+      "evidence_chain": "golinelli-parigi-italy-real-time-squared",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1620Z-O01",
+      "source_id": "S20261219T1620Z-S01",
+      "locator": "Table 1 discussion, Real Output Growth and Other Real Variables from the National Accounts",
+      "evidence_kind": "reported forecast-evaluation result",
+      "observation": "With original professional-survey forecasts held fixed, the report gives current-quarter real GDP errors (RMSE) of 1.40 percentage points against the first release and 1.68 against the release one quarter later, rising further after more revisions. For real personal consumption growth the author reports the general direction went the other way.",
+      "interpretation": "Replacing an evaluation target can change apparent accuracy without changing forecasts, and the direction is series-specific.",
+      "limits": "Historical U.S. demonstration. The consumption example is summarized in the text but not tabulated in this figure. Later releases are not assumed to be indisputable truth.",
+      "context": "Retrospective macroeconomic forecast evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "econometrics",
+        "forecast methodology"
+      ],
+      "activities": [
+        "data version choice",
+        "forecast scoring"
+      ],
+      "methods": [
+        "fixed forecast and varied outcome release"
+      ],
+      "frameworks_or_combinations": [
+        "vintage data and out-of-sample scoring"
+      ],
+      "tools": [
+        "Philadelphia Fed Real-Time Data Set for Macroeconomists"
+      ],
+      "signals": [
+        "version-sensitive measurement",
+        "counterexample"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1620Z-O02",
+      "source_id": "S20261219T1620Z-S01",
+      "locator": "Benchmark construction; comparative results for real output growth",
+      "evidence_kind": "reported forecast-evaluation result",
+      "observation": "Stark estimates benchmark time-series models using releases that would have been public before the survey deadline. For real output growth, the survey typically had an edge over autoregressive models at the shortest horizon; at later horizons the relative errors were more difficult to distinguish.",
+      "interpretation": "A fair historical comparison needs both the forecast-origin data and a chosen scoring target. It also needs a stated baseline and horizon rather than a single best-model claim.",
+      "limits": "Simple benchmarks and one survey sample; the comparison does not imply how researchers should make decisions or trade on forecasts.",
+      "context": "Retrospective macroeconomic forecast evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "econometrics",
+        "forecast methodology"
+      ],
+      "activities": [
+        "forecast reconstruction",
+        "benchmarking"
+      ],
+      "methods": [
+        "rolling-origin comparison",
+        "benchmark model"
+      ],
+      "frameworks_or_combinations": [
+        "vintage data and out-of-sample scoring"
+      ],
+      "tools": [
+        "Philadelphia Fed Real-Time Data Set for Macroeconomists"
+      ],
+      "signals": [
+        "existing data resource",
+        "horizon specificity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1620Z-O03",
+      "source_id": "S20261219T1620Z-S02",
+      "locator": "Introduction and sections 2–3, Table 2; conclusion",
+      "evidence_kind": "reported forecast-evaluation result",
+      "observation": "In the Italian historical comparison, the authors alternated data vintages in an out-of-sample setup and distinguished predictions for the first GDP release from later estimates. They reported no effective first-release accuracy gain from using fully updated input histories in the tested specification.",
+      "interpretation": "The existence of a data revision does not mean every downstream forecast changes materially. The input snapshot and scoring release must be tracked separately.",
+      "limits": "Result scoped to the tested Italian data, models and time horizons; it does not establish interchangeability of vintage data or statistical equivalence everywhere.",
+      "context": "Retrospective macroeconomic forecast evaluation",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "econometrics",
+        "forecast methodology"
+      ],
+      "activities": [
+        "historical data reconstruction",
+        "forecast validation"
+      ],
+      "methods": [
+        "out-of-sample comparison",
+        "rolling specifications"
+      ],
+      "frameworks_or_combinations": [
+        "vintage data and out-of-sample scoring"
+      ],
+      "tools": [
+        "Italian vintage dataset"
+      ],
+      "signals": [
+        "stable result in scoped test",
+        "alternative target"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a non-economics published reanalysis with both file versions retained and an explicit, limited account of what conclusion changed and what stayed robust."
+}
