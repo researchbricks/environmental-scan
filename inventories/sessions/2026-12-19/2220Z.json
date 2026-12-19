@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2220Z",
+  "scheduled_for": "2026-12-19T22:20:00Z",
+  "recorded_at": "2026-12-19T22:20:52.767Z",
+  "note_path": "rounds/ongoing/2026-12-19/2220Z.md",
+  "status": "evidence",
+  "question": "What does a second pass over historical census records correct, and what remains uncertain even with household or archive context?",
+  "queries": [
+    "historical census record linkage manually validated genealogical records ambiguous links discard false positives linked census Bailey 2020 matching original",
+    "linking historical census records hand linked genealogical records false positives ruggles Abramitzky match brothers shared name evidence household",
+    "Diduch record linking glass ceiling 2024 doi historical life course studies Emma"
+  ],
+  "screened": [
+    "Screened other linkage benchmarks; retained two projects with explicit second-pass outcomes and limitations. No identifying details of historical subjects transcribed and no genealogy account or underlying records accessed."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2220Z-S01",
+      "key": "doi:10.1017/ssh.2025.10115",
+      "url": "https://www.cambridge.org/core/journals/social-science-history/article/detecting-fake-people-in-historical-records/307697BADEE7C4932B0DDFB9FD5F2F39",
+      "title": "Detecting Fake People in Historical Records",
+      "type": "journal article",
+      "reporter_role": "Historical demography researchers conducting automated screening and manual checks",
+      "published": "2025 online",
+      "accessed": "2026-12-19",
+      "scope_read": "Study method, case comparison, screening results and limitations",
+      "access_limit": "Screen applies to anomalous sheets; absence across searched records is not direct ground truth",
+      "evidence_chain": "duzett-et-al-2025-census-anomaly-review",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2220Z-S02",
+      "key": "doi:10.51964/hlcs19189",
+      "url": "https://hlcs.nl/article/view/19189",
+      "title": "The Record Linking Glass Ceiling. Applying Automated Methods to the Census and Women’s Marriage Records, 1881–1911",
+      "type": "journal article",
+      "reporter_role": "Historical demographer testing linkage in Derbyshire",
+      "published": "2024-11-11",
+      "accessed": "2026-12-19",
+      "scope_read": "Repository PDF, household linkage stage and representativeness discussion, pp. 131–132",
+      "access_limit": "Household validation is not independent identity proof; generalization beyond study population unverified",
+      "evidence_chain": "diduch-2024-derbyshire-linkage",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2220Z-O01",
+      "source_id": "S20261219T2220Z-S01",
+      "locator": "Method and national results, hand-check after sheet screening",
+      "evidence_kind": "documented screening and evaluation",
+      "observation": "The team manually examined 394 low-match census sheets after automated screening. Outside its motivating case it reported 90 as apparently wholly fabricated and four as mostly fabricated; many other flagged cases could be linked by hand.",
+      "interpretation": "A low match rate served as a lead rather than a verdict. Manual review can recover legitimate cases missed by automation.",
+      "limits": "The flagged sheets are selected; the procedure could miss small anomalies, and not locating a matching record is not proof of fabrication.",
+      "context": "United States 1920 census records",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical demography",
+        "record linkage"
+      ],
+      "activities": [
+        "screen",
+        "search other records",
+        "review candidate flags"
+      ],
+      "methods": [
+        "sheet-level modeling",
+        "manual genealogical search"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "census manuscript and linkage datasets"
+      ],
+      "signals": [
+        "flag not finding",
+        "archive context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2220Z-O02",
+      "source_id": "S20261219T2220Z-S02",
+      "locator": "Household linking stage, pp. 131–132",
+      "evidence_kind": "documented link conflict resolution",
+      "observation": "Diduch compared probable individual links against established household relationships. The second stage discarded 10.3% of first-pass links overall, with 8.2% among married women and 13.4% among single women.",
+      "interpretation": "Context can overturn a superficially plausible identity match, and rejection rates may differ across groups.",
+      "limits": "A rejected rule match is not a verified false positive, and household records may be wrong. The true rate of false or missed links is unknown.",
+      "context": "Derbyshire census linkage in England, 1881–1911",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical demography",
+        "record linkage"
+      ],
+      "activities": [
+        "generate probable links",
+        "compare household relations",
+        "reject contradictions"
+      ],
+      "methods": [
+        "probabilistic linkage",
+        "household comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "historical census microdata"
+      ],
+      "signals": [
+        "conflicting attributes",
+        "uneven discarded links"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2220Z-O03",
+      "source_id": "S20261219T2220Z-S02",
+      "locator": "Household linking results, p. 132",
+      "evidence_kind": "documented recovery pattern",
+      "observation": "The household pass also roughly doubled the number of fully linked multi-person households in the comparison. Gains from the household pass were more limited for single women without information from marriage records.",
+      "interpretation": "The same pass can add overlooked links and remove suspect ones; a higher total is not an accuracy measure or equal improvement across groups.",
+      "limits": "Scope limited to the study records and linkage rules. Historical marriage information can expand coverage but is not universally available.",
+      "context": "Derbyshire census linkage in England, 1881–1911",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical demography",
+        "record linkage"
+      ],
+      "activities": [
+        "recover missed links",
+        "compare subgroup gains"
+      ],
+      "methods": [
+        "household linkage",
+        "coverage comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "historical household records"
+      ],
+      "signals": [
+        "added and removed links",
+        "selective coverage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a historical or cultural collection case reporting reviewer disagreements and how unresolved identity candidates remain visible to downstream users."
+}
