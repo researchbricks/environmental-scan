@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0540Z",
+  "scheduled_for": "2026-12-19T05:40:00Z",
+  "recorded_at": "2026-12-19T05:41:13.047Z",
+  "note_path": "rounds/ongoing/2026-12-19/0540Z.md",
+  "status": "evidence",
+  "question": "How do paired ratings and known reference details test different failure modes in retail observation reports?",
+  "queries": [
+    "mystery shopping observers interrater agreement accuracy paired service evaluation field experiment mystery shopper checklist factual observations recall study public services"
+  ],
+  "screened": [
+    {
+      "candidate": "Unmasking a phantom",
+      "reason": "Additional measurement-variance study, not included from preview."
+    },
+    {
+      "candidate": "ESOMAR and public-administration guidance",
+      "reason": "Prescriptions are not results of a tested visit protocol."
+    },
+    {
+      "candidate": "Clinical simulated client studies",
+      "reason": "Different setting and safeguards; not used in this retail comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0540Z-S01",
+      "key": "https://essay.utwente.nl/essays/71703",
+      "url": "https://essay.utwente.nl/essays/71703",
+      "title": "The Reliability of Mystery Shopping Reports",
+      "reporter_role": "Duurland, University of Twente master's researcher",
+      "published": "2016",
+      "scope_read": "Design, abstract results, discussion and implications in thesis PDF",
+      "access_limit": "One staged desk and six reference facts; proposed visit count is not universal; timing since visit and pressure are distinct",
+      "evidence_chain": "duurland-staged-mystery-shopping",
+      "type": "primary empirical methods thesis",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0540Z-S02",
+      "key": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/94ef3695-b14c-4c19-a199-232ea7f3182f/content",
+      "url": "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/94ef3695-b14c-4c19-a199-232ea7f3182f/content",
+      "title": "A Valid and Reliable Mystery Shopping Process",
+      "reporter_role": "Michelle Lowndes-Avery, University of South Australia thesis researcher",
+      "published": "2001-03",
+      "scope_read": "Inter-rater reliability chapter: design, scale-difference analysis, results and validity caveat",
+      "access_limit": "Small trained observer group; pairs at same encounter are not independent outlet visits or ground truth",
+      "evidence_chain": "lowndes-avery-paired-mystery-shopping",
+      "type": "primary empirical methods thesis",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0540Z-O01",
+      "source_id": "S20261219T0540Z-S01",
+      "locator": "Abstract and methods",
+      "evidence_kind": "primary methods evaluation",
+      "observation": "Ninety-four shoppers visited a staged desk; the study could score six observed scene details as correct or incorrect and separately asked for evaluative ratings under different conditions.",
+      "interpretation": "Factual questions can be checked against a known setup; a pleasantness or overall assessment is a different type of outcome.",
+      "limits": "One staged visit and six particular details, not a population-wide estimate of retail observer accuracy.",
+      "context": "Retail and service quality research",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation",
+        "observation methodology"
+      ],
+      "activities": [
+        "accuracy against known reference"
+      ],
+      "methods": [
+        "staged encounter and structured questionnaire"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "reference facts",
+        "observation questionnaire"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0540Z-O02",
+      "source_id": "S20261219T0540Z-S01",
+      "locator": "Results and discussion pp. 32–34",
+      "evidence_kind": "primary methods evaluation",
+      "observation": "The thesis reports 71% correct factual observations under no pressure and 48% with pressure; it reports no detected difference across immediate, one-hour and 24-hour report-delay conditions.",
+      "interpretation": "Time available and elapsed time until write-up should not be collapsed into one variable.",
+      "limits": "Not an equivalence or universal threshold; context and item selection limit transfer. No inference about untested longer delays.",
+      "context": "Retail and service quality research",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation",
+        "observation methodology"
+      ],
+      "activities": [
+        "examining reporting conditions"
+      ],
+      "methods": [
+        "experimental staging and thesis comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "structured questionnaire"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0540Z-O03",
+      "source_id": "S20261219T0540Z-S02",
+      "locator": "Inter-rater reliability chapter",
+      "evidence_kind": "primary methods evaluation",
+      "observation": "Eight trained shoppers made paired evaluations, visiting together and scoring separately just after the encounter. The analysis reports numerical distance by item rather than only exact equality and finds variation across items.",
+      "interpretation": "Same-encounter comparison can estimate score alignment, but agreement itself does not verify the report or reveal what both missed.",
+      "limits": "Shared encounter is not independent observations of outlet practice; only selected staff, sites and instrument.",
+      "context": "Retail and service quality research",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation",
+        "observation methodology"
+      ],
+      "activities": [
+        "checking agreement"
+      ],
+      "methods": [
+        "paired observer comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "service rating scale"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a consented digital service study comparing observer path logs with their own narrative reports for the same interaction, including a direct correction after review."
+}
