@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2050Z",
+  "scheduled_for": "2026-12-19T20:50:00Z",
+  "recorded_at": "2026-12-19T20:51:08.433Z",
+  "note_path": "rounds/ongoing/2026-12-19/2050Z.md",
+  "status": "evidence",
+  "question": "Can public participatory-budget records show how a contributor acted on a screening reason and how municipal records distinguish revision from merger?",
+  "queries": [
+    "site:decidim.barcelona proposals \"Rebutjada\" \"Pressupostos participatius\" comentaris resposta",
+    "site:decidim.barcelona \"Pressupostos participatius\" \"No acceptada\" comentaris proposta",
+    "site:decide.madrid.es presupuestos participativos inviable comentarios respuesta autor propuesta",
+    "site:decide.madrid.es \"17455\" \"Acercar el anillo\" Vallecas participativos 2021",
+    "site:decide.madrid.es 12979 8733 resultados presupuestos participativos Vallecas"
+  ],
+  "screened": [
+    "Read the linked 2017 general suggestion and administrator's reply for provenance only; it is not counted as another independent event. The 2021 submission linked in a comment did not open. Current workflow guidance was not used to infer historical rules. No commenter names or unrelated comments retained."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2050Z-S01",
+      "key": "https://decide.madrid.es/presupuestos/presupuestos-participativos-2018/proyecto/8733",
+      "url": "https://decide.madrid.es/presupuestos/presupuestos-participativos-2018/proyecto/8733",
+      "title": "Unir anillo verde ciclista y el carril bici carretera Villaverde a Vallecas",
+      "type": "public proposal and assessment",
+      "reporter_role": "Contributor and municipal technical assessor",
+      "published": "2018-01-27",
+      "accessed": "2026-12-19",
+      "scope_read": "Proposal and Informe de inviabilidad read via the linked portal copy",
+      "access_limit": "No message-delivery receipt; direct URL returned a browser-tool error while the linked copy rendered with an extra trailing parenthesis",
+      "evidence_chain": "madrid-vallecas-cycle-link-2017-2019",
+      "related_ids": [
+        "S20261219T2050Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T2050Z-S02",
+      "key": "https://decide.madrid.es/presupuestos/presupuestos-participativos-2019/proyecto/12979",
+      "url": "https://decide.madrid.es/presupuestos/presupuestos-participativos-2019/proyecto/12979",
+      "title": "Acercar el anillo verde ciclista al carril bici carretera Villaverde a Vallecas",
+      "type": "revised public proposal, assessment and comments",
+      "reporter_role": "Contributor and municipal technical assessor",
+      "published": "2018-11-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Revised text, cost report and dated author comments in 2019 and 2021",
+      "access_limit": "No verified later funding result or implementation",
+      "evidence_chain": "madrid-vallecas-cycle-link-2017-2019",
+      "related_ids": [
+        "S20261219T2050Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T2050Z-S03",
+      "key": "https://decide.madrid.es/system/informes/anexo_ii_-_estado_ejecucion_presupuestos_participativos_2016.pdf",
+      "url": "https://decide.madrid.es/system/informes/anexo_ii_-_estado_ejecucion_presupuestos_participativos_2016.pdf",
+      "title": "Presupuestos Participativos 2016: estado de ejecución",
+      "type": "municipal execution report",
+      "reporter_role": "Madrid municipal administration",
+      "published": "2017-07-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Execution table entries for codes 5294, 5394 and 5560",
+      "access_limit": "One historical status snapshot; no receipt or outcome attached for these entries",
+      "evidence_chain": "madrid-2016-participatory-budget-execution-snapshot",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2050Z-O01",
+      "source_id": "S20261219T2050Z-S01",
+      "locator": "Project 8733, submission and Informe de inviabilidad",
+      "evidence_kind": "public proposal and recorded reason",
+      "observation": "The 2018 proposal sought a 400 m cycling connection passing under the M-40. The city's assessment marked it infeasible because the underpass belonged to a national authority and the municipality could not guarantee that authority would undertake the works.",
+      "interpretation": "The stated reason concerns jurisdiction and implementation certainty, not whether the idea had supporters.",
+      "limits": "No delivery receipt or formal appeal is recorded on this page.",
+      "context": "Madrid public participatory budget and proposal records",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "civic participation",
+        "administrative-record analysis"
+      ],
+      "activities": [
+        "submit proposal",
+        "screen feasibility"
+      ],
+      "methods": [
+        "linked document comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Decide Madrid",
+        "public feasibility report"
+      ],
+      "signals": [
+        "explicit negative decision",
+        "jurisdiction barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2050Z-O02",
+      "source_id": "S20261219T2050Z-S02",
+      "locator": "Project 12979, revised submission, Informe de coste and 19 September 2019 author comment",
+      "evidence_kind": "reported response and public assessment",
+      "observation": "The same contributor described the earlier reason and reported researching land jurisdiction, then resubmitted a reduced 260 m approach excluding the underpass. The assessor evaluated works on both sides while excluding the underpass. The contributor later reported the revision missed the funding cutoff.",
+      "interpretation": "The resubmission is evidence that the author understood and acted on the earlier reason, although not proof of how or when the city notified them. Assessment of a revised scope is not selection for funding.",
+      "limits": "No official award outcome independently matched for this project, no formal appeal verified, and the original and revised records are the same evidence chain.",
+      "context": "Madrid public participatory budget and proposal records",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "civic participation",
+        "administrative-record analysis"
+      ],
+      "activities": [
+        "research jurisdiction",
+        "revise proposal",
+        "reassess scope"
+      ],
+      "methods": [
+        "linked document comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Decide Madrid",
+        "linked earlier submission",
+        "cost report"
+      ],
+      "signals": [
+        "contributor demonstrably aware",
+        "resubmission not appeal",
+        "award unverified"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T2050Z-O03",
+      "source_id": "S20261219T2050Z-S03",
+      "locator": "2016 execution report, rows 5294, 5394 and 5560",
+      "evidence_kind": "recorded administrative status",
+      "observation": "The execution report names five project codes consolidated into one procurement file for urban gardens. It separately marks a tree proposal infeasible as originally presented and says a meeting to explore reformulation was planned.",
+      "interpretation": "A shared procurement file preserves multiple inputs and is not equivalent to deleting them. A planned reformulation meeting does not document contact or a successful revision.",
+      "limits": "Single status snapshot without the contributors' responses or evidence of completion.",
+      "context": "Madrid public participatory budget and proposal records",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "civic participation",
+        "administrative-record analysis"
+      ],
+      "activities": [
+        "track procurement",
+        "map merged projects",
+        "plan reformulation"
+      ],
+      "methods": [
+        "linked document comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "execution report",
+        "project identifiers"
+      ],
+      "signals": [
+        "many-to-one mapping",
+        "meeting not verified"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a project or research repository outside civic budgeting that preserves separate reasons for rejection, merger and resubmission and lets contributors verify what carried forward."
+}
