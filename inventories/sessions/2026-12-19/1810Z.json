@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1810Z",
+  "scheduled_for": "2026-12-19T18:10:00Z",
+  "recorded_at": "2026-12-19T18:11:32.266Z",
+  "note_path": "rounds/ongoing/2026-12-19/1810Z.md",
+  "status": "evidence",
+  "question": "In a research handoff, what changes when a downstream user can ask the original authors for help, and what worked without contact?",
+  "queries": [
+    "research data reuse replication contact authors insufficient documentation contacted authors empirical study social science replication records reproducibility different data team",
+    "empirical replication study contacted original authors code documentation reproduce without author assistance political science economics replication archive author help measured"
+  ],
+  "screened": [
+    "Screened policy-only documents for context, not counted as evidence of actual use. A social sciences wording experiment was not selected because the two sources here document a file check, a contact step and subsequent outcomes more directly.",
+    "No authors contacted and no original research data or code accessed for this scan."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1810Z-S01",
+      "key": "https://econjournalwatch.org/file_download/170/2007-09-mccullough-econ_practice.pdf",
+      "url": "https://econjournalwatch.org/file_download/170/2007-09-mccullough-econ_practice.pdf",
+      "title": "Got Replicability? The Journal of Money, Credit and Banking Archive",
+      "type": "published first-person archive and reproduction audit",
+      "reporter_role": "B. D. McCullough, recipient and participant in the reproduction attempts",
+      "published": "2007-09",
+      "accessed": "2026-12-19",
+      "scope_read": "Abstract, contemporary archive check, Empirical articles with data and code in the archive, and conclusion",
+      "access_limit": "Only two deposited empirical packages in the follow-up subset; same auditor reports both. Historical case, not an estimate of current performance.",
+      "evidence_chain": "mccullough-jmcb-archive-audit-2007",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1810Z-S02",
+      "key": "doi:10.1073/pnas.1708290115",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856507/",
+      "title": "An empirical analysis of journal policy effectiveness for computational reproducibility",
+      "type": "peer-reviewed primary archive and reproduction audit",
+      "reporter_role": "Victoria Stodden, Jennifer Seiler and Zhaokun Ma, study team obtaining and testing research artifacts",
+      "published": "2018",
+      "accessed": "2026-12-19",
+      "scope_read": "Procuring Data and Code, Table 1, Reproducing Published Results and Methods",
+      "access_limit": "Sample of 2011–12 publications in one journal; tests selected after a feasibility screen, under resource constraints. Access was not equivalent to rerun success.",
+      "evidence_chain": "stodden-seiler-ma-science-computational-artifacts-audit",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1810Z-O01",
+      "source_id": "S20261219T1810Z-S01",
+      "locator": "Empirical articles with data and code in the archive, pp. 333–334",
+      "evidence_kind": "primary audit of downstream use",
+      "observation": "A recipient team initially ran the economics archive package and obtained results different from the publication. Author instructions enabled two of three tables, and further instructions were needed for the third. The recipient reported several hours of work and multiple communications over several days.",
+      "interpretation": "The sequence distinguishes independent run, assisted partial recovery and assisted completion. A runnable package was not a sufficient handoff or a verification of the outputs.",
+      "limits": "One case in a selected historical audit; hours are an account, not a standardized time trial. No confirmation that future users received all instructions.",
+      "context": "Economic research archive, live reproduction attempt",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "computational reproducibility"
+      ],
+      "activities": [
+        "rerun research",
+        "request clarification",
+        "track unresolved outputs"
+      ],
+      "methods": [
+        "compare outputs",
+        "staged reproduction"
+      ],
+      "frameworks_or_combinations": [
+        "independent package inspection with a separate contact stage"
+      ],
+      "tools": [
+        "MATLAB",
+        "journal archive"
+      ],
+      "signals": [
+        "assisted versus unassisted",
+        "handoff cost"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1810Z-O02",
+      "source_id": "S20261219T1810Z-S01",
+      "locator": "Empirical articles with data and code in the archive, p. 334",
+      "evidence_kind": "primary audit of downstream use",
+      "observation": "A second archived package lacked a variable and included the wrong version of a subroutine. The author supplied both; the recipient also obtained information about the software version through contact.",
+      "interpretation": "Different gaps have different owners: missing inputs are not the same as missing operation instructions. An author-mediated correction can recover a result without demonstrating that the public snapshot is self-contained.",
+      "limits": "Single second example from the same audit chain, not independent evidence that this happens with any frequency.",
+      "context": "Economic research archive, missing prerequisites",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "computational reproducibility"
+      ],
+      "activities": [
+        "identify missing inputs",
+        "resolve version mismatch"
+      ],
+      "methods": [
+        "artifact inspection",
+        "assisted reproduction"
+      ],
+      "frameworks_or_combinations": [
+        "independent package inspection with a separate contact stage"
+      ],
+      "tools": [
+        "RATS",
+        "journal archive"
+      ],
+      "signals": [
+        "missing dependency",
+        "version mismatch"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1810Z-O03",
+      "source_id": "S20261219T1810Z-S02",
+      "locator": "Procuring Data and Code, Table 1; Methods",
+      "evidence_kind": "primary audit of downstream use",
+      "observation": "In the sample of 204 computational papers, 24 had enough published information for the reviewers to locate artifacts without contacting authors. Contacting the remaining 180 yielded data and code for 65 more. Of the 89 with artifacts, 56 were judged potentially reproducible with the available resources before sampling actual reruns.",
+      "interpretation": "Public availability, access after a request, feasibility judged from the files and successful verification are distinct statuses. The first 24 also show that ordinary publication links or supplements can make retrieval possible without a person.",
+      "limits": "The inspection category is not measured successful execution. Response rates reflect the study's outreach protocol and historical sample; no individual records inspected here.",
+      "context": "Historical audit of computational work published in Science",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "computational reproducibility"
+      ],
+      "activities": [
+        "locate artifacts",
+        "contact authors",
+        "screen feasibility"
+      ],
+      "methods": [
+        "artifact audit",
+        "resource-bounded feasibility screen"
+      ],
+      "frameworks_or_combinations": [
+        "independent package inspection with a separate contact stage"
+      ],
+      "tools": [
+        "journal supplements",
+        "author correspondence"
+      ],
+      "signals": [
+        "unassisted retrieval",
+        "selection funnel"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a project with an unassisted recipient completing a decision-relevant task, not only downloading an artifact, and a recorded comparison of first and second users' questions."
+}
