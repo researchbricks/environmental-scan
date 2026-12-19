@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0610Z",
+  "scheduled_for": "2026-12-19T06:10:00Z",
+  "recorded_at": "2026-12-19T06:11:09.781Z",
+  "note_path": "rounds/ongoing/2026-12-19/0610Z.md",
+  "status": "evidence",
+  "question": "What do accessibility redesign reports confirm after a fix, and what remains unknown if the original task is not repeated with users?",
+  "queries": [
+    "accessibility redesign usability blind screen reader retest before and after task completion users public website case study repeat testing",
+    "evaluación accesibilidad rediseño pruebas usuarios discapacidad visual antes después sitio web estudio resultados tareas",
+    "evaluación UX bibliotecas digitales usuarios ciegos Álvarez Robles Guadalajara pruebas prueba catálogo tareas 58451 scielo"
+  ],
+  "screened": [
+    {
+      "candidate": "Belfast City Council contractor service summary",
+      "reason": "Useful lead but procurement example not sufficient for paired outcome evidence."
+    },
+    {
+      "candidate": "Guadalajara publisher text and SciELO copies",
+      "reason": "One study, counted once; read downloadable inline full text after regular renderer returned an empty shell."
+    },
+    {
+      "candidate": "Older standards-compliant store case",
+      "reason": "Different historical scope and no paired fix result established from retrieved material."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0610Z-S01",
+      "key": "doi:10.22201/iibi.24488321xe.2021.89.58451",
+      "url": "https://rev-ib.unam.mx/index.php/ib/article/view/58451",
+      "title": "Evaluación UX para sitios web orientados a bibliotecas digitales con usuarios ciegos",
+      "reporter_role": "Álvarez Robles, Álvarez Rodríguez and Orozco Osuna, task evaluation researchers",
+      "published": "2021-10-22",
+      "scope_read": "Methods, case 2 tasks and Table 6, design proposals",
+      "access_limit": "Five users and two selected catalogues; no post-change usability series in the paper",
+      "evidence_chain": "guadalajara-library-catalogue-blind-user-ux",
+      "type": "primary accessibility case study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0610Z-S02",
+      "key": "https://untappedaccessibility.ca/untappeds-website-renovation-easy-surfs-accessibility-testers-make-an-accessible-website-design-even-better/",
+      "url": "https://untappedaccessibility.ca/untappeds-website-renovation-easy-surfs-accessibility-testers-make-an-accessible-website-design-even-better/",
+      "title": "Untapped’s website renovation: Easy Surf’s accessibility testers make an accessible website design even better",
+      "reporter_role": "Untapped Accessibility, site owner reporting external audit and work with implementation team",
+      "published": null,
+      "scope_read": "Accessibility audit, two assistive technology user roles, verification process and implemented blog and accordion changes",
+      "access_limit": "Case report from implementing owner; no paired completion counts or separate participant retest methods presented",
+      "evidence_chain": "untapped-easy-surf-accessibility-recheck",
+      "type": "primary accessibility case study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0610Z-O01",
+      "source_id": "S20261219T0610Z-S01",
+      "locator": "Case 2 Task 2 and 3, Table 6",
+      "evidence_kind": "primary task-observation results",
+      "observation": "One of five users completed the author/date search and marking task in the second catalogue; four completed selecting and deleting a prior search. The team incorporated task findings in design guidance.",
+      "interpretation": "Task-level data locates a more severe barrier than a composite usability score would show.",
+      "limits": "No retest of a redesigned catalogue, small sample and task-specific interpretation.",
+      "context": "Digital service accessibility",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "service design"
+      ],
+      "activities": [
+        "checking barriers and fixes"
+      ],
+      "methods": [
+        "task-based evaluation and think-aloud"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader",
+        "library catalogue"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0610Z-O02",
+      "source_id": "S20261219T0610Z-S02",
+      "locator": "Verification process and site changes",
+      "evidence_kind": "firsthand audit and implementation account",
+      "observation": "The owner reports that an outside team combined an audit and user feedback from screen-reader and speech-recognition users, then reviewed implemented changes. Blog filters were reached before the cards in the revised focus order.",
+      "interpretation": "The recheck establishes a reported change to an interaction, not a measured before/after result for people performing a whole goal.",
+      "limits": "Owner account and evidence of implementation, no named paired participant task result.",
+      "context": "Digital service accessibility",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "service design"
+      ],
+      "activities": [
+        "checking barriers and fixes"
+      ],
+      "methods": [
+        "accessibility audit and recheck"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader",
+        "keyboard",
+        "speech recognition"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "reported in use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0610Z-O03",
+      "source_id": "S20261219T0610Z-S02",
+      "locator": "Implemented recommendations: accordions",
+      "evidence_kind": "firsthand audit and implementation account",
+      "observation": "The team also allowed multiple panels to remain open and added controls to expand or collapse the set; the case describes this as a refinement beyond basic conformance.",
+      "interpretation": "An interaction can meet a check and still impose repetitive effort on readers; refinements can address that effort.",
+      "limits": "Expected usability benefit and reported fix, not a published same-user measure of effort or comprehension.",
+      "context": "Digital service accessibility",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "service design"
+      ],
+      "activities": [
+        "checking barriers and fixes"
+      ],
+      "methods": [
+        "reported design iteration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "accordion controls"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "reported in use",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to another domain unless a consent-based retest can be found with the same task and a documented completion or obstacle comparison."
+}
