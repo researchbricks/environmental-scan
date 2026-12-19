@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0140Z",
+  "scheduled_for": "2026-12-19T01:40:00Z",
+  "recorded_at": "2026-12-19T01:42:35.943Z",
+  "note_path": "rounds/ongoing/2026-12-19/0140Z.md",
+  "status": "evidence",
+  "question": "What made institutions retain, extend, or combine familiar survey tools, and what did rollout reveal that the purchase decision did not?",
+  "queries": [
+    "independent replication study research software selection usability university pilot qualitative data analysis software adoption researchers study",
+    "university research survey software selection pilot Qualtrics REDCap evaluation researcher interviews academic case study adoption",
+    "researchers choosing reference managers survey students Zotero Endnote interviews study barriers reasons none comparative"
+  ],
+  "screened": [
+    {
+      "candidate": "Graduate Student Use and Non-use of Reference and PDF Management Software",
+      "url": "https://doi.org/10.1016/j.acalib.2018.09.019",
+      "reason": "Individual choice and PDF practices, not institutional selection; not read as evidence for this question."
+    },
+    {
+      "candidate": "Ohio usage survey findings",
+      "reason": "Public project page points to campus SharePoint; only the distribution and compilation dates on the public page were used."
+    },
+    {
+      "candidate": "PubMed Central mirror of Frontiers study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12260981/",
+      "reason": "Browser challenge; read original full publication at Cambridge Core, counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0140Z-S01",
+      "key": "https://www.ohio.edu/oit/initiatives/completed/survey-technologies-evaluation-project",
+      "url": "https://www.ohio.edu/oit/initiatives/completed/survey-technologies-evaluation-project",
+      "title": "Survey Technologies Evaluation Project",
+      "type": "official procurement project record",
+      "reporter_role": "Ohio University Office of Information Technology, project owner",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "About the project and usage survey summary paragraph; corroborating February award notice",
+      "access_limit": "Public decision timeline, not a public set of survey responses, scoring sheets or adoption data",
+      "evidence_chain": "ohio-university-survey-technologies-rfp",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0140Z-S02",
+      "key": "https://er.educause.edu/articles/2013/12/finding-an-enterprise-solution-for-distributed-research",
+      "url": "https://er.educause.edu/articles/2013/12/finding-an-enterprise-solution-for-distributed-research",
+      "title": "Finding an Enterprise Solution for Distributed Research",
+      "type": "firsthand institutional implementation account",
+      "reporter_role": "Eric Hawley, Utah State University IT rollout participant",
+      "published": "2013-12-06",
+      "accessed": "2026-12-19",
+      "scope_read": "Funding, training, implementation and usage sections",
+      "access_limit": "Rollout account by implementing institution; no causal or longitudinal check",
+      "evidence_chain": "utah-state-2013-enterprise-survey-license",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0140Z-S03",
+      "key": "doi:10.1017/cts.2025.10047",
+      "url": "https://doi.org/10.1017/cts.2025.10047",
+      "title": "Building an evaluation infrastructure to capture process and progress within a Clinical and Translational Science Awards hub",
+      "type": "primary implementation study",
+      "reporter_role": "Padek and colleagues, hub evaluation and implementation team",
+      "published": "2025-06-09",
+      "accessed": "2026-12-19",
+      "scope_read": "Framework and approach, consultation and event rollout, results, limitations",
+      "access_limit": "Single hub; administrative and qualitative implementation data, no tool comparison",
+      "evidence_chain": "frontiers-ctsi-evaluation-platform",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0140Z-O01",
+      "source_id": "S20261219T0140Z-S01",
+      "locator": "About the project and usage survey; linked February award notice",
+      "evidence_kind": "official project record",
+      "observation": "Ohio renewed Qualtrics in February 2022 and separately selected Blue for course evaluations. A survey sent to about 3,000 faculty, staff and students was compiled in May 2022 for the wider evaluation.",
+      "interpretation": "Procurement can retain a tool for one job and change another; the reported survey timing does not put its completed results before the February decision.",
+      "limits": "Distribution count is not responses. Summary link points to campus SharePoint; no scoring or uptake verified.",
+      "context": "Multi-purpose university survey portfolio",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "institutional technology evaluation"
+      ],
+      "activities": [
+        "tool selection"
+      ],
+      "methods": [
+        "request for proposals"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Qualtrics",
+        "Blue"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0140Z-O02",
+      "source_id": "S20261219T0140Z-S02",
+      "locator": "Building a Foundation; Looking for Campus-Wide Cost Savings; Creating New Uses",
+      "evidence_kind": "firsthand account with usage figures",
+      "observation": "Hawley reports users split large surveys under limited licenses. Spending was about 70% of the proposed campus license while covering under 20% of faculty and staff. After centralization, the report lists 533 users and 1,074 surveys created.",
+      "interpretation": "The purchase addressed unequal entitlement and did not originate with a new tool; some prior organic use gave the IT team a starting point.",
+      "limits": "Cost ratio compares modeled and prior spending; users and created surveys do not measure equal uptake, research quality or long-term savings.",
+      "context": "University IT and department purchasing",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research infrastructure implementation"
+      ],
+      "activities": [
+        "budgeting and rollout"
+      ],
+      "methods": [
+        "spreadsheet cost comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Excel",
+        "Qualtrics"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0140Z-O03",
+      "source_id": "S20261219T0140Z-S03",
+      "locator": "Informatics collaboration; Implementation of continuous data collection forms",
+      "evidence_kind": "implementation study with administrative measures",
+      "observation": "Frontiers selected REDCap in part because of in-house expertise and familiarity. Initial uptake was slow; the team reports repeated training, individual assistance and form revisions. Reported time to respond to and address consultation requests fell from over 14 days to under 7 after a year.",
+      "interpretation": "Familiarity with a platform did not remove the need to teach a new staff workflow.",
+      "limits": "Before/after cuts do not isolate effects of implementation, staffing, revised forms or training; response and addressing time is not an independent quality measure.",
+      "context": "Multi-institutional translational research support hub",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "training and workflow adaptation"
+      ],
+      "methods": [
+        "operational process monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "utilization-focused evaluation with logic models"
+      ],
+      "tools": [
+        "REDCap"
+      ],
+      "signals": [
+        "positive experience",
+        "workaround"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0140Z-O04",
+      "source_id": "S20261219T0140Z-S03",
+      "locator": "Evaluation dashboard; Limitations and next steps",
+      "evidence_kind": "firsthand implementation limitation",
+      "observation": "The team reports about five hours weekly of evaluation-team data entry and manually extracts or links some records. For deeper analysis it cleans data outside REDCap and moves it to analytic software; the R Shiny dashboard covers summary views.",
+      "interpretation": "An established capture system plus specialized downstream tools can coexist with recurring transfer labor.",
+      "limits": "Local labor estimate and input from this implementation, not a comparison of architectures or a claim that the manual steps cannot be removed.",
+      "context": "Multi-institutional translational research support hub",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "data transfer and reporting"
+      ],
+      "methods": [
+        "administrative records and descriptive dashboard"
+      ],
+      "frameworks_or_combinations": [
+        "utilization-focused evaluation with logic models"
+      ],
+      "tools": [
+        "REDCap",
+        "R Shiny"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a non-US institution that documented researcher testing before tool selection and again after deployment, including researchers who declined migration."
+}
