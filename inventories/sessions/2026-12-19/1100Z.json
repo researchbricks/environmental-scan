@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1100Z",
+  "scheduled_for": "2026-12-19T11:00:00Z",
+  "recorded_at": "2026-12-19T11:00:54.679Z",
+  "note_path": "rounds/ongoing/2026-12-19/1100Z.md",
+  "status": "evidence",
+  "question": "What does a hotel message field test establish when the comparator or behavioural endpoint changes?",
+  "queries": [
+    "retail field experiment supermarket self checkout assistance pilot no significant observed store customer experimental redesign no effect decision",
+    "field experiment paid service hotel towel reuse hotel signs no effect replication actual behavior Goldstein Bohner door service",
+    "hotel field experiment towel reuse no effect contextual reference replication Bohner Schlueter hotel field study behavior counterexample"
+  ],
+  "screened": [
+    {
+      "candidate": "Retail checkout workflow preprint",
+      "url": null,
+      "reason": "Search result gave a positive staff productivity result, but not a verified reversal or no-change decision; did not use."
+    },
+    {
+      "candidate": "Goldstein et al., A Room with a Viewpoint",
+      "url": "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/goldstein_et_al._2008_-_a_room_with_a_viewpoint.pdf",
+      "reason": "Original comparison identified in replication discussion; not newly inventoried here."
+    },
+    {
+      "candidate": "Commitment and Behavior Change: Evidence from the Field",
+      "url": "https://doi.org/10.1086/667226",
+      "reason": "Positive symbolic commitment experiment is a different intervention; only abstract inspected, not used as evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1100Z-S01",
+      "key": "doi:10.1371/journal.pone.0104086",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4118982/",
+      "title": "A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests’ Towel Reuse Behavior",
+      "type": "primary field research article",
+      "reporter_role": "Gerd Bohner and Lena E. Schlüter, University of Bielefeld psychologists and field investigators",
+      "published": "2014-08-01",
+      "accessed": "2026-12-19",
+      "scope_read": "Studies 1–2 methods, results and Tables 1–2; General Discussion.",
+      "access_limit": "Two hotels; Study 2 no-message observation was a preceding week; towel placement was the recorded signal.",
+      "evidence_chain": "bohner-schluter-german-hotel-towel-reuse",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1100Z-S02",
+      "key": "doi:10.1057/s41599-025-04608-2",
+      "url": "https://www.nature.com/articles/s41599-025-04608-2",
+      "title": "Information is not enough to boost water savings in hotel rooms",
+      "type": "primary field research article",
+      "reporter_role": "Sofía López-Rodríguez, Bartolomé Deyá-Tortella and Tomás Lejarraga, field investigators",
+      "published": "2025-03-23",
+      "accessed": "2026-12-19",
+      "scope_read": "Design, measurement, differences between studies, preregistered contrasts, exploratory models and discussion.",
+      "access_limit": "Fourteen rooms in Mallorca, over two summers; recall subset and exploratory towel count; no adoption decision documented.",
+      "evidence_chain": "mallorca-2022-23-metered-hotel-water-leaflet",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1100Z-O01",
+      "source_id": "S20261219T1100Z-S01",
+      "locator": "Study 1 Procedure and Results; Study 2 Method, Results and Table 2",
+      "evidence_kind": "recorded comparative behaviour",
+      "observation": "Housekeepers ticked towel-on-rack events on adapted ordinary worksheets. In Study 1 the norm variants combined did not outperform the hotel's usual wording. Study 2 in a hotel without an existing program added a preceding no-message week; reuse was 64.3% then versus 79.6% across the later message conditions combined.",
+      "interpretation": "A usual-practice comparison and a no-message comparison answer different questions. Routine worksheets supported the observation task without a specialist research app.",
+      "limits": "The no-message period was not concurrent, so time may contribute; the recorded signal is placement, not downstream laundry volume or impact.",
+      "context": "Commercial hotels in Germany; replication with 724 and 204 potential observations respectively.",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioural field experiment"
+      ],
+      "activities": [
+        "observation",
+        "intervention evaluation"
+      ],
+      "methods": [
+        "staff observation",
+        "rotating condition by floor"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "housekeeping worksheet"
+      ],
+      "signals": [
+        "existing solution",
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1100Z-O02",
+      "source_id": "S20261219T1100Z-S02",
+      "locator": "Measurement; Differences between studies; Results Figure 2",
+      "evidence_kind": "metered behavioural endpoint",
+      "observation": "In two seasons 14 rooms had meters; the stay was the unit. Leaflet rooms had higher mean litres per guest per day in study 1 (134 vs 115), and study 2 found no significant difference (134 vs 130) after check-in distribution was added.",
+      "interpretation": "Reporting the initial adverse contrast and the follow-up null separately is more informative than treating a redesigned introduction as a successful intervention.",
+      "limits": "Single setting, presentation changed, and absence of significance does not establish equivalence; management decisions on adoption were not measured.",
+      "context": "Mallorca hotel, 2022 and 2023.",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English",
+        "German",
+        "Spanish",
+        "French"
+      ],
+      "research_types": [
+        "behavioural field experiment"
+      ],
+      "activities": [
+        "intervention evaluation",
+        "measurement"
+      ],
+      "methods": [
+        "room-level meter measurement",
+        "preregistered comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "digital water meters",
+        "leaflet"
+      ],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1100Z-O03",
+      "source_id": "S20261219T1100Z-S02",
+      "locator": "Differences between study 1 and study 2; Results Table 2",
+      "evidence_kind": "exploratory behavioural endpoint",
+      "observation": "Some survey respondents misremembered the water leaflet as being about towels. Study 2 added towels used per person per day and the model estimated about a third fewer in leaflet rooms.",
+      "interpretation": "Recall can motivate a separate outcome measure, but fewer towels need not mean lower metered room water consumption or show how much water laundry used.",
+      "limits": "Secondary exploratory result; neither the proposed recognition mechanism nor downstream laundry savings was established.",
+      "context": "Same Mallorca study 2; not an independent replication of the primary water result.",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English",
+        "German",
+        "Spanish",
+        "French"
+      ],
+      "research_types": [
+        "behavioural field experiment"
+      ],
+      "activities": [
+        "follow-up measurement",
+        "interpretation"
+      ],
+      "methods": [
+        "checkout survey",
+        "exploratory outcome model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "checkout questionnaire",
+        "towel-use counts"
+      ],
+      "signals": [
+        "unexpected outcome"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a commercial service decision record linking a failed field test to a verified decision to retain the baseline or discontinue an intervention."
+}
