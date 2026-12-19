@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0220Z",
+  "scheduled_for": "2026-12-19T02:20:00Z",
+  "recorded_at": "2026-12-19T02:21:20.621Z",
+  "note_path": "rounds/ongoing/2026-12-19/0220Z.md",
+  "status": "evidence",
+  "question": "What can a survey team recover by reapproaching nonrespondents, and which absences remain even after a follow-up?",
+  "queries": [
+    "survey nonrespondents follow-up interviews reasons for nonparticipation customer visitor museum survey nonresponse actual respondents study",
+    "enquête non répondants relance non réponse enquête visiteurs musée questionnaire entretien biais non répondants",
+    "study follow-up nonrespondents telephone survey reached no significant differences nonresponse museum evaluation visitor research",
+    "\"Understanding the public, the visitors, and the participants\" survey nonrespondents PLOS museum pdf nonrespondents",
+    "\"Enquête web auprès des non-répondants\" Lyon Bonnel 2006 résultats 369 web non répondants taux réponse"
+  ],
+  "screened": [
+    {
+      "candidate": "Understanding the public, the visitors, and the participants in science communication activities",
+      "url": "https://doi.org/10.1177/0963662517723258",
+      "reason": "Useful contrast for measuring behaviours without an interview; not counted because method context was not inspected reliably."
+    },
+    {
+      "candidate": "Elderly nonrespondents to a mail survey: a telephone follow-up",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8042133/",
+      "reason": "No-difference lead from abstract only; no evidence row."
+    },
+    {
+      "candidate": "Lyon ministry full-text portal entry",
+      "url": "https://portail.documentation.developpement-durable.gouv.fr/pub/DRIOUV00002571-enquete-web-aupres-des-non-repondants-enquete-mena.html",
+      "reason": "Same final report as ministry PDF, counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0220Z-S01",
+      "key": "doi:10.1093/poq/nfaf026",
+      "url": "https://academic.oup.com/poq/article/89/SI/651/8232803",
+      "title": "Using Semi-Structured Interviews to Better Understand Nonresponse to a Government-Sponsored, Mail-Based Survey of Households",
+      "type": "primary qualitative follow-up study",
+      "reporter_role": "Rebecca Medway and colleagues, survey methodologists and field team",
+      "published": "2025-08-12",
+      "accessed": "2026-12-19",
+      "scope_read": "Data collection, coding and analysis, privacy findings and limitations",
+      "access_limit": "Interview responders are selected from nonresponders; 22% response and no within-household sampling",
+      "evidence_chain": "nhes-2019-qualitative-nonresponse-followup",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0220Z-S02",
+      "key": "https://temis.documentation.developpement-durable.gouv.fr/docs/Temis/0060/Temis-0060333/16883.pdf",
+      "url": "https://temis.documentation.developpement-durable.gouv.fr/docs/Temis/0060/Temis-0060333/16883.pdf",
+      "title": "Enquête web auprès des non-répondants à l’enquête ménages déplacements de Lyon 2005–2006. Rapport final",
+      "type": "primary mixed-mode survey report",
+      "reporter_role": "Laboratoire d’Économie des Transports survey research team",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Design and field contact sequence, web participation, §3.4.3 mobility and conclusion",
+      "access_limit": "Selected follow-up, nonrandom modes, response and measurement differences not isolated",
+      "evidence_chain": "lyon-emd-2006-web-nonresponse-followup",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0220Z-O01",
+      "source_id": "S20261219T0220Z-S01",
+      "locator": "Data collection and coding",
+      "evidence_kind": "primary interview methods and findings",
+      "observation": "The interview study completed 85 interviews, 22% response; it omitted 15 interviewed households that completed the original screener before fielding ended. Of the 70 analysed, 64 interviews had recordings and six were represented by field-staff notes.",
+      "interpretation": "Eligibility at sampling and at final analysis can differ; a refusal to record does not mean an interview never occurred.",
+      "limits": "Interview respondents are not representative of all nonrespondents. No random selection of an adult within a household.",
+      "context": "Household education survey",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "follow-up recruitment"
+      ],
+      "methods": [
+        "semistructured interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "interview guide",
+        "survey materials",
+        "field notes"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0220Z-O02",
+      "source_id": "S20261219T0220Z-S01",
+      "locator": "Privacy findings and limitations",
+      "evidence_kind": "primary interview methods and findings",
+      "observation": "Some interviewees linked nonparticipation to perceived risks of sharing information. In the materials review, respondents could see the paper screener's actual questions, unlike a bare web address in prior letters.",
+      "interpretation": "Showing the request may expose why a person did not respond, but a comment elicited afterward is not necessarily the original deciding motive.",
+      "limits": "No experimental test of wording or privacy explanations; sponsor, incentives and follow-up willingness could shape responses.",
+      "context": "Household education survey",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "eliciting reasons"
+      ],
+      "methods": [
+        "interview and materials review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "interview guide",
+        "survey materials",
+        "field notes"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0220Z-O03",
+      "source_id": "S20261219T0220Z-S02",
+      "locator": "Part 2 field contact; conclusion, pp. 131–132",
+      "evidence_kind": "primary follow-up survey results",
+      "observation": "Of 4,335 selected for a postal web invitation after no face-to-face response, 536 opened the site to attempt it and 369 gave usable returns, 8.5% of invitations.",
+      "interpretation": "Adding a response route recovered observations, but invitation, entry and usable observation are separate stages.",
+      "limits": "Mixed previous refusal and no-contact cases; trial did not cover all initial nonrespondents and did not verify reasons for internet nonresponse.",
+      "context": "Metropolitan household mobility survey",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "response monitoring"
+      ],
+      "methods": [
+        "sequential mixed-mode survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "postal invitation",
+        "web questionnaire"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0220Z-O04",
+      "source_id": "S20261219T0220Z-S02",
+      "locator": "§3.4.3.1, Table 3.28",
+      "evidence_kind": "primary follow-up survey results",
+      "observation": "The report gives 3.02 trips among 274 employed web respondents versus 4.02 among 6,728 employed face-to-face respondents in the stated reference area and period.",
+      "interpretation": "Recovered respondents may report different mobility, but the comparison cannot separate who responded from how the tool elicited trips.",
+      "limits": "Different scopes and instruments require checks before pooling; not an estimate of travel by everyone missed in the initial survey.",
+      "context": "Metropolitan household mobility survey",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "comparison"
+      ],
+      "methods": [
+        "cross-mode descriptive comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "postal invitation",
+        "web questionnaire"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a primary visitor or customer study with a consented observational comparator covering both respondents and nonrespondents, and check its coverage boundary."
+}
