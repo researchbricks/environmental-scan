@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1110Z",
+  "scheduled_for": "2026-12-19T11:10:00Z",
+  "recorded_at": "2026-12-19T11:10:41.637Z",
+  "note_path": "rounds/ongoing/2026-12-19/1110Z.md",
+  "status": "evidence",
+  "question": "What distinguishes a fare-paying transport trial that ends as planned from one whose evidence informs a replacement service?",
+  "queries": [
+    "commercial transport fare pilot not extended trial evaluation operator low uptake discontinued bus tickets pilot report",
+    "site:gov.uk transport rail fare trial not continued pilot evaluation uptake fares trial report ticketing",
+    "public transport operator on demand pilot discontinued final evaluation no demand fare trial successful alternative bus operator research",
+    "Greater Wellington Tawa On Demand October 2024 trial discontinue committee Metlink decision extension permanent",
+    "TfL Off Peak Fridays trial evaluation report no plans extend off peak Fridays 2024 journeys revenue PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "Evaluation of the Impacts of On-Demand Bus Services Using Traffic Simulation",
+      "url": "https://www.mdpi.com/2071-1050/16/19/8477",
+      "reason": "Summary identified potential cases, but simulation is not an operating decision record."
+    },
+    {
+      "candidate": "TfL publishes Off-Peak Friday fares report (Talk London)",
+      "url": "https://www.london.gov.uk/talk-london/topics/transport/off-peak-fridays-london/updates/1192",
+      "reason": "Page did not open in the search browser; used the public operator PDF instead."
+    },
+    {
+      "candidate": "Electric articulated buses for Karori; hail and ride bus service for Tawa",
+      "url": "https://www.gw.govt.nz/your-region/news/electric-articulated-buses-for-karori-hail-and-ride-bus-service-for-tawa/",
+      "reason": "Read to cross-check committee agreement; same authority and project chain as the paper and closure page, not counted as another source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1110Z-S01",
+      "key": "https://careers.gw.govt.nz/assets/Documents/2024/10/Transport-Committee-24-October-2024-Order-Paper.pdf",
+      "url": "https://careers.gw.govt.nz/assets/Documents/2024/10/Transport-Committee-24-October-2024-Order-Paper.pdf",
+      "title": "Public Transport Tawa on Demand Trial Assessment and Future Options",
+      "type": "official evaluation and option appraisal",
+      "reporter_role": "Greater Wellington and Metlink transport planning and commercial staff",
+      "published": "2024-10-24",
+      "accessed": "2026-12-19",
+      "scope_read": "Committee paper 24.537, printed pp. 22–32, particularly trial targets and options.",
+      "access_limit": "Officer recommendation and modelled alternatives, not an outcome evaluation for the replacement.",
+      "evidence_chain": "metlink-tawa-on-demand-2022-24-trial",
+      "related_ids": [
+        "S20261219T1110Z-S02"
+      ]
+    },
+    {
+      "id": "S20261219T1110Z-S02",
+      "key": "https://www.metlink.org.nz/getting-started/ondemand",
+      "url": "https://www.metlink.org.nz/getting-started/ondemand",
+      "title": "Metlink On Demand",
+      "type": "official service closure notice",
+      "reporter_role": "Metlink, service operator and public information publisher",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Closure notice and replacement service reference.",
+      "access_limit": "Authority-side confirmation in the same project chain, not independent outcome evidence.",
+      "evidence_chain": "metlink-tawa-on-demand-2022-24-trial",
+      "related_ids": [
+        "S20261219T1110Z-S01"
+      ]
+    },
+    {
+      "id": "S20261219T1110Z-S03",
+      "key": "https://content.tfl.gov.uk/offpeakfridaystrialreport2.pdf",
+      "url": "https://content.tfl.gov.uk/offpeakfridaystrialreport2.pdf",
+      "title": "Off-peak Friday fares",
+      "type": "operator field-trial evaluation",
+      "reporter_role": "Transport for London; includes Greater London Authority high street analysis",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Trial scope p. 4, community feedback and economic/ridership results pp. 13–18.",
+      "access_limit": "Before/during comparisons and survey; fixed pilot window and no verified permanent decision in the report.",
+      "evidence_chain": "tfl-2024-offpeak-fridays-trial",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1110Z-O01",
+      "source_id": "S20261219T1110Z-S01",
+      "locator": "pp. 22–23, success criteria and findings ¶29–37",
+      "evidence_kind": "reported operational measurement",
+      "observation": "Across 28 months officers reported 153,487 trip requests and 118,652 completed rides. The second phase achieved 8.2% farebox recovery and cost a reported NZ$19 subsidy per trip; its mode-shift measure was not collected.",
+      "interpretation": "Demand, completion, revenue contribution and mode shift answer different decisions. The absence of a mode-shift measure in phase two is not an observed zero.",
+      "limits": "Requests are not unique people. The in-app satisfaction rating does not cover those excluded before booking or replace mode shift.",
+      "context": "Tawa/Porirua fare-paying demand-responsive bus trial.",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport service evaluation"
+      ],
+      "activities": [
+        "evaluate usage",
+        "cost assessment"
+      ],
+      "methods": [
+        "operational trip counts",
+        "success criteria review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "booking records"
+      ],
+      "signals": [
+        "unmet measurement need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1110Z-O02",
+      "source_id": "S20261219T1110Z-S01",
+      "locator": "pp. 27–30, options ¶54–66",
+      "evidence_kind": "documented recommendation",
+      "observation": "Officers considered no service, a permanent on-demand operation, and a new fixed-route hail-and-ride. They recommended the fixed-route option, citing availability of financial assistance for it, ability to reuse vans and drivers, coverage and removal of the smartphone requirement.",
+      "interpretation": "The most viable option can retain the staff and vehicles while changing the service model. Use alone did not resolve funding and access.",
+      "limits": "Staff projections and the separate commissioning study do not establish the fixed route's realised coverage or ridership.",
+      "context": "Officer appraisal after assumed support for the on-demand operation was not received.",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport service evaluation"
+      ],
+      "activities": [
+        "option appraisal",
+        "service redesign"
+      ],
+      "methods": [
+        "operational evidence plus budget comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "suggested solution",
+        "organisational barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1110Z-O03",
+      "source_id": "S20261219T1110Z-S02",
+      "locator": "Closure notice",
+      "evidence_kind": "official service outcome",
+      "observation": "Metlink records the on-demand service ending on 31 December 2024 and identifies a fixed-route successor.",
+      "interpretation": "A public closure record verifies the action separately from the prior recommendation.",
+      "limits": "Not an independent reporter or post-launch assessment of how well the successor worked.",
+      "context": "Same Tawa/Porirua pilot as the committee paper.",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport service evaluation"
+      ],
+      "activities": [
+        "communicate decision",
+        "service transition"
+      ],
+      "methods": [
+        "compare recommendation to closure record"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1110Z-O04",
+      "source_id": "S20261219T1110Z-S03",
+      "locator": "pp. 13–16, feedback and ridership",
+      "evidence_kind": "operator-reported before/during comparison",
+      "observation": "TfL reports about 1.31 million peak-time Friday rail journeys on trial Fridays not affected by National Rail strikes or public or school holidays, the same level as pre-trial Fridays; customer and business feedback could still be favourable.",
+      "interpretation": "Popularity and observed change in journey counts should not be collapsed. A previously time-boxed pilot ending does not itself document a decision based on its final analysis.",
+      "limits": "The comparison is not a randomized counterfactual and does not establish exact zero effect; the report says findings will inform future promotions, not that any permanent option was rejected.",
+      "context": "London Friday fare discount pilot, March–May 2024.",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "transport service evaluation"
+      ],
+      "activities": [
+        "ridership analysis",
+        "feedback collection"
+      ],
+      "methods": [
+        "adjusted calendar comparison",
+        "customer and stakeholder feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ticketing records"
+      ],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a follow-up that checks whether riders previously excluded by booking requirements actually used a new lower-barrier service."
+}
