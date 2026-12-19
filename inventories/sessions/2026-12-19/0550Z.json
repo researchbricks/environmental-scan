@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0550Z",
+  "scheduled_for": "2026-12-19T05:50:00Z",
+  "recorded_at": "2026-12-19T05:50:52.888Z",
+  "note_path": "rounds/ongoing/2026-12-19/0550Z.md",
+  "status": "evidence",
+  "question": "How do independent historical researchers recover the evidence needed to undo or avoid a mistaken identity merge?",
+  "queries": [
+    "genealogy society blog volunteer family history evidence same name correction tree merge transcribed records case study source users familysearch community",
+    "genealogy case study two same-name people source cluster records genealogist proof report wrong link transcription historical wills research blog case methods"
+  ],
+  "screened": [
+    {
+      "candidate": "Academic case on linkages and genealogy",
+      "reason": "Useful depth lead, not read in sufficient detail during this session."
+    },
+    {
+      "candidate": "FamilySearch general tips and related articles",
+      "reason": "Same platform context; no separate observed user outcome counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0550Z-S01",
+      "key": "https://familylocket.com/how-to-unmerge-people-of-the-same-name-on-the-familysearch-family-tree/",
+      "url": "https://familylocket.com/how-to-unmerge-people-of-the-same-name-on-the-familysearch-family-tree/",
+      "title": "How to Unmerge People of the Same Name on the FamilySearch Family Tree",
+      "reporter_role": "Family Locket contributor reporting her own historical research and repair",
+      "published": null,
+      "scope_read": "Change-log reconstruction, documentary checks, restored records and research handoff",
+      "access_limit": "One case, self-reported time and repair, no subsequent durability verified",
+      "evidence_chain": "family-locket-historical-unmerge-case",
+      "type": "firsthand historical research case",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0550Z-S02",
+      "key": "https://clanirwin.org/case-study-overcoming-same-named-people-in-genealogy-records/",
+      "url": "https://clanirwin.org/case-study-overcoming-same-named-people-in-genealogy-records/",
+      "title": "Case Study: Overcoming Same-Named People in Genealogy Records",
+      "reporter_role": "Case author describing a historical record comparison via Clan Irwin Association",
+      "published": "2026-07-12",
+      "scope_read": "Delayed birth record, competing explanations and side-by-side signed record comparison",
+      "access_limit": "One retrospectively published case; not independently re-adjudicated here",
+      "evidence_chain": "clan-irwin-historical-record-disambiguation",
+      "type": "firsthand historical research case",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0550Z-S03",
+      "key": "https://www.familysearch.org/en/blog/merge-analysis",
+      "url": "https://www.familysearch.org/en/blog/merge-analysis",
+      "title": "New Merge Analysis Tool for a Detailed Look at Merges",
+      "reporter_role": "FamilySearch product team, describing documented availability and views",
+      "published": null,
+      "scope_read": "Prior summary vs detailed view, information displayed and desktop/mobile limitation",
+      "access_limit": "Product release account, not adoption or independently verified accuracy",
+      "evidence_chain": "familysearch-merge-analysis-release",
+      "type": "primary platform documentation",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0550Z-O01",
+      "source_id": "S20261219T0550Z-S01",
+      "locator": "Change log and restoration account",
+      "evidence_kind": "firsthand historical record workflow",
+      "observation": "The author reconstructed earlier links from deleted and surviving profiles, kept a separate working document with identifiers and sources, and reports restoring separate records and adding caution notes. She reports several hours of effort.",
+      "interpretation": "An edit trail records what changed; proving the proper separation still required an external research record.",
+      "limits": "One reported repair, no check that further merges stopped; no profile identifiers copied here.",
+      "context": "Collaborative family history research",
+      "regions": [
+        "United States historical records"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory historical research"
+      ],
+      "activities": [
+        "reconstructing a change history"
+      ],
+      "methods": [
+        "change log and documentary reconstruction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "change log",
+        "working document"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0550Z-O02",
+      "source_id": "S20261219T0550Z-S02",
+      "locator": "Delayed birth record and breakthrough sections",
+      "evidence_kind": "firsthand historical record workflow",
+      "observation": "The researcher considered transcription or recall errors in discrepant birth details but compared the informants, spouse entries, places and separate signatures in later records before distinguishing the historical individuals.",
+      "interpretation": "A discrepancy in one field was not by itself a reason to split; evidence was weighed according to what each informant could know.",
+      "limits": "Retrospective practitioner account; no general matching rule or independent signature validation established.",
+      "context": "Collaborative family history research",
+      "regions": [
+        "United States historical records"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory historical research"
+      ],
+      "activities": [
+        "disambiguating historical entities"
+      ],
+      "methods": [
+        "comparative documentary case analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "record images",
+        "informant context"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0550Z-O03",
+      "source_id": "S20261219T0550Z-S03",
+      "locator": "What is the merge analysis view?",
+      "evidence_kind": "platform implementation documentation",
+      "observation": "FamilySearch says the earlier view had profile summaries while the newer one shows details, sources and relationships of both inputs and the combined record; at the time of the release it was described as web-only.",
+      "interpretation": "More visible lineage can make reviewing a merge easier in principle without verifying the soundness of the merge itself.",
+      "limits": "Documented features at publication, not tested here and no measured time savings or recovery outcomes.",
+      "context": "Collaborative family history research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory historical research"
+      ],
+      "activities": [
+        "providing a review trail"
+      ],
+      "methods": [
+        "platform implementation report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "merge analysis view"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "documented release",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for a digital humanities team outside genealogy that documented a manual override of an incorrect entity match plus the reason a later researcher kept or reversed it."
+}
