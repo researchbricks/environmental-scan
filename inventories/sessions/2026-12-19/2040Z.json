@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T2040Z",
+  "scheduled_for": "2026-12-19T20:40:00Z",
+  "recorded_at": "2026-12-19T20:41:12.320Z",
+  "note_path": "rounds/ongoing/2026-12-19/2040Z.md",
+  "status": "evidence",
+  "question": "What happens to residents’ research and proposals between idea collection and a participatory-budget ballot?",
+  "queries": [
+    "site:participatorybudgeting.org stories participatory budgeting practitioners community organizers",
+    "site:pbnetwork.org.uk participatory budgeting case stories lessons volunteers",
+    "participatory budgeting proposals screening merged ineligible resident delegates qualitative ethnography how projects selected before voting Paris Lisbon New York original interviews",
+    "participatory budgeting proposals ineligible status reasons stage Paris empirical paper administrative filtering participatory budgeting residents knowledge lost",
+    "Managed Participation City Agencies Micropolitics Participatory Budgeting author original Gilman Lerner full PDF delegates",
+    "\"The Lisbon Participatory Budget\" Allegretti Nunes open edition 3363 merged proposals appeals"
+  ],
+  "screened": [
+    "Practitioner stories from the Participatory Budgeting Project and a UK toolkit located the workflow; selected advocacy stories were not used as a denominator. Paris references were screened but not treated as replications. The Lisbon journal landing page was not readable; the publisher’s PDF was accessible on the institute host."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T2040Z-S01",
+      "key": "doi:10.1177/0899764018757029",
+      "url": "https://journals.sagepub.com/doi/10.1177/0899764018757029",
+      "title": "Managed Participation: City Agencies and Micropolitics in Participatory Budgeting",
+      "type": "journal article",
+      "reporter_role": "Urban-studies researcher on the community research board",
+      "published": "2018-02-18",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher metadata and article copy: methods, delegate accounts, agency responses",
+      "access_limit": "Retrospective interviews and observations are not a complete project-level ledger",
+      "evidence_chain": "su-2018-pbnyc-micropolitics",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T2040Z-S02",
+      "key": "https://journals.openedition.org/factsreports/3363",
+      "url": "https://www.institut.veolia.org/sites/g/files/dvc2551/files/document/2016/05/factsreports-3363-special-issue-11-the-lisbon-participatory-budget-results-and-perspectives-on-an-experience-in-slow-but-continuous-transformation.pdf",
+      "title": "The Lisbon Participatory Budget: results and perspectives on an experience in slow but continuous transformation",
+      "type": "journal article",
+      "reporter_role": "Case authors drawing on municipal process records and historical changes",
+      "published": "2014",
+      "accessed": "2026-12-19",
+      "scope_read": "Journal PDF: introduction, workflow, filtering-stage discussion, Table 1",
+      "access_limit": "Published aggregates do not map individual submissions to projects, decisions or appeals",
+      "evidence_chain": "allegretti-antunes-2014-lisbon-pb",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T2040Z-O01",
+      "source_id": "S20261219T2040Z-S01",
+      "locator": "New, Contested Roles for Everyday Constituents",
+      "evidence_kind": "reported experience",
+      "observation": "Volunteer delegates checked sites, researched feasibility and turned neighborhood ideas into proposals. Some reported slow responses or ineligibility without useful revision guidance, and requested clearer criteria and an appeals path.",
+      "interpretation": "A ballot item is the result of earlier research and selection work. Comparing ballot items alone loses which alternatives were investigated or how they were judged.",
+      "limits": "Interview accounts are not a measured rejection rate or proof that every rejected proposal was feasible.",
+      "context": "New York City participatory budgeting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory governance research",
+        "organizational case study"
+      ],
+      "activities": [
+        "site visit",
+        "proposal development",
+        "feasibility screening"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "participant observation",
+        "survey reuse"
+      ],
+      "frameworks_or_combinations": [
+        "micropolitical analysis"
+      ],
+      "tools": [],
+      "signals": [
+        "volunteer research",
+        "unresolved rejection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T2040Z-O02",
+      "source_id": "S20261219T2040Z-S01",
+      "locator": "Balancing Local Knowledge With Technical Expertise",
+      "evidence_kind": "reported comparison",
+      "observation": "Some agency staff acknowledged residents’ ability to identify local needs. One described better discussions when delegates arrived with specifications and the agency brought cost figures; others cited jurisdiction, budget and eligibility as constraints.",
+      "interpretation": "The same feasibility gate can support revision or block it. Missing feedback should not be attributed to indifference without examining constraints and how the exchange happened.",
+      "limits": "Positive report comes from an agency representative; the study does not match all sender and recipient accounts or establish a training effect.",
+      "context": "New York City participatory budgeting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory governance research",
+        "organizational case study"
+      ],
+      "activities": [
+        "exchange local evidence and costs",
+        "discuss feasibility"
+      ],
+      "methods": [
+        "interviews",
+        "interpretive case analysis"
+      ],
+      "frameworks_or_combinations": [
+        "micropolitical analysis"
+      ],
+      "tools": [],
+      "signals": [
+        "two-sided explanation",
+        "local and technical knowledge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T2040Z-O03",
+      "source_id": "S20261219T2040Z-S02",
+      "locator": "Filtering discussion; Table 1",
+      "evidence_kind": "documented procedure and count",
+      "observation": "The report lists 927 submissions and 291 projects put to a vote in 2010. The municipal team could merge related ideas; later cycles introduced prior contact for potentially contentious mergers and retained a short comment window after the provisional list.",
+      "interpretation": "Submission count minus ballot-project count is not a rejection count. Provenance needs a many-to-one relation for mergers and separate values for rejected, withdrawn and unmatched submissions.",
+      "limits": "No linked proposal-level data or outcomes of notifying and inviting comments. This is a historical description, not current program rules.",
+      "context": "Lisbon municipal participatory budgeting",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory governance research",
+        "organizational case study"
+      ],
+      "activities": [
+        "integrate proposals",
+        "publish preliminary list",
+        "invite comments"
+      ],
+      "methods": [
+        "case history",
+        "municipal record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "participatory website",
+        "provisional project list"
+      ],
+      "signals": [
+        "merged vs rejected",
+        "feedback window"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a public case with original submitted text, a merged or rejected project, a reason or appeal, and evidence of whether the contributor saw or disputed that reason."
+}
