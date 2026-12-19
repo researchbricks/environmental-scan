@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1440Z",
+  "scheduled_for": "2026-12-19T14:40:00Z",
+  "recorded_at": "2026-12-19T14:41:13.893Z",
+  "note_path": "rounds/ongoing/2026-12-19/1440Z.md",
+  "status": "evidence",
+  "question": "What work happens when an index is commissioned and authored, and do readers’ preferred routes match observed retrieval performance?",
+  "queries": [
+    "Society of Indexers professional indexer blog newsletter interview book indexing practice",
+    "American Society for Indexing indexer case experience blog publishing community indexing",
+    "book indexer changed pagination embedded index case example actually use reader study index search task book readers index comparison usability study"
+  ],
+  "screened": [
+    {
+      "candidate": "Oxford Academic indexing guidance",
+      "url": "https://academic.oup.com/pages/for-authors/books/the-book-publishing-process/writing-and-content-preparation/index",
+      "reason": "Publisher advice, not evidence of a concrete production outcome."
+    },
+    {
+      "candidate": "How readers make sense of active e-book indexes",
+      "url": "https://researchoutput.csu.edu.au/en/publications/how-readers-make-sense-of-active-e-book-indexes/",
+      "reason": "Readable abstract, but full thesis PDF did not open in checked route; keep as a lead rather than double down on abstract."
+    },
+    {
+      "candidate": "Reddit: Becoming an indexer as a cataloging librarian?",
+      "url": "https://www.reddit.com/r/Libraries/comments/1ht1c8c",
+      "reason": "Discovery lead on skill transfer; no clearly bounded production or lookup outcome in the inspected search excerpt."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1440Z-S01",
+      "key": "https://www.iped-editors.org/july-2024/insights-from-editors-who-index/",
+      "url": "https://www.iped-editors.org/july-2024/insights-from-editors-who-index/",
+      "title": "Insights from editors who index",
+      "type": "professional newsletter interview",
+      "reporter_role": "Susan Pierotti reporting answers from editors/indexers Kerryn Burgess and Juliet Richters",
+      "published": "2024-07-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Full practitioner Q&A, on in-house and overlapping editorial roles, costs and proof corrections",
+      "access_limit": "Retrospective professional accounts; no copy of affected proofs or independent reader test",
+      "evidence_chain": "iped-anzsi-editor-indexer-interview-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1440Z-S02",
+      "key": "https://www.carolbarnum.com/wp-content/uploads/2019/05/Index-vs-Full-Text-Search-A-Usability-Study.pdf",
+      "url": "https://www.carolbarnum.com/wp-content/uploads/2019/05/Index-vs-Full-Text-Search-A-Usability-Study.pdf",
+      "title": "Index Versus Full-text Search: A Usability Study of User Preference and Performance",
+      "type": "primary usability study",
+      "reporter_role": "Carol Barnum, Earvin Henderson, Al Hood and Rodney Jordan, technical communication researchers",
+      "published": "2004-05",
+      "accessed": "2026-12-19",
+      "scope_read": "Author-hosted journal PDF; test plan, recruitment and scenarios, performance table, discussion and limitations",
+      "access_limit": "Single historical converted textbook; no modern search comparison or maintenance-cost estimate",
+      "evidence_chain": "barnum-index-versus-fulltext-2004",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1440Z-S03",
+      "key": "https://www.jackphoenix.com/2019/12/22/i-hired-an-indexer/",
+      "url": "https://www.jackphoenix.com/2019/12/22/i-hired-an-indexer/",
+      "title": "I hired an indexer!",
+      "type": "author blog",
+      "reporter_role": "Jack Phoenix, book author and librarian",
+      "published": "2019-12-22",
+      "accessed": "2026-12-19",
+      "scope_read": "Full public post and comment state",
+      "access_limit": "At commissioning stage; predicted time and value, no independent delivery or reader outcome in post",
+      "evidence_chain": "phoenix-comics-book-index-commission",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1440Z-O01",
+      "source_id": "S20261219T1440Z-S01",
+      "locator": "How did you become an indexer?; Why do indexing as well as editing?",
+      "evidence_kind": "reported practice",
+      "observation": "Burgess recalls that Lonely Planet editors indexed books they had copyedited and were trained internally on InDesign. Richters recalls detecting a repeated misplaced macron in a textbook during indexing after proofing and flagging it to the publisher.",
+      "interpretation": "Interpretive organisation sometimes doubles as a distinct check on the source, particularly when one person already knows the material.",
+      "limits": "Two professional accounts; no estimate of correction frequency or benefit of combining roles instead of employing a separate reviewer.",
+      "context": "Nonfiction publishing or document retrieval",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "publishing practice"
+      ],
+      "activities": [
+        "copyediting",
+        "indexing",
+        "proof checking"
+      ],
+      "methods": [
+        "controlled vocabulary",
+        "source rereading"
+      ],
+      "frameworks_or_combinations": [
+        "in-house training and role overlap"
+      ],
+      "tools": [
+        "InDesign",
+        "page proofs"
+      ],
+      "signals": [
+        "positive experience",
+        "overlapping roles"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T1440Z-O02",
+      "source_id": "S20261219T1440Z-S02",
+      "locator": "Test-plan development; participant profiles; Table 6 and conclusion",
+      "evidence_kind": "observed test result",
+      "observation": "Two teams recruited six people each and alternated two PDF versions of the same book, one with a hyperlinked index and one with Acrobat text search. Both group averages were faster and more accurate with the index for their tested tasks, but the authors report a slight preference for search. Some users also used the contents without being told to do so.",
+      "interpretation": "Preference, retrieval accuracy and real choice among routes can diverge. Adding a third route matters when designing a test meant to inform deployment.",
+      "limits": "Group task sets differ; sample small and one Saturday entry marked pilot. Version-specific PDF pagination, highlighting and link behavior confound generalisation; not modern semantic search.",
+      "context": "Nonfiction publishing or document retrieval",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative usability research"
+      ],
+      "activities": [
+        "test design",
+        "lookup performance"
+      ],
+      "methods": [
+        "within-subject comparison",
+        "preference questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "heuristic review and task-based testing"
+      ],
+      "tools": [
+        "Adobe Acrobat Reader",
+        "hyperlinked index",
+        "table of contents"
+      ],
+      "signals": [
+        "positive experience",
+        "preference and performance divergence"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1440Z-O03",
+      "source_id": "S20261219T1440Z-S03",
+      "locator": "Main post; no comments displayed",
+      "evidence_kind": "reported experience",
+      "observation": "Phoenix says he learned only after receiving publisher instructions that he could commission a specialist, then used the association directory and narrowed by subject expertise. The post gives an estimated 45 hours for the specialist.",
+      "interpretation": "Production planning and knowing who owns the work can matter before reader-navigation design. The directory already worked for this author.",
+      "limits": "One commissioning anecdote, written before publication. Forty-five hours is an estimate, not recorded effort or measured savings.",
+      "context": "Nonfiction publishing or document retrieval",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "publishing practice"
+      ],
+      "activities": [
+        "commissioning",
+        "specialist discovery"
+      ],
+      "methods": [
+        "first-person project account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "American Society for Indexing directory"
+      ],
+      "signals": [
+        "workaround",
+        "late role discovery",
+        "existing solution"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Observe current readers choosing freely among a maintained index, contents and contemporary search, and log who maintains the index after the document is revised."
+}
