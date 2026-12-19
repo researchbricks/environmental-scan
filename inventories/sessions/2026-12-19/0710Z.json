@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0710Z",
+  "scheduled_for": "2026-12-19T07:10:00Z",
+  "recorded_at": "2026-12-19T07:10:49.480Z",
+  "note_path": "rounds/ongoing/2026-12-19/0710Z.md",
+  "status": "evidence",
+  "question": "When an applied service team tests a redesigned service again, what did it hold stable and what does the second round actually establish?",
+  "queries": [
+    "service design team blog research first usability test second round changes government digital public booking field user testing we tested again results",
+    "rétrospective recherche utilisateur deuxième test modification résultats service design numérique équipe beta cas tests utilisateurs public",
+    "site:userresearch.blog.gov.uk \"second round\" \"tested\" user research prototype changed users",
+    "site:design.numerique.gouv.fr \"tests utilisateurs\" \"deuxième\" prototype",
+    "site:canada.ca usability testing \"second round\" users task prototype design revised"
+  ],
+  "screened": [
+    {
+      "candidate": "Canadian recalls and safety alerts redesign",
+      "reason": "Firsthand but screened to avoid collecting multiple government summaries from one national design organisation in this slot."
+    },
+    {
+      "candidate": "French-language prototype case search",
+      "reason": "No sufficiently detailed second-round evidence inspected during this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0710Z-S01",
+      "key": "https://design.canada.ca/research-summaries/weather-research-summary.html",
+      "url": "https://design.canada.ca/research-summaries/weather-research-summary.html",
+      "title": "Weather optimization: Research summary",
+      "type": "firsthand public service research report",
+      "reporter_role": "Environment and Climate Change Canada and Canada.ca Experience Office research and design team",
+      "published": "2018-07-23",
+      "accessed": "2026-12-19",
+      "scope_read": "Discovery, baseline, redesign, validation and task-by-task table",
+      "access_limit": "Project team report; no participant data, live follow-up or isolated feature effects inspected",
+      "evidence_chain": "canada-weather-optimisation-2017-18",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0710Z-S02",
+      "key": "https://www.gov.scot/publications/statistics-gov-scot-improvement-project-alpha-user-research-report/",
+      "url": "https://www.gov.scot/publications/statistics-gov-scot-improvement-project-alpha-user-research-report/",
+      "title": "Statistics.gov.scot improvement project: alpha user research report",
+      "type": "firsthand public service research report",
+      "reporter_role": "Scottish Government Digital Directorate; alpha user researcher reporting team findings",
+      "published": "2025-12-02",
+      "accessed": "2026-12-19",
+      "scope_read": "Round 1 and Round 2 sections, purpose, participation, prototype changes, qualitative findings and usability scales",
+      "access_limit": "Prototype and narrated research only; independent participant records and live publication outcomes not inspected",
+      "evidence_chain": "scotland-open-statistics-alpha-2025",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0710Z-O01",
+      "source_id": "S20261219T0710Z-S01",
+      "locator": "Establishing a baseline; Redesign; Measuring success rates",
+      "evidence_kind": "team-reported task evaluation",
+      "observation": "The team used moderated sessions, joint video review and documented click paths to record baseline problems. After informal checks and changes, it recruited twenty new participants and reused the seven task scenarios. Reported overall completion moved from 33% to 72% and findability from 35% to 82%.",
+      "interpretation": "Reusing tasks gives a clearer validation comparison while a separate findability measure shows that locating content is not the same as completing a task.",
+      "limits": "Separate participant groups and many simultaneous changes; this is a project-team report, not a feature-level experiment or sustained live performance measure.",
+      "context": "Canada.ca mobile-first weather information redesign",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied service research",
+        "evaluation"
+      ],
+      "activities": [
+        "discovery",
+        "prototype design",
+        "validation"
+      ],
+      "methods": [
+        "moderated usability testing",
+        "click-path review",
+        "informal testing"
+      ],
+      "frameworks_or_combinations": [
+        "iterative prototype testing"
+      ],
+      "tools": [
+        "session videos",
+        "prototype"
+      ],
+      "signals": [
+        "successful retest",
+        "bounded comparison"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0710Z-O02",
+      "source_id": "S20261219T0710Z-S01",
+      "locator": "Task completion success rates table",
+      "evidence_kind": "team-reported mixed outcome",
+      "observation": "The aggregate completion result concealed one scenario with a lower reported completion percentage at validation (88% to 81%) and a radar scenario that improved from 0% to 31%, remaining low.",
+      "interpretation": "Retaining task-level outcomes helps distinguish an overall improvement from possible local regressions and unresolved task failures.",
+      "limits": "Separate participants, small samples and task-level denominators not established from the displayed percentages; neither change is a demonstrated causal effect of a specific interface revision.",
+      "context": "Canada.ca scenario-based usability retest",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied service research",
+        "evaluation"
+      ],
+      "activities": [
+        "comparing outcomes",
+        "prioritising follow-up"
+      ],
+      "methods": [
+        "task-level comparison"
+      ],
+      "frameworks_or_combinations": [
+        "iterative prototype testing"
+      ],
+      "tools": [
+        "task-success table"
+      ],
+      "signals": [
+        "mixed results",
+        "remaining issue"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0710Z-O03",
+      "source_id": "S20261219T0710Z-S02",
+      "locator": "Round 1 setup; Round 2 setup and Workflow Manager findings",
+      "evidence_kind": "team-reported design and task observations",
+      "observation": "The second Scottish alpha round changed prototypes and scripts: it adapted public portal scripts and replaced CKAN Admin with a front-end publishing prototype. Publishers raised uncertainty about whether a recent run had succeeded and asked about checks and assignment for review; the report calls the replacement's usability-scale evidence inconclusive with four responses.",
+      "interpretation": "A new iteration can reveal a requirement without producing a matched before/after result. A running or completed process label is not automatically a statement of successful data publication.",
+      "limits": "Adapted tasks and different artifact, small publisher response count, qualitative reactions and prototype behavior; no live workflow reliability or comparative effect established.",
+      "context": "Scottish open-data team and data publishers testing alpha prototypes",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied service research",
+        "evaluation"
+      ],
+      "activities": [
+        "prototype choice",
+        "task-based research",
+        "publishing handoff"
+      ],
+      "methods": [
+        "moderated testing",
+        "usability questionnaire",
+        "qualitative feedback"
+      ],
+      "frameworks_or_combinations": [
+        "iterative prototype testing"
+      ],
+      "tools": [
+        "CKAN",
+        "Figma Make",
+        "front-end prototype"
+      ],
+      "signals": [
+        "status ambiguity",
+        "reported existing checking practices",
+        "inconclusive comparison"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a commercial or small-team case with contemporaneous changes plus a follow-up check performed by someone other than the designers."
+}
