@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0730Z",
+  "scheduled_for": "2026-12-19T07:30:00Z",
+  "recorded_at": "2026-12-19T07:31:18.579Z",
+  "note_path": "rounds/ongoing/2026-12-19/0730Z.md",
+  "status": "evidence",
+  "question": "What do operator-involved checks confirm about a production design, and which questions remain after a prototype or procurement milestone?",
+  "queries": [
+    "manufacturing participatory ergonomics worker prototype redesign usability evaluated after case study assembly no improvement intervention worker production participatory design",
+    "cas entreprise conception travail observation opérateurs simulation prototype test retour après ergonomie montage entreprise Anact étude de cas",
+    "Stockinger 20901 pdf TU Darmstadt user-centered development worker guidance system tuda open access",
+    "Guimaraes 2015 ergon 2015.02.002 furniture pdf universidade participatory ergonomics 42% full research"
+  ],
+  "screened": [
+    {
+      "candidate": "Brazilian furniture participatory ergonomics study",
+      "url": "https://doi.org/10.1016/j.ergon.2015.02.002",
+      "reason": "Located as a different intervention; did not inspect the full methods and outcome data sufficiently for this slot."
+    },
+    {
+      "candidate": "Wiley publisher copy of Stockinger et al.",
+      "reason": "Direct page did not open; equivalent university-hosted full text used, counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0730Z-S01",
+      "key": "doi:10.1002/hfm.20901",
+      "url": "https://tuprints.ulb.tu-darmstadt.de/server/api/core/bitstreams/37d4edd6-6809-4b39-8255-486f94945b8b/content",
+      "title": "User-centered development of a worker guidance system for a flexible production line",
+      "type": "peer-reviewed applied case study",
+      "reporter_role": "Stockinger and colleagues, industrial ergonomics researchers and company collaborators",
+      "published": "2021",
+      "accessed": "2026-12-19",
+      "scope_read": "University-hosted publisher PDF, prototype iterations, final evaluation, results and §§6.1–6.4",
+      "access_limit": "Single work setting and short study; publisher page inaccessible through reader, full PDF available at university",
+      "evidence_chain": "stockinger-wika-worker-guidance",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0730Z-S02",
+      "key": "https://www.la-fabrique.fr/fr/publication/le-design-du-travail-en-action-transformation-des-usines-et-implication-des-travailleurs-2/",
+      "url": "https://www.la-fabrique.fr/fr/publication/le-design-du-travail-en-action-transformation-des-usines-et-implication-des-travailleurs-2/",
+      "title": "Le design du travail en action. Transformation des usines et implication des travailleurs",
+      "type": "interview-based industry report",
+      "reporter_role": "Industrial work-design report authors quoting ATS representatives and operators",
+      "published": null,
+      "accessed": "2026-12-19",
+      "scope_read": "Report scope and ATS section on how design reviews, rollout and production acceptance were run",
+      "access_limit": "Reported episodes; purchase order, test records and on-site production outcomes not independently inspected",
+      "evidence_chain": "la-fabrique-ats-industrial-work-design",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0730Z-O01",
+      "source_id": "S20261219T0730Z-S01",
+      "locator": "Final evaluation design, §§5.2–5.3 and §6.3",
+      "evidence_kind": "reported task evaluation",
+      "observation": "Ten assembly workers used the second prototype in a simulated-system trial on a flexible production line. The study compared brief with detailed guidance for a simpler product but exercised the more complex product only in the detailed mode. The authors report no detected assembly faults during the evaluation.",
+      "interpretation": "A realistic setting can confirm that particular runs were feasible without estimating the prototype's effect on defects. Preserve which modes were crossed with which tasks.",
+      "limits": "Small short-run test, no unguided fault-rate comparator in this evaluation, incomplete crossing of product complexity and mode.",
+      "context": "German metrology-company production-line prototype",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied industrial research",
+        "evaluative design"
+      ],
+      "activities": [
+        "evaluating prototypes",
+        "checking task completion"
+      ],
+      "methods": [
+        "within-worker task comparison",
+        "simulated backend"
+      ],
+      "frameworks_or_combinations": [
+        "operator-involved design evaluation"
+      ],
+      "tools": [
+        "tablet prototype"
+      ],
+      "signals": [
+        "successful trial",
+        "comparison boundary"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0730Z-O02",
+      "source_id": "S20261219T0730Z-S01",
+      "locator": "Discussion §§6.2–6.4",
+      "evidence_kind": "reported design decision",
+      "observation": "The authors describe retaining both guidance modes with expert mode as default. The mostly experienced study sample differed from new workers the guidance was also intended to train; long-term evaluation was left as future work.",
+      "interpretation": "A product decision covering another user group should not be logged as measured performance for that group. A short training test does not show subsequent usage.",
+      "limits": "No direct novice outcome, routine field adoption, or long-term performance measured in this case.",
+      "context": "German production-line guidance users",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "choosing a default",
+        "documenting limitations"
+      ],
+      "research_types": [
+        "applied industrial research",
+        "evaluative design"
+      ],
+      "activities": [
+        "prototype comparison",
+        "context-of-use review"
+      ],
+      "methods": [
+        "brief and detailed guidance variants"
+      ],
+      "frameworks_or_combinations": [
+        "operator-involved design evaluation"
+      ],
+      "tools": [
+        "untested audience",
+        "remaining need"
+      ],
+      "signals": "challenges",
+      "technology_maturity": "prototype"
+    },
+    {
+      "id": "S20261219T0730Z-O03",
+      "source_id": "S20261219T0730Z-S02",
+      "locator": "ATS section, agricultural-equipment tooling example",
+      "evidence_kind": "reported practitioner decision sequence",
+      "observation": "The report describes a client unconvinced by review of a 2D representation. An operator then checked accessibility of work points in a life-size virtual mock-up. The report says the design was accepted and an order followed.",
+      "interpretation": "The recipient's check answered a specific procurement question. Acceptance after a check is not independent proof of performance at an installed site.",
+      "limits": "Vendor-side account in a multi-case report; no records of time savings, general comparison, installed production performance or independent corroboration. Report also describes fit problems after prior replication to other sites.",
+      "context": "French engineering supplier and an agricultural-equipment customer",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "applied industrial research",
+        "evaluative design"
+      ],
+      "activities": [
+        "design review",
+        "procurement handoff",
+        "checking context"
+      ],
+      "methods": [
+        "2D review",
+        "operator virtual walkthrough"
+      ],
+      "frameworks_or_combinations": [
+        "operator-involved design evaluation"
+      ],
+      "tools": [
+        "2D model",
+        "life-size virtual representation"
+      ],
+      "signals": [
+        "successful reported decision",
+        "unverified downstream outcome"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an operator account or dated site acceptance record that revisits exactly what a paid design team believed was solved before deployment."
+}
