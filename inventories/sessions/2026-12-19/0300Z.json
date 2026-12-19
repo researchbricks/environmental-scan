@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0300Z",
+  "scheduled_for": "2026-12-19T03:00:00Z",
+  "recorded_at": "2026-12-19T03:00:58.201Z",
+  "note_path": "rounds/ongoing/2026-12-19/0300Z.md",
+  "status": "evidence",
+  "question": "What changes when academic libraries check a renovation again after reopening, and which questions remain unresolved without repeated measurements?",
+  "queries": [
+    "library space post occupancy evaluation before after furniture seating observed repeat study renovation campus library baseline",
+    "public space post occupancy before after behavior observation bench use study temporary chairs comparison public square"
+  ],
+  "screened": [
+    {
+      "candidate": "Kopolow Business Library staged layout test",
+      "url": "https://library.washu.edu/news/rethinking-furniture-layout-in-kopolow-business-library/",
+      "reason": "Interesting experiment lead; full-page retrieval failed and not counted."
+    },
+    {
+      "candidate": "Schusterman Library space utilization",
+      "url": "https://doi.org/10.1080/02763869.2018.1439213",
+      "reason": "Abstract retrieved, not enough methods and results to count."
+    },
+    {
+      "candidate": "Florida education library ERIC abstract",
+      "url": "https://eric.ed.gov/?id=EJ1314735",
+      "reason": "Same case as the original paper PDF, counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0300Z-S01",
+      "key": "https://distantreader.org/stacks/journals/jls/jls-2108.pdf",
+      "url": "https://distantreader.org/stacks/journals/jls/jls-2108.pdf",
+      "title": "Library Renovations and Student Behaviors: A Longitudinal Case Study",
+      "reporter_role": "Rachael Elrod, Brittany Kester and Laura I. Spears, University of Florida librarians",
+      "published": "2021",
+      "scope_read": "Methods, Table 4, self-reported usage and survey sample changes",
+      "access_limit": "Different cross-sectional samples; bundled renovation; one branch",
+      "evidence_chain": "uf-education-library-2017-2019-assessment",
+      "type": "primary institutional case study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0300Z-S02",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2801964/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2801964/",
+      "title": "When the library is located in prime real estate: a case study on the loss of space from the Duke University Medical Center Library and Archives",
+      "reporter_role": "Duke Medical Center Library and Archives team, renovation case authors",
+      "published": null,
+      "scope_read": "Project timetable, outcomes and conclusion",
+      "access_limit": "Firsthand organizational account rather than repeated quantitative patron survey",
+      "evidence_chain": "duke-medical-center-library-space-loss",
+      "type": "primary institutional case study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0300Z-O01",
+      "source_id": "S20261219T0300Z-S01",
+      "locator": "Methods and Table 4",
+      "evidence_kind": "repeat survey results",
+      "observation": "Very frequent use was reported by 11% before renovation, 34% in the early post-renovation survey and 13% in the one-year survey (n=565, 722 and 693).",
+      "interpretation": "An early spike in reports is not equivalent to a sustained rise; the later wave supplied a distinct check.",
+      "limits": "Different survey respondents rather than within-person changes. No causal separation of reopening and recruitment effects.",
+      "context": "Academic branch library renovation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "post-occupancy follow-up"
+      ],
+      "methods": [
+        "repeated cross-sectional survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Qualtrics"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0300Z-O02",
+      "source_id": "S20261219T0300Z-S01",
+      "locator": "Demographic Data and survey methods",
+      "evidence_kind": "repeat survey results",
+      "observation": "Undergraduates made up 50% of the pre-renovation sample and 88% at the one-year follow-up; graduate students changed from 43% to 10%.",
+      "interpretation": "The people supplying follow-up feedback changed, even though collection used a repeat survey; need-specific results may not carry over to the original audience.",
+      "limits": "No measurement of motivation for responding or guarantee every user group was reached.",
+      "context": "Academic branch library renovation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "checking sample comparability"
+      ],
+      "methods": [
+        "demographic comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Qualtrics"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0300Z-O03",
+      "source_id": "S20261219T0300Z-S02",
+      "locator": "The Project, Outcomes",
+      "evidence_kind": "firsthand organizational report",
+      "observation": "Staff used prior collection-use information for storage planning under a short deadline. They introduced scanned document delivery for older volumes while accommodating recurring retrieval trips and additional storage costs.",
+      "interpretation": "Maintaining apparent service after a change can depend on extra work elsewhere; a workflow report reveals this even without a longitudinal survey.",
+      "limits": "The paper reports the implementing team's assessment of patron experience; not a comparable follow-up or turnaround measurement.",
+      "context": "Medical library relocation and service adjustment",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "library space assessment"
+      ],
+      "activities": [
+        "service redesign assessment"
+      ],
+      "methods": [
+        "firsthand project account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "collection use records",
+        "desktop document delivery"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate outside academic libraries to a public venue that kept the same observational instrument after a real change, with a plan for unavailable or displaced users."
+}
