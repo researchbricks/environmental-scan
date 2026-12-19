@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1450Z",
+  "scheduled_for": "2026-12-19T14:50:00Z",
+  "recorded_at": "2026-12-19T14:51:53.499Z",
+  "note_path": "rounds/ongoing/2026-12-19/1450Z.md",
+  "status": "evidence",
+  "question": "What happens to timing, inclusion and reported activity when participants answer momentary surveys late?",
+  "queries": [
+    "experience sampling study participant interview snooze burden completed delayed responses timing daily diary participant feedback primary field study",
+    "ecological momentary assessment snooze answer timing study participants opportunity post hoc missed prompts qualitative participant study notification diary delay",
+    "\"Why Ecological Momentary Assessment Surveys Go Incomplete\" publisher DOI snooze timeout results authors"
+  ],
+  "screened": [
+    {
+      "candidate": "Wu et al., Why Ecological Momentary Assessment Surveys Go Incomplete",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9135175/",
+      "reason": "Indexed excerpt available, but full-text host requested a browser challenge, not pursued. Neither pooled categories nor estimates used."
+    },
+    {
+      "candidate": "Schneider et al., PubMed Central mirror",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739121/",
+      "reason": "Same work as publisher full text; no duplicate source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1450Z-S01",
+      "key": "doi:10.3389/fpsyg.2024.1503411",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1503411/full",
+      "title": "Do delayed responses introduce bias in ecological momentary assessment? Evidence from comparisons between self-reported and objective physical activity",
+      "type": "primary methods study",
+      "reporter_role": "Stefan Schneider and colleagues, survey and psychology researchers",
+      "published": "2025-01-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Full publisher text on protocol, delay models, activity comparison, error and limitations",
+      "access_limit": "Online panel sample; delay not randomized; thigh-worn device does not cover all movement",
+      "evidence_chain": "schneider-ema-delay-activity-study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1450Z-S02",
+      "key": "doi:10.1371/journal.pone.0318772",
+      "url": "https://backoffice.biblio.ugent.be/download/01JQ7TM1FNF8BM5MAXHWND7Z62/01JQ7TNASNJN91KGD566V2PC5Q",
+      "title": "Ecological momentary assessment of physical and eating behaviours: The WEALTH feasibility and optimisation study with recommendations for large-scale data collection",
+      "type": "primary methods study",
+      "reporter_role": "Marcel Janek and colleagues, physical behavior and feasibility-study researchers",
+      "published": "2025-02-11",
+      "accessed": "2026-12-19",
+      "scope_read": "Institution-hosted publisher PDF, procedures, compliance outcomes, recommendations and limitations",
+      "access_limit": "Small convenience sample; feedback interviews only in Germany and Czechia; recommended changes not trialed here",
+      "evidence_chain": "wealth-ema-feasibility-janek",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1450Z-O01",
+      "source_id": "S20261219T1450Z-S01",
+      "locator": "Results, likelihood and change in activity, Tables 2–4",
+      "evidence_kind": "observed comparison",
+      "observation": "Across the seven-day study of 339 people, participants were more likely to delay when physically more active and were less active when they eventually answered than at the prompt. Sleep and sensor non-wear periods were excluded.",
+      "interpretation": "The moment sampled and the moment of replying are different timestamps and may represent different activity contexts.",
+      "limits": "Observational delay choice, not a randomised comparison of notification policies; sensor misses some movement.",
+      "context": "Repeated in-situ reports on daily movement and routines",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "longitudinal methods research"
+      ],
+      "activities": [
+        "sampling",
+        "data alignment",
+        "measurement validation"
+      ],
+      "methods": [
+        "ecological momentary assessment",
+        "multilevel comparison"
+      ],
+      "frameworks_or_combinations": [
+        "wearable comparison and clock-aligned self-report"
+      ],
+      "tools": [
+        "activPAL"
+      ],
+      "signals": [
+        "response latency",
+        "selection effect"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1450Z-O02",
+      "source_id": "S20261219T1450Z-S01",
+      "locator": "Methods, question 3; Results Tables 5–7; limitations",
+      "evidence_kind": "observed comparison",
+      "observation": "The researchers compared answers with monitor readings for the period before each prompt, not the reply time. With prompts expiring after 15 minutes, they did not find evidence of an additional systematic shift in reported levels associated with delay, but found small increases in reporting noise for the primary five-minute window. The two-hour items showed little evidence of the latter effect.",
+      "interpretation": "Automatically discarding all short delays could remove useful responses and selectively omit active moments. This does not imply every construct or long delay can be treated alike.",
+      "limits": "Not an equivalence finding. Item windows were allocated, but delay itself was not randomized; threshold and results do not generalize to feelings or longer delays.",
+      "context": "Repeated in-situ reports on daily movement and routines",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "longitudinal methods research"
+      ],
+      "activities": [
+        "sampling",
+        "data alignment",
+        "measurement validation"
+      ],
+      "methods": [
+        "ecological momentary assessment",
+        "multilevel comparison"
+      ],
+      "frameworks_or_combinations": [
+        "wearable comparison and clock-aligned self-report"
+      ],
+      "tools": [
+        "activPAL"
+      ],
+      "signals": [
+        "reference coverage",
+        "small reporting error"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1450Z-O03",
+      "source_id": "S20261219T1450Z-S02",
+      "locator": "Procedures; compliance outcomes Table 1; protocol recommendations and limitations",
+      "evidence_kind": "pilot result and proposed design decision",
+      "observation": "A 52-person four-country pilot defined response rate by surveys started, not completed, and reported a median participant rate of 0.49. After participant feedback the team recommended extending expiry from eight to 15 minutes, but explicitly did not recommend snooze because it would move event-based answers further from their trigger.",
+      "interpretation": "This is a documented design trade-off, not evidence that the revised settings raised response quality. The definition of response must travel with the rate.",
+      "limits": "No before/after validation of revised settings; feedback from two countries, convenience sample, and different protocols across sites.",
+      "context": "Repeated in-situ reports on daily movement and routines",
+      "regions": [
+        "Czechia",
+        "France",
+        "Germany",
+        "Ireland"
+      ],
+      "languages": [
+        "English publication"
+      ],
+      "research_types": [
+        "longitudinal methods research"
+      ],
+      "activities": [
+        "protocol piloting",
+        "participant debrief",
+        "survey configuration"
+      ],
+      "methods": [
+        "ecological momentary assessment",
+        "structured interview"
+      ],
+      "frameworks_or_combinations": [
+        "time-triggered and event-triggered surveys with debrief"
+      ],
+      "tools": [
+        "HealthReact",
+        "Fitbit",
+        "R"
+      ],
+      "signals": [
+        "participant burden",
+        "proposed change",
+        "option not pursued"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a consented field experiment comparing notification rules that logs original event, delivery, start, completion and expiry separately, and checks whether recovered reports describe the intended event."
+}
