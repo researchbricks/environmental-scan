@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0310Z",
+  "scheduled_for": "2026-12-19T03:10:00Z",
+  "recorded_at": "2026-12-19T03:10:34.064Z",
+  "note_path": "rounds/ongoing/2026-12-19/0310Z.md",
+  "status": "evidence",
+  "question": "How do hotel room time studies change what counts as a comparable task when researchers use ordinary shifts or deliberately staged conditions?",
+  "queries": [
+    "hotel housekeeping time study room cleaning times work measurement observed hotel industry field study official report task variability",
+    "hotel housekeeping time study observed self reported staffing exceptions study hotel room cleaning time qualitative observations",
+    "\"hotel room cleaning\" \"3441\" stopwatch  housekeeping 2021 sample  variables rooms pdf download"
+  ],
+  "screened": [
+    {
+      "candidate": "Employee Productivity of Hotel Room Attendants",
+      "url": "https://doi.org/10.1080/15256480.2021.1881941",
+      "reason": "Useful observation/interview counterpoint, but not counted from abstract."
+    },
+    {
+      "candidate": "Spanish stopwatch study institutional full-text copy",
+      "url": "https://upcommons.upc.edu/server/api/core/bitstreams/bb29cd64-4640-4656-a548-fd71e393d490/content",
+      "reason": "Full-text copy used; same DOI as journal, counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0310Z-S01",
+      "key": "doi:10.3926/jiem.3441",
+      "url": "https://www.jiem.org/index.php/jiem/article/view/3441",
+      "title": "Hotel room cleaning: Time study and analysis of influential variables in a Spanish hotel",
+      "reporter_role": "Aguilar-Escobar and colleagues, industrial engineering researchers",
+      "published": "2021",
+      "scope_read": "Full text methods, Table 2, models and descriptive results",
+      "access_limit": "One hotel, uneven room-type cells, eight employees and irregular extras excluded from the modeled outcome",
+      "evidence_chain": "aguilar-escobar-spain-hotel-cleaning",
+      "type": "primary occupational task study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0310Z-S02",
+      "key": "https://www.dir.ca.gov/dosh/doshreg/Hotel-Housekeeping.CH-and-LA-Final-Report.pdf",
+      "url": "https://www.dir.ca.gov/dosh/doshreg/Hotel-Housekeeping.CH-and-LA-Final-Report.pdf",
+      "title": "Evaluation of Musculoskeletal Disorder Risk in Hotel Housekeeping Jobs",
+      "reporter_role": "S. F. Wiker and contributors, workplace task study team",
+      "published": null,
+      "scope_read": "Sections 3.1 and 4.3: design, contrast between work sampling and time study, staged conditions",
+      "access_limit": "Short structured experiment; no estimate of uninterrupted natural shift scheduling or observed injury effects",
+      "evidence_chain": "wiker-hotel-housekeeping-work-sampling",
+      "type": "primary occupational task study",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0310Z-O01",
+      "source_id": "S20261219T0310Z-S01",
+      "locator": "Methods and Table 2",
+      "evidence_kind": "primary methods and measurement",
+      "observation": "The Spanish field study timed 74 room cleans across eight housekeepers, including 35 ordinary stayovers and 36 checkouts, but only three stayovers with changes.",
+      "interpretation": "A total observation count can disguise a thin slice for a distinct work condition.",
+      "limits": "Single site; natural work mix rather than balanced experimental cells.",
+      "context": "Hotel housekeeping",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operations research",
+        "work study"
+      ],
+      "activities": [
+        "task measurement"
+      ],
+      "methods": [
+        "stopwatch field observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "stopwatch"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0310Z-O02",
+      "source_id": "S20261219T0310Z-S01",
+      "locator": "Model specification and results",
+      "evidence_kind": "primary methods and measurement",
+      "observation": "The analyzed total explicitly excluded irregular extras. Room category, cleaning type and rooms assigned were task-related predictors; the employee characteristics tested were not significant in the sample.",
+      "interpretation": "The model can answer a bounded task-time question but does not estimate whole-shift work or show worker characteristics never matter.",
+      "limits": "Observational data, rare activities outside the modeled outcome, few individual staff.",
+      "context": "Hotel housekeeping",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operations research",
+        "work study"
+      ],
+      "activities": [
+        "task measurement"
+      ],
+      "methods": [
+        "regression with task-level observations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "stopwatch"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0310Z-O03",
+      "source_id": "S20261219T0310Z-S02",
+      "locator": "§§3.1 and 4.3.1",
+      "evidence_kind": "primary methods and measurement",
+      "observation": "The sampled protocol varied room bed count, reset level and observed mess. Staff started on signals and waited if they finished before the allotted 30-minute block.",
+      "interpretation": "Staging permits comparable condition contrasts, but would create artificial transitions if treated as natural operations.",
+      "limits": "No estimate of real daily scheduling or breaks follows from researcher-imposed waits; room exposure modeling is not a measured injury outcome.",
+      "context": "Hotel housekeeping",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operations research",
+        "work study"
+      ],
+      "activities": [
+        "task measurement"
+      ],
+      "methods": [
+        "staged factorial work sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "video coding",
+        "timer"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a hospitality or other service study that compares a worker's account and administrative timestamps for the same exceptions, not just average task durations."
+}
