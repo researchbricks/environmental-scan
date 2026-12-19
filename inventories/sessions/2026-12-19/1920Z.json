@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1920Z",
+  "scheduled_for": "2026-12-19T19:20:00Z",
+  "recorded_at": "2026-12-19T19:21:34.983Z",
+  "note_path": "rounds/ongoing/2026-12-19/1920Z.md",
+  "status": "evidence",
+  "question": "When several translators inherit a timed intermediary file, what changes or annotations remain visible to the next person?",
+  "queries": [
+    "site:ata-chronicle.online audiovisual translation subtitling first person production",
+    "site:subtle-subtitlers.org subtitling practice interview workflow",
+    "site:abrat.ong.br tradução audiovisual legendagem experiência produção Brasil entrevista",
+    "subtitle template changes original video timing pivot template film subtitling practitioners investigated English pivot source subtitles error case interview research",
+    "legendagem tradução indireta template inglês estudo legendas erros português pesquisadores tradução audiovisual",
+    "Cheong Lim Relay translation as collaboration multilingual subtitling 2024 DOI 127",
+    "Dalli Squid Game pivot subtitling 10.47476 jat Turkish findings comparison English template not available",
+    "Jankowska using annotated pivot templates transfer culture specific references audio description annotations performance 10.1080/0907676X.2023.2281972 results"
+  ],
+  "screened": [
+    "The Subtle practitioner glossary and tips were entry points; guidance is not an implemented workflow and was not counted as evidence.",
+    "The Jankowska companion report adds methods context to the same research, not a counted replication. Proprietary subtitle templates and source video were not accessed."
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1920Z-S01",
+      "key": "doi:10.54754/incontext.v4i2.115",
+      "url": "https://benjamins.com/catalog/ic.4.2.115che",
+      "title": "Relay translation as collaboration: A case study of how multilingual subtitling for global streaming services showcases a new mode of collaborative translation",
+      "type": "peer-reviewed primary workflow case study",
+      "reporter_role": "Cheong Ho-Jeong and Lim Hyun-Kyung, researchers reporting an industry case",
+      "published": "2024-11-30",
+      "accessed": "2026-12-19",
+      "scope_read": "Public author-posted text, workflow, quality-control and annotations sections, especially §4.3–4.4; journal metadata",
+      "access_limit": "Vendor-side account; confidential intermediate files and title examples not available for verification. Does not measure receipt of changes or adoption rates.",
+      "evidence_chain": "cheong-lim-streaming-subtitle-vendor-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1920Z-S02",
+      "key": "doi:10.47476/jat.v7i1.2024.279",
+      "url": "https://jatjournal.org/index.php/jat/article/view/279",
+      "title": "Pivot Subtitling on Netflix: The Case of Squid Game",
+      "type": "peer-reviewed primary comparison of published subtitle versions",
+      "reporter_role": "Harun Dallı, audiovisual translation researcher and practitioner",
+      "published": "2024-09-03",
+      "accessed": "2026-12-19",
+      "scope_read": "Original abstract, article PDF comparison setup and address-term section on p. 11",
+      "access_limit": "The actual intermediary template was unavailable to the researcher. Published English subtitles served as a proxy; excerpts not a census of errors or audience testing.",
+      "evidence_chain": "dalli-squid-game-korean-english-turkish-pivot-analysis",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1920Z-S03",
+      "key": "doi:10.1080/0907676x.2023.2281972",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/0907676X.2023.2281972",
+      "title": "Using annotated pivot templates to transfer culture specific references in audio description: translators’ performance, strategies, and attitudes",
+      "type": "peer-reviewed primary task study",
+      "reporter_role": "Anna Jankowska, researcher reporting translation tasks, recordings and participant interviews",
+      "published": "2023",
+      "accessed": "2026-12-19",
+      "scope_read": "Original publisher abstract and methodological context in the author's open companion report",
+      "access_limit": "Six participants and five clips. Not a subtitle experiment or audience comprehension test; retention relative to reference list in template, not proof annotations alone caused an improvement.",
+      "evidence_chain": "jankowska-annotated-audio-description-pivot-task-study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1920Z-O01",
+      "source_id": "S20261219T1920Z-S01",
+      "locator": "§§4.3–4.4",
+      "evidence_kind": "reported vendor workflow and plausible revision paths",
+      "observation": "The interviewed workflow distinguishes a timed intermediary template from the released subtitles in its language. Revisions may follow a changed video or downstream quality checks identifying misunderstood annotations; the vendor reports informing local translators when the template changes.",
+      "interpretation": "Text fixes, timing changes due to a revised source, and client review feedback have different reasons and potentially different affected outputs. A notice of revision is not evidence that every copy was updated.",
+      "limits": "No confidential title files or actual delivery receipts available. Does not establish which path occurred for a specific external release.",
+      "context": "Multilingual streaming subtitle production",
+      "regions": [
+        "South Korea",
+        "International streaming"
+      ],
+      "languages": [
+        "English",
+        "Korean",
+        "multiple target languages"
+      ],
+      "research_types": [
+        "audiovisual translation research",
+        "production workflow research"
+      ],
+      "activities": [
+        "handoff timed material",
+        "notify downstream users"
+      ],
+      "methods": [
+        "workflow interview",
+        "document review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "timed subtitle templates",
+        "annotations"
+      ],
+      "signals": [
+        "version drift",
+        "notification versus receipt"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1920Z-O02",
+      "source_id": "S20261219T1920Z-S02",
+      "locator": "Article PDF p. 11, comparison setup and address terms",
+      "evidence_kind": "published subtitle comparison with proxy intermediary",
+      "observation": "The researcher compares Korean source dialogue with the Turkish release and commercially available English subtitles, which stand in for the inaccessible intermediary template. The analyzed address terms show differences in how relationships and respect are conveyed.",
+      "interpretation": "A public rendition is an imperfect witness to the handoff. A difference in published outputs cannot be confidently assigned to a particular translation stage if the intermediate text is unknown.",
+      "limits": "One title and selected language features. The exact timing or wording inherited by the Turkish subtitle maker was not inspectable for the examples.",
+      "context": "Korean–English–Turkish streaming subtitle analysis",
+      "regions": [
+        "South Korea",
+        "Türkiye"
+      ],
+      "languages": [
+        "Korean",
+        "English",
+        "Turkish"
+      ],
+      "research_types": [
+        "audiovisual translation research",
+        "production workflow research"
+      ],
+      "activities": [
+        "compare outputs",
+        "identify missing source version"
+      ],
+      "methods": [
+        "qualitative text comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public subtitle versions"
+      ],
+      "signals": [
+        "missing intermediate artifact",
+        "attribution limit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1920Z-O03",
+      "source_id": "S20261219T1920Z-S03",
+      "locator": "Publisher abstract: design, scripts and interviews",
+      "evidence_kind": "observed translation task outputs",
+      "observation": "Six participants translated five Spanish clips' audio descriptions into Polish using timed English intermediary templates with cultural references explained in annotations. On average their outputs transferred 94% of the cultural references present in the templates.",
+      "interpretation": "A well-described intermediate artifact can carry context into a downstream task, as a counterexample to treating all relay translation as inevitable loss. The denominator starts at the template, so the result cannot show what the template omitted.",
+      "limits": "Audio description is not subtitling. Small task study; no equivalent unannotated comparison identified in the published abstract or proof of audience comprehension.",
+      "context": "Spanish–English–Polish audio-description task",
+      "regions": [
+        "Spain",
+        "Poland"
+      ],
+      "languages": [
+        "Spanish",
+        "English",
+        "Polish"
+      ],
+      "research_types": [
+        "audiovisual translation research",
+        "production workflow research"
+      ],
+      "activities": [
+        "annotate cultural context",
+        "check downstream outputs"
+      ],
+      "methods": [
+        "timed translation task",
+        "screen recording",
+        "post-task interview"
+      ],
+      "frameworks_or_combinations": [
+        "artifact comparison and post-task interviews"
+      ],
+      "tools": [
+        "annotated template",
+        "audio-description scripts"
+      ],
+      "signals": [
+        "ordinary annotation workaround",
+        "bounded retention"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a multi-recipient creative workflow with a published old/new source diff and at least one recipient confirming which stage applied the update before delivery."
+}
