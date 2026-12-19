@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1500Z",
+  "scheduled_for": "2026-12-19T15:00:00Z",
+  "recorded_at": "2026-12-19T15:01:08.673Z",
+  "note_path": "rounds/ongoing/2026-12-19/1500Z.md",
+  "status": "evidence",
+  "question": "What do empirical legal researchers actually document about coverage and coding when using case-law databases?",
+  "queries": [
+    "empirical legal research published opinions selection bias compare court docket all cases reported opinions study unpublished decisions",
+    "administrative decisions sampling published unpublished court opinions representativeness dataset case outcomes trial court empirical study",
+    "Europe court judgments publication selection representative match court dockets full count published empirical Netherlands judicial decisions research Netherlands selective publication rechtspraak empirical",
+    "\"Tussen werkelijkheid en weergave\" Kostense resultaten 2025 dossiers rechtspraak verschillen",
+    "Boyd Kim Schlanger mapping iceberg 146 2020 published opinions PACER summary judgment filetype:pdf",
+    "Mapping the Iceberg Boyd Kim Schlanger 2020 PACER published opinions percentage summary judgment EEOC results"
+  ],
+  "screened": [
+    {
+      "candidate": "Kostense et al., Dutch court-file comparison",
+      "url": "https://research.vu.nl/en/publications/tussen-werkelijkheid-en-weergave-een-vergelijking-van-de-rechtswe/",
+      "reason": "Abstract and associated public discussion available, but full article PDF did not open. No result or coverage estimate inferred."
+    },
+    {
+      "candidate": "Boyd et al., Mapping the Iceberg",
+      "url": "https://repository.law.umich.edu/facarticles/2185/",
+      "reason": "University abstract read; public download did not render here. Kept for a later full methodological check instead of collecting from partial search text."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1500Z-S01",
+      "key": "doi:10.62355/ejels.25885",
+      "url": "https://publicera.kb.se/ejels/article/view/25885",
+      "title": "Methodological Accountability in Systematic Case Law Analysis: Insights from an Empirical Analysis in the Netherlands",
+      "type": "primary empirical methods research",
+      "reporter_role": "Paul Verbruggen and Lianne Wijntjens, legal researchers",
+      "published": "2025-01-29",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher record and Tilburg-hosted PDF sections 3.2–3.4 and 4.2–4.3 on review inclusion, search and coding",
+      "access_limit": "Review scoped to Dutch-language publications and Netherlands-affiliated authors; records reported methods, not all private practice",
+      "evidence_chain": "verbruggen-wijntjens-dutch-case-law-methods-review",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1500Z-S02",
+      "key": "doi:10.1007/s10610-021-09503-5",
+      "url": "https://link.springer.com/article/10.1007/s10610-021-09503-5",
+      "title": "Investigating sentence severity with judicial open data",
+      "type": "primary empirical methods research",
+      "reporter_role": "Pieter Hartel, Rolf van Wegberg and Mark van Staalduinen, study authors",
+      "published": "2022-02-18",
+      "accessed": "2026-12-19",
+      "scope_read": "Publisher full text, research data and Table 2, reliability methods and source-data limitations",
+      "access_limit": "Coverage based on historical counts and exclusions; 275-case check does not validate unavailable judgments",
+      "evidence_chain": "hartel-judicial-open-data-2015-2020",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1500Z-O01",
+      "source_id": "S20261219T1500Z-S01",
+      "locator": "Sections 3.2–3.4 and 4.2, collection and selection",
+      "evidence_kind": "reported empirical result",
+      "observation": "Of 105 Dutch-language publications using systematic case-law analysis, 83 used Rechtspraak.nl. The review identified 21 supplementing with subscription sources or journals, and nine seeking internal archive access or working with registries or law firms to address coverage.",
+      "interpretation": "Researchers use several different routes to improve coverage, not just better search terms. Additional corpora may still share the same selection mechanism.",
+      "limits": "Counts describe the authors’ defined sample and reported practice, not which workarounds eliminated bias or the current completeness of the portal.",
+      "context": "Systematic case-law collection and coding",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch-language studies",
+        "English publication"
+      ],
+      "research_types": [
+        "empirical legal research"
+      ],
+      "activities": [
+        "corpus selection",
+        "coding audit"
+      ],
+      "methods": [
+        "systematic review",
+        "content analysis"
+      ],
+      "frameworks_or_combinations": [
+        "search, screening and structured coding"
+      ],
+      "tools": [
+        "Google Scholar",
+        "WorldCat",
+        "LegalIntelligence",
+        "Excel"
+      ],
+      "signals": [
+        "coverage limit",
+        "alternative data access"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1500Z-O02",
+      "source_id": "S20261219T1500Z-S01",
+      "locator": "Sections 4.2–4.3, case inventories and coding",
+      "evidence_kind": "reported empirical result",
+      "observation": "Only 35 of the 105 studies provided an overview of cases selected. Of 57 studies identified as using a codebook, 27 let readers inspect it via an appendix, link or availability on request.",
+      "interpretation": "What was selected and how it was coded are different reproducibility artifacts. A public source is not equivalent to a recoverable selected set.",
+      "limits": "On-request availability is not the same as a successful retrieval. Absence from the article does not prove a record or codebook was never kept.",
+      "context": "Systematic case-law collection and coding",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch-language studies",
+        "English publication"
+      ],
+      "research_types": [
+        "empirical legal research"
+      ],
+      "activities": [
+        "corpus selection",
+        "coding audit"
+      ],
+      "methods": [
+        "systematic review",
+        "reporting audit"
+      ],
+      "frameworks_or_combinations": [
+        "search, screening and structured coding"
+      ],
+      "tools": [
+        "Google Scholar",
+        "WorldCat",
+        "LegalIntelligence",
+        "Excel"
+      ],
+      "signals": [
+        "reproducibility gap",
+        "missing documentation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T1500Z-O03",
+      "source_id": "S20261219T1500Z-S02",
+      "locator": "Case Study: Data, Table 2; Reliability; limitations",
+      "evidence_kind": "reported empirical result",
+      "observation": "The researchers began with 49,790 published district-court records for 2015–2020. After excluding 23,186 metadata-only records and 1,238 records concerning minors, they analyzed 25,366 complete adult records and manually checked automated coding on a 275-judgment sample stratified by court and year.",
+      "interpretation": "Stratified checks improve inspection of coding within the accessible corpus. They do not address who or what did not get published, or turn a metadata hit into analysable full text.",
+      "limits": "The study’s nationwide comparator has a broader scope than the filtered adult district-court set. This comparison is not a measured publication probability for eligible adult records.",
+      "context": "Systematic case-law collection and coding",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch case texts",
+        "English publication"
+      ],
+      "research_types": [
+        "empirical legal research"
+      ],
+      "activities": [
+        "corpus selection",
+        "coding audit"
+      ],
+      "methods": [
+        "automated coding",
+        "stratified manual audit"
+      ],
+      "frameworks_or_combinations": [
+        "automated extraction and hand checking"
+      ],
+      "tools": [
+        "Rechtspraak.nl",
+        "study coding program"
+      ],
+      "signals": [
+        "metadata-only access",
+        "coverage limit",
+        "existing verification method"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a matched opinion-and-court-file study with permission scope, source dates and the direction of changes in the estimates, without collecting identifiable case material."
+}
