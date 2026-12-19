@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0910Z",
+  "scheduled_for": "2026-12-19T09:10:00Z",
+  "recorded_at": "2026-12-19T09:10:52.536Z",
+  "note_path": "rounds/ongoing/2026-12-19/0910Z.md",
+  "status": "evidence",
+  "question": "What kind of disagreement signals that a crowd-mapped label was wrong, that its underlying condition changed, or that its reference is incomplete?",
+  "queries": [
+    "Humanitarian OpenStreetMap validation field check volunteer missing buildings mapping indigenous local knowledge missing maps Nepal MapSwipe interrater primary study disaster mapping quality",
+    "mapathon field validation comparison remotely mapped villages buildings unmapped false positives Tanzania OpenStreetMap study remote community ground truth"
+  ],
+  "screened": [
+    {
+      "candidate": "Humanitarian OSM Team quality guidance",
+      "reason": "Located as operating guidance, not a measured validation result; no current operational directions taken from it."
+    },
+    {
+      "candidate": "Glasgow repository copy of the Nepal paper",
+      "url": "https://eprints.gla.ac.uk/256081/",
+      "reason": "Same work, not an independent record."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0910Z-S01",
+      "key": "https://wrap.warwick.ac.uk/id/eprint/78701/",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/78701/",
+      "title": "Crowdsourced validation and updating of dynamic features in OpenStreetMap: An analysis of shelter mapping after the 2015 Nepal earthquake",
+      "type": "conference research study",
+      "reporter_role": "Anhorn, Herfort and Porto de Albuquerque, volunteer mapping evaluators",
+      "published": "2016-05",
+      "accessed": "2026-12-19",
+      "scope_read": "University repository version of record; abstract, validation methodology, time comparison and discussion",
+      "access_limit": "Historical remotely evaluated case; no scene or field verification carried out by the scan",
+      "evidence_chain": "anhorn-nepal-2015-dynamic-shelter-validation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0910Z-S02",
+      "key": "doi:10.3390/rs8100859",
+      "url": "https://www.mdpi.com/2072-4292/8/10/859",
+      "title": "The Tasks of the Crowd: A Typology of Tasks in Geographic Information Crowdsourcing and a Case Study in Humanitarian Mapping",
+      "type": "peer-reviewed methodological case study",
+      "reporter_role": "Geographic information researchers reporting a Missing Maps task evaluation",
+      "published": "2016",
+      "accessed": "2026-12-19",
+      "scope_read": "Study methods, reference production, agreement and discussion of task boundaries and reference limits",
+      "access_limit": "OSM is a bounded reference, not a complete on-the-ground census; no dataset rerun",
+      "evidence_chain": "tasks-of-the-crowd-missing-maps-classification-study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0910Z-O01",
+      "source_id": "S20261219T0910Z-S01",
+      "locator": "Validation methods and reported temporal results",
+      "evidence_kind": "reported repeated classification",
+      "observation": "The authors describe volunteers revisiting historic image-based shelter records and separating objects assessed as not shelters from records assigned an empty or closed status in later imagery.",
+      "interpretation": "A later status change should not be collapsed into an original error. The observation date matters for what a recipient can infer from a revised record.",
+      "limits": "Image dates and visual classifications bound the result. No present status, field census, or field verification of individual sites inferred.",
+      "context": "Historical Kathmandu-area mapping after the 2015 earthquake",
+      "regions": [
+        "Nepal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "crowdsourced mapping",
+        "data quality evaluation"
+      ],
+      "activities": [
+        "validating",
+        "tracking dated states"
+      ],
+      "methods": [
+        "repeated volunteer image review"
+      ],
+      "frameworks_or_combinations": [
+        "human review against dated evidence"
+      ],
+      "tools": [
+        "OpenStreetMap",
+        "historical imagery"
+      ],
+      "signals": [
+        "stale record",
+        "status ambiguity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T0910Z-O02",
+      "source_id": "S20261219T0910Z-S02",
+      "locator": "Methods, reference data; Discussion on false negatives",
+      "evidence_kind": "reported baseline choice and limitation",
+      "observation": "The Missing Maps evaluation used mapped roads, structures and settlements from OpenStreetMap to form its reference. The authors warn that incompleteness can make missed objects look like correct negatives, even if the studied area received experienced mapper review.",
+      "interpretation": "A reference derived from the production ecosystem can be useful but cannot certify coverage by itself. Keep reference provenance on any quality claim.",
+      "limits": "The degree of independent completeness was not established; reviewer validation may improve data without producing a census.",
+      "context": "Humanitarian map classification evaluation",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "crowdsourced mapping",
+        "data quality evaluation"
+      ],
+      "activities": [
+        "building a reference",
+        "evaluating omissions"
+      ],
+      "methods": [
+        "reference comparison",
+        "volunteer validation"
+      ],
+      "frameworks_or_combinations": [
+        "human review against dated evidence"
+      ],
+      "tools": [
+        "OpenStreetMap",
+        "image classification records"
+      ],
+      "signals": [
+        "reference gap",
+        "uncertain negatives"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0910Z-O03",
+      "source_id": "S20261219T0910Z-S02",
+      "locator": "Discussion on task difficulty and fragmentation",
+      "evidence_kind": "reported analysis and proposed mitigation",
+      "observation": "The study distinguishes pairwise volunteer agreement from external correctness and discusses cases where splitting an image into tasks removes contextual hints, such as a small road's connection to a larger network. Viewing surrounding area is discussed as a possible mitigation.",
+      "interpretation": "Agreement, access to context and correctness are different, especially when an isolated comparison task makes relevant information invisible.",
+      "limits": "The generalization of agreement as a difficulty indicator and the impact of the proposed interface change are not established across contexts.",
+      "context": "Crowdsourced remote map review of segmented imagery",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "crowdsourced mapping",
+        "data quality evaluation"
+      ],
+      "activities": [
+        "task design",
+        "assessing disagreement"
+      ],
+      "methods": [
+        "volunteer pair agreement",
+        "task-level analysis"
+      ],
+      "frameworks_or_combinations": [
+        "human review against dated evidence"
+      ],
+      "tools": [
+        "image tiles",
+        "review records"
+      ],
+      "signals": [
+        "lost context",
+        "proposed refinement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a project with an explicitly independent local reference and a record of what mappers corrected, retained as uncertain, or rejected."
+}
