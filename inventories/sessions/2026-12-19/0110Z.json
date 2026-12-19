@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0110Z",
+  "scheduled_for": "2026-12-19T01:10:00Z",
+  "recorded_at": "2026-12-19T01:10:55.317Z",
+  "note_path": "rounds/ongoing/2026-12-19/0110Z.md",
+  "status": "evidence",
+  "question": "How do commissioned evaluators distinguish a reported change, an externally checked claim, a claim left unresolved, and a check they never undertook?",
+  "queries": [
+    "outcome harvesting substantiation independently verified disputed excluded outcome evaluation actual outcome harvest validation case report failed",
+    "cosecha de alcances verificación substanciación resultados evaluación informe casos resultados descartados organización",
+    "\"outcome harvesting\" \"substantiated\" \"not substantiated\" evaluation report independent selected outcomes pdf organization",
+    "\"outcome harvesting\" \"removed\" \"outcomes\" \"substantiation\" evaluation final pdf",
+    "\"No News is Bad News\" \"Internal Mid-Term Evaluation Pakistan\" filetype:pdf Free Press Unlimited outcome"
+  ],
+  "screened": [
+    {
+      "candidate": "Pakistan mid-term review catalogue",
+      "url": "https://commbox.org/document/no-news-is-bad-news-programme-internal-mid-term-evaluation-pakistan",
+      "reason": "Catalogue describes public redactions; full original text not inspected for this record."
+    },
+    {
+      "candidate": "Spanish Cosecha de alcances overview",
+      "url": "https://www.betterevaluation.org/es/methods-approaches/approaches/cosecha-de-alcances",
+      "reason": "Method definition only, not a counted instance of actual commissioning."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0110Z-S01",
+      "key": "https://www.terrainstitute.org/pdf/Mozambique/DfID%20Evaluation%20of%20iTC-Annexes.pdf",
+      "url": "https://www.terrainstitute.org/pdf/Mozambique/DfID%20Evaluation%20of%20iTC-Annexes.pdf",
+      "title": "Evaluation of iTC: annexes to the EDG final report",
+      "type": "primary commissioned evaluation annex",
+      "reporter_role": "EDG evaluation team, describing its sampling, interviews and judgement decisions",
+      "published": "2013",
+      "accessed": "2026-12-19",
+      "scope_read": "Sampling and verification discussion, pp. 188–190; beginning of Annex 7",
+      "access_limit": "No independent recoding or site audit; historical contract-level scope",
+      "evidence_chain": "edg-itc-mozambique-2013",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0110Z-S02",
+      "key": "https://www.smc.global/wp-content/uploads/documents/6E4AB3CE-CB6C-4C4E-8C58-935ACD95417B/document.pdf",
+      "url": "https://www.smc.global/wp-content/uploads/documents/6E4AB3CE-CB6C-4C4E-8C58-935ACD95417B/document.pdf",
+      "title": "Harvesting Outcomes on Societal Level: A Learning Review of results 2017–2019 from five organisations supported by SMC",
+      "type": "primary commissioned learning review",
+      "reporter_role": "SMC report author, gathering evidence from partner and programme staff",
+      "published": "2020-04-26",
+      "accessed": "2026-12-19",
+      "scope_read": "Introduction and §§2.1–2.2, scope, selection and review sequence",
+      "access_limit": "Internal validation only by remit; no later external verification inspected",
+      "evidence_chain": "smc-five-organisations-2020-outcome-harvest",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0110Z-O01",
+      "source_id": "S20261219T0110Z-S01",
+      "locator": "pp. 188–190: field sampling and follow-up",
+      "evidence_kind": "documented sampling and new evidence",
+      "observation": "The team started from service-provider reports, visited 29 of 79 communities across the 13 studied contracts and derived 63 outcomes. Community conversations sometimes added outcomes not present in the provider reports.",
+      "interpretation": "Recipients can supplement the original evidence rather than merely endorse or reject it.",
+      "limits": "Site selection and directed questioning mean the harvest is not an exhaustive outcome inventory.",
+      "context": "Commissioned programme evaluation and learning",
+      "regions": [
+        "Mozambique"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation"
+      ],
+      "activities": [
+        "evaluation fieldwork"
+      ],
+      "methods": [
+        "field interviews",
+        "report review"
+      ],
+      "frameworks_or_combinations": [
+        "outcome harvesting"
+      ],
+      "tools": [
+        "reports",
+        "interview notes"
+      ],
+      "signals": [
+        "newly elicited evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0110Z-O02",
+      "source_id": "S20261219T0110Z-S01",
+      "locator": "p. 190: unsubstantiated outcomes and method limits",
+      "evidence_kind": "reported unresolved outcome disposition",
+      "observation": "The evaluators report marking some provider-reported outcomes as unsubstantiated after field checks, less than one-tenth of those harvested. They also abandoned a proposed independent duplicate harvest at the same sites for time and resource reasons, while exchanging coded examples among colleagues.",
+      "interpretation": "Unsubstantiated is not disproven. A colleague reviewing codes is not a second independently gathered harvest.",
+      "limits": "No exact count inferred from the fraction; unclear how many disputed items an independent team would have discovered.",
+      "context": "Commissioned programme evaluation and learning",
+      "regions": [
+        "Mozambique"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation"
+      ],
+      "activities": [
+        "verification and coding"
+      ],
+      "methods": [
+        "community verification",
+        "colleague review"
+      ],
+      "frameworks_or_combinations": [
+        "outcome harvesting"
+      ],
+      "tools": [
+        "reports",
+        "interview notes"
+      ],
+      "signals": [
+        "unsubstantiated",
+        "foregone replication"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261219T0110Z-O03",
+      "source_id": "S20261219T0110Z-S02",
+      "locator": "Scope, pp. 5–7",
+      "evidence_kind": "documented commissioning boundary",
+      "observation": "The review selected five cooperating organisations using an explicitly appreciative approach and searched for changes at societal or systems levels, not local results. It focused on outcomes dated 2017–2019 even where earlier work may have contributed.",
+      "interpretation": "Decisions about what counts create deliberate omissions, not zero change in the excluded domain.",
+      "limits": "Not a representative set of organisations or a comprehensive search for adverse outcomes.",
+      "context": "Commissioned programme evaluation and learning",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation"
+      ],
+      "activities": [
+        "commissioning and sampling"
+      ],
+      "methods": [
+        "purposive selection",
+        "scope definition"
+      ],
+      "frameworks_or_combinations": [
+        "outcome harvesting"
+      ],
+      "tools": [
+        "reports",
+        "interview notes"
+      ],
+      "signals": [
+        "explicit exclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261219T0110Z-O04",
+      "source_id": "S20261219T0110Z-S02",
+      "locator": "§2.2 drafting and substantiation footnote, p. 7",
+      "evidence_kind": "reported validation procedure and omitted check",
+      "observation": "Partner and programme staff supplied examples; evaluators iterated descriptions with respondents in writing and supplemented them with documents. The report calls these checked internally, but says independent third-party substantiation was outside the assignment.",
+      "interpretation": "Record respondent confirmation separately from independent result corroboration. Written back-and-forth is still a useful opportunity to clarify meaning.",
+      "limits": "No external substantiation result follows, and a plausible contribution is not causal attribution.",
+      "context": "Commissioned programme evaluation and learning",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme evaluation"
+      ],
+      "activities": [
+        "validation and drafting"
+      ],
+      "methods": [
+        "interviews",
+        "document review",
+        "written member review"
+      ],
+      "frameworks_or_combinations": [
+        "outcome harvesting"
+      ],
+      "tools": [
+        "reports",
+        "interview notes"
+      ],
+      "signals": [
+        "non-independent corroboration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a non-English commissioned evaluation that publishes the commissioning brief and an anonymised disagreement between the recipient and the independent reviewer, plus how the report represented it."
+}
