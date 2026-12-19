@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1000Z",
+  "scheduled_for": "2026-12-19T10:00:00Z",
+  "recorded_at": "2026-12-19T10:01:21.094Z",
+  "note_path": "rounds/ongoing/2026-12-19/1000Z.md",
+  "status": "evidence",
+  "question": "When is a secondary timing record enough to restore a value, and when can it only disprove the recorded value?",
+  "queries": [
+    "speedrunning moderators timing record verification community case discrepancy timing rules video split load time interviews academic speedrunning leaderboard verification",
+    "competitive puzzle solving community records verification World Cube Association incident timer reconstruction rule video trial report",
+    "chess puzzle tournament volunteer moderators adjudication historical record scoring community archive correction",
+    "World Cube Association incident unable to confirm video evidence timer reset result not accepted video speedcubing incident"
+  ],
+  "screened": [
+    {
+      "candidate": "WCA quarterly digest and adjacent display-scorecard cases",
+      "reason": "Overlapping examples or common reporting chain; not counted as independent confirmation."
+    },
+    {
+      "candidate": "Speedrun.com and chess scoring venues",
+      "reason": "Exploratory starting points; no unrelated policy or community timing technique treated as study evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1000Z-S01",
+      "key": "https://www.worldcubeassociation.org/incidents/72",
+      "url": "https://www.worldcubeassociation.org/incidents/72",
+      "title": "Timer was reset before the result was recorded (only video evidence showing the display was available)",
+      "type": "public governing body incident record",
+      "reporter_role": "World Cube Association Regulations Committee, reporting historical rulings",
+      "published": "2022-11-25",
+      "accessed": "2026-12-19",
+      "scope_read": "Public incident description, resolution and exception scope",
+      "access_limit": "Committee summary; footage and original time sheets not inspected; no current-rule guidance inferred",
+      "evidence_chain": "wca-incident-72-secondary-display-time",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1000Z-S02",
+      "key": "https://www.worldcubeassociation.org/incidents/152",
+      "url": "https://www.worldcubeassociation.org/incidents/152",
+      "title": "Judge did not reset timer and recorded the previous competitor's time",
+      "type": "public governing body incident record",
+      "reporter_role": "World Cube Association Regulations Committee, reporting historical ruling",
+      "published": "2025-03-29",
+      "accessed": "2026-12-19",
+      "scope_read": "Public incident description and resolution, including next-step discussion",
+      "access_limit": "Committee account only; primary footage and other participant details not used",
+      "evidence_chain": "wca-incident-152-stale-previous-time",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1000Z-O01",
+      "source_id": "S20261219T1000Z-S01",
+      "context": "Competition record verification in speedcubing",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led verification",
+        "record reconciliation"
+      ],
+      "frameworks_or_combinations": [
+        "human adjudication of measurement records"
+      ],
+      "technology_maturity": "established",
+      "locator": "Incident description and resolution",
+      "evidence_kind": "documented adjudication",
+      "observation": "The timer was reset before the scorecard was complete. A recording showed the secondary display during the attempt, not the timer itself. The committee reported accepting the displayed result where the display had remained clearly visible and functioning.",
+      "interpretation": "A secondary representation can recover a value when it can be connected to the same observation and its continuity can be checked.",
+      "limits": "A bounded committee ruling, not blanket equivalence between a display and timer or proof that the video was checked independently by the scan.",
+      "regions": [],
+      "activities": [
+        "recovering a missing value",
+        "validating secondary evidence"
+      ],
+      "methods": [
+        "video review",
+        "source comparison"
+      ],
+      "tools": [
+        "timer",
+        "secondary display",
+        "scorecard"
+      ],
+      "signals": [
+        "successful bounded workaround"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1000Z-O02",
+      "source_id": "S20261219T1000Z-S02",
+      "context": "Competition record verification in speedcubing",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led verification",
+        "record reconciliation"
+      ],
+      "frameworks_or_combinations": [
+        "human adjudication of measurement records"
+      ],
+      "technology_maturity": "established",
+      "locator": "Incident description and resolution, first paragraph",
+      "evidence_kind": "documented adjudication",
+      "observation": "A previous reading remained displayed and was entered for the next attempt. The committee says video confirmed a discrepancy but did not establish the exact time; the result was invalidated rather than replaced with an estimate.",
+      "interpretation": "Evidence can falsify the association between value and event without supplying the true value. Preserve distinct states for invalid and unknown.",
+      "limits": "One reported case, no verified replacement timing, and no participant details or original evidence used.",
+      "regions": [
+        "Brazil"
+      ],
+      "activities": [
+        "checking the record",
+        "rejecting unsupported value"
+      ],
+      "methods": [
+        "video review",
+        "source attribution check"
+      ],
+      "tools": [
+        "timer",
+        "scorecard",
+        "video"
+      ],
+      "signals": [
+        "stale reading",
+        "unrecoverable exact value"
+      ],
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1000Z-O03",
+      "source_id": "S20261219T1000Z-S02",
+      "context": "Competition record verification in speedcubing",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led verification",
+        "record reconciliation"
+      ],
+      "frameworks_or_combinations": [
+        "human adjudication of measurement records"
+      ],
+      "technology_maturity": "established",
+      "locator": "Incident description and resolution, second paragraph",
+      "evidence_kind": "retrospective procedural explanation",
+      "observation": "The committee distinguishes the decision made after the discrepancy surfaced from a potential extra attempt had the problem been discovered earlier, and assigns timer readiness responsibility to the judge.",
+      "interpretation": "When a problem is discovered can affect whether a direct observation can be repeated or only marked unresolved.",
+      "limits": "The alternative is retrospective and conditional, not a second actual outcome or a statement of current rules.",
+      "regions": [
+        "Brazil"
+      ],
+      "activities": [
+        "adjudicating late evidence",
+        "assigning responsibility"
+      ],
+      "methods": [
+        "incident review"
+      ],
+      "tools": [
+        "incident log"
+      ],
+      "signals": [
+        "time-bound verification opportunity"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an analogous case outside competition timing where a digital record was rejected without finding an authoritative replacement, and note who could close the discrepancy."
+}
