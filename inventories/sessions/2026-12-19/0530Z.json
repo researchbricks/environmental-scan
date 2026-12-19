@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T0530Z",
+  "scheduled_for": "2026-12-19T05:30:00Z",
+  "recorded_at": "2026-12-19T05:30:50.275Z",
+  "note_path": "rounds/ongoing/2026-12-19/0530Z.md",
+  "status": "evidence",
+  "question": "How do researchers reuse a cooperative’s operational records, and what work is only explained in interviews or meetings?",
+  "queries": [
+    "cooperativa investigación participativa registros contabilidad trabajo entrevistas cooperativas estudio caso control gestión registros dialógica España Argentina cooperativas trabajadores",
+    "\"Lo comunitario no es precario\" \"XUBIO\" pdf scielo sustenabilidad capital social La Comunitaria"
+  ],
+  "screened": [
+    {
+      "candidate": "Factorial project PDF",
+      "reason": "Same case project as UNGS account; not independent."
+    },
+    {
+      "candidate": "Horizontal management in Argentine software cooperatives",
+      "reason": "Separate role and governance comparison; not read in enough context to count."
+    },
+    {
+      "candidate": "SciELO copy of Fernández article",
+      "reason": "Initial open failed; journal-hosted PDF sections supplied the same work, counted once."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T0530Z-S01",
+      "key": "doi:10.29092/uacm.v22i58.1187",
+      "url": "https://andamios.uacm.edu.mx/index.php/andamios/es/article/download/1187/2532/4100?inline=1",
+      "title": "Lo comunitario no es precario",
+      "reporter_role": "Clarisa Fernández, researcher interviewing staff and analysing cooperative records",
+      "published": "2025",
+      "scope_read": "Accounting implementation, cost centres and graph 2, pp. 188–190",
+      "access_limit": "One organization, two linked activities selected for the figure and seven calendar months of data",
+      "evidence_chain": "la-comunitaria-cost-center-case",
+      "type": "primary cooperative fieldwork account",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T0530Z-S02",
+      "key": "https://vinculaciones-ico.ungs.edu.ar/autoregulacion-cooperativa/",
+      "url": "https://vinculaciones-ico.ungs.edu.ar/autoregulacion-cooperativa/",
+      "title": "Alcances y desafíos de la autorregulación en las cooperativas",
+      "reporter_role": "UNGS and Factorial cooperative project team and research director",
+      "published": null,
+      "scope_read": "Methods and concrete examples of attendance recording, assemblies and peer adjustment",
+      "access_limit": "Institutional project account; pooled examples not attributable to all case sites and no measured long-run effect",
+      "evidence_chain": "ungs-factorial-worker-cooperative-autorregulacion",
+      "type": "primary cooperative fieldwork account",
+      "accessed": "2026-12-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T0530Z-O01",
+      "source_id": "S20261219T0530Z-S01",
+      "locator": "pp. 188–189: accounting system introduction",
+      "evidence_kind": "primary organisational case evidence",
+      "observation": "The researcher describes a gap in systematic economic records. In 2024 the cooperative began recording invoices, purchasing and inputs centrally; the accountant advised and trained members who entered records each month.",
+      "interpretation": "A usable ledger reflects both tool changes and allocated recordkeeping work.",
+      "limits": "One practitioner setting observed qualitatively; no measured effect of software alone.",
+      "context": "Worker cooperative operational decisions",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "organisation studies",
+        "cooperative field research"
+      ],
+      "activities": [
+        "introducing repeatable records"
+      ],
+      "methods": [
+        "interviews and field notes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "XUBIO"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0530Z-O02",
+      "source_id": "S20261219T0530Z-S01",
+      "locator": "pp. 189–190: Graph 2 and caveats",
+      "evidence_kind": "primary organisational case evidence",
+      "observation": "The author used an October 2024 to April 2025 export, combining dairy and freight cost centres because they operate together while excluding a third. The report treats the interval as preliminary.",
+      "interpretation": "The receiving researcher uses a defined record and documents why the analytical boundary differs from the ledger’s divisions.",
+      "limits": "Partial window and linked activities do not establish persistent profitability or what happened before the record began.",
+      "context": "Worker cooperative operational decisions",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "organisation studies",
+        "cooperative field research"
+      ],
+      "activities": [
+        "reusing operational records"
+      ],
+      "methods": [
+        "case-specific extract and descriptive chart"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "cost-centre extract"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T0530Z-O03",
+      "source_id": "S20261219T0530Z-S02",
+      "locator": "Work on norms, conflict and solutions",
+      "evidence_kind": "primary organisational case evidence",
+      "observation": "The UNGS/Factorial study used interviews and observations alongside forms and other documents. The director reports some cooperatives recorded attendance formally yet used peer discussion and flexible arrangements to make up missed time, with assemblies used for discussion.",
+      "interpretation": "An attendance record may verify time registered without explaining how the group handled an exception; ordinary conversation can be part of the actual process.",
+      "limits": "The public account synthesizes examples across sites; recommendations and approvals are not an audit of every exception.",
+      "context": "Worker cooperative operational decisions",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "organisation studies",
+        "cooperative field research"
+      ],
+      "activities": [
+        "understanding response to attendance exceptions"
+      ],
+      "methods": [
+        "interview and observation alongside documentary checks"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "attendance forms",
+        "assembly discussion"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a case with a recipient rechecking a disputed decision against both an ordinary spreadsheet or minutes and an account of the undocumented exception."
+}
