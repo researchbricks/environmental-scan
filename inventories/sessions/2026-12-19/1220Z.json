@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261219T1220Z",
+  "scheduled_for": "2026-12-19T12:20:00Z",
+  "recorded_at": "2026-12-19T12:21:28.725Z",
+  "note_path": "rounds/ongoing/2026-12-19/1220Z.md",
+  "status": "evidence",
+  "question": "When researchers check operational food-waste records, what does the comparison validate and what can still be missed?",
+  "queries": [
+    "restaurant kitchen food waste staff records compared direct weighing validation study underreporting observational",
+    "commercial kitchens food waste measurement staff self reporting researcher independent weighing comparison study missed waste",
+    "food waste kitchen staff can measure reliable direct weighing validation agreement observational Leverenz Australia Campbell",
+    "\"Mapping pre-consumer food waste\" Jayasekara repository pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Towards a Baseline for Food-Waste Quantification in the Hospitality Sector",
+      "url": "https://www.mdpi.com/2071-1050/11/13/3541",
+      "reason": "Useful on days and sampling precision; not read as a same-site independent check in this slot."
+    },
+    {
+      "candidate": "Surveys and Diaries and Scales, Oh My!",
+      "url": "https://www.mdpi.com/2071-1050/16/3/968",
+      "reason": "Household diary comparison is outside the staff records question."
+    },
+    {
+      "candidate": "Finnish monitoring study",
+      "url": "https://doi.org/10.1016/j.wasman.2019.07.028",
+      "reason": "Alternative lead on staff workload; abstract alone not counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261219T1220Z-S01",
+      "key": "doi:10.1016/j.resconrec.2025.108689",
+      "url": "https://pub.epsilon.slu.se/38907/1/leverenz-d-et-al-20251120.pdf",
+      "title": "How accurate are food waste tracking systems? Insights from healthcare and hotel kitchens",
+      "type": "primary field study",
+      "reporter_role": "Leverenz, Flores and Eriksson, university research team",
+      "published": "2025-11-13",
+      "accessed": "2026-12-19",
+      "scope_read": "Methods §2.1 and coverage indicators; results and discussion §4.1–4.4, Figs. 5–6; competing interests",
+      "access_limit": "Nonconcurrent periods; only complete staff days retained for comparison; small sample; one author helped develop the software.",
+      "evidence_chain": "leverenz-food-waste-tracking-4-kitchens",
+      "related_ids": []
+    },
+    {
+      "id": "S20261219T1220Z-S02",
+      "key": "doi:10.1016/j.jclepro.2023.139978",
+      "url": "https://hdl.handle.net/2440/145491",
+      "title": "Mapping pre-consumer food waste in quick service restaurants on a university campus: Two Australian case studies",
+      "type": "primary field study",
+      "reporter_role": "Jayasekara et al., university and food-waste research team",
+      "published": "2023-12-07",
+      "accessed": "2026-12-19",
+      "scope_read": "Published version in Adelaide repository: methods §§2.3–2.7 and Fig. 1; results Table 2 and §3.9; conclusion",
+      "access_limit": "Two willing outlets on one campus; short sequential audits; confidential raw data; not a validation of waste after consumption.",
+      "evidence_chain": "jayasekara-preconsumer-audit-australia-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261219T1220Z-O01",
+      "source_id": "S20261219T1220Z-S01",
+      "locator": "§2.1; §4.1 and §4.4",
+      "evidence_kind": "measurement comparison",
+      "observation": "Across four kitchens, staff used the system for at least 21 days before a separate six-day researcher phase with the same system. Staff-phase measurements were lower at three sites; one healthcare kitchen's daily average was about 1% below its comparison phase.",
+      "interpretation": "An intensive reference check can reveal site-specific divergence even with the same equipment; the near-match argues against a single correction for all sites.",
+      "limits": "No simultaneous measurements of the same waste. Complete days were selected for formal comparison, and remaining day or observer effects cannot be separated completely.",
+      "context": "Three kitchens of one healthcare company and one hotel breakfast operation.",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "staggered field comparison"
+      ],
+      "activities": [
+        "data quality",
+        "measurement"
+      ],
+      "methods": [
+        "independent reference phase",
+        "direct weighing"
+      ],
+      "frameworks_or_combinations": [
+        "staff reporting then researcher measurement"
+      ],
+      "tools": [
+        "food waste tracking system",
+        "scale"
+      ],
+      "signals": [
+        "measurement gap",
+        "successful existing use"
+      ],
+      "technology_maturity": "measured pilot",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261219T1220Z-O02",
+      "source_id": "S20261219T1220Z-S01",
+      "locator": "Coverage indicators; §4.1 and §4.3",
+      "evidence_kind": "in-sample association",
+      "observation": "Entry frequency and menu-item coverage were associated with observed discrepancies within this sample. The authors report that narrow intervals could coexist with a substantially lower staff-phase mean.",
+      "interpretation": "Coverage can flag records for review, but precision is not a substitute for checking whether capture was complete.",
+      "limits": "No out-of-sample validation of a correction formula. Workload and shift changes were discussed as explanations, not separately manipulated or quantified causes.",
+      "context": "Same four institutional kitchens.",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field validation"
+      ],
+      "activities": [
+        "quality control",
+        "comparison"
+      ],
+      "methods": [
+        "completeness checks",
+        "in-sample modelling"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostics with external check"
+      ],
+      "tools": [
+        "food waste tracking system",
+        "menu roster"
+      ],
+      "signals": [
+        "coverage gap",
+        "false precision"
+      ],
+      "technology_maturity": "evaluated diagnostic",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261219T1220Z-O03",
+      "source_id": "S20261219T1220Z-S02",
+      "locator": "Fig. 1 and §§2.5–2.7; §3.9",
+      "evidence_kind": "observed practice and bounded corroboration",
+      "observation": "At two campus food outlets, staff sorted waste, and a research student checked sorting and measured the collections. The student also observed kitchen practices and interviewed each owner-manager; about half of reported practices were corroborated by observation, with not observed separately coded.",
+      "interpretation": "A low-tech split between staff separation and researcher checks can support an audit. The person weighing elsewhere can miss work that the checklist is meant to verify.",
+      "limits": "Two short audits, no observer at every moment, and pre-consumer waste only. Unseen practice is not noncompliance. No ongoing business adoption shown.",
+      "context": "Two Australian campus quick-service outlets, each audited for two weeks.",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational case study"
+      ],
+      "activities": [
+        "observation",
+        "collection",
+        "validation"
+      ],
+      "methods": [
+        "direct weighing",
+        "structured interview",
+        "observation checklist"
+      ],
+      "frameworks_or_combinations": [
+        "staff sorting plus independent recording"
+      ],
+      "tools": [
+        "labelled containers",
+        "scale",
+        "paper observation form"
+      ],
+      "signals": [
+        "existing solution",
+        "visibility gap"
+      ],
+      "technology_maturity": "demonstrated research workflow",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a repeated field audit with overlapping observers on the same events, preferably in a different sector with work that routinely occurs out of view."
+}
