@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0320Z",
+  "scheduled_for": "2026-12-20T03:20:00Z",
+  "recorded_at": "2026-12-20T03:21:03.857Z",
+  "note_path": "rounds/ongoing/2026-12-20/0320Z.md",
+  "status": "evidence",
+  "question": "Open-ended: no question at entry. Followed a debate about how an accurately measured local extreme should be labelled.",
+  "queries": [
+    "forum observateurs météo amateurs station carnet entretien observations forum infoclimat",
+    "foro estaciones meteorológicas observadores aficionados datos red meteoclimatic experiencia observación",
+    "Meteoclimatic certificación estaciones sello calidad representatividad emplazamiento polos de frio condiciones"
+  ],
+  "screened": [
+    {
+      "candidate": "Meteoclimatic updated installation standards",
+      "url": "https://audit.meteoclimatic.net/index.php/topic,1849.0.html",
+      "reason": "Read audit administrator's sensor and installation notice linked by the wiki. Same governing network and corroborates dimension-specific requirements, not an independent effectiveness test."
+    },
+    {
+      "candidate": "Observateur benevol meteo-france",
+      "url": "https://forums.infoclimat.fr/f/topic/16312-observateur-benevol-meteo-france/",
+      "reason": "Different national volunteer arrangement; search led to a paper/online reporting lead, not used as evidence on Spanish microclimate station scope."
+    },
+    {
+      "candidate": "Estaciones meteorológicas y datos de dudosa calidad en España",
+      "url": "https://foro.tiempo.com/estaciones-meteorologicas-y-datos-de-dudosa-calidad-en-espana-t147580.0.html",
+      "reason": "Related discussion on changing surroundings; no independent validation or paired station measurements supplied in the screened material."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0320Z-S01",
+      "key": "https://foro.tiempo.com/polos-de-frio-2017-2018-t148475.660.html",
+      "url": "https://foro.tiempo.com/polos-de-frio-2017-2018-t148475.660.html",
+      "title": "Polos de frío, 2017–2018, page 56",
+      "type": "professional and enthusiast forum discussion",
+      "reporter_role": "Spanish weather observers and forum contributors debating observation scope",
+      "published": "2018-01-08",
+      "accessed": "2026-12-20",
+      "scope_read": "Public thread page; posts around #661, #664–669, including replies and competing explanations",
+      "access_limit": "No independent verification of readings or station siting, no identities inferred beyond forum roles",
+      "evidence_chain": "meteored-polos-frio-2018-forum",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0320Z-S02",
+      "key": "https://wiki.meteoclimatic.net/wiki/Auditor%C3%ADas_de_estaciones",
+      "url": "https://wiki.meteoclimatic.net/wiki/Auditor%C3%ADas_de_estaciones",
+      "title": "Auditorías de estaciones",
+      "type": "network governance and quality documentation",
+      "reporter_role": "Meteoclimatic volunteer-station network documenting its own badge and installation audit",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Badge types and limits, audit photography and re-audit sections; checked linked audit administrator's July 2025 standards",
+      "access_limit": "Rules and guidance, not sampled outcomes; wiki last edited 2026-01-14 and defers to the audit forum on discrepancies",
+      "evidence_chain": "meteoclimatic-network-station-audit",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0320Z-O01",
+      "source_id": "S20261220T0320Z-S01",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "citizen science",
+        "field observation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Posts around #661, #664–667",
+      "evidence_kind": "documented professional debate",
+      "observation": "One observer argued that stations in depressions and waterways could meet requirements while describing an intentionally narrow cold pocket. Replies questioned the assumption that this divides amateur and official networks, and one participant argued all readings are point-specific. Another credited the debates with more detailed descriptions of siting, instruments and enclosures.",
+      "interpretation": "The target footprint of a measurement and the purpose for selecting the spot are separate from compliance.",
+      "limits": "A debate on one historical page, not an instrument or network comparison. No general coverage claim verified.",
+      "context": "Peer weather observation forum, Spanish cold pockets",
+      "activities": [
+        "site selection",
+        "peer review",
+        "siting documentation"
+      ],
+      "methods": [
+        "point observation",
+        "peer discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "weather station",
+        "public forum"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0320Z-O02",
+      "source_id": "S20261220T0320Z-S01",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "citizen science",
+        "field observation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Posts #668–669",
+      "evidence_kind": "reported concern and attempted corroboration",
+      "observation": "A contributor wondered whether a logger might be buried in snow. A reply supplied a webcam image from another location as context rather than a direct inspection of that logger.",
+      "interpretation": "Related imagery can explain why a concern was raised without proving the source station's condition.",
+      "limits": "No inspection or sensor outcome verified from the page; no reading validity inferred.",
+      "context": "A winter observation exchange online",
+      "activities": [
+        "field equipment monitoring",
+        "triage"
+      ],
+      "methods": [
+        "remote visual context",
+        "peer discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "logger",
+        "webcam"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T0320Z-O03",
+      "source_id": "S20261220T0320Z-S02",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "citizen science",
+        "field observation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Badge types and limits, installation review and station or location changes",
+      "evidence_kind": "documented quality workflow",
+      "observation": "Meteoclimatic distinguishes badges by measured variables and uses badge type for daily extreme tables. Its wiki says unbadged data are not necessarily worse, requests photos that show installation and surroundings, and describes re-auditing after changing station model or location.",
+      "interpretation": "A credential should record which measurements are covered, what installation it applies to, and which outputs use it; it does not guarantee representativeness for an area.",
+      "limits": "Process described by the network, not an independent calibration or evidence that renewal is consistently enforced.",
+      "context": "Volunteer weather station network documentation",
+      "activities": [
+        "station audit",
+        "measurement metadata",
+        "publication eligibility"
+      ],
+      "methods": [
+        "photo evidence",
+        "installation review"
+      ],
+      "frameworks_or_combinations": [
+        "variable-specific badge and publication eligibility"
+      ],
+      "tools": [
+        "quality badges",
+        "photo submission"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a measured comparison that logs a documented micro-site or instrument move and reports whether the old and new records were split, flagged or adjusted."
+}
