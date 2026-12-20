@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2250Z",
+  "scheduled_for": "2026-12-20T22:50:00Z",
+  "recorded_at": "2026-12-20T22:52:06.964Z",
+  "note_path": "rounds/ongoing/2026-12-20/2250Z.md",
+  "status": "evidence",
+  "question": "What counts as a working self-service charger in field tests, operator reports and customer journey metrics, and where might a failed attempt be absent from operator data?",
+  "queries": [
+    "EV public fast charger field study uptime versus successful sessions Bay Area 2022 2024 Rempel charge reliability exclusions official",
+    "EV charger user journey first attempt success field study payment assistance charging station survey independent DOT ChargeX consumer reliability metric",
+    "public EV charging reliability UK 99 percent network uptime measurement unsuccessful sessions ombudsman field systematic testing verified results",
+    "EV charging usability actual study audit researcher visit payment failure tried another port field experience station charging baseline paper",
+    "Rempel EV charging reliability final 2023 655 73.3% field study UC Berkeley paired repeat results DOI charger excluded cord",
+    "ChargeX first time plug in success KPI charging customer not detectable pre-session failed attempt anonymized transaction data report NREL field study",
+    "EV charging session success field report 2025 2026 ChargeX consumer visit national lab disagreement uptime station operation final publishing",
+    "UK electric vehicles OZEV charger mystery shopping 2025 2026 payment attempts methodology road public testing charging reliability first attempt",
+    "10.1177/00187208251406220 Rempel correction 73.3 original correction results Reliability Open Public Fast Chargers",
+    "site:gov.uk charge point reliability reporting 99 percent open data missing excluded minutes \"Office for Product Safety\" EV rapid performance publication 2026",
+    "independent \"first-time\" public charging success field methods EV charging station 2025 2026 MIT J.D. Power field data paper charging reliability",
+    "ChargeX EV charging \"customer-focused\" \"charge start\" field validation report first-time charging success data INL NREL 2025 charging report",
+    "EV charger start rate stall data \"first attempt\" field tests independent test vehicle plug charge Consumer Reports 2025 open fast-chargers",
+    "site:gov.uk \"public charge point\" uptime operator report published 2025 gov.uk EV regulations report annual",
+    "UK EV rapid charge point operator 2025 reliability 99 report PDF uptime network site contactless available published charging regulation chargepoint operator annual reliability",
+    "EV charging 2025 annual reliability report operators 99 uptime site:instavolt.co.uk OR site:ospreycharging.co.uk OR site:gridserve.com report annual",
+    "ChargeX “Session Success” \"field\" evaluation calibration measure first time charging success data INL NREL 2025 charging report",
+    "\"charging session success\" data anonymous paired EV charger audit \"first\" UK charger Zapmap Good Energy 2025 user generated methods",
+    "EV public charging visit success field test focus \"fault\" \"ChargeX\" journal sample repeated payment real world thesis lab 2025",
+    "National Charging Experience Consortium 2025 final report measuring session success customer-focused field data results ChargeX"
+  ],
+  "screened": [
+    {
+      "candidate": "Human Factors special-section publication notice",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/00187208251406220",
+      "reason": "Publisher links this as a correction and identifies the work; no separate numerical notice used instead of the published study abstract, which shows the final figures sampled."
+    },
+    {
+      "candidate": "GRIDSERVE 2025 availability press release",
+      "reason": "Related operator headline, less granular than the paired monthly public tables; not taken as an independent audit."
+    },
+    {
+      "candidate": "Matched operator raw logs and field-test comparison",
+      "reason": "No recovery in sources read. Did not request credentials, access private logs or equate differently measured rates."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2250Z-S01",
+      "key": "doi:10.1177/00187208231215242",
+      "url": "https://journals.sagepub.com/doi/abs/10.1177/00187208231215242",
+      "title": "Reliability of Open Public Electric Vehicle Direct Current Fast Chargers",
+      "type": "original field audit",
+      "reporter_role": "David Rempel, Carleen Cullen, Mary Matteson Bryan and Gustavo Vianna Cezar",
+      "published": "2023-11-30 online; journal issue 2024",
+      "accessed": "2026-12-20",
+      "scope_read": "Primary published abstract: 655 ports/182 sites, two-minute criterion, failure types, retest",
+      "access_limit": "Final full text restricted at publisher. No present reliability estimates or proof existing provider numbers refer to same observation frame.",
+      "evidence_chain": "rempel-sfbay-charging-audit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2250Z-S02",
+      "key": "arxiv:2203.16372",
+      "url": "https://arxiv.org/abs/2203.16372",
+      "title": "Reliability of Open Public Electric Vehicle Direct Current Fast Chargers (preprint)",
+      "type": "original prepublication version",
+      "reporter_role": "Rempel and co-authors",
+      "published": "2022-03-30",
+      "accessed": "2026-12-20",
+      "scope_read": "Preprint abstract; inventory scope, operational definition and figures compared with final",
+      "access_limit": "Same evidence chain, not a second replication; changes in figures not reconciled without underlying data.",
+      "evidence_chain": "rempel-sfbay-charging-audit",
+      "related_ids": [
+        "S20261220T2250Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T2250Z-S03",
+      "key": "https://inl.gov/content/uploads/2024/01/Customer-Focused-KPIs-for-EV-ChargingINLRPT-24-77388_rev2.pdf",
+      "url": "https://inl.gov/content/uploads/2024/01/Customer-Focused-KPIs-for-EV-ChargingINLRPT-24-77388_rev2.pdf",
+      "title": "Customer-Focused Key Performance Indicators for Electric Vehicle Charging, revision 2",
+      "type": "applied research measurement framework",
+      "reporter_role": "ChargeX Consortium and Idaho National Laboratory",
+      "published": "2024 report series, revision 2",
+      "accessed": "2026-12-20",
+      "scope_read": "Interim and ideal indicators, §§4.1.1 and 4.1.5 on denominator and visibility",
+      "access_limit": "Documented metric design, not field uptake or measured national success rate; another PDF edition was inspected as same report family.",
+      "evidence_chain": "chargex-customer-experience-kpis",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2250Z-S04",
+      "key": "https://inl.gov/chargex/",
+      "url": "https://inl.gov/chargex/",
+      "title": "ChargeX Consortium",
+      "type": "programme history and resource index",
+      "reporter_role": "Idaho National Laboratory, consortium steward",
+      "published": "retrospective page; programme ended 2025-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Operating dates, role split and resources index",
+      "access_limit": "Steward states collaboration and report retention; no inference all operators implemented a metric or that ongoing outside research stopped.",
+      "evidence_chain": "chargex-customer-experience-kpis",
+      "related_ids": [
+        "S20261220T2250Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T2250Z-S05",
+      "key": "https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance",
+      "url": "https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance/public-charge-point-regulations-2023-guidance",
+      "title": "Public Charge Point Regulations 2023 guidance",
+      "type": "regulator metric documentation",
+      "reporter_role": "UK government and Office for Product Safety and Standards",
+      "published": "current page accessed 2026-12-20",
+      "accessed": "2026-12-20",
+      "scope_read": "Reliability section: network-year mean, eligible/exempt time, uptime scenario and reporting",
+      "access_limit": "Reporting rule, not field audit or individual-station compliance. No consumer/legal advice.",
+      "evidence_chain": "uk-rapid-network-reporting",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2250Z-S06",
+      "key": "https://instavolt.co.uk/public-charge-point-regulation-data/",
+      "url": "https://instavolt.co.uk/public-charge-point-regulation-data/",
+      "title": "Public Charge Point Regulation Data",
+      "type": "operator published reporting artefact",
+      "reporter_role": "InstaVolt reporting team",
+      "published": "rolling table",
+      "accessed": "2026-12-20",
+      "scope_read": "Monthly charger and site uptime, exclusions and available data description",
+      "access_limit": "No definitions for site-vs-port denominator in the visible monthly rows; no raw records inspected and rows not averaged into annual compliance.",
+      "evidence_chain": "instavolt-uk-reporting",
+      "related_ids": [
+        "S20261220T2250Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T2250Z-S07",
+      "key": "https://www.ospreycharging.co.uk/post/osprey-exceptional-reliability",
+      "url": "https://www.ospreycharging.co.uk/post/osprey-exceptional-reliability",
+      "title": "Delivering exceptional reliability in EV charging",
+      "type": "operator technical and reporting communication",
+      "reporter_role": "Osprey Charging Network",
+      "published": "2025-08-18",
+      "accessed": "2026-12-20",
+      "scope_read": "Stated proprietary reporting workflow, start date, and preparation for first annual report",
+      "access_limit": "Company statement rather than filed annual return or independent measurement; no access requested.",
+      "evidence_chain": "osprey-uk-ocpi-reporting",
+      "related_ids": [
+        "S20261220T2250Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2250Z-O01",
+      "source_id": "S20261220T2250Z-S01",
+      "locator": "Final abstract; test and retest",
+      "evidence_kind": "original field audit",
+      "observation": "The paper reports 655 public CCS ports at 182 sites in nine Bay Area counties. With a two-minute charging threshold, 73.3% were classified functional; 3.2% had a cable that did not reach the test vehicles. A randomly checked 10% eight days later showed no overall change.",
+      "interpretation": "A real attempt makes physical fit, controls and interaction failures visible. Short functional tests do not measure minutes available throughout the year.",
+      "limits": "Testers and vehicle sample are not all users. An unchanged aggregate retest does not establish that the same ports failed again.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "California"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field reliability audit"
+      ],
+      "activities": [
+        "field audit",
+        "retest",
+        "failure categorisation"
+      ],
+      "methods": [
+        "criterion-based observation",
+        "random subsample retest"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "test vehicles",
+        "public chargers"
+      ],
+      "signals": [
+        "observed breakdown",
+        "metric disagreement"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2250Z-O02",
+      "source_id": "S20261220T2250Z-S02",
+      "locator": "Preprint vs peer-reviewed abstract",
+      "evidence_kind": "evidenced version difference",
+      "observation": "The preprint abstract describes 657 ports/181 sites and 72.5% functioning, and explicitly includes ports already charging at observation. The final abstract reports 655/182 and 73.3%, using a concise two-minute definition.",
+      "interpretation": "Preserve release-specific counts and wording rather than merging abstracts or treating them as competing independent samples.",
+      "limits": "Not established whether changes reflect data cleaning, interpretation, editorial compression, or actual field definition changes. Use final for final headline.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "California"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field reliability audit"
+      ],
+      "activities": [
+        "version comparison",
+        "definition audit"
+      ],
+      "methods": [
+        "abstract comparison",
+        "same-chain linkage"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "preprint",
+        "journal publication"
+      ],
+      "signals": [
+        "observed version difference"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2250Z-O03",
+      "source_id": "S20261220T2250Z-S03",
+      "locator": "Interim vs ideal measurement sections",
+      "evidence_kind": "documented method design",
+      "observation": "The report distinguishes starting and ending, session, first-time and visit success. Visit and first-time measures are among the ideal indicators rather than the interim set; charge start distinguishes smooth completion without requiring the customer to repeat actions.",
+      "interpretation": "A visit can succeed after multiple unsuccessful requests and should not erase those attempts.",
+      "limits": "Report defines metrics, not how many are actually deployed or interchangeable with public uptime.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement framework or operational reporting"
+      ],
+      "activities": [
+        "metric design",
+        "journey definition"
+      ],
+      "methods": [
+        "stage-specific measurement framework"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "customer-focused KPIs"
+      ],
+      "signals": [
+        "documented distinction"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2250Z-O04",
+      "source_id": "S20261220T2250Z-S03",
+      "locator": "Session success and attempt observability",
+      "evidence_kind": "documented coverage limitation",
+      "observation": "The authors describe distinct sets of metrics based on plug-in versus authorization-first signals because providers may see a plug event but not every failed authorization attempt.",
+      "interpretation": "An event unobserved by the logging party is not an observed successful start. Instrumentation has a partial view along a journey.",
+      "limits": "This is a measurement critique, not an assessment of how to circumvent payment or authorization.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement framework or operational reporting"
+      ],
+      "activities": [
+        "coverage review",
+        "measurement provenance"
+      ],
+      "methods": [
+        "protocol event mapping",
+        "stratified denominator"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "charge logs",
+        "authorization reporting"
+      ],
+      "signals": [
+        "documented observability gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2250Z-O05",
+      "source_id": "S20261220T2250Z-S04",
+      "locator": "Programme dates and continuing resource access",
+      "evidence_kind": "programme organisational history",
+      "observation": "The consortium says it ran from June 2023 to September 2025 and lists retained definitions, guides and diagnostics. Published material remains discoverable after the collaboration concluded.",
+      "interpretation": "Resource accessibility after a programme ends is not synonymous with ongoing maintenance capacity or adoption.",
+      "limits": "No attributed external actor’s update/retrieval observed and no claim all sector work ended.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement framework or operational reporting"
+      ],
+      "activities": [
+        "handoff",
+        "programme lifecycle"
+      ],
+      "methods": [
+        "resource inventory",
+        "role division"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ChargeX public index"
+      ],
+      "signals": [
+        "documented programme closure"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2250Z-O06",
+      "source_id": "S20261220T2250Z-S05",
+      "locator": "Reliability, scenario table and reporting scope",
+      "evidence_kind": "official methodology",
+      "observation": "The UK guidance defines a calendar-year mean across a rapid network with evidenced eligible exclusions and accounts for readiness and faults that inhibit use, including contactless payment in its stated scenario. It does not define the 99% requirement as an individual site’s monthly successful-attempt probability.",
+      "interpretation": "Regulatory performance and a user-observed attempt have different units, denominators and boundaries.",
+      "limits": "Guidance rather than audit results; legal application or operator compliance not assessed.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement framework or operational reporting"
+      ],
+      "activities": [
+        "official aggregation",
+        "definition verification"
+      ],
+      "methods": [
+        "network-time averaging",
+        "exemption documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OCPI reporting"
+      ],
+      "signals": [
+        "defined scope",
+        "measurement divergence"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2250Z-O07",
+      "source_id": "S20261220T2250Z-S06",
+      "locator": "Monthly table and footnote",
+      "evidence_kind": "operator reported output",
+      "observation": "The operator reported January 2026 charger uptime of 99.35% and site uptime of 98.87%. The same table lists October as 99.89% and 99.95%, respectively, and states an exclusion for sites closed due to vandalism.",
+      "interpretation": "Port and site metrics can vary in opposite directions from each other around the same thresholds without inconsistency; carry both labels and operational exclusions.",
+      "limits": "These are operator snapshots, not a verified regulatory calendar-year calculation, cohort stability or paired user-attempt data.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement framework or operational reporting"
+      ],
+      "activities": [
+        "public reporting",
+        "comparison scope"
+      ],
+      "methods": [
+        "same-period metric comparison",
+        "excluded-time annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "operator uptime table"
+      ],
+      "signals": [
+        "documented public data",
+        "denominator unclear"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2250Z-O08",
+      "source_id": "S20261220T2250Z-S07",
+      "locator": "Own reporting platform and annual preparation",
+      "evidence_kind": "operator workflow statement",
+      "observation": "Osprey describes developing its own platform from 2020 and using charger status codes for measurement and preparation for the first reporting deadline.",
+      "interpretation": "A named implementation can support regulatory evidence while remaining separate from confirming timely filing or measuring human rescue actions.",
+      "limits": "No file from the actual regulator submission inspected, no external audit or protected staffing metrics.",
+      "context": "Public EV charging reliability research, field audit and operator reporting",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement framework or operational reporting"
+      ],
+      "activities": [
+        "instrument integration",
+        "downstream handoff"
+      ],
+      "methods": [
+        "operational telemetry",
+        "public self-report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Osprey Iris",
+        "OCPI"
+      ],
+      "signals": [
+        "reported existing solution",
+        "uptake not verified"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one matched network/period sample where independent attempt logs and service-state reports are linked at port level, with permission, retries and later outcomes separated."
+}
