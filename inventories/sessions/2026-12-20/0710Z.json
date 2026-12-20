@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0710Z",
+  "scheduled_for": "2026-12-20T07:10:00Z",
+  "recorded_at": "2026-12-20T07:11:11.216Z",
+  "note_path": "rounds/ongoing/2026-12-20/0710Z.md",
+  "status": "evidence",
+  "question": "When readers attempt to reuse a real qualitative method rather than a teaching example, what extra rules, records and help do they need?",
+  "queries": [
+    "social science reproducing research method independent qualitative coding annotation codebook different outcomes secondary analysts reproducibility published materials case comparison",
+    "applying published codebook new study independent qualitative analysis coding adaptations published methods audit comparison agreement public dataset",
+    "independent reproduction published data code research methods reproduction team divergent undocumented decisions artifact many analysts social science case study"
+  ],
+  "screened": [
+    {
+      "candidate": "Bridging Qualitative Data Silos",
+      "url": "https://doi.org/10.1177/08944393231215459",
+      "reason": "Useful for automatic code linking, but separate from observed human reanalysis of an original method."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0710Z-S01",
+      "key": "doi:10.1017/s1049096520000864",
+      "url": "https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/qualitative-replication-as-a-pedagogical-approach-to-teaching-research-methods/4255EBF6C70CC32A73223C2DB1A3D6D5",
+      "title": "Qualitative Replication as a Pedagogical Approach to Teaching Research Methods",
+      "type": "journal article",
+      "reporter_role": "Megan Becker, instructor and designer reporting on her classroom",
+      "published": "2020-08-10",
+      "accessed": "2026-12-20",
+      "scope_read": "Public full article, assignment design, codebook construction, independent case assignments, author intervention and documentation requirements",
+      "access_limit": "Instructor report, small class; no blinded or unaided end-to-end comparison or independent validation of student codes",
+      "evidence_chain": "becker-2020-qualitative-replication-pedagogy",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0710Z-S02",
+      "key": "doi:10.1177/00104140221139388",
+      "url": "https://journals.sagepub.com/doi/10.1177/00104140221139388",
+      "title": "Beyond Replication: Secondary Qualitative Data Analysis in Political Science",
+      "type": "journal article",
+      "reporter_role": "Florian G. Kern and Katariina Mustasilta, investigators reporting their illustrative secondary analysis workflow",
+      "published": "2023-02-01",
+      "accessed": "2026-12-20",
+      "scope_read": "Public full article: data availability and structure, archive search screening, context and conclusions",
+      "access_limit": "Illustrative search and application, not protocol effectiveness trial; participant data not inspected or copied in this scan",
+      "evidence_chain": "kern-mustasilta-2023-secondary-qualitative-analysis",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0710Z-O01",
+      "source_id": "S20261220T0710Z-S01",
+      "locator": "Assignment design and reconstruction sequence",
+      "evidence_kind": "reported teaching practice",
+      "observation": "Students first annotated a published paper individually, then built a shared codebook for 13 mechanisms that did not have a supplied codebook. They agreed what constituted evidence with limited instructor input; specific case coding was assigned independently.",
+      "interpretation": "Independent coding was downstream of shared rule reconstruction, not evidence that the paper was a self-sufficient manual.",
+      "limits": "Instructor account in one course; no published inter-rater outcome verified by this scan.",
+      "context": "Undergraduate political science qualitative replication exercise",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative methods research",
+        "evidence reuse"
+      ],
+      "activities": [
+        "reconstructing a method",
+        "recording independent and supported work"
+      ],
+      "methods": [
+        "article checklist",
+        "rule reconstruction",
+        "separate case analysis"
+      ],
+      "frameworks_or_combinations": [
+        "article decomposition + consensus codebook + separately assigned casework"
+      ],
+      "tools": [
+        "codebook",
+        "empirical article checklist"
+      ],
+      "signals": [
+        "missing codebook",
+        "separate versus shared work"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0710Z-O02",
+      "source_id": "S20261220T0710Z-S01",
+      "locator": "Author visit and assessment notes",
+      "evidence_kind": "reported assistance",
+      "observation": "The class met the original author after a week working on assigned cases. He answered their questions and supplied case notes. Students were required to record source material and reasons for coding decisions, not reproduce a predetermined result.",
+      "interpretation": "Record where assistance changed the information available rather than labelling the whole attempt independent.",
+      "limits": "No comparison with students denied the supplemental material or proof of the effect of this meeting on coding quality.",
+      "context": "Same classroom project, later phase",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative methods research",
+        "evidence reuse"
+      ],
+      "activities": [
+        "reconstructing a method",
+        "recording independent and supported work"
+      ],
+      "methods": [
+        "author clarification",
+        "decision documentation"
+      ],
+      "frameworks_or_combinations": [
+        "article decomposition + consensus codebook + separately assigned casework"
+      ],
+      "tools": [
+        "supplemental case notes",
+        "digital data appendix"
+      ],
+      "signals": [
+        "new source received",
+        "facilitated adaptation"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0710Z-O03",
+      "source_id": "S20261220T0710Z-S02",
+      "locator": "Data availability and structure, archive filtering example",
+      "evidence_kind": "documented secondary-research procedure",
+      "observation": "During archive screening, a collection tagged jointly for Malawi and Lesotho did not appear under their separate country refinements. Manual review recovered examples the descriptors missed; format variation included different transcript encodings and narrative voices.",
+      "interpretation": "The retrieval and interpretation workflow depends on contextual information, not just on a supposedly complete list of archived records.",
+      "limits": "One archive-search example and illustrative application; no estimate of every missed study or method success across archives. Sharing consent and access are separate conditions.",
+      "context": "Secondary qualitative analysis of archived projects",
+      "regions": [
+        "Malawi",
+        "Lesotho"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative methods research",
+        "evidence reuse"
+      ],
+      "activities": [
+        "reconstructing a method",
+        "recording independent and supported work"
+      ],
+      "methods": [
+        "manual rescreening",
+        "metadata comparison",
+        "source context review"
+      ],
+      "frameworks_or_combinations": [
+        "archive retrieval + manual screening + context reconstruction"
+      ],
+      "tools": [
+        "archive descriptors",
+        "transcript formats",
+        "study guides"
+      ],
+      "signals": [
+        "false exclusion",
+        "manual review workaround"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a project that recorded an initial independent result before original-author help, then published what changed after clarification, with disagreement or continued non-reproduction retained."
+}
