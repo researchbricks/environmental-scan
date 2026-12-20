@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0610Z",
+  "scheduled_for": "2026-12-20T06:10:00Z",
+  "recorded_at": "2026-12-20T06:10:43.175Z",
+  "note_path": "rounds/ongoing/2026-12-20/0610Z.md",
+  "status": "evidence",
+  "question": "When additional records arrive after an audit draft, can subsequent readers distinguish which exceptions changed, which findings stayed and whether the final text is synchronized?",
+  "queries": [
+    "audit revised report after additional records changed finding draft final initial findings documents received public independent evaluation auditor",
+    "public audit additional evidence draft report revised finding documents provided recommendation removed final management response auditor comment",
+    "evaluation report draft submission changed finding after additional evidence records auditor final public recommendation withdrawn",
+    "\"draft report\" \"we removed\" \"additional documentation\" audit site:osc.ny.gov",
+    "\"draft report\" \"we revised\" \"provided additional documentation\" auditor final finding pdf",
+    "\"removed from the final report\" \"draft report\" \"documentation\" audit recommendation site:gov"
+  ],
+  "screened": [
+    {
+      "candidate": "Vermont State Auditor professional standards manual",
+      "reason": "Describes when removal is permissible; not a report documenting an actual changed finding."
+    },
+    {
+      "candidate": "WHO evaluation practical guide",
+      "reason": "Provides a sample comment trail; not evidence that a specific report was actually amended."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0610Z-S01",
+      "key": "https://oig.ed.gov/sites/default/files/reports/2023-06/a04i0042.pdf",
+      "url": "https://oig.ed.gov/sites/default/files/reports/2023-06/a04i0042.pdf",
+      "title": "Virgin Islands Department of Education’s Administration of Property Purchased with Federal Funds",
+      "type": "public audit report",
+      "reporter_role": "United States Department of Education Office of Inspector General, external auditor",
+      "published": "2009-08-17",
+      "accessed": "2026-12-20",
+      "scope_read": "Cover, scope, audit results, and response explaining amendments to Finding 1 and Recommendation 1.1",
+      "access_limit": "Public final report carries prior and final amounts; original draft and all attached source records not independently checked",
+      "evidence_chain": "us-ed-oig-2009-vi-property-a04i0042",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0610Z-S02",
+      "key": "https://www.sco.ca.gov/Files-AUD/10_2018_gta_guadalupe.pdf",
+      "url": "https://www.sco.ca.gov/Files-AUD/10_2018_gta_guadalupe.pdf",
+      "title": "City of Guadalupe Special Gas Tax Street Improvement Fund",
+      "type": "public audit report",
+      "reporter_role": "California State Controller’s Office, Division of Audits",
+      "published": "2018",
+      "accessed": "2026-12-20",
+      "scope_read": "Cover and audit result; printed pp. 4–5, reconciliation, finding, recommendation, city response and controller response",
+      "access_limit": "Public final report carries prior and final figures; no separate draft or confirmation of subsequent reimbursement checked",
+      "evidence_chain": "ca-sco-2018-guadalupe-special-gas-tax",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0610Z-O01",
+      "source_id": "S20261220T0610Z-S01",
+      "locator": "Audit Results and footnote 2, printed p. 2",
+      "evidence_kind": "documented auditor disposition",
+      "observation": "The final report says 26 items could not initially be located. The department later supplied records accounting for 18 and evidence supporting that another four had been stolen. Four items remained missing; the auditor reduced questioned costs for missing items from $43,077 to $4,304.",
+      "interpretation": "Late evidence changed two distinct exception categories, not a single found/not-found flag.",
+      "limits": "This is the auditor's recorded disposition; separate draft and item-level records not checked. Being accounted for does not establish timely delivery.",
+      "context": "Grant-funded education property audit",
+      "regions": [
+        "US Virgin Islands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public audit",
+        "documentary verification"
+      ],
+      "activities": [
+        "reconciling late evidence",
+        "revising a finding"
+      ],
+      "methods": [
+        "document review",
+        "comparing reported draft and final claims"
+      ],
+      "frameworks_or_combinations": [
+        "audit finding + auditee response + final disposition"
+      ],
+      "tools": [
+        "audit report",
+        "supporting records"
+      ],
+      "signals": [
+        "late evidence accepted",
+        "exception recategorized"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0610Z-O02",
+      "source_id": "S20261220T0610Z-S01",
+      "locator": "Audit Results, printed p. 2, contract oversight response",
+      "evidence_kind": "documented auditor disposition",
+      "observation": "The local government disputed the auditor's assessment of its oversight, but supplied no additional evidence for that assertion. The final report retained the oversight finding.",
+      "interpretation": "A report can accept corrective documentation on one branch and retain another finding against unsupported objections.",
+      "limits": "Does not establish later corrective action or independent contract performance.",
+      "context": "Same property audit; distinct oversight conclusion",
+      "regions": [
+        "US Virgin Islands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public audit",
+        "documentary verification"
+      ],
+      "activities": [
+        "reconciling late evidence",
+        "revising a finding"
+      ],
+      "methods": [
+        "document review",
+        "comparing reported draft and final claims"
+      ],
+      "frameworks_or_combinations": [
+        "audit finding + auditee response + final disposition"
+      ],
+      "tools": [
+        "audit report",
+        "supporting records"
+      ],
+      "signals": [
+        "finding retained",
+        "unsupported objection"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0610Z-O03",
+      "source_id": "S20261220T0610Z-S02",
+      "locator": "Printed pp. 4–5, reconciliation, recommendation and SCO comment",
+      "evidence_kind": "documented auditor disposition",
+      "observation": "After receiving breakdowns of street-related work, the controller reports revising the finding from $71,507 to $62,732. The final reconciliation and finding show $62,732, while the reimbursement recommendation as printed still states $71,507.",
+      "interpretation": "The revised amount is visible, but dependent passages in the same report do not all reflect it.",
+      "limits": "Treat the difference as an observed textual inconsistency, not a legal judgment about the amount owed or proof of payment.",
+      "context": "Municipal fund audit, California",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public audit",
+        "documentary verification"
+      ],
+      "activities": [
+        "reconciling late evidence",
+        "revising a finding"
+      ],
+      "methods": [
+        "document review",
+        "comparing reported draft and final claims"
+      ],
+      "frameworks_or_combinations": [
+        "audit finding + auditee response + final disposition"
+      ],
+      "tools": [
+        "audit report",
+        "supporting records"
+      ],
+      "signals": [
+        "accepted new detail",
+        "stale printed amount"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a multi-version evidence trail that independently verifies downstream readers saw and applied the corrected figure, not just that a final report was released."
+}
