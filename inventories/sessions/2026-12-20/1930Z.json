@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1930Z",
+  "scheduled_for": "2026-12-20T19:30:00Z",
+  "recorded_at": "2026-12-20T19:31:45.799Z",
+  "note_path": "rounds/ongoing/2026-12-20/1930Z.md",
+  "status": "evidence",
+  "question": "What distinguishes inspection predictions, recipient choices and actual operating results when city data is used for scheduling?",
+  "queries": [
+    "Chicago food inspection forecasting rollout actual deployment inspector scheduling out of sample follow up reanalysis who uses Chicago food inspections 7 days",
+    "municipal restaurant health inspection 311 Yelp Boston Chicago complaints actual inspector priorities used evaluation randomized rollout food safety Boston Harvard",
+    "Chicago food inspection forecasting model adoption audit discontinued scheduling inspectors Food Inspection Forecasting equity 2025",
+    "site:igchicago.org follow-up food establishment inspections Chicago regular inspections audit follow-up 2018 2020 public health",
+    "Boston Compliance and the Returns to Algorithms restaurant inspections Glaeser Hillis Kominers Luca Kim final paper field experiment targeted inspections 2024"
+  ],
+  "screened": [
+    {
+      "candidate": "City project microsite",
+      "reason": "Same city experiment as repository; not independent demonstration.",
+      "url": "https://chicago.github.io/food-inspections-evaluation/"
+    },
+    {
+      "candidate": "From Algorithm to Action (2015)",
+      "reason": "Contemporaneous description of reported app operation, but restates pilot timing without an independent matched field estimate.",
+      "url": "https://datasmart.hks.harvard.edu/news/article/from-algorithm-to-action-759"
+    },
+    {
+      "candidate": "DrivenData case write-up",
+      "reason": "Project participant's summary cites gains without matching analytic denominator; used research papers for distinctions.",
+      "url": "https://blog.drivendata.org/case-studies/using-yelp-reviews-to-flag-restaurant-health-risks/"
+    },
+    {
+      "candidate": "Fair Decision-Making preprint",
+      "reason": "Published conference proceedings retained as canonical."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1930Z-S01",
+      "key": "https://github.com/Chicago/food-inspections-evaluation",
+      "url": "https://github.com/Chicago/food-inspections-evaluation",
+      "title": "Food Inspections Evaluation",
+      "type": "public research repository",
+      "reporter_role": "City of Chicago analytics team and departmental/industry collaborators",
+      "published": "2015",
+      "accessed": "2026-12-20",
+      "scope_read": "README purpose, files and evaluation design; no code executed",
+      "access_limit": "City is the project operator; repository does not show subsequent inspection decision logs.",
+      "evidence_chain": "chicago-inspections-forecast-evaluation",
+      "related_ids": [
+        "S20261220T1930Z-S02",
+        "S20261220T1930Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1930Z-S02",
+      "key": "arxiv:1910.04906",
+      "url": "https://arxiv.org/abs/1910.04906",
+      "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model",
+      "type": "independent reanalysis preprint",
+      "reporter_role": "Vinesh Kannan, Matthew Shapiro and Mustafa Bilgic, researchers; met agency recipients",
+      "published": "2019-10-10",
+      "accessed": "2026-12-20",
+      "scope_read": "§§1–4, retrospective claims, recipient meeting and change of code",
+      "access_limit": "Industry and inspector factors not randomly assigned; same city source data for original evaluation.",
+      "evidence_chain": "chicago-inspections-forecast-evaluation",
+      "related_ids": [
+        "S20261220T1930Z-S01",
+        "S20261220T1930Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1930Z-S03",
+      "key": "doi:10.1145/3551624.3555289",
+      "url": "https://conference2022.eaamo.org/papers/singh-5.pdf",
+      "title": "Fair Decision-Making for Food Inspections",
+      "type": "peer-reviewed conference paper",
+      "reporter_role": "Shubham Singh, Bhuvni Shah, Chris Kanich and Ian Kash, independent reanalysts",
+      "published": "2022-10",
+      "accessed": "2026-12-20",
+      "scope_read": "Introduction, simulation design, group allocation and limitations",
+      "access_limit": "Not field adoption or population health outcomes; reuses prior benchmark.",
+      "evidence_chain": "chicago-inspections-forecast-evaluation",
+      "related_ids": [
+        "S20261220T1930Z-S01",
+        "S20261220T1930Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1930Z-S04",
+      "key": "https://igchicago.org/wp-content/uploads/2023/08/Audit-of-CDPH-Food-Establishment-Inspections.pdf",
+      "url": "https://igchicago.org/wp-content/uploads/2023/08/Audit-of-CDPH-Food-Establishment-Inspections.pdf",
+      "title": "CDPH Food Establishment Inspection Frequency Audit",
+      "type": "operational audit",
+      "reporter_role": "Chicago Office of Inspector General",
+      "published": "2016-11-28",
+      "accessed": "2026-12-20",
+      "scope_read": "Executive summary, Findings 1–3, sampling and response limitations",
+      "access_limit": "Separate question from forecasting validity; selected samples not extrapolated.",
+      "evidence_chain": "chicago-oig-food-inspection-frequency-2016-17",
+      "related_ids": [
+        "S20261220T1930Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T1930Z-S05",
+      "key": "https://igchicago.org/wp-content/uploads/2023/08/Follow-Up-of-CDPH-Food-Establishment-Inspections-Audit.pdf",
+      "url": "https://igchicago.org/wp-content/uploads/2023/08/Follow-Up-of-CDPH-Food-Establishment-Inspections-Audit.pdf",
+      "title": "Food Establishment Inspection Follow-Up Inquiry",
+      "type": "audit follow-up",
+      "reporter_role": "Chicago Office of Inspector General, documenting CDPH's responses",
+      "published": "2017-08-08",
+      "accessed": "2026-12-20",
+      "scope_read": "Scope and findings 1–3, including SOP documentation",
+      "access_limit": "Procedures not observed or tested in follow-up; not a new inspection frequency audit.",
+      "evidence_chain": "chicago-oig-food-inspection-frequency-2016-17",
+      "related_ids": [
+        "S20261220T1930Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1930Z-S06",
+      "key": "doi:10.1002/smj.3569",
+      "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3569",
+      "title": "Decision authority and the returns to algorithms",
+      "type": "field experiment and decision study",
+      "reporter_role": "Hyunjin Kim, Edward Glaeser, Andrew Hillis, Scott Duke Kominers and Michael Luca, researchers collaborating with Boston",
+      "published": "2024-04",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods §§4–5; Tables 2–5 and robustness",
+      "access_limit": "Short pilot with discretion; uninspected site outcomes missing in the pilot and later records are imperfect substitutes.",
+      "evidence_chain": "boston-inspection-dockets-2016",
+      "related_ids": [
+        "S20261220T1930Z-S07"
+      ]
+    },
+    {
+      "id": "S20261220T1930Z-S07",
+      "key": "doi:10.1257/aer.p20161027",
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.p20161027",
+      "title": "Crowdsourcing City Government: Using Tournaments to Improve Inspection Accuracy",
+      "type": "competition research paper",
+      "reporter_role": "Edward Glaeser, Andrew Hillis, Scott Duke Kominers and Michael Luca, research team",
+      "published": "2016-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher abstract; author-hosted version's abstract and tournament outcome framing",
+      "access_limit": "Prediction comparison on actual labels, not a random allocation of inspection schedules; overlapping authors with S06.",
+      "evidence_chain": "boston-inspection-prediction-tournament",
+      "related_ids": [
+        "S20261220T1930Z-S06"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1930Z-O01",
+      "source_id": "S20261220T1930Z-S01",
+      "locator": "README, model use and out-of-sample evaluation",
+      "evidence_kind": "project release",
+      "observation": "City describes staff using scores for priority decisions and documents a two-month comparison of observed inspections with an alternate model order based on earlier data.",
+      "interpretation": "A claim of use and a calculation of potential timing gains need separate evidence labels.",
+      "limits": "No decision traces, sustained use, or realized benefits identifiable from README alone.",
+      "context": "Chicago Department of Public Health routine inspections",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied predictive analytics"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "holdout evaluation",
+        "schedule replay"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published inspection benchmark"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1930Z-O02",
+      "source_id": "S20261220T1930Z-S02",
+      "locator": "§§2.3 and 3, Findings 2–4",
+      "evidence_kind": "independent reanalysis",
+      "observation": "Reanalysis reconstructs a mean gain of about 7.4 days on the simulated order; some violations would be found later. Authors note it assumes the violation found on the actual date would still be found on a rescheduled date. In public records both routine and complaint inspection hit rates increased after use began, contrary to their expected contrast.",
+      "interpretation": "A score that reorders exits in hindsight is not a measured improvement in live outcomes.",
+      "limits": "Seasonality, training and changes in establishments are plausible; no counterfactual for later actual scheduling, no causal finding on illness.",
+      "context": "Chicago historical records through June 2018 before revised code",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied predictive analytics"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "simulation check",
+        "observational comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published inspection benchmark"
+      ],
+      "signals": [
+        "measurement concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1930Z-O03",
+      "source_id": "S20261220T1930Z-S02",
+      "locator": "§§4.3–4.4",
+      "evidence_kind": "reported recipient discussion",
+      "observation": "Authors report CDPH staff asked follow-up questions about a chart the agency did not create routinely and suggested changes made following state feedback as another explanation. The July 2018 food-code revision changed classifications.",
+      "interpretation": "Receiving and questioning research shows a specific touchpoint; it does not prove a scheduling or software decision, and breaks in the coding scheme need provenance.",
+      "limits": "Recipient remarks attributed by the researchers; no first-hand transcript, policy change from the meeting, or deployed retraining verified.",
+      "context": "External reanalysis shared with operational agency owners",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied predictive analytics"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "stakeholder discussion",
+        "classification versioning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published inspection benchmark"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1930Z-O04",
+      "source_id": "S20261220T1930Z-S03",
+      "locator": "§§1–2 and discussion",
+      "evidence_kind": "secondary analysis",
+      "observation": "Researchers found geographic variation in projected benefits when the benchmark rescheduled observations and retained staffing assignments. Previous inspector's group was associated with different probabilities of a citation; alternative scheduling and training schemes had different modeled distributions.",
+      "interpretation": "How recommendations are turned into a staffed schedule is distinct from classification fairness.",
+      "limits": "Same underlying benchmark data; variation may reflect assignment, citation practice or real condition differences; new schedules were simulated.",
+      "context": "Chicago open evaluation benchmark reanalysed by another team",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied predictive analytics"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "simulation",
+        "subgroup analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published inspection benchmark"
+      ],
+      "signals": [
+        "measurement concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1930Z-O05",
+      "source_id": "S20261220T1930Z-S04",
+      "locator": "Findings 1–2",
+      "evidence_kind": "operational audit",
+      "observation": "Auditor found 3,566 (43.9%) high-risk establishments met the required twice-yearly routine frequency in 2015. Separately, 87 of 89 sampled complaint inspections took place within the audit's complaint threshold, and 110 of 113 sampled critical reinspections within the relevant threshold.",
+      "interpretation": "High completion in complaint and reinspection samples does not imply routine schedule coverage; scheduling burden includes multiple queues.",
+      "limits": "Different samples and start clocks. No estimate that the forecasting project caused missing or improved coverage.",
+      "context": "Chicago food protection programme, audited administrative records",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational audit"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "record audit",
+        "sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "capacity barrier"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1930Z-O06",
+      "source_id": "S20261220T1930Z-S05",
+      "locator": "Scope, findings 1–2",
+      "evidence_kind": "documentary follow-up",
+      "observation": "OIG saw updated operating procedures for serious-violation reinspections, classified that update as implemented, and marked the routine-frequency corrective action pending. The follow-up explicitly did not test field implementation.",
+      "interpretation": "A verified document revision is stronger than an accepted recommendation but weaker than a compliance retest.",
+      "limits": "Historical status as of the report; no current frequency or later performance inferred.",
+      "context": "Chicago's response to the frequency audit",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational audit"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "document verification",
+        "follow-up inquiry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1930Z-O07",
+      "source_id": "S20261220T1930Z-S06",
+      "locator": "§§4–5.2; Table 3",
+      "evidence_kind": "field pilot",
+      "observation": "Boston blended and randomized order within inspector dockets across four two-week periods, but inspectors kept authority. They inspected 91 of 293 inspector-only top-20 establishments (31%), versus 19 of 108 data-rich only (18%) and 23 of 97 data-poor only (24%).",
+      "interpretation": "Evidence delivery, list position and taking action are separately observable; the pilot measures selection under discretion.",
+      "limits": "Top-20 groups are mutually exclusive in these rows; they were not randomized to different inspectors, and reasons for deviations are not causally established.",
+      "context": "Boston inspection decision pilot, February–March 2016",
+      "regions": [
+        "Boston",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "recommendation delivery",
+        "decision tracking"
+      ],
+      "methods": [
+        "field experiment",
+        "choice logging"
+      ],
+      "frameworks_or_combinations": [
+        "randomized list order + voluntary inspection choice"
+      ],
+      "tools": [
+        "inspection dockets"
+      ],
+      "signals": [
+        "decision authority",
+        "adoption gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1930Z-O08",
+      "source_id": "S20261220T1930Z-S06",
+      "locator": "Tables 2 and 5; §5.2.1–2",
+      "evidence_kind": "robustness analysis",
+      "observation": "Inspector rankings put sites closer together if followed in order, yet researchers found little evidence that actual choices substantially improved measured secondary aims on average. Using later inspections through spring 2022 broadened outcome coverage to nearly 85%, and the estimates remained directionally similar.",
+      "interpretation": "Original priorities and revealed choices can differ; filling a missing pilot outcome with later evidence is a sensitivity test, not retrieval of the same outcome.",
+      "limits": "Changes between pilot and later visits can affect citations; measured aims do not exhaust motives or constraints.",
+      "context": "Boston pilot and later records for many of the same establishments",
+      "regions": [
+        "Boston",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "recommendation delivery",
+        "decision tracking"
+      ],
+      "methods": [
+        "robustness check",
+        "later outcome linkage"
+      ],
+      "frameworks_or_combinations": [
+        "randomized list order + voluntary inspection choice"
+      ],
+      "tools": [
+        "inspection dockets"
+      ],
+      "signals": [
+        "measurement concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1930Z-O09",
+      "source_id": "S20261220T1930Z-S07",
+      "locator": "Prediction tournament abstract and author version",
+      "evidence_kind": "out-of-sample evaluation",
+      "observation": "Tournament team compared 23 final submissions with outcomes of 364 inspections conducted over six weeks and estimated possible productivity gains from using a top performer.",
+      "interpretation": "Later observed inspection labels can validate predictions even if the schedule was not chosen by the winning model.",
+      "limits": "Simulated allocation benefits, not attributable field gains; author overlap does not make the later Boston docket pilot an independent replication of the prediction tournament.",
+      "context": "Earlier Boston prediction competition",
+      "regions": [
+        "Boston",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied predictive analytics"
+      ],
+      "activities": [
+        "performance assessment",
+        "inspection scheduling"
+      ],
+      "methods": [
+        "open tournament",
+        "prospective prediction check"
+      ],
+      "frameworks_or_combinations": [
+        "prediction tournament + held-out field labels"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a municipal recipient showing which recurring evidence report changes allocations on a specific date, with comparable field results and a plan for revisiting the decision when definitions change; sample an unrelated venue in the next open pass."
+}
