@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1500Z",
+  "scheduled_for": "2026-12-20T15:00:00Z",
+  "recorded_at": "2026-12-20T15:01:42.013Z",
+  "note_path": "rounds/ongoing/2026-12-20/1500Z.md",
+  "status": "evidence",
+  "question": "Do the Brazilian network’s reported activities demonstrate national inventory contributions, and what participation routes are actually documented?",
+  "queries": [
+    "\"Rede Nacional de Arquivos Audiovisuais\" arquivo contribuição \"inventário\" 2026 acervo participou oficina",
+    "\"Inventário Nacional de Bens Culturais Audiovisuais\" dados formulário piloto 2025 2026 acervos",
+    "\"Rede Nacional de Arquivos Audiovisuais\" aderiu acervo termo 2025 2026 arquivo cinemateca município",
+    "ABPA mapeamento acervos audiovisuais projeto base dados questionário comunitário inventário Brasil diferenças",
+    "\"os procedimentos do Inventário Nacional de Bens Culturais Audiovisuais\" site:in.gov.br OR site:gov.br \"instrução normativa\"",
+    "Observatorio Iberoamericano archivos sonoros audiovisuales UNAM RIPDASA mapa fichas Brasil Cineclube Coxiponés 2025 imersão Cinemateca UFMT",
+    "Cineclube Coxiponés imersão cinemateca preservação acervo 2025 2026 UFMT catalogação participou",
+    "\"INSTRUÇÃO NORMATIVA SAV/MINC Nº 1\" \"14/01/2026\" \"inventário\" pesquisa.in.gov.br diário oficial",
+    "site:gecas.com.br \"As atividades promoveram\" \"5 filmes\" Coxiponés acervo 2026",
+    "site:ribdasa.org OR site:ripdasa.iibi.unam.mx observatorio archivos sonoros mapa Brasil registro acceso público"
+  ],
+  "screened": [
+    {
+      "candidate": "ArPDF signed agreement",
+      "reason": "Already registered at 14:50; not counted again."
+    },
+    {
+      "candidate": "Coxiponés local catalog short link",
+      "reason": "Reader could not open it; project report only."
+    },
+    {
+      "candidate": "ABPA description of RIPDASA",
+      "reason": "Navigation to operator rather than additional independent confirmation."
+    },
+    {
+      "candidate": "DOU official linked page",
+      "reason": "CJF official index confirmed publication/title; linked reader failed; full instrument read on mirror."
+    },
+    {
+      "candidate": "Federal inventory live record",
+      "reason": "None found; other maps and diagnostics not substituted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1500Z-S01",
+      "key": "https://www.sijur.com.br/dou/2026/01/14/instrucao-normativa-sav-minc-1-secretaria-do-audiovisual.html",
+      "url": "https://www.sijur.com.br/dou/2026/01/14/instrucao-normativa-sav-minc-1-secretaria-do-audiovisual.html",
+      "title": "Instrução Normativa SAV/MinC nº 1: audiovisual inventory",
+      "type": "primary instrument on mirror",
+      "reporter_role": "Secretaria do Audiovisual",
+      "published": "2026-01-14",
+      "accessed": "2026-12-20",
+      "scope_read": "Arts. 2–10, full transcribed section",
+      "access_limit": "DOU page cited by an official index but direct reader failed; title says 2025 despite 2026 publication and December 2025 reference.",
+      "evidence_chain": "brasil-abpa-pnpa-rnaa",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1500Z-S02",
+      "key": "https://www.gov.br/cultura/pt-br/assuntos/noticias/dia-do-patrimonio-audiovisual-joga-luz-sobre-importancia-de-preservacao-de-acervos",
+      "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/dia-do-patrimonio-audiovisual-joga-luz-sobre-importancia-de-preservacao-de-acervos",
+      "title": "Dia do Patrimônio Audiovisual joga luz sobre importância de preservação de acervos",
+      "type": "administrator status notice",
+      "reporter_role": "Ministry preservation staff",
+      "published": "2026-10-28",
+      "accessed": "2026-12-20",
+      "scope_read": "Preservation section and quoted practitioner comments",
+      "access_limit": "No institution-level linkage or published inventory rows; visited institutions are not the national denominator.",
+      "evidence_chain": "brasil-abpa-pnpa-rnaa",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1500Z-S03",
+      "key": "https://www.gov.br/cultura/pt-br/assuntos/noticias/imersoes-tecnicas-de-preservacao-encerram-atividades-da-rede-nacional-de-arquivos-audiovisuais-em-2026",
+      "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/imersoes-tecnicas-de-preservacao-encerram-atividades-da-rede-nacional-de-arquivos-audiovisuais-em-2026",
+      "title": "Imersões técnicas de preservação encerram atividades da Rede Nacional de Arquivos Audiovisuais em 2026",
+      "type": "activity report with participant account",
+      "reporter_role": "Ministry and LUMINAV coordinator Geórgia Cynara",
+      "published": "2026-12-16",
+      "accessed": "2026-12-20",
+      "scope_read": "December session, regional formalization and participant account",
+      "access_limit": "Participant quoted by organizer; no delayed test or inventory filing evidence.",
+      "evidence_chain": "brasil-abpa-pnpa-rnaa",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1500Z-S04",
+      "key": "https://www.gov.br/cultura/pt-br/assuntos/programas-acoes-e-atividades/cinemateca/relatorio-de-atividades-anual-2025.pdf",
+      "url": "https://www.gov.br/cultura/pt-br/assuntos/programas-acoes-e-atividades/cinemateca/relatorio-de-atividades-anual-2025.pdf",
+      "title": "Cinemateca Brasileira annual activity report for 2025",
+      "type": "activity report",
+      "reporter_role": "Cinemateca Brasileira, host",
+      "published": "2026",
+      "accessed": "2026-12-20",
+      "scope_read": "Indicator 19, PDF page 85",
+      "access_limit": "Not an adoption roster; does not link the immersion to subsequent local cataloging outcomes.",
+      "evidence_chain": "brasil-abpa-pnpa-rnaa",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1500Z-S05",
+      "key": "https://gecas.com.br/?p=260",
+      "url": "https://gecas.com.br/?p=260",
+      "title": "Projeto preserva acervo de películas fílmicas do Cineclube Coxiponés com apoio da SECEL/MT",
+      "type": "project retrospective",
+      "reporter_role": "Letícia Capanema, project researcher/supervisor",
+      "published": "2026-01-26",
+      "accessed": "2026-12-20",
+      "scope_read": "Texts on triage, delivery, funding, public workshops and catalog",
+      "access_limit": "Short link to local catalog unavailable in reader; no feedback or later planned small-gauge digitization verified.",
+      "evidence_chain": "brasil-ufmt-coxipones-film-preservation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1500Z-S06",
+      "key": "https://ripdasa.iibi.unam.mx/geoportal/home",
+      "url": "https://ripdasa.iibi.unam.mx/geoportal/home",
+      "title": "Observatorio de Archivos Sonoros y Audiovisuales de Iberoamérica geographic viewer",
+      "type": "public portal documentation",
+      "reporter_role": "IIBI/UNAM and RIPDASA, operators",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "About and public/research zones, registration entry described",
+      "access_limit": "Did not inspect restricted layers, submit a record or verify country-specific map records.",
+      "evidence_chain": "iberoamerica-ripdasa-observatory",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1500Z-S07",
+      "key": "https://web.planeacion.unam.mx/informes/PDF/IIBI-2024-2026.pdf",
+      "url": "https://web.planeacion.unam.mx/informes/PDF/IIBI-2024-2026.pdf",
+      "title": "IIBI 2024–2026 biennial activity report",
+      "type": "institutional activity report",
+      "reporter_role": "IIBI/UNAM, observatory operator",
+      "published": "2026",
+      "accessed": "2026-12-20",
+      "scope_read": "Printed p.41 observatory section",
+      "access_limit": "Self-reported change and total; no before/after drop-off or coverage sample.",
+      "evidence_chain": "iberoamerica-ripdasa-observatory",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1500Z-O01",
+      "source_id": "S20261220T1500Z-S01",
+      "locator": "Arts. 3, 6–8",
+      "evidence_kind": "formal procedure",
+      "observation": "The inventory instrument provides for individuals and collectives to contribute, but starts with selected institutions drawn from the network diagnosis, before expanding direct contribution. It describes a signed inventory contribution process and validation, with nonbinding preservation recommendations.",
+      "interpretation": "Inventory contribution is not network membership. An envisioned later route does not establish current operation.",
+      "limits": "Mirror and official index disagree on page metadata; title date inconsistent with references. Live contribution not found.",
+      "context": "Brazilian audiovisual preservation",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "collection documentation"
+      ],
+      "methods": [
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "phased rollout",
+        "participation access"
+      ],
+      "technology_maturity": "specified",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1500Z-O02",
+      "source_id": "S20261220T1500Z-S02",
+      "locator": "Preservação do patrimônio audiovisual",
+      "evidence_kind": "administrator snapshot",
+      "observation": "The Ministry reports 31 visited institutions, 27 formal memberships among those visited and 29 diagnostic-form responses, while describing the inventory as still in development.",
+      "interpretation": "Visit, response, adhesion and inventory record are different states; the overlap between the 29 responses and 27 memberships is unreported.",
+      "limits": "Not a national response rate; exact form contents and linked identities unavailable.",
+      "context": "Brazilian audiovisual preservation",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "collection documentation"
+      ],
+      "methods": [
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported participation",
+        "denominator ambiguity"
+      ],
+      "technology_maturity": "reported fieldwork",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1500Z-O03",
+      "source_id": "S20261220T1500Z-S03",
+      "locator": "December activities and Rede Regional Centro-Oeste",
+      "evidence_kind": "reported experience and operational event",
+      "observation": "The Ministry reports December activities at the Federal District archive and formalization of a regional network. The university lab coordinator describes handling several film formats for the first time and going through preparation and digitization.",
+      "interpretation": "A signed affiliation now has a reported venue activity and a practitioner account. That does not validate the inventory or sustained practice.",
+      "limits": "Organizer-selected report; no observed transfer, record contribution or independent evaluation.",
+      "context": "Brazilian audiovisual preservation",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "practitioner training"
+      ],
+      "methods": [
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "network activity",
+        "training experience"
+      ],
+      "technology_maturity": "reported use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1500Z-O04",
+      "source_id": "S20261220T1500Z-S04",
+      "locator": "Indicator 19",
+      "evidence_kind": "host activity report",
+      "observation": "The host reports four 2025 immersion areas, each with six places, and lists participation from both the Federal District archive and Cineclube Coxiponés.",
+      "interpretation": "A film-club-affiliated participant was not absent from this documented training; the club is university-affiliated. Attendance, formal accession and file submission are distinct.",
+      "limits": "No separate membership signature for the club, attendance by slot count, or linked later outcome verified.",
+      "context": "Brazilian audiovisual preservation",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "practitioner training"
+      ],
+      "methods": [
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "documented training",
+        "eligibility distinction"
+      ],
+      "technology_maturity": "reported use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1500Z-O05",
+      "source_id": "S20261220T1500Z-S05",
+      "locator": "Triage and local catalog",
+      "evidence_kind": "project firsthand report",
+      "observation": "The university club's separately funded project reports digitizing and cataloging 26 better-preserved 16 mm rolls from around 75 screened across three gauges. Its catalog was reported to invite help identifying otherwise undocumented people and works; smaller gauges were assigned to later work.",
+      "interpretation": "Catalog coverage reflects triage, resources and film condition, not the size of the holdings. Public identification requests may coexist with preservation.",
+      "limits": "Short URL not readable; no answers, later transfers or national inventory link. Do not credit the network for this state-funded project.",
+      "context": "Brazilian audiovisual preservation",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "collection documentation"
+      ],
+      "methods": [
+        "condition triage"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "selection",
+        "workaround",
+        "deferred work"
+      ],
+      "technology_maturity": "reported deliverable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1500Z-O06",
+      "source_id": "S20261220T1500Z-S06",
+      "locator": "Acerca del proyecto",
+      "evidence_kind": "portal documentation",
+      "observation": "The separate Ibero-American observatory describes an open institutional-location view, a restricted research zone with contextual layers, and a registration route.",
+      "interpretation": "Visibility of institutions is not the same as access to data for analysis or access to the files.",
+      "limits": "No private zone or map-record sample examined; project differs from the Brazilian inventory.",
+      "context": "UNAM/RIPDASA observatory",
+      "regions": [
+        "Ibero-America",
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "collection documentation"
+      ],
+      "methods": [
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RIPDASA geoportal"
+      ],
+      "signals": [
+        "tiered access",
+        "alternative solution"
+      ],
+      "technology_maturity": "public interface",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1500Z-O07",
+      "source_id": "S20261220T1500Z-S07",
+      "locator": "Printed p.41, Observatorio",
+      "evidence_kind": "operator self-report",
+      "observation": "IIBI reports removing email sign-in for new registrations in 2025 and reports 626 registered and validated archival entries, concentrated in four countries it names.",
+      "interpretation": "An access friction was addressed, but one total cannot establish increased registrations or representativeness.",
+      "limits": "No before/after funnel, participant accounts or Brazilian count in the cited section.",
+      "context": "UNAM/RIPDASA observatory",
+      "regions": [
+        "Ibero-America",
+        "Mexico"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "practice-led audiovisual preservation",
+        "collection and institutional mapping"
+      ],
+      "activities": [
+        "collection documentation"
+      ],
+      "methods": [
+        "record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RIPDASA geoportal"
+      ],
+      "signals": [
+        "workflow change",
+        "coverage gap"
+      ],
+      "technology_maturity": "reported operation",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Rotate to a different profession; later seek a before/after contributor funnel or documented missed coverage after removing registration barriers."
+}
