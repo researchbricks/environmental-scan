@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0020Z",
+  "scheduled_for": "2026-12-20T00:20:00Z",
+  "recorded_at": "2026-12-20T00:20:59.981Z",
+  "note_path": "rounds/ongoing/2026-12-20/0020Z.md",
+  "status": "evidence",
+  "question": "When do volunteer records enter a published analysis even if they fail a platform's default eligibility rules?",
+  "queries": [
+    "citizen science research use datasets GBIF download citation actual data use iNaturalist research grade casual observations audited published ecological research data records example",
+    "iNaturalist non research grade records research analysis included needs ID published paper filtering research grade ascertainment field validation",
+    "GBIF downloaded but not used literature citizen science provenance dataset audit actual use scholarly paper primary research cited downloads"
+  ],
+  "screened": [
+    "Platform help and current GBIF citation guidelines are scope context, not independent evidence of adoption. No specimen-level or location data downloaded."
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0020Z-S01",
+      "key": "doi:10.5334/cstp.422",
+      "url": "https://reference-global.com/article/10.5334/cstp.422?tab=article",
+      "title": "Combining Physical and Digital Data Collection for Citizen Science Climate Research",
+      "type": "research-article",
+      "reporter_role": "Heather Killen and colleagues, natural-history project team",
+      "published": "2022-03",
+      "scope_read": "Project report, limitations, conclusions and data accessibility",
+      "access_limit": "Project-specific scientific inclusion; no independent measurement of later use by another team",
+      "evidence_chain": "fossil-atmospheres-hybrid-specimens",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0020Z-S02",
+      "key": "doi:10.1186/s12862-026-02524-w",
+      "url": "https://link.springer.com/article/10.1186/s12862-026-02524-w",
+      "title": "The City Nature Challenge as an urban BioBlitz: evaluating Citizen Science contributions to biodiversity monitoring in Berlin",
+      "type": "research-article",
+      "reporter_role": "Julia Flister and colleagues, museum and university research team",
+      "published": "2026-05-20",
+      "scope_read": "Preparing data, data quality, GBIF reference construction and results",
+      "access_limit": "One dated export gave events differing time to receive community IDs; no source rows, identifiers or later exports inspected",
+      "evidence_chain": "berlin-cnc-evaluation",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0020Z-S03",
+      "key": "doi:10.1093/database/bay033",
+      "url": "https://academic.oup.com/database/article/doi/10.1093/database/bay033/4965857",
+      "title": "The tragedy of the biodiversity data commons: a data impediment creeping nigher?",
+      "type": "research-article",
+      "reporter_role": "Nora Escribano, David Galicia and Arturo H. Ariño, citation audit authors",
+      "published": "2018-04-09",
+      "scope_read": "Peer-reviewed database citation audit, text and Figure 1",
+      "access_limit": "Historical sample from curated bibliography; does not estimate current citation practice or whether any particular record contributed",
+      "evidence_chain": "escribano-gbif-citation-audit",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0020Z-O01",
+      "source_id": "S20261220T0020Z-S01",
+      "locator": "Platform limitations, Conclusion, Data Accessibility",
+      "evidence_kind": "documented-workflow",
+      "observation": "The team used records marked Casual because their cultivated source was appropriate to its question. It retained specimens and a versioned research dataset, but excluded 24 physical-only contributions from the research dataset when photos and confirmed location were unavailable.",
+      "interpretation": "Platform grade is an exchange rule, not fitness for every analysis. Physical receipt, metadata eligibility and analyzed dataset are different.",
+      "limits": "Team report; the reasons people sent physical samples without linked digital evidence and later external reuse were unknown.",
+      "context": "Biodiversity data collection and reuse",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "data stewardship"
+      ],
+      "activities": [
+        "screening",
+        "research reuse"
+      ],
+      "methods": [
+        "hybrid data collection",
+        "inclusion screening"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "iNaturalist",
+        "GBIF"
+      ],
+      "signals": [
+        "fit-for-purpose threshold",
+        "non-included contribution"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0020Z-O02",
+      "source_id": "S20261220T0020Z-S02",
+      "locator": "Preparing data through Results / Data quality",
+      "evidence_kind": "documented-workflow",
+      "observation": "The team exported all grades on June 21, 2024, applied minimum-evidence exclusions, and generally used Research Grade records for ecological analysis unless otherwise stated. The quality-status summary used the broader processed pool and differed by event year at snapshot.",
+      "interpretation": "A record may be used in a measurement of data quality without being used as evidence in the ecological comparison. Time for later review changes eligibility.",
+      "limits": "Different elapsed time since the events prevented direct grade-rate comparison. No live status or row-level reanalysis.",
+      "context": "Biodiversity data collection and reuse",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "data stewardship"
+      ],
+      "activities": [
+        "screening",
+        "research reuse"
+      ],
+      "methods": [
+        "snapshot analysis",
+        "quality eligibility"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "iNaturalist",
+        "GBIF"
+      ],
+      "signals": [
+        "review lag",
+        "multiple analytical denominators"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0020Z-O03",
+      "source_id": "S20261220T0020Z-S03",
+      "locator": "From theory to practice, Figure 1",
+      "evidence_kind": "documented-workflow",
+      "observation": "Among 100 historical papers sampled from a curated corpus of known GBIF users, 2% cited the download identifier and 74% only mentioned the portal inline, by authors' classification.",
+      "interpretation": "Actual use may leave little trace to a data snapshot, and a portal mention cannot reliably identify individual contributing files.",
+      "limits": "Historical 2007–17 papers and a selected corpus. Download attribution does not prove that every record was analyzed.",
+      "context": "Biodiversity data collection and reuse",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "data stewardship"
+      ],
+      "activities": [
+        "screening",
+        "research reuse"
+      ],
+      "methods": [
+        "publication audit",
+        "citation classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GBIF"
+      ],
+      "signals": [
+        "weak dataset traceability",
+        "reported downstream use"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an unrelated-domain example of a record excluded for one primary estimate but used for a sensitivity analysis or a separate outcome, with a reproducible manifest."
+}
