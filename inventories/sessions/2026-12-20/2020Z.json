@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2020Z",
+  "scheduled_for": "2026-12-20T20:20:00Z",
+  "recorded_at": "2026-12-20T20:21:46.160Z",
+  "note_path": "rounds/ongoing/2026-12-20/2020Z.md",
+  "status": "evidence",
+  "question": "After venue-first browsing: when are equal displayed finish times, an actual dead heat and a disputed recording different evidence objects?",
+  "queries": [
+    "site:worldrowing.com umpiring commission clinics umpire news video learning",
+    "site:ifscc.org 2025 2026 cosmetics science poster congress laboratory research student sensory newsletter",
+    "site:ich.unesco.org 2025 2026 traditional crafts practitioners workshop newsletters learning apprenticeship community stories",
+    "World Rowing photo finish dead heat jury finish camera line training timing independent field test rowing results official correction photo finish case regatta",
+    "World Rowing umpire finish dead heat photo finish not available finish judges study finish time timing video rowing crew tie results jury decision",
+    "British Rowing umpire judges finish dead heat timing guidance camera interruption photo finish regatta results system evaluation",
+    "Neykova 2000 CAS OG 00 014 photo finish official Court arbitration pdf",
+    "site:worldrowing.com rowing dead heat same time results finish medals 2024 2025 2026 dead heat photo finish",
+    "site:worldrowing.com 2007 rowing world championships dead heat lightweight women double sculls bronze Munich official results",
+    "\"Men's Single Sculls\" \"B Final\" \"Chiruta\" site:raceanalysis.worldrowing.com Paris Olympics 2024",
+    "World Rowing 2026 rules of racing Overall classic latest December 2026 Rules 74 World Rowing 23 March version 2026"
+  ],
+  "screened": [
+    {
+      "candidate": "Cosmetics association and intangible heritage venue lists",
+      "reason": "Pre-question leads not pursued after rowing clinic material yielded a distinct measurement case."
+    },
+    {
+      "candidate": "2026 Finish slides",
+      "reason": "Linked PDF not reachable in public reader; did not infer contents from 2025-linked version.",
+      "url": "https://worldrowing.com/wp-content/uploads/2026/01/2026-Finish-Online-20260118.pdf"
+    },
+    {
+      "candidate": "2025 and March/April 2026 classic rowing rules PDFs",
+      "reason": "Earlier distinct editions or exports; July file retained because verified from the current official index. Version ambiguity noted."
+    },
+    {
+      "candidate": "Olympics results lookup",
+      "reason": "Route blocked; federation event recap retained rather than treating scraped result tables as official raw timing."
+    },
+    {
+      "candidate": "Industry blog on finish precision",
+      "reason": "A useful counter-question about uncertainty, but no independently measured instrument error in it.",
+      "url": "https://www.rowinginmotion.com/thoughts-fairness-rowing/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2020Z-S01",
+      "key": "https://worldrowing.com/technical/umpiring/umpiring-commission-clinics/",
+      "url": "https://worldrowing.com/technical/umpiring/umpiring-commission-clinics/",
+      "title": "Umpiring Commission Clinics",
+      "type": "professional training index",
+      "reporter_role": "World Rowing Umpiring Commission",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "2024–2026 finish and protest resources, separation by role/year",
+      "access_limit": "2026 linked finish deck unavailable to public reader; no video transcript or participation data read.",
+      "evidence_chain": "wr-umpire-clinic-finish",
+      "related_ids": [
+        "S20261220T2020Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T2020Z-S02",
+      "key": "https://worldrowing.com/wp-content/uploads/2025/01/2025-Online-Clinic-Finish.pdf",
+      "url": "https://worldrowing.com/wp-content/uploads/2025/01/2025-Online-Clinic-Finish.pdf",
+      "title": "World Rowing online clinic: Finish",
+      "type": "official training slides",
+      "reporter_role": "World Rowing Umpiring Commission",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "Slides 11–12, 77–79, 85; 2025-linked file with 2021 footer and historical examples",
+      "access_limit": "Examples are explanatory. No judge accuracy assessment, no original video replay, mixed dates preserved.",
+      "evidence_chain": "wr-umpire-clinic-finish",
+      "related_ids": [
+        "S20261220T2020Z-S01",
+        "S20261220T2020Z-S06"
+      ]
+    },
+    {
+      "id": "S20261220T2020Z-S03",
+      "key": "https://d2cx26qpfwuhvu.cloudfront.net/worldrowing/wp-content/uploads/2026/07/14073746/Overall-Classic-Rowing-Rules.pdf",
+      "url": "https://d2cx26qpfwuhvu.cloudfront.net/worldrowing/wp-content/uploads/2026/07/14073746/Overall-Classic-Rowing-Rules.pdf",
+      "title": "World Rowing Rules of Racing – Overall & Classic Rowing",
+      "type": "federation rulebook",
+      "reporter_role": "World Rowing federation, official current-link listing",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "Current rules-index link and linked July-path PDF, Rules 74–77; cover says last updated July 1, 2025 although index labels it 2026",
+      "access_limit": "Version metadata conflict preserved; no retrospective application to 2000, 2007 or 2024 cases.",
+      "evidence_chain": "wr-overall-classic-rowing-rules",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2020Z-S04",
+      "key": "https://www.britishrowing.org/wp-content/uploads/2025/03/2025-British-Rowing-Rules-of-Racing.pdf",
+      "url": "https://www.britishrowing.org/wp-content/uploads/2025/03/2025-British-Rowing-Rules-of-Racing.pdf",
+      "title": "British Rowing Rules of Racing 2025",
+      "type": "national federation rulebook",
+      "reporter_role": "British Rowing",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Rules 7-6-2–4 and 8-2; official index says no rule changes for 2026",
+      "access_limit": "Separate event jurisdiction; documentary policy not an actual paired timing comparison.",
+      "evidence_chain": "british-rowing-finish-rules-2025-26",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2020Z-S05",
+      "key": "https://worldrowing.com/2024/08/03/a-grand-finale-on-final-day-of-the-paris-2024-olympic-games-regatta/",
+      "url": "https://worldrowing.com/2024/08/03/a-grand-finale-on-final-day-of-the-paris-2024-olympic-games-regatta/",
+      "title": "A grand finale on final day of the Paris 2024 Olympic Games Regatta",
+      "type": "official event recap",
+      "reporter_role": "World Rowing event reporter",
+      "published": "2024-08-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Men's single sculls B final, photo finish with identical displayed result times",
+      "access_limit": "Raw images, distinct unpublished precision and full result table not recovered from primary report.",
+      "evidence_chain": "paris-2024-m1x-final-b-finish",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2020Z-S06",
+      "key": "https://worldrowing.com/2012/01/18/world-rowing-champs-go-great-britains-way/",
+      "url": "https://worldrowing.com/2012/01/18/world-rowing-champs-go-great-britains-way/",
+      "title": "World Rowing Champs go Great Britain's way",
+      "type": "federation archive report",
+      "reporter_role": "World Rowing event reporter",
+      "published": "2012-01-18",
+      "accessed": "2026-12-20",
+      "scope_read": "2007 Munich lightweight women's double event, shared third place",
+      "access_limit": "Archive URL dated 2012 reports 2007 event. Both archive and deck are federation material, not independent review.",
+      "evidence_chain": "munich-2007-lw2x-finish",
+      "related_ids": [
+        "S20261220T2020Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T2020Z-S07",
+      "key": "https://jurisprudence.tas-cas.org/Shared%20Documents/OG%2000-012.pdf",
+      "url": "https://jurisprudence.tas-cas.org/Shared%20Documents/OG%2000-012.pdf",
+      "title": "Neykova v FISA and IOC, CAS OG 00/012",
+      "type": "arbitration award",
+      "reporter_role": "Court of Arbitration for Sport ad hoc panel",
+      "published": "2000-09-29",
+      "accessed": "2026-12-20",
+      "scope_read": "pp. 1–2 and 4–6, parties' accounts, evidence viewed and final disposition",
+      "access_limit": "Historical single adjudication, not new calibration or present legal guidance.",
+      "evidence_chain": "sydney-2000-neykova-cas-finish",
+      "related_ids": [
+        "S20261220T2020Z-S08"
+      ]
+    },
+    {
+      "id": "S20261220T2020Z-S08",
+      "key": "https://worldrowing.com/2011/12/07/at-the-core-of-timing-inside-the-finish-tower/",
+      "url": "https://worldrowing.com/2011/12/07/at-the-core-of-timing-inside-the-finish-tower/",
+      "title": "At the Core of Timing: Inside the Finish Tower",
+      "type": "professional operational report",
+      "reporter_role": "World Rowing event reporter interviewing timing personnel",
+      "published": "2011-12-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Finish tower practice, provider and backup, historical Sydney reference",
+      "access_limit": "Setting-specific observations and testimony, no systematic fault rate; Sydney paragraph related to separate award.",
+      "evidence_chain": "munich-finish-tower-report",
+      "related_ids": [
+        "S20261220T2020Z-S07"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2020Z-O01",
+      "source_id": "S20261220T2020Z-S01",
+      "locator": "2024–2026 clinic schedule",
+      "evidence_kind": "training resource documentation",
+      "observation": "The index separates Finish from other officiating duties and lists distinct Protest/Appeal material in 2025. Multiple annual versions are linked; the 2026 finish deck link failed in the public reader, but the 2025-linked slides opened.",
+      "interpretation": "A resource listing is not proof which version a judge used or that its contents are current.",
+      "limits": "No video transcripts or training completion data.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "training resources",
+        "version tracking"
+      ],
+      "methods": [
+        "documentation",
+        "course materials"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T2020Z-O02",
+      "source_id": "S20261220T2020Z-S02",
+      "locator": "Slides 77–79, JM4x B-final example",
+      "evidence_kind": "training evidence example",
+      "observation": "An annotated main photo-finish sample shows a light-colored bow marker near sunlight reflection. The paired backup sample is explicitly annotated as making the target visible.",
+      "interpretation": "A second view can improve observability even without proving different underlying timing accuracy.",
+      "limits": "Clinic illustration, not independently re-adjudicated or measured under a controlled lighting comparison.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "quality assurance",
+        "evidence comparison"
+      ],
+      "methods": [
+        "paired image review",
+        "worked example"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2020Z-O03",
+      "source_id": "S20261220T2020Z-S03",
+      "locator": "Rules 74–75, linked PDF pp. 74–76",
+      "evidence_kind": "normative procedure",
+      "observation": "Technical specialists operate capture; the senior judge uses the photo finish for close rank decisions. The rules distinguish ordinary hundredth-second reporting from using additional available precision when elapsed time decides progression or time-trial ranking. If order cannot be determined, the rule provides for a dead heat.",
+      "interpretation": "Measurement resolution, display precision, official judgment and uncertainty status must not collapse into one number.",
+      "limits": "Official index and PDF version dates differ; relevant event regulations may supplement these sections. Not reported compliance.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "measurement",
+        "decision authority"
+      ],
+      "methods": [
+        "photo-finish",
+        "rules comparison"
+      ],
+      "frameworks_or_combinations": [
+        "sport rule + adjudication"
+      ],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2020Z-O04",
+      "source_id": "S20261220T2020Z-S03",
+      "locator": "Rules 74 and 77",
+      "evidence_kind": "normative procedure",
+      "observation": "When race conduct is unresolved, an officiating decision precedes announcement; a distinct protest route exists for disputed published results and can produce written reasons or corrected records.",
+      "interpretation": "Criteria and who may revise an already published result are separate from collecting a sharper near-finish image.",
+      "limits": "Rules do not establish use in the historical cases in this round.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "result publication",
+        "review and correction"
+      ],
+      "methods": [
+        "versioned procedure"
+      ],
+      "frameworks_or_combinations": [
+        "sport rule + adjudication"
+      ],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T2020Z-O05",
+      "source_id": "S20261220T2020Z-S04",
+      "locator": "Rules 7-6-2–4; 8-2",
+      "evidence_kind": "normative procedure",
+      "observation": "British rules tell the chief judge to align time separation to the official photographic or electronic record rather than a timekeeper's reaction when that evidence determines an order. Judges retain the observed finish order and also the declared result when different.",
+      "interpretation": "Preserving observed order and resolution together is an explicit alternative to silently overwriting one with the other.",
+      "limits": "National affiliate rules for the race types specified in their text, not the governing rules for the cases in S05–S07.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "result recording",
+        "evidence adjudication"
+      ],
+      "methods": [
+        "dual-field recording"
+      ],
+      "frameworks_or_combinations": [
+        "sport rule + adjudication"
+      ],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2020Z-O06",
+      "source_id": "S20261220T2020Z-S05",
+      "locator": "Men's single sculls B final",
+      "evidence_kind": "documented competition outcome",
+      "observation": "World Rowing reports that two competitors had identical displayed finish times, but the camera distinguished them and placed one ahead.",
+      "interpretation": "Equal displayed values do not encode a tie.",
+      "limits": "Same federation that runs the event; no instrument-resolution number calculated and no raw photo checked.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "result interpretation"
+      ],
+      "methods": [
+        "event recap"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "outcome distinction"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2020Z-O07",
+      "source_id": "S20261220T2020Z-S06",
+      "locator": "Munich 2007 lightweight women's double; contrast S02 slide 85",
+      "evidence_kind": "documented competition outcome",
+      "observation": "Federation archive records a dead heat for third between two crews, and later clinic material explicitly reuses this finish as a labeled example.",
+      "interpretation": "A tie can be maintained as an official finding and later taught; contrast with identical shown times but distinct rank in Paris.",
+      "limits": "Historical race reported on a later-dated archive page; clinic and written recap are same organizational chain, not two independent diagnoses.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "result interpretation",
+        "training reuse"
+      ],
+      "methods": [
+        "event recap",
+        "teaching case"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T2020Z-O08",
+      "source_id": "S20261220T2020Z-S07",
+      "locator": "CAS award pp. 2, 4–6",
+      "evidence_kind": "documented dispute and resolution",
+      "observation": "Appeal argued that broadcast footage contradicted the official Sydney photo finish and sought shared first place. Panel viewed the footage, considered evidence of a different angle/line reference and capture purpose, regarded the designated evidence as more reliable, and dismissed the request.",
+      "interpretation": "Competing recordings can be considered without being interchangeable; a decision should record why one capture is accepted for the question.",
+      "limits": "No fresh inspection of the original media, no general assumption that the official artifact wins every dispute.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "evidence adjudication",
+        "appeal"
+      ],
+      "methods": [
+        "comparative media review",
+        "recorded reasons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "contradictory evidence"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2020Z-O09",
+      "source_id": "S20261220T2020Z-S08",
+      "locator": "Inside finish tower; provider and local backup account",
+      "evidence_kind": "operational observation and testimony",
+      "observation": "A historical regatta feature describes a dedicated provider, separate judges and an event-organizer backup monitor team called when close results needed checking. The technician described much of his work as setting up the system and keeping it running.",
+      "interpretation": "Reliable measurement also depends on labor, backup ownership and handoff, not only device specifications.",
+      "limits": "Historical report from one setting and staff comments, not a census of official practice or measured reliability.",
+      "context": "Classic rowing finish measurement, operational training or evidenced results",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational measurement",
+        "operational evidence review"
+      ],
+      "activities": [
+        "instrument setup",
+        "role coordination"
+      ],
+      "methods": [
+        "operations observation",
+        "practitioner interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "photo-finish images"
+      ],
+      "signals": [
+        "capacity barrier",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a documented field calibration or an actual contest in which officials logged fallback use and later discovered a difference between the backup and primary records, without generalizing from teaching slides."
+}
