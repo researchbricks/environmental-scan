@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1340Z",
+  "scheduled_for": "2026-12-20T13:40:00Z",
+  "recorded_at": "2026-12-20T13:41:52.862Z",
+  "note_path": "rounds/ongoing/2026-12-20/1340Z.md",
+  "status": "evidence",
+  "question": "When vocational training materials are tried with real tools, what separates willingness, delivery and observed workplace use?",
+  "queries": [
+    "vocational training student mechanic troubleshooting guide tested apprentices think aloud motorcycle study vocational teaching procedural guide",
+    "vocational apprenticeship revised training manual tested students woodworking technical manual usability study learners before after",
+    "training manual service design tested trainees public library onboarding guide rejected pilot apprentices manufacturing pedagogical material use study Brazil curso técnico manual validação",
+    "woodworking AR prototype apprentices hesitated use Germany 28 original wood carpentry study",
+    "apprentice carpenters revised fall prevention training follow up observed worksites Evanoff Kaskutas partnership tool box training safety behavior",
+    "Kaskutas changes fall prevention comprehensive needs assessment 221 227 DOI Evanoff results 301 307 DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Secondary woodworking AR news",
+      "reason": "Lead only; used primary paper and not headline characterization."
+    },
+    {
+      "candidate": "Indonesian motorcycle simulation",
+      "url": "https://doi.org/10.66053/voice.v3i2.670",
+      "reason": "One-group pre/post account; scoped this pass to version and worksite comparisons."
+    },
+    {
+      "candidate": "OECD automotive competency framework",
+      "reason": "Design and assessment specification, not a paired transfer evaluation."
+    },
+    {
+      "candidate": "PMC9028431 full manuscript path",
+      "reason": "Browser reader showed a challenge; used the public CDC archive manuscript instead and registered its DOI only."
+    },
+    {
+      "candidate": "Grüger et al. woodworking AR",
+      "url": "https://doi.org/10.1007/s10606-025-09532-2",
+      "reason": "Already registered; re-used source ID and omitted previously documented think-aloud/observer workaround."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1340Z-S02",
+      "key": "doi:10.1016/j.jsr.2010.01.006",
+      "url": "https://doi.org/10.1016/j.jsr.2010.01.006",
+      "title": "Changes in fall prevention training for apprentice carpenters based on a comprehensive needs assessment",
+      "type": "peer-reviewed study",
+      "reporter_role": "Vicki Kaskutas et al., researchers and joint apprenticeship instructors",
+      "published": "2010-04-22",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, baseline and delivery §§2.4–2.5 and 3.1–3.4",
+      "access_limit": "Delivery and learner feedback are not observed field behavior.",
+      "evidence_chain": "st-louis-carpenter-fall-curriculum",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1340Z-S03",
+      "key": "doi:10.1016/j.ssci.2016.06.019",
+      "url": "https://doi.org/10.1016/j.ssci.2016.06.019",
+      "title": "Results of a fall prevention educational intervention for residential construction",
+      "type": "peer-reviewed study",
+      "reporter_role": "Bradley Evanoff et al., researchers and training partners",
+      "published": "2016-07-15",
+      "accessed": "2026-12-20",
+      "scope_read": "CDC full manuscript: outcomes, delivery fidelity and discussion",
+      "access_limit": "Nonrandomized before/after audits; economic and crew changes; no manual use isolated.",
+      "evidence_chain": "st-louis-carpenter-fall-curriculum",
+      "related_ids": [
+        "S20261220T1340Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1340Z-O01",
+      "source_id": "S20261218T2220Z-S04",
+      "locator": "§§7.1.2, 7.2, 7.3.1–2 and 8.3",
+      "evidence_kind": "mixed-method evaluation",
+      "observation": "The same 28 beginners participated in a room dry run then tested a refined prototype with tools and wood, with pairs reallocated. Positive versus reluctant coded willingness instances were 17 versus 17 in the room and 11 versus 26 in the workshop. Usability questionnaires were collected in the first round and not repeated in the second.",
+      "interpretation": "The workshop brought out concerns not evident in abstract discussion; counts are statements, not participants or adoption rates.",
+      "limits": "No complete exercise, fixed-version counterfactual, objective retention, production adoption or individual preference cross-tabulation.",
+      "context": "German dual vocational training centre",
+      "regions": [
+        "DE"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "vocational education",
+        "training evaluation"
+      ],
+      "activities": [
+        "evaluating prototypes",
+        "assessing acceptance"
+      ],
+      "methods": [
+        "paired role trials",
+        "think-aloud",
+        "questionnaire",
+        "thematic coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "AR-SäS",
+        "HoloLens 2"
+      ],
+      "signals": [
+        "concern",
+        "positive experience"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1340Z-O02",
+      "source_id": "S20261218T2220Z-S04",
+      "locator": "§7.3.2 User Behaviour and Fig.16",
+      "evidence_kind": "observed behavior",
+      "observation": "The authors describe six instances of transferring measurements from a virtual model onto real wood with a physical rule. Some gestures and display use were affected by the setup and lighting.",
+      "interpretation": "Use of the digital model did not eliminate the familiar measurement tool; the hybrid action is directly relevant to workflow fit.",
+      "limits": "No comparison of achieved dimensions, completion or method efficiency.",
+      "context": "Workshop-oriented test",
+      "regions": [
+        "DE"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "vocational education",
+        "training evaluation"
+      ],
+      "activities": [
+        "measuring",
+        "combining tools"
+      ],
+      "methods": [
+        "moderated direct observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "virtual model",
+        "folding rule"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1340Z-O03",
+      "source_id": "S20261218T2220Z-S04",
+      "locator": "§6.1 conceptual design",
+      "evidence_kind": "research workflow and workaround",
+      "observation": "The team organized findings and design tasks in Miro. They report that some ideas were excluded for time and resources and some deliberately withheld to see if users missed them.",
+      "interpretation": "A test backlog can distinguish deliberately withheld functions from omissions due to capacity.",
+      "limits": "No full omitted-feature list or inference about demand from non-mention. Speech does not reveal the whole visual experience.",
+      "context": "Researchers assessing a prototype",
+      "regions": [
+        "DE"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "vocational education",
+        "training evaluation"
+      ],
+      "activities": [
+        "synthesizing findings",
+        "prioritizing prototypes"
+      ],
+      "methods": [
+        "feature withholding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Miro"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1340Z-O04",
+      "source_id": "S20261220T1340Z-S02",
+      "locator": "§§2.4–2.5 and 3.4",
+      "evidence_kind": "documented training revision",
+      "observation": "The team piloted parts of the revised apprentice curriculum and logged delivery, learner feedback, and adjustments. Short work weeks limited coverage. The team revised overly ambitious objectives for the six-month class; 78 courses delivered to 974 participants after the revision are reported, with overall objective achievement of 89%.",
+      "interpretation": "Coverage of intended material is useful but should be distinguished from actual job performance or proof that a document was effective.",
+      "limits": "Instructor-defined delivery objectives; immediate responses and focus groups do not measure transfer.",
+      "context": "St. Louis union–contractor program",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "vocational education",
+        "training evaluation"
+      ],
+      "activities": [
+        "revising a curriculum",
+        "monitoring implementation"
+      ],
+      "methods": [
+        "needs assessment",
+        "iterative process evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "lesson plans",
+        "class logs"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "deployed curriculum",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1340Z-O05",
+      "source_id": "S20261220T1340Z-S03",
+      "locator": "Abstract and discussion, manuscript pp. 6–7",
+      "evidence_kind": "observed outcomes plus self-report",
+      "observation": "Follow-up used 1,273 apprentice surveys and 207 site audits versus 1,018 and 197 at baseline. Observed safety practices improved across several emphasized domains but not personal fall-arrest system use; the authors note alternatives were allowed in the study period. Reported falls declined, but the authors explicitly acknowledge workforce and economic changes as competing explanations.",
+      "interpretation": "Some field effects were measured, while curriculum emphasis did not guarantee uptake of each taught practice.",
+      "limits": "Nonrandomized, cannot isolate guide use or attribute all changes to training; different from AR study.",
+      "context": "St. Louis follow-up in residential construction",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "vocational education",
+        "training evaluation"
+      ],
+      "activities": [
+        "auditing field practice",
+        "assessing transfer"
+      ],
+      "methods": [
+        "before/after surveys",
+        "independent workplace observations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "structured audit"
+      ],
+      "signals": [
+        "existing solution",
+        "unmet need"
+      ],
+      "technology_maturity": "deployed curriculum",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a trade or service guide with versioned task instructions and measured performance after the aid is removed, with room and workshop conditions kept comparable."
+}
