@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2030Z",
+  "scheduled_for": "2026-12-20T20:30:00Z",
+  "recorded_at": "2026-12-20T20:31:41.353Z",
+  "note_path": "rounds/ongoing/2026-12-20/2030Z.md",
+  "status": "evidence",
+  "question": "What do alternate timing files, independent position records and participation-only results actually recover, and how are those distinctions carried into later reuse?",
+  "queries": [
+    "international speed skating automatic transponder photo finish manual backup actual timing failure official results delayed ISU case",
+    "track cycling transponder photo finish official timing backup actual changed result UCI sprint case",
+    "track athletics fully automatic timing failure backup manual official results photo finish NCAA case timing camera failed results",
+    "marathon timing chip failed backup finish video official results correction race timing organizer case missing times",
+    "parkrun timer failure backup results published time finish tokens event team site:parkrun.org.uk",
+    "parkrun stopwatch failed backup results 59:59 race report site:parkrun.org.uk",
+    "parkrun timing issue results amended backup timer finish tokens funnel error runner event race report site:parkrun.org.uk",
+    "parkrun volunteer app results processing timer barcode missing event team official support site:parkrun.com",
+    "\"59:59\" \"timer\" parkrun results technical problems",
+    "\"backup timer\" parkrun \"results\" \"failed\"",
+    "\"59:59\" \"results\" \"parkrun\" \"timing\" site:parkrun.org.uk",
+    "\"timing issues\" \"results\" \"finish tokens\" site:parkrun.org.uk",
+    "site:volunteer.parkrun.com \"59:59\" \"results\" timer",
+    "\"cambridge parkrun\" \"59:59\" \"2017\" timer results",
+    "\"Cambridge parkrun\" March 4 2017 results event Milton Country Park",
+    "site:parkrun.org.uk \"timers\" \"results\" \"funnel ducker\" run report published",
+    "\"stopwatch.megson.org\" parkrun stopwatch comparing source github",
+    "\"parkrun\" \"59:59\" data cleaning studies participation finish time research parkrun dataset invalid",
+    "\"parkrun\" \"59:59\" study performance dataset excluded default time",
+    "Drumpellier Country parkrun event 50 4 December 2021 results",
+    "Cambridge parkrun results 4 March 2017 Milton Country event 365 59:59",
+    "\"9af8a7f8-2044-418c-b54a-8b1902821f0f\" Oxford parkrun thesis"
+  ],
+  "screened": [
+    {
+      "candidate": "Cambridge original timing files and event result snapshot",
+      "reason": "Not recovered in public searches; surviving club report used with this limitation."
+    },
+    {
+      "candidate": "Timing evidence in cycling and skating rules",
+      "reason": "Not a field test or independently verified incident; scoped this pass to volunteer capture, handoff and downstream consequences."
+    },
+    {
+      "candidate": "Recent Reddit 59:59 incident",
+      "reason": "User-supplied reconstruction and identifying information not needed; no corroborated result snapshot."
+    },
+    {
+      "candidate": "Timing and Imaging Evidence in Sport",
+      "url": "https://journals.sagepub.com/doi/10.1177/0193723516672905",
+      "reason": "Searched as contrast but not used for a field case; broad interpretation instead of concrete paired files."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2030Z-S01",
+      "key": "https://volunteer.parkrun.com/hc/en-us/articles/16857863282066-4-1-Virtual-Volunteer",
+      "url": "https://volunteer.parkrun.com/hc/en-us/articles/16857863282066-4-1-Virtual-Volunteer",
+      "title": "4.1 Virtual Volunteer",
+      "type": "official workflow documentation",
+      "reporter_role": "parkrun volunteer support",
+      "published": "2026-06-29",
+      "accessed": "2026-12-20",
+      "scope_read": "Timing, scanning and submitting results sections",
+      "access_limit": "Policy documentation, not measured error rates; no sign-in or upload performed.",
+      "evidence_chain": "parkrun-ems-official",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2030Z-S02",
+      "key": "https://volunteer.parkrun.com/hc/en-us/articles/16857895768210-4-2-Results-Processing-and-Volunteer-Management",
+      "url": "https://volunteer.parkrun.com/hc/en-us/articles/16857895768210-4-2-Results-Processing-and-Volunteer-Management",
+      "title": "4.2 Results Processing and Volunteer Management",
+      "type": "official workflow documentation",
+      "reporter_role": "parkrun volunteer support",
+      "published": "2026-07-29",
+      "accessed": "2026-12-20",
+      "scope_read": "EMS and submission sections; publicly listed result repair reference",
+      "access_limit": "Private event system not accessed; repair links not executed.",
+      "evidence_chain": "parkrun-ems-official",
+      "related_ids": [
+        "S20261220T2030Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T2030Z-S03",
+      "key": "https://threadreaderapp.com/thread/1467060645229174788.html",
+      "url": "https://threadreaderapp.com/thread/1467060645229174788.html",
+      "title": "Drumpellier Country parkrun: 50th event run report",
+      "type": "firsthand social thread",
+      "reporter_role": "Dave Slater, tail walker and event co-director",
+      "published": "2021-12-04",
+      "accessed": "2026-12-20",
+      "scope_read": "Posts 26–33 and 50; public unroll of author thread",
+      "access_limit": "Original platform and raw timer/token data not independently read.",
+      "evidence_chain": "drumpellier50-result-handoff",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2030Z-S04",
+      "key": "https://www.ogmorephoenixrunners.co.uk/march-2017-review/",
+      "url": "https://www.ogmorephoenixrunners.co.uk/march-2017-review/",
+      "title": "March 2017 review",
+      "type": "participating club report",
+      "reporter_role": "Ogmore Phoenix Runners club roundup editor",
+      "published": "2017-04-04",
+      "accessed": "2026-12-20",
+      "scope_read": "March 4 parkruns; Cambridge timing entry",
+      "access_limit": "No archived original event result or logs independently verified; cause beyond timer issue not established.",
+      "evidence_chain": "cambridge-2017-placeholder",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2030Z-S05",
+      "key": "https://www.reddit.com/r/parkrun/comments/10dc51l/timing_errors/",
+      "url": "https://www.reddit.com/r/parkrun/comments/10dc51l/timing_errors/",
+      "title": "Timing Errors",
+      "type": "public discussion",
+      "reporter_role": "Self-described local director, timekeepers and result processors",
+      "published": "2023-01-16",
+      "accessed": "2026-12-20",
+      "scope_read": "OP and visible replies on one or two timers, temporary drift and editing",
+      "access_limit": "Roles not independently verified, volumes self-reported, WebFMS-era workflow not attributed to EMS.",
+      "evidence_chain": "parkrun-timing-errors-thread",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2030Z-S06",
+      "key": "https://github.com/LukeWoodward/ResultsTidyup",
+      "url": "https://github.com/LukeWoodward/ResultsTidyup",
+      "title": "ResultsTidyup",
+      "type": "developer repository documentation",
+      "reporter_role": "Luke Woodward, tool author",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "README comparison with Steve Megson's tool and two files with offset",
+      "access_limit": "Author example, raw pair not inspected and tools not run; current compatibility and adoption unverified.",
+      "evidence_chain": "resultstidyup-dev",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2030Z-S07",
+      "key": "doi:10.5287/ora-vgvyagn0d",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A9af8a7f8-2044-418c-b54a-8b1902821f0f",
+      "title": "The effects of social support on self-regulation in physical exercise",
+      "type": "doctoral thesis",
+      "reporter_role": "Arran J. Davis, analyst reusing event records",
+      "published": "2018",
+      "accessed": "2026-12-20",
+      "scope_read": "Oxford metadata; linked PDF chapter 4, §4.2.1 and table 4.2, printed pp.109–111",
+      "access_limit": "No fresh analysis, record extraction or reconciliation of thesis prose and table.",
+      "evidence_chain": "davis-parkrun-thesis",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2030Z-S08",
+      "key": "https://www.sinfinrc.co.uk/parkrun",
+      "url": "https://www.sinfinrc.co.uk/parkrun",
+      "title": "Sinfin Running Club parkrun Challenge",
+      "type": "downstream scoring policy",
+      "reporter_role": "Sinfin Running Club challenge operator",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Scoring rules, participation criteria and 59:59 exception; page links 2026 tables",
+      "access_limit": "No event-to-standings pairing checked; current local policy, not parkrun global policy.",
+      "evidence_chain": "sinfin-club-downstream-scoring",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2030Z-O01",
+      "source_id": "S20261220T2030Z-S01",
+      "locator": "Timing, scanning and submission",
+      "evidence_kind": "documented practice",
+      "observation": "The volunteer app records finish taps and separately scans a personal barcode and position token. If direct submission fails or its code is unavailable, the timed or scanned file can be exported for separate event-team upload.",
+      "interpretation": "An alternate route can restore the transfer of existing records; it does not reconstruct missing finish observations.",
+      "limits": "No evidence on how often export is done or whether it succeeds in a given case.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "timing capture",
+        "identity linkage",
+        "data handoff"
+      ],
+      "methods": [
+        "manual timekeeping",
+        "barcode scanning",
+        "file export"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Virtual Volunteer",
+        "EMS"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": "operational",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2030Z-O02",
+      "source_id": "S20261220T2030Z-S02",
+      "locator": "EMS overview; repair-document list",
+      "evidence_kind": "documented practice",
+      "observation": "EMS took over from WebFMS and lists editing and incident recording as separate capabilities. The public guide lists a specific reference for removing a false first timer click.",
+      "interpretation": "Repair needs an explicit operation, and logging an incident is not necessarily the same artifact as editing the result.",
+      "limits": "No proof that repair logs automatically follow edited result rows.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "result correction",
+        "incident recording"
+      ],
+      "methods": [
+        "manual review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "EMS"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "operational",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T2030Z-O03",
+      "source_id": "S20261220T2030Z-S03",
+      "locator": "Posts 27–30, 33",
+      "evidence_kind": "firsthand case",
+      "observation": "A co-director tail-walking the 50th event reported receiving token 123 and his final placing as 122. The directors dealt with position problems and used a hotspot before the results went through at the cafe.",
+      "interpretation": "A change in placement and a connectivity workaround can coexist without either establishing a timer malfunction.",
+      "limits": "This author does not identify which edit caused the one-position shift, and reports the 59:59 contingency as hypothetical that day.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "Scotland"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "position checking",
+        "data handoff"
+      ],
+      "methods": [
+        "field report",
+        "manual reconciliation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "mobile hotspot"
+      ],
+      "signals": [
+        "reported workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2030Z-O04",
+      "source_id": "S20261220T2030Z-S04",
+      "locator": "March 4 round-up, Cambridge",
+      "evidence_kind": "participant-club report",
+      "observation": "The club reported a timer issue and 59:59 assigned across the Cambridge event.",
+      "interpretation": "An equal reported value can be neither a shared position nor an observed duration.",
+      "limits": "No original result snapshot, no equipment inventory, and no verification of whether times were later revised.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "England and Wales"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "results publication"
+      ],
+      "methods": [
+        "fallback status coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported problem",
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2030Z-O05",
+      "source_id": "S20261220T2030Z-S05",
+      "locator": "Reply beginning ‘We always have two timers’",
+      "evidence_kind": "self-reported process",
+      "observation": "One results volunteer reported two equal-length timer files could go in and out of sync. The team compared them, preferred one file and edited it rather than using the comparator’s composite-output option.",
+      "interpretation": "Agreement in length is not row correspondence; an available method can be deliberately unused.",
+      "limits": "Historical WebFMS account; no paired files or error frequency independently reviewed.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "file comparison",
+        "result correction"
+      ],
+      "methods": [
+        "sequence reconciliation",
+        "manual review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Megson comparator",
+        "WebFMS"
+      ],
+      "signals": [
+        "workaround",
+        "unused capability"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2030Z-O06",
+      "source_id": "S20261220T2030Z-S05",
+      "locator": "Reply by self-described director at small event",
+      "evidence_kind": "self-reported countercase",
+      "observation": "A director reporting approximately 30–40 participants used one timer and cross-checked counts with the volunteer issuing tokens to locate problems.",
+      "interpretation": "Staffing/volume affects which secondary check is feasible; a second check need not duplicate the measurement.",
+      "limits": "A cross-check is not a second capture of elapsed time. No comparative effectiveness data.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "staffing",
+        "quality control"
+      ],
+      "methods": [
+        "live count cross-check"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "timer",
+        "finish tokens"
+      ],
+      "signals": [
+        "reported workaround",
+        "organizational constraint"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2030Z-O07",
+      "source_id": "S20261220T2030Z-S06",
+      "locator": "README comparison with other stopwatch tools",
+      "evidence_kind": "developer-reported comparison",
+      "observation": "The tool author reports a file pair with a two-second shift for most entries and a distinct additional three seconds at the first finish. The author says their tool found the common offset while the other comparator did not. The documented interface leaves the offset direction to the user.",
+      "interpretation": "Choosing whether to align and which record is the reference are distinct decisions.",
+      "limits": "Author comparison, not independent benchmarking or evidence either interface correctly adjudicates all offsets.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "file comparison",
+        "time alignment"
+      ],
+      "methods": [
+        "paired sequence comparison",
+        "offset adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ResultsTidyup",
+        "Megson comparator"
+      ],
+      "signals": [
+        "existing solution",
+        "proposed improvement"
+      ],
+      "technology_maturity": "documented tool; deployment unverified",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2030Z-O08",
+      "source_id": "S20261220T2030Z-S07",
+      "locator": "§4.2.1 and Table 4.2 (printed pp.109–111)",
+      "evidence_kind": "original secondary-analysis method",
+      "observation": "Davis found a prominent concentration at 59:59 and excluded observations with that displayed value when genuine and placeholder times could not be separated. The prose reports 6,229 occurrences, while the before/after counts in the table imply 8,999 fewer run rows at that step.",
+      "interpretation": "Treat special values as a documented status, not as measurements. Preserve the discrepancy between the report's stated count and its tabulated change rather than selecting one.",
+      "limits": "Unknown whether an aggregation difference, an unreported step or an error explains the discrepancy. Not a current failure-rate estimate, and no inference about which individual records were genuine.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "secondary quantitative analysis"
+      ],
+      "activities": [
+        "secondary reuse",
+        "data cleaning",
+        "reproducibility"
+      ],
+      "methods": [
+        "frequency inspection",
+        "exclusion rule",
+        "reconciliation check"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Python"
+      ],
+      "signals": [
+        "observed ambiguity",
+        "unmet need"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2030Z-O09",
+      "source_id": "S20261220T2030Z-S08",
+      "locator": "Challenge scoring, 59:59 exception",
+      "evidence_kind": "downstream documented practice",
+      "observation": "The club lists location, first-visit and applicable under-11 points as still available in a 59:59 event, with other event results-based points omitted.",
+      "interpretation": "Participation remains useful to one downstream recipient without requiring a valid elapsed time.",
+      "limits": "Rules checked, not observed implementation in a specific year or race.",
+      "context": "Volunteer running events: timing, verification, publication or secondary reuse",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "secondary reuse",
+        "scoring"
+      ],
+      "methods": [
+        "exception rule"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "club standings"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek one independent event report plus paired pre/post exports where reviewers can distinguish transfer recovery from missing measurements and verify downstream correction handling."
+}
