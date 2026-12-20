@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0620Z",
+  "scheduled_for": "2026-12-20T06:20:00Z",
+  "recorded_at": "2026-12-20T06:20:44.476Z",
+  "note_path": "rounds/ongoing/2026-12-20/0620Z.md",
+  "status": "evidence",
+  "question": "After an audit revision, does a public closure register verify action, non-action or only the register’s disposition?",
+  "queries": [
+    "Guadalupe special gas tax audit \"$62,732\" reimbursement city council fund follow-up",
+    "\"2018\" \"62,732\" Guadalupe \"gas tax\" follow up audit city reimbursement",
+    "auditor general follow up documentation independently verified refund revised report questioned costs revised amount public report paid implementation",
+    "site:oig.hhs.gov \"additional documentation\" \"Closed Implemented\" \"we revised\" refund sampled audit report Florida 19-A-04-105",
+    "site:gao.gov recommendation closed implemented verified actual repayment audit supporting documentation questioned costs",
+    "site:oversight.gov audit follow-up verified refund payment supporting accounting records questioned costs implemented"
+  ],
+  "screened": [
+    {
+      "candidate": "City of Guadalupe corrected amount",
+      "url": "https://www.sco.ca.gov/Files-AUD/10_2018_gta_guadalupe.pdf",
+      "reason": "Already registered. Follow-up searches found copies or summaries of the same audit, not a linked transaction or independent later verification of the adjustment."
+    },
+    {
+      "candidate": "HHS Florida 19-A-04-105",
+      "url": "https://www.oig.hhs.gov/reports/all/2019/the-florida-department-of-children-and-families-made-some-unallowable-refugee-cash-assistance-payments/",
+      "reason": "Public register marks all three recommendations implemented; no underlying payment record examined. Chose Liberty for within-report contrast."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0620Z-S01",
+      "key": "https://oig.hhs.gov/reports/all/2018/liberty-medical-llc-received-unallowable-medicare-payments-for-inhalation-drugs/",
+      "url": "https://oig.hhs.gov/reports/all/2018/liberty-medical-llc-received-unallowable-medicare-payments-for-inhalation-drugs/",
+      "title": "Liberty Medical, LLC, Received Unallowable Medicare Payments for Inhalation Drugs",
+      "type": "public oversight report",
+      "reporter_role": "HHS Office of Inspector General, auditor and publisher of recommendation disposition",
+      "published": "2018",
+      "accessed": "2026-12-20",
+      "scope_read": "Public report summary: response to draft, revision by finding, and recommendation IDs and closure labels",
+      "access_limit": "Summary and closure register only; underlying proof-of-payment and unpublished verification records not available in evidence read",
+      "evidence_chain": "hhs-oig-liberty-18-a-09-150",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0620Z-S02",
+      "key": "https://www.gao.gov/assets/afmd-92-16.pdf",
+      "url": "https://www.gao.gov/assets/afmd-92-16.pdf",
+      "title": "Audit Resolution: Strengthened Guidance Needed to Ensure Effective Action",
+      "type": "public oversight report",
+      "reporter_role": "U.S. Government Accountability Office, reviewers of other agencies' closed files",
+      "published": "1992",
+      "accessed": "2026-12-20",
+      "scope_read": "Public PDF: methodology, pp. 4–6, closure review and records examples",
+      "access_limit": "Judgmentally selected high-risk cases for detailed review; researchers could not independently verify every action or whether the underlying problem was solved",
+      "evidence_chain": "gao-afmd-92-16-audit-closure-review",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0620Z-O01",
+      "source_id": "S20261220T0620Z-S01",
+      "locator": "Audit response on the second finding; recommendation 18-A-09-150.01",
+      "evidence_kind": "documented oversight result",
+      "observation": "Proof-of-delivery records reportedly resolved six of eight draft exceptions of one kind. The auditor changed that finding, but did not change a separate medical-record finding; the public register retains the revised $47,526 recommendation and marks it Closed Implemented.",
+      "interpretation": "The register shows the revised amount propagated to a named closure record, not independently that this exact amount was received.",
+      "limits": "Public record does not expose a payment ledger or audit verification file; no inference about individual cases.",
+      "context": "Federal benefit programme administrative oversight",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme oversight",
+        "documentary evaluation"
+      ],
+      "activities": [
+        "tracking dispositions",
+        "checking corrective action evidence"
+      ],
+      "methods": [
+        "document review",
+        "comparing disposition and evidence"
+      ],
+      "frameworks_or_combinations": [
+        "audit finding + recommendation register"
+      ],
+      "tools": [
+        "audit summary",
+        "public recommendation register"
+      ],
+      "signals": [
+        "adjusted recommendation",
+        "reported implementation"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0620Z-O02",
+      "source_id": "S20261220T0620Z-S01",
+      "locator": "Recommendation Details 18-A-09-150.01–.04",
+      "evidence_kind": "documented oversight result",
+      "observation": "The first recommendation was marked Closed Implemented; three other recommendations were marked Closed Unimplemented on the same date.",
+      "interpretation": "A shared closure date does not imply the same implementation result; recommendation identity and reason matter.",
+      "limits": "No rationale for the unimplemented closures in the summary; no evidence here of a later reversal.",
+      "context": "One audit's public closure register",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme oversight",
+        "documentary evaluation"
+      ],
+      "activities": [
+        "tracking dispositions",
+        "checking corrective action evidence"
+      ],
+      "methods": [
+        "document review",
+        "comparing disposition and evidence"
+      ],
+      "frameworks_or_combinations": [
+        "audit finding + recommendation register"
+      ],
+      "tools": [
+        "audit summary",
+        "public recommendation register"
+      ],
+      "signals": [
+        "closed unimplemented",
+        "recommendation granularity"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0620Z-O03",
+      "source_id": "S20261220T0620Z-S02",
+      "locator": "Printed pp. 4–6, methods and Audit Resolution Problems",
+      "evidence_kind": "documented oversight result",
+      "observation": "GAO reviewed 34 selected closed recommendations in detail. It found 10 closed before corrective action was complete and 18 with insufficient supporting records in the closure files. One cited file contained written assurances of an interest-system change without a description or system output supporting it.",
+      "interpretation": "Incomplete action and inadequate evidence of action warrant different status labels.",
+      "limits": "High-risk, judgmentally selected historical files, not a population estimate; auditors did not independently verify all reported actions or effectiveness.",
+      "context": "Cross-agency historical audit follow-up review",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "programme oversight",
+        "documentary evaluation"
+      ],
+      "activities": [
+        "tracking dispositions",
+        "checking corrective action evidence"
+      ],
+      "methods": [
+        "document review",
+        "comparing disposition and evidence"
+      ],
+      "frameworks_or_combinations": [
+        "closure record review + staff interviews"
+      ],
+      "tools": [
+        "audit closure files",
+        "staff interviews"
+      ],
+      "signals": [
+        "premature closure",
+        "insufficient documentation"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Rotate to agricultural extension and seek farmer-managed trials with plot or repeat-season checks, distinguishing adoption claims from field verification."
+}
