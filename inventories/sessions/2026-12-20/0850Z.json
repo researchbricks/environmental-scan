@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0850Z",
+  "scheduled_for": "2026-12-20T08:50:00Z",
+  "recorded_at": "2026-12-20T08:51:20.527Z",
+  "note_path": "rounds/ongoing/2026-12-20/0850Z.md",
+  "status": "evidence",
+  "question": "When the same experience is reported in the moment and later, do the accounts agree for individual episodes, people or aggregate summaries?",
+  "queries": [
+    "immediate delayed debrief qualitative feedback differences field exercise volunteer training hot debrief cold debrief study survey different reports follow up",
+    "hot cold debrief same participants immediate later training exercise prospective study timing evaluation what changed non military simulation",
+    "immediate versus delayed debrief undergraduate simulation comparison performance qualitative different feedback randomized published",
+    "immediate retrospective user experience evaluation differences day reconstruction diary end of week same participants empirical HCI recalled experience peak end study",
+    "immediate versus delayed feedback about event questionnaire participants report different tasks same participants empirical usability post-task post-session memory evaluation",
+    "participant debrief immediate delayed same event organizers reflection feedback compared sports volunteers study immediate retrospective satisfaction",
+    "A Direct Comparison of the Day Reconstruction Method and Experience Sampling Lucas DOI 2020 7508776 authors"
+  ],
+  "screened": [
+    {
+      "candidate": "Immediate versus later debrief timing comparisons",
+      "reason": "Many results were training or clinical simulations, which ask a different question about learning or preference rather than agreement of experience reports. Not used to prescribe debrief timing."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0850Z-S01",
+      "key": "doi:10.1371/journal.pone.0249190",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0249190",
+      "title": "Memorable meals: The memory-experience gap in day-to-day experiences",
+      "type": "journal article",
+      "reporter_role": "Karoline Villinger and colleagues, investigators of food diary and recall",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "Open paper: smartphone logging, timing of assessments, mean differences, regressions and memory-window limits",
+      "access_limit": "Sample of 103 mostly young adult women; self-report and potentially intervening meals, no calibrated objective happiness measure",
+      "evidence_chain": "villinger-2021-memorable-meals-recall",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0850Z-S02",
+      "key": "doi:10.1037/pspp0000289",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7508776/",
+      "title": "A Direct Comparison of the Day Reconstruction Method (DRM) and the Experience Sampling Method (ESM)",
+      "type": "journal article",
+      "reporter_role": "Richard E. Lucas, Carol Wallsworth, Ivana Anusic and M. Brent Donnellan; measurement comparison researchers",
+      "published": "2020-03-23",
+      "accessed": "2026-12-20",
+      "scope_read": "Public full-text methods on episode matching, analysis across levels in two studies, limitations, and indexed publication metadata",
+      "access_limit": "Correlations do not measure equality for an individual episode; selected overlapping times and primarily student samples",
+      "evidence_chain": "lucas-2020-drm-vs-esm-matched-episodes",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0850Z-O01",
+      "source_id": "S20261220T0850Z-S01",
+      "locator": "Event capture; Discrepancy between in-the-moment and retrospective eating happiness",
+      "evidence_kind": "reported comparative study result",
+      "observation": "During eight days 103 participants used an app to record eating occasions. Their mean retrospective rating at study end was lower than the in-the-moment average; after four weeks the mean no longer differed detectably from the average of momentary ratings.",
+      "interpretation": "Later group-average agreement is possible even after an earlier discrepancy; it does not mean individual memories became more accurate.",
+      "limits": "Later intervening experiences may affect recall; not a debriefing trial or validation of a particular meal report. Some events could be logged retrospectively and flagged.",
+      "context": "Everyday experience and recall study, mainly young adults",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experience measurement",
+        "methods comparison"
+      ],
+      "activities": [
+        "capturing event accounts",
+        "checking time alignment"
+      ],
+      "methods": [
+        "event-level logging",
+        "repeat recall comparison"
+      ],
+      "frameworks_or_combinations": [
+        "event-based diary + two retrospective follow-ups"
+      ],
+      "tools": [
+        "mobile diary",
+        "online follow-up"
+      ],
+      "signals": [
+        "non-monotonic mean discrepancy",
+        "timing matters"
+      ],
+      "technology_maturity": "tested research method",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0850Z-O02",
+      "source_id": "S20261220T0850Z-S02",
+      "locator": "Study 1 method and Studies 1–2 agreement analyses",
+      "evidence_kind": "reported comparative study result",
+      "observation": "The two methods broadly agreed for aggregated affect differences between people, but pooled within-person correlations across moments averaged about .30 and .26 in the two studies. For aggregation, results also differed by activity and affect type.",
+      "interpretation": "Average agreement is not a warrant to collapse a person's event-level record and later reconstruction into one observation.",
+      "limits": "Correlations do not show identical scales or causal error. Limited events with variation and overlapping matches can affect the estimates.",
+      "context": "Two student-focused daily-life measurement studies",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experience measurement",
+        "methods comparison"
+      ],
+      "activities": [
+        "capturing event accounts",
+        "checking time alignment"
+      ],
+      "methods": [
+        "matched-segment analysis",
+        "between- and within-person correlations"
+      ],
+      "frameworks_or_combinations": [
+        "momentary sampling + next-day episode reconstruction"
+      ],
+      "tools": [
+        "time-stamped prompts",
+        "episode reconstruction"
+      ],
+      "signals": [
+        "aggregate agreement",
+        "low event-level correspondence"
+      ],
+      "technology_maturity": "tested research method",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0850Z-O03",
+      "source_id": "S20261220T0850Z-S02",
+      "locator": "Study 1, episode matching and available samples",
+      "evidence_kind": "reported comparative study result",
+      "observation": "Four hundred one participants completed all three phases with at least one matched episode. A momentary prompt falling into a gap between reconstructed episodes could not be matched; summary analyses used more people who had reports in only one method.",
+      "interpretation": "Keep matching coverage and the denominator for each result, rather than treating an unmatched report as disagreement.",
+      "limits": "This is a procedural feature of one study; does not establish accuracy of gaps or why a participant omitted an episode.",
+      "context": "Same comparison, study 1 alignment procedure",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experience measurement",
+        "methods comparison"
+      ],
+      "activities": [
+        "capturing event accounts",
+        "checking time alignment"
+      ],
+      "methods": [
+        "timestamp matching",
+        "denominator accounting"
+      ],
+      "frameworks_or_combinations": [
+        "momentary sampling + next-day episode reconstruction"
+      ],
+      "tools": [
+        "episode intervals",
+        "momentary records"
+      ],
+      "signals": [
+        "unmatched observations",
+        "changing analysis set"
+      ],
+      "technology_maturity": "tested research method",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek the same participant giving contemporaneous and later explanations of a consequential project decision, with differences retained and a decision-maker's outcome checked."
+}
