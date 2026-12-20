@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0750Z",
+  "scheduled_for": "2026-12-20T07:50:00Z",
+  "recorded_at": "2026-12-20T07:50:44.411Z",
+  "note_path": "rounds/ongoing/2026-12-20/0750Z.md",
+  "status": "evidence",
+  "question": "When transit agencies or evaluators act on passenger accessibility input, which features are confirmed installed, retained, or not expanded, and what is known about actual journeys?",
+  "queries": [
+    "city walking audit community recommendations implemented follow up pedestrian accessibility walk audit crossing installed declined feedback before after project report",
+    "municipal bus stop accessibility co-design implemented pilot evaluation rider feedback added seating rejected change report",
+    "bus stop participatory accessibility audit riders implemented changes follow up disabled pilot independent evaluation municipal co design"
+  ],
+  "screened": [
+    {
+      "candidate": "Hamilton bus-stop pole and seating pilot",
+      "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hsr-expanding-bus-stop-pole-and-bench-combination-pilot",
+      "reason": "Useful third case; initial release alone not evidence of long-term accessibility or retention."
+    },
+    {
+      "candidate": "Liverpool design guidance",
+      "reason": "Committee report distinguishes works and guidance, but did not furnish paired journey observations in this pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0750Z-S01",
+      "key": "https://transport-links.com/fcdo-publications/accessibility-for-all-a-case-study-of-pune-city-in-india/",
+      "url": "https://transport-links.com/fcdo-publications/accessibility-for-all-a-case-study-of-pune-city-in-india/",
+      "title": "Accessibility for All: A Case Study of Pune City in India",
+      "type": "field demonstration report",
+      "reporter_role": "Anand Venkatesh, David Maunder, Joanne Sentinella and Phatak Vinay; project researchers and disability-network collaborator",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public project paper: needs analysis, modifications, §3 before/after survey and journey observations, and conclusions",
+      "access_limit": "Short one-route follow-up; stop, fleet and staff initiatives overlap; present-day configuration not checked",
+      "evidence_chain": "pune-route-five-accessibility-demonstration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0750Z-S02",
+      "key": "https://www.translink.ca/-/media/translink/documents/about-translink/governance-and-board/board-of-directors/board-minutes-and-reports/2023/december/23-12-06-public-board-meeting.pdf",
+      "url": "https://www.translink.ca/-/media/translink/documents/about-translink/governance-and-board/board-of-directors/board-minutes-and-reports/2023/december/23-12-06-public-board-meeting.pdf",
+      "title": "Update on Bus Stop Accessibility for Customers with Sight Loss, December 2023 TransLink public board pack",
+      "type": "public transit board report",
+      "reporter_role": "TransLink staff, pilot evaluation and implementation briefing to board",
+      "published": "2023-12",
+      "accessed": "2026-12-20",
+      "scope_read": "Four-page board briefing on tactile signage, wayfinding evaluation, response counts, reported barriers and decision not to extend at the time",
+      "access_limit": "Report covers 2023 configuration and disposition, not present-day service or independently measured long-term use",
+      "evidence_chain": "translink-2023-navilens-and-tactile-wayfinding",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0750Z-O01",
+      "source_id": "S20261220T0750Z-S01",
+      "locator": "§§2–3, site changes and passenger surveys",
+      "evidence_kind": "documented installation",
+      "observation": "The Pune demonstration report says a tactile guideway was installed at some bus stops in response to local disability groups. Researchers surveyed passengers before works and approximately one month after, and followed volunteer journeys.",
+      "interpretation": "This establishes a documented response delivered to some stops and a later evaluation design rather than a proposal only.",
+      "limits": "On one selected route; no independent registry or universal rollout. The survey is not an isolated comparison of the guideway alone.",
+      "context": "Pune Municipal Transport route demonstration",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "applied transport research"
+      ],
+      "activities": [
+        "testing deployed features",
+        "tracking consultation response"
+      ],
+      "methods": [
+        "needs consultation",
+        "before-and-after survey",
+        "observed trips"
+      ],
+      "frameworks_or_combinations": [
+        "needs assessment + field modification + follow-up survey and shadowing"
+      ],
+      "tools": [
+        "tactile guideway",
+        "survey figures"
+      ],
+      "signals": [
+        "installed demonstration",
+        "traceable input"
+      ],
+      "technology_maturity": "installed route demonstration",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0750Z-O02",
+      "source_id": "S20261220T0750Z-S01",
+      "locator": "§3, Figures 7–10 and passenger remarks",
+      "evidence_kind": "reported journey outcome",
+      "observation": "Survey responses indicated more people waited inside modified stops. Some still said they waited outside because buses stopped away from shelters and only briefly. Others flagged that clearer information boards were hard to use at night.",
+      "interpretation": "A real installed improvement can leave a neighboring part of the task unresolved because service behavior or lighting differs.",
+      "limits": "Non-isolated before/after and voluntary accounts, not proof of quantified causal effects of seating, signs or a new vehicle alone.",
+      "context": "Same route with overlapping stop and vehicle changes",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "applied transport research"
+      ],
+      "activities": [
+        "testing deployed features",
+        "tracking consultation response"
+      ],
+      "methods": [
+        "passenger survey",
+        "qualitative feedback"
+      ],
+      "frameworks_or_combinations": [
+        "needs assessment + field modification + follow-up survey and shadowing"
+      ],
+      "tools": [
+        "shelters",
+        "information boards"
+      ],
+      "signals": [
+        "partial benefit",
+        "persistent access barrier"
+      ],
+      "technology_maturity": "installed route demonstration",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0750Z-O03",
+      "source_id": "S20261220T0750Z-S02",
+      "locator": "Wayfinding Technology pilot and Conclusion, printed pp. 2–4",
+      "evidence_kind": "documented pilot and disposition",
+      "observation": "At 16 locations, the trial collected ten staff-supported participants, eight unmoderated survey responses and 2,792 scans. Staff reported help with locating or confirming a stop but also unsafe directions requiring staff intervention. The report did not plan near-term expansion and instead recommended monitoring a separately installed network-wide tactile and Braille sign project.",
+      "interpretation": "Use telemetry and positive task feedback can coexist with a decision not to scale; physical sign installation is a separate intervention.",
+      "limits": "Scans are events not individuals, and small supported and unsupported samples differ. The report does not determine current rollout or provide long-term effectiveness for the signs.",
+      "context": "Vancouver-region transit board briefing",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "applied transport research"
+      ],
+      "activities": [
+        "testing deployed features",
+        "tracking consultation response"
+      ],
+      "methods": [
+        "moderated trial",
+        "unmoderated feedback",
+        "event logging"
+      ],
+      "frameworks_or_combinations": [
+        "advisory consultation + moderated pilot + telemetry and survey"
+      ],
+      "tools": [
+        "wayfinding app",
+        "tactile and Braille signs"
+      ],
+      "signals": [
+        "near-term non-expansion",
+        "safety limitation",
+        "separate rollout"
+      ],
+      "technology_maturity": "piloted digital and separately installed physical signs",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek one independent re-observation after a temporary accessibility pilot was retained or removed, and distinguish installation, use at routine service, and impact across complete journeys. Rotate sectors after this pair."
+}
