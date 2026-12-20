@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0350Z",
+  "scheduled_for": "2026-12-20T03:50:00Z",
+  "recorded_at": "2026-12-20T03:50:51.700Z",
+  "note_path": "rounds/ongoing/2026-12-20/0350Z.md",
+  "status": "evidence",
+  "question": "How do statistical agencies publish raw, seasonally adjusted and smoothed estimates for different tasks, and when do they withhold one view?",
+  "queries": [
+    "comparison seasonally adjusted unadjusted series use same question raw seasonal adjustment analysis employment retail real time decision ONS paper original series sensitivity seasonal adjustment covid",
+    "seasonal adjustment alternative conclusions year on year monthly retail inflation statistical agency real example seasonally adjusted not adjusted methodology revisions",
+    "site:ons.gov.uk consumer price indices seasonally adjusted November 2026 dataset December 16 2026 ONS",
+    "site:abs.gov.au Retail trade Australia June 2023 trend estimates reinstated July 28"
+  ],
+  "screened": [
+    {
+      "candidate": "ONS launch announcement",
+      "url": "https://blog.ons.gov.uk/2026/12/14/seasonal-adjustment-a-clearer-view-of-consumer-price-inflation/",
+      "reason": "Same ONS release chain. Read the method and plans, then verified the bulletin actually reports launch."
+    },
+    {
+      "candidate": "ONS: How we publish our consumer prices outputs",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/methodologies/howwepublishourconsumerpricesoutputs",
+      "reason": "Corroborates direct adjustment and separate revisions within the same product chain."
+    },
+    {
+      "candidate": "Statistics Canada: Seasonal adjustment, concepts and interpretation",
+      "url": "https://www150.statcan.gc.ca/n1/pub/19-20-0001/192000012026001-eng.pdf",
+      "reason": "Guidance on use cases, not a paired release or a change-of-method case studied here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0350Z-S01",
+      "key": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "title": "Consumer price inflation, UK: November 2026",
+      "type": "official statistical release",
+      "reporter_role": "UK Office for National Statistics consumer price statistics team",
+      "published": "2026-12-16",
+      "accessed": "2026-12-20",
+      "scope_read": "Publication of seasonally adjusted price indices section, linked tables locator and companion methods on direct adjustment",
+      "access_limit": "Did not download the workbook or verify usage by readers.",
+      "evidence_chain": "ons-cpi-seasonal-launch-2026",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0350Z-S02",
+      "key": "https://www.abs.gov.au/articles/methods-changes-during-covid-19-period",
+      "url": "https://www.abs.gov.au/articles/methods-changes-during-covid-19-period",
+      "title": "Methods changes during the COVID-19 period",
+      "type": "official methodology record",
+      "reporter_role": "Australian Bureau of Statistics methods team",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "Trend suspension rationale, reinstatement table and seasonal adjustment options",
+      "access_limit": "Agency account of release logic; not a controlled comparison of all trend estimates.",
+      "evidence_chain": "abs-retail-trend-suspension-resumption",
+      "related_ids": [
+        "S20261220T0350Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T0350Z-S03",
+      "key": "https://www.abs.gov.au/statistics/industry/retail-and-wholesale-trade/retail-trade-australia/jun-2023",
+      "url": "https://www.abs.gov.au/statistics/industry/retail-and-wholesale-trade/retail-trade-australia/jun-2023",
+      "title": "Retail Trade, Australia, June 2023",
+      "type": "official statistical release",
+      "reporter_role": "Australian Bureau of Statistics retail trade statistics team",
+      "published": "2023-07-28",
+      "accessed": "2026-12-20",
+      "scope_read": "Key statistics, trend reinstatement note and current-price comparison table",
+      "access_limit": "Release includes extra August detail. No inference about later revisions or reader decisions.",
+      "evidence_chain": "abs-retail-trend-suspension-resumption",
+      "related_ids": [
+        "S20261220T0350Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0350Z-O01",
+      "source_id": "S20261220T0350Z-S01",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics"
+      ],
+      "technology_maturity": "in operation",
+      "locator": "Publication of seasonally adjusted price indices; Tables 39–40 locator; linked methods",
+      "evidence_kind": "documented publication choice",
+      "observation": "The November bulletin released in December 2026 confirms separate seasonally adjusted CPI and CPIH tables labelled as statistics in development, alongside the annual headline measures. ONS adjusts each hierarchy level directly, so weighted adjusted components do not reconstruct the adjusted aggregate.",
+      "interpretation": "A transformed series can be additional to rather than a replacement for the headline; transformations may also break relations users assume still hold.",
+      "limits": "Producer-stated intended use; no readership, comprehension or policy use measured.",
+      "context": "UK consumer price releases",
+      "regions": [
+        "United Kingdom"
+      ],
+      "activities": [
+        "publishing time series",
+        "versioning"
+      ],
+      "methods": [
+        "direct seasonal adjustment",
+        "parallel publication"
+      ],
+      "frameworks_or_combinations": [
+        "multiple views of same statistical source"
+      ],
+      "tools": [
+        "official tables"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0350Z-O02",
+      "source_id": "S20261220T0350Z-S02",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics"
+      ],
+      "technology_maturity": "in operation",
+      "locator": "Trend suspension rationale, options and reinstatement table",
+      "evidence_kind": "documented suspension decision",
+      "observation": "ABS suspended trend estimates because it could not initially tell whether the pandemic shock was short-lived or persistent, kept seasonally adjusted series where appropriate and reviewed trend reinstatement case by case.",
+      "interpretation": "Withholding a view can be a deliberate analytical choice rather than data loss or abandonment of collection.",
+      "limits": "Agency rationale; no proof that every publication followed the same timeline or that omission improved user decisions.",
+      "context": "Australian economic statistics during a major disruption",
+      "regions": [
+        "Australia"
+      ],
+      "activities": [
+        "publication triage",
+        "trend assessment"
+      ],
+      "methods": [
+        "trend estimation",
+        "case-by-case reinstatement"
+      ],
+      "frameworks_or_combinations": [
+        "seasonally adjusted and trend views"
+      ],
+      "tools": [
+        "release notes",
+        "reinstatement table"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0350Z-O03",
+      "source_id": "S20261220T0350Z-S03",
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics"
+      ],
+      "technology_maturity": "in operation",
+      "locator": "Key statistics and Turnover at current prices, June 2023",
+      "evidence_kind": "documented parallel estimates",
+      "observation": "ABS restored the retail trend series from July 2022 onward. For May to June 2023 the same current-price release shows +0.3% on the trend view and −0.8% on the seasonally adjusted view; the trend year-on-year cell was marked unavailable.",
+      "interpretation": "Opposite signs can refer to distinct estimands rather than conflicting data entry; the absent comparison is not zero.",
+      "limits": "Single monthly release; figures are trend versus seasonally adjusted, not trend versus raw; no interpretation of the current economy.",
+      "context": "Australian June 2023 retail turnover publication",
+      "regions": [
+        "Australia"
+      ],
+      "activities": [
+        "reinstatement",
+        "publishing time series"
+      ],
+      "methods": [
+        "trend estimation",
+        "seasonal adjustment",
+        "release comparison"
+      ],
+      "frameworks_or_combinations": [
+        "two transformations compared for same period"
+      ],
+      "tools": [
+        "official tables"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a documented user analysis where choosing a separately labelled adjusted or unadjusted series changed a decision, not just the sign of a published estimate."
+}
