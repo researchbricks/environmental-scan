@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0820Z",
+  "scheduled_for": "2026-12-20T08:20:00Z",
+  "recorded_at": "2026-12-20T08:21:52.438Z",
+  "note_path": "rounds/ongoing/2026-12-20/0820Z.md",
+  "status": "evidence",
+  "question": "When recordings are collected, copied and returned across community and institutional archives, what can public evidence verify about scope, custodianship, permissions and usable access?",
+  "queries": [
+    "community research archive digital repatriation specific recordings made available permissions custodian changed returned archive case community access Galiwin ku Vanuatu Pacific",
+    "indigenous archive repatriated recordings community permission listening access network archive specific items handover Papua New Guinea Vanuatu Australia case study",
+    "oral history community archive returned audio recordings restrictions access actual use repository local partner digital repatriation case Africa Asia",
+    "PARADISEC ENB Colleen digitised recordings returned archive East New Britain 2025 2026 PARADISEC Kokopo collection return",
+    "Solomon Islands National Museum PARADISEC handover listening local archive returned True Echoes digitised recordings metadata public",
+    "site:catalog.paradisec.org.au repository SINM collection Solomon Islands National Museum access condition 200 recordings educational"
+  ],
+  "screened": [
+    {
+      "candidate": "British Library True Echoes equipment handover",
+      "url": "https://www.gov.uk/government/news/british-library-and-sinm-reconnect-historical-cultural-recordings",
+      "reason": "Different partners, medium and 2024 equipment transfer; not treated as proof of the later PARADISEC batch or its listening outcomes."
+    },
+    {
+      "candidate": "Solomon Islands Broadcasting Corporation digitized recordings",
+      "url": "https://media-solomon.net/sibc-receives-first-batch-of-digitized-recordings/",
+      "reason": "Different receiving archive and direct page access failed; not conflated with museum transfer."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0820Z-S01",
+      "key": "https://www.paradisec.org.au/blog/2025/03/the-insider-archivist-collecting-music-recordings-from-east-new-britain-enb/",
+      "url": "https://www.paradisec.org.au/blog/2025/03/the-insider-archivist-collecting-music-recordings-from-east-new-britain-enb/",
+      "title": "The Insider Archivist: Collecting Music Recordings from East New Britain (ENB)",
+      "type": "first-person archivist field report",
+      "reporter_role": "Steven Gagau, community archivist and project manager; includes coordinator Colleen Darby’s evaluation",
+      "published": "2025-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Public post covering project stages, collection register and preliminary filtering and consent",
+      "access_limit": "Stage-one account; later digitisation and return of the specifically accepted batch were not verified",
+      "evidence_chain": "gagau-enb-2024-collection-and-return",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0820Z-S02",
+      "key": "https://www.solomonstarnews.com/national-museum-receives-digitised-copies-of-old-recordings/",
+      "url": "https://www.solomonstarnews.com/national-museum-receives-digitised-copies-of-old-recordings/",
+      "title": "National Museum receives digitised copies of old recordings",
+      "type": "local reporting of a handover",
+      "reporter_role": "Moffat Mamu, Solomon Star News reporter quoting/reporting the receiving institution and ceremony",
+      "published": "2025-02-13",
+      "accessed": "2026-12-20",
+      "scope_read": "Public article including scope, counts and recipient role; cross-checked archive-level description of distribution of copies",
+      "access_limit": "No item list, recipient playback record or license schedule attached",
+      "evidence_chain": "paradisec-solomon-islands-national-museum-records",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0820Z-S03",
+      "key": "doi:10.4225/72/56e9794baf0f2",
+      "url": "https://researchdata.edu.au/solomon-islands-national-museum-recordings/618996",
+      "title": "Solomon Islands National Museum recordings",
+      "type": "research collection catalogue",
+      "reporter_role": "PARADISEC-provided collection description surfaced in Research Data Australia",
+      "published": "2014",
+      "accessed": "2026-12-20",
+      "scope_read": "Public catalogue metadata: dated entry, collection scope and conditional access; checked general access policy",
+      "access_limit": "The archive scope and units cannot be joined to the 2025 news count without a transfer manifest; no underlying recording opened",
+      "evidence_chain": "paradisec-solomon-islands-national-museum-records",
+      "related_ids": [
+        "S20261220T0820Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0820Z-O01",
+      "source_id": "S20261220T0820Z-S01",
+      "locator": "Stage 1: collection, register and final filtering",
+      "evidence_kind": "reported archival practice",
+      "observation": "More than 600 tapes were collected and 153 selected for transport. The project issued return receipts and filtered for permission, condition, duplication and material already digitized. The post describes return as a later stage.",
+      "interpretation": "Physical intake, permission to deposit and later local return have separate gates and denominators.",
+      "limits": "Author's stage-one report only; larger count approximate, no full reasons-per-tape breakdown or verified return of this batch.",
+      "context": "Community-led East New Britain archiving project",
+      "regions": [
+        "Papua New Guinea",
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research archive practice",
+        "community-controlled documentation"
+      ],
+      "activities": [
+        "evidence intake",
+        "tracking custody and access"
+      ],
+      "methods": [
+        "intake register",
+        "deposit check",
+        "first-person project reporting"
+      ],
+      "frameworks_or_combinations": [
+        "community intake + consent and provenance triage"
+      ],
+      "tools": [
+        "receipts",
+        "deposit forms",
+        "catalogue identifiers"
+      ],
+      "signals": [
+        "permission filtering",
+        "return planned"
+      ],
+      "technology_maturity": "implemented archive practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0820Z-O02",
+      "source_id": "S20261220T0820Z-S02",
+      "locator": "Handover article and caption",
+      "evidence_kind": "reported delivered artifact",
+      "observation": "The local article reports museum receipt of digitized copies and says 250 tapes had been digitized at that point. It also reports the museum previously lacked a means of playing the materials.",
+      "interpretation": "Receipt and restored technical possibility are more concrete than an announcement of intended return, but neither proves actual later listening or reuse.",
+      "limits": "No transfer manifest, rights by item, or post-transfer listener log; digitized so far does not mean every one of 250 was in that handover.",
+      "context": "Solomon Islands National Museum receiving digital copies",
+      "regions": [
+        "Solomon Islands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research archive practice",
+        "community-controlled documentation"
+      ],
+      "activities": [
+        "evidence intake",
+        "tracking custody and access"
+      ],
+      "methods": [
+        "local reporting",
+        "handover verification"
+      ],
+      "frameworks_or_combinations": [
+        "handoff reporting + catalogue comparison"
+      ],
+      "tools": [
+        "digital copies",
+        "local news record"
+      ],
+      "signals": [
+        "confirmed reported handover",
+        "playback capability"
+      ],
+      "technology_maturity": "implemented archive practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0820Z-O03",
+      "source_id": "S20261220T0820Z-S03",
+      "locator": "Scope and Access conditions in collection metadata",
+      "evidence_kind": "observed public metadata",
+      "observation": "The catalogue describes 200 prepared recordings and labels the collection open subject to agreement to archive conditions. PARADISEC distinguishes open metadata from variation in access to collection files.",
+      "interpretation": "Catalogue visibility is not blanket reuse permission. A recording count must not be equated to a tape count or used to deduce coverage of a later transfer.",
+      "limits": "Older catalogue description, not a contemporaneous handover record; no item files or special permissions inspected.",
+      "context": "Public archive discovery layer for the Solomon Islands National Museum collection",
+      "regions": [
+        "Solomon Islands",
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research archive practice",
+        "community-controlled documentation"
+      ],
+      "activities": [
+        "evidence intake",
+        "tracking custody and access"
+      ],
+      "methods": [
+        "catalogue inspection",
+        "scope comparison"
+      ],
+      "frameworks_or_combinations": [
+        "handoff reporting + catalogue comparison"
+      ],
+      "tools": [
+        "collection record",
+        "access statement"
+      ],
+      "signals": [
+        "conditional access",
+        "mismatched units"
+      ],
+      "technology_maturity": "implemented archive practice",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a public recipient-side example showing a returned recording actually used with permission for a defined purpose, not merely announced or listed; do not retrieve restricted materials."
+}
