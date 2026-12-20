@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1200Z",
+  "scheduled_for": "2026-12-20T12:00:00Z",
+  "recorded_at": "2026-12-20T12:01:10.575Z",
+  "note_path": "rounds/ongoing/2026-12-20/1200Z.md",
+  "status": "evidence",
+  "question": "What changes when researchers collect and share evidence through a public-facing role or pop-up setting?",
+  "queries": [
+    "local journalism newsroom handbook field practice retrospective newsletter public records reporting experiment lessons newsroom small community",
+    "journalisme local carnet de terrain compte rendu atelier rédaction données association pratiques Cartographie bulletin",
+    "public history volunteer community newsletter working notes society behind the scenes blog practice field reports corrections",
+    "CapRadio Making Meadowview boundaries map community fair official reporting maps 2019 Meadowview whether define neighborhood respondents"
+  ],
+  "screened": [
+    {
+      "candidate": "Newsberg contributor handbook",
+      "url": "https://newsberg.org/local-reporting-101/",
+      "reason": "Prescribed process, not an observed trial or handoff outcome."
+    },
+    {
+      "candidate": "CapRadio workshop ArcGIS map",
+      "reason": "Separate dot-annotation output surfaced in the retrospective; this pass read the published boundary-map story, not the underlying placemark dataset."
+    },
+    {
+      "candidate": "BINJ linked published profile",
+      "reason": "Linked output and byline verified; personal topic and profile content not analysed or registered."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1200Z-S01",
+      "key": "https://current.org/2020/01/with-a-community-fair-capital-public-radio-tests-a-new-approach-to-local-reporting/",
+      "url": "https://current.org/2020/01/with-a-community-fair-capital-public-radio-tests-a-new-approach-to-local-reporting/",
+      "title": "With a community fair, California’s CapRadio tests a new approach to local reporting",
+      "type": "first-person newsroom practice retrospective",
+      "reporter_role": "jesikah maria ross and Olivia Henry, engagement team for Making Meadowview",
+      "published": "2020-01-24",
+      "accessed": "2026-12-20",
+      "scope_read": "Choice of format, stations, post-event reports, planning cost and sharing workflow.",
+      "access_limit": "Organiser retrospection; attendance approximate and staff feedback selective; no direct access to private notes or email replies.",
+      "evidence_chain": "capradio-making-meadowview",
+      "related_ids": [
+        "S20261220T1200Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1200Z-S02",
+      "key": "https://www.capradio.org/news/the-view-from-here/making-meadowview/2019/04/10/map-heres-how-meadowview-residents-define-the-boundaries-of-their-neighborhood/",
+      "url": "https://www.capradio.org/news/the-view-from-here/making-meadowview/2019/04/10/map-heres-how-meadowview-residents-define-the-boundaries-of-their-neighborhood/",
+      "title": "Map: Here’s How Meadowview Residents Define The Boundaries Of Their Neighborhood",
+      "type": "published data journalism artifact",
+      "reporter_role": "Chris Hagan, CapRadio audience strategy lead",
+      "published": "2019-04-10",
+      "accessed": "2026-12-20",
+      "scope_read": "Full story text, response count, digitisation description and published comparison with city definition.",
+      "access_limit": "Did not independently inspect GIS geometry, raw drawings, date-level counts or selection into the sample.",
+      "evidence_chain": "capradio-making-meadowview",
+      "related_ids": [
+        "S20261220T1200Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1200Z-S03",
+      "key": "https://americanpressinstitute.org/listening-binj/",
+      "url": "https://americanpressinstitute.org/listening-binj/",
+      "title": "How a Boston nonprofit newsroom starts its listening by popping up where people live and play",
+      "type": "first-person newsroom practice essay",
+      "reporter_role": "Chris Faraone, Boston Institute for Nonprofit Journalism practitioner",
+      "published": "2018-01-30",
+      "accessed": "2026-12-20",
+      "scope_read": "Opening example, adaptation from conference peers, impact and practical reflections.",
+      "access_limit": "Founder account without denominator, systematic follow-up or participant evaluation.",
+      "evidence_chain": "binj-pop-up-newsrooms",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1200Z-S04",
+      "key": "https://www.archaeologyuk.org/resource/behind-the-scenes-of-archaeological-outreach.html",
+      "url": "https://www.archaeologyuk.org/resource/behind-the-scenes-of-archaeological-outreach.html",
+      "title": "Behind the Scenes of Archaeological Outreach",
+      "type": "first-person field practice post",
+      "reporter_role": "Bamburgh Research Project outreach officer, Council for British Archaeology byline",
+      "published": "2022-07-16",
+      "accessed": "2026-12-20",
+      "scope_read": "Role history, daily workflow, checking information with research staff, and closing role reflections.",
+      "access_limit": "Prose account by one officer. No accuracy audit, documented correction or measured audience outcome.",
+      "evidence_chain": "bamburgh-outreach-field-school",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1200Z-O01",
+      "source_id": "S20261220T1200Z-S01",
+      "locator": "Welcome to Meadowview; school partnership; activity stations",
+      "evidence_kind": "organiser-reported change to recruitment and elicitation",
+      "observation": "Short listening lunches drew many community leaders, so CapRadio partnered with an elementary school on an existing Family Night with different activity stations and multilingual directions and volunteer interpretation. Around 100 attended the fair.",
+      "interpretation": "Recruiting through another ordinary activity can reach different people without proving representativeness. Attendance is not the number providing each kind of evidence.",
+      "limits": "Different event format, timing, setting and audience; no participant matching or representativeness measure.",
+      "context": "Sacramento, United States",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "engaged journalism",
+        "community inquiry"
+      ],
+      "activities": [
+        "recruitment",
+        "eliciting local knowledge"
+      ],
+      "methods": [
+        "pop-up stations",
+        "participatory mapping"
+      ],
+      "frameworks_or_combinations": [
+        "public-facing inquiry and feedback"
+      ],
+      "tools": [
+        "paper maps",
+        "activity passport"
+      ],
+      "signals": [
+        "time barrier",
+        "participation channel change"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1200Z-O02",
+      "source_id": "S20261220T1200Z-S01",
+      "locator": "What we discovered; feedback loops and sharebacks",
+      "evidence_kind": "reported information loss and two feedback routes",
+      "observation": "Organisers say note-taking could not capture story details at the speed they were told and that sharing results back took time to plan. They asked staff to place notes and three takeaways in a shared document and debrief in a newsroom meeting; community members got a separate summary and invitation to add or correct, receiving additional stories and contacts.",
+      "interpretation": "Sharing an evidence bundle inside a team and checking an audience-facing summary with contributors are distinct. Some detail can be lost before either happens.",
+      "limits": "No raw notes, recording comparison, complete reply count or correction history was examined.",
+      "context": "Sacramento, United States",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community inquiry",
+        "research operations"
+      ],
+      "activities": [
+        "capture",
+        "handoff",
+        "sharing back"
+      ],
+      "methods": [
+        "staff debrief",
+        "contributor feedback"
+      ],
+      "frameworks_or_combinations": [
+        "public-facing inquiry and feedback"
+      ],
+      "tools": [
+        "Google Docs",
+        "email"
+      ],
+      "signals": [
+        "capture loss",
+        "curation burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1200Z-O03",
+      "source_id": "S20261220T1200Z-S02",
+      "locator": "Map story, response count, overlap and methodology",
+      "evidence_kind": "published evidence artifact",
+      "observation": "The published map story states that 50 responses had been received at publication and that staff digitized drawn shapes from multiple listening events. It reports both overlap and outlying boundaries and overlays a different city definition.",
+      "interpretation": "Retaining administrative and participant boundaries on the same display protects a substantive discrepancy rather than resolving it by choosing one definition.",
+      "limits": "Responses are not a representative sample or the same denominator as fair attendees; no raw geometry or participation roster examined.",
+      "context": "Sacramento, United States",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data journalism",
+        "participatory mapping"
+      ],
+      "activities": [
+        "digitising",
+        "reporting disagreement"
+      ],
+      "methods": [
+        "drawn polygon overlay",
+        "administrative comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public-facing inquiry and feedback"
+      ],
+      "tools": [
+        "printed base maps",
+        "digital map"
+      ],
+      "signals": [
+        "boundary disagreement",
+        "unit distinction"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1200Z-O04",
+      "source_id": "S20261220T1200Z-S03",
+      "locator": "Opening field account and Impact and lessons",
+      "evidence_kind": "first-person account and public output link",
+      "observation": "BINJ's team adapted borrowed ideas for a makeshift desk and used both immediate board contributions and later business-card follow-up. Faraone identifies one later feature linked to an initial curbside contact and describes resource-sharing among journalists at pop-ups.",
+      "interpretation": "Lead generation may happen in different channels with different timing. One traceable output is not a conversion rate.",
+      "limits": "No register of sources who did not respond or permissions audit; linked feature was checked only for publication and attribution, not mined for personal details.",
+      "context": "Boston, United States",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "engaged journalism"
+      ],
+      "activities": [
+        "finding leads",
+        "following up",
+        "sharing reporting resources"
+      ],
+      "methods": [
+        "pop-up interviews",
+        "informal written prompts"
+      ],
+      "frameworks_or_combinations": [
+        "public-facing inquiry and feedback"
+      ],
+      "tools": [
+        "portable materials"
+      ],
+      "signals": [
+        "no denominator",
+        "delayed follow-up"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1200Z-O05",
+      "source_id": "S20261220T1200Z-S04",
+      "locator": "Daily routine, checking draft stories and closing role reflection",
+      "evidence_kind": "practitioner account of translation between specialists and visitors",
+      "observation": "The designated outreach officer describes checking stories with finds and environmental archaeology staff before public posting and changing talks to fit visitor questions. Although also trained as an archaeologist, the officer was not always recognized by students as a resource for identification or decisions in the trench.",
+      "interpretation": "An outward-facing team member can do actual interpretive work while their expertise is invisible in internal routing of questions.",
+      "limits": "One officer's recollection, no visitor evaluation or measured correction rate.",
+      "context": "Northumberland, United Kingdom",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public archaeology",
+        "research communication"
+      ],
+      "activities": [
+        "checking source interpretation",
+        "answering visitors",
+        "routing expertise"
+      ],
+      "methods": [
+        "specialist check",
+        "tailored on-site explanation"
+      ],
+      "frameworks_or_combinations": [
+        "public-facing inquiry and feedback"
+      ],
+      "tools": [
+        "blogs",
+        "smartphone",
+        "laptop"
+      ],
+      "signals": [
+        "role invisibility",
+        "repeated source checks"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek an explicit contributor correction after seeing a published map or story, with a matching editorial response or demonstrable artifact change; distinguish edits from new material added later."
+}
