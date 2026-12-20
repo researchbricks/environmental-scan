@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0140Z",
+  "scheduled_for": "2026-12-20T01:40:00Z",
+  "recorded_at": "2026-12-20T01:41:03.795Z",
+  "note_path": "rounds/ongoing/2026-12-20/0140Z.md",
+  "status": "evidence",
+  "question": "What happens when participants receive a formal response but cannot tell what their input changed?",
+  "queries": [
+    "public consultation participants interview feedback not taken into account received response public consultation qualitative study local planning reasons",
+    "participatory consultation participant interview received reasons rejected recommendation follow up feedback evaluation citizens assembly participants response received",
+    "citizens assembly evaluation interviews participants dissatisfied response government recommendations Scotland climate assembly participant follow up surveys report response",
+    "citizens assembly members response to recommendations participant survey government response evaluation citizens assembly Scotland Ireland France follow up interviews",
+    "site:gov.scot \"Scotland's Climate Assembly\" members government response disappointment weekend eight survey 2022",
+    "Scotland climate assembly Scottish Government response recommendations appendix official response 2021 first minister 81 climate assembly"
+  ],
+  "screened": [
+    {
+      "candidate": "OECD citizen participation guidance",
+      "reason": "Useful distinction between public and directed feedback; not primary evidence of receipt in this case."
+    },
+    {
+      "candidate": "Earlier general Citizens’ Assembly of Scotland report",
+      "reason": "Distinct Assembly; not merged with climate case."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0140Z-S01",
+      "key": "https://www.gov.scot/publications/scotlands-climate-assembly-research-report-process-impact-assembly-member-experience/",
+      "url": "https://www.gov.scot/publications/scotlands-climate-assembly-research-report-process-impact-assembly-member-experience/",
+      "title": "Scotland’s Climate Assembly: process, impact and assembly member experience",
+      "type": "evaluation-report",
+      "reporter_role": "Evaluation team reporting response analysis, member survey and observed Q&A",
+      "published": "2022",
+      "scope_read": "Evaluation chapter 5, policy comparison and Weekend 8 experiences",
+      "access_limit": "Case evaluation; immediate member reports, no verification of later delivery",
+      "evidence_chain": "scotland-climate-assembly-response",
+      "accessed": "2026-12-20",
+      "related_ids": [
+        "S20261220T0140Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T0140Z-S02",
+      "key": "https://www.gov.scot/publications/scottish-government-response-scotlands-climate-assembly-recommendations-action/",
+      "url": "https://www.gov.scot/publications/scottish-government-response-scotlands-climate-assembly-recommendations-action/",
+      "title": "Scotland's Climate Assembly: recommendations for action, Scottish Government response",
+      "type": "official-response",
+      "reporter_role": "Scottish Government directorates publishing their response",
+      "published": "2021-12-16",
+      "scope_read": "Publication page and context describing recommendations, goals and scope; crosschecked against evaluator's review",
+      "access_limit": "Official stated responses and commitments, not independently verified implementation",
+      "evidence_chain": "scotland-climate-assembly-response",
+      "accessed": "2026-12-20",
+      "related_ids": [
+        "S20261220T0140Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0140Z-O01",
+      "source_id": "S20261220T0140Z-S01",
+      "locator": "§5.1.3, Weekend 8",
+      "evidence_kind": "evaluation-finding",
+      "observation": "Members received publication notice and a link, but some reported that a paper copy had arrived only just before the meeting or not at all. Only 10% of survey respondents said they had finished reading before the weekend; no meeting time was allocated to reading it.",
+      "interpretation": "Publication, delivery, time to read, and understanding are distinct stages.",
+      "limits": "Immediate self-reports among respondents, no server or delivery check.",
+      "context": "Scottish citizens' climate deliberation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory policy evaluation"
+      ],
+      "activities": [
+        "recommendation response",
+        "participant follow-up"
+      ],
+      "methods": [
+        "survey",
+        "meeting observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reading time",
+        "receipt friction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0140Z-O02",
+      "source_id": "S20261220T0140Z-S01",
+      "locator": "§5.1.3 and Tables 5.2–5.3",
+      "evidence_kind": "evaluation-finding",
+      "observation": "An Assembly member at the Q&A asked what would be done differently because of the work, rather than a list of policies already underway. The evaluation and Evidence Group reached different alignment judgments based on whether they took stated ambition and timing into account.",
+      "interpretation": "A response can cover individual topics while leaving attribution and adequacy contested.",
+      "limits": "This compares judgments and expectations, not realized policy impact or every participant's opinion.",
+      "context": "Scottish citizens' climate deliberation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory policy evaluation"
+      ],
+      "activities": [
+        "recommendation response",
+        "participant follow-up"
+      ],
+      "methods": [
+        "policy document comparison",
+        "Q&A observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "response adequacy",
+        "conflicting evaluation criteria"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0140Z-O03",
+      "source_id": "S20261220T0140Z-S02",
+      "locator": "Publication page and §1 Context",
+      "evidence_kind": "documented-response",
+      "observation": "Government published a structured response after the June report listing 81 recommendations under 16 goals. The evaluation cites a commitment to provide updates on future action where commitments were made.",
+      "interpretation": "A public disposition document is inspectable evidence of a response, not itself an action tracker or proof of reception.",
+      "limits": "No inspection of all 81 dispositions or later implementation in this round.",
+      "context": "Scottish citizens' climate deliberation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory policy evaluation"
+      ],
+      "activities": [
+        "recommendation response",
+        "participant follow-up"
+      ],
+      "methods": [
+        "formal response review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "published response",
+        "commitment versus action"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a case where organizers tested whether recipients could identify a changed commitment before and after a shorter or differently structured response."
+}
