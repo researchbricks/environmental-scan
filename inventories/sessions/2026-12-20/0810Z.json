@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0810Z",
+  "scheduled_for": "2026-12-20T08:10:00Z",
+  "recorded_at": "2026-12-20T08:11:38.656Z",
+  "note_path": "rounds/ongoing/2026-12-20/0810Z.md",
+  "status": "evidence",
+  "question": "When the main editor leaves a volunteer publication, which evidence distinguishes a replacement arrangement, actual issues after the handoff, and a documented hiatus?",
+  "queries": [
+    "volunteer community journal editorial succession editor resigned archive transfer newsletter continued case account successor publication restarted",
+    "community newspaper volunteers editorial handover founder stepped down continued community newsletter transition archives publication firsthand",
+    "volunteer association journal new editor archive restarted hiatus newsletter succession case publication editor notes",
+    "site:peppardnews.co.uk archive 2013 2014 Peppard News editorial team anniversary",
+    "site:societasmagica.org \"Issue 36\" \"2021\" Societas newsletter Barnett",
+    "\"Winter 2013\" Peppard News site:peppardnews.co.uk/wp-content/uploads/2018/09/Winter-2013.pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Pucklechurch News retrospective",
+      "url": "https://www.pucklechurch.org/html/articles_9-03.html",
+      "reason": "Direct open failed; no factual observation drawn from snippet."
+    },
+    {
+      "candidate": "Neroche newsletter announcement",
+      "reason": "Reports an intended editor departure; announcement alone does not establish successor output."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0810Z-S01",
+      "key": "https://peppardnews.co.uk/history-of-peppard-news/",
+      "url": "https://peppardnews.co.uk/history-of-peppard-news/",
+      "title": "History of Peppard News",
+      "type": "organization's retrospective account",
+      "reporter_role": "Peppard News Publications, volunteer newspaper describing its history",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public history of editorial changes and reorganization; corroborated issue presence in date-stamped archive PDFs",
+      "access_limit": "Retrospective self-report, not time sheets or contemporaneous instructions for transferring private working records",
+      "evidence_chain": "peppard-news-volunteer-editorial-succession",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0810Z-S02",
+      "key": "https://peppardnews.co.uk/constitution/",
+      "url": "https://peppardnews.co.uk/constitution/",
+      "title": "Constitution of Peppard News Publications",
+      "type": "governing document",
+      "reporter_role": "Management committee of the nonprofit newspaper",
+      "published": "2018-04-16",
+      "accessed": "2026-12-20",
+      "scope_read": "Public amended version, management and committee sections, including roles and meeting requirements",
+      "access_limit": "2018 text cannot independently show exact wording in 2013 or actual role coverage in a later absence",
+      "evidence_chain": "peppard-news-volunteer-editorial-succession",
+      "related_ids": [
+        "S20261220T0810Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T0810Z-S03",
+      "key": "https://societasmagica.org/newsletters",
+      "url": "https://societasmagica.org/newsletters",
+      "title": "Societas Magica newsletter archive and restart account",
+      "type": "publisher archive and editorial note",
+      "reporter_role": "Societas Magica, scholarly society publishing its volunteer newsletter",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher history of the hiatus and restart and archived issue 36 label and editor credits",
+      "access_limit": "Does not verify all circulation or editorial workflow effort; no direct observation of the handover",
+      "evidence_chain": "societas-magica-newsletter-hiatus-and-restart",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0810Z-O01",
+      "source_id": "S20261220T0810Z-S01",
+      "locator": "History, 2010–2013 transition and archived Winter 2013 / Spring 2014 issues",
+      "evidence_kind": "reported succession with artifact check",
+      "observation": "After the editor left in autumn 2013, Peppard News reports the remaining team divided editorial work without designating one overall editor. Archived issues dated Winter 2013 and Spring 2014 confirm releases in the period after the stated handover.",
+      "interpretation": "A published issue confirms output continuity during the transition without showing all former tasks transferred or effort stayed constant.",
+      "limits": "Publisher account and public archives; no week-by-week production records or proof the reorganization alone enabled continuity.",
+      "context": "Volunteer parish newspaper, Rotherfield Peppard",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice history",
+        "organizational continuity"
+      ],
+      "activities": [
+        "transferring responsibility",
+        "verifying publication output"
+      ],
+      "methods": [
+        "historical source comparison",
+        "cover-date verification"
+      ],
+      "frameworks_or_combinations": [
+        "organizational account + governing rules + issue cross-check"
+      ],
+      "tools": [
+        "editorial history",
+        "issue PDFs"
+      ],
+      "signals": [
+        "actual post-turnover releases",
+        "distributed editorial work"
+      ],
+      "technology_maturity": "ongoing publishing practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0810Z-O02",
+      "source_id": "S20261220T0810Z-S02",
+      "locator": "Management of the body and Committee Meetings",
+      "evidence_kind": "documented governance",
+      "observation": "The amended constitution permits either an editor supported by committee members or a full editorial team, names other officers, and requires annual selection and minutes. It records adoption in 2011 and amendment in 2018.",
+      "interpretation": "A group can separate authority and editorial labor without leaving every responsibility informal.",
+      "limits": "Policy text is evidence of a formal option, not proof this was the exact 2013 text or that all deputies were prepared.",
+      "context": "Same parish publisher, governance record",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice history",
+        "organizational continuity"
+      ],
+      "activities": [
+        "transferring responsibility",
+        "verifying publication output"
+      ],
+      "methods": [
+        "document review",
+        "version-aware comparison"
+      ],
+      "frameworks_or_combinations": [
+        "organizational account + governing rules + issue cross-check"
+      ],
+      "tools": [
+        "constitution",
+        "committee roles"
+      ],
+      "signals": [
+        "team role formally allowed",
+        "version limits"
+      ],
+      "technology_maturity": "ongoing publishing practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0810Z-O03",
+      "source_id": "S20261220T0810Z-S03",
+      "locator": "Archive introduction and issue 36 credits, Winter 2021",
+      "evidence_kind": "reported hiatus with artifact check",
+      "observation": "The society attributes a 2017–2020 publishing interruption to limited volunteer editor time and reports restarting with a new lead. Archived issue 36 is labelled Winter 2021 and names a five-person editorial team.",
+      "interpretation": "An extant archive did not eliminate the interruption; a post-restart issue supports resumed output, not uninterrupted publication or general permanence.",
+      "limits": "One publisher's attribution and archived artifact; no verification of interim reader demand, staff time or hidden dependencies.",
+      "context": "International scholarly society newsletter",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice history",
+        "organizational continuity"
+      ],
+      "activities": [
+        "transferring responsibility",
+        "verifying publication output"
+      ],
+      "methods": [
+        "publisher account",
+        "masthead check"
+      ],
+      "frameworks_or_combinations": [
+        "publisher account + issue-level verification"
+      ],
+      "tools": [
+        "archive index",
+        "issue PDF"
+      ],
+      "signals": [
+        "documented hiatus",
+        "verified restart issue"
+      ],
+      "technology_maturity": "ongoing publishing practice",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Rotate beyond local publishing: find a community research archive that changed custodian, then verify availability of particular materials and permissions rather than a general announcement."
+}
