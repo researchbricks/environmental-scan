@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1250Z",
+  "scheduled_for": "2026-12-20T12:50:00Z",
+  "recorded_at": "2026-12-20T12:51:05.299Z",
+  "note_path": "rounds/ongoing/2026-12-20/1250Z.md",
+  "status": "evidence",
+  "question": "When amateur and professional observatories contribute to one result, which parts of submission, review, analysis and return are publicly traceable?",
+  "queries": [
+    "REA Brasil ocultações resultados observadores relatório negativo retorno redução observações dados observadores",
+    "site:rea-brasil.org ocultações relatório resultado observadores redução negativo Brasil",
+    "occultation Brazil amateur astronomers negative chord rejected timings observations 2023 2024 paper REA Brazil",
+    "Results of two multi-chord stellar occultations by dwarf planet Ceres Braga Ribas Gomes Astronomy Astrophysics 2015 official",
+    "site:rea-brasil.org/ocultacoes reportes recebidos Ceres 2013 Giacchini UFSC",
+    "site:aanda.org trans-Neptunian object 2002 KX14 Rizos 2025 GOA Sonear3 Brazil"
+  ],
+  "screened": [
+    {
+      "candidate": "REA Occultations landing page",
+      "url": "https://www.rea-brasil.org/ocultacoes/",
+      "reason": "Search index points to Ceres and report list; direct open failed. No station submissions read."
+    },
+    {
+      "candidate": "Ceres arXiv and mirrors",
+      "url": "https://arxiv.org/abs/1504.04902",
+      "reason": "Same work as published DOI; used journal record only."
+    },
+    {
+      "candidate": "Ixion and KX14 research mirrors",
+      "reason": "Not needed for the checked Ceres comparison. No secondary figures collected."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1250Z-S01",
+      "key": "https://www.rea-brasil.org/ocultacoes/intro.htm",
+      "url": "https://www.rea-brasil.org/ocultacoes/intro.htm",
+      "title": "A Seção de Ocultações da REA",
+      "type": "network policy statement",
+      "reporter_role": "Breno Loureiro Giacchini, section coordinator",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Full objectives list",
+      "access_limit": "Aims only; no review or receipt log.",
+      "evidence_chain": "rea-brasil-occultation-reporting",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1250Z-S02",
+      "key": "https://www.rea-brasil.org/ocultacoes/reportar.htm",
+      "url": "https://www.rea-brasil.org/ocultacoes/reportar.htm",
+      "title": "Como reportar observações",
+      "type": "network reporting guide",
+      "reporter_role": "REA-Brasil Occultations Section",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Lunar report fields and all three pathways;asteroid and TNO form descriptions",
+      "access_limit": "Linked spreadsheets and executables not opened; guide is not dated or independently tested.",
+      "evidence_chain": "rea-brasil-occultation-reporting",
+      "related_ids": [
+        "S20261220T1250Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1250Z-S03",
+      "key": "https://www.rea-brasil.org/ocultacoes/producao/2010/poster_ceres_dps.pdf",
+      "url": "https://www.rea-brasil.org/ocultacoes/producao/2010/poster_ceres_dps.pdf",
+      "title": "Preliminary results of the 17 August 2010 Ceres occultation [descriptive title]",
+      "type": "conference poster",
+      "reporter_role": "Felipe Braga-Ribas and campaign collaborators",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Single-page poster; summary, station timing table and fit alternatives",
+      "access_limit": "Posting date not verified; raw station evidence and returned comments not read.",
+      "evidence_chain": "ceres-2010-2013-multichord",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1250Z-S04",
+      "key": "doi:10.1093/mnras/stv1081",
+      "url": "https://doi.org/10.1093/mnras/stv1081",
+      "title": "Results of two multichord stellar occultations by dwarf planet (1) Ceres",
+      "type": "peer-reviewed study",
+      "reporter_role": "A. R. Gomes-Júnior and campaign collaborators",
+      "published": "2015-06-12",
+      "accessed": "2026-12-20",
+      "scope_read": "Sections 2.1–2.3, 3.1–3.3 and discussion; Tables 1/3 and figure captions",
+      "access_limit": "No raw recordings or correspondence inspected. Scientific corrections and exclusions as described by the authors.",
+      "evidence_chain": "ceres-2010-2013-multichord",
+      "related_ids": [
+        "S20261220T1250Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1250Z-S05",
+      "key": "https://www.rea-brasil.org/cometas/ano25.htm",
+      "url": "https://www.rea-brasil.org/cometas/ano25.htm",
+      "title": "Relatório Anual 2025",
+      "type": "volunteer network annual report",
+      "reporter_role": "Alexandre Amorim, REA Comets Section coordinator",
+      "published": "2026-01-01",
+      "accessed": "2026-12-20",
+      "scope_read": "Full narrative on annual collection, site continuity, and reported section activity",
+      "access_limit": "Coordinator writing from a different section; not a current activity census.",
+      "evidence_chain": "rea-brasil-comet-reports",
+      "related_ids": [
+        "S20261220T1250Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1250Z-O01",
+      "source_id": "S20261220T1250Z-S01",
+      "locator": "Objectives: collect, adjust, return, forward",
+      "evidence_kind": "declared workflow",
+      "observation": "Giacchini identifies four distinct steps: collect reports, help observers resolve report issues and meet IOTA standards, return the reduced result to observers, and forward reports to IOTA.",
+      "interpretation": "A receipt, a reduced result returned to its contributor and an institutional submission are separate handoffs.",
+      "limits": "A declared mandate, not one verified delivery.",
+      "context": "REA Occultations Section",
+      "regions": [
+        "BR"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "amateur–professional collaboration"
+      ],
+      "activities": [
+        "reviewing submissions",
+        "returning results"
+      ],
+      "methods": [
+        "coordinator-assisted standardization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1250Z-O02",
+      "source_id": "S20261220T1250Z-S02",
+      "locator": "Lunar reports §§1–1.3",
+      "evidence_kind": "documented workflow",
+      "observation": "Lunar reports distinguish event types including a miss and ask for timing source and precision. Free-text comments are described as potentially useful in analysis but not archived. The Occult workflow says it sends a copy of the submitted report to the observer by email.",
+      "interpretation": "A submission copy is not the processed result, and analysis input can outlive neither the review nor the retained table.",
+      "limits": "Described workflow; no submission performed. Lunar protocol should not be attributed to the Ceres asteroid campaign.",
+      "context": "Lunar occultation form pathways",
+      "regions": [
+        "BR"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "amateur–professional collaboration"
+      ],
+      "activities": [
+        "recording observations",
+        "preserving context"
+      ],
+      "methods": [
+        "structured form with optional notes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Excel",
+        "Occult",
+        "LunarReport"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1250Z-O03",
+      "source_id": "S20261220T1250Z-S03",
+      "locator": "Summary, timing table and solution alternatives",
+      "evidence_kind": "documented preliminary output",
+      "observation": "The poster for the 2010 Brazilian event reports five sites and four detections, includes one egress-only row and shows analyses with all points, selected points or a literature constraint.",
+      "interpretation": "A preliminary positive total can coexist with incomplete observations and alternative processing choices.",
+      "limits": "Poster reports the fifth site only in the count in the read text; no raw reports or feedback trail.",
+      "context": "Brazilian Ceres campaign",
+      "regions": [
+        "BR"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "amateur–professional collaboration"
+      ],
+      "activities": [
+        "reporting preliminary results",
+        "comparing fits"
+      ],
+      "methods": [
+        "multisite observing",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CCD light curves"
+      ],
+      "signals": [],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1250Z-O04",
+      "source_id": "S20261220T1250Z-S04",
+      "locator": "Section 2.1–2.2, Table 1 and Fig. 2",
+      "evidence_kind": "published analytical record",
+      "observation": "For the 2010 event Gomes-Júnior et al. distinguish a timed no-occultation window at UFSC from INPE's late start (only star reappearance) and three complete detections. They report the CEAMIG software stored integer seconds in headers and describe recovery of finer timing by reference to another methods paper. The site table retains outcomes even though Fig. 2 displays only positive light curves.",
+      "interpretation": "Not seen during adequate coverage, not observed in time and not precisely stored are distinct evidence states.",
+      "limits": "Raw files and the referenced recovery procedure not checked; no claim that the negative observation altered the fit or authors returned a result.",
+      "context": "Brazilian Ceres campaign",
+      "regions": [
+        "BR"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "amateur–professional collaboration"
+      ],
+      "activities": [
+        "classifying observations",
+        "recovering timing"
+      ],
+      "methods": [
+        "multisite comparison",
+        "light-curve fitting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "FITS",
+        "praia"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1250Z-O05",
+      "source_id": "S20261220T1250Z-S04",
+      "locator": "Section 3.1–3.3, Figs. 5–6 and discussion",
+      "evidence_kind": "published analytical decision",
+      "observation": "In the separate 2013 US event, Brookline's unsuccessful clock synchronization produced an apparent delay of about 64 seconds. Its curve is shown shifted but the second fit excludes it, Varina and Owings; the paper considers multiple causes for the Owings discrepancy and does not resolve them all.",
+      "interpretation": "Displaying a corrected curve does not mean using its times for the fitted estimate. Keep exclusion scoped to the analysis and record its rationale.",
+      "limits": "The authors' account is not independently reprocessed; the outlier's cause varies by station.",
+      "context": "U.S. Ceres comparator",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "amateur–professional collaboration"
+      ],
+      "activities": [
+        "checking timing",
+        "handling outliers"
+      ],
+      "methods": [
+        "comparison across stations",
+        "sensitivity to inclusion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "timestamped video",
+        "light curves"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1250Z-O06",
+      "source_id": "S20261220T1250Z-S05",
+      "locator": "Opening and annual narrative paragraphs",
+      "evidence_kind": "reported operating status",
+      "observation": "Amorim describes other REA sections, including occultations, as inactive and/or out of date while reporting 256 visual comet records by nine observers for 2025. The caption introducing the annual observation graphic says 2024 while its surrounding period and counts are for 2025.",
+      "interpretation": "A guide remaining online and an adjacent section still publishing do not establish that the specific handoff remains in use.",
+      "limits": "Cannot disambiguate inactive versus site not updated for occultations. Graphic data not independently audited.",
+      "context": "REA Comets Section annual retrospective",
+      "regions": [
+        "BR"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "amateur–professional collaboration"
+      ],
+      "activities": [
+        "maintaining volunteer networks",
+        "annual reporting"
+      ],
+      "methods": [
+        "operational self-report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "website"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a dated contributor-facing result, paired with an original and reviewed submission, in a different volunteer monitoring or performance-testing domain."
+}
