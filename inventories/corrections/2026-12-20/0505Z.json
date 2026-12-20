@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-20/0500Z.json",
+  "checkpoint": "2a4a51589b607ef4fd01b249c43d3daa9c56fd08",
+  "reason": "Restore displaced observation metadata found during the hourly check; retain original evidence and attribution.",
+  "corrections": [
+    {
+      "observation_id": "S20261220T0500Z-O01",
+      "replace": {
+        "languages": [
+          "Mandarin",
+          "English"
+        ],
+        "methods": [
+          "naturalistic observation",
+          "route logging"
+        ],
+        "tools": [
+          "observation sheets",
+          "floor-plan annotation"
+        ],
+        "signals": [
+          "abandoned gallery",
+          "companion workaround"
+        ],
+        "assumption_relation": "challenges"
+      }
+    },
+    {
+      "observation_id": "S20261220T0500Z-O02",
+      "replace": {
+        "languages": [
+          "Mandarin or English"
+        ],
+        "methods": [
+          "interview",
+          "coding worked example"
+        ],
+        "tools": [
+          "interview transcript",
+          "coding table"
+        ],
+        "signals": [
+          "resting workaround",
+          "crowding"
+        ],
+        "assumption_relation": "challenges"
+      }
+    },
+    {
+      "observation_id": "S20261220T0500Z-O03",
+      "replace": {
+        "languages": [
+          "English (publication)"
+        ],
+        "methods": [
+          "participant observation",
+          "adapted interviews"
+        ],
+        "tools": [
+          "photos",
+          "visit booklet",
+          "field diary",
+          "maps app"
+        ],
+        "signals": [
+          "participant choice",
+          "transport workaround",
+          "arrival cue"
+        ],
+        "assumption_relation": "mixed"
+      }
+    }
+  ]
+}
