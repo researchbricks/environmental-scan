@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0900Z",
+  "scheduled_for": "2026-12-20T09:00:00Z",
+  "recorded_at": "2026-12-20T09:01:24.900Z",
+  "note_path": "rounds/ongoing/2026-12-20/0900Z.md",
+  "status": "evidence",
+  "question": "What stayed the same or changed from the design of a practical evaluation to its decision, and what became of dissenting, differently scoped evidence?",
+  "queries": [
+    "street redesign pilot removed evaluation decision contemporaneous report later independent evaluation reasons pilot Canada public consultation traffic public realm",
+    "Toronto King Street pilot made permanent staff report 2017 evaluation 2019 business impacts City Toronto",
+    "Barcelona Poblenou superblock pilot urban planning evaluation neighbours council 2016 2018 change co-design documented study",
+    "site:toronto.ca/legdocs/mmis/2017 King Street Transit Pilot June 9 2017 transportation services Toronto report",
+    "site:toronto.ca/legdocs/mmis/2019 The Future of King Street Results of the Transit Pilot spending City report April 2 council appendix",
+    "King Street Toronto pilot evaluation business impacts independent academic Giro Cerulli merchant interview 2019 data season King Street"
+  ],
+  "screened": [
+    {
+      "candidate": "Barcelona Salut als Carrers evaluation protocol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7215938/",
+      "reason": "Different pilot chain and protocol rather than final decision; rotate later."
+    },
+    {
+      "candidate": "Toronto Council agenda records EX26.1 and EX4.2",
+      "url": "https://secure.toronto.ca/council/agenda-item.do?item=2019.EX4.2",
+      "reason": "Indexed text, but direct opening failed; underlying staff PDFs and public project record read instead."
+    },
+    {
+      "candidate": "Ivey King Street teaching case",
+      "url": "https://www.iesepublishing.com/king-street-transit-pilot-measuring-the-impact-of-a-transit-experiment.html",
+      "reason": "Public summary does not add traceable primary material for this decision."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0900Z-S01",
+      "key": "https://www.toronto.ca/legdocs/mmis/2017/ex/bgrd/backgroundfile-104940.pdf",
+      "url": "https://www.toronto.ca/legdocs/mmis/2017/ex/bgrd/backgroundfile-104940.pdf",
+      "title": "Proposed King Street Transit Pilot: Bathurst Street to Jarvis Street",
+      "type": "municipal staff proposal",
+      "reporter_role": "City of Toronto Transportation Services and City Planning leadership with TTC collaboration",
+      "published": "2017-06-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Summary, recommendations, service changes, engagement and monitoring plan (pp. 1–2, 13–16).",
+      "access_limit": "Public full report; targeted section review. Proposed activities, not implementation evidence.",
+      "evidence_chain": "toronto-king-street-city-ttc-pilot",
+      "related_ids": [
+        "S20261220T0900Z-S02",
+        "S20261220T0900Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T0900Z-S02",
+      "key": "https://www.toronto.ca/legdocs/mmis/2019/ex/bgrd/backgroundfile-131188.pdf",
+      "url": "https://www.toronto.ca/legdocs/mmis/2019/ex/bgrd/backgroundfile-131188.pdf",
+      "title": "The Future of King Street: Results of the Transit Pilot",
+      "type": "municipal program evaluation",
+      "reporter_role": "City of Toronto Transportation Services and City Planning leadership and TTC Chief Customer Officer",
+      "published": "2019-04-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Summary and recommendations, transit performance pp. 12–16, spending and business feedback pp. 19–25.",
+      "access_limit": "Public full report; targeted review. No access to merchant-level transactions or individual questionnaires.",
+      "evidence_chain": "toronto-king-street-city-ttc-pilot",
+      "related_ids": [
+        "S20261220T0900Z-S01",
+        "S20261220T0900Z-S03",
+        "S20261220T0900Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T0900Z-S03",
+      "key": "https://yorkspace.library.yorku.ca/items/0cba6c75-6863-4e55-8c09-e7347c761c48",
+      "url": "https://yorkspace.library.yorku.ca/items/0cba6c75-6863-4e55-8c09-e7347c761c48",
+      "title": "Making Transit King: An Analysis of The King Street Transit Pilot",
+      "type": "university master's major paper",
+      "reporter_role": "Brandon Stevens, graduate researcher interviewing users, professionals and stakeholders",
+      "published": "2019-07-31",
+      "accessed": "2026-12-20",
+      "scope_read": "Full PDF accessed: abstract; §1.3 methods and §4.4 local businesses, including spend data and conflicting interview accounts.",
+      "access_limit": "Separate interview collection, but reuses City/Moneris data; three in-corridor BIAs declined to comment until completion.",
+      "evidence_chain": "king-street-stevens-interviews-partly-shared-city-data",
+      "related_ids": [
+        "S20261220T0900Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T0900Z-S04",
+      "key": "https://www.toronto.ca/services-payments/streets-parking-transportation/transportation-projects/king-street-pilot/",
+      "url": "https://www.toronto.ca/services-payments/streets-parking-transportation/transportation-projects/king-street-pilot/",
+      "title": "King Street Transit Priority Corridor",
+      "type": "municipal project record",
+      "reporter_role": "City of Toronto project publisher reporting a Council action",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public project overview, launch and permanent designation dates.",
+      "access_limit": "Council item indexed but direct agenda opening failed. Independent individual vote rationales not verified.",
+      "evidence_chain": "toronto-king-street-city-ttc-pilot",
+      "related_ids": [
+        "S20261220T0900Z-S01",
+        "S20261220T0900Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0900Z-O01",
+      "source_id": "S20261220T0900Z-S01",
+      "locator": "pp. 1–2, 13–16; Monitoring & Evaluation",
+      "evidence_kind": "proposed method",
+      "observation": "Staff proposed before/during/after monitoring with TTC operation and ridership measures and a local-business economic monitoring study. Staff also proposed more route supervision and potentially additional streetcars subject to fleet availability.",
+      "interpretation": "The intended test and operational adaptations coexisted before launch; this was not framed as a single-component experiment.",
+      "limits": "Proposal does not establish measures ultimately gathered or isolated causal effects.",
+      "context": "King Street transit-priority pilot, Toronto; route operations, stakeholder consultation and Council decision",
+      "regions": [
+        "Canada",
+        "Toronto"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied policy research",
+        "program evaluation"
+      ],
+      "activities": [
+        "planning",
+        "measurement design"
+      ],
+      "methods": [
+        "pilot evaluation plan",
+        "stakeholder consultation"
+      ],
+      "frameworks_or_combinations": [
+        "pilot monitoring and evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "bundled changes",
+        "pre-decision record"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0900Z-O02",
+      "source_id": "S20261220T0900Z-S02",
+      "locator": "pp. 12–16, Tables 1–2; pp. 20–25",
+      "evidence_kind": "reported measurement",
+      "observation": "Table 2 reports route-wide average weekday boardings of 72,000 in September 2017 and 84,000 in October 2018. King Street all-industry spending growth was 2.5% vs 1.7% in the respective 12-month windows, with slower relative growth already visible before the pilot. Some respondent businesses reported reduced revenue, others neutral or positive experience.",
+      "interpretation": "The transportation result, area spending trend and business experiences are distinct outcomes; the latter two can coexist.",
+      "limits": "Nonrandomized comparison; operator notes changes in fleet and route configuration. Moneris coverage is not all purchases; feedback is not a representative merchant panel.",
+      "context": "King Street transit-priority pilot, Toronto; route operations, stakeholder consultation and Council decision",
+      "regions": [
+        "Canada",
+        "Toronto"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied policy research",
+        "program evaluation"
+      ],
+      "activities": [
+        "monitoring",
+        "analysis",
+        "reporting"
+      ],
+      "methods": [
+        "ridership counts",
+        "point-of-sale aggregate comparison",
+        "business questionnaire"
+      ],
+      "frameworks_or_combinations": [
+        "pilot monitoring and evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "unit mismatch",
+        "mixed stakeholder accounts"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0900Z-O03",
+      "source_id": "S20261220T0900Z-S03",
+      "locator": "§1.3 pp. 13–17; §4.4 pp. 71–76",
+      "evidence_kind": "reported experience and proposed explanation",
+      "observation": "In the master's interviews one hospitality association representative said stronger performance among some businesses or parts of the corridor could obscure smaller businesses' losses; one business owner reported no noticeable change. The paper paired interviews with a re-used City payment-data cut through April 2018 for this analysis.",
+      "interpretation": "The interviews add a proposed explanation for why the aggregate and business accounts coexist; the different publication does not independently corroborate the payment series.",
+      "limits": "No individual transaction verification; three in-corridor BIAs declined to comment before completion. Six-month spending slice not comparable to the later twelve-month results as a simple replication.",
+      "context": "King Street transit-priority pilot, Toronto; route operations, stakeholder consultation and Council decision",
+      "regions": [
+        "Canada",
+        "Toronto"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied policy research",
+        "program evaluation"
+      ],
+      "activities": [
+        "triangulation",
+        "source reuse"
+      ],
+      "methods": [
+        "structured and semi-structured interviews",
+        "secondary spending analysis"
+      ],
+      "frameworks_or_combinations": [
+        "pilot monitoring and evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "shared-data dependency",
+        "aggregate vs local incidence",
+        "non-participation"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0900Z-O04",
+      "source_id": "S20261220T0900Z-S04",
+      "locator": "Project overview; permanent designation paragraph",
+      "evidence_kind": "documented decision",
+      "observation": "The City project page records City Council making the corridor permanent on 16 April 2019 after the pilot; the 2 April staff report recommended continuation.",
+      "interpretation": "A later decision is documented, separate from the evaluation recommendation and unresolved business-level evidence.",
+      "limits": "One institutional chain for proposal, evaluation and outcome; which evidence persuaded individual decision-makers was not established.",
+      "context": "King Street transit-priority pilot, Toronto; route operations, stakeholder consultation and Council decision",
+      "regions": [
+        "Canada",
+        "Toronto"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied policy research",
+        "program evaluation"
+      ],
+      "activities": [
+        "decision recording",
+        "follow-up"
+      ],
+      "methods": [
+        "documentary tracing"
+      ],
+      "frameworks_or_combinations": [
+        "pilot monitoring and evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "actual decision",
+        "attribution unverified"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a voted-on decision or minutes documenting how a specific recipient weighed aggregate evidence against local testimony, preferably with a follow-up source outside transportation."
+}
