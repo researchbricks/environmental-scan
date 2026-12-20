@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0520Z",
+  "scheduled_for": "2026-12-20T05:20:00Z",
+  "recorded_at": "2026-12-20T05:20:44.382Z",
+  "note_path": "rounds/ongoing/2026-12-20/0520Z.md",
+  "status": "evidence",
+  "question": "No predefined question. The venue sweep surfaced technical writers gathering, testing and organizing knowledge across roles.",
+  "queries": [
+    "bulletin association professionnelle retours terrain pratiques enquête documentation métiers France artisans bibliothèque conservation",
+    "blog profession erfahrungsbericht Feld Praxis Dokumentation Werkstatt Handwerk Verein Deutschland",
+    "newsletter practitioner field notes lessons repository overlooked professional practices association oral history small institutions",
+    "technical writer user research observe user technical documentation workshop writing service manual visited technician case study blog techcomm",
+    "technische redaktion techniker vor ort beobachten anleitung nutzertest praxisbericht technische redakteurin dokumentation wartung",
+    "technical writers observed field technicians instructions validation feedback technical documentation practitioners blog manuals test unchanged apprentice"
+  ],
+  "screened": [
+    {
+      "candidate": "Dokuschmiede internship post",
+      "url": "https://www.dokuschmiede.de/blog/artikel/technische-redaktion-in-der-praxis-mein-semester-bei-der-dokuschmiede",
+      "reason": "Useful discovery pivot; internship account did not give comparable evidence of a role assumption corrected during task validation."
+    },
+    {
+      "candidate": "Impala Services case study",
+      "url": "https://camo.hku.hk/camo-library/nano-cases/impala-services/index.html",
+      "reason": "Potential emerging lead; self-report on internal efficiency is not a direct test of instruction use."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0520Z-S01",
+      "key": "https://idratherbewriting.com/2015/07/07/testing-your-instructions/",
+      "url": "https://idratherbewriting.com/2015/07/07/testing-your-instructions/",
+      "title": "The key to writing good documentation: Testing your instructions",
+      "type": "practitioner blog",
+      "reporter_role": "Tom Johnson, technical writer describing his own documentation work",
+      "published": "2015-07-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Read date and article sections on test access, role assumption and peer/user checks",
+      "access_limit": "Self-reported anecdote, no shared validation dataset or user outcome",
+      "evidence_chain": "johnson-2015-testing-instructions",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0520Z-S02",
+      "key": "https://gft-akademie.de/ba-020-recherche-technischen-dokumentation/",
+      "url": "https://gft-akademie.de/ba-020-recherche-technischen-dokumentation/",
+      "title": "Strategien für die Recherche einer Technischen Dokumentation",
+      "type": "practitioner training article",
+      "reporter_role": "Florian Seckinger, documentation practitioner explaining the provider's research workflow",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public sections on expert feedback and practical information gathering through customer approval",
+      "access_limit": "Commercial provider's generalized account, not audit of an individual plant or user test",
+      "evidence_chain": "seckinger-technical-documentation-research",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0520Z-S03",
+      "key": "https://finn-auto.github.io/technotes/posts/user-centric-technical-writing/",
+      "url": "https://finn-auto.github.io/technotes/posts/user-centric-technical-writing/",
+      "title": "User-Centric Technical Writing: A conversation with Kosara Golemshinska on elevating documentation",
+      "type": "practitioner interview",
+      "reporter_role": "Kosara Golemshinska, staff technical writer interviewed in a company publication",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Interview on strategy, measurement and stakeholder alignment; page ends inviting comments",
+      "access_limit": "Internal self-description. No public raw observations, improvement comparison or substantive comments visible",
+      "evidence_chain": "finn-golemshinska-technical-writing-interview",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0520Z-O01",
+      "source_id": "S20261220T0520Z-S01",
+      "locator": "Step 1: Set up a test environment, role-assumption example",
+      "evidence_kind": "reported experience",
+      "observation": "While preparing a test, a technical writer reports learning that a step he had assigned to field engineers was actually performed by IT operations; he also recalls not being allowed to operate a different machine he had to document.",
+      "interpretation": "An instruction can be technically plausible but assigned to the wrong role. Access limitations affect what the writer can directly verify.",
+      "limits": "Different anecdotes, no independent records, revised manual or actual task outcome reported.",
+      "context": "Author's retrospective practitioner blog",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry",
+        "documentation research"
+      ],
+      "activities": [
+        "eliciting knowledge",
+        "checking documented procedure"
+      ],
+      "methods": [
+        "writer walkthrough",
+        "expert clarification"
+      ],
+      "frameworks_or_combinations": [
+        "writer walkthrough + clarification"
+      ],
+      "tools": [
+        "staging environment"
+      ],
+      "signals": [
+        "role correction",
+        "access barrier"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0520Z-O02",
+      "source_id": "S20261220T0520Z-S02",
+      "locator": "Was Sie nach einem Gespräch beachten können; Informationsbeschaffung in der Praxis",
+      "evidence_kind": "reported practice",
+      "observation": "The provider describes gathering initial project documents, talking to several subject experts during a site visit, taking photos, sending drafts for comment, then doing an internal check and seeking client approval.",
+      "interpretation": "An onsite evidence record, expert factual review and client approval are distinct from someone using the final instructions.",
+      "limits": "A how-we-work article rather than observed trial. No measured errors or final audience test described.",
+      "context": "German-language technical documentation practice/training",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "German"
+      ],
+      "research_types": [
+        "practitioner inquiry",
+        "documentation research"
+      ],
+      "activities": [
+        "eliciting knowledge",
+        "checking documented procedure"
+      ],
+      "methods": [
+        "document review",
+        "expert interview",
+        "site walk-through",
+        "editorial review"
+      ],
+      "frameworks_or_combinations": [
+        "source review + site visit + client review"
+      ],
+      "tools": [
+        "photos",
+        "drafts",
+        "source documents"
+      ],
+      "signals": [
+        "triangulation",
+        "approval-not-task-test"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0520Z-O03",
+      "source_id": "S20261220T0520Z-S03",
+      "locator": "Questions on strategy, measurement and stakeholder alignment",
+      "evidence_kind": "reported practice",
+      "observation": "A staff technical writer describes one-to-ones with stakeholders, UX research on particular documentation, and information architecture work together. The same interview says documentation metrics need context and may have to be revised as the team learns.",
+      "interpretation": "Information architecture and user inquiry can coexist within a documentation role, not necessarily through a researcher-to-writer handoff.",
+      "limits": "One company's interview; no metric values, completed change or end-user outcome demonstrated.",
+      "context": "Internal technical communication at FINN",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry",
+        "documentation research"
+      ],
+      "activities": [
+        "eliciting knowledge",
+        "checking documented procedure"
+      ],
+      "methods": [
+        "one-to-one stakeholder inquiry",
+        "usability assessment",
+        "information architecture"
+      ],
+      "frameworks_or_combinations": [
+        "stakeholder discovery + usability + information architecture"
+      ],
+      "tools": [
+        "documentation",
+        "metrics"
+      ],
+      "signals": [
+        "evolving role",
+        "measurement uncertainty"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a documented case where a manual passed an expert review but failed with intended users, or where intended users completed it after a recorded change."
+}
