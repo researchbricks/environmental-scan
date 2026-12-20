@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1820Z",
+  "scheduled_for": "2026-12-20T18:20:00Z",
+  "recorded_at": "2026-12-20T18:22:00.513Z",
+  "note_path": "rounds/ongoing/2026-12-20/1820Z.md",
+  "status": "evidence",
+  "question": "What counts as evidence that an open hardware build was actually transferred: a mentor handoff, an in-person demo, a third-party build, or a successful adaptation?",
+  "queries": [
+    "site:theatrecrafts.com stage management practitioner journal documentation backstage community news",
+    "site:amatheatre.org.uk association newsletter stage manager conference case study",
+    "site:workwithdata.org community projects independent research collective practice notes",
+    "site:openhardware.science forum stories project maintenance research hardware workshops",
+    "\"StereoNinja\" openhardware workshop \"documentation\" build replication optics review maker",
+    "\"Stereo Ninja\" stereoninja forum built microscope reconstruction Strasbourg Hackaday 2021 documentation",
+    "\"StereoNinja\" 3D microscope open hardware maker independently built issue comment",
+    "open source hardware documentation reproduction study unassembled hardware artifact independently reproduce makers instructions replicated design journal open hardware user build blind methods",
+    "open hardware reproducibility independent fabrication documentation electronics tool assembly open source certification not build test study reproduction",
+    "site:openhardware.science hardware reproducibility documentation peer review replication build open hardware no links hardware study",
+    "site:hackaday.com \"invitation\" \"Stereo Ninja\" \"Andreas\" Williams August 2021 experience",
+    "\"Designing for replicability\" \"Hypercube Evolution\" Oman DOI",
+    "site:openhardware.science \"StereoNinja\" external builder test documentation feature completed"
+  ],
+  "screened": [
+    {
+      "candidate": "Theatrecrafts paperwork and journals",
+      "reason": "Initial venue browse before choosing a question; comparable paperwork already explored in another theatre round."
+    },
+    {
+      "candidate": "StereoNinja duplicate discussion, test site and project mirrors",
+      "reason": "Same case and related pages; not counted separately. No independent reproduction report found there."
+    },
+    {
+      "candidate": "Hardware certifications and life-science hardware comparisons",
+      "reason": "Not evidence of running or rebuilding these devices; focused on general fabrication and electronics inspection."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1820Z-S01",
+      "key": "https://forum.openhardware.science/t/stereoninja-mentor-meetings-notes/3624",
+      "url": "https://forum.openhardware.science/t/stereoninja-mentor-meetings-notes/3624",
+      "title": "StereoNinja: mentor meetings notes",
+      "type": "practitioner-forum",
+      "reporter_role": "FabLab project contributors posting cohort meeting notes",
+      "published": "2022",
+      "accessed": "2026-12-20",
+      "scope_read": "Public thread, several posted meetings, work-in-progress scope and cancelled event",
+      "access_limit": "Meeting and task records are not proof that all items shipped or that an outside user built it.",
+      "evidence_chain": "stereo-ninja-makerspace",
+      "related_ids": [
+        "S20261220T1820Z-S02",
+        "S20261220T1820Z-S03",
+        "S20261220T1820Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1820Z-S02",
+      "key": "https://github.com/StereoNinja/StereoNinja",
+      "url": "https://github.com/StereoNinja/StereoNinja",
+      "title": "StereoNinja repository",
+      "type": "public-repository",
+      "reporter_role": "Project maintainers, published README",
+      "published": "2022",
+      "accessed": "2026-12-20",
+      "scope_read": "Public README, roadmap, work-in-progress and FAQ read at access date",
+      "access_limit": "Self-described status; no checkout, code execution or functional verification; old page not asserted to represent all project activity.",
+      "evidence_chain": "stereo-ninja-makerspace",
+      "related_ids": [
+        "S20261220T1820Z-S01",
+        "S20261220T1820Z-S03",
+        "S20261220T1820Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1820Z-S03",
+      "key": "https://hackaday.com/2021/09/04/getting-back-into-hackerspaces/",
+      "url": "https://hackaday.com/2021/09/04/getting-back-into-hackerspaces/",
+      "title": "Getting Back Into Hackerspaces",
+      "type": "firsthand-newsletter",
+      "reporter_role": "Elliot Williams, FabLab visitor and Hackaday writer",
+      "published": "2021-09-04",
+      "accessed": "2026-12-20",
+      "scope_read": "Firsthand visit narrative and project context",
+      "access_limit": "Saw creator's project in its own setting; not a blind rebuild, sustained field use or funded trials.",
+      "evidence_chain": "stereo-ninja-makerspace",
+      "related_ids": [
+        "S20261220T1820Z-S01",
+        "S20261220T1820Z-S02",
+        "S20261220T1820Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1820Z-S04",
+      "key": "https://hackaday.com/2021/07/09/raspberry-pi-cameras-stand-in-for-stereo-microscope/",
+      "url": "https://hackaday.com/2021/07/09/raspberry-pi-cameras-stand-in-for-stereo-microscope/",
+      "title": "Raspberry Pi Cameras Stand In For Stereo Microscope",
+      "type": "maker-publication",
+      "reporter_role": "Hackaday article and named/handled public commenters",
+      "published": "2021-07-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Article and visible replies on possible enhancements, alternative hardware and applications",
+      "access_limit": "Proposals/opinions, no inspected link to confirmed third-party replication. No actions taken on external suggestions.",
+      "evidence_chain": "stereo-ninja-makerspace",
+      "related_ids": [
+        "S20261220T1820Z-S01",
+        "S20261220T1820Z-S02",
+        "S20261220T1820Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1820Z-S05",
+      "key": "doi:10.5334/joh.51",
+      "url": "https://doi.org/10.5334/joh.51",
+      "title": "Jubilee: A Case Study of Distributed Manufacturing in an Open Source Hardware Project",
+      "type": "journal-article",
+      "reporter_role": "Kellie Dunn, Claire Feng and Nadya Peek, case-study authors",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Open Journal of Open Hardware PDF methods, pp.4–6, §§3.3–3.4 and discussion on changes and feedback",
+      "access_limit": "Interviews recruited from online community and restricted to active or completed builders; count uses heterogeneous public activity signals.",
+      "evidence_chain": "jubilee-distributed-production",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1820Z-S06",
+      "key": "doi:10.1017/dsj.2024.35",
+      "url": "https://doi.org/10.1017/dsj.2024.35",
+      "title": "Designing for replicability: a qualitative empirical study on the replication of open-source machine tools",
+      "type": "journal-article",
+      "reporter_role": "Mohammed Omer and colleagues, replicators and interview researchers",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "Cambridge article §§4–6, chosen design, Germany and Muscat experiments and local interviews",
+      "access_limit": "Study team replication and specific material/capability contrast. Seven interviewed potential users did not independently build each replication.",
+      "evidence_chain": "hypercube-germany-oman",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1820Z-S07",
+      "key": "https://book.the-turing-way.org/reproducible-research/open/open-hardware/",
+      "url": "https://book.the-turing-way.org/reproducible-research/open/open-hardware/",
+      "title": "Open Source Hardware, The Turing Way",
+      "type": "maintainer-guidance",
+      "reporter_role": "The Turing Way collaboration, publishing documentation guidance",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public chapter about documentation audiences, design files and operation/maintenance records",
+      "access_limit": "Guidance rather than validation of the studied builds; older work is not assumed to be using these recommendations.",
+      "evidence_chain": "turing-way-open-hardware",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1820Z-O01",
+      "source_id": "S20261220T1820Z-S01",
+      "locator": "April and May 2022 mentoring notes",
+      "evidence_kind": "practitioner-forum",
+      "observation": "The team defined a minimal microscope with both documentation and hardware deliverables, then separated near- and long-term scope. Later notes mark a Maker Faire plan removed after cancellation.",
+      "interpretation": "Removing a dissemination milestone and failing to publish instructions are different statuses.",
+      "limits": "Notes do not prove all work was completed or that the Faire actually validated the build.",
+      "context": "community electronics inspection tool",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "scoping documentation",
+        "recording plan changes"
+      ],
+      "methods": [
+        "mentoring",
+        "minimum viable product"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public meeting thread",
+        "roadmap"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O02",
+      "source_id": "S20261220T1820Z-S02",
+      "locator": "README, beta roadmap and FAQ",
+      "evidence_kind": "repository-record",
+      "observation": "The README directs readers to a project page, calls itself work in progress, and tells prospective builders the release with full parts list and design files is being prepared.",
+      "interpretation": "A discoverable repository and demo do not guarantee that its own documented build can yet be handed over.",
+      "limits": "Page wording at time checked, not proof no other variant or kit existed.",
+      "context": "community electronics inspection tool",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "publishing files",
+        "answering builders"
+      ],
+      "methods": [
+        "artifact inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "README",
+        "roadmap"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O03",
+      "source_id": "S20261220T1820Z-S03",
+      "locator": "Newsletter, FabLab visit",
+      "evidence_kind": "firsthand-demonstration",
+      "observation": "The writer visited the creator and reports that seeing the inspection microscope in person made the working interaction clearer, while the creator was still simplifying it.",
+      "interpretation": "Direct observation of a hosted demonstration improves on a repost, but cannot verify that an outsider can reproduce it.",
+      "limits": "Not a shipped unit or recipient build log.",
+      "context": "community electronics inspection tool",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "demonstrating prototype",
+        "learning in person"
+      ],
+      "methods": [
+        "visit narrative"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "maker newsletter"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O04",
+      "source_id": "S20261220T1820Z-S04",
+      "locator": "Article and visible comments",
+      "evidence_kind": "forum-discussion",
+      "observation": "Replies suggested overlays or projection as possible alternatives. In the reviewed reply excerpts a suggestion was not presented as an independently completed version.",
+      "interpretation": "Comments offer a parallel form of discovery: suggestions can lead to tests but are not an outcome.",
+      "limits": "Not an exhaustive community search; no hands-on claims inferred from discussion.",
+      "context": "community electronics inspection tool",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "collecting emergent suggestions"
+      ],
+      "methods": [
+        "comment review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "maker publication",
+        "public replies"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O05",
+      "source_id": "S20261220T1820Z-S05",
+      "locator": "Methods and builds, pp.5–7",
+      "evidence_kind": "case-research",
+      "observation": "Jubilee researchers combine community message records and 12 early-builder interviews; their build tally used images, parts-order announcements or build questions. Authors report at least 170 people self-sourcing, assembling and/or customizing.",
+      "interpretation": "Visible engagement provides different stages, not 170 controlled verifications of finished performance.",
+      "limits": "Community-visible cases and active builders selected; people who never got started or gave up may not feature.",
+      "context": "distributed general-purpose machine building",
+      "regions": [
+        "North America",
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "sampling replication",
+        "tracking progress"
+      ],
+      "methods": [
+        "interviews",
+        "manual channel coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Discord activity",
+        "project files"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O06",
+      "source_id": "S20261220T1820Z-S05",
+      "locator": "§§3.3–3.4, substitutions and revisions",
+      "evidence_kind": "case-research",
+      "observation": "The Jubilee community coordinated group buying and offers of printing help; some changes proposed by builders were discussed and tested, then incorporated into the baseline.",
+      "interpretation": "Support and collection of external changes were part of the production process, not merely static instructions.",
+      "limits": "Not a controlled comparison of which contribution or guide version caused success.",
+      "context": "distributed general-purpose machine building",
+      "regions": [
+        "North America",
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "coordinating procurement",
+        "integrating revisions"
+      ],
+      "methods": [
+        "interviews",
+        "process tracing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "wiki",
+        "group-purchase channel"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O07",
+      "source_id": "S20261220T1820Z-S06",
+      "locator": "§§4 and 5, paired locations",
+      "evidence_kind": "field-replication",
+      "observation": "The team attempted the same printer design in Germany and Oman; the German build still drew on tutorials and forum expertise. In Muscat component availability triggered local redesign, and a first fabrication approach produced distortion requiring extra work before switching methods.",
+      "interpretation": "The repository did not hold procurement channels, fabrication constraints or all learning steps. A local substitution is a change to the tested configuration.",
+      "limits": "Two case settings and one design; no claim of equivalent comparison at population scale.",
+      "context": "localized printer replication",
+      "regions": [
+        "Germany",
+        "Oman"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "rebuilding",
+        "substituting components",
+        "recording failures"
+      ],
+      "methods": [
+        "comparative field builds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "design archive",
+        "public tutorials"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O08",
+      "source_id": "S20261220T1820Z-S06",
+      "locator": "Methods, local interviews",
+      "evidence_kind": "reported-experience",
+      "observation": "Seven local microentrepreneurs interviewed expressed mechanical confidence conditional on detailed drawings and parts lists; researchers describe digital and procurement barriers separately.",
+      "interpretation": "Desired representations, actual skills, available materials and task completion are different evidence fields.",
+      "limits": "Interviewees were potential builders, not seven independently completed builds.",
+      "context": "localized printer replication",
+      "regions": [
+        "Germany",
+        "Oman"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "eliciting requirements",
+        "describing local constraints"
+      ],
+      "methods": [
+        "semi-structured interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "drawings",
+        "part lists"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1820Z-O09",
+      "source_id": "S20261220T1820Z-S07",
+      "locator": "Documentation chapter, audience and maintenance",
+      "evidence_kind": "maintainer-guidance",
+      "observation": "The guide separates source files from audience-specific build and operation documentation, including calibration and maintenance descriptions.",
+      "interpretation": "A project package can serve a maintainer and builder differently; guidance offers checkable dimensions, not a qualification badge.",
+      "limits": "No evidence that the hardware examples were built using this guide.",
+      "context": "research documentation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "hardware reproducibility"
+      ],
+      "activities": [
+        "structuring research documentation"
+      ],
+      "methods": [
+        "practice guidance"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "documentation checklist"
+      ],
+      "signals": [
+        "handoff fidelity",
+        "local resource barriers"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a dated external build using a pinned release, with completion versus abandonment and actual performance checked with or without real-time maintainer help."
+}
