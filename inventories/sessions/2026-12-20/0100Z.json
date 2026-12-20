@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0100Z",
+  "scheduled_for": "2026-12-20T01:00:00Z",
+  "recorded_at": "2026-12-20T01:01:15.939Z",
+  "note_path": "rounds/ongoing/2026-12-20/0100Z.md",
+  "status": "evidence",
+  "question": "Can a closed road-defect request show whether an inspection found the defect, what was repaired, and when?",
+  "queries": [
+    "citizen pothole reports engineering verification reported potholes duplicate NYC 311 audit field inspection closure community original report repaired",
+    "resident 311 pothole complaints official audit inspected no defect found residents closed time NYC Boston Toronto field verification duplicate",
+    "city auditor pothole road repair 311 closed not repaired sampled verified audit pothole service requests"
+  ],
+  "screened": [
+    {
+      "candidate": "NYC 311 FAQ",
+      "reason": "Clear definition of closure timing but no additional observed repair evidence."
+    },
+    {
+      "candidate": "Individual court case",
+      "reason": "Not opened; no personal cases needed for this status comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0100Z-S01",
+      "key": "https://dallascityhall.com/departments/auditor/DCH%20Documents/pdf/Auditor/StreetsPothole.pdf",
+      "url": "https://dallascityhall.com/departments/auditor/DCH%20Documents/pdf/Auditor/StreetsPothole.pdf",
+      "title": "Performance Audit of Street Pothole Repairs and Related Issues",
+      "type": "audit-report",
+      "reporter_role": "City of Dallas Office of the City Auditor",
+      "published": "2003-09-12",
+      "scope_read": "Executive summary, scope and methodology, observed crew work and coding changes",
+      "access_limit": "Historical audit; no evaluation of current city systems",
+      "evidence_chain": "dallas-pothole-audit-395",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0100Z-S02",
+      "key": "https://data.cityofchicago.org/Service-Requests/Reported-cases-of-pot-holes-that-are-open/phe8-scxq/about",
+      "url": "https://data.cityofchicago.org/Service-Requests/Reported-cases-of-pot-holes-that-are-open/phe8-scxq/about",
+      "title": "Reported cases of pot holes that are open",
+      "type": "dataset-documentation",
+      "reporter_role": "City of Chicago data publisher describing the 311 request status fields",
+      "published": null,
+      "scope_read": "Official data portal description, duplicate and completion semantics",
+      "access_limit": "Documented coding only; no row-level audit or resident follow-up",
+      "evidence_chain": "chicago-pothole-status-definition",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0100Z-O01",
+      "source_id": "S20261220T0100Z-S01",
+      "locator": "Executive summary pp. 1–2 and scope p. 3",
+      "evidence_kind": "audit-finding",
+      "observation": "Auditors found that the Dallas system provided overall open, closed and overdue work-order counts for street-work groups, but not comparable performance statistics for individual activities such as potholes repaired.",
+      "interpretation": "An aggregate status count does not establish an individual physical outcome or the actual time to reach it.",
+      "limits": "Audit period 2000–02; no present-day inference.",
+      "context": "Municipal street maintenance",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public-sector operations evaluation"
+      ],
+      "activities": [
+        "resident reporting",
+        "maintenance audit"
+      ],
+      "methods": [
+        "records review",
+        "performance audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Citizen Response Management System"
+      ],
+      "signals": [
+        "mixed units",
+        "timing uncertainty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0100Z-O02",
+      "source_id": "S20261220T0100Z-S01",
+      "locator": "Executive summary and Management Response pp. 15–16",
+      "evidence_kind": "audit-finding",
+      "observation": "Auditors found inconsistent distinction between potholes and larger work between and within districts. Management reported adding distinct codes and providing measurement tools and supervisor training.",
+      "interpretation": "Comparable data may require changes in field operations and definitions, not only a new dashboard.",
+      "limits": "Reported management response; no later independent measurement of increased consistency.",
+      "context": "Municipal street maintenance",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public-sector operations evaluation"
+      ],
+      "activities": [
+        "resident reporting",
+        "maintenance audit"
+      ],
+      "methods": [
+        "field observation",
+        "management response"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Citizen Response Management System"
+      ],
+      "signals": [
+        "classification drift",
+        "training"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0100Z-O03",
+      "source_id": "S20261220T0100Z-S02",
+      "locator": "Dataset description, completion and duplicate status",
+      "evidence_kind": "documented-policy",
+      "observation": "The Chicago portal explains that a reported address can be marked Completed following an inspection that finds no pothole, or finds it already filled. Duplicate requests can be closed separately, while a crew may repair more than one defect on the block.",
+      "interpretation": "Ticket resolution, duplicate linkage and physical repair are different events with potentially many-to-many relationships.",
+      "limits": "Official description, not confirmation of practice in individual records or a prevalence estimate.",
+      "context": "Municipal street maintenance",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public-sector operations evaluation"
+      ],
+      "activities": [
+        "resident reporting",
+        "maintenance audit"
+      ],
+      "methods": [
+        "metadata interpretation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "311 data portal"
+      ],
+      "signals": [
+        "same code different outcomes",
+        "request-versus-defect unit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a public audit comparing status records against independently observed site outcomes and reporting how many could or could not be matched."
+}
