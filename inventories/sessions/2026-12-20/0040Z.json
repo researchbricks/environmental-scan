@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0040Z",
+  "scheduled_for": "2026-12-20T00:40:00Z",
+  "recorded_at": "2026-12-20T00:41:02.770Z",
+  "note_path": "rounds/ongoing/2026-12-20/0040Z.md",
+  "status": "evidence",
+  "question": "What does a label based on a repair note establish about the device's actual fault?",
+  "queries": [
+    "site:iti.org.uk community interpreting practitioner experiences blog stories",
+    "site:fit-ift.org community interpreting field projects experience professional",
+    "site:openrepair.org community repair case studies volunteer notes",
+    "community repair cafes independent researcher diagnosis fault recording research field notes ambiguous problem repair cafe study observation results"
+  ],
+  "screened": [
+    {
+      "candidate": "Open Repair Alliance laptop classification",
+      "url": "https://openrepair.org/open-data/insights/laptops/",
+      "reason": "Related methods from same team, not counted as independent validation."
+    },
+    {
+      "candidate": "Interpreting association results",
+      "reason": "Discovery only; followed the repair venue's better-documented pivot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0040Z-S01",
+      "key": "https://openrepair.org/open-data/insights/printers/",
+      "url": "https://openrepair.org/open-data/insights/printers/",
+      "title": "Insights: Printers",
+      "type": "project-report",
+      "reporter_role": "Open Repair Alliance and Restart Project staff reporting their PrintCat project",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public methods and results, including eligibility, voting, closure and Unknown category",
+      "access_limit": "No independent diagnosis or raw coder-level agreement inspected",
+      "evidence_chain": "open-repair-printcat-printers",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0040Z-S02",
+      "key": "doi:10.1016/j.jclepro.2021.128741",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0959652621029401",
+      "title": "Faults in consumer products are difficult to diagnose, and design is to blame: A user observation study",
+      "type": "research-article",
+      "reporter_role": "Beatriz Pozo Arcos and colleagues, observing consumer diagnostic work",
+      "published": "2021-10-15",
+      "accessed": "2026-12-20",
+      "scope_read": "Abstract, observation design, results §§4.1–4.2 and diagnosis stages",
+      "access_limit": "24 participants, four supplied products; different from the printer corpus and task",
+      "evidence_chain": "pozo-arcos-consumer-diagnosis-2021",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0040Z-O01",
+      "source_id": "S20261220T0040Z-S01",
+      "locator": "Where does the data come from?",
+      "evidence_kind": "documented-workflow",
+      "observation": "987 printer/scanner records were retrieved. 831 had a problem statement and entered text classification; 771 received a winning or adjudicated label by closure.",
+      "interpretation": "A recorded job, a note eligible for classification and a completed classification have different denominators.",
+      "limits": "No independent rerun or verification of actual device faults.",
+      "context": "Community repair data classification",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied repair research"
+      ],
+      "activities": [
+        "repair assessment",
+        "categorization"
+      ],
+      "methods": [
+        "text classification",
+        "volunteer voting",
+        "staff adjudication"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "PrintCat"
+      ],
+      "signals": [
+        "workflow denominator",
+        "review cutoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0040Z-O02",
+      "source_id": "S20261220T0040Z-S01",
+      "locator": "Where does the data come from?",
+      "evidence_kind": "documented-workflow",
+      "observation": "229 records were assigned Unknown because no fault type could be determined from the text. Unfinished votes and absent problem statements were handled separately.",
+      "interpretation": "An affirmative decision that evidence is insufficient is not equivalent to a missing decision or a missing note.",
+      "limits": "Unknown does not show the fault was unknowable at the time or that the repair was unsuccessful.",
+      "context": "Community repair data classification",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied repair research"
+      ],
+      "activities": [
+        "repair assessment",
+        "categorization"
+      ],
+      "methods": [
+        "categorical coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "PrintCat"
+      ],
+      "signals": [
+        "explicit unknown",
+        "missingness"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0040Z-O03",
+      "source_id": "S20261220T0040Z-S02",
+      "locator": "Results §§4.1–4.2",
+      "evidence_kind": "documented-workflow",
+      "observation": "Of 24 participants observed, 17 located the fault and 11 isolated it. Some sessions ended while participants were still searching.",
+      "interpretation": "Retrospective text can conflate a reported symptom, a located area and a confirmed cause; observing the process can document that difference.",
+      "limits": "Small constrained setup. Think-aloud and supplied products differ from volunteered repair-case notes; no shared devices or validation of PrintCat labels.",
+      "context": "Consumer-product diagnostic experiments",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied repair research"
+      ],
+      "activities": [
+        "repair assessment",
+        "categorization"
+      ],
+      "methods": [
+        "think-aloud",
+        "video observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "observational cutoff",
+        "diagnostic stages"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a field case pairing a written fault note with a follow-up diagnosis of that same item, and record disagreements as well as confirmed labels."
+}
