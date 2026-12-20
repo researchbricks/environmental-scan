@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1100Z",
+  "scheduled_for": "2026-12-20T11:00:00Z",
+  "recorded_at": "2026-12-20T11:01:27.552Z",
+  "note_path": "rounds/ongoing/2026-12-20/1100Z.md",
+  "status": "evidence",
+  "question": "What actually changed after reviewers challenged the coverage of an archived field-observation subset?",
+  "queries": [
+    "site:open-research-europe.ec.europa.eu qualitative interviews revised version referee coding themes author response interpretation education",
+    "site:f1000research.com qualitative interviews version 2 revised coding themes response reviewer added changed interpretation education research methods",
+    "site:elifesciences.org reviewed preprint version changes behavioral ecology field observation reviewer alternative interpretation scoring author response",
+    "\"10.7554/eLife.105411.1\" chimpanzee aging nut cracking version 1",
+    "\"10.7554/eLife.105411.2\" chimpanzee aging field season archives ecology nut cracking version 2",
+    "F1000 14-1299 v2 v3 teacher digital literacy Indonesia Aliyyah review text abstract",
+    "\"105411v1.pdf\" \"coula\" Howard-Spink",
+    "\"105411.1\" \"coula\" Howard Spink \"Results\" Bossou",
+    "\"Old age variably impacts\" Howard-Spink chimpanzee biorxiv original coula results"
+  ],
+  "screened": [
+    {
+      "candidate": "eLife v1 HTML",
+      "url": "https://elifesciences.org/reviewed-preprints/105411v1",
+      "reason": "Client challenge on direct read; used the public original bioRxiv PDF instead, not assumed identical to eLife v1."
+    },
+    {
+      "candidate": "F1000Research forest access comparison",
+      "url": "https://f1000research.com/articles/15-51/v1",
+      "reason": "Direct v1 and v2 reads did not open; no verified before/after contrast."
+    },
+    {
+      "candidate": "F1000Research Indonesia digital literacy",
+      "url": "https://f1000research.com/articles/14-1299/v1",
+      "reason": "Candidate for education comparator; surfaced version-specific abstracts and responses but not compared here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1100Z-S01",
+      "key": "https://www.biorxiv.org/content/10.1101/2024.11.25.625128v1",
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.25.625128v1",
+      "title": "bioRxiv version 1 (Howard-Spink et al.): Old age variably impacts chimpanzee engagement and efficiency in stone tool use",
+      "type": "preprint manuscript version",
+      "reporter_role": "Elliot Howard-Spink and collaborators",
+      "published": "2024-11-25",
+      "accessed": "2026-12-20",
+      "scope_read": "Version 1 PDF Results §§2.5–2.6, Figure 5 and Discussion; public PDF text.",
+      "access_limit": "Pre-review manuscript; one species had no matched longitudinal series.",
+      "evidence_chain": "howard-spink-bossou-aging-video-archive",
+      "related_ids": [
+        "S20261220T1100Z-S02",
+        "S20261220T1100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1100Z-S02",
+      "key": "doi:10.7554/elife.105411.2",
+      "url": "https://elifesciences.org/reviewed-preprints/105411.pdf",
+      "title": "Old age variably impacts chimpanzee engagement and efficiency in stone tool use, reviewed preprint v2",
+      "type": "reviewed preprint with reviews and author response",
+      "reporter_role": "Howard-Spink and collaborators; public eLife reviewers for review text",
+      "published": "2025-06-06",
+      "accessed": "2026-12-20",
+      "scope_read": "v2 PDF methods, pp. 33–38 public reviewer reports and author response; compared to original and final.",
+      "access_limit": "v1 eLife HTML blocked by client challenge; used earlier bioRxiv v1 for direct pre-review text. No raw archive reviewed.",
+      "evidence_chain": "howard-spink-bossou-aging-video-archive",
+      "related_ids": [
+        "S20261220T1100Z-S01",
+        "S20261220T1100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1100Z-S03",
+      "key": "doi:10.7554/elife.105411",
+      "url": "https://elifesciences.org/articles/105411",
+      "title": "Old age variably impacts chimpanzee engagement and efficiency in stone tool use, version of record",
+      "type": "journal version of record",
+      "reporter_role": "Howard-Spink and collaborators",
+      "published": "2025-07-15",
+      "accessed": "2026-12-20",
+      "scope_read": "eLife version of record Results, Discussion limitations, Methods and Appendices 3–4.",
+      "access_limit": "Single site, five focal older individuals; no long-term comparison cohort for efficiency and no measurements for several confounds.",
+      "evidence_chain": "howard-spink-bossou-aging-video-archive",
+      "related_ids": [
+        "S20261220T1100Z-S01",
+        "S20261220T1100Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1100Z-O01",
+      "source_id": "S20261220T1100Z-S01",
+      "locator": "Results §§2.5–2.6 and Figure 5",
+      "evidence_kind": "archived pre-review manuscript",
+      "observation": "The original bioRxiv manuscript modelled only 1,538 oil-palm nuts over time, but gave 63 coula nuts from 2011 their own main-text Results subsection and comparison figure. Of three focal animals observed cracking coula nuts, only one was also observed cracking oil-palm nuts in that same season.",
+      "interpretation": "Limited temporal coverage was already recognized in the analysis, while the article structure still gave the one-season result prominence.",
+      "limits": "Earlier preprint, not assumed byte-identical to eLife's first reviewed version.",
+      "context": "Bossou long-term observational video archive and public eLife review",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational field research",
+        "archive reuse",
+        "open peer review"
+      ],
+      "activities": [
+        "selecting evidence",
+        "reporting results"
+      ],
+      "methods": [
+        "version comparison",
+        "longitudinal video coding"
+      ],
+      "frameworks_or_combinations": [
+        "archival sampling plus longitudinal comparison"
+      ],
+      "tools": [],
+      "signals": [
+        "source version",
+        "coverage boundary"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1100Z-O02",
+      "source_id": "S20261220T1100Z-S02",
+      "locator": "Public review pp. 34–36; author response pp. 36–38",
+      "evidence_kind": "reviewer objection, author's documented revision and reviewer follow-up",
+      "observation": "A reviewer challenged interpreting single-season coula data as change over time and noted possible variation in nut characteristics, grip and tool size. The reply explicitly moved the coula results to the supplement and expanded the limitations; reviewer follow-up confirmed the relocation and noted that grip and stone size could not be included.",
+      "interpretation": "The reviews changed reporting scope and the visible limits of the explanation; they do not establish altered raw codes or a reversed headline claim.",
+      "limits": "No new measurements of the alternative factors, and the same authors and archive underlie both manuscripts.",
+      "context": "Bossou long-term observational video archive and public eLife review",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational field research",
+        "archive reuse",
+        "open peer review"
+      ],
+      "activities": [
+        "reviewing",
+        "responding to critique",
+        "tracking revisions"
+      ],
+      "methods": [
+        "public peer review",
+        "version comparison"
+      ],
+      "frameworks_or_combinations": [
+        "archival sampling plus longitudinal comparison"
+      ],
+      "tools": [],
+      "signals": [
+        "source version",
+        "coverage boundary"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1100Z-O03",
+      "source_id": "S20261220T1100Z-S03",
+      "locator": "Discussion, Limitations; Methods, attendance; Appendices 3–4",
+      "evidence_kind": "published text and scope of comparator",
+      "observation": "The version of record keeps the copious coula analysis in Appendix 3 and still mentions the 2011 example and attached Video 2 in the discussion. The younger cohort was an attendance comparator, not a long-term tool-use-efficiency control; authors say only one younger adult was present throughout. The final discussion describes several ecological and individual alternatives but does not measure them all.",
+      "interpretation": "Moving an analysis does not mean suppressing all mention or resolving the confound. A comparator is specific to the endpoint for which it was observed.",
+      "limits": "Five focal older individuals at one site; selected seasons and video coverage constrain applicability; no independent raw-data or code audit.",
+      "context": "Bossou long-term observational video archive and public eLife review",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational field research",
+        "archive reuse",
+        "open peer review"
+      ],
+      "activities": [
+        "documenting limitations",
+        "defining comparators"
+      ],
+      "methods": [
+        "archival video observation",
+        "within-individual comparison"
+      ],
+      "frameworks_or_combinations": [
+        "archival sampling plus longitudinal comparison"
+      ],
+      "tools": [
+        "BORIS",
+        "R"
+      ],
+      "signals": [
+        "source version",
+        "coverage boundary"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a non-field comparator where the review trail explicitly replaces a contested interpretation or code, rather than only narrowing reporting; compare actual versions and the author reply."
+}
