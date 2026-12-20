@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0550Z",
+  "scheduled_for": "2026-12-20T05:50:00Z",
+  "recorded_at": "2026-12-20T05:50:56.854Z",
+  "note_path": "rounds/ongoing/2026-12-20/0550Z.md",
+  "status": "evidence",
+  "question": "When a performance record is considered complete, what does the next practitioner use, supplement, or replace?",
+  "queries": [
+    "theatre stage management prompt book handover replacement annotated remount oral handover archive case study reuse stage manager",
+    "dance restaging notation rehearsal reconstruction archive score video insufficient dancer transmission reconstructed case primary research",
+    "dance reconstruction staging archival notation sole score video oral interview dancer reconstruction case study primary not enough"
+  ],
+  "screened": [
+    {
+      "candidate": "Shakespeare’s Globe archive catalogue",
+      "url": "https://archive.shakespearesglobe.com/calmview/Record.aspx?id=GB+3316+SGT%2FTHTR%2FSM%2F2%2F2019-2020%2FSWI&src=CalmView.Catalog",
+      "reason": "Inventory shows a deposited version; does not by itself establish downstream use."
+    },
+    {
+      "candidate": "Central Washington University prompt-book presentation",
+      "url": "https://digitalcommons.cwu.edu/source/2014/oralpresentations/88/",
+      "reason": "States intended sufficiency; no observed substitute or remount outcome in the public abstract."
+    },
+    {
+      "candidate": "Native Gardens cover, already registered",
+      "url": "https://mrtbackstage.wordpress.com/2018/10/26/cohort-report-what-is-a-prompt-book/",
+      "reason": "The recipient’s script-plus-video use and five shows already recorded in S20261219T2010Z-O01; not recounted. The separate Murder for Two nonuse case is new."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0550Z-S02",
+      "key": "https://dance-usa.s3.amazonaws.com/page_uploads/DocumentingDance.pdf",
+      "url": "https://dance-usa.s3.amazonaws.com/page_uploads/DocumentingDance.pdf",
+      "title": "Documenting Dance: A Practical Guide, Steps of Silence case",
+      "type": "professional preservation case report",
+      "reporter_role": "Dance Heritage Coalition reporting Ohio State University and Repertory Dance Theatre documentation and restaging",
+      "published": "2006",
+      "accessed": "2026-12-20",
+      "scope_read": "Publication front matter and case section on Steps of Silence, pp. 50–51, separating versions and re-documentation",
+      "access_limit": "Did not inspect underlying media, compare choreography independently or verify the planned educational distribution",
+      "evidence_chain": "dhc-2006-steps-of-silence-remount",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0550Z-O02",
+      "source_id": "S20261219T2010Z-S01",
+      "locator": "Q&A on Milwaukee-to-MRT Murder for Two",
+      "evidence_kind": "reported nonuse",
+      "observation": "The MRT manager said the previous venue's prompt book was not used. Director and cast occasionally recalled the earlier production, but MRT created a new book from scratch for the new space.",
+      "interpretation": "Reusing someone's knowledge and reusing their artifact are different. A new operating context may make a new record reasonable.",
+      "limits": "A stage manager's account, not proof the old book was unfindable, inaccurate, or never consulted by anyone else.",
+      "context": "Same work in a different venue, with continuing collaborators",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based inquiry",
+        "documentation and reuse"
+      ],
+      "activities": [
+        "handover",
+        "reconstructing practice"
+      ],
+      "methods": [
+        "practitioner interview",
+        "context comparison"
+      ],
+      "frameworks_or_combinations": [
+        "production document + practitioner experience"
+      ],
+      "tools": [
+        "local prompt book",
+        "practitioner recollections"
+      ],
+      "signals": [
+        "nonuse",
+        "new venue adaptation"
+      ],
+      "technology_maturity": "in-use materials",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0550Z-O03",
+      "source_id": "S20261220T0550Z-S02",
+      "locator": "Steps of Silence case, pp. 50–51",
+      "evidence_kind": "reported reuse and re-documentation",
+      "observation": "For the 2004 remount, Mockabee compared a 1970 film missing the opening minutes with a notation score from the 1975 revival. Original cast members were interviewed; motion capture documented selected passages where partnering or camera angle obscured detail.",
+      "interpretation": "A record from a later revival can be useful without being contemporary with the earlier performance. New capture documents the reconstruction, not recovered original footage.",
+      "limits": "Professional account of an actual remount, not independent comparison to the 1968 performance or proof of educational DVD uptake.",
+      "context": "Dance restaging using sources from several production years",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based inquiry",
+        "documentation and reuse"
+      ],
+      "activities": [
+        "handover",
+        "reconstructing practice"
+      ],
+      "methods": [
+        "archival source comparison",
+        "interview",
+        "re-documentation"
+      ],
+      "frameworks_or_combinations": [
+        "archival comparison + practitioner reconstruction"
+      ],
+      "tools": [
+        "film",
+        "Labanotation",
+        "motion capture"
+      ],
+      "signals": [
+        "complementary records",
+        "coverage gap"
+      ],
+      "technology_maturity": "in-use materials",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an independent restaging or reconstruction with the receiver marking which details are source-supported, inferred or deliberately changed, and a recipient describing why an apparently complete archive was not used."
+}
