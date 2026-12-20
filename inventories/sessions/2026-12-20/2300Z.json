@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2300Z",
+  "scheduled_for": "2026-12-20T23:00:00Z",
+  "recorded_at": "2026-12-20T23:02:43.459Z",
+  "note_path": "rounds/ongoing/2026-12-20/2300Z.md",
+  "status": "evidence",
+  "question": "How does an amateur network’s candidate hypothesis become an authoritative entry, and can another team observe promotion, non-promotion and subsequent reuse directly?",
+  "queries": [
+    "Brasil astronomia amadora associação boletim observação oficinas notícias 2025 2026",
+    "Brasil relojoaria profissionais associação cursos boletim histórias 2025 2026",
+    "Brasil tradutores associação revista práticas profissionais oficina boletim 2025 2026",
+    "Brasil aquários públicos associação educadores revista experiências 2025 2026",
+    "BRAMON cinco chuvas estabelecidas Meteor Data Center 21 outubro 2026 nomes catálogo IAU",
+    "site:bramonmeteor.org \"oficializadas\" chuvas 2026 BRAMON MDC dados dupla estação",
+    "IAU Meteor Data Center status established Working List criteria shower sample amateur archive rejected validation 2026",
+    "BRAMON new meteor showers 2017 data multiple stations method uncertainties Meteoroids research",
+    "BRAMON meteor shower discovery 2017 list 10 shows 2018 2026 915 DNO 842 CRN 798 ACD 803 LSA BRAMON",
+    "site:bramonmeteor.org \"radiantes descobertos\" códigos IAU meteoros BRAMON 2017",
+    "site:iaumdc.astro.sk BRAMON \"by\" meteor showers author Pavão Campos 2026 database",
+    "BRAMON southern hemisphere meteor shower research \"first\" 2017 multi-station database Brazilians meteor showers publication",
+    "Brasil astronomia amadora REA BRAMON RAS boletim observação projetos 2025 2026 colaboração",
+    "Abot tradutores associação revista práticas profissionais oficina boletim 2025 Brasil",
+    "Brasil relojoeiros revista oficina associação notícias 2025 restauração",
+    "site:iaumdc.astro.sk October 2026 fifty established showers BRAMON 20 October 2026 Brazilian Brazil",
+    "site:bramonmeteor.org 2026 October 5 showers independent observers BRAMON published paper catalog meteor shower nominations",
+    "CBET 5765 October 2026 59 meteor showers IAU BRAMON names",
+    "BRAMON discovery meteor shower 2017 Basilio Pavão 2022 analysis publication southern hemisphere meteor showers MNRAS",
+    "IAU MDC 798 ACD 797 EGR meteor shower database status established August Caelids epsilon Gruids iaumdc",
+    "Jenniskens 2023 798 ACD Aug Caelids CAMS 2826 797 EGR Jenniskens full paper pp",
+    "site:nao.ac.jp/new-info/meteor/table-code.html \"00798\" \"202610\" August Caelids",
+    "\"Identification of two new meteor showers\" \"797\" \"798\" WGN 2019 Trindade PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "Portuguese translation, watch repair and aquarium education venues",
+      "reason": "Pre-question venue search; astronomy network opened first and presented a concrete candidate-status contrast."
+    },
+    {
+      "candidate": "Full CBET announcement and actual orbital lookup table",
+      "reason": "Public official changelog and Working Group’s own report and registry rows inspected; linked CSV or raw candidate file not available through relevant public reader route."
+    },
+    {
+      "candidate": "All five BRAMON promotions",
+      "reason": "Release did not provide codes; do not infer entire set from an unverified symbol legend or string intersection. ACD directly traced, EGR verified as contrast."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2300Z-S01",
+      "key": "https://www.bramonmeteor.org/novidades/historico-bramon-tem-5-chuvas-de-meteoros-oficializadas-no-mdc",
+      "url": "https://www.bramonmeteor.org/novidades/historico-bramon-tem-5-chuvas-de-meteoros-oficializadas-no-mdc",
+      "title": "Histórico: BRAMON tem 5 chuvas de meteoros oficializadas como estabelecidas no MDC",
+      "type": "citizen-science network announcement",
+      "reporter_role": "BRAMON spokesperson and project communications",
+      "published": "2026-10-21",
+      "accessed": "2026-12-20",
+      "scope_read": "Announcement, described independent confirmation and stated plan to publish identifiers",
+      "access_limit": "Announces five but does not supply their codes here; promotional language not treated as physical permanence or full verification.",
+      "evidence_chain": "bramon-2026-establishment-claim",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2300Z-S02",
+      "key": "https://www.bramonmeteor.org/producao/literatura/identification-of-two-new-meteor-showers-797-egr-and-798-acd",
+      "url": "https://www.bramonmeteor.org/producao/literatura/identification-of-two-new-meteor-showers-797-egr-and-798-acd",
+      "title": "Identification of two new meteor showers: #797 EGR and #798 ACD",
+      "type": "source network literature abstract",
+      "reporter_role": "BRAMON reporting de Sousa Trindade and colleagues’ work",
+      "published": "2020-10-04 page; underlying paper cited 2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Original report summary and the observation counts per year and data sources",
+      "access_limit": "Underlying ADS route redirected; no reconstruction of raw observations, orbit tests or membership validity.",
+      "evidence_chain": "bramon-egr-acd-original",
+      "related_ids": [
+        "S20261220T2300Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T2300Z-S03",
+      "key": "https://iaumdc.astro.sk/shower_status_criteria",
+      "url": "https://iaumdc.astro.sk/shower_status_criteria",
+      "title": "Shower Status Criteria",
+      "type": "registry governance documentation",
+      "reporter_role": "IAU Meteor Data Center and Working Group",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Mandatory criteria, optional evidence and stages of nomination and approval",
+      "access_limit": "Public rules, not case-specific explanations or direct proof of threshold application.",
+      "evidence_chain": "iau-shower-status-governance",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2300Z-S04",
+      "key": "https://www.emeteornews.net/2026/10/27/establishing-new-meteor-showers-procedure-and-results/",
+      "url": "https://www.emeteornews.net/2026/10/27/establishing-new-meteor-showers-procedure-and-results/",
+      "title": "Establishing new meteor showers: Procedure and results",
+      "type": "reviewers’ primary decision account",
+      "reporter_role": "Gulchehra Kokhirova and IAU Working Group colleagues",
+      "published": "2026-10-27",
+      "accessed": "2026-12-20",
+      "scope_read": "Evaluation funnel, named postponements, approved list and bibliographic record of CBET",
+      "access_limit": "Describes the review from its own participants; exact reasons not given for every case.",
+      "evidence_chain": "iau-2026-establishment-batch",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2300Z-S05",
+      "key": "https://iaumdc.astro.sk/webpagestatus",
+      "url": "https://iaumdc.astro.sk/webpagestatus",
+      "title": "Webpage Status",
+      "type": "custodian version and change log",
+      "reporter_role": "IAU Meteor Data Center maintainers",
+      "published": "rolling",
+      "accessed": "2026-12-20",
+      "scope_read": "April misclassification and duplicate handling; October approval and database update dates",
+      "access_limit": "Public log describes changes, not all prior record states or independent replication.",
+      "evidence_chain": "iau-2026-establishment-batch",
+      "related_ids": [
+        "S20261220T2300Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T2300Z-S06",
+      "key": "https://iaumdc.astro.sk/shower/724",
+      "url": "https://iaumdc.astro.sk/shower/724",
+      "title": "00798 / ACD / August Caelids",
+      "type": "operational registry entry",
+      "reporter_role": "IAU Meteor Data Center curators",
+      "published": "current retrieved record",
+      "accessed": "2026-12-20",
+      "scope_read": "Established status; numbered solutions and source references",
+      "access_limit": "One linked lookup file route could not be opened; sample overlap and author independence not re-tested.",
+      "evidence_chain": "iau-acd-working-to-established",
+      "related_ids": [
+        "S20261220T2300Z-S02",
+        "S20261220T2300Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T2300Z-S07",
+      "key": "https://iaumdc.astro.sk/shower/723",
+      "url": "https://iaumdc.astro.sk/shower/723",
+      "title": "00797 / EGR / epsilon-Gruids",
+      "type": "operational registry entry",
+      "reporter_role": "IAU Meteor Data Center curators",
+      "published": "current retrieved record",
+      "accessed": "2026-12-20",
+      "scope_read": "Working status; two numbered records and reference chain",
+      "access_limit": "No explanation for its current status inferred; it is not shown among the nine voted postponements listed in S04.",
+      "evidence_chain": "iau-egr-working-record",
+      "related_ids": [
+        "S20261220T2300Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T2300Z-S08",
+      "key": "https://www.nao.ac.jp/new-info/meteor/table-code.html",
+      "url": "https://www.nao.ac.jp/new-info/meteor/table-code.html",
+      "title": "流星群の和名一覧（略符順）",
+      "type": "downstream localised registry",
+      "reporter_role": "National Astronomical Observatory of Japan",
+      "published": "2026-11-05 update",
+      "accessed": "2026-12-20",
+      "scope_read": "Japanese names table and same IAU ID for ACD, with 202610 note",
+      "access_limit": "Secondary use of official classification, not a second scientific detection or continued maintenance proof.",
+      "evidence_chain": "naoj-iau-classification-reuse",
+      "related_ids": [
+        "S20261220T2300Z-S06"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2300Z-O01",
+      "source_id": "S20261220T2300Z-S01",
+      "locator": "Announcement and next steps",
+      "evidence_kind": "contributor claim",
+      "observation": "BRAMON says five radiants discovered by its network were promoted after others produced compatible observations. At publication it did not enumerate the five codes in this article.",
+      "interpretation": "A contributor’s release can describe a meaningful status change without publishing a fully cross-checkable mapping of every item.",
+      "limits": "Verified one specific original claim in this pass, not all five or all claims of independent reuse.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "citizen science and archival observation"
+      ],
+      "activities": [
+        "announcement review",
+        "independence check"
+      ],
+      "methods": [
+        "public statement comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "network website"
+      ],
+      "signals": [
+        "reported success",
+        "partial verification"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2300Z-O02",
+      "source_id": "S20261220T2300Z-S02",
+      "locator": "Original candidate pair, observation summary",
+      "evidence_kind": "firsthand original research summary",
+      "observation": "The network presented both EGR and ACD as discoveries. It gives dated detections across multiple years and reports some contributions from the EDMOND archive as well as its own.",
+      "interpretation": "Re-using an existing archive is a different provenance relation from an independent group producing a compatible solution later.",
+      "limits": "Does not establish all detector observations were independent, or a detection-rate comparison between the candidates.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "citizen science and archival observation"
+      ],
+      "activities": [
+        "candidate development",
+        "archive reuse"
+      ],
+      "methods": [
+        "multi-year observation",
+        "cross-catalogue comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BRAMON",
+        "EDMOND"
+      ],
+      "signals": [
+        "documented research workflow"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2300Z-O03",
+      "source_id": "S20261220T2300Z-S03",
+      "locator": "C1–C4 and nomination stages",
+      "evidence_kind": "documented evaluation criteria",
+      "observation": "The custodian sets mandatory criteria for independent groups, member counts and support against coincidental matches. A supported source-body explanation is optional rather than required. The rules distinguish nomination, approval and the established list.",
+      "interpretation": "Independent evidence, sufficient sample and an explanation can have different admission roles, recorded explicitly rather than collapsed into confidence.",
+      "limits": "No independent audit of implementation or threshold rationale in the two example cases.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research governance and documentation"
+      ],
+      "activities": [
+        "criteria definition",
+        "evidence acceptance"
+      ],
+      "methods": [
+        "nomenclature governance",
+        "independent confirmation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Shower Database"
+      ],
+      "signals": [
+        "documented decision process"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2300Z-O04",
+      "source_id": "S20261220T2300Z-S04",
+      "locator": "May 2026 cohort through working group and Commission decision",
+      "evidence_kind": "primary process account",
+      "observation": "Starting from 152 meeting essential criteria, staff selected 85. They identified 12 inconsistencies between tables and means and six other problematic solutions. After another case entered, the working group considered 68, approved 59 and postponed nine. The Commission subsequently adopted the 59, including ACD.",
+      "interpretation": "Automatic criteria screening, scrutiny of inconsistent artifacts and human evaluation are separate gates, and postponement is not rejection or deletion.",
+      "limits": "Programme account, not independent review; reasons are not supplied for every candidate outside the evaluated set.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research governance and documentation"
+      ],
+      "activities": [
+        "review funnel",
+        "voting",
+        "decision logging"
+      ],
+      "methods": [
+        "eligibility screening",
+        "expert judgement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "lookup tables",
+        "IAU voting process"
+      ],
+      "signals": [
+        "documented filtering",
+        "deferred cases"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2300Z-O05",
+      "source_id": "S20261220T2300Z-S05",
+      "locator": "April and October 2026 entries",
+      "evidence_kind": "official change log",
+      "observation": "The maintainers record one misclassified solution moved to another identifier and a reported duplicate solution moved under a different entry. In October they distinguish the Commission’s approval on the 13th from the database update on the 20th.",
+      "interpretation": "Relinking evidence, recording a duplicate and changing classification status are different updates; decision date and release date need not coincide.",
+      "limits": "Read logged examples rather than old data exports; no independent record-level reclassification conducted.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research governance and documentation"
+      ],
+      "activities": [
+        "status history",
+        "deduplication",
+        "publication"
+      ],
+      "methods": [
+        "append-only date log",
+        "identifier correction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Shower Database changelog"
+      ],
+      "signals": [
+        "observed correction",
+        "dated release"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2300Z-O06",
+      "source_id": "S20261220T2300Z-S06",
+      "locator": "ACD registry, solutions and references",
+      "evidence_kind": "official decision artifact",
+      "observation": "The ACD entry is marked Established, includes a 23-member original cited solution, and a later referenced solution with 2,826. The two remain available as separate rows rather than a single merged mean.",
+      "interpretation": "A durable identifier can preserve source-level estimates and record an acceptance decision. Treat a larger later cohort as supporting evidence, not necessarily a corrected version of the older value.",
+      "limits": "Underlying lookup CSV route blocked; no row-level comparison or estimate of overlap.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research governance and documentation"
+      ],
+      "activities": [
+        "version inspection",
+        "evidence linkage"
+      ],
+      "methods": [
+        "comparison of numbered solutions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "IAU MDC registry"
+      ],
+      "signals": [
+        "verified promotion",
+        "separate evidence rows"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2300Z-O07",
+      "source_id": "S20261220T2300Z-S07",
+      "locator": "EGR registry, same discovery report comparator",
+      "evidence_kind": "official contrasting record",
+      "observation": "EGR, originally published in the same candidate report, has a Working label and two listed solutions with 12 and 66 members.",
+      "interpretation": "Two sources or an assigned identifier are not sufficient to infer current establishment.",
+      "limits": "No verified reason for not establishing this entry and no finding that it was among the nine explicitly deferred cases.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research governance and documentation"
+      ],
+      "activities": [
+        "negative case",
+        "status verification"
+      ],
+      "methods": [
+        "pairwise registry inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "IAU MDC registry"
+      ],
+      "signals": [
+        "documented contrast",
+        "reason not reported"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2300Z-O08",
+      "source_id": "S20261220T2300Z-S08",
+      "locator": "November table, 00798 row",
+      "evidence_kind": "verified downstream publication",
+      "observation": "The Japanese observatory publishes a localised name for the ACD item under the same IAU number and code and marks the October 2026 batch in its updated established-shower table.",
+      "interpretation": "This is a specific verified recipient publication, not evidence that the recipient made the original observation or conducted an independent confirmation.",
+      "limits": "No future maintenance commitment, private use metrics or exact observation reanalysis obtained.",
+      "context": "Amateur and professional observational astronomy: candidate, review, status and reuse",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "research_types": [
+        "research governance and documentation"
+      ],
+      "activities": [
+        "localisation",
+        "recipient reuse"
+      ],
+      "methods": [
+        "identifier preservation",
+        "regional publication"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Japanese meteor-shower nomenclature table"
+      ],
+      "signals": [
+        "documented downstream reuse"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek one individually explained disputed candidate where the registry links an obsolete or erroneous solution, reason for non-acceptance, and a later submitter’s independent correction."
+}
