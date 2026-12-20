@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0030Z",
+  "scheduled_for": "2026-12-20T00:30:00Z",
+  "recorded_at": "2026-12-20T00:31:27.911Z",
+  "note_path": "rounds/ongoing/2026-12-20/0030Z.md",
+  "status": "evidence",
+  "question": "How are incomplete time-use diaries handled differently during collection, primary analyses and sensitivity checks?",
+  "queries": [
+    "social science longitudinal survey excluded main analysis included sensitivity analysis proxy respondents self interviews survey nonresponse different outcome official study",
+    "time use diary incomplete excluded primary analysis included sensitivity analysis survey incomplete diaries official research",
+    "household survey proxy respondents included sensitivity analysis excluded primary cognitive self report labor statistics education study open data"
+  ],
+  "screened": [
+    "UN Statistics guidance and general diary materials were discovery, not empirical examples. Studies of proxy respondents were not used because the concrete thread here is incomplete time-use diaries. No respondent data inspected."
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0030Z-S01",
+      "key": "https://pure.manchester.ac.uk/ws/portalfiles/portal/261206826/FULL_TEXT.PDF",
+      "url": "https://pure.manchester.ac.uk/ws/portalfiles/portal/261206826/FULL_TEXT.PDF",
+      "title": "The Identification, Measurement and Consequences of Informal Caregiving",
+      "type": "thesis",
+      "reporter_role": "Sean G. Urwin, doctoral researcher conducting a secondary analysis",
+      "published": "2021",
+      "scope_read": "Title page, chapter 6 sample restrictions, sensitivity analyses and results; Figure 6.3 and Table 6.5 passages",
+      "access_limit": "One chapter, outcomes from a specific UK survey; document reports multiple samples and weight-related exclusions",
+      "evidence_chain": "urwin-time-use-diary-sensitivity-2021",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0030Z-S02",
+      "key": "https://iariw.org/wp-content/uploads/2021/08/TheONSOnlineTimeUseSurvey_paper.pdf",
+      "url": "https://iariw.org/wp-content/uploads/2021/08/TheONSOnlineTimeUseSurvey_paper.pdf",
+      "title": "The ONS Online Time Use Survey: Creating a Feasible Platform for 21st Century Time Use Data Collection",
+      "type": "conference-paper",
+      "reporter_role": "Susannah East and colleagues, Office for National Statistics survey team",
+      "published": "2021-08",
+      "scope_read": "Conference paper title, user testing and gaps, incentive and operational pilot passages",
+      "access_limit": "Team report; no isolated effect of one interface change; different collection from thesis dataset",
+      "evidence_chain": "ons-otus-platform-2021",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0030Z-O01",
+      "source_id": "S20261220T0030Z-S01",
+      "locator": "Chapter 6 §§6.3.3–6.3.4",
+      "evidence_kind": "documented-workflow",
+      "observation": "From 9,627 adult diaries with a wellbeing component, the chapter's rule of at most 90 missing minutes of time-use or wellbeing information yielded 6,317 diaries at the stated filtering stage after four zero-weight diaries were dropped. Additional sample definitions separately considered extreme recorded sleep values and diary-slot completeness.",
+      "interpretation": "Report both the diary denominator and person denominator, and identify which filter belongs to each estimate.",
+      "limits": "The initial corpus is already an adult wellbeing subset; the reported 6,317 stage is not every later model's denominator.",
+      "context": "UK time-use survey research",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "social science"
+      ],
+      "activities": [
+        "diary collection",
+        "sample definition"
+      ],
+      "methods": [
+        "secondary data analysis",
+        "eligibility screening"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "time-use diary"
+      ],
+      "signals": [
+        "sample filters",
+        "diary versus person"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0030Z-O02",
+      "source_id": "S20261220T0030Z-S01",
+      "locator": "Chapter 6 §6.4.3, Fig. 6.3",
+      "evidence_kind": "documented-workflow",
+      "observation": "The analysis reintroduced diaries in ten-minute increments of allowable incompleteness. The estimated comparison changed as the rule was relaxed; confidence intervals crossed zero across the reported thresholds.",
+      "interpretation": "Useful rejected-for-primary records can quantify sensitivity to the rule rather than being silently discarded or assumed equivalent.",
+      "limits": "No proof missingness is ignorable or that relaxing the rule gave a truer answer.",
+      "context": "UK time-use survey research",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "social science"
+      ],
+      "activities": [
+        "diary collection",
+        "sample definition"
+      ],
+      "methods": [
+        "sensitivity analysis",
+        "threshold comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "time-use diary"
+      ],
+      "signals": [
+        "reinstated records",
+        "uncertainty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0030Z-O03",
+      "source_id": "S20261220T0030Z-S02",
+      "locator": "Sections 3.1 and pilot incentive discussion",
+      "evidence_kind": "documented-workflow",
+      "observation": "The online diary tool required 23 hours recorded and exposed gaps with timeline messages. Incentive eligibility was linked to individual diary days, even if the separate demographic questionnaire was unfilled; some respondents were unclear whether they had formally submitted after entering 23 hours.",
+      "interpretation": "Coverage, submit state and incentive eligibility may diverge. User testing can expose the mismatch before analysts attribute it to participant disengagement.",
+      "limits": "Reported testing and pilot experience do not establish which entries were later retained or how much the interface change increased usable diaries.",
+      "context": "UK time-use survey research",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology",
+        "social science"
+      ],
+      "activities": [
+        "diary collection",
+        "sample definition"
+      ],
+      "methods": [
+        "iterative user testing",
+        "pilot survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "online timeline diary"
+      ],
+      "signals": [
+        "submission ambiguity",
+        "component-level completion"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a documented export or validation workflow that exposes the same record as received, rejected for one calculation and retained for another, preferably outside survey and ecology cases."
+}
