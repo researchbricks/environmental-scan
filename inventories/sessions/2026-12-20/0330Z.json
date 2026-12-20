@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0330Z",
+  "scheduled_for": "2026-12-20T03:30:00Z",
+  "recorded_at": "2026-12-20T03:30:43.124Z",
+  "note_path": "rounds/ongoing/2026-12-20/0330Z.md",
+  "status": "evidence",
+  "question": "How have researchers documented temperature record joins when measuring sites or instruments changed, with and without original overlap?",
+  "queries": [
+    "weather station move parallel temperature measurement sensor relocation documented experiment 2 meters micro site station site change homogenization observed data paired",
+    "parallel measurement weather station relocation old new site documented temperature difference case study metadata station move Met office BOM DWD"
+  ],
+  "screened": [
+    {
+      "candidate": "ACORN-SAT methods and FAQs",
+      "url": "https://www.bom.gov.au/climate/data/acorn-sat/",
+      "reason": "Read alongside historical Deniliquin adjustment table; same programme, not an independent test."
+    },
+    {
+      "candidate": "KNMI De Bilt homogenisation report",
+      "url": "https://cdn.knmi.nl/system/downloads/files/000/000/033/original/TR_homogeniseren_dag.pdf",
+      "reason": "Additional reference-station reconstruction example; not counted without reading its comparisons."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0330Z-S01",
+      "key": "https://www.bom.gov.au/climate/data/acorn-sat/documents/station-adjustment-summary-Deniliquin.pdf",
+      "url": "https://www.bom.gov.au/climate/data/acorn-sat/documents/station-adjustment-summary-Deniliquin.pdf",
+      "title": "Deniliquin station temperature adjustments",
+      "type": "meteorological agency case report",
+      "reporter_role": "Australian Bureau of Meteorology ACORN-SAT researchers, documenting their own adjustments",
+      "published": "2014",
+      "accessed": "2026-12-20",
+      "scope_read": "Both PDF pages, site timeline, adjustment table, comparator metadata and linked current FAQ section",
+      "access_limit": "Worked example from a previous ACORN-SAT version; published raw and adjusted charts not recalculated",
+      "evidence_chain": "bom-deniliquin-weather-record-overlap",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0330Z-S02",
+      "key": "doi:10.1016/j.uclim.2018.12.012",
+      "url": "https://www.climatology.uni-mainz.de/files/2019/01/Dienst_2019_UC.pdf",
+      "title": "Detection and elimination of UHI effects in long temperature records from villages – a case study from Tivissa, Spain",
+      "type": "journal article",
+      "reporter_role": "Dienst, Lindén, Saladie and Esper, climate/geography researchers",
+      "published": "2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Abstract, case methods, station history, results and comparative figures 6–7",
+      "access_limit": "Single village under modern remeasurement; old built environment not recreated; analyses not reproduced",
+      "evidence_chain": "dienst-tivissa-collocated-historical-sites",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0330Z-O01",
+      "source_id": "S20261220T0330Z-S01",
+      "research_types": [
+        "observational research",
+        "historical reconstruction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "measurement",
+        "data quality",
+        "time-series curation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Site timeline item 6 and table: 3 June 1997",
+      "evidence_kind": "documented measured comparison",
+      "observation": "The automated Deniliquin station began in 1997 while the older manual site continued until 2003. The earlier series was adjusted downward by 0.50 °C for minimum temperature on the published summary scale; there was no detectable maximum-temperature impact in that comparison.",
+      "interpretation": "The measured overlap supports a particular composite join and variable, not a global label that both stations read identically.",
+      "limits": "Location and equipment changed together; the aggregate correction is not an adjustment for every day or a current-version guarantee.",
+      "context": "Deniliquin official parallel station comparison",
+      "regions": [
+        "Australia"
+      ],
+      "methods": [
+        "concurrent measurement",
+        "variable-specific harmonization"
+      ],
+      "frameworks_or_combinations": [
+        "raw observations plus adjusted composite"
+      ],
+      "tools": [
+        "weather station record",
+        "adjustment table"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0330Z-O02",
+      "source_id": "S20261220T0330Z-S01",
+      "research_types": [
+        "observational research",
+        "historical reconstruction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "measurement",
+        "data quality",
+        "time-series curation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Site timeline item 5 and table: 27 September 1984",
+      "evidence_kind": "documented reference-based adjustment",
+      "observation": "For an earlier Deniliquin move without concurrent observations, the summary cites other regional stations and reports opposite signs for maximum-temperature adjustment in summer and winter (+0.37 and −0.38 °C), with no detectable effect on minimum temperature.",
+      "interpretation": "A small annual difference can mask substantial seasonal differences. Comparison against other stations is not evidence from the old and new sites observed together.",
+      "limits": "Non-overlapping historical comparison; values describe the previous product version and are not independent instrument validation.",
+      "context": "Deniliquin historical move to airport",
+      "regions": [
+        "Australia"
+      ],
+      "methods": [
+        "reference-station comparison",
+        "seasonal adjustment"
+      ],
+      "frameworks_or_combinations": [
+        "metadata plus statistical comparison"
+      ],
+      "tools": [
+        "weather station record",
+        "adjustment table"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0330Z-O03",
+      "source_id": "S20261220T0330Z-S02",
+      "research_types": [
+        "observational research",
+        "historical reconstruction"
+      ],
+      "languages": [
+        "English"
+      ],
+      "activities": [
+        "measurement",
+        "data quality",
+        "time-series curation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Abstract, introduction and §3 comparative results with Figures 6–7",
+      "evidence_kind": "measured and modelled comparison",
+      "observation": "Tivissa researchers located past station sites and measured them concurrently for two modern years. They published original, site-history-corrected and statistical homogenization versions; some adjustment differences exceeded 3 K. The installation did not observe the original moves live.",
+      "interpretation": "A modern remeasurement is an alternative to an original overlap, but comparison under today's environment and automated comparison to neighbours are distinct evidence paths.",
+      "limits": "One village; present site contrasts used for historical inference; labour, sensor coverage and historic metadata requirements constrain transfer.",
+      "context": "Village microclimate and reconstructed historical station series",
+      "regions": [
+        "Spain"
+      ],
+      "methods": [
+        "archival station metadata",
+        "retrospective site comparison",
+        "statistical homogenization"
+      ],
+      "frameworks_or_combinations": [
+        "field measurements plus historical records plus statistical comparator"
+      ],
+      "tools": [
+        "sensor network",
+        "HOMER"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an example of a downstream analyst selecting a raw or adjusted series for a specific question, with an explicit reason for that choice."
+}
