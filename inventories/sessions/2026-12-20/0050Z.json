@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0050Z",
+  "scheduled_for": "2026-12-20T00:50:00Z",
+  "recorded_at": "2026-12-20T00:51:04.349Z",
+  "note_path": "rounds/ongoing/2026-12-20/0050Z.md",
+  "status": "evidence",
+  "question": "How do service organizations keep a reported symptom, a failed reproduction, and an engineering investigation distinct?",
+  "queries": [
+    "consumer electronics submitted repair \"no fault found\" returned products empirical fault reproduction customer complaints matched Van den Berg",
+    "consumer product returns no fault found customer symptoms advanced testing case study matched repair return real data"
+  ],
+  "screened": [
+    {
+      "candidate": "Household appliance No Fault Found conference record",
+      "reason": "Indexed excerpt not enough for row-level confirmation."
+    },
+    {
+      "candidate": "Commercial reverse logistics brochure",
+      "reason": "Service claims, no observed matched case."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0050Z-S01",
+      "key": "doi:10.6100/ir571923",
+      "url": "https://research.tue.nl/files/1764033/200141605.pdf",
+      "title": "An analysis of field feedback in consumer electronics industry",
+      "type": "thesis",
+      "reporter_role": "Valia Tocheva Petkova, industrial engineering doctoral researcher",
+      "published": "2003",
+      "scope_read": "Initial field feedback investigation, service-center jobsheets, Fig. 2.5",
+      "access_limit": "Historical anonymized organizational records; no independent replay of returned items",
+      "evidence_chain": "petkova-consumer-electronics-field-feedback",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0050Z-S02",
+      "key": "doi:10.6100/ir634353",
+      "url": "https://research.tue.nl/files/2955454/200810441.pdf",
+      "title": "Analyzing user perceived failure severity in consumer electronics products: incorporating the user perspective into the development process",
+      "type": "thesis",
+      "reporter_role": "I. M. Luyk-de Visser, industrial design doctoral researcher",
+      "published": "2008",
+      "scope_read": "§2.3.5 service feedback, introduction repair/factory pathways, and No Fault Found discussion",
+      "access_limit": "Three specialized centers described; anonymity prevents proving independence from the other thesis or following serial-level outcomes",
+      "evidence_chain": "luyk-service-feedback-and-user-severity",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0050Z-O01",
+      "source_id": "S20261220T0050Z-S01",
+      "locator": "Service centre investigation, pp. 17–18",
+      "evidence_kind": "documented-workflow",
+      "observation": "Jobsheets recorded parts replaced or repaired, rather than routinely tracing a component root cause. The account separates symptoms customers observed but which the center could not reproduce from frequent complaints escalated for priority investigation.",
+      "interpretation": "Replacement and No Fault Found are service outcomes recorded under a protocol, not mutually exclusive claims about the underlying product.",
+      "limits": "Historical service case; no matched follow-up from the customer report to a confirmed diagnosis.",
+      "context": "Consumer electronics after-sales service and research",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industrial engineering research"
+      ],
+      "activities": [
+        "field feedback",
+        "evidence handoff"
+      ],
+      "methods": [
+        "jobsheet analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "service jobsheets"
+      ],
+      "signals": [
+        "symptom versus cause",
+        "escalation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0050Z-O02",
+      "source_id": "S20261220T0050Z-S01",
+      "locator": "Fig. 2.5 and p. 18–19",
+      "evidence_kind": "documented-workflow",
+      "observation": "For one new product the first device arrived at service in week 12, whereas the first jobsheet reached the Quality Department at least 28 weeks from production start. Service centers could submit warranty paperwork within three months of repair.",
+      "interpretation": "The event date, filing date and time a researcher can see it need not align. A recent drop in filed cases can reflect pending reports.",
+      "limits": "One example; timing starts at production, not at each individual failure.",
+      "context": "Consumer electronics after-sales service and research",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industrial engineering research"
+      ],
+      "activities": [
+        "field feedback",
+        "evidence handoff"
+      ],
+      "methods": [
+        "timeline reconstruction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "service jobsheets"
+      ],
+      "signals": [
+        "reporting lag",
+        "right-edge incompleteness"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0050Z-O03",
+      "source_id": "S20261220T0050Z-S02",
+      "locator": "§2.3.5, Introduction Repair and Factory Process / Standard repair information",
+      "evidence_kind": "documented-workflow",
+      "observation": "Three specialized centers are described as having a differentiated route for a predefined set of early returns: supported root-cause work at the center or physical return to the manufacturer. Ordinary jobsheets served reimbursement and documented symptoms and repair actions.",
+      "interpretation": "A program can preserve ordinary operational records without pretending they provide the depth of a purposive engineering sample.",
+      "limits": "Selection favors early returns and particular products; relative resolution rates and product outcomes were not established.",
+      "context": "Consumer electronics after-sales service and research",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industrial engineering research"
+      ],
+      "activities": [
+        "field feedback",
+        "evidence handoff"
+      ],
+      "methods": [
+        "organizational case description"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "service jobsheets"
+      ],
+      "signals": [
+        "parallel research workflow",
+        "selection"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a traceable non-electronics episode where a front-line symptom reaches a team able to investigate in the original context and the eventual outcome reaches the reporter."
+}
