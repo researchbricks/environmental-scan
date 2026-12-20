@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2120Z",
+  "scheduled_for": "2026-12-20T21:20:00Z",
+  "recorded_at": "2026-12-20T21:22:17.365Z",
+  "note_path": "rounds/ongoing/2026-12-20/2120Z.md",
+  "status": "evidence",
+  "question": "Do inventories or passports distinguish real reuse from opportunities, recovery, resales and transformed material, and which of these can a downstream party verify?",
+  "queries": [
+    "Brussels Rotor construction reuse pre demolition inventory actual reused materials matched destination case inventory Opalis report",
+    "Bruxelles réemploi inventaire avant démontage matériaux projet bilan réemploi effectif chantier PDF Rotor FCRBE",
+    "material passport reuse building pilot actual purchased materials inventory not reused mismatch research case dismantling Brussels Rotterdam",
+    "digital material passport construction empirical reuse existing building audit failed actual reuse inventory procurement research report",
+    "site:bbsm.brussels \"47%\" \"53%\" démontage Rotor projet inventaire bilan",
+    "FCRBE inventory actual extraction reuse report 36 pilots quantity potential versus recovered French Brussels report",
+    "site:opalis.eu réemploi inventaire projet 47 53 Rotor chantier pomme matériaux retour",
+    "Brussels audit reusable construction materials after demolition non reuse actual demand barrier field study quantity Rotterdam demolition",
+    "\"37-po-summary-report\" FCRBE pdf feedback from field pilot operations",
+    "\"Feedback from the field\" FCRBE 37 pilot operations final PDF bellastock",
+    "\"Parc en mouvement\" \"bancs\" granit réemploi livré Bellastock",
+    "site:environnement.brussels renolab.b inventaire annexes formulaire appels projets Inventaire réemploi",
+    "ZIN Brussels actual reused materials integrated inventory 2024 2025 30 000 tonnes Befimmo Rotor project delivered materials",
+    "site:opalis.eu ZIN Brussels installed reclaimed concrete raised floors torens materiaal hergebruik",
+    "site:environnement.brussels \"opalis\" \"inventaire\" \"réemploi\" chantier bilan bilan travaux m2 étude de cas",
+    "site:opalis.eu Brussel FCRBE pilot reuse \"dismantling\" \"reused\" materials years ZIN Usquare project inventory",
+    "FCRBE \"Pilot Operations\" \"reclaimed\" inventory percent salvaged audited projects report Belgium salvage actual quantities Rotor",
+    "site:opalis.eu \"Feedback from the field\" FCRBE \"pilot operations\" pdf reuse",
+    "site:environnement.brussels RenoLab.B \"inventaire\" réemploi chantier critère résultats inventaire quantités",
+    "Quartz Rotor Démolition Bruxelles réemploi quartz chantier Rotor reuse official in situ components",
+    "CSTB reuse large scale projects public procurements construction 2024 pilot measurement traceability existing materials \"floor\" reuse verification",
+    "Parc en mouvement Fourmies réemploi bancs granit livré marché Bellastock 2025 2026",
+    "ZIN building Brussels materials reused Brussele Région bureau BE circular material passport inventory ZIN contractor BAM Democo reclaimed"
+  ],
+  "screened": [
+    {
+      "candidate": "FCRBE standalone 37-project pilot report",
+      "url": "https://www.rotordb.org/sites/default/files/2022-01/37-po-summary-report_cv_low.pdf",
+      "reason": "Original route failed in public reader; used Rotor's summary and accessible consortium activity report with explicit distinction."
+    },
+    {
+      "candidate": "Fourmies stone and public space procurement case",
+      "reason": "Specification options reviewed, no receipt/as-built installation found; not used as completed example."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2120Z-S01",
+      "key": "https://www.bbsm.brussels/wp-content/uploads/2021/06/bbsm-WP2-5DemolitionProjects-compressed.pdf",
+      "url": "https://www.bbsm.brussels/wp-content/uploads/2021/06/bbsm-WP2-5DemolitionProjects-compressed.pdf",
+      "title": "BBSM – Suivi de cinq chantiers de démolition, résultats WP2B",
+      "type": "multi-project field report",
+      "reporter_role": "BBSM consortium: CSTC, Rotor and university partners",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "Quartz inventory, results and model; Potiers limits; collective lessons",
+      "access_limit": "Case-specific selective observation; no matched off-site installation records. Report's estimated and actual waste denominators not treated as identical.",
+      "evidence_chain": "bbsm-wp2b-demolition",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2120Z-S02",
+      "key": "https://www.rotordb.org/en/projects/12-fcrbe-pilot-operations",
+      "url": "https://www.rotordb.org/en/projects/12-fcrbe-pilot-operations",
+      "title": "12 FCRBE pilot operations",
+      "type": "programme implementer results page",
+      "reporter_role": "Rotor, intervention partner",
+      "published": "undated with end-2021 snapshot",
+      "accessed": "2026-12-20",
+      "scope_read": "Project coverage, extraction vs integration, result snapshot",
+      "access_limit": "Final pilot summary link could not be opened; numbers not current end totals or measured conversion.",
+      "evidence_chain": "fcrbe-pilot-reporting",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2120Z-S03",
+      "key": "https://www.bellastock.com/wp-content/uploads/2023/12/FCRBE_final-report_VE.pdf",
+      "url": "https://www.bellastock.com/wp-content/uploads/2023/12/FCRBE_final-report_VE.pdf",
+      "title": "FCRBE final activity report",
+      "type": "consortium research and methods report",
+      "reporter_role": "Rotor and FCRBE partners via Bellastock",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Pilot associates and reporting diagram; cash-flow/financial monitoring reflection",
+      "access_limit": "Programme self-report and diagrammed workflow; no site file access or controlled funding comparison.",
+      "evidence_chain": "fcrbe-pilot-reporting",
+      "related_ids": [
+        "S20261220T2120Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T2120Z-S04",
+      "key": "https://environnement.brussels/media/21311/download?inline=",
+      "url": "https://environnement.brussels/media/21311/download?inline=",
+      "title": "Formation Bâtiment Durable – Réemploi dans les projets RENOLAB.B",
+      "type": "professional course artifacts",
+      "reporter_role": "Brussels Environment and course presenters",
+      "published": "2026",
+      "accessed": "2026-12-20",
+      "scope_read": "Slides 19–27 and 36, including Mundo B pre-construction inventory excerpt and follow-up process",
+      "access_limit": "Training examples are not completed as-built ledgers; no participant outcomes.",
+      "evidence_chain": "renolab-flow-training",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2120Z-S05",
+      "key": "https://opalis.eu/sites/default/files/2022-02/FCRBE-en-roadmap_for_public_policies.pdf",
+      "url": "https://opalis.eu/sites/default/files/2022-02/FCRBE-en-roadmap_for_public_policies.pdf",
+      "title": "A roadmap to foster reuse practices in the construction sector",
+      "type": "policy research report",
+      "reporter_role": "FCRBE partners and Brussels Environment contributors",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "RenoLab.B admissibility example; version prior to 2026 training",
+      "access_limit": "Historic description, not verified present eligibility details or award decisions.",
+      "evidence_chain": "renolab-inventory-admissibility",
+      "related_ids": [
+        "S20261220T2120Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T2120Z-S06",
+      "key": "https://www.befimmo.be/en/news/urban-mining-at-the-heart-of-zin",
+      "url": "https://www.befimmo.be/en/news/urban-mining-at-the-heart-of-zin",
+      "title": "Urban Mining at the Heart of ZIN",
+      "type": "developer outcome disclosure",
+      "reporter_role": "Befimmo, owner/developer",
+      "published": "2024-10-31",
+      "accessed": "2026-12-20",
+      "scope_read": "Three published project quantities and aggregate classification; compared with owner ESG prose re same concrete",
+      "access_limit": "No line-level passports or as-built destination records reviewed. Developer claims, not third-party audit.",
+      "evidence_chain": "zin-developer-and-consultant",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2120Z-S07",
+      "key": "https://www.dreso.com/be/projekte/details/zin",
+      "url": "https://www.dreso.com/be/projekte/details/zin",
+      "title": "ZIN – redevelopment case",
+      "type": "consultancy case study",
+      "reporter_role": "Drees & Sommer, commissioned consultant",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Inventory and stated creation of a material passport; project overview",
+      "access_limit": "Brochure reports a deliverable without showing underlying records, edits, access or actual use by future owners.",
+      "evidence_chain": "zin-developer-and-consultant",
+      "related_ids": [
+        "S20261220T2120Z-S06"
+      ]
+    },
+    {
+      "id": "S20261220T2120Z-S08",
+      "key": "https://www.befimmo.be/storage/media/esg-report-24-uk.pdf",
+      "url": "https://www.befimmo.be/storage/media/esg-report-24-uk.pdf",
+      "title": "Befimmo ESG Report 2024",
+      "type": "developer ESG report",
+      "reporter_role": "Befimmo, owner/developer",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Key events of the year, ZIN paragraph: destination of dismantled concrete",
+      "access_limit": "Corporate disclosure, not independent material audit.",
+      "evidence_chain": "zin-developer-and-consultant",
+      "related_ids": [
+        "S20261220T2120Z-S06"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2120Z-O01",
+      "source_id": "S20261220T2120Z-S01",
+      "locator": "Quartz, pre-demolition inventory, recovery and destination sections",
+      "evidence_kind": "original field report",
+      "observation": "A separate reuse audit identified 32 categories, with quantities expressed as more than 500 pieces and 120 m². The report lists more than 15 tonnes dismantled in eight days, with 47% of that mass used in the project and 53% resold by Rotor for off-site reuse. It separately lists materials not reused.",
+      "interpretation": "Audit candidates, salvaged mass, resale and placement are different records with different units and scopes.",
+      "limits": "Off-site buyers' final installations not traced; the waste-share denominator not derived from the separate pre-demolition estimate.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "applied field research"
+      ],
+      "activities": [
+        "material audit",
+        "destination tracking"
+      ],
+      "methods": [
+        "selective assessment",
+        "mixed-unit recording"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "project inventory"
+      ],
+      "signals": [
+        "observed use",
+        "unverified downstream use"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2120Z-O02",
+      "source_id": "S20261220T2120Z-S01",
+      "locator": "Potiers, learning points and scope",
+      "evidence_kind": "original field report",
+      "observation": "The report says an unsuitable inventory method detected no reuse candidates and no operation had been started; it also notes many components were worn or low-value and that the building was not yet demolished when the report was written.",
+      "interpretation": "A zero-candidate audit can be a measurement artifact without implying that good candidates necessarily existed or that demolition later recovered nothing.",
+      "limits": "No subsequent fate confirmed; method and building quality are competing explanations rather than an experimental comparison.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "applied field research"
+      ],
+      "activities": [
+        "gap detection",
+        "inventory evaluation"
+      ],
+      "methods": [
+        "negative case",
+        "triangulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "pre-demolition audit"
+      ],
+      "signals": [
+        "documented non-initiation",
+        "measurement gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2120Z-O03",
+      "source_id": "S20261220T2120Z-S02",
+      "locator": "End-2021 results, extraction and integration",
+      "evidence_kind": "programme-reported metrics",
+      "observation": "Across 37 operations, Rotor reports 140 tonnes reclaimed for potential reuse and 186 tonnes of reclaimed material used in building and renovation; Rotor handled 12 interventions.",
+      "interpretation": "The two totals cover separate flow measures, not numerator and denominator for the same cohort.",
+      "limits": "Preliminary snapshot; final linked standalone pilot summary inaccessible. No overlap, conversion rate or causal toolkit effect estimated.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Northwest Europe"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied field research"
+      ],
+      "activities": [
+        "implementation tracking",
+        "measurement"
+      ],
+      "methods": [
+        "pilot portfolio",
+        "flow accounting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "reuse toolkit"
+      ],
+      "signals": [
+        "reported use",
+        "denominator distinction"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2120Z-O04",
+      "source_id": "S20261220T2120Z-S03",
+      "locator": "Pilot associates and realization/reporting diagram, printed pp.68–69",
+      "evidence_kind": "programme design and reported process",
+      "observation": "The report describes more than 50 professional associates and regular follow-up by programme partners. Its diagram distinguishes partner access to project information and permission for ongoing photos from final reporting; tool feedback came during work.",
+      "interpretation": "Document access and permission are contribution conditions rather than automatic effects of buying a tool.",
+      "limits": "Partner report; no per-project evidence of consistent execution or access to original documents.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Northwest Europe"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied field research"
+      ],
+      "activities": [
+        "programme monitoring",
+        "participatory method design"
+      ],
+      "methods": [
+        "case assistance",
+        "document and photo monitoring"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "reuse toolbox"
+      ],
+      "signals": [
+        "reported workflow",
+        "consent requirement"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2120Z-O05",
+      "source_id": "S20261220T2120Z-S03",
+      "locator": "Rotor’s Take, Fleet management",
+      "evidence_kind": "implementer reflection",
+      "observation": "Rotor says reimbursement against receipts strained smaller partners’ cash flow and that it hired staff with more administrative and financial experience once the project was confirmed.",
+      "interpretation": "The same monitoring regime can impose different costs depending on capacity and who finances the work first.",
+      "limits": "No estimate of costs per partner or comparison against another funding arrangement.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Northwest Europe"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied field research"
+      ],
+      "activities": [
+        "administration",
+        "staffing",
+        "capacity planning"
+      ],
+      "methods": [
+        "organisational reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "financial reporting"
+      ],
+      "signals": [
+        "organizational constraint",
+        "reported workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2120Z-O06",
+      "source_id": "S20261220T2120Z-S04",
+      "locator": "Slide 26, Mundo B applicant inventory; slide 36 follow-up",
+      "evidence_kind": "documented artifacts and workflow",
+      "observation": "The pre-construction table presents material-by-material alternative destinations as options. The course separately illustrates updating an inventory after tests or actual removal and comparing recovery with reuse on implementation.",
+      "interpretation": "Option, action and final destination belong to separate fields, not alternative labels for an item that has already been reused.",
+      "limits": "No matched final Mundo B inventory was inspected; course says precise data can remain incomplete due to capacity.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "record design",
+        "follow-up documentation"
+      ],
+      "methods": [
+        "staged inventory",
+        "counterfactual destination options"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "application inventory",
+        "course slides"
+      ],
+      "signals": [
+        "existing workflow",
+        "coverage limit"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2120Z-O07",
+      "source_id": "S20261220T2120Z-S05",
+      "locator": "RenoLab.B example, public-policy roadmap",
+      "evidence_kind": "historical policy documentation",
+      "observation": "The regional programme used an existing-material inventory as part of admissibility and as a basis for assessing preservation and recovery intent, distinguishing retained, used on site and dispatched materials.",
+      "interpretation": "An inventory can have a named decision recipient and use even before any physical outcome exists.",
+      "limits": "Not current instructions for applicants; no panel scoring record or budget allocation causally linked.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "evaluation criteria",
+        "recipient use"
+      ],
+      "methods": [
+        "admissibility screening",
+        "document intake"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RenoLab.B"
+      ],
+      "signals": [
+        "documented intended use"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2120Z-O08",
+      "source_id": "S20261220T2120Z-S06",
+      "locator": "Urban mining numbers; developer ESG wording check",
+      "evidence_kind": "developer outcome claims",
+      "observation": "Befimmo reports over 1,000 tonnes reused, 30,000 tonnes upcycled and 95% of original tower mass repurposed or recycled.",
+      "interpretation": "The project itself uses different terms for secondary material transformation and broader recovery; a dashboard needs the underlying category, not just a headline.",
+      "limits": "No claim 95% direct component reuse; definitions, weights and reconciliation not tested.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "outcome reporting",
+        "secondary provenance"
+      ],
+      "methods": [
+        "classification comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "developer disclosure"
+      ],
+      "signals": [
+        "reported success",
+        "semantic ambiguity"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2120Z-O09",
+      "source_id": "S20261220T2120Z-S07",
+      "locator": "Project detail, material passport and inventory",
+      "evidence_kind": "consultant claim",
+      "observation": "The advisor reports creating a material passport and inventorying most existing materials in the project. Its case page does not itself supply the component register or a future user's access story.",
+      "interpretation": "Passport creation is an output, not proof someone retrieves it from an operational system or can validate the numbers after handoff.",
+      "limits": "Same project as S06; private ownership lifecycle and actual decision-maker retrieval unverified.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "data handoff",
+        "provenance tracking"
+      ],
+      "methods": [
+        "inventory",
+        "material passport"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "material passport"
+      ],
+      "signals": [
+        "reported solution",
+        "uptake unverified"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T2120Z-O10",
+      "source_id": "S20261220T2120Z-S08",
+      "locator": "Key events of the year, ZIN",
+      "evidence_kind": "developer outcome claims",
+      "observation": "The ESG report locates the 30,000 tonnes of dismantled concrete in new concrete of the same project.",
+      "interpretation": "The destination is more specific than the generic headline, but remains reprocessing, not recovery of intact components.",
+      "limits": "Same developer, not independent certification or line-level material tracking.",
+      "context": "Construction material reuse field audits, pilot studies and downstream evidence",
+      "regions": [
+        "Brussels, Belgium"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational evidence review"
+      ],
+      "activities": [
+        "outcome reporting",
+        "secondary provenance"
+      ],
+      "methods": [
+        "classification comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "developer disclosure"
+      ],
+      "signals": [
+        "reported success",
+        "semantic ambiguity"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek an installed item that can be traced through a removal ticket, named receiving project and independently confirmed installation, or a portfolio case that stopped maintaining its passport after handover."
+}
