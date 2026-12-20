@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1020Z",
+  "scheduled_for": "2026-12-20T10:20:00Z",
+  "recorded_at": "2026-12-20T10:21:33.567Z",
+  "note_path": "rounds/ongoing/2026-12-20/1020Z.md",
+  "status": "evidence",
+  "question": "What counts as evidence of community-interpreting competence, and do raters reading from a shared rubric use the same evidence in practice?",
+  "queries": [
+    "community interpreting certification performance assessment error disagreement assessors community interpreters rater study discourse interpreting certification NAATI",
+    "community interpreter performance assessment assessor disagreement moderation feedback recorded role play healthcare interpreting testing reliability study raters",
+    "community interpreting competence assessment observed field practice vs simulation community interpreters empirical newcomer training evaluation",
+    "\"Holistic assessment of consecutive interpretation\" Lee full text divergent two raters published pdf",
+    "\"Raters’ scoring process in assessment of interpreting\" Chen Taylor Francis eye tracking results notes differences"
+  ],
+  "screened": [
+    {
+      "candidate": "Lee, Holistic assessment of consecutive interpretation",
+      "url": "https://www.benjamins.com/catalog/intp.00029.lee",
+      "reason": "Publisher abstract only; not used to reconstruct divergent rating cases."
+    },
+    {
+      "candidate": "NCIHC initial-assessment guide",
+      "url": "https://ncihc.memberclicks.net/assets/documents/publications/NCIHC%20Working%20Paper%20-%20Guide%20to%20Initial%20Assessment%20of%20Interpreter%20Qualifications.pdf",
+      "reason": "Guidance on preserving simulation records for disputed results, not an observed dispute or outcome."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1020Z-S01",
+      "key": "doi:10.3389/feduc.2025.1494454",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1494454/full",
+      "title": "“Just having experience is not enough”: development and evaluation of a training for interpreters working in community settings",
+      "type": "journal research article",
+      "reporter_role": "Saskia Hanft-Robert, Christoph Breitsprecher and Mike Mösko, training evaluation researchers",
+      "published": "2025-08-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods §§3.1–3.5; results §§4.3–4.6; transfer and limitations §§5.4.7–5.5.",
+      "access_limit": "Public article; study's underlying qualitative material unavailable; no attempt to obtain it. Small selected cohort, no control, course team involved.",
+      "evidence_chain": "hamburg-community-interpreting-hanft-robert-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1020Z-S02",
+      "key": "doi:10.1080/1750399x.2024.2326400",
+      "url": "https://durham-repository.worktribe.com/OutputFile/5281709",
+      "title": "Raters’ scoring process in assessment of interpreting: an empirical study based on eye tracking and retrospective verbalisation",
+      "type": "journal research article",
+      "reporter_role": "Chao Han, Binghan Zheng, Mingqing Xie and Shirong Chen, interpreting assessment researchers",
+      "published": "2024-03-12",
+      "accessed": "2026-12-20",
+      "scope_read": "Published PDF via university repository: §§4–6, eye tracking and retrospective interview results.",
+      "access_limit": "Laboratory raters with 12 selected student recordings, same source speech; not community encounters or operational credential decisions.",
+      "evidence_chain": "han-zheng-xie-chen-interpreting-rating-2024",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1020Z-O01",
+      "source_id": "S20261220T1020Z-S01",
+      "locator": "§§3.1.2–3.1.4, 4.3 and 4.6.1",
+      "evidence_kind": "reported assessment design and learner experience",
+      "observation": "The course required three real interpreting assignments with individual written reflections and separately used a final oral simulation with qualified examiners and language assessors. Some trainees reported having to practise in a language other than their primary working language; 21 completers were evaluated and three dropouts excluded.",
+      "interpretation": "Real practice reports, simulated assessment, and opportunity to practise in one's working pair are different records.",
+      "limits": "No independent postcourse match between simulation and later workplace performance; language constraint is reported in training exercises, not necessarily the exam.",
+      "context": "Between Languages community-interpreting training for German public and social service settings",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English",
+        "German (study instruments)"
+      ],
+      "research_types": [
+        "interpreting assessment",
+        "training evaluation"
+      ],
+      "activities": [
+        "training design",
+        "assessment",
+        "reflective documentation"
+      ],
+      "methods": [
+        "practice assignment",
+        "simulated encounter",
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "work vs simulation",
+        "language pairing constraint",
+        "attrition"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1020Z-O02",
+      "source_id": "S20261220T1020Z-S01",
+      "locator": "§4.5.2, §4.6.7 and §§5.4.7–5.5",
+      "evidence_kind": "reported test and retrospective self-ratings",
+      "observation": "Mean knowledge-test score rose from 10.67 to 16.38 on 22 questions. Recorded baseline subjective competence was 2.95; the end-of-course retrospective baseline was 2.67 and the post rating 4.10. Participants reported difficulties using techniques where service providers did not know or accommodate the interpreting role.",
+      "interpretation": "Tested knowledge, perceived competence, retrospective re-rating of baseline and adoption conditions need separate treatment.",
+      "limits": "Small uncontrolled descriptive study; cannot identify the cause of the changed retrospective anchor or certify field transfer from knowledge scores.",
+      "context": "Between Languages community-interpreting training for German public and social service settings",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English",
+        "German (study instruments)"
+      ],
+      "research_types": [
+        "interpreting assessment",
+        "training evaluation"
+      ],
+      "activities": [
+        "evaluation",
+        "measurement comparison",
+        "transfer reporting"
+      ],
+      "methods": [
+        "before/after knowledge test",
+        "retrospective self-assessment",
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "baseline revision",
+        "recipient-side adoption barrier"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1020Z-O03",
+      "source_id": "S20261220T1020Z-S02",
+      "locator": "§§4.1–4.4, 5 and 6",
+      "evidence_kind": "measured rater attention",
+      "observation": "37 raters in three groups scored 12 selected recordings with the same on-screen source, analytic rubric and audio player. Eye-tracking showed more and longer fixations on the source than the rubric, and within the rubric the target-language-quality subscale received fewer fixations than the other criteria. Overall group gaze differences were not substantial, though some subscale gaze patterns differed.",
+      "interpretation": "The presence of a rubric does not make the visible evidence review uniform across criteria.",
+      "limits": "Fixation is not a direct measure of criterion weighting, comprehension, score validity or the cause of any score change.",
+      "context": "Computer-based English-to-Mandarin student interpreting ratings on one recorded business speech",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English",
+        "Mandarin Chinese"
+      ],
+      "research_types": [
+        "interpreting assessment",
+        "training evaluation"
+      ],
+      "activities": [
+        "scoring",
+        "attention measurement"
+      ],
+      "methods": [
+        "eye tracking",
+        "controlled scoring task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Tobii Pro Spectrum",
+        "analytic rubric"
+      ],
+      "signals": [
+        "attention vs judgment",
+        "shared rubric different use"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1020Z-O04",
+      "source_id": "S20261220T1020Z-S02",
+      "locator": "§5.3 retrospective responses; §§6–7",
+      "evidence_kind": "reported scoring strategy",
+      "observation": "Raters reported provisional scoring, band-then-descriptor checking, and sometimes little consultation of the rubric. One rater described ambiguity when language quality was good but repetitions affected fluency.",
+      "interpretation": "Retrospective reasons help explain what a total obscures; they are not an event-by-event record of every judgment.",
+      "limits": "No closed appeal or confirmed revised certification judgment, and affective response to ratings was not an operational outcome.",
+      "context": "Computer-based English-to-Mandarin student interpreting ratings on one recorded business speech",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English",
+        "Mandarin Chinese"
+      ],
+      "research_types": [
+        "interpreting assessment",
+        "training evaluation"
+      ],
+      "activities": [
+        "eliciting reasoning",
+        "borderline scoring"
+      ],
+      "methods": [
+        "retrospective interview",
+        "qualitative coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "analytic rubric"
+      ],
+      "signals": [
+        "uneven criterion profile",
+        "score rationale"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek an observed real interpreting interaction analysed from more than one perspective, with a specific disagreement about what happened and whether later evidence changed judgment."
+}
