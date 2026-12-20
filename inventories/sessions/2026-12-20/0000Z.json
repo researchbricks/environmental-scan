@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0000Z",
+  "scheduled_for": "2026-12-20T00:00:00Z",
+  "recorded_at": "2026-12-20T00:00:40.008Z",
+  "note_path": "rounds/ongoing/2026-12-20/0000Z.md",
+  "status": "evidence",
+  "question": "Can people start with less demanding field observations without those observations being mistaken for complete quantitative counts?",
+  "queries": [
+    "site:waarneming.nl forum overleg vrijwilligers onderzoek ervaringen telling invoer",
+    "site:forum.waarneming.nl telling onderzoek vrijwilligers discussie praktijk",
+    "site:sovon.nl vrijwilligers veldwerk praktijk telervaring onderzoek verhalen",
+    "site:sovon.nl LiveAtlas tussentijds aantal alleen soorten telling gegevens trends validatie ervaring overstap",
+    "eBird turning observers beginner buddy training shared checklist duplicate independent observations how did study quantify expertise reporting Kelling checklist incomplete"
+  ],
+  "screened": [
+    "PTT recruitment and other spotlights used for orientation, not counted as evidence on transition. eBird documentation and related case papers are candidates for an independent, later comparison and do not verify the Dutch implementation."
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0000Z-S01",
+      "key": "https://sovon.nl/actueel/nieuwsberichten/de-kijker-elly-straatman",
+      "url": "https://sovon.nl/actueel/nieuwsberichten/de-kijker-elly-straatman",
+      "title": "In de kijker: Elly Straatman",
+      "type": "practitioner-interview",
+      "reporter_role": "Volunteer participant interviewed by Albert de Jong in the project organization's newsletter",
+      "published": "2022-12-26",
+      "scope_read": "Full interview, entry, field choices and reported progression",
+      "access_limit": "One selected participant account, no independent follow-up or cohort data",
+      "evidence_chain": "sovon-liveatlas-entry-and-completeness",
+      "accessed": "2026-12-20",
+      "related_ids": [
+        "S20261220T0000Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T0000Z-S02",
+      "key": "https://stats.sovon.nl/static/publicaties/Handleiding_LiveAtlas_versieAug2023.pdf",
+      "url": "https://stats.sovon.nl/static/publicaties/Handleiding_LiveAtlas_versieAug2023.pdf",
+      "title": "Handleiding LiveAtlas",
+      "type": "project-documentation",
+      "reporter_role": "Sovon project team documenting field entry and interpretation",
+      "published": "2023-08",
+      "scope_read": "Sections 3–5, 9 and FAQ; partial counts, list completeness, linked observers",
+      "access_limit": "Documented expected app behavior, not a hands-on test or audit of downstream extracts",
+      "evidence_chain": "sovon-liveatlas-entry-and-completeness",
+      "accessed": "2026-12-20",
+      "related_ids": [
+        "S20261220T0000Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0000Z-O01",
+      "source_id": "S20261220T0000Z-S01",
+      "locator": "Hoe begon je met vogels tellen? / Waar ben je actief?",
+      "evidence_kind": "reported-experience",
+      "observation": "The volunteer reported stopping a more structured urban bird survey because she lacked field experience. She started LiveAtlas by recording species without counts, reports help from an experienced local counter, and subsequently started recording numbers.",
+      "interpretation": "A less demanding task can preserve participation after someone stops a different task; support and optional counting cannot be disentangled in this account.",
+      "limits": "Selected newsletter interview; no evidence confirming later return to the original survey or frequency of this pathway.",
+      "context": "Dutch volunteer ecology monitoring",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "citizen science",
+        "field ecology"
+      ],
+      "activities": [
+        "volunteer participation",
+        "field observations"
+      ],
+      "methods": [
+        "practitioner interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "LiveAtlas",
+        "Avimap"
+      ],
+      "signals": [
+        "abandoned activity",
+        "informal support",
+        "more demanding contribution later"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0000Z-O02",
+      "source_id": "S20261220T0000Z-S02",
+      "locator": "§5 Aanwezigheid of aantallen, p. 11",
+      "evidence_kind": "documented-workflow",
+      "observation": "The manual says that switching a species to presence-only partway through retains the counts entered up to that point, but marks the species as present rather than assigning a visit total.",
+      "interpretation": "A saved partial number is not an authoritative visit count. Recording the status separately preserves effort without misrepresenting the measurement.",
+      "limits": "Documented behavior; no current UI, data export or analyst interpretation was audited.",
+      "context": "Dutch volunteer ecology monitoring",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "citizen science",
+        "field ecology"
+      ],
+      "activities": [
+        "volunteer participation",
+        "field observations"
+      ],
+      "methods": [
+        "field entry",
+        "aggregation policy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "LiveAtlas",
+        "Avimap"
+      ],
+      "signals": [
+        "partial data",
+        "downgraded measurement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0000Z-O03",
+      "source_id": "S20261220T0000Z-S02",
+      "locator": "§3–4, pp. 8–10; FAQ, p. 17",
+      "evidence_kind": "documented-workflow",
+      "observation": "The protocol asks at visit end which groups were actually recorded completely, and asks how many observers participated. The FAQ defines completeness relative to species observed, not all birds actually present.",
+      "interpretation": "Record actual coverage after collection separately from intended coverage and numerical counts. Complete reporting does not imply perfect detection or independent reports per observer.",
+      "limits": "No proof here that contributors interpret the status consistently or that published analyses use every reported field.",
+      "context": "Dutch volunteer ecology monitoring",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "citizen science",
+        "field ecology"
+      ],
+      "activities": [
+        "volunteer participation",
+        "field observations"
+      ],
+      "methods": [
+        "scope declaration",
+        "non-detection distinction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "LiveAtlas",
+        "Avimap"
+      ],
+      "signals": [
+        "coverage metadata",
+        "group effort"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a contribution dataset showing whether people move from species-only records to more demanding surveys and whether analysts retain or exclude those partial records for a specific result."
+}
