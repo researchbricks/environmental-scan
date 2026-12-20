@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2010Z",
+  "scheduled_for": "2026-12-20T20:10:00Z",
+  "recorded_at": "2026-12-20T20:12:05.366Z",
+  "note_path": "rounds/ongoing/2026-12-20/2010Z.md",
+  "status": "evidence",
+  "question": "What questionnaire feedback was used, not used or too late for iteration, and how can we verify the final instrument and a downstream use?",
+  "queries": [
+    "ONS Census 2021 questionnaire development Welsh language accommodation carer unpaid care consultation cognitive testing changed not accepted disability question",
+    "ONS 2021 census questionnaire feedback cognitive testing Welsh language response categories disability online questionnaire 'not' changed research user consultation testing",
+    "Stats NZ 2023 census consultation cognitive testing questionnaire did not change recommendation feedback final questionnaire disability language decision",
+    "Stats NZ 2023 census final content activity limitations disability additional psychosocial question did not include sampling 2023 2021 official PDF",
+    "Stats NZ 2023 household disability survey methodology used additional census question sample selection 2023 self-reported limiting health conditions matching"
+  ],
+  "screened": [
+    {
+      "candidate": "ONS Welsh translation of the health design report",
+      "reason": "Translation of same decision account; retained the actual Welsh paper instrument instead.",
+      "url": "https://cy.ons.gov.uk/census/planningforcensus2021/questiondevelopment/healthandunpaidcarequestiondevelopmentforcensus2021"
+    },
+    {
+      "candidate": "Stats NZ engagement-summary landing page",
+      "reason": "Indexed summary but reader returned an incomplete page; decision report PDF and downstream documentation used.",
+      "url": "https://www.stats.govt.nz/reports/2023-census-content-summary-of-feedback-from-engagement/"
+    },
+    {
+      "candidate": "Stats NZ privacy impact assessment and 2018 forms report",
+      "reason": "Adjacent methodology, not needed to verify current historical decision trace; no separate finding counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2010Z-S01",
+      "key": "https://www.ons.gov.uk/census/planningforcensus2021/questiondevelopment/healthandunpaidcarequestiondevelopmentforcensus2021",
+      "url": "https://www.ons.gov.uk/census/planningforcensus2021/questiondevelopment/healthandunpaidcarequestiondevelopmentforcensus2021",
+      "title": "Health and unpaid care question development for Census 2021",
+      "type": "question design and decision report",
+      "reporter_role": "ONS census questionnaire researchers",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "Stakeholder and cognitive testing sections, Welsh decision and final design, Annex 1",
+      "access_limit": "Agency's research-and-decision account; not a linked microdata study.",
+      "evidence_chain": "ons-2021-health-care-form-design",
+      "related_ids": [
+        "S20261220T2010Z-S03",
+        "S20261220T2010Z-S04",
+        "S20261220T2010Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S02",
+      "key": "https://www.ons.gov.uk/census/censustransformationprogramme/testingthecensus/2019collectionrehearsalevaluationreportforcensus2021englandandwales",
+      "url": "https://www.ons.gov.uk/census/censustransformationprogramme/testingthecensus/2019collectionrehearsalevaluationreportforcensus2021englandandwales",
+      "title": "2019 collection rehearsal evaluation report for Census 2021, England and Wales",
+      "type": "operational rehearsal evaluation",
+      "reporter_role": "ONS census testing team",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "Questionnaire feedback on accommodation and processing",
+      "access_limit": "Operational self-evaluation; later official form needed for verification.",
+      "evidence_chain": "ons-2021-collection-rehearsal",
+      "related_ids": [
+        "S20261220T2010Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S03",
+      "key": "https://www.ons.gov.uk/file?uri=%2Fcensus%2Fcensustransformationprogramme%2Fquestiondevelopment%2Fcensus2021paperquestionnaires%2Fhouseholdwalespdf.pdf",
+      "url": "https://www.ons.gov.uk/file?uri=%2Fcensus%2Fcensustransformationprogramme%2Fquestiondevelopment%2Fcensus2021paperquestionnaires%2Fhouseholdwalespdf.pdf",
+      "title": "Wales Census 2021 household questionnaire (English)",
+      "type": "final paper instrument",
+      "reporter_role": "ONS, official published blank questionnaire",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "H7 and individual item 24",
+      "access_limit": "Verifies wording, not comprehension after fielding or completed responses.",
+      "evidence_chain": "ons-2021-paper-instruments",
+      "related_ids": [
+        "S20261220T2010Z-S01",
+        "S20261220T2010Z-S02",
+        "S20261220T2010Z-S04",
+        "S20261220T2010Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S04",
+      "key": "https://www.ons.gov.uk/file?uri=%2Fcensus%2Fcensustransformationprogramme%2Fquestiondevelopment%2Fcensus2021paperquestionnaires%2Fhouseholdcymrupdf.pdf",
+      "url": "https://www.ons.gov.uk/file?uri=%2Fcensus%2Fcensustransformationprogramme%2Fquestiondevelopment%2Fcensus2021paperquestionnaires%2Fhouseholdcymrupdf.pdf",
+      "title": "Cymru Census 2021 household questionnaire (Welsh)",
+      "type": "final paper instrument",
+      "reporter_role": "ONS, official published blank questionnaire",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "Health items 22 and 23 with skip path",
+      "access_limit": "Verifies this language/mode's public instrument, no direct observation of respondents.",
+      "evidence_chain": "ons-2021-paper-instruments",
+      "related_ids": [
+        "S20261220T2010Z-S01",
+        "S20261220T2010Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S05",
+      "key": "https://www.gov.wales/health-disability-and-provision-unpaid-care-wales-census-2021-html",
+      "url": "https://www.gov.wales/health-disability-and-provision-unpaid-care-wales-census-2021-html",
+      "title": "Health, disability and provision of unpaid care in Wales (Census 2021)",
+      "type": "statistics release and interpretation guide",
+      "reporter_role": "Welsh Government analysts using ONS outputs",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Definition and questionnaire comparison, unpaid care and quality caveats",
+      "access_limit": "Same census data, different recipient; not identification of cause of trend.",
+      "evidence_chain": "ons-census2021-wales-care-output",
+      "related_ids": [
+        "S20261220T2010Z-S01",
+        "S20261220T2010Z-S03",
+        "S20261220T2010Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S06",
+      "key": "https://www.stats.govt.nz/assets/Uploads/Reports/2023-Census-Final-content-report/2023-Census-Final-content-report.pdf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Reports/2023-Census-Final-content-report/2023-Census-Final-content-report.pdf",
+      "title": "2023 Census: Final content report",
+      "type": "formal content decisions",
+      "reporter_role": "Stats NZ, deputy-level content decision recorded in official report",
+      "published": "2021-10-19",
+      "accessed": "2026-12-20",
+      "scope_read": "Final decision summary and activity limitations / disability section",
+      "access_limit": "Content decision and intended downstream use; not actual sample evidence alone.",
+      "evidence_chain": "statsnz-census-hds-screen-2023",
+      "related_ids": [
+        "S20261220T2010Z-S07",
+        "S20261220T2010Z-S08",
+        "S20261220T2010Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S07",
+      "key": "https://www.stats.govt.nz/assets/Reports/Design-of-forms-for-the-2023-Census/Design-of-forms-for-the-2023-Census.pdf",
+      "url": "https://www.stats.govt.nz/assets/Reports/Design-of-forms-for-the-2023-Census/Design-of-forms-for-the-2023-Census.pdf",
+      "title": "Design of forms for the 2023 Census",
+      "type": "instrument development report",
+      "reporter_role": "Stats NZ forms design and research team",
+      "published": "2022",
+      "accessed": "2026-12-20",
+      "scope_read": "Testing overview; limiting condition pp. 32–33 fig. 9; activity limitations p. 125 fig. 56",
+      "access_limit": "Agency's account of late-cycle tests; feedback and timing do not themselves prove why a change was not made.",
+      "evidence_chain": "statsnz-census-hds-screen-2023",
+      "related_ids": [
+        "S20261220T2010Z-S06",
+        "S20261220T2010Z-S08",
+        "S20261220T2010Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S08",
+      "key": "https://www.stats.govt.nz/assets/Methods/2023-Census-data-user-guide/2023-Census-data-user-guide.pdf",
+      "url": "https://www.stats.govt.nz/assets/Methods/2023-Census-data-user-guide/2023-Census-data-user-guide.pdf",
+      "title": "2023 Census data user guide",
+      "type": "data release user guide",
+      "reporter_role": "Stats NZ census data team",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "Other new questions, pp. 10–11",
+      "access_limit": "Aggregate methodological description; no individual files accessed.",
+      "evidence_chain": "statsnz-census-hds-screen-2023",
+      "related_ids": [
+        "S20261220T2010Z-S06",
+        "S20261220T2010Z-S07",
+        "S20261220T2010Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T2010Z-S09",
+      "key": "https://www.stats.govt.nz/assets/Reports/Household-Disability-Survey-2023-findings-definitions-and-design-summary/Download-data/household-disability-survey-2023-findings-definitions-and-design-summary.pdf",
+      "url": "https://www.stats.govt.nz/assets/Reports/Household-Disability-Survey-2023-findings-definitions-and-design-summary/Download-data/household-disability-survey-2023-findings-definitions-and-design-summary.pdf",
+      "title": "2023 Household Disability Survey – findings, definitions, and design summary",
+      "type": "downstream sampling and methods report",
+      "reporter_role": "Stats NZ Household Disability Survey team",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Sampling overview and frame selection, pp. 8 and 27",
+      "access_limit": "Operational methodology does not isolate incremental effectiveness of the new item.",
+      "evidence_chain": "statsnz-census-hds-screen-2023",
+      "related_ids": [
+        "S20261220T2010Z-S06",
+        "S20261220T2010Z-S07",
+        "S20261220T2010Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2010Z-O01",
+      "source_id": "S20261220T2010Z-S01",
+      "locator": "Unpaid care wording and response options; Annex 1",
+      "evidence_kind": "research-informed decision",
+      "observation": "ONS describes a change from the original commitment not to revise care quantity after stakeholders identified need for finer bands. Cognitive work favored a broad audience term over a list of relationships, reported confusion over whether informal gifts or allowance counted as paid, and retained the care action phrase and exclusion of paid work.",
+      "interpretation": "A single decision can reopen an earlier scope promise while preserving nearby wording that tested well.",
+      "limits": "Test cohorts and policy users are not an estimate of resulting response change; finer bands are not a full measure of eligibility.",
+      "context": "England and Wales 2021 census instrument and Welsh recipient release",
+      "regions": [
+        "Wales",
+        "UK"
+      ],
+      "languages": [
+        "en",
+        "cy"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "cognitive interview",
+        "stakeholder consultation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "measurement concern",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O02",
+      "source_id": "S20261220T2010Z-S01",
+      "locator": "Welsh-language question development; test 2018:40",
+      "evidence_kind": "documented non-adoption",
+      "observation": "Welsh testing suggested explicitly using the term anabledd for clarity. Designers reported deciding against that proposal after further investigation, explaining their preference for parity of wording and alignment with their chosen design principle.",
+      "interpretation": "Preserve a rejected recommendation and the designer's reason alongside the final instrument.",
+      "limits": "Agency account of decision-making, not evidence that the final form was equally clear for all Welsh speakers.",
+      "context": "England and Wales 2021 census instrument and Welsh recipient release",
+      "regions": [
+        "Wales",
+        "UK"
+      ],
+      "languages": [
+        "en",
+        "cy"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "bilingual cognitive testing",
+        "decision documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O03",
+      "source_id": "S20261220T2010Z-S02",
+      "locator": "Questionnaire return and feedback section",
+      "evidence_kind": "operational feedback and planned change",
+      "observation": "Rehearsal respondents living in former nonresidential buildings reported no clear accommodation option. ONS records an explicit plan to add an option for flats or apartments in another kind of converted building.",
+      "interpretation": "Unselected cases can expose a category missing from a form; the subsequent artifact is needed to verify adoption.",
+      "limits": "No raw feedback count or causal estimate of resulting data quality improvements.",
+      "context": "England and Wales 2021 census instrument and Welsh recipient release",
+      "regions": [
+        "Wales",
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "collection rehearsal",
+        "respondent feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unmet need",
+        "proposed solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O04",
+      "source_id": "S20261220T2010Z-S03",
+      "locator": "H7 and person item 24",
+      "evidence_kind": "final instrument",
+      "observation": "Published English-language household form for Wales shows the added category in H7 and the paid-employment exclusion plus five graduated bands in the unpaid care item.",
+      "interpretation": "Independent inspection of the artifact verifies two previously described intended edits without requiring respondent records.",
+      "limits": "Same producer as the design reports; verifies specified paper version only.",
+      "context": "England and Wales 2021 census instrument and Welsh recipient release",
+      "regions": [
+        "Wales",
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "artifact comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper questionnaire"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O05",
+      "source_id": "S20261220T2010Z-S04",
+      "locator": "Individual questions 22–23",
+      "evidence_kind": "final instrument",
+      "observation": "Welsh paper form asks first about a lasting physical or mental condition or illness; a negative answer routes past the second item on daily activity limitation. The wording of these stems does not use the proposed explicit label.",
+      "interpretation": "A retained pair of questions can verify a recorded non-adoption in the relevant language rather than assuming an English version was translated literally.",
+      "limits": "No post-fielding comprehension measure; finding limited to the inspected questions.",
+      "context": "England and Wales 2021 census instrument and Welsh recipient release",
+      "regions": [
+        "Wales",
+        "UK"
+      ],
+      "languages": [
+        "cy"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "bilingual artifact comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper questionnaire"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O06",
+      "source_id": "S20261220T2010Z-S05",
+      "locator": "Unpaid care; comparability; disability definition",
+      "evidence_kind": "recipient statistical use",
+      "observation": "Welsh Government publishes comparisons in three broader care-hour bands because the 2011 and 2021 categories differ. It lists wording changes and pandemic effects among possible reasons for the change in reported care. It distinguishes its social model of disability from the measurement approach used in census outputs.",
+      "interpretation": "A downstream analyst may collapse a new category and preserve a separate conceptual reservation without rejecting the data source as a whole.",
+      "limits": "Neither wording effects nor pandemic effects are isolated; a classification label is not a clinical or official benefit determination.",
+      "context": "England and Wales 2021 census instrument and Welsh recipient release",
+      "regions": [
+        "Wales",
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "secondary data analysis",
+        "harmonization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "measurement concern",
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O07",
+      "source_id": "S20261220T2010Z-S06",
+      "locator": "Activity limitations and disability decision",
+      "evidence_kind": "formal content decision",
+      "observation": "Stats NZ retained the Washington Group Short Set for output and specified a supplementary limiting-condition question for selection of the post-censal survey sample only.",
+      "interpretation": "A change can meet a downstream operational need without redefining a public statistical series.",
+      "limits": "Purpose in decision report, actual selection and output checks documented separately.",
+      "context": "Aotearoa New Zealand 2023 census instrument and Household Disability Survey",
+      "regions": [
+        "Aotearoa New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "content governance",
+        "scope decision"
+      ],
+      "frameworks_or_combinations": [
+        "census + follow-up sample"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O08",
+      "source_id": "S20261220T2010Z-S07",
+      "locator": "Limiting-condition question pp. 32–33 and activity limitations p. 125",
+      "evidence_kind": "instrument testing and documented non-change",
+      "observation": "Forms team says the additional question came late, was tested only in round 5, and was unchanged afterward despite some interpretation difficulties and requests for wider coverage. The retained Short Set was not explicitly retested as a changed item, although some test participants completed it.",
+      "interpretation": "Record the test window and unmet feedback without inferring an undocumented rationale or treating incidental completion as full validation.",
+      "limits": "No controlled estimate of how alternative wording would function or whether earlier testing would change the decision.",
+      "context": "Aotearoa New Zealand 2023 census instrument and Household Disability Survey",
+      "regions": [
+        "Aotearoa New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "cognitive test",
+        "question versioning"
+      ],
+      "frameworks_or_combinations": [
+        "census + follow-up sample"
+      ],
+      "tools": [
+        "paper questionnaire"
+      ],
+      "signals": [
+        "unmet need",
+        "capacity barrier"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2010Z-O09",
+      "source_id": "S20261220T2010Z-S08",
+      "locator": "Other new questions, p. 11",
+      "evidence_kind": "data release provenance",
+      "observation": "User guide confirms the supplementary answer was used for sample selection and is not included in the census data output; it distinguishes it from the continuing activity-limitations questions.",
+      "interpretation": "Missing from a data release can reflect intended use restrictions rather than missing capture.",
+      "limits": "No individual records or administrative logs inspected.",
+      "context": "Aotearoa New Zealand 2023 census instrument and Household Disability Survey",
+      "regions": [
+        "Aotearoa New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "instrument development"
+      ],
+      "methods": [
+        "documentation review",
+        "use limitation"
+      ],
+      "frameworks_or_combinations": [
+        "census + follow-up sample"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2010Z-O10",
+      "source_id": "S20261220T2010Z-S09",
+      "locator": "Sampling design p. 27",
+      "evidence_kind": "downstream methodology report",
+      "observation": "Survey team states that both census question groups were actually used as indicators of likely eligibility under its own disability definition during sample selection.",
+      "interpretation": "This confirms a specific operational handoff, rather than inferring use from a form or release note alone.",
+      "limits": "Question group is a selection signal, not the survey's final disability measure; contribution of the new item not separately quantified.",
+      "context": "Aotearoa New Zealand 2023 census instrument and Household Disability Survey",
+      "regions": [
+        "Aotearoa New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics",
+        "survey methodology"
+      ],
+      "activities": [
+        "sampling"
+      ],
+      "methods": [
+        "sampling frame design",
+        "downstream verification"
+      ],
+      "frameworks_or_combinations": [
+        "census + follow-up sample"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a parallel case in a non-census context with explicit evidence of both a rejected design recommendation and downstream use of a preserved record, distinguishing the version processed from the one viewed."
+}
