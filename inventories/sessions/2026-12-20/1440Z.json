@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1440Z",
+  "scheduled_for": "2026-12-20T14:40:00Z",
+  "recorded_at": "2026-12-20T14:41:00.544Z",
+  "note_path": "rounds/ongoing/2026-12-20/1440Z.md",
+  "status": "evidence",
+  "question": "Can an analyst’s mixed result be followed into a specific product decision and later behavior checks without mistaking QA for measured adoption?",
+  "queries": [
+    "Increasing Participation in Peer Production Communities with the Newcomer Homepage Warncke Wang 2308.09642 DOI activation constructive retention",
+    "site:phabricator.wikimedia.org T419723 March 13 QA returned editor fixed",
+    "site:phabricator.wikimedia.org T310320 production QA checked return edit 2022 NEWTEA"
+  ],
+  "screened": [
+    {
+      "candidate": "Receipts atlas Wikimedia card",
+      "url": "https://www.researchreceipts.org/entries/wikimedia-growth-newcomer-homepage",
+      "reason": "Useful lead locator covering successes; not independent evidence."
+    },
+    {
+      "candidate": "2020 four-wiki analysis pinned copy",
+      "reason": "Pinned MediaWiki revision did not open in this reader; left out of quantitative comparison."
+    },
+    {
+      "candidate": "Internal reanalysis document and code or diagnostic links",
+      "reason": "The public product citation and QA outcome are sufficient; internal and technical materials not needed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1440Z-S01",
+      "key": "doi:10.1145/3610071",
+      "url": "https://doi.org/10.1145/3610071",
+      "title": "Increasing Participation in Peer Production Communities with the Newcomer Homepage",
+      "type": "peer-reviewed product experiment",
+      "reporter_role": "Morten Warncke-Wang, Rita Ho, Marshall Miller and Isaac Johnson, Wikimedia Foundation",
+      "published": "2023-10",
+      "accessed": "2026-12-20",
+      "scope_read": "Open author copy: §§4.1, 4.3, 4.4.1 and §5; footnote 7",
+      "access_limit": "Experiment predated cited redesign; no post-repair impact analysis located.",
+      "evidence_chain": "wikimedia-growth-newcomer-homepage",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1440Z-S02",
+      "key": "https://phabricator.wikimedia.org/T310320",
+      "url": "https://phabricator.wikimedia.org/T310320",
+      "title": "Account creation + Growth tools: improve UX for newcomers who create an account while mid-edit",
+      "type": "public product decision and QA record",
+      "reporter_role": "Wikimedia Growth product, design and QA staff",
+      "published": "2022-06-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Criteria, June product and design comments, September QA notes and October resolution",
+      "access_limit": "Linked underlying spreadsheet/doc not accessed; selected checks and scope limits.",
+      "evidence_chain": "wikimedia-growth-newcomer-homepage",
+      "related_ids": [
+        "S20261220T1440Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1440Z-S03",
+      "key": "https://phabricator.wikimedia.org/T419723",
+      "url": "https://phabricator.wikimedia.org/T419723",
+      "title": "New accounts created from editor warning redirect to welcome survey, not back to editor (2026)",
+      "type": "public regression and QA record",
+      "reporter_role": "Wikimedia Growth and QA staff",
+      "published": "2026-03-11",
+      "accessed": "2026-12-20",
+      "scope_read": "Read scoped behavior, closing QA and recorded deployment status only",
+      "access_limit": "No test executed; no technical debugging details retained; no adoption outcome.",
+      "evidence_chain": "wikimedia-growth-newcomer-homepage",
+      "related_ids": [
+        "S20261220T1440Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1440Z-S04",
+      "key": "https://signpost.news/2024-03-29/Recent_research",
+      "url": "https://signpost.news/2024-03-29/Recent_research",
+      "title": "Newcomer Homepage feature mostly fails to boost new editors",
+      "type": "community editorial reading",
+      "reporter_role": "The Signpost research column reviewer, Wikipedia community publication",
+      "published": "2024-03-29",
+      "accessed": "2026-12-20",
+      "scope_read": "Review of the homepage paper and argument about which metrics matter",
+      "access_limit": "Independent interpretation of the same experiment, not unique outcome data.",
+      "evidence_chain": "wikimedia-signpost-review-newcomer-homepage",
+      "related_ids": [
+        "S20261220T1440Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1440Z-O01",
+      "source_id": "S20261220T1440Z-S01",
+      "locator": "§§4.1, 4.3, 4.4.1 and 5",
+      "evidence_kind": "field experiment result",
+      "observation": "A trial covered 244,060 accounts in 27 language editions. The homepage invitation showed a small overall constructive-activation gain; no retention, total constructive productivity or revert benefit was detected. People already editing at registration had a worse constructive-activation result under treatment; the authors hypothesize attention was diverted.",
+      "interpretation": "An aggregate positive can conceal a subgroup for whom a new flow hurts immediate progress; attention mechanism is the authors’ interpretation.",
+      "limits": "Group comparison from same study, not a second experiment; missing post-redesign effect test.",
+      "context": "Wikipedia Newcomer Homepage experiment",
+      "regions": [
+        "global multilingual wikis"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product experimentation",
+        "UX research",
+        "community participation"
+      ],
+      "activities": [
+        "running experiments",
+        "checking subgroup context"
+      ],
+      "methods": [
+        "intent-to-treat",
+        "subgroup analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "homepage onboarding"
+      ],
+      "signals": [
+        "reported problem"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1440Z-O02",
+      "source_id": "S20261220T1440Z-S02",
+      "locator": "10–13 June 2022 comments and acceptance criteria",
+      "evidence_kind": "documented research-to-decision attribution",
+      "observation": "A growth team member links the analyst’s NEWTEA reanalysis as a reason to take up the work. The designer proposed returning people to the activity they had already started and offering the onboarding action later; the issue reflects that scope in its acceptance criteria.",
+      "interpretation": "This is a directly visible instance of a recipient citing analysis in planning, not merely a report link in an appendix.",
+      "limits": "Exact analysis excerpt and how the product team found it were not verified; no dedicated retrieval system established.",
+      "context": "Growth team's cross-role handoff",
+      "regions": [
+        "global multilingual wikis"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product experimentation",
+        "UX research",
+        "community participation"
+      ],
+      "activities": [
+        "prioritizing design",
+        "citing analysis",
+        "defining acceptance criteria"
+      ],
+      "methods": [
+        "issue-based decision documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Phabricator"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1440Z-O03",
+      "source_id": "S20261220T1440Z-S02",
+      "locator": "28–30 September 2022 QA and October resolution",
+      "evidence_kind": "documented implementation QA",
+      "observation": "QA distinguished paths: one visual editor check returned to the article reading view without showing onboarding, while another editor path returned to editing. QA reported the specifications generally in place but noted remaining experience differences and a related desktop follow-up.",
+      "interpretation": "Acceptance at ticket level is not uniform across entry points or equivalent to preserving the exact task state.",
+      "limits": "Reported QA on selected paths, not reproduced or linked to aggregate behavior change.",
+      "context": "Initial implementation",
+      "regions": [
+        "global multilingual wikis"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product experimentation",
+        "UX research",
+        "community participation"
+      ],
+      "activities": [
+        "checking outcomes",
+        "tracking exceptions"
+      ],
+      "methods": [
+        "path-specific QA"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Phabricator"
+      ],
+      "signals": [
+        "reported concern",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1440Z-O04",
+      "source_id": "S20261220T1440Z-S03",
+      "locator": "March 2026 initial report and 13 March closing QA",
+      "evidence_kind": "documented recurrence and scoped repair",
+      "observation": "An analogous interruption was reported again for an account creation route. The issue records rollout on 12 March, then two mobile checks returning to editing and a separate desktop check returning in another tab, considered acceptable.",
+      "interpretation": "A dated fix and supporting QA should be scoped to the tested behavior, not treated as a permanent resolution or restoration of activation.",
+      "limits": "No prevalence trends, independent verification, retention or causal link to an earlier code change.",
+      "context": "Later regression in same user journey",
+      "regions": [
+        "global multilingual wikis"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product experimentation",
+        "UX research",
+        "community participation"
+      ],
+      "activities": [
+        "monitoring regressions",
+        "checking repair"
+      ],
+      "methods": [
+        "scoped acceptance QA"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Phabricator"
+      ],
+      "signals": [
+        "reported problem",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1440Z-O05",
+      "source_id": "S20261220T1440Z-S04",
+      "locator": "Review of research metrics and interpretation",
+      "evidence_kind": "published critique",
+      "observation": "The reviewer regards the aggregate wording about gains as generous given mostly null outcomes, emphasizes what was not measured or found, and still values the study as learning about new editors.",
+      "interpretation": "A useful research result and a successful product outcome are separate judgments.",
+      "limits": "An editorial interpretation of the existing experiment, not independent outcome evidence.",
+      "context": "Participant-community research commentary",
+      "regions": [
+        "global multilingual wikis"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product experimentation",
+        "UX research",
+        "community participation"
+      ],
+      "activities": [
+        "critically interpreting outcomes"
+      ],
+      "methods": [
+        "publication review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory interpretation"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a decision record that preserves an explicit analysis rejection or changed implementation priority with a comparable downstream outcome measure, preferably in a different domain."
+}
