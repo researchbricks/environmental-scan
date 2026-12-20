@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0800Z",
+  "scheduled_for": "2026-12-20T08:00:00Z",
+  "recorded_at": "2026-12-20T08:01:01.408Z",
+  "note_path": "rounds/ongoing/2026-12-20/0800Z.md",
+  "status": "evidence",
+  "question": "No predefined question. A venue sweep surfaced volunteer publication trials and recovery risks between a contributed draft and a released issue.",
+  "queries": [
+    "bulletin association professionnelle retours d expérience carnet métiers outils observatoire Europe enquête pratique témoignage",
+    "professional newsletter small association field practice workaround unexpected case notes research work volunteer podcast",
+    "relato de experiência boletim associação profissional práticas pesquisa oficina Brasil problemas equipa métodos",
+    "ruralvolunteer toolkit watershed association tested trial practices volunteer reporting survey north fork crooked creek paired case progress",
+    "volunteer community newsletter continuity case study lost files editor succession publication volunteer newsletter archived interviews",
+    "\"Building the Technology Behind a Community Newspaper\" Pembroke Citizen Journal first person implementation Tavares",
+    "Pembroke Citizen Journal official latest editor newsletter launch volunteer Tavares submission weekly published 2026"
+  ],
+  "screened": [
+    {
+      "candidate": "Anonymous association communications case",
+      "url": "https://www.wildapricot.com/blog/member-communications",
+      "reason": "Vendor uses a pseudonymous case; weaker contrast than named trials and dates on public outputs."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0800Z-S01",
+      "key": "https://ruralvolunteer.org/case-study-10-volunteer-contributions-to-groups-newsletter/",
+      "url": "https://ruralvolunteer.org/case-study-10-volunteer-contributions-to-groups-newsletter/",
+      "title": "Case Study #10: Volunteer Contributions to Group's Newsletter",
+      "type": "applied volunteer research case",
+      "reporter_role": "OSM/VISTA Rural Volunteers teams, case compilers of local trials",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Full case including Plateau Action Network example and North Fork and Crooked Creek trials; cross-checked research programme method page",
+      "access_limit": "Descriptive cases chosen by the programme; no standardized output data or later follow-up",
+      "evidence_chain": "osm-vista-rural-volunteers-newsletter-trials",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0800Z-S02",
+      "key": "https://willtavares.com/work/pembroke-citizen-journal/",
+      "url": "https://willtavares.com/work/pembroke-citizen-journal/",
+      "title": "Building the Technology Behind a Community Newspaper",
+      "type": "first-person workflow case",
+      "reporter_role": "Will Tavares, developer and volunteer reporter for the newspaper, also a client relationship",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public case sections on old and new editorial workflow, documentation, role handovers and claimed output",
+      "access_limit": "Not an editor study, no private system accessed, no independent time or turnover measures",
+      "evidence_chain": "pembroke-citizen-journal-newsroom-transition",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0800Z-S03",
+      "key": "https://pembrokecitizenjournal.com/newsletters/",
+      "url": "https://pembrokecitizenjournal.com/newsletters/",
+      "title": "Newsletters: Pembroke Citizen Journal",
+      "type": "published issue index",
+      "reporter_role": "Volunteer newspaper, publishes and maintains its own archive",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public digest titles and release dates across September–December 2026",
+      "access_limit": "Visible web releases only; not distribution, subscriber reach, every week, or evidence that a specific private tool produced them",
+      "evidence_chain": "pembroke-citizen-journal-newsroom-transition",
+      "related_ids": [
+        "S20261220T0800Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0800Z-O01",
+      "source_id": "S20261220T0800Z-S01",
+      "locator": "Tested by North Fork River Improvement Association",
+      "evidence_kind": "reported practice trial",
+      "observation": "The group already had a mailing list and templates but had received no board or volunteer contributions. Personal invitations and a newsletter call produced a few pieces without establishing continued participation in the trial.",
+      "interpretation": "An existing publishing tool and an occasional contribution do not show a sustainable contributor workflow.",
+      "limits": "One trial account; organizational merger affected later responsibilities; no evidence here of a successful subsequent retry.",
+      "context": "Rural watershed organization in Colorado",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "volunteer organizational workflow"
+      ],
+      "activities": [
+        "eliciting contributions",
+        "preserving versioned work",
+        "publishing a digest"
+      ],
+      "methods": [
+        "place-based case reporting"
+      ],
+      "frameworks_or_combinations": [
+        "transferring a local practice and reporting its trial"
+      ],
+      "tools": [
+        "newsletter templates",
+        "email list"
+      ],
+      "signals": [
+        "intermittent contributions",
+        "sustainability unverified"
+      ],
+      "technology_maturity": "in-use or tested production",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0800Z-O02",
+      "source_id": "S20261220T0800Z-S01",
+      "locator": "Tested by Crooked Creek Watershed Association",
+      "evidence_kind": "reported interrupted publishing",
+      "observation": "All assigned board members contributed and the team drafted an issue; accidental deletion of the draft and departure of a volunteer coordinator preceded no distribution within the one-year trial.",
+      "interpretation": "Contribution succeeded at one stage while recovery and release failed. A digital contact list could not substitute for the missing working document or role.",
+      "limits": "Project account; it does not isolate either factor's contribution or follow later publication beyond the window.",
+      "context": "Rural watershed organization in Pennsylvania",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "volunteer organizational workflow"
+      ],
+      "activities": [
+        "eliciting contributions",
+        "preserving versioned work",
+        "publishing a digest"
+      ],
+      "methods": [
+        "practice trial",
+        "case reporting"
+      ],
+      "frameworks_or_combinations": [
+        "transferring a local practice and reporting its trial"
+      ],
+      "tools": [
+        "contact list",
+        "newsletter draft"
+      ],
+      "signals": [
+        "work lost",
+        "role departure",
+        "not distributed"
+      ],
+      "technology_maturity": "in-use or tested production",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0800Z-O03",
+      "source_id": "S20261220T0800Z-S02",
+      "locator": "Where things stood; What I built; Making sure it doesn't depend on me",
+      "evidence_kind": "reported workflow change",
+      "observation": "The volunteer developer describes staff reconciling competing email attachments by memory before moving draft versions, suggestions and supporting notes into a shared editorial hub. He reports documenting systems for successors and says some accounts remained single-owner.",
+      "interpretation": "An attachment archive is not the same as a shared current working copy; a handover inventory does not eliminate single-person dependencies.",
+      "limits": "Developer self-report and client portfolio; not independently tested with editors, and no outage or turnover outcome shown.",
+      "context": "Small volunteer community newspaper in Massachusetts",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "volunteer organizational workflow"
+      ],
+      "activities": [
+        "eliciting contributions",
+        "preserving versioned work",
+        "publishing a digest"
+      ],
+      "methods": [
+        "practitioner workflow account"
+      ],
+      "frameworks_or_combinations": [
+        "workflow case + published artifact corroboration"
+      ],
+      "tools": [
+        "emailed drafts",
+        "editorial hub",
+        "role guides"
+      ],
+      "signals": [
+        "version conflict",
+        "intentional handover",
+        "remaining dependency"
+      ],
+      "technology_maturity": "in-use or tested production",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0800Z-O04",
+      "source_id": "S20261220T0800Z-S03",
+      "locator": "Newsletter index, 2–30 October and November–December visible dates",
+      "evidence_kind": "observed public artifact",
+      "observation": "The public archive shows distinct weekly digest entries dated 2, 9, 16, 23 and 30 October 2026 as well as a non-consecutive sequence later. It demonstrates repeated publication without establishing every week's distribution.",
+      "interpretation": "Public proof of outputs corroborates recurrent production but not which internal system caused it.",
+      "limits": "No verified issue-level lineage to a particular draft, open rate, staff-hours saving, or comprehensive cadence estimate.",
+      "context": "Public index of issues from the same volunteer newspaper",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice research",
+        "volunteer organizational workflow"
+      ],
+      "activities": [
+        "eliciting contributions",
+        "preserving versioned work",
+        "publishing a digest"
+      ],
+      "methods": [
+        "dated artifact inspection"
+      ],
+      "frameworks_or_combinations": [
+        "workflow case + published artifact corroboration"
+      ],
+      "tools": [
+        "public digest archive"
+      ],
+      "signals": [
+        "repeated release",
+        "no causal attribution"
+      ],
+      "technology_maturity": "in-use or tested production",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a rotating volunteer newsroom, association or research project that tested a handover after the primary editor left, with documented release continuity and remaining workarounds."
+}
