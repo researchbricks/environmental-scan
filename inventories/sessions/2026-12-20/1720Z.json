@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1720Z",
+  "scheduled_for": "2026-12-20T17:20:00Z",
+  "recorded_at": "2026-12-20T17:22:16.067Z",
+  "note_path": "rounds/ongoing/2026-12-20/1720Z.md",
+  "status": "evidence",
+  "question": "What changed between public standards consultation and published guidance, and what does a real building's evidence say beyond design intent?",
+  "queries": [
+    "site:schoolbuildings.vic.gov.au \"building quality standards handbook\" \"summary of changes\" acoustic May 2026 site",
+    "site:schoolbuildings.vic.gov.au \"5.9\" \"acoustic\" \"May 2026\" \"changes\" building quality handbook",
+    "school post-occupancy acoustic feedback change future design brief specification public proof school acoustics BB93 revision review government proposed respondent rejected",
+    "site:gov.uk building bulletin 93 consultation acoustics response school field evidence adopted exceptions school testing 2015",
+    "\"Willow Dene\" \"6808\" \"acoustic\" Greenwich planning conditions discharge 2024",
+    "site:planning.royalgreenwich.gov.uk \"Willow Dene\" \"acoustic\" planning noise report May 2024",
+    "site:gov.uk generic design brief acoustics technical annex 2f school output specification 2023",
+    "\"school\" \"BB93\" measured \"post occupancy\" Shield open plan primary closed classroom full text Acoustic design named school",
+    "school acoustics BB93 commissioning results school measurements despite compliance shield 2023 case school speech intelligibility named school"
+  ],
+  "screened": [
+    {
+      "candidate": "Victoria handbook changelog search",
+      "reason": "No source-specific rationale or named later Victorian project confirmed; rotated to the traceable England consultation."
+    },
+    {
+      "candidate": "Acoustic consultants' school case pages",
+      "reason": "Named cases exist but some report design expectations only. Used an actual testing table and a separate in-use paper."
+    },
+    {
+      "candidate": "Retrieved commissioning planning mirror",
+      "reason": "No authority discharge/revised compliance decision verified; analyzed as a document from testing consultant, not an agency outcome."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1720Z-S01",
+      "key": "https://www.gov.uk/government/consultations/acoustic-design-of-schools-performance-standards-2014",
+      "url": "https://www.gov.uk/government/consultations/acoustic-design-of-schools-performance-standards-2014",
+      "title": "Acoustic design of schools: performance standards 2014, consultation draft",
+      "type": "public-consultation",
+      "reporter_role": "UK Department for Education, consultation sponsor",
+      "published": "2014-03-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Consultation page, original scope and linked draft front matter and sections",
+      "access_limit": "Proposed standards not evidence of implementation or all affected pupil perspectives.",
+      "evidence_chain": "uk-bb93-school-acoustics-guidance",
+      "related_ids": [
+        "S20261220T1720Z-S02",
+        "S20261220T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1720Z-S02",
+      "key": "https://assets.publishing.service.gov.uk/media/5a7d7c0fed915d269ba8af30/Acoustics_Consultation_government_response_Dec_2014.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7d7c0fed915d269ba8af30/Acoustics_Consultation_government_response_Dec_2014.pdf",
+      "title": "Acoustic design of schools: government response",
+      "type": "consultation-response",
+      "reporter_role": "UK Department for Education, receiving and deciding agency",
+      "published": "2014-12",
+      "accessed": "2026-12-20",
+      "scope_read": "PDF pp.3–5 and 12–14, respondent profile and decisions on questions 5–7",
+      "access_limit": "Summarizes comments; underlying submissions and review committee's feasibility evidence not retrieved.",
+      "evidence_chain": "uk-bb93-school-acoustics-guidance",
+      "related_ids": [
+        "S20261220T1720Z-S01",
+        "S20261220T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1720Z-S03",
+      "key": "https://www.gov.uk/government/publications/bb93-acoustic-design-of-schools-performance-standards",
+      "url": "https://www.gov.uk/government/publications/bb93-acoustic-design-of-schools-performance-standards",
+      "title": "Acoustic design of schools: performance standards (BB93)",
+      "type": "guidance",
+      "reporter_role": "UK Department for Education, guidance publisher",
+      "published": "2015-02",
+      "accessed": "2026-12-20",
+      "scope_read": "GOV.UK publication plus attached February 2015 PDF §§0.4, 0.5 and pre-completion testing",
+      "access_limit": "Evidence of published text, not field compliance or later legal applicability.",
+      "evidence_chain": "uk-bb93-school-acoustics-guidance",
+      "related_ids": [
+        "S20261220T1720Z-S01",
+        "S20261220T1720Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1720Z-S04",
+      "key": "https://questions-statements.parliament.uk/written-questions/detail/2023-07-05/192629/",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2023-07-05/192629/",
+      "title": "School Buildings: Acoustics, written question 192629",
+      "type": "parliamentary-response",
+      "reporter_role": "UK Department for Education minister answering Parliamentary question",
+      "published": "2023-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Question and full published answer",
+      "access_limit": "Question was about the association's 2018 standard, not about all BB93 compliance records.",
+      "evidence_chain": "uk-bb93-school-acoustics-guidance",
+      "related_ids": [
+        "S20261220T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1720Z-S05",
+      "key": "https://docs.planning.org.uk/20240513/53/_GRNW_DCAPR_120087/7x2i2wc5ifi8rsw1.pdf",
+      "url": "https://docs.planning.org.uk/20240513/53/_GRNW_DCAPR_120087/7x2i2wc5ifi8rsw1.pdf",
+      "title": "BB93 Acoustic Commissioning: New SEND Building, Willow Dene School",
+      "type": "commissioning-report",
+      "reporter_role": "Hunter Acoustics, testing consultant",
+      "published": "2024-04-11",
+      "accessed": "2026-12-20",
+      "scope_read": "Report ref 6808/COM1, contents, pp.18–24 and table 6.2 in public planning-document mirror",
+      "access_limit": "Consultant report and sampled results only, no authority discharge letter, remedial revision or timetabled user feedback.",
+      "evidence_chain": "willow-dene-acoustic-commissioning",
+      "related_ids": [
+        "S20261220T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1720Z-S06",
+      "key": "https://andersonacoustics.co.uk/wp-content/uploads/2023/12/Classroom-acoustics-design-beyond-BB93-refurbishment-of-a-hearing-impaired-unit-in-a-mainstream-school-Inter-Noise-Glasgow-2022.pdf",
+      "url": "https://andersonacoustics.co.uk/wp-content/uploads/2023/12/Classroom-acoustics-design-beyond-BB93-refurbishment-of-a-hearing-impaired-unit-in-a-mainstream-school-Inter-Noise-Glasgow-2022.pdf",
+      "title": "Classroom acoustics design beyond BB93: refurbishment of a hearing impaired unit in a mainstream primary school",
+      "type": "conference-paper",
+      "reporter_role": "Acoustic survey practitioners presenting the case",
+      "published": "2022",
+      "accessed": "2026-12-20",
+      "scope_read": "Inter-Noise Glasgow paper, §§1–3, site and user survey, tables and discussion excerpts",
+      "access_limit": "School anonymized; observations and reports are separated. No local authority feasibility decision or post-remediation results confirmed.",
+      "evidence_chain": "london-hearing-unit-post-occupancy",
+      "related_ids": [
+        "S20261220T1720Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1720Z-O01",
+      "source_id": "S20261220T1720Z-S01",
+      "locator": "Consultation page, original scope",
+      "evidence_kind": "consultation-record",
+      "observation": "The 2014 consultation asked for comment on proposed acoustic performance standards to replace the performance part of the 2003 guidance. A draft was available for comment.",
+      "interpretation": "The artifact under review was not the final published wording.",
+      "limits": "Not a source of later decisions or guaranteed participant representativeness.",
+      "context": "UK school-acoustics policy and evidence",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public consultation",
+        "evidence-informed standards"
+      ],
+      "activities": [
+        "consulting on draft"
+      ],
+      "methods": [
+        "public consultation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "draft guidance"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O02",
+      "source_id": "S20261220T1720Z-S02",
+      "locator": "pp.3–5 and Q5 pp.12–13",
+      "evidence_kind": "recipient-decision",
+      "observation": "The agency reports 59 submissions overall. Of the 49 who answered Q5, 33 supported, 11 opposed and five were unsure. A respondent corrected a table symbol; the committee considered feasibility objections, kept the proposed threshold, and clarified cases for locally tailored standards.",
+      "interpretation": "The change decision did not reduce to a majority vote: correction, retained value and scoped exception were distinct outcomes.",
+      "limits": "No underlying committee tests or attributed individual technical submissions available.",
+      "context": "UK school-acoustics policy and evidence",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public consultation",
+        "evidence-informed standards"
+      ],
+      "activities": [
+        "classifying responses",
+        "revising a requirement"
+      ],
+      "methods": [
+        "consultation analysis",
+        "committee review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "response table",
+        "decision text"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O03",
+      "source_id": "S20261220T1720Z-S02",
+      "locator": "Q6a, p.13; Q7b, p.14",
+      "evidence_kind": "recipient-decision",
+      "observation": "In response to a case for smaller sports halls, the department retained a lower limit there and adopted a size-dependent scale rather than one increase across the category. It also accepted a proposal to list established exceptions.",
+      "interpretation": "A recorded objection changed the scope of the draft without abandoning the guidance.",
+      "limits": "Consultation response records reasoning, not sport-hall outcomes or comprehensive acceptance of each submission.",
+      "context": "UK school-acoustics policy and evidence",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public consultation",
+        "evidence-informed standards"
+      ],
+      "activities": [
+        "recording reasons",
+        "adjudicating exceptions"
+      ],
+      "methods": [
+        "technical committee review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "consultation response"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O04",
+      "source_id": "S20261220T1720Z-S03",
+      "locator": "February 2015 PDF §0.4 and testing provisions",
+      "evidence_kind": "published-guidance",
+      "observation": "The final guidance says figures for specialist provision in mainstream accommodation are a starting point and points to design consultation involving specialist and school roles. It describes pre-completion testing and reporting.",
+      "interpretation": "The intended qualification appears in the published source, but recommendation, signed decision and on-site outcome remain separate.",
+      "limits": "No advice here about what any current project must do; a document check only.",
+      "context": "UK school-acoustics policy and evidence",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public consultation",
+        "evidence-informed standards"
+      ],
+      "activities": [
+        "verifying guidance publication"
+      ],
+      "methods": [
+        "draft-to-final text verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BB93"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O05",
+      "source_id": "S20261220T1720Z-S04",
+      "locator": "Written answer, Question 192629",
+      "evidence_kind": "recipient-response",
+      "observation": "Asked for a count under a teachers' association recommendation, the department referred to its own generic brief and BB93 testing guidance, but stated it did not collect the requested count for the association standard.",
+      "interpretation": "A recipient can acknowledge a related standard without having a dataset for the question asked.",
+      "limits": "Does not establish no project tests or no national data on any measure of BB93.",
+      "context": "UK school-acoustics policy and evidence",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public consultation",
+        "evidence-informed standards"
+      ],
+      "activities": [
+        "answering evidence request",
+        "documenting missing denominator"
+      ],
+      "methods": [
+        "written Parliamentary inquiry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "parliamentary record"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O06",
+      "source_id": "S20261220T1720Z-S05",
+      "locator": "§6 table 6.2 and §8 pp.18–24",
+      "evidence_kind": "measured-commissioning",
+      "observation": "Willow Dene's commissioning report distinguishes ambient noise, sound separation and reverberation. Its table reports two teaching rooms with a 0.1-second average reverberation shortfall despite passing the band cap; tested ambient values, walls and floors met stated targets.",
+      "interpretation": "A named project can supply a mix of observations within a single standard, not one pass flag.",
+      "limits": "Sample only. No official acceptance, remediation or measured use under classroom activity verified.",
+      "context": "named London school commissioning",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "acoustic field evaluation",
+        "built environment research"
+      ],
+      "activities": [
+        "commissioning",
+        "checking compliance evidence"
+      ],
+      "methods": [
+        "measurement by room and parameter"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "commissioning test report"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O07",
+      "source_id": "S20261220T1720Z-S06",
+      "locator": "§1 and §§2.4–2.5",
+      "evidence_kind": "field-evaluation",
+      "observation": "In a different school, complaints triggered a feasibility study. Consultants measured room response under unoccupied conditions and separately met occupants. Tested solid partitions met refurbishment criteria, but doors/roomfronts had deficiencies; staff reported noise intrusions during use.",
+      "interpretation": "Tested configuration and experienced context can be carried as separate records rather than treating one as invalidating the other.",
+      "limits": "One case, not Willow Dene. Some reported events were not observed; no speaker/pupil identifiers collected.",
+      "context": "different London mainstream school hearing unit",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "acoustic field evaluation",
+        "built environment research"
+      ],
+      "activities": [
+        "benchmarking",
+        "interviewing",
+        "diagnosing use"
+      ],
+      "methods": [
+        "site measurements",
+        "interviews",
+        "walkthrough"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "performance tables",
+        "user reports"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1720Z-O08",
+      "source_id": "S20261220T1720Z-S06",
+      "locator": "Discussion and conclusion",
+      "evidence_kind": "practitioner-interpretation",
+      "observation": "Practitioners discuss playground use during lessons and louder neighboring activities as contributors not captured in unoccupied testing. They propose scheduling or design remedies, but do not document a completed authority decision.",
+      "interpretation": "A project can run a second, contextual investigation once the metric is insufficient without proving any intervention worked.",
+      "limits": "Recommendations, not longitudinal effects or evidence that the regulations changed again.",
+      "context": "different London mainstream school hearing unit",
+      "regions": [
+        "England",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "acoustic field evaluation",
+        "built environment research"
+      ],
+      "activities": [
+        "generating alternatives"
+      ],
+      "methods": [
+        "triangulating conditions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "field notes",
+        "feasibility study"
+      ],
+      "signals": [
+        "requirements trace",
+        "measurement context"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a project-level signed acceptance or retest after a shortfall, with a matching dated report and evidence about occupant use, or contrast another sector."
+}
