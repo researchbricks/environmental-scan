@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0650Z",
+  "scheduled_for": "2026-12-20T06:50:00Z",
+  "recorded_at": "2026-12-20T06:51:11.994Z",
+  "note_path": "rounds/ongoing/2026-12-20/0650Z.md",
+  "status": "evidence",
+  "question": "When instructors take a published hands-on lesson into a new setting, what parts of the method, format and support do they keep or replace?",
+  "queries": [
+    "reusing adapting existing open research methods lesson instructor published adaptation blog Library Carpentry workshop modified materials feedback adapted teaching no author lesson",
+    "The Carpentries instructor adapted lesson workshop observed learners materials changed report open lesson reuse independent case studies qualitative research methods",
+    "teacher tried Making and Knowing Project classroom adapting lesson hands on history collaborator outside university workshop actual student outputs",
+    "Carpentries UCLA May 2020 workshop UCLA Data Archive site 2020 four weeks feedback instructor session schedule",
+    "\"Teaching Reflections and Tips\" \"Tianna Uchacz\" Making Knowing Texas A&M lesson adapted activities large class students outcomes",
+    "Making Knowing Tianna Uchacz teaching reflections Texas A&M scaling hands-on activities lecture student large class example"
+  ],
+  "screened": [
+    {
+      "candidate": "Oberlin collaborator reflections",
+      "url": "https://teaching640.makingandknowing.org/resources/case-studies/",
+      "reason": "Directory lists teaching reflections and outputs but the linked video was not read as a transcript in this round; no outcome inferred."
+    },
+    {
+      "candidate": "Ten simple rules for collaborative lesson development",
+      "url": "https://doi.org/10.1371/journal.pcbi.1005963",
+      "reason": "Useful recommendation source, but this pass recorded actual instructor adaptation accounts."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0650Z-S01",
+      "key": "https://teaching640.makingandknowing.org/resources/reflection/uchacz-course-reflection/",
+      "url": "https://teaching640.makingandknowing.org/resources/reflection/uchacz-course-reflection/",
+      "title": "Teaching Reflections and Tips from Texas A&M - Tianna Uchacz",
+      "type": "first-person teaching report",
+      "reporter_role": "Tianna Uchacz, adapting instructor and prior Making and Knowing collaborator",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public course reflection with graduate seminar and Spring 2024 scaling sections, practical constraints and assessment links",
+      "access_limit": "No independent cohort comparison, instructor already knew original methods, and course reflections/evaluations are summarized",
+      "evidence_chain": "columbia-making-knowing-ms-fr640-teaching-practice",
+      "related_ids": [
+        "S20261220T0640Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T0650Z-S02",
+      "key": "https://www.carpentries.org/blog/2020/06/ucla-online-workshop/",
+      "url": "https://www.carpentries.org/blog/2020/06/ucla-online-workshop/",
+      "title": "Lessons Learned - Teaching Carpentries Workshop Online UCLA Spring 2020",
+      "type": "first-person teaching report",
+      "reporter_role": "Ibraheem Ali, Jamie Jamison, Kristian Allen, Leigh Phan and Tim Dennis, local teaching team",
+      "published": "2020-06-16",
+      "accessed": "2026-12-20",
+      "scope_read": "Public post including selection of source episodes, local roles, practice time, week-by-week feedback and archive",
+      "access_limit": "First-party report; no comparable task test, learner population matched against prior workshops or evidence of independently completed work from video downloads",
+      "evidence_chain": "ucla-2020-carpentries-online-adaptation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0650Z-O01",
+      "source_id": "S20261220T0650Z-S01",
+      "locator": "Spring 2024 Scaling Up, lab 1 and lab 2",
+      "evidence_kind": "reported instructor practice",
+      "observation": "The adapting instructor tried the originating project's activities in a class of 60 by running two halves of 30, rotating one to an exhibition assignment while the other was in the lab. Pairing and station layout changed; she reports 75 minutes was barely enough for the second activity.",
+      "interpretation": "The retained practice depended on reorganizing participation and timing, not just issuing the same protocol.",
+      "limits": "Prior project instructor adapting it; no observation of a first-time outside instructor or a matched transfer test.",
+      "context": "Texas A&M art history survey adaptation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research pedagogy",
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "adapting a teaching method",
+        "recording pilot constraints"
+      ],
+      "methods": [
+        "instructor reflection",
+        "lab scheduling"
+      ],
+      "frameworks_or_combinations": [
+        "historical source study + hands-on lab + reflection"
+      ],
+      "tools": [
+        "published protocols",
+        "station plans",
+        "reflection assignments"
+      ],
+      "signals": [
+        "scaling constraint",
+        "format adaptation"
+      ],
+      "technology_maturity": "delivered teaching practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0650Z-O02",
+      "source_id": "S20261220T0650Z-S02",
+      "locator": "Workshop Preparation; Instruction & Implementing Feedback",
+      "evidence_kind": "reported instructor practice",
+      "observation": "The team selected and reordered parts of an existing R curriculum for four three-hour online meetings. After feedback it increased breakout practice and added progressively harder questions rather than holding the planned schedule fixed.",
+      "interpretation": "Reuse can include selecting and re-sequencing episodes while retaining the source activity identity.",
+      "limits": "No randomized comparison with the two-day bootcamp or direct assessment of unassisted later R use.",
+      "context": "UCLA research computing workshop",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research pedagogy",
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "adapting a teaching method",
+        "recording pilot constraints"
+      ],
+      "methods": [
+        "curriculum adaptation",
+        "weekly formative feedback"
+      ],
+      "frameworks_or_combinations": [
+        "open lesson reuse + formative assessment + local support"
+      ],
+      "tools": [
+        "open lesson episodes",
+        "small-group challenges"
+      ],
+      "signals": [
+        "feedback-driven change",
+        "content selection"
+      ],
+      "technology_maturity": "delivered teaching practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0650Z-O03",
+      "source_id": "S20261220T0650Z-S02",
+      "locator": "Role Responsibilities and Feedback from Learners & Instruction Team",
+      "evidence_kind": "reported instructor practice",
+      "observation": "Online helpers were assigned to monitor questions, signal recurring issues to instructors, and update shared notes. The team replaced in-room sticky-note feedback with an online form and used chat too, then published recordings.",
+      "interpretation": "Instructions published for a workshop do not encode all the support intervention needed to run it; digital feedback changed who gathered it and when.",
+      "limits": "Self-report by organizers; number of downloads does not establish reuse or independent task success.",
+      "context": "Same UCLA workshop, staffing and feedback",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research pedagogy",
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "adapting a teaching method",
+        "recording pilot constraints"
+      ],
+      "methods": [
+        "role adaptation",
+        "chat and form feedback"
+      ],
+      "frameworks_or_combinations": [
+        "open lesson reuse + formative assessment + local support"
+      ],
+      "tools": [
+        "video meetings",
+        "forms",
+        "Etherpad",
+        "recordings"
+      ],
+      "signals": [
+        "shifted support work",
+        "download versus use"
+      ],
+      "technology_maturity": "delivered teaching practice",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a learner-side attempt to adapt an example independently, with failed attempts visible and facilitator assistance recorded separately from artifact quality."
+}
