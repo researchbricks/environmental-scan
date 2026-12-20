@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0220Z",
+  "scheduled_for": "2026-12-20T02:20:00Z",
+  "recorded_at": "2026-12-20T02:21:05.859Z",
+  "note_path": "rounds/ongoing/2026-12-20/0220Z.md",
+  "status": "evidence",
+  "question": "When primary participants cannot monitor both sides of an interpreted exchange, what gets repaired in the interaction, and what reaches the persistent record?",
+  "queries": [
+    "Svennevig Hansen 2023 repair video remote interpreter healthcare patient other initiated full text when interpreter does not understand",
+    "conversation analysis repair video remote interpreting Svennevig Hansen interpreter-mediated medical encounters participant hears untranslated Norwegian",
+    "interpreter mediated asylum interviews repair empirical Swedish transcripts repair interview minutes Roswell inTRAlinea research",
+    "\"Managing a discourse of reporting\" Wadensjo pdf Stockholm DiVA"
+  ],
+  "screened": [
+    {
+      "candidate": "Recruiting repair: Making sense of interpreters’ embodied actions in a video-mediated environment",
+      "url": "https://journals.sagepub.com/doi/10.1177/14614456221112261",
+      "reason": "Potential overlap in Hansen's Norwegian hospital corpus; not counted as independent evidence."
+    },
+    {
+      "candidate": "Some Thoughts on Repair in Interpreter-mediated Asylum Interviews",
+      "url": "https://www.intralinea.org/specials/article/some_thoughts_on_repair_in_interpreter_mediated_asylum_interviews",
+      "reason": "Related Swedish project lead; no independent chain asserted without dataset comparison."
+    },
+    {
+      "candidate": "Réparations conversationnelles dans un entretien d’asile interprété par téléphone",
+      "url": "https://researchportal.helsinki.fi/en/publications/r%C3%A9parations-conversationnelles-dans-un-entretien-dasile-interpr%C3%A9t/",
+      "reason": "Potential additional country and modality; search record only, no evidence extracted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0220Z-S01",
+      "key": "https://ojs.novus.no/index.php/NLT/article/view/2271",
+      "url": "https://ojs.novus.no/index.php/NLT/article/view/2271",
+      "title": "Reparasjonssekvenser i tolkede samtaler",
+      "type": "journal article",
+      "reporter_role": "Jan Svennevig and Jessica P. B. Hansen, interaction researchers analysing their hospital/video study",
+      "published": "2023-12-23",
+      "accessed": "2026-12-20",
+      "scope_read": "Abstract, methods, analysis §3.1–3.2 and selected transcripts",
+      "access_limit": "Published extracts; no raw recordings reviewed, no complete error count",
+      "evidence_chain": "svennevig-hansen-norwegian-video-medical-repair",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0220Z-S02",
+      "key": "doi:10.1515/multi-2022-0017",
+      "url": "https://doi.org/10.1515/multi-2022-0017",
+      "title": "Managing a discourse of reporting: the complex composing of an asylum narrative",
+      "type": "journal article",
+      "reporter_role": "Cecilia Wadensjö, Hanna Sofia Rehnberg and Zoe Nikolaidou, researchers comparing audio and written records",
+      "published": "2022-05-24",
+      "accessed": "2026-12-20",
+      "scope_read": "Open institutional PDF; abstract, methods/context, analysis synopsis and discussion",
+      "access_limit": "One analysed segment; underlying audio, complete records and final decision not independently verified",
+      "evidence_chain": "wadensjo-rehnberg-nikolaidou-sweden-reporting-case",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "evidence_kind": "observed behavior",
+      "research_types": [
+        "observational research",
+        "qualitative research"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "not applicable",
+      "assumption_relation": "challenges",
+      "id": "S20261220T0220Z-O01",
+      "source_id": "S20261220T0220Z-S01",
+      "locator": "§2; §3.1 excerpts 1–2 and authors' commentary",
+      "observation": "In selected excerpts from eleven recorded hospital encounters, one targeted request for a specific term succeeded even though the interpreter asked late. In a separate case a broad repeat request after a multi-part turn elicited a repetition of the first part; the later part was neither repeated nor rendered in the published sequence.",
+      "interpretation": "A confirmation that something was repeated is not evidence that the ambiguous passage was addressed; the repair needs a referent.",
+      "limits": "Purposively selected sequences with qualified interpreters and pre-pandemic video systems; neither a frequency estimate nor an evaluation of total translation quality.",
+      "context": "Remote hospital interpreting with main speakers together in the ward",
+      "regions": [
+        "Norway"
+      ],
+      "languages": [
+        "Norwegian",
+        "Polish"
+      ],
+      "activities": [
+        "live clarification",
+        "turn-taking",
+        "interpreting"
+      ],
+      "methods": [
+        "multimodal conversation analysis",
+        "video recording"
+      ],
+      "tools": [
+        "videoconferencing",
+        "transcript"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ]
+    },
+    {
+      "evidence_kind": "observed behavior",
+      "research_types": [
+        "observational research",
+        "qualitative research"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "not applicable",
+      "assumption_relation": "challenges",
+      "id": "S20261220T0220Z-O02",
+      "source_id": "S20261220T0220Z-S02",
+      "locator": "Abstract and discussion, pp. 18–19, account of excerpt 6 and follow-up",
+      "observation": "In a 3.5-minute Russian–Swedish sequence compared with one paragraph of minutes, a region query ended in an answer giving a date. The minutes attributed an explanatory comment to the interpreter. At the later checking session, counsel read the caseworker's questions and the applicant's statements but omitted that comment, which was not back-translated or checked.",
+      "interpretation": "A review handoff can miss the material that makes an apparent inconsistency intelligible even when the passage is present in the official record.",
+      "limits": "One institutional case and one selected sequence; no estimate of occurrence or final decision review.",
+      "context": "Face-to-face interpreted research observation of administrative interviewing and subsequent minutes review",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Russian",
+        "Swedish"
+      ],
+      "activities": [
+        "record keeping",
+        "record review",
+        "live clarification"
+      ],
+      "methods": [
+        "conversation analysis",
+        "audio-to-record comparison",
+        "document analysis"
+      ],
+      "tools": [
+        "audio recording",
+        "written minutes"
+      ],
+      "signals": [
+        "concern",
+        "unmet need"
+      ]
+    },
+    {
+      "evidence_kind": "observed behavior",
+      "research_types": [
+        "observational research",
+        "qualitative research"
+      ],
+      "frameworks_or_combinations": [],
+      "technology_maturity": "not applicable",
+      "assumption_relation": "challenges",
+      "id": "S20261220T0220Z-O03",
+      "source_id": "S20261220T0220Z-S02",
+      "locator": "Discussion, pp. 18–19, comparison with minutes and overlapping turns",
+      "observation": "The authors identified spoken self-correction and a signal that the speaker wanted time to find the wording, but the minutes did not mark those purposes. They also report a separate instance where talk overlapped the interpreter's record-oriented utterance and was not taken up.",
+      "interpretation": "The function of a spoken turn can be lost separately from its words; non-recording and a later review omission are different mechanisms.",
+      "limits": "No counterfactual on note-taking practice; the selected excerpt does not measure frequency or intent.",
+      "context": "Spoken exchange compared with a contemporaneously typed single-language summary",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Russian",
+        "Swedish"
+      ],
+      "activities": [
+        "record keeping",
+        "turn-taking",
+        "record review"
+      ],
+      "methods": [
+        "conversation analysis",
+        "audio-to-record comparison"
+      ],
+      "tools": [
+        "audio recording",
+        "written minutes"
+      ],
+      "signals": [
+        "concern"
+      ]
+    }
+  ],
+  "next_gap": "Seek a different setting with an actual correction log or bilingual read-back and report whether it catches ambiguities recorded as clean first-pass entries."
+}
