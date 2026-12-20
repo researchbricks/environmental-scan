@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1900Z",
+  "scheduled_for": "2026-12-20T19:00:00Z",
+  "recorded_at": "2026-12-20T19:01:50.324Z",
+  "note_path": "rounds/ongoing/2026-12-20/1900Z.md",
+  "status": "evidence",
+  "question": "After venue-first browsing: what gets recorded, transcribed and reused when a volunteer repair event generates evidence?",
+  "queries": [
+    "site:tabletennisengland.co.uk officials umpire news volunteer blog training",
+    "site:worldrowing.com umpire world rowing news commission experiences",
+    "site:repaircafe.org nieuws vrijwilligers onderzoek reparatie repair cafe ervaringen",
+    "2025 fourth global repair café survey 946 Charter report 2026 paper electronic repair data Centre for Sustainable Design",
+    "Open Repair Alliance repair data paper form data officers reasons repair cafés logging survey nonresponse repair practice",
+    "site:research.uca.ac.uk Loading legacy repair data RepairMonitor Pearce form missing method 2024",
+    "repair cafe research comparing logged repairs unrecorded repair attempt follow up repair event fieldwork data form",
+    "Swansea City Centre Repair Cafe dashboard Amber Hopper data display repair café website",
+    "site:gov.wales evaluation repair reuse activities published November 2025 Welsh Government"
+  ],
+  "screened": [
+    {
+      "candidate": "World Rowing umpire profiles and Table Tennis England career reports",
+      "reason": "Distinct potential venue; not pursued after the repair-network pivot; no umpiring conclusion drawn.",
+      "url": "https://worldrowing.com/technical/umpiring/"
+    },
+    {
+      "candidate": "English translation of June network post",
+      "reason": "Same survey summary; Dutch page retained for the distinct public reply.",
+      "url": "https://www.repaircafe.org/en/repair-cafes-attract-1-5-million-visitors-every-year/"
+    },
+    {
+      "candidate": "Farnham data collection chapter",
+      "reason": "Repository abstract describes a related local dataset and later dashboard; not treated as an independent full-text migration replication.",
+      "url": "https://research.uca.ac.uk/6861/"
+    },
+    {
+      "candidate": "Webinar",
+      "reason": "Linked from public report; no transcript read."
+    },
+    {
+      "candidate": "Swansea public dashboard artifact",
+      "reason": "Direct page search surfaced the organizer guidance and ORA-hosted testimony; display itself not confirmed."
+    },
+    {
+      "candidate": "ORA download page",
+      "reason": "Checked publication frame; no raw-row analysis, not a population denominator.",
+      "url": "https://openrepair.org/open-data/downloads/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1900Z-S01",
+      "key": "https://cfsd.org.uk/wp-content/uploads/2026/06/4th-Global-Repair-Cafe-Survey-Results.pdf",
+      "url": "https://cfsd.org.uk/wp-content/uploads/2026/06/4th-Global-Repair-Cafe-Survey-Results.pdf",
+      "title": "4th Global Repair Café Survey Results",
+      "type": "survey-results slides",
+      "reporter_role": "Beth Quinton and Peter Counter, UCA doctoral researchers",
+      "published": "2026-06",
+      "accessed": "2026-12-20",
+      "scope_read": "Method; country and respondent roles; slides 52–55 (Q50–55)",
+      "access_limit": "Results slides, not respondent-level data; linked webinar transcript not reviewed.",
+      "evidence_chain": "repair-cafe-global-survey-2025",
+      "related_ids": [
+        "S20261220T1900Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S02",
+      "key": "https://www.repaircafe.org/repair-cafes-trekken-jaarlijks-15-miljoen-bezoekers/",
+      "url": "https://www.repaircafe.org/repair-cafes-trekken-jaarlijks-15-miljoen-bezoekers/",
+      "title": "Repair Cafés trekken jaarlijks 1,5 miljoen bezoekers",
+      "type": "network news and comments",
+      "reporter_role": "Repair Café International, survey supporter and commenter; one public reader",
+      "published": "2026-06-24",
+      "accessed": "2026-12-20",
+      "scope_read": "Dutch summary plus reader question and July 17 network reply",
+      "access_limit": "Summary and dashboard pointer; exact dashboard filter/date for reply unstated.",
+      "evidence_chain": "repair-cafe-global-survey-2025",
+      "related_ids": [
+        "S20261220T1900Z-S01",
+        "S20261220T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S03",
+      "key": "discourse:talk.restarters.net:21468",
+      "url": "https://talk.restarters.net/t/help-what-data-do-i-need-to-record/21468",
+      "title": "HELP! What data do I need to record?",
+      "type": "practitioner forum thread",
+      "reporter_role": "public event organizer and Restarters community respondent",
+      "published": "2024-04-26",
+      "accessed": "2026-12-20",
+      "scope_read": "All six public posts, April 26–29",
+      "access_limit": "No private follow-up or actual submitted data accessed.",
+      "evidence_chain": "restarters-minimum-data-thread-21468",
+      "related_ids": [
+        "S20261220T1900Z-S04",
+        "S20261220T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S04",
+      "key": "https://openrepair.org/repair-data/repair-data-fixfest-2022/",
+      "url": "https://openrepair.org/repair-data/repair-data-fixfest-2022/",
+      "title": "Repair data @ Fixfest 2022",
+      "type": "workshop report",
+      "reporter_role": "Open Repair Alliance, co-facilitator reporting group discussion",
+      "published": "2022-11-01",
+      "accessed": "2026-12-20",
+      "scope_read": "Workshop, suggested approaches, data ownership and follow-up",
+      "access_limit": "No separate observation of trials or adoption rates.",
+      "evidence_chain": "ora-fixfest-2022",
+      "related_ids": [
+        "S20261220T1900Z-S03",
+        "S20261220T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S05",
+      "key": "https://research.uca.ac.uk/6377/",
+      "url": "https://research.uca.ac.uk/6377/",
+      "title": "Loading legacy repair data into RepairMonitor",
+      "type": "applied project report",
+      "reporter_role": "John Pearce and Martin Charter, authors of Farnham transfer case",
+      "published": "2024-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Repository record and linked report, §§3–7, particularly §§4.4 and 5",
+      "access_limit": "Local pilot and effort estimates; no controlled bulk/manual comparison or current capability test.",
+      "evidence_chain": "farnham-repair-monitor-legacy-pilot",
+      "related_ids": [
+        "S20261220T1900Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S06",
+      "key": "https://www.gov.wales/sites/default/files/statistics-and-research/2025-11/evaluation-of-repair-and-reuse-activities.pdf",
+      "url": "https://www.gov.wales/sites/default/files/statistics-and-research/2025-11/evaluation-of-repair-and-reuse-activities.pdf",
+      "title": "Evaluation of Repair and Reuse Activities",
+      "type": "commissioned evaluation",
+      "reporter_role": "Heron et al., evaluators reporting to Welsh Government",
+      "published": "2025-11-25",
+      "accessed": "2026-12-20",
+      "scope_read": "§§2.1–2.2, 4.4.2 and 5.2; report no. 110/2025",
+      "access_limit": "Monitoring absent or inconsistent for much of programme; underlying files not available.",
+      "evidence_chain": "welsh-cef-repair-reuse-evaluation-2019-2025",
+      "related_ids": [
+        "S20261220T1900Z-S07"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S07",
+      "key": "https://www.environmentcentre.org.uk/beyond-recycling/repair-cafe",
+      "url": "https://www.environmentcentre.org.uk/beyond-recycling/repair-cafe",
+      "title": "Repair Cafe — Environment Centre Swansea",
+      "type": "operating guidance",
+      "reporter_role": "local venue organizer, explaining the visitor workflow",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "What can I expect; steps 1–3; volunteer roles",
+      "access_limit": "Operating guidance rather than observation or completion audit.",
+      "evidence_chain": "swansea-environment-centre-repair-workflow",
+      "related_ids": [
+        "S20261220T1900Z-S06",
+        "S20261220T1900Z-S08"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S08",
+      "key": "https://openrepair.org/open-data/uses-and-testimonials/",
+      "url": "https://openrepair.org/open-data/uses-and-testimonials/",
+      "title": "Testimonials and uses",
+      "type": "curated user testimony",
+      "reporter_role": "named Swansea organizer Amber Hopper, quoted by the data publisher",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "Testimonials; Swansea passage; reasons for downloads",
+      "access_limit": "No live dashboard artifact or visitor usage measurements; selected testimony.",
+      "evidence_chain": "ora-use-testimonials",
+      "related_ids": [
+        "S20261220T1900Z-S07",
+        "S20261220T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T1900Z-S09",
+      "key": "https://openrepair.org/open-data/how-to-use-the-open-repair-alliance-data/",
+      "url": "https://openrepair.org/open-data/how-to-use-the-open-repair-alliance-data/",
+      "title": "How to use the Open Repair Alliance data",
+      "type": "data documentation",
+      "reporter_role": "Open Repair Alliance, collector/aggregator",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "Export and sharing; caveats on coverage and interpretation",
+      "access_limit": "Not a missingness audit; no raw records inspected.",
+      "evidence_chain": "ora-dataset-guidance",
+      "related_ids": [
+        "S20261220T1900Z-S02",
+        "S20261220T1900Z-S03",
+        "S20261220T1900Z-S04",
+        "S20261220T1900Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1900Z-O01",
+      "source_id": "S20261220T1900Z-S01",
+      "locator": "Method; Q8–9; Q50 slide 52",
+      "evidence_kind": "survey result",
+      "observation": "Of 4,227 invitees, 946 responded (22.4%); 87% of responses were European. Among 946 responses to Q50, 45% reported paper followed by electronic transcription, 38% paper only, 11% direct electronic capture and 6% no logging.",
+      "interpretation": "A digital corpus may omit organized paper collection rather than merely unobserved repair.",
+      "limits": "Self-report with invitation and nonresponse limits; not minutes of work, not an item-level frame.",
+      "context": "Global survey offered in English, French and German; leaders/managers were 81% among 945 answering the role item.",
+      "regions": [
+        "International",
+        "Europe"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "data collection",
+        "digitisation"
+      ],
+      "methods": [
+        "organizational survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "JISC Survey",
+        "paper forms"
+      ],
+      "signals": [
+        "existing solution",
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1900Z-O02",
+      "source_id": "S20261220T1900Z-S01",
+      "locator": "Q51–52 slides 53–54",
+      "evidence_kind": "survey result",
+      "observation": "Of 104 responding to the direct-electronic follow-up item, 63% described repairers telling an administrator, 24% mixed, 13% repairers self-entering. Of 415 without electronic records, 41% selected paper being easier, 39% being too busy and 30% not seeing a point in sharing.",
+      "interpretation": "Digital at the event does not imply the repairer enters the evidence; perceived value and workload may matter alongside tools.",
+      "limits": "Separate conditional denominators; reasons are multiple responses; not measured causes or attribution of field-specific errors.",
+      "context": "Same survey, two separate branch questions.",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "data entry",
+        "data sharing"
+      ],
+      "methods": [
+        "conditional survey questions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "capacity barrier"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1900Z-O03",
+      "source_id": "S20261220T1900Z-S02",
+      "locator": "June 24 summary; July 17 reply to first comment",
+      "evidence_kind": "public reply",
+      "observation": "A reader asked what share of repairs succeeded; the network replied with 63% and a RepairMonitor link, separately from its report of the organizer survey.",
+      "interpretation": "A summary and its comment can link two distinct evidence populations while appearing to answer one question.",
+      "limits": "Filter/date and denominator were not supplied in the reply; neither the result for all repair events nor a survey-derived success rate was verified.",
+      "context": "Dutch network publication with public comments; same underlying survey as S01 for the summary, different system for reply.",
+      "regions": [
+        "International",
+        "Netherlands"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "research communication",
+        "answering feedback"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RepairMonitor"
+      ],
+      "signals": [
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1900Z-O04",
+      "source_id": "S20261220T1900Z-S03",
+      "locator": "Public posts 1–2 and 5–6",
+      "evidence_kind": "practitioner account",
+      "observation": "An organizer asked the same evening which details had to be gathered; the reply prioritized item type and status, distinguished other useful details and warned not to double-log in two feeds. The organizer later reported the event went well, with feedback to follow offline.",
+      "interpretation": "A compact operational answer can be useful under time pressure, but may be narrower than an analyst's preferred minimum.",
+      "limits": "Single thread; no evidence what was entered, shared or excluded, and no observed implementation of duplicate prevention.",
+      "context": "Public UK events forum, six posts.",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "instrument selection",
+        "data collection"
+      ],
+      "methods": [
+        "practitioner discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Fixometer",
+        "RepairMonitor"
+      ],
+      "signals": [
+        "question",
+        "workaround",
+        "duplicate risk"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1900Z-O05",
+      "source_id": "S20261220T1900Z-S04",
+      "locator": "Ideas to simplify data collection; Who collects the data",
+      "evidence_kind": "workshop report",
+      "observation": "Co-facilitators reported time pressure on both repairers and hosts. The group discussed starter paper forms, visitor interviewing, dedicated data volunteers and post-event follow-up, and said Repair Café Wales was trialling visitor involvement.",
+      "interpretation": "Assigning responsibility is an alternative to changing capture technology; trials and suggestions should not be logged as stable practices.",
+      "limits": "Workshop account; no measurements of retention, workload shift, trial outcomes or relative effectiveness.",
+      "context": "Brussels Fixfest breakout with repair-community participants.",
+      "regions": [
+        "Belgium",
+        "UK",
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "assigning roles",
+        "data capture"
+      ],
+      "methods": [
+        "facilitated discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "capacity barrier",
+        "proposed solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1900Z-O06",
+      "source_id": "S20261220T1900Z-S05",
+      "locator": "§4.4.3, fig. 8; §6",
+      "evidence_kind": "documented migration",
+      "observation": "Farnham migration extracted non-repair reasons from a free-text repair-solution field. One entry named both a missing part and poor economics; another in which the owner had to leave was mapped to a time-related category.",
+      "interpretation": "A recipient taxonomy can conflate a constraint on attendance with a constraint on repair unless the original text and mapper judgment remain visible.",
+      "limits": "Examples reflect the authors' transfer, not intercoder agreement or a representative rate of ambiguous mappings.",
+      "context": "Farnham paper forms transcribed into Excel, then remapped into RepairMonitor.",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "classification",
+        "migration"
+      ],
+      "methods": [
+        "schema mapping",
+        "case study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Excel",
+        "RepairMonitor"
+      ],
+      "signals": [
+        "workaround",
+        "information loss"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1900Z-O07",
+      "source_id": "S20261220T1900Z-S05",
+      "locator": "§§5.1–5.2 and 6",
+      "evidence_kind": "documented migration",
+      "observation": "Report describes 1,000 Farnham pilot rows manually entered from 2020–24, about 20 records/hour locally, versus about 5 hours for 70–80 Weymouth paper records. The foundation told the authors bulk upload had caused errors; the authors estimated 5–7 hours per 100 manual rows for the cases discussed.",
+      "interpretation": "Automating transfer cannot be assumed to remove schema alignment and validation work; manual entry surfaced issues after initial review.",
+      "limits": "Case-based estimates, different fields and formats; no randomized or current bulk-upload capability comparison.",
+      "context": "Repair café database transfer to a structured receiving system.",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "migration",
+        "data cleaning"
+      ],
+      "methods": [
+        "worked pilot",
+        "effort estimate"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Excel",
+        "RepairMonitor"
+      ],
+      "signals": [
+        "capacity barrier",
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1900Z-O08",
+      "source_id": "S20261220T1900Z-S06",
+      "locator": "§§2.1–2.2, 4.4.2, 5.2.2",
+      "evidence_kind": "commissioned evaluation",
+      "observation": "Evaluators report systematic monitoring for 11 funded projects and minimal, inconsistent or absent monitoring for 47 others; these counts exclude the two network funding streams discussed separately. Late-arriving data limited redesign. They cite volunteer burden and data-sharing agreements as barriers, while some projects did use network systems.",
+      "interpretation": "Installed reporting systems and individually funded programme coverage are distinct; an evaluation may need fallback fieldwork and cannot infer absent outcomes from absent records.",
+      "limits": "Mixed project types and periods; not an audit of every café or a causal estimate of missingness.",
+      "context": "Welsh Circular Economy Fund repair and reuse portfolio. Evaluators used desk review, stakeholder interviews and distinct programme/organization logic models.",
+      "regions": [
+        "Wales"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme evaluation"
+      ],
+      "activities": [
+        "monitoring",
+        "evaluation design"
+      ],
+      "methods": [
+        "document review",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [
+        "theory of change",
+        "mixed methods"
+      ],
+      "tools": [],
+      "signals": [
+        "coverage gap",
+        "capacity barrier"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1900Z-O09",
+      "source_id": "S20261220T1900Z-S07",
+      "locator": "What can I expect; steps 1–3",
+      "evidence_kind": "operating guidance",
+      "observation": "Swansea's Environment Centre asks visitors to complete a form on paper or online at intake and complete the reverse side or online form after repair; it links the latter to insurance and feeding data into a wider network. It also seeks non-repairer volunteers to help people complete forms.",
+      "interpretation": "Local workflow has uses and helpers that an aggregate repair dataset cannot show; a returning item with a part may need a distinct follow-up status.",
+      "limits": "Published process, not observed compliance or deduplicated round trips.",
+      "context": "Specific local venue and stated public workflow; no assumption that the testimonial dashboard is the same system.",
+      "regions": [
+        "Wales"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "intake",
+        "outcome capture"
+      ],
+      "methods": [
+        "visitor form"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper forms",
+        "online forms"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1900Z-O10",
+      "source_id": "S20261220T1900Z-S08",
+      "locator": "Testimonials; Swansea City Centre Repair Cafe",
+      "evidence_kind": "recipient testimony",
+      "observation": "Amber Hopper said the local café combined ORA figures with other information in a dashboard displayed to repairers and visitors, describing the larger comparison as motivating.",
+      "interpretation": "A data return to contributors is plausible and reported, not merely promised by the publisher.",
+      "limits": "Publisher-selected account, no artifact recovered or observed recipient behavior; the separate local guidance corroborates data collection but not this dashboard.",
+      "context": "Swansea local reuse of an aggregated dataset.",
+      "regions": [
+        "Wales"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "sharing findings",
+        "secondary use"
+      ],
+      "methods": [
+        "dashboard reuse"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ORA dataset",
+        "dashboard"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1900Z-O11",
+      "source_id": "S20261220T1900Z-S09",
+      "locator": "Caveats around the data",
+      "evidence_kind": "data provider guidance",
+      "observation": "ORA warns that some groups do not log or contribute digitally, records can be incomplete, and low counts can reflect what visitors bring; it does not showcase brand-level comparisons in its overview.",
+      "interpretation": "Collection and publication boundaries should be retained when moving data into an analysis workspace.",
+      "limits": "Provider caveat not a measurement of omitted records or the relative contribution of each mechanism.",
+      "context": "Multi-network public collection of volunteered community event records.",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community monitoring"
+      ],
+      "activities": [
+        "secondary data analysis",
+        "documentation"
+      ],
+      "methods": [
+        "documented coverage caveats"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ORA dashboard"
+      ],
+      "signals": [
+        "coverage gap",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a public paired site study comparing all assisted items with the subset logged, transferred, and later revisited, or visitor-observed follow-up versus an intention to return."
+}
