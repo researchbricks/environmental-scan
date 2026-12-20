@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2330Z",
+  "scheduled_for": "2026-12-20T23:30:00Z",
+  "recorded_at": "2026-12-20T23:31:55.400Z",
+  "note_path": "rounds/ongoing/2026-12-20/2330Z.md",
+  "status": "evidence",
+  "question": "Can a citizen-reported map correction be followed from note to data revision, and where does a closed note fail to establish a repair?",
+  "queries": [
+    "OpenStreetMap Notes study note resolution contribution changeset closed notes who fixes empirical analysis notes OpenStreetMap",
+    "OpenStreetMap notes resolved with changeset public notes survey local community quality false closed report missing wheelchair example",
+    "OpenStreetMap Notes linking changeset note comment closing note public note fixed editors OpenStreetMap diary analysis workload duration",
+    "Mapillary OpenStreetMap notes MapRoulette resolved validation cannot complete paper mapping task survey editors note lifecycle",
+    "site:openstreetmap.org/note \"Resolved\" \"changeset\" public map OpenStreetMap fixed cycleway crossing library",
+    "OpenStreetMap UK Q1 2023 Fixmes Notes results quarterly project notes closed January March UK",
+    "notatón Colombia OpenStreetMap notas resultados cerrar diario mapeo Resolución 2025"
+  ],
+  "screened": [
+    {
+      "candidate": "Harry Wood’s State of the Map Europe talk",
+      "url": "https://harrywood.co.uk/blog/2025/11/29/openstreetmap-notes-sotmeu-dundee-talk/",
+      "reason": "Used as positive case locator; the underlying note and changeset, not the talk again, substantiate that case."
+    },
+    {
+      "candidate": "MapRoulette operator guide",
+      "url": "https://blog.maproulette.org/2020/12/01/what-if-i-cant-fix-a-maproulette-task/",
+      "reason": "Related but separate task type; documentation does not show real triage duration."
+    },
+    {
+      "candidate": "OSM chapter interview on notathons",
+      "url": "https://blog.openstreetmap.org/2022/10/26/the-evolution-of-notathons-in-latin-america/",
+      "reason": "Same organizer chain as Spanish project account; no new observation required here."
+    },
+    {
+      "candidate": "Key closed:note",
+      "url": "https://wiki.openstreetmap.org/wiki/Key:closed:note",
+      "reason": "Reviewed meaning of editor-generated marker; observed case uses actual version artifact instead of documentation alone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2330Z-S01",
+      "key": "https://www.openstreetmap.org/note/760136",
+      "url": "https://www.openstreetmap.org/note/760136",
+      "title": "OSM note 760136: building geometry",
+      "type": "public map correction note",
+      "reporter_role": "Original volunteer reporter and recipient mapper",
+      "published": "2016–2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Submission and closure discussion",
+      "access_limit": "Note history alone does not establish extent of map update.",
+      "evidence_chain": "osm-arrowbear-760136",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2330Z-S02",
+      "key": "https://www.openstreetmap.org/changeset/174553814",
+      "url": "https://www.openstreetmap.org/changeset/174553814",
+      "title": "OSM changeset 174553814: squared building outlines",
+      "type": "committed map changeset",
+      "reporter_role": "Volunteer editor",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Changeset metadata, versioned ways, discussion, one linked version page",
+      "access_limit": "No field check or reconstruction of all related edits.",
+      "evidence_chain": "osm-arrowbear-760136",
+      "related_ids": [
+        "S20261220T2330Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T2330Z-S03",
+      "key": "https://www.openstreetmap.org/note/4747375",
+      "url": "https://www.openstreetmap.org/note/4747375",
+      "title": "OSM note 4747375: municipality-wide missing sidewalks",
+      "type": "public map correction note",
+      "reporter_role": "Reporter and reviewing volunteers",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Status changes and rationale",
+      "access_limit": "No direct ground verification; omitted coordinates and handles.",
+      "evidence_chain": "osm-sidewalk-4747375",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2330Z-S04",
+      "key": "https://community.openstreetmap.org/t/clarification-on-note-handling-and-resolution-guidelines/130413",
+      "url": "https://community.openstreetmap.org/t/clarification-on-note-handling-and-resolution-guidelines/130413",
+      "title": "Clarification on note handling and resolution guidelines",
+      "type": "public community discussion",
+      "reporter_role": "Reporting and reviewing mappers",
+      "published": "2025-05-22 thread",
+      "accessed": "2026-12-20",
+      "scope_read": "Opening and sampled replies about actionability, local backlog and closing",
+      "access_limit": "Voluntary participants, not official uniform policy or representative survey.",
+      "evidence_chain": "osm-sidewalk-4747375",
+      "related_ids": [
+        "S20261220T2330Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T2330Z-S05",
+      "key": "https://wiki.openstreetmap.org/wiki/ES:Colombia/Proyectos/Resoluci%C3%B3n_de_notas",
+      "url": "https://wiki.openstreetmap.org/wiki/ES:Colombia/Proyectos/Resoluci%C3%B3n_de_notas",
+      "title": "Colombia: Resolución de notas",
+      "type": "practitioner workflow report",
+      "reporter_role": "MaptimeBogotá and collaborating mappers",
+      "published": "2021–2022 programme history",
+      "accessed": "2026-12-20",
+      "scope_read": "History, meetings, methodology and invalid/useful headings",
+      "access_limit": "Group retrospective and conventions, no sampled validation of all closures.",
+      "evidence_chain": "osm-colombia-notathon",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2330Z-S06",
+      "key": "https://wiki.openstreetmap.org/wiki/UK_Quarterly_Project/2023/2023_Q1_Project:_Fixmes_and_Notes",
+      "url": "https://wiki.openstreetmap.org/wiki/UK_Quarterly_Project/2023/2023_Q1_Project:_Fixmes_and_Notes",
+      "title": "UK Q1 2023: Fixmes and Notes",
+      "type": "local project page",
+      "reporter_role": "UK quarterly project contributors",
+      "published": "2023-03-02 page revision",
+      "accessed": "2026-12-20",
+      "scope_read": "Baseline, treatment of notes vs data tags and progress caveats",
+      "access_limit": "Guidance and examples, not proof every contributor followed.",
+      "evidence_chain": "osm-uk-q1-2023",
+      "related_ids": [
+        "S20261220T2330Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T2330Z-S07",
+      "key": "https://osmuk.org/agm/annual-report-of-the-directors-2023/",
+      "url": "https://osmuk.org/agm/annual-report-of-the-directors-2023/",
+      "title": "OpenStreetMap UK directors’ annual report 2023",
+      "type": "directors’ programme report",
+      "reporter_role": "OpenStreetMap UK CIC directors",
+      "published": "2023-09-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Quarterly project outcomes",
+      "access_limit": "Self-reported totals; no item-level reconciliation.",
+      "evidence_chain": "osm-uk-q1-2023",
+      "related_ids": [
+        "S20261220T2330Z-S06"
+      ]
+    },
+    {
+      "id": "S20261220T2330Z-S08",
+      "key": "doi:10.3390/ijgi9060372",
+      "url": "https://www.mdpi.com/2220-9964/9/6/372",
+      "title": "Quality Verification of Volunteered Geographic Information Using OSM Notes Data in a Global Context",
+      "type": "peer-reviewed log analysis",
+      "reporter_role": "Toshikazu Seto, Hiroshi Kanasugi and Yuichiro Nishimura",
+      "published": "2020-06-06",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, historical totals, selected exploratory discussion and conclusion",
+      "access_limit": "Historical note records; spatial attribution and status analysis, not an edit audit.",
+      "evidence_chain": "osm-notes-global-seto",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2330Z-S09",
+      "key": "https://www.openstreetmap.org/user/joost%20schouppe/diary/43057",
+      "url": "https://www.openstreetmap.org/user/joost%20schouppe/diary/43057",
+      "title": "OpenStreetMap Notes: some interesting stats",
+      "type": "practitioner log analysis",
+      "reporter_role": "Joost Schouppe, mapper and analyst",
+      "published": "2018-01-01",
+      "accessed": "2026-12-20",
+      "scope_read": "Cohort filters, source attribution and reply caveats",
+      "access_limit": "Preliminary self-published analysis; no reopenings and heuristic third-party app labels.",
+      "evidence_chain": "osm-notes-cohort-schouppe",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2330Z-O01",
+      "source_id": "S20261220T2330Z-S02",
+      "locator": "Tags, Ways and Discussion; joined to note 760136",
+      "evidence_kind": "linked operational artifacts",
+      "observation": "A building-outline note was marked resolved by a different mapper. Changeset 174553814 names note 760136 through closed:note, cites imagery and notes as sources, lists two building ways with versions, and contains a later thank-you from the source note’s author.",
+      "interpretation": "An explicit note identifier on the published edit, plus visible versions and author follow-up, gives a stronger chain than a resolution label.",
+      "limits": "One changeset lists two buildings, whereas the note asked about buildings throughout the area. No audit of all geometry or field accuracy.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "artifact tracing"
+      ],
+      "research_types": [
+        "issue reporting",
+        "map correction",
+        "follow-up discussion"
+      ],
+      "activities": [
+        "identifier join",
+        "version inspection"
+      ],
+      "methods": [
+        "OSM Notes",
+        "iD",
+        "changeset history"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "versioned downstream use",
+        "named recipient role"
+      ],
+      "signals": "supports",
+      "technology_maturity": "deployed",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2330Z-O02",
+      "source_id": "S20261220T2330Z-S03",
+      "locator": "Description and Discussion, currently unresolved",
+      "evidence_kind": "documented disagreement in status history",
+      "observation": "A broad report about missing sidewalks was repeatedly closed and reactivated. Closing comments argued that a municipality-wide omission was too generic; the reporter disagreed about marking it resolved. The note currently displays unresolved with a link to the discussion.",
+      "interpretation": "Openness can mean disagreement or scope mismatch, rather than a worker not yet having started. Closure need not mean repair.",
+      "limits": "No linked correction verified, and not a judgement about actual sidewalk coverage.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "artifact tracing"
+      ],
+      "research_types": [
+        "queue review",
+        "reopening"
+      ],
+      "activities": [
+        "event history reading"
+      ],
+      "methods": [
+        "OSM Notes"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "closed without verified repair",
+        "status reversed"
+      ],
+      "signals": "challenges",
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2330Z-O03",
+      "source_id": "S20261220T2330Z-S04",
+      "locator": "Opening and selected discussion replies",
+      "evidence_kind": "reported moderation criteria",
+      "observation": "Reviewers said specificity and local workload shaped whether an unresolved-looking issue was kept; for an area already known to be unmapped one added note over a broad area was described as less useful than a pinpointed exception.",
+      "interpretation": "Which recipient can investigate and at what granularity are separate from the truth of an observation.",
+      "limits": "Discussion does not establish that notes add no value generally or measure time saved by closure.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "Italy",
+        "online"
+      ],
+      "languages": [
+        "community discussion"
+      ],
+      "research_types": [
+        "triage",
+        "prioritization"
+      ],
+      "activities": [
+        "qualitative counterexamples"
+      ],
+      "methods": [
+        "OSM community forum"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "local context",
+        "workload barrier"
+      ],
+      "signals": "mixed",
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2330Z-O04",
+      "source_id": "S20261220T2330Z-S05",
+      "locator": "History; Trabajo realizado; Metodología; Mensajes de resolución",
+      "evidence_kind": "reported work practice and outcomes",
+      "observation": "The group reported an old backlog above 6,000 open in late 2020, weekly virtual work from May 2021, and clearance of old notes by January 2022. A resolved note can have a note-number commit and personal message, while already mapped, too imprecise and device-related reports may be closed for different reasons. Anonymous creators are not described as receiving the reply.",
+      "interpretation": "The work involved coordination as well as an editor; distinguish map action from rejection, prior completion and possible notification.",
+      "limits": "Backlog snapshots are operator-reported. No read confirmation, observed triage minutes or inferred proportional accuracy improvement.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "participatory mapping"
+      ],
+      "research_types": [
+        "backlog reduction",
+        "case classification",
+        "communication"
+      ],
+      "activities": [
+        "coordinated review sessions",
+        "note-to-edit linking"
+      ],
+      "methods": [
+        "JOSM",
+        "note listings",
+        "OSM Notes"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "nontechnical coordination",
+        "different types of closure"
+      ],
+      "signals": "mixed",
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2330Z-O05",
+      "source_id": "S20261220T2330Z-S06",
+      "locator": "Welcome; Notes; Resolving fixmes; Progress",
+      "evidence_kind": "documented methodology transfer",
+      "observation": "The UK project explicitly credits the Colombia initiative, starts with 30,028 UK open notes, and separates free-standing notes from fixme tags on map elements. Guidance treats closure without fixing a valid issue as unhelpful even if the statistics improve, and new notes found during fieldwork as acceptable.",
+      "interpretation": "Adoption of an organizing practice can be traced while the success metric stays contestable.",
+      "limits": "The page indicates inspiration and process, not how much of the Colombian workflow or tooling transferred.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "UK",
+        "Colombia"
+      ],
+      "languages": [
+        "community programme"
+      ],
+      "research_types": [
+        "cross-team reuse",
+        "field issue tracking"
+      ],
+      "activities": [
+        "separate unit definitions",
+        "baseline inventory"
+      ],
+      "methods": [
+        "OSM Notes",
+        "fixme tags"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "named downstream transfer",
+        "metric incentive"
+      ],
+      "signals": "supports",
+      "technology_maturity": "deployed",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2330Z-O06",
+      "source_id": "S20261220T2330Z-S07",
+      "locator": "Community engagement, Q1 Success",
+      "evidence_kind": "organizer-reported operational tallies",
+      "observation": "Directors reported nearly 8,000 notes resolved and closed plus nearly 9,000 fixme-tag cases addressed after quarterly projects restarted.",
+      "interpretation": "Measure distinct queues independently and ask whether each reported outcome corresponds to an edit, prior fix or closure reason.",
+      "limits": "No denominator reconciliation or random check; counts are not interchangeable with quality outcomes and may overlap in underlying issues.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "programme reporting"
+      ],
+      "research_types": [
+        "counting closures",
+        "reporting results"
+      ],
+      "activities": [
+        "administrative counts"
+      ],
+      "methods": [
+        "note and data-tag records"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "different units",
+        "outcome gap"
+      ],
+      "signals": "mixed",
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2330Z-O07",
+      "source_id": "S20261220T2330Z-S08",
+      "locator": "Methods; Table 3; Conclusions",
+      "evidence_kind": "original historical log analysis",
+      "observation": "From the April 2013–April 2019 archive, 1,310,970 of 1,726,403 notes were classified closed (75.94%). The authors transformed note records so they could extract status dates and join locations to country boundaries without relying on ordinary map-feature import.",
+      "interpretation": "A published closure statistic can be reproducible yet not an estimate of actually repaired map errors.",
+      "limits": "Distinct open stock/closed cohorts; no universal content check, map-history join or field validation established by this count.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "Global",
+        "Japan research team"
+      ],
+      "languages": [
+        "historical log analysis"
+      ],
+      "research_types": [
+        "data preparation",
+        "status monitoring"
+      ],
+      "activities": [
+        "spatial join",
+        "status extraction"
+      ],
+      "methods": [
+        "QGIS",
+        "OSM note archive"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "reuse of operational records",
+        "status not ground truth"
+      ],
+      "signals": "mixed",
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2330Z-O08",
+      "source_id": "S20261220T2330Z-S09",
+      "locator": "Notes are often personal; And we can’t keep up; Maps.me",
+      "evidence_kind": "practitioner empirical analysis",
+      "observation": "In a selected subset of logged-in notes at least 90 days old and already closed, about half were self-closed. Among those self-closures 96% had no interaction. The analyst compared 90-day closure rates by presumed source and reported a markedly different result for app-sourced notes, while excluding reopenings and identifying apps through text fragments.",
+      "interpretation": "A successful-looking note lifecycle may be a personal reminder rather than transfer of evidence to another person. A cohort of sufficiently old notes is necessary for a fixed time target.",
+      "limits": "Not all notes, does not verify map change, and app classification is not definitive.",
+      "context": "Volunteered geographic information: community notes, correction decisions and map edits",
+      "regions": [
+        "Global"
+      ],
+      "languages": [
+        "practitioner log analysis"
+      ],
+      "research_types": [
+        "cohort segmentation",
+        "recipient tracing"
+      ],
+      "activities": [
+        "time threshold",
+        "status-user join"
+      ],
+      "methods": [
+        "note archive",
+        "app text marker"
+      ],
+      "frameworks_or_combinations": [
+        "volunteered geographic information"
+      ],
+      "tools": [
+        "self-closure",
+        "response metric caveat"
+      ],
+      "signals": "challenges",
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for independently revisited fixes, captured search or field time for unresolved notes, and reasons a report was redirected rather than merely closed."
+}
