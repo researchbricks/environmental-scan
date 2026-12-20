@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2040Z",
+  "scheduled_for": "2026-12-20T20:40:00Z",
+  "recorded_at": "2026-12-20T20:41:53.036Z",
+  "note_path": "rounds/ongoing/2026-12-20/2040Z.md",
+  "status": "evidence",
+  "question": "What changed when a seemingly plausible visitor count was revised, and what can a downstream reader verify about the affected figures, periods and cohorts?",
+  "queries": [
+    "public library automation outage manual checkout backup reconciliation restored transactions library case report self checkout",
+    "library migration offline circulation upload failures manual paper checkout reconciliation case study library system",
+    "museum visitor counts electronic counter outage manual log corrected attendance audit undercount case",
+    "public transit ridership automatic passenger counter outage imputation manual counts audit comparison stored upload missing",
+    "site:npg.org.uk 1691547 1072377 attendance faulty 2018 annual report visitor revised",
+    "site:gov.uk \"National Portrait Gallery\" \"1,691,547\" visitor counter",
+    "site:britishmuseum.org \"undercount\" visitor figures 2018 2019 light attendance report",
+    "site:alva.org.uk revised British Museum Tate 2018 visitor numbers 2019 counter 5,869,182",
+    "\"National Portrait Gallery\" 2017-18 \"1,691,547\" annual report accounts faulty count",
+    "\"National Portrait Gallery\" \"1,072,377\" annual report 2017-18",
+    "\"British Museum\" \"5,869,182\" 2018 restated report official visits",
+    "site:gov.uk \"visitor numbers\" museum counting error revisions national portrait gallery DCMS 2017 2018",
+    "\"British Museum\" \"5,869,182\" \"Tate\" \"revised\" VisitEngland 2018",
+    "site:visitbritain.org 2018 attractions British Museum 5869182 5868562 visits",
+    "site:gov.uk \"National Portrait Gallery\" \"revised\" \"August 2018\" monthly museums visits figures 2017"
+  ],
+  "screened": [
+    {
+      "candidate": "British Museum revised 2018 attraction ranking",
+      "reason": "Press story found, and original VisitEngland table inspected; no matching primary revised calendar-year ranked artifact recovered. Not evidence of unchanged ranking."
+    },
+    {
+      "candidate": "Library WorldShare go-live fallback",
+      "reason": "Prepared rollback and pen-and-paper workflow, not an observed recovery of the kind targeted in this pass."
+    },
+    {
+      "candidate": "London National Portrait Gallery press coverage",
+      "reason": "Used for discovery only; official annual versions and contemporaneous sector summary retained as one correction chain, not multiple replications."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2040Z-S01",
+      "key": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/729325/National_Portrait_Gallery_annual_report_and_accounts_2017_to_2018_HC1306.pdf",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/729325/National_Portrait_Gallery_annual_report_and_accounts_2017_to_2018_HC1306.pdf",
+      "title": "National Portrait Gallery Annual Report and Accounts 2017–18",
+      "type": "institutional annual report",
+      "reporter_role": "National Portrait Gallery trustees",
+      "published": "2018",
+      "accessed": "2026-12-20",
+      "scope_read": "Financial summary, resource and admissions context",
+      "access_limit": "First issued account; not the corrected history.",
+      "evidence_chain": "npg-2017-18-attendance-revision",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2040Z-S02",
+      "key": "https://assets.publishing.service.gov.uk/media/60637c1bd3bf7f0c854ce228/npgaccounts2018-19_V2.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/60637c1bd3bf7f0c854ce228/npgaccounts2018-19_V2.pdf",
+      "title": "National Portrait Gallery Annual Report and Accounts 2018–19",
+      "type": "institutional annual report",
+      "reporter_role": "National Portrait Gallery trustees",
+      "published": "2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Performance table and comparator explanatory paragraph",
+      "access_limit": "No raw series, reconstruction procedure, or case-level validation.",
+      "evidence_chain": "npg-2017-18-attendance-revision",
+      "related_ids": [
+        "S20261220T2040Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T2040Z-S03",
+      "key": "https://www.nationalmuseums.org.uk/news/newsletters/?item=141",
+      "url": "https://www.nationalmuseums.org.uk/news/newsletters/?item=141",
+      "title": "September 2018 newsletter",
+      "type": "sector newsletter",
+      "reporter_role": "National Museum Directors’ Council, sector association reporting investigation",
+      "published": "2018-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Visitor numbers and tourism: account of first discrepancy and restatement",
+      "access_limit": "Contemporaneous sector summary, not an independent replication or original pairing log.",
+      "evidence_chain": "npg-2017-18-attendance-revision",
+      "related_ids": [
+        "S20261220T2040Z-S01",
+        "S20261220T2040Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T2040Z-S04",
+      "key": "https://assets.publishing.service.gov.uk/media/5e441b36e5274a6d3205e805/Compliance_Statement_-_February_2020.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/5e441b36e5274a6d3205e805/Compliance_Statement_-_February_2020.pdf",
+      "title": "DCMS Statement of Compliance — February 2020",
+      "type": "government methods documentation",
+      "reporter_role": "DCMS statistical publisher",
+      "published": "2020-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Revision policy for sponsored museums and galleries",
+      "access_limit": "Version-specific published practice, not proof of each revision or present-day unchanged policy.",
+      "evidence_chain": "dcms-museums-visit-series",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2040Z-S05",
+      "key": "https://www.gov.uk/government/statistical-data-sets/museums-and-galleries-monthly-visits",
+      "url": "https://www.gov.uk/government/statistical-data-sets/museums-and-galleries-monthly-visits",
+      "title": "Museums and galleries monthly visits",
+      "type": "official statistics release and revision history",
+      "reporter_role": "DCMS statistical publisher",
+      "published": "rolling",
+      "accessed": "2026-12-20",
+      "scope_read": "Revision policy link, documented National Museums Liverpool correction",
+      "access_limit": "Release history, no matched historical spreadsheet bytes recovered.",
+      "evidence_chain": "dcms-museums-visit-series",
+      "related_ids": [
+        "S20261220T2040Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T2040Z-S06",
+      "key": "https://www.visitbritain.org/media/893/download?attachment=",
+      "url": "https://www.visitbritain.org/media/893/download?attachment=",
+      "title": "Discover England: summary insights on overseas visitors",
+      "type": "downstream statistical compilation",
+      "reporter_role": "VisitEngland, visitor attraction survey publisher",
+      "published": "2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Page 1, 2017 and 2018 estimates and ranking labels",
+      "access_limit": "Not the financial-year or funded-museums series. Source subperiod adjustment not exposed.",
+      "evidence_chain": "visitengland-attractions-2018",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2040Z-S07",
+      "key": "https://osr.statisticsauthority.gov.uk/correspondence/attendance-at-national-portfolio-organisations-and-major-partner-museums/",
+      "url": "https://osr.statisticsauthority.gov.uk/correspondence/attendance-at-national-portfolio-organisations-and-major-partner-museums/",
+      "title": "Attendance at National Portfolio Organisations and Major Partner Museums",
+      "type": "regulatory correspondence",
+      "reporter_role": "Ed Humpherson, Office for Statistics Regulation",
+      "published": "2019-04-29",
+      "accessed": "2026-12-20",
+      "scope_read": "Full published enquiry response",
+      "access_limit": "Different statistics product; no attempt to reproduce its series in this session.",
+      "evidence_chain": "osr-ace-attendance-methods",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2040Z-S08",
+      "key": "https://osr.statisticsauthority.gov.uk/correspondence/response-attendance-at-national-portfolio-organisations-and-major-partner-museums/",
+      "url": "https://osr.statisticsauthority.gov.uk/correspondence/response-attendance-at-national-portfolio-organisations-and-major-partner-museums/",
+      "title": "Response – Attendance at National Portfolio Organisations and Major Partner Museums",
+      "type": "producer correspondence",
+      "reporter_role": "Andrew Mowlah, Arts Council England director of research",
+      "published": "2019-04-29",
+      "accessed": "2026-12-20",
+      "scope_read": "Full response explaining disclosure and rolling cohort; proposed redesign",
+      "access_limit": "Planned publication does not demonstrate delivery or adoption.",
+      "evidence_chain": "osr-ace-attendance-methods",
+      "related_ids": [
+        "S20261220T2040Z-S07"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2040Z-O01",
+      "source_id": "S20261220T2040Z-S01",
+      "locator": "Financial summary, printed p.14",
+      "evidence_kind": "original published figure",
+      "observation": "The trustees reported a 43% decline in general visitors versus 2016–17 and connected the reported year to difficulty meeting financial and audience objectives.",
+      "interpretation": "The now-superseded measurement framed a management narrative. A newer statistic does not erase the fact that the initial statement was published.",
+      "limits": "No inference that a specific programming, staffing or funding decision changed.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational measurement"
+      ],
+      "activities": [
+        "performance reporting",
+        "management interpretation"
+      ],
+      "methods": [
+        "year-on-year comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "annual report"
+      ],
+      "signals": [
+        "observed error",
+        "superseded evidence"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2040Z-O02",
+      "source_id": "S20261220T2040Z-S02",
+      "locator": "Performance indicators; comparator note",
+      "evidence_kind": "producer correction",
+      "observation": "The next accounts restated 2017–18 from about 1.1m to about 1.7m visits, attributed the difference to the main entrance counter, and reported replacing that system.",
+      "interpretation": "Repairing capture prospectively and revising history are separate actions.",
+      "limits": "No event-level recovery, error variance or new-counter effectiveness shown.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational measurement"
+      ],
+      "activities": [
+        "correction",
+        "performance reporting"
+      ],
+      "methods": [
+        "prior-period restatement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "electronic visitor counter",
+        "annual report"
+      ],
+      "signals": [
+        "observed error",
+        "documented correction"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2040Z-O03",
+      "source_id": "S20261220T2040Z-S03",
+      "locator": "Visitor numbers and tourism; counting technology item",
+      "evidence_kind": "sector reporting",
+      "observation": "The newsletter says an exhibition’s manual count in July diverged from the automated measure, prompting investigation, and gives the amended yearly visit count as 1,691,547. It presents a decline of roughly 10%, not the original near-halving.",
+      "interpretation": "An apparently impossible relation can flag instrument coverage, but a manual exhibition tally does not directly reconstruct every main-door visit.",
+      "limits": "No overlap definition, sampled calibration or imputation recipe reported; same correction chain as trustees’ report.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational measurement"
+      ],
+      "activities": [
+        "anomaly detection",
+        "measurement validation"
+      ],
+      "methods": [
+        "comparison of differently collected counts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "manual tally",
+        "electronic visitor counter"
+      ],
+      "signals": [
+        "reported detection",
+        "corrected total"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2040Z-O04",
+      "source_id": "S20261220T2040Z-S04",
+      "locator": "DCMS-sponsored museums and galleries monthly/annual visitor numbers",
+      "evidence_kind": "documented publishing practice",
+      "observation": "Provisional monthly statistics are later brought into line with annual publication. The 2020 policy separately names accidental commercial-visit inclusion and failures in data collection as reasons to revise.",
+      "interpretation": "Scope correction and capture correction warrant distinct provenance even if both increase or decrease a total.",
+      "limits": "No measured latency or evidence each recipient reloads the annual series.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics or secondary analysis"
+      ],
+      "activities": [
+        "data publication",
+        "revision governance"
+      ],
+      "methods": [
+        "reconciliation across periods"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "monthly and annual statistics"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2040Z-O05",
+      "source_id": "S20261220T2040Z-S05",
+      "locator": "Release history, National Museums Liverpool entry",
+      "evidence_kind": "official revision notice",
+      "observation": "A published total for National Museums Liverpool omitted one site; DCMS says it revised both the organisation and all sponsored museums and galleries totals.",
+      "interpretation": "An omitted member of an aggregation can be repaired differently from missing individual measurements.",
+      "limits": "Publisher notice verifies propagation to these two outputs, not original bytes, all downstream products or user receipt.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics or secondary analysis"
+      ],
+      "activities": [
+        "coverage check",
+        "reaggregation"
+      ],
+      "methods": [
+        "site inclusion correction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "release changelog"
+      ],
+      "signals": [
+        "observed error",
+        "documented correction"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2040Z-O06",
+      "source_id": "S20261220T2040Z-S06",
+      "locator": "Page 1, attraction ranking",
+      "evidence_kind": "downstream publication",
+      "observation": "VisitEngland’s table marks its National Portrait Gallery calendar-year values as estimates: 1,703,411 for 2017 and 1,586,451 for 2018, with a 6.9% decline.",
+      "interpretation": "This number pair is not an inconsistent repair of the fiscal-year pair merely because the same venue is named.",
+      "limits": "No evidence on how VisitEngland derived these estimates or which revised inputs were transferred. Do not equate rank among listed free sites with national fiscal performance.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics or secondary analysis"
+      ],
+      "activities": [
+        "secondary reporting",
+        "benchmark comparison"
+      ],
+      "methods": [
+        "calendar-year estimate ranking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published table"
+      ],
+      "signals": [
+        "scope difference",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2040Z-O07",
+      "source_id": "S20261220T2040Z-S07",
+      "locator": "Regulator letter after an enquiry",
+      "evidence_kind": "regulatory review",
+      "observation": "The regulator said inclusion, extreme responses and outlier cutoffs were unclear and that published raw spreadsheets did not make the official figures easy to reproduce.",
+      "interpretation": "Paper or spreadsheet availability does not automatically make a calculation interpretable or reproducible.",
+      "limits": "Separate Arts Council series; not an audit of the NPG sensor or a claim that reproduction was impossible.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics or secondary analysis"
+      ],
+      "activities": [
+        "method review",
+        "secondary reuse"
+      ],
+      "methods": [
+        "statistical regulation review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public spreadsheets"
+      ],
+      "signals": [
+        "documented barrier",
+        "unmet need"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2040Z-O08",
+      "source_id": "S20261220T2040Z-S08",
+      "locator": "Producer explanation of outliers and constant sample",
+      "evidence_kind": "producer response",
+      "observation": "Arts Council England cited protecting identifiable organisations as a reason not to list outliers in detail. It said the published constant sample required returns across three years, and the cohort could change from one release year to the next.",
+      "interpretation": "Revealing the comparison cohort and disclosing sensitive contributor identities are separate design decisions; a ‘constant’ subset may not be stable across editions.",
+      "limits": "A redesigned online table was planned; no proof here of deployment or that it resolved the issue.",
+      "context": "Attendance statistics: local exhibits, cultural institutions and downstream publishing",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "official statistics or secondary analysis"
+      ],
+      "activities": [
+        "cohort definition",
+        "disclosure",
+        "plan revision"
+      ],
+      "methods": [
+        "rolling complete-case subset",
+        "outlier review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "planned interactive table"
+      ],
+      "signals": [
+        "organizational constraint",
+        "proposed improvement"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a different jurisdiction or venue that publishes old and revised extracts alongside a documented partial-reconstruction method and a verified recipient workflow."
+}
