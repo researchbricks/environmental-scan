@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0210Z",
+  "scheduled_for": "2026-12-20T02:10:00Z",
+  "recorded_at": "2026-12-20T02:11:22.528Z",
+  "note_path": "rounds/ongoing/2026-12-20/0210Z.md",
+  "status": "evidence",
+  "question": "What was actually measured for advance briefing, in-task terminology retrieval, and speaker correction in interpreting?",
+  "queries": [
+    "conference interpreting experimental study effect advance preparation Diaz Galaz Padilla terminology no preparation interpreting",
+    "conference interpreter glossary preparation experiment interpreting accuracy lookup during source speech corpus Gile Chan interpreters terminology",
+    "Prandi computer assisted simultaneous interpreting glossary manual automatic term retrieval eye tracking results experimental omission",
+    "conversation analysis interpreter asking clarification repair recorded interpreting study interpreter initiates repair public service"
+  ],
+  "screened": [
+    {
+      "candidate": "La influencia del conocimiento previo en la interpretación simultánea de discursos especializados",
+      "reason": "Díaz Galaz thesis on the underlying study; not counted separately from the article.",
+      "url": "https://digibug.ugr.es/handle/10481/23752"
+    },
+    {
+      "candidate": "Corpus-based terminological preparation for simultaneous interpreting",
+      "reason": "Opened abstract; different preparation bundle and cohort, left for a separate comparison.",
+      "url": "https://benjamins.com/catalog/intp.00002.xu"
+    },
+    {
+      "candidate": "Consideration of Repairing by an Interpreter in a Dialogue Interpretation",
+      "reason": "Search result refers to simulated visits, not a head-to-head comparison of repair and lookup.",
+      "url": "https://www.jstage.jst.go.jp/article/its/18/0/18_1803/_article/-char/en"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0210Z-S01",
+      "key": "doi:10.1075/intp.17.1.01dia",
+      "url": "https://benjamins.com/catalog/intp.17.1.01dia",
+      "title": "The role of advance preparation in simultaneous interpreting",
+      "type": "journal experiment",
+      "reporter_role": "Díaz-Galaz, Padilla and Bajo, interpreting and experimental psychology researchers",
+      "published": "2015-03-30",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher abstract and authors' article text, preparation materials, procedure, scoring and Tables 3–8",
+      "access_limit": "Live work and component effects not observed",
+      "evidence_chain": "diaz-galaz-advance-preparation-granada",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0210Z-S02",
+      "key": "doi:10.5281/zenodo.7143055",
+      "url": "https://www.langsci-press.org/index.php/LangSci-Press/catalog/book/348",
+      "title": "Computer-assisted simultaneous interpreting: A cognitive-experimental study on terminology",
+      "type": "research monograph",
+      "reporter_role": "Bianca Prandi, interpreting researcher",
+      "published": "2023-02-06",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher synopsis and monograph sections 5.5.5.1 and 6.1.1.1, including paired contrasts",
+      "access_limit": "Selected sections read; tested simulated recognition rather than a live recognizer",
+      "evidence_chain": "prandi-mainz-interpreting-tools",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0210Z-S03",
+      "key": "doi:10.1057/s41599-023-01974-7",
+      "url": "https://www.nature.com/articles/s41599-023-01974-7",
+      "title": "Interpreter visibility in press conferences: a multimodal conversation analysis of speaker–interpreter interactions",
+      "type": "journal observational study",
+      "reporter_role": "Li, Liu and Cheung, translation and interpreting researchers",
+      "published": "2023-07-31",
+      "accessed": "2026-12-20",
+      "scope_read": "Article abstract, corpus and units of analysis, frequency analysis, confirmation and repair sections",
+      "access_limit": "Read reported excerpts, not original press videos end-to-end",
+      "evidence_chain": "li-liu-cheung-ait-press-corpus",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0210Z-O01",
+      "source_id": "S20261220T0210Z-S01",
+      "locator": "Preparation materials; Procedure; Tables 3 and 6",
+      "evidence_kind": "measured outcome",
+      "observation": "Seven experienced interpreters and sixteen students each interpreted two counterbalanced English-to-Spanish speeches, one after 30 minutes with a briefing bundle and one without it. Both groups had higher rated accuracy and shorter average lag with preparation.",
+      "interpretation": "The comparison supports a preparation bundle, not a standalone glossary intervention.",
+      "limits": "Short recordings in a lab without an audience, prepared materials bundled; groups worked at different speech rates and in different facilities.",
+      "context": "Simultaneous conference interpreting task, University of Granada",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "controlled experiment"
+      ],
+      "activities": [
+        "advance preparation",
+        "interpreting accuracy"
+      ],
+      "methods": [
+        "within-person comparison",
+        "segment ratings",
+        "ear-voice latency"
+      ],
+      "frameworks_or_combinations": [
+        "briefing plus glossary"
+      ],
+      "tools": [
+        "glossary",
+        "slides",
+        "programme"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "established practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0210Z-O02",
+      "source_id": "S20261220T0210Z-S02",
+      "locator": "Chapter 6, section 6.1.1.1; results for terms searched",
+      "evidence_kind": "measured outcome",
+      "observation": "Among nine interpreting students, median close renditions for looked-up terms were 95.83% with simulated automatic surfacing, 86.07% with manual interpreting software, and 73.91% with PDF. The manual-software versus PDF comparison on close renditions was not significant; the zero-score comparison did differ.",
+      "interpretation": "A result with generated suggestions delivered on cue answers a different question from field adoption or recognition accuracy.",
+      "limits": "Every stimulus term was surfaced in the simulated condition; manual lookup was selective. Small trained student group; no no-tool baseline, no community dialogue.",
+      "context": "Pilot-validated conference speeches at Mainz",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "research_types": [
+        "controlled experiment",
+        "mixed methods"
+      ],
+      "activities": [
+        "terminology retrieval",
+        "interpreting accuracy"
+      ],
+      "methods": [
+        "within-person comparison",
+        "eye tracking",
+        "double rating"
+      ],
+      "frameworks_or_combinations": [
+        "process and output measures"
+      ],
+      "tools": [
+        "PDF glossary",
+        "manual lookup tool",
+        "simulated ASR"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": "mock-up",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0210Z-O03",
+      "source_id": "S20261220T0210Z-S03",
+      "locator": "Corpus methods; Results, Confirmation example 3 and Repair example 4",
+      "evidence_kind": "observed behavior",
+      "observation": "The researchers counted 31 speaker-initiated repairs among 98 selected speaker-reference sequences in eight Taiwanese press conferences. In one excerpt a bilingual director corrected a country name during consecutive interpretation; in another he signaled missing content that the interpreter then added.",
+      "interpretation": "A bilingual speaker can be a verifier during the encounter. That role cannot be inferred merely from proximity to a speaker.",
+      "limits": "Selected speaker-reference sequences, not all interpreted utterances; no comparison against glossary lookup or settings where the speaker cannot check both languages.",
+      "context": "Public diplomatic press conferences from the American Institute in Taiwan",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "research_types": [
+        "observational research"
+      ],
+      "activities": [
+        "live clarification",
+        "correction",
+        "verification"
+      ],
+      "methods": [
+        "multimodal conversation analysis",
+        "recording review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public video"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "not applicable",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek an observational study of naturally occurring clarification in which speakers cannot verify both languages, and compare who detects and resolves ambiguity without assuming a tool is needed."
+}
