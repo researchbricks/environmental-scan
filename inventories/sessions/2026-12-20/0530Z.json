@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0530Z",
+  "scheduled_for": "2026-12-20T05:30:00Z",
+  "recorded_at": "2026-12-20T05:30:54.864Z",
+  "note_path": "rounds/ongoing/2026-12-20/0530Z.md",
+  "status": "evidence",
+  "question": "Do manual-revision studies separate finding a passage, carrying out the task, and recovering from mistakes?",
+  "queries": [
+    "procedure manual expert review usability novice technical instructions work task pilot users revised control study instruction manual comprehension",
+    "technical manual novice user performance field test revised instructions before after actual tasks expert inspection study manual usability",
+    "user testing documentation furniture instructions Heiser Tversky assembly experiment expert review instructions actual tasks revised instructions after observations",
+    "\"Evaluating and improving the usability of a user manual\" full PDF Study 1 Study 2 results de Jong Lentz",
+    "\"10.1080/014492997120002\" pdf manual study usability effectiveness changed completely"
+  ],
+  "screened": [
+    {
+      "candidate": "Heiser and colleagues, assembly instructions",
+      "reason": "Useful design comparison, but near existing assembly research and less direct for missing support after users make an error.",
+      "url": "https://aperture.stanford.edu/papers/assembly_instructions_study/"
+    },
+    {
+      "candidate": "Ganier, Factors Affecting the Processing of Procedural Instructions",
+      "reason": "Background to the question; not used for a specific revision/retest finding."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0530Z-S01",
+      "key": "https://redish.net/wp-content/uploads/Redish_Dumas_umetric_paper.pdf",
+      "url": "https://redish.net/wp-content/uploads/Redish_Dumas_umetric_paper.pdf",
+      "title": "What makes a user's manual helpful to users? A report of a research study",
+      "type": "author-hosted research report",
+      "reporter_role": "Janice C. Redish and Joseph S. Dumas, study project directors at AIR",
+      "published": "1996",
+      "accessed": "2026-12-20",
+      "scope_read": "Author-hosted report: introduction, design, allocation, measure definitions and Tables 2–5 with logs/replay discussion",
+      "access_limit": "Study funded by HP, 10 participants per version; artificial encouragement to consult draft; no field adoption measure",
+      "evidence_chain": "redish-dumas-air-hp-manual-study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0530Z-S02",
+      "key": "doi:10.1080/014492997120002",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/014492997120002",
+      "title": "Evaluating and improving the usability of a user manual",
+      "type": "journal article",
+      "reporter_role": "Carl Martin Allwood and Tomas Kalén, two-study evaluators",
+      "published": "1997",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher abstract with methods and results of both studies; original issue and later online date",
+      "access_limit": "Abstract only; full-text PDF unavailable through public lookup; no extraction of detailed allocation or error-recovery measure",
+      "evidence_chain": "allwood-kalen-1997-administrative-system-manual",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0530Z-O01",
+      "source_id": "S20261220T0530Z-S01",
+      "locator": "Recruitment and data collection; subjective versus performance results; Table 2",
+      "evidence_kind": "reported experimental result",
+      "observation": "Fifty participants attempted the same 11 tasks with one of five manuals, assigned in rotation. Users of the version high on all four design factors spent about 15% less time overall than those given the low version, after background adjustment. The report found no statistically significant differences in participants' ratings of the manuals.",
+      "interpretation": "Observed task speed and reported preference do not necessarily track the same variation.",
+      "limits": "Cyclical rather than random allocation; ten users per manual; cued manual use; version bundles differ on several features.",
+      "context": "Author-hosted manual study for a new software tool",
+      "regions": [],
+      "languages": [
+        "English (publication)"
+      ],
+      "research_types": [
+        "controlled usability evaluation",
+        "technical communication research"
+      ],
+      "activities": [
+        "checking documentation",
+        "task evaluation"
+      ],
+      "methods": [
+        "comparative task test",
+        "post-task ratings"
+      ],
+      "frameworks_or_combinations": [
+        "manual version comparison + performance + ratings"
+      ],
+      "tools": [
+        "five manuals",
+        "timing and assistance records"
+      ],
+      "signals": [
+        "time benefit",
+        "ratings null"
+      ],
+      "technology_maturity": "tested documentation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0530Z-O02",
+      "source_id": "S20261220T0530Z-S01",
+      "locator": "Table 5 and log/replay analysis of Manual 4",
+      "evidence_kind": "reported experimental result",
+      "observation": "The researchers reported that users of the high-findability-only manual located a promising heading, then in some cases returned repeatedly to the contents because they could not confirm the section fit the task.",
+      "interpretation": "The evidence distinguishes first arrival at content from proceeding with it; repeated returns are observable without treating guessed intent as data.",
+      "limits": "Study authors' explanation from logs and recordings; no one-feature causal isolation for every comparison.",
+      "context": "Same study; detailed failure path within a particular manual version",
+      "regions": [],
+      "languages": [
+        "English (publication)"
+      ],
+      "research_types": [
+        "controlled usability evaluation",
+        "technical communication research"
+      ],
+      "activities": [
+        "checking documentation",
+        "task evaluation"
+      ],
+      "methods": [
+        "sequence review",
+        "log and tape analysis"
+      ],
+      "frameworks_or_combinations": [
+        "manual version comparison + performance + ratings"
+      ],
+      "tools": [
+        "manual logs",
+        "session recordings"
+      ],
+      "signals": [
+        "backtracking",
+        "findability versus use"
+      ],
+      "technology_maturity": "tested documentation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0530Z-O03",
+      "source_id": "S20261220T0530Z-S02",
+      "locator": "Publisher abstract, Studies 1 and 2",
+      "evidence_kind": "reported experimental result",
+      "observation": "Thirty nurses read a commercial administrative system manual using one of underlining, question writing or saying comments aloud. The abstract reports a 21% reduction in task time and fewer obstructive errors for users of the revised manual, but no detected improvement in recovery from errors.",
+      "interpretation": "The diagnostic collection methods surfaced different issues and the revised manual improved some outcomes without demonstrating better recovery.",
+      "limits": "Abstract only. Changes combined user feedback with writing principles, so no single change can be credited. No generalization to clinical performance.",
+      "context": "Administrative software manual, not clinical advice",
+      "regions": [],
+      "languages": [
+        "English (publication)"
+      ],
+      "research_types": [
+        "controlled usability evaluation",
+        "technical communication research"
+      ],
+      "activities": [
+        "checking documentation",
+        "task evaluation"
+      ],
+      "methods": [
+        "diagnostic reading",
+        "comparative task test"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic reading feedback + comparative task test"
+      ],
+      "tools": [
+        "manual revisions",
+        "participant comments"
+      ],
+      "signals": [
+        "positive task outcome",
+        "error-recovery null"
+      ],
+      "technology_maturity": "tested documentation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an external support case that logs how readers recover after a documentation mistake, separating colleague help, self-repair and abandoning the task. Rotate sectors after this pair."
+}
