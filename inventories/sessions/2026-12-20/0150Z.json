@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0150Z",
+  "scheduled_for": "2026-12-20T01:50:00Z",
+  "recorded_at": "2026-12-20T01:50:43.908Z",
+  "note_path": "rounds/ongoing/2026-12-20/0150Z.md",
+  "status": "evidence",
+  "question": "Does making an official document easier to read also make it easier for recipients to find and remember the decision-relevant information?",
+  "queries": [
+    "randomized study plain language summary key message understand users official report summary table before after regulatory consultation research results comprehension plain language trial",
+    "lay summary study research participants understand results plain language randomized comprehension patient communities trial summary multiple formats nonclinical comprehension",
+    "plain language summary comprehension experiment legal notice government citizen performance extract obligation plain language experimental actual document study",
+    "randomized plain language public policy financial disclosure experiment consumer comprehension shorter comparison FTC model privacy form empirical quantitative Cranor",
+    "FTC Lacko Pappalardo improving consumer mortgage disclosures experimental 819 borrowers tested ftc report comprehension prototype 2007",
+    "Lacko Pappalardo Improving Consumer Mortgage Disclosures 819 61 80 report PDF ftc comprehended percentage prototype"
+  ],
+  "screened": [
+    {
+      "candidate": "Clinical plain-language research summaries",
+      "reason": "Not counted; selected comparative cases outside medical evidence to widen context."
+    },
+    {
+      "candidate": "FTC conference slides and news release",
+      "reason": "Same study, not independent evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0150Z-S01",
+      "key": "https://lup.lub.lu.se/luur/download?fileOId=3806960&func=downloadFile&recordOId=3806947",
+      "url": "https://lup.lub.lu.se/luur/download?fileOId=3806960&func=downloadFile&recordOId=3806947",
+      "title": "Does Plain Language Enhance Reading Comprehension and Content Recall?",
+      "type": "thesis",
+      "reporter_role": "Tove Hansson, Lund University thesis researcher",
+      "published": "2013",
+      "scope_read": "Abstract, test conditions, results and recall exclusions",
+      "access_limit": "One authentic Swedish text and young adult sample; follow-up attrition",
+      "evidence_chain": "hansson-swedish-employment-text-comprehension",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0150Z-S02",
+      "key": "https://www.ftc.gov/reports/improving-consumer-mortgage-disclosures-empirical-assessment-current-prototype-disclosure-forms",
+      "url": "https://www.ftc.gov/reports/improving-consumer-mortgage-disclosures-empirical-assessment-current-prototype-disclosure-forms",
+      "title": "Improving Consumer Mortgage Disclosures: An Empirical Assessment of Current and Prototype Disclosure Forms",
+      "type": "technical-report",
+      "reporter_role": "James M. Lacko and Janis K. Pappalardo, Federal Trade Commission research staff",
+      "published": "2007-06",
+      "scope_read": "Report landing page and report quantitative findings, p. 154 PDF",
+      "access_limit": "Historical forms and experimental comprehension only; no real loan choice verified",
+      "evidence_chain": "ftc-mortgage-form-test-2007",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0150Z-O01",
+      "source_id": "S20261220T0150Z-S01",
+      "locator": "Abstract; Reading Comprehension and Results",
+      "evidence_kind": "measured-result",
+      "observation": "93 young adults were analyzed for comprehension of original, alternative edited and plain-language versions of employment-agency text. The plain-language version did not improve the test score relative to the original in this sample.",
+      "interpretation": "An edited text is not established to work just by labelling it clearer.",
+      "limits": "One document, three conditions, young-adult sample; a null result does not establish equivalence.",
+      "context": "Public employment information",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Swedish"
+      ],
+      "research_types": [
+        "document usability",
+        "experimental evaluation"
+      ],
+      "activities": [
+        "readability testing",
+        "comprehension assessment"
+      ],
+      "methods": [
+        "document comparison",
+        "comprehension questions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "null outcome"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0150Z-O02",
+      "source_id": "S20261220T0150Z-S01",
+      "locator": "Content Recall section",
+      "evidence_kind": "measured-result",
+      "observation": "Of 54 who also completed the recall portion, 20 reported discussing the text, and were excluded from the subsequent recall comparison. Discussion was associated with better recall.",
+      "interpretation": "A later test may measure exchange with other people as well as silent reading; keep the two samples distinct.",
+      "limits": "Self-reported discussion was not randomized. Exclusion further reduces the sample.",
+      "context": "Public employment information",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "Swedish"
+      ],
+      "research_types": [
+        "document usability",
+        "experimental evaluation"
+      ],
+      "activities": [
+        "readability testing",
+        "comprehension assessment"
+      ],
+      "methods": [
+        "later recall",
+        "participant self-report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "attrition",
+        "intervening activity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0150Z-O03",
+      "source_id": "S20261220T0150Z-S02",
+      "locator": "Consumer testing, quantitative conclusions",
+      "evidence_kind": "measured-result",
+      "observation": "In testing involving 819 recent borrowers, people who viewed prototype disclosure forms answered an average of 80% of test questions correctly, versus 61% for the existing versions.",
+      "interpretation": "A redesigned format can improve the measured ability to identify information, but a bundle of changes cannot prove that brevity alone mattered.",
+      "limits": "Historical prototypes and test questions, not real financial outcomes or evidence of delayed recall.",
+      "context": "Consumer disclosure evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "document usability",
+        "experimental evaluation"
+      ],
+      "activities": [
+        "readability testing",
+        "comprehension assessment"
+      ],
+      "methods": [
+        "document comparison",
+        "consumer testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive comprehension result",
+        "no behavior test"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a paired case testing whether people can identify the difference between a new action and a restatement of an existing plan, rather than a generic readability score."
+}
