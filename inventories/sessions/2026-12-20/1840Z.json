@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1840Z",
+  "scheduled_for": "2026-12-20T18:40:00Z",
+  "recorded_at": "2026-12-20T18:41:52.126Z",
+  "note_path": "rounds/ongoing/2026-12-20/1840Z.md",
+  "status": "evidence",
+  "question": "What happens to an amended finding after publication, and can it reach and help the people who received the older version?",
+  "queries": [
+    "news correction experiment readers see corrections trust NPR Reuters chatbot 2024 actual corrections same article field study correction tracking journalism transparency",
+    "journalism public correction change note old version reader submitted published change research case mistaken map journalism correction audience trust field no safety",
+    "news article corrections audience trust newsroom study real correction on articles simultaneously visible changes public newsroom original correction audit research UK",
+    "\"News in Motion\" \"Incremental News Updates\" Flemish full text 2262976 open antwerpen Nederland alterations error unmarked",
+    "\"The Corrections Dilemma\" Bryn Mawr Dartmouth corrections experimental replication politically inaccurate corrections low trust both labels",
+    "\"Can our corrections catch up\" News Co Lab correction social bridge pilot published industry tool real implementation update results",
+    "News Co Lab Correx correction project pilot launched Twitter API GitHub Correx ended local news usage release 2021",
+    "\"Explain Yourself\" corrections epistemic explanations trust science reporting 2693188 university manuscript results"
+  ],
+  "screened": [
+    {
+      "candidate": "Reuters Institute transparency reports and newsroom standards",
+      "reason": "Useful contrast for declared intentions, not evidence that these exact recipients saw an amended story."
+    },
+    {
+      "candidate": "Flemish full PDF and related research fiche",
+      "reason": "Reader returned initial PDF registration but later opens failed; primary author repository abstract used for counts and limits. Fiche not counted separately."
+    },
+    {
+      "candidate": "Platform replacement possibilities in project postmortem",
+      "reason": "Proposal/partial analogy, not checked as running service or independent retest."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1840Z-S01",
+      "key": "doi:10.1080/17512786.2023.2262976",
+      "url": "https://doi.org/10.1080/17512786.2023.2262976",
+      "title": "News in Motion: A Quantitative Analysis of Incremental News Updates by Flemish Online News Outlets",
+      "type": "journal-article",
+      "reporter_role": "Yoram Timmerman, Sarah Van Leuven and Antoon Bronselaer",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "UGent primary repository abstract and research ficha; Full PDF reader inconsistent, abstract quantities verified",
+      "access_limit": "Capture cadence and uncaptured states were not reconstructed. About 4.2% is their textual-changes result, not fraction of articles with errors.",
+      "evidence_chain": "flemish-incremental-news-study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1840Z-S02",
+      "key": "https://www.niemanlab.org/2019/03/can-our-corrections-catch-up-to-our-mistakes-as-they-spread-across-social-media/",
+      "url": "https://www.niemanlab.org/2019/03/can-our-corrections-catch-up-to-our-mistakes-as-they-spread-across-social-media/",
+      "title": "Can our corrections catch up to our mistakes as they spread across social media?",
+      "type": "firsthand-project-report",
+      "reporter_role": "News Co/Lab participant and news partner, reporting their manual experiment",
+      "published": "2019-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Original work account, identifying sharers and sending follow-ups, process limits",
+      "access_limit": "No audience-level exposure or belief estimate; tools described historically, not current.",
+      "evidence_chain": "correx-newsroom-tool",
+      "related_ids": [
+        "S20261220T1840Z-S03",
+        "S20261220T1840Z-S04",
+        "S20261220T1840Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T1840Z-S03",
+      "key": "https://newscollab.org/2020/07/22/introducing-the-correx-tool-and-two-case-studies/",
+      "url": "https://newscollab.org/2020/07/22/introducing-the-correx-tool-and-two-case-studies/",
+      "title": "Introducing the Correx tool and two case studies",
+      "type": "partner-case-report",
+      "reporter_role": "Dan Gillmor, developer project; Kansas City Star and El País editors quoted",
+      "published": "2020-07-22",
+      "accessed": "2026-12-20",
+      "scope_read": "Full public article, embedded example text and contemporaneous recipient quotes",
+      "access_limit": "Early test cases and selective examples. Social post states as reproduced by project, not independently audited against current platform logs.",
+      "evidence_chain": "correx-newsroom-tool",
+      "related_ids": [
+        "S20261220T1840Z-S02",
+        "S20261220T1840Z-S04",
+        "S20261220T1840Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T1840Z-S04",
+      "key": "https://newscollab.org/2023/10/27/end-of-a-journalism-experiment/",
+      "url": "https://newscollab.org/2023/10/27/end-of-a-journalism-experiment/",
+      "title": "End of a Journalism Experiment",
+      "type": "closure-postmortem",
+      "reporter_role": "Dan Gillmor, News Co/Lab operator",
+      "published": "2023-10-27",
+      "accessed": "2026-12-20",
+      "scope_read": "Full project shutdown account, data-access dependency, code release and alternative platform discussion",
+      "access_limit": "Operator's explanation of decision; no current API pricing or migration verified, not a newsroom closure.",
+      "evidence_chain": "correx-newsroom-tool",
+      "related_ids": [
+        "S20261220T1840Z-S02",
+        "S20261220T1840Z-S03",
+        "S20261220T1840Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T1840Z-S05",
+      "key": "https://github.com/news-collab/correx-next",
+      "url": "https://github.com/news-collab/correx-next",
+      "title": "Multi-platform Correx",
+      "type": "public-code-artifact",
+      "reporter_role": "News Co/Lab maintainers",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Public linked repository listing and README existence",
+      "access_limit": "Artifacts inspected as public text only; no code run, authenticated APIs or new independent deployment verified.",
+      "evidence_chain": "correx-newsroom-tool",
+      "related_ids": [
+        "S20261220T1840Z-S02",
+        "S20261220T1840Z-S03",
+        "S20261220T1840Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1840Z-S06",
+      "key": "doi:10.1017/xps.2023.4",
+      "url": "https://doi.org/10.1017/XPS.2023.4",
+      "title": "The Corrections Dilemma: Media Retractions Increase Belief Accuracy But Decrease Trust",
+      "type": "journal-article",
+      "reporter_role": "Joshua Freitag and colleagues, preregistered experiment",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher study design, sample, experiment outcomes and limitations",
+      "access_limit": "Single simulated social feed and short-term outcomes; not users of Correx and not study of actual diffusion.",
+      "evidence_chain": "freitag-retractions-experiment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1840Z-S07",
+      "key": "doi:10.1080/17512786.2026.2693188",
+      "url": "https://doi.org/10.1080/17512786.2026.2693188",
+      "title": "Explain Yourself: How Corrections and Epistemic Explanations Impact the Public’s Trust in Science Reporting",
+      "type": "journal-article",
+      "reporter_role": "Authors of the science-correction vignette experiment",
+      "published": "2026",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher PDF methods, 2×2 experiment and Tables 1–2 on author and article trust",
+      "access_limit": "Small non-probability analytic sample; only manipulated vignette perceptions. Do not equate significance across distinct trust dimensions.",
+      "evidence_chain": "science-correction-explanation-experiment",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1840Z-O01",
+      "source_id": "S20261220T1840Z-S01",
+      "locator": "Repository abstract, coverage and manual subsample",
+      "evidence_kind": "observational-research",
+      "observation": "Across six Flemish outlets, researchers collected 291,666 articles and 197,979 associated updates; 35% had at least one captured update. A manual subsample examined 11,293 articles; approximately 4.2% of textual changes corrected substantive objective or subjective errors and such changes were typically not communicated.",
+      "interpretation": "An updated timestamp is not an explanation, and the denominator for substantive change is not the whole article corpus.",
+      "limits": "Periodic capture can miss intermediate states. No exposure or newsroom reasons directly observed for all events.",
+      "context": "Flemish online journalism",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "tracking versions",
+        "coding change types"
+      ],
+      "methods": [
+        "periodic snapshots",
+        "manual content analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "in-house capture software"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O02",
+      "source_id": "S20261220T1840Z-S02",
+      "locator": "Manual correction pilot and time-cost discussion",
+      "evidence_kind": "firsthand-project-report",
+      "observation": "Editors manually located social shares of a correction-worthy item and notified some sharers, using both messages and public replies. The project account calls the workflow time-consuming.",
+      "interpretation": "Correcting a canonical page serves later readers; the prior audience requires separate distribution effort.",
+      "limits": "Cases of outreach, not measurement that all readers were reached or changed beliefs.",
+      "context": "local news distribution and newsroom operations",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "sending corrections",
+        "locating earlier shares"
+      ],
+      "methods": [
+        "manual pilot"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published update",
+        "social monitoring"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O03",
+      "source_id": "S20261220T1840Z-S03",
+      "locator": "Kansas City and El País sections",
+      "evidence_kind": "recipient-case",
+      "observation": "A Kansas City editor used the tool to circulate a developing-story update and reply to selected sharers. El País Uruguay used it to flag a correction to its online-shopping coverage. Editors described both appreciative and negative responses.",
+      "interpretation": "One shared tool routed different events: an ordinary update and a substantive correction. Praise indicates some reaction, not broad trust.",
+      "limits": "Two selected cases, no comparison or exposure denominator.",
+      "context": "local news distribution and newsroom operations",
+      "regions": [
+        "United States",
+        "Uruguay"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "publishing update",
+        "returning correction"
+      ],
+      "methods": [
+        "newsroom field test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Correx",
+        "newsroom social posts"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O04",
+      "source_id": "S20261220T1840Z-S04",
+      "locator": "Closure announcement and trust/control section",
+      "evidence_kind": "operator-closure",
+      "observation": "The operator reported that access dependencies changed at Twitter and Reddit; losing affordable access to data required to find and contact sharers led the project to shut down Correx in 2023.",
+      "interpretation": "A workflow can fail because an external input becomes unavailable, even after newsroom users found the interface useful.",
+      "limits": "Reasons and date are operator-reported; not a current pricing or platform-function check.",
+      "context": "local news distribution and newsroom operations",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "closing service",
+        "assessing dependencies"
+      ],
+      "methods": [
+        "postmortem"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "social APIs"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O05",
+      "source_id": "S20261220T1840Z-S05",
+      "locator": "Linked repository versus shutdown announcement",
+      "evidence_kind": "public-artifact",
+      "observation": "The public code repository exists after the reported shutdown. Its presence does not show a restored publishing service.",
+      "interpretation": "A surviving artifact is different from a functioning integration or adopted replacement.",
+      "limits": "Read only, no execution or current independent reuse verified.",
+      "context": "local news distribution and newsroom operations",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "preserving artifacts"
+      ],
+      "methods": [
+        "public repository inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public source repository"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O06",
+      "source_id": "S20261220T1840Z-S06",
+      "locator": "Experimental design and main results",
+      "evidence_kind": "randomized-experiment",
+      "observation": "In a simulated feed with 2,862 analyzed respondents, outlet retraction improved belief accuracy more than third-party correction but reduced trust in the outlet in the tested setting. Combined messages did not uniformly improve the outcomes.",
+      "interpretation": "Accuracy and reported trust can move differently; source identity and message bundle matter.",
+      "limits": "One simulated scenario, no natural diffusion, delayed retention or implication that correction should be hidden.",
+      "context": "news audience experiment",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "testing belief and trust"
+      ],
+      "methods": [
+        "randomized message variants"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "simulated feed"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O07",
+      "source_id": "S20261220T1840Z-S07",
+      "locator": "Methods and expertise results, Table 1",
+      "evidence_kind": "randomized-experiment",
+      "observation": "Among 178 analyzed participants in a two-by-two vignette design, showing corrections reduced perceived author expertise; explanation had a positive main effect on expertise. No significant expertise interaction, integrity effect or benevolence effect was reported.",
+      "interpretation": "An author-trust composite would hide which dimension moved.",
+      "limits": "Limited sample and artificial reading task; not evidence of longer-term trust or what reaches audiences.",
+      "context": "news audience experiment",
+      "regions": [
+        "Online study"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "testing correction framing"
+      ],
+      "methods": [
+        "2×2 randomized vignette"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "expertise scale",
+        "article stimuli"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1840Z-O08",
+      "source_id": "S20261220T1840Z-S07",
+      "locator": "Table 2, article trust",
+      "evidence_kind": "randomized-experiment",
+      "observation": "The explanation improved article trust in this study. Neither the correction main effect nor its interaction with explanation was significant for the article-trust outcome.",
+      "interpretation": "A framing effect on perceived article trust does not prove that the explanation reverses every effect of a correction.",
+      "limits": "Different outcome from general trust and author expertise; no effect-size projection to live news routines.",
+      "context": "news audience experiment",
+      "regions": [
+        "Online study"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism studies",
+        "communication of corrections"
+      ],
+      "activities": [
+        "comparing distinct outcomes"
+      ],
+      "methods": [
+        "factorial outcome analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "article-trust scale"
+      ],
+      "signals": [
+        "change provenance",
+        "reach versus uptake"
+      ],
+      "technology_maturity": "mixed",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a newsroom update/correction with a page diff, a separately dated alert and a verified count of previously exposed recipients seeing it, or compare the same problem in another domain."
+}
