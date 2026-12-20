@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1850Z",
+  "scheduled_for": "2026-12-20T18:50:00Z",
+  "recorded_at": "2026-12-20T18:52:29.400Z",
+  "note_path": "rounds/ongoing/2026-12-20/1850Z.md",
+  "status": "evidence",
+  "question": "What happens to a corrected or retracted source when its earlier version was already cited, and can delivery be distinguished from editorial action?",
+  "queries": [
+    "retracted articles citation notice notification library bibliographic databases downstream corrigendum studies education psychology citation correction Zotero integration Retraction Watch case field experiment",
+    "Crossref retraction notice updates metadata uptake downstream Zotero PubPeer editors notifications empirical citation study no case biomedical",
+    "publishers retraction update alert reference manager users cited articles not aware study article PubPeer email notification retracted literature Crossmark",
+    "\"randomized trial alerting authors\" sample corrected 292 retractions DOI Bolland Grey 2082290 results",
+    "site:niso.org CREC retraction removal expressions concern published 2024 metadata retraction recommendations",
+    "\"the indexation of retracted literature\" 05034-y 7 count missed overlap results retracted",
+    "site:tandfonline.com \"This document was retracted\" \"GetFTR\" references academic citing article example astronomy education",
+    "site:getfulltextresearch.com document status retraction errata API reference example DOI applies correction",
+    "Zotero forum retracted item notification duplicate false positive arxiv correction metadata maintainer thread retraction"
+  ],
+  "screened": [
+    {
+      "candidate": "NISO CREC recommended practice",
+      "reason": "Useful recommendation, not an implementation test; this pass retained direct provider behavior and records.",
+      "url": "https://www.niso.org/publications/rp-45-2024-crec"
+    },
+    {
+      "candidate": "PubPeer, other citation tools, gray notices",
+      "reason": "Not tested. Selected one concrete document pair and one public maintenance account."
+    },
+    {
+      "candidate": "Individual papers cited by alert trial",
+      "reason": "Not read; only the editorial response experiment is relevant to this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1850Z-S01",
+      "key": "https://www.crossref.org/documentation/register-maintain-records/maintaining-your-metadata/registering-updates",
+      "url": "https://www.crossref.org/documentation/register-maintain-records/maintaining-your-metadata/registering-updates",
+      "title": "Registering updates",
+      "type": "metadata-provider-documentation",
+      "reporter_role": "Crossref, publication metadata registry",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public sections on separate notices, backwards linkage, in-situ changes and stub metadata",
+      "access_limit": "Documentation, not assurance that each publisher registers or displays each relation.",
+      "evidence_chain": "crossref-notice-registration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1850Z-S02",
+      "key": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "title": "Retraction Watch",
+      "type": "metadata-provider-documentation",
+      "reporter_role": "Crossref and Retraction Watch",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public description of publisher/curator provenance and coverage by notice type",
+      "access_limit": "Coverage of corrections and expressions of concern is expressly less comprehensive than retractions.",
+      "evidence_chain": "crossref-notice-registration",
+      "related_ids": [
+        "S20261220T1850Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1850Z-S03",
+      "key": "doi:10.1007/s11192-024-05034-y",
+      "url": "https://doi.org/10.1007/s11192-024-05034-y",
+      "title": "The indexation of retracted literature in seven principal scholarly databases",
+      "type": "bibliometric-research",
+      "reporter_role": "Scientometrics bibliometric research team",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, database comparison and 2,000-record recheck; result sample and limitations",
+      "access_limit": "Search-defined corpus from seven databases, not external gold standard for all notices and different from present database coverage.",
+      "evidence_chain": "ortega-retraction-index-comparison",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1850Z-S04",
+      "key": "https://www.zotero.org/blog/retracted-item-notifications/",
+      "url": "https://www.zotero.org/blog/retracted-item-notifications/",
+      "title": "Retracted item notifications with Retraction Watch integration",
+      "type": "tool-maker-description",
+      "reporter_role": "Zotero, reference manager developer",
+      "published": "2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Original launch post, library status and word-processor plugin behavior",
+      "access_limit": "Historical launch description, not a local test or statement of current identifier coverage.",
+      "evidence_chain": "zotero-retraction-alert-implementation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1850Z-S05",
+      "key": "https://forums.zotero.org/discussion/109653/paper-incorrectly-flagged-as-retracted",
+      "url": "https://forums.zotero.org/discussion/109653/paper-incorrectly-flagged-as-retracted",
+      "title": "Paper incorrectly flagged as retracted",
+      "type": "user-and-maintainer-thread",
+      "reporter_role": "Public reader report and Zotero maintainer reply",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "First report and maintainer explanation of expression-of-concern mapping mix-up",
+      "access_limit": "No underlying source article material used; one historical report, not current bug rates or independent fix reproduction.",
+      "evidence_chain": "zotero-retraction-alert-implementation",
+      "related_ids": [
+        "S20261220T1850Z-S02",
+        "S20261220T1850Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1850Z-S06",
+      "key": "https://newsroom.taylorandfrancisgroup.com/taylor-and-francis-online-highlights-updates-to-cited-research-through-getftr-indicators/",
+      "url": "https://newsroom.taylorandfrancisgroup.com/taylor-and-francis-online-highlights-updates-to-cited-research-through-getftr-indicators/",
+      "title": "Taylor & Francis Online highlights updates to cited research through new GetFTR-powered indicators",
+      "type": "publisher-announcement",
+      "reporter_role": "Taylor & Francis, integrating the feature",
+      "published": "2025-05-19",
+      "accessed": "2026-12-20",
+      "scope_read": "Public launch, screenshots and reference-level display distinctions",
+      "access_limit": "First-party launch, no coverage audit or actual cited-paper amendment attributable to it.",
+      "evidence_chain": "tandf-getftr-adoption",
+      "related_ids": [
+        "S20261220T1850Z-S07"
+      ]
+    },
+    {
+      "id": "S20261220T1850Z-S07",
+      "key": "https://document-status.getft.io/doi/10.3389/fenvs.2022.983136",
+      "url": "https://document-status.getft.io/doi/10.3389/fenvs.2022.983136",
+      "title": "GetFTR document-status view for 10.3389/fenvs.2022.983136",
+      "type": "public-status-artifact",
+      "reporter_role": "GetFTR public interface combining Crossref and Retraction Watch",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Directly opened public status timeline with correction/corrigendum and later retraction",
+      "access_limit": "One example intentionally linked from service docs; not an audit of current platform integration or notification to readers.",
+      "evidence_chain": "frontiers-getftr-correction-history",
+      "related_ids": [
+        "S20261220T1850Z-S01",
+        "S20261220T1850Z-S02",
+        "S20261220T1850Z-S08",
+        "S20261220T1850Z-S09"
+      ]
+    },
+    {
+      "id": "S20261220T1850Z-S08",
+      "key": "doi:10.3389/fenvs.2023.1285239",
+      "url": "https://doi.org/10.3389/fenvs.2023.1285239",
+      "title": "Retraction notice for 10.3389/fenvs.2022.983136",
+      "type": "publisher-notice",
+      "reporter_role": "Frontiers editorial notice",
+      "published": "2023-09-04",
+      "accessed": "2026-12-20",
+      "scope_read": "Direct publisher notice, linked original DOI and date",
+      "access_limit": "Read only notice metadata and scope; no independent judgment of research or allegations.",
+      "evidence_chain": "frontiers-getftr-correction-history",
+      "related_ids": [
+        "S20261220T1850Z-S07"
+      ]
+    },
+    {
+      "id": "S20261220T1850Z-S09",
+      "key": "doi:10.3389/fenvs.2023.1137402",
+      "url": "https://doi.org/10.3389/fenvs.2023.1137402",
+      "title": "Corrigendum for 10.3389/fenvs.2022.983136",
+      "type": "publisher-notice",
+      "reporter_role": "Frontiers public corrigendum page",
+      "published": "2023-02-23",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher title, publication date, DOI and later retracted banner",
+      "access_limit": "Verified record relationship, not effects of substantive changes or inferred downstream reaction.",
+      "evidence_chain": "frontiers-getftr-correction-history",
+      "related_ids": [
+        "S20261220T1850Z-S07"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1850Z-O01",
+      "source_id": "S20261220T1850Z-S01",
+      "locator": "Separate notices and in-situ changes",
+      "evidence_kind": "registry-documentation",
+      "observation": "Crossref describes a separately identified notice pointing to an original record; the reverse status can then be exposed from the original's metadata. In-place changes keep the same identifier and are discouraged for significant updates.",
+      "interpretation": "A document identifier alone does not identify a frozen version or prove a reader saw the notice.",
+      "limits": "Normative metadata architecture, not proof of actual deposits.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "publication metadata"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O02",
+      "source_id": "S20261220T1850Z-S02",
+      "locator": "Coverage and source-field description",
+      "evidence_kind": "registry-documentation",
+      "observation": "Crossref distinguishes publisher-deposited and curated Retraction Watch metadata, noting that corrections and expressions of concern are less complete.",
+      "interpretation": "Missing notice data in one route should not mean the underlying object is confirmed unchanged.",
+      "limits": "Cannot infer completeness for a specific journal, event or date.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "publication metadata"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O03",
+      "source_id": "S20261220T1850Z-S03",
+      "locator": "Methods and 2,000-record recheck",
+      "evidence_kind": "bibliometric-study",
+      "observation": "Authors searched seven indexes and then looked back for a subset missed as retracted. In Scopus 1,442 of 2,000 were indexed, but only 34 of those had one of the checked title terms. Dimensions and The Lens often held records without the searched marker.",
+      "interpretation": "Object present and retrievable by status are different outcomes.",
+      "limits": "Specific selected subset and label strategy, not an estimate of every indexed retraction or a current live product rating.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "publication metadata"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O04",
+      "source_id": "S20261220T1850Z-S04",
+      "locator": "How it works, document plugin",
+      "evidence_kind": "tool-maker-report",
+      "observation": "Zotero describes warning in the library and when using its citation plugin; an already inserted citation is checked when document citations are next updated.",
+      "interpretation": "A new background event is not the same as a warning reaching an old exported document.",
+      "limits": "Original announcement, not a check of plugin behavior today or user response.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Zotero"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O05",
+      "source_id": "S20261220T1850Z-S05",
+      "locator": "Reader report and maintainer correction",
+      "evidence_kind": "maintenance-report",
+      "observation": "A reader reported a paper marked as retracted. The maintainer traced it to importing expressions of concern along with retractions after a provider transition and said these had been removed from the alert feed.",
+      "interpretation": "A detectable item can have the wrong relation type until the data provider and interface agree.",
+      "limits": "Maintainer account of remediation, no validation on the reader's machine or ongoing incidence estimate.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Zotero"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O06",
+      "source_id": "S20261220T1850Z-S06",
+      "locator": "Reference-level indicators announcement",
+      "evidence_kind": "publisher-announcement",
+      "observation": "The publisher says it displays different labels for retracted and updated cited works in references, linking a timeline rather than marking every citing work as retracted.",
+      "interpretation": "A warning can travel along the citation without asserting that the dependent work's conclusion is invalid.",
+      "limits": "Announcement and screenshots only; no verified downstream editorial actions.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GetFTR"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O07",
+      "source_id": "S20261220T1850Z-S07",
+      "locator": "Direct status page entries",
+      "evidence_kind": "artifact-observation",
+      "observation": "In one public view, Crossref's corrigendum and Retraction Watch's correction share the same 23 February 2023 date and notice DOI. A separate 4 September retraction uses another DOI.",
+      "interpretation": "Count one correction artifact with two descriptions, not two independent corrections; retain original source provenance.",
+      "limits": "One service example, not global deduplication validation.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GetFTR"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O08",
+      "source_id": "S20261220T1850Z-S08",
+      "locator": "Publisher original linkage; separate corrigendum page",
+      "evidence_kind": "publisher-record",
+      "observation": "The September publisher notice explicitly points to the 2022 original; the February corrigendum is separately identifiable on the publisher site and itself displays a retracted marker.",
+      "interpretation": "An event directed at the original and the current status of an earlier notice need separate relationships.",
+      "limits": "Did not infer how or when all systems learned the corrigendum's updated status. No core research claims extracted.",
+      "context": "scholarly publishing and citation infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "publication metadata"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1850Z-O09",
+      "source_id": "S20261219T2300Z-S03",
+      "locator": "Study abstract, contact and published outcomes",
+      "evidence_kind": "randomized-contact-study",
+      "observation": "The randomized recipient comparison found that contacting up to three authors produced more replies than contacting one (26/41 versus 18/45, p=.03); copying an editor did not increase replies (p=.66).",
+      "interpretation": "The addressee decision changed response in this sample; this records the randomized contrast, distinct from the existing observation on replies versus published action.",
+      "limits": "Selected citing publications and no no-alert comparison. Does not establish that more addressees produced more downstream amendments.",
+      "context": "published review and guideline editorial follow-through",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research integrity",
+        "bibliometrics"
+      ],
+      "activities": [
+        "tracking corrected evidence"
+      ],
+      "methods": [
+        "document and metadata comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "email",
+        "published notices"
+      ],
+      "signals": [
+        "correction propagation",
+        "status provenance"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a documented case where a downstream author links a notice to the exact claim changed, showing whether wording, data extraction or the conclusion was amended."
+}
