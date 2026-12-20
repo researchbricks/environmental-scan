@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1430Z",
+  "scheduled_for": "2026-12-20T14:30:00Z",
+  "recorded_at": "2026-12-20T14:31:01.417Z",
+  "note_path": "rounds/ongoing/2026-12-20/1430Z.md",
+  "status": "evidence",
+  "question": "How are maintained recommendations updated in practice, and can measured publication, access or stated trust establish decision use?",
+  "queries": [
+    "living evidence synthesis actually changed guidance policy Australia example decision linked evidence update version conditions policy maker interview not use",
+    "living guideline rapid evidence updates recommendation reversal compared previous evidence decision users documented case Australia living evidence stroke guideline",
+    "policy living evidence synthesis case government changed recommendation before after surveillance protocol non clinical official evidence review decision"
+  ],
+  "screened": [
+    {
+      "candidate": "Stroke developer author commentary",
+      "url": "https://doi.org/10.5694/mja2.51520",
+      "reason": "Overlap with case sources; did not use unverified patient impact estimates."
+    },
+    {
+      "candidate": "Stroke evidence surveillance article",
+      "url": "https://doi.org/10.1111/hir.12515",
+      "reason": "Potential methodology follow-up; this round follows decision unit, type and recipient measures rather than optimizing search cadence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1430Z-S01",
+      "key": "https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines",
+      "url": "https://www.nhmrc.gov.au/guidelinesforguidelines/living-evidence-and-guidelines",
+      "title": "Living evidence and guidelines",
+      "type": "public methods guidance",
+      "reporter_role": "Australian National Health and Medical Research Council",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Introduction, baseline guideline, living-cycle thresholds and dissemination",
+      "access_limit": "Guidance on what producers should do, not empirical adherence.",
+      "evidence_chain": "nhmrc-living-guideline-method",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1430Z-S02",
+      "key": "https://informme.org.au/guidelines/living-guidelines-updates",
+      "url": "https://informme.org.au/guidelines/living-guidelines-updates",
+      "title": "Living guidelines updates",
+      "type": "public revision log",
+      "reporter_role": "Stroke Foundation, guideline publisher",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Update and consultation log, including April and August 2026 entries",
+      "access_limit": "Log describes reasons; no prior full page archival snapshot or care outcome checked.",
+      "evidence_chain": "australian-living-stroke-guideline",
+      "related_ids": [
+        "S20261220T1430Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1430Z-S03",
+      "key": "doi:10.1186/s12913-024-10795-6",
+      "url": "https://doi.org/10.1186/s12913-024-10795-6",
+      "title": "Is it possible to make ‘living’ guidelines? An evaluation of the Australian Living Stroke Guidelines",
+      "type": "peer-reviewed mixed-methods evaluation",
+      "reporter_role": "Louise Wiles and colleagues, developer and evaluator collaboration",
+      "published": "2024-04-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, acceptability, platform and workload themes; discussion, limitations and funding",
+      "access_limit": "No direct observation of clinical implementation; selected sample, developer participation in evaluation design.",
+      "evidence_chain": "australian-living-stroke-guideline",
+      "related_ids": [
+        "S20261220T1430Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1430Z-S04",
+      "key": "doi:10.1016/j.jclinepi.2025.111874",
+      "url": "https://doi.org/10.1016/j.jclinepi.2025.111874",
+      "title": "Living recommendations do not flip-flop: examining the probability of directional changes to recommendations in living guidelines",
+      "type": "peer-reviewed retrospective analysis",
+      "reporter_role": "Heath White and colleagues, including collaborating developers",
+      "published": "2025-06-21",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher and PubMed abstract; update count, direction classifications and dates",
+      "access_limit": "Detailed denominators per recommendation and future behavior not extrapolated. Stroke data overlap the case.",
+      "evidence_chain": "alec-living-guideline-three-case-updates",
+      "related_ids": [
+        "S20261220T1430Z-S02",
+        "S20261220T1430Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1430Z-S05",
+      "key": "doi:10.1186/s12961-025-01418-5",
+      "url": "https://doi.org/10.1186/s12961-025-01418-5",
+      "title": "You’ve just got to have it ready for when they’re ready: Australian policymakers’ perceptions of living evidence synthesis",
+      "type": "peer-reviewed qualitative study",
+      "reporter_role": "Samantha Chakraborty et al., Monash research team",
+      "published": "2025-11-26",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, abstract and key messages about changing evidence and uptake conditions",
+      "access_limit": "Purposive and snowball sample of people who used or attempted to use this approach; no decision-log follow-through.",
+      "evidence_chain": "chakraborty-les-policy-australia",
+      "related_ids": [
+        "S20261220T1430Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1430Z-O01",
+      "source_id": "S20261220T1430Z-S01",
+      "locator": "Introduction and living-cycle threshold section",
+      "evidence_kind": "documented methods guidance",
+      "observation": "NHMRC identifies the recommendation as the update unit, permits static and living items together, and describes declaring thresholds before deciding whether newly identified studies should enter the evidence profile immediately. Deferred studies can remain visible in surveillance and their status communicated.",
+      "interpretation": "A monitored source is distinct from an incorporated source, and the publication unit need not be the whole guideline.",
+      "limits": "Prescriptive framework, not observed compliance or a transferable workload estimate.",
+      "context": "Guideline methods",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "implementation research"
+      ],
+      "activities": [
+        "setting update triggers",
+        "tracking deferred studies"
+      ],
+      "methods": [
+        "evidence surveillance",
+        "threshold planning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1430Z-O02",
+      "source_id": "S20261220T1430Z-S02",
+      "locator": "24 April and 26 August 2026 changelog entries",
+      "evidence_kind": "published update record",
+      "observation": "On 24 April the publisher logged adding a missing exception word and, separately, a new weak recommendation attributed to a trial. In August one entry cites new evidence and broader search scope while a neighbouring entry labels a minor reference update.",
+      "interpretation": "A textual correction, an evidence-triggered decision, a scope change and a reference refresh need different change classes.",
+      "limits": "Publisher's public explanation, not independent copy diff, or evidence that users saw the previous version.",
+      "context": "Operational revision log",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "implementation research"
+      ],
+      "activities": [
+        "recording updates",
+        "publishing rationale"
+      ],
+      "methods": [
+        "change classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "InformMe",
+        "MAGICapp"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1430Z-O03",
+      "source_id": "S20261220T1430Z-S03",
+      "locator": "Acceptability, usage and limitations",
+      "evidence_kind": "observed usage measure plus reported intention",
+      "observation": "Wiles et al. report 66% of 114 surveyed users said they were more likely to follow guidance, and 69% of 116 reported greater trust. Site analytics reports 16,517 users in 2016 and 53,154 in 2020, but the authors note there is no comparable static-release usage series and access does not prove implementation.",
+      "interpretation": "Publication, site access, trust, and actual application have different measures and denominators.",
+      "limits": "Convenience and self-selection; analytics cannot establish a changed specific action.",
+      "context": "Stroke program evaluation",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "implementation research"
+      ],
+      "activities": [
+        "evaluating reach",
+        "separating behavior from intention"
+      ],
+      "methods": [
+        "analytics",
+        "surveys",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Google Analytics"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1430Z-O04",
+      "source_id": "S20261220T1430Z-S03",
+      "locator": "Platform themes and discussion",
+      "evidence_kind": "reported workflow barriers",
+      "observation": "Some producers describe workload increases and unpredictable effort; some propose a shared review workspace instead of email, and developers note that publication technology should support individual recommendations. Users ask for stronger search and sharing.",
+      "interpretation": "A source-aware interface cannot substitute for staffing coordination or distribution at the moment of need.",
+      "limits": "Reported improvements, not deployment or savings test.",
+      "context": "Stroke program developer and user evaluation",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "implementation research"
+      ],
+      "activities": [
+        "coordinating updates",
+        "communicating changes"
+      ],
+      "methods": [
+        "mixed methods"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Covidence",
+        "MAGICapp",
+        "email"
+      ],
+      "signals": [
+        "unmet need",
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1430Z-O05",
+      "source_id": "S20261220T1430Z-S04",
+      "locator": "Abstract, design and results",
+      "evidence_kind": "retrospective content analysis",
+      "observation": "Across three cases and 13 cumulative guideline-years the authors count 241 updates, most without change in strength or direction, and 26 directional changes with no observed repeated reversal for a recommendation.",
+      "interpretation": "An update count is not a reversal count; unchanged direction does not show other properties remained stable.",
+      "limits": "Exemplar cases and overlapping program; sample cannot establish zero future reversals or user behavior.",
+      "context": "Three Australian living guideline cases",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "implementation research"
+      ],
+      "activities": [
+        "classifying changes",
+        "maintaining recommendations"
+      ],
+      "methods": [
+        "retrospective update review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1430Z-O06",
+      "source_id": "S20261220T1430Z-S05",
+      "locator": "Participants, methods and key messages",
+      "evidence_kind": "reported decision-maker experience",
+      "observation": "Twenty-two policymakers who used or tried living evidence described value when an imminent decision coincided with accessible and credible evidence. Some raised credibility risks when evidence changes; investigators checked preliminary interpretation at a roundtable.",
+      "interpretation": "Recipient timing and incentives are organizational conditions, not predictable from metadata alone.",
+      "limits": "Nonusers without experience excluded; no prevalence estimate or matched change in a public policy record verified.",
+      "context": "Australian health-policy organizations",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evidence synthesis",
+        "implementation research"
+      ],
+      "activities": [
+        "retrieving evidence",
+        "assessing relevance",
+        "managing uncertainty"
+      ],
+      "methods": [
+        "interviews",
+        "interpretive roundtable"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported concern",
+        "reported benefit"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look outside clinical guidelines for a version-specific evidence retrieval record linked to a decision, with a directly observed unsuccessful lookup or an explicit refusal."
+}
