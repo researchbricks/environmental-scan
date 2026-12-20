@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0010Z",
+  "scheduled_for": "2026-12-20T00:10:00Z",
+  "recorded_at": "2026-12-20T00:10:46.379Z",
+  "note_path": "rounds/ongoing/2026-12-20/0010Z.md",
+  "status": "evidence",
+  "question": "How can a study distinguish changes in volunteers' roles from changes in contribution volume, and from a planned exit?",
+  "queries": [
+    "citizen science participants progression simple observations expert contributors longitudinal engagement transition volunteers eBird Kelling iNaturalist identification longitudinal novices expertise",
+    "citizen science different participation roles transitions observation to identification longitudinal iNaturalist empirical participation trajectory",
+    "citizen science attention participation trajectories volunteers beginner advanced continued contributing learning long term eBird studies",
+    "\"Examining youth participation in ongoing community and citizen science\" pdf repository open UC Davis"
+  ],
+  "screened": [
+    "National Academies guidance was orientation. Kelling PMC reader did not render full text; other studies of total contribution volume or inferred proficiency were not treated as actual transitions in roles."
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0010Z-S01",
+      "key": "doi:10.1080/13504622.2022.2078480",
+      "url": "https://escholarship.org/content/qt0hw6v71f/qt0hw6v71f.pdf",
+      "title": "Examining youth participation in ongoing community and citizen science programs in 3 different out-of-school settings",
+      "type": "research-article",
+      "reporter_role": "Maryam Ghadiri Khanaposhtani and colleagues, academic and museum researchers",
+      "published": "2022-06-16",
+      "scope_read": "Author manuscript, changes in participation pp. 11–14, setting and design sections",
+      "access_limit": "Small focal group and unequal observation windows across programs; no later dataset-use audit",
+      "evidence_chain": "khanaposhtani-museum-youth-participation",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0010Z-S02",
+      "key": "doi:10.5334/cstp.350",
+      "url": "https://stelar.edc.org/sites/default/files/2022-12/Going%20Beyond%20Hooked%20Participant.pdf",
+      "title": "Going Beyond Hooked Participants: The Nibble-and-Drop Framework for Classifying Citizen Science Participation",
+      "type": "research-article",
+      "reporter_role": "Heather Fischer, Holly Cho and Martin Storksdieck, program participation researchers",
+      "published": "2021",
+      "scope_read": "Full-paper excerpts: framework pp. 4–5, methods, 2019 survey, results and Fig. 4, pp. 6–9, abstract of exit findings",
+      "access_limit": "Self-reported stage classification and low effective response; thresholds are local; no causal progression estimate",
+      "evidence_chain": "fischer-globe-observer-volunteer-survey",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0010Z-O01",
+      "source_id": "S20261220T0010Z-S01",
+      "locator": "Changes in youth participation, manuscript pp. 11–12",
+      "evidence_kind": "reported-observation",
+      "observation": "Researchers observed changed participation for eight of 19 focal youths in three museum-led programs. Six of those eight tried four or more contribution types. One illustrated trajectory shows a learner moving from assisting with documentation to also mentoring a peer.",
+      "interpretation": "Repeated performance and taking on a new role are different development patterns. Neither follows from higher volume alone.",
+      "limits": "Uneven number of observed sessions, different program purposes, focal profiles; not an estimate of all youths or a causal program comparison.",
+      "context": "Youth programs in natural-history institutions",
+      "regions": [
+        "United States",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "participation research"
+      ],
+      "activities": [
+        "participation tracking",
+        "training evaluation"
+      ],
+      "methods": [
+        "ethnographic repeated observations",
+        "activity-based analysis"
+      ],
+      "frameworks_or_combinations": [
+        "Cultural Historical Activity Theory"
+      ],
+      "tools": [],
+      "signals": [
+        "diversification",
+        "peer mentoring"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0010Z-O02",
+      "source_id": "S20261220T0010Z-S02",
+      "locator": "Methods and Figure 4, pp. 6–9",
+      "evidence_kind": "reported-measurement",
+      "observation": "The team used observation counts to stratify invitations, then survey answers on total and most recent observations to classify respondents by frequency and recency. Of 4,000 invited, 1,051 responded and 782 were analyzable.",
+      "interpretation": "A stage is a snapshot defined by an activity threshold and recent window, not a directly observed progression through roles.",
+      "limits": "About 20% analyzable response; nonresponse and recall could matter. No role complexity in stage metric.",
+      "context": "Earth observation volunteer app",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "participation research"
+      ],
+      "activities": [
+        "participation tracking",
+        "training evaluation"
+      ],
+      "methods": [
+        "stratified survey",
+        "self-reported participation classification"
+      ],
+      "frameworks_or_combinations": [
+        "Nibble-and-Drop Framework"
+      ],
+      "tools": [],
+      "signals": [
+        "count and recency",
+        "selection effects"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0010Z-O03",
+      "source_id": "S20261220T0010Z-S02",
+      "locator": "Abstract and framework offramps",
+      "evidence_kind": "reported-experience",
+      "observation": "Some who stopped reported signing up for a one-time event with no reason to continue; others doubted their contributions were meaningful.",
+      "interpretation": "Planned departure and exit because the project felt unhelpful need separate codes. Do not treat either as proof of data being unused.",
+      "limits": "Respondents gave retrospective reasons; not an experimental retention result or participant-by-participant technical usage audit.",
+      "context": "Earth observation volunteer app",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "participation research"
+      ],
+      "activities": [
+        "participation tracking",
+        "training evaluation"
+      ],
+      "methods": [
+        "exit-reason survey",
+        "thematic coding"
+      ],
+      "frameworks_or_combinations": [
+        "Nibble-and-Drop Framework"
+      ],
+      "tools": [],
+      "signals": [
+        "planned exit",
+        "perceived value"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a contribution-use audit distinguishing saved, eligible, downloaded and demonstrably used records, preferably with a feature that accepts lower-effort submissions."
+}
