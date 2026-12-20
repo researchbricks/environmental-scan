@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1300Z",
+  "scheduled_for": "2026-12-20T13:00:00Z",
+  "recorded_at": "2026-12-20T13:01:36.069Z",
+  "note_path": "rounds/ongoing/2026-12-20/1300Z.md",
+  "status": "evidence",
+  "question": "When the same theatre production moves venue and the technical crew changes, what changes in the working record and what does the archive preserve?",
+  "queries": [
+    "theatre stage management technical rehearsal prompt book paper tech cue changed rehearsal report case study file touring community theatre",
+    "site:theatregreenbook.com case study stage management production actual revised tracking pilot theatre reuse spreadsheet",
+    "stage management rehearsal report prompt book script revisions real production theatre archive digitized cue revision case",
+    "\"Tagging Time and Space\" \"Stratford Festival\" TEI promptbooks DOI publication",
+    "Stratford Festival promptbook stage manager markup \"tagging time and space\" dsh original",
+    "theatre development stage manager promptbook digital qlab versions cue changed actual case stage manager research production report"
+  ],
+  "screened": [
+    {
+      "candidate": "National Theatre and Globe production catalogues",
+      "reason": "Indexed, but direct full pages did not load. No content or version use inferred."
+    },
+    {
+      "candidate": "Preparing for opening night",
+      "reason": "Direct reader failed; no findings attributed."
+    },
+    {
+      "candidate": "Folgerpedia promptbooks",
+      "url": "https://folgerpedia.folger.edu/Promptbooks",
+      "reason": "Read curatorial distinction but kept primary production and cases; no subscription material accessed."
+    },
+    {
+      "candidate": "Storming Utopia Films & Recordings",
+      "reason": "Index checked; no synchronized comparison of the selected cues against a venue-specific recording."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1300Z-S01",
+      "key": "https://storming-utopia.seh.ox.ac.uk/index.php/resources/production/",
+      "url": "https://storming-utopia.seh.ox.ac.uk/index.php/resources/production/",
+      "title": "The technical challenges of creating and recording Utopias",
+      "type": "production case with primary artifacts",
+      "reporter_role": "Nomi Everall, design and technical director",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Creation and Record sections; visually inspected second paired prompt-copy image",
+      "access_limit": "Selected pages and creator’s account; uncut comparative performances and operator logs not verified.",
+      "evidence_chain": "storming-utopia-production",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1300Z-S02",
+      "key": "doi:10.16995/dscn.307",
+      "url": "https://doi.org/10.16995/dscn.307",
+      "title": "Tagging Time and Space: TEI and the Canadian Stratford Festival Promptbooks",
+      "type": "peer-reviewed methodology study",
+      "reporter_role": "Jennifer Roberts-Smith et al., digital humanities researchers and archive collaborators",
+      "published": "2019-05-31",
+      "accessed": "2026-12-20",
+      "scope_read": "Published PDF via indexed copy; introduction, King Lear case, draft taxonomy and TEI discussion",
+      "access_limit": "First phase, not demonstrated deployment or validation of later interfaces.",
+      "evidence_chain": "stratford-promptbook-encoding",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1300Z-S03",
+      "key": "https://www.uaf.edu/theatrefilm/stage-managers-handbook.php",
+      "url": "https://www.uaf.edu/theatrefilm/stage-managers-handbook.php",
+      "title": "Stage Manager’s Handbook",
+      "type": "institutional practice handbook",
+      "reporter_role": "University of Alaska Fairbanks Department of Theatre & Film",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Sections 4.4, 4.5, 4.9 and 7–8 on working versions, technical rehearsal and report distribution",
+      "access_limit": "Normative guidance; no instance of an assistant takeover or confirmed report use verified.",
+      "evidence_chain": "uaf-theatre-stage-management",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1300Z-O01",
+      "source_id": "S20261220T1300Z-S01",
+      "locator": "Record, first and second comparisons; second comparison image",
+      "evidence_kind": "paired primary artifact and practitioner account",
+      "observation": "The Pegasus and Venice script images visibly contrast detailed department cue identifiers with simpler mic switches. Everall says Oxford had a caller and multiple technicians, whereas a single Venice technician did the tasks without spoken standby/go calls. The project moved the operator’s action into the working copy rather than asking one reader to consult two records.",
+      "interpretation": "A shorter annotation may be sufficient for fewer handoffs, not a loss of information for the new role. It can remove information needed for recovery of the earlier arrangement.",
+      "limits": "Selected pages and participant account, not independent evidence of fewer missed cues.",
+      "context": "Storming Utopia touring production",
+      "regions": [
+        "UK",
+        "IT"
+      ],
+      "languages": [
+        "en",
+        "it"
+      ],
+      "research_types": [
+        "practice-based research",
+        "theatre production"
+      ],
+      "activities": [
+        "adapting documentation",
+        "coordinating production"
+      ],
+      "methods": [
+        "comparison across venue versions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "prompt copy",
+        "sound operator notes"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1300Z-O02",
+      "source_id": "S20261220T1300Z-S01",
+      "locator": "Record, second and third examples",
+      "evidence_kind": "reported change supported by excerpts",
+      "observation": "Everall identifies a cue that moved from the end of a spoken line to a visual action. She also reports removing projected material in Venice because of daylight and equipment placement and translating all of a teacher character’s text into Italian to offset the loss of visual explanation and reduce language barriers.",
+      "interpretation": "An unchanged label is not a stable anchor; absence of a cue can be an intentional format or venue decision, not an incomplete copy.",
+      "limits": "No line-by-line timing measurement, operator telemetry or audience comprehension test.",
+      "context": "Storming Utopia location adaptation",
+      "regions": [
+        "UK",
+        "IT"
+      ],
+      "languages": [
+        "en",
+        "it"
+      ],
+      "research_types": [
+        "practice-based research",
+        "theatre production"
+      ],
+      "activities": [
+        "retiming cues",
+        "adapting venue and language"
+      ],
+      "methods": [
+        "comparative documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "annotated scripts",
+        "projection"
+      ],
+      "signals": [
+        "workaround",
+        "abandonment"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1300Z-O03",
+      "source_id": "S20261220T1300Z-S02",
+      "locator": "Introduction, King Lear case and conclusion, pages 2–5 and 12–13",
+      "evidence_kind": "methodology research finding and proposal",
+      "observation": "The authors describe earlier hand-annotated, colour-coded composite scripts to help artists compare edits and use a 1988 King Lear book to analyze the limits of drama-oriented TEI. A spoken word may locate repeatable relative action without denoting a constant absolute time; they distinguish instructions for an intended event from a description of a past performed event.",
+      "interpretation": "A segment can serve as a trigger to execute, not simply as text evidence or a measured timestamp. Facsimile, version comparison and structured encoding serve different needs.",
+      "limits": "First phase, one worked example and a reported archival use pattern; no comparative deployment or task performance established.",
+      "context": "Canadian Stratford archive research",
+      "regions": [
+        "CA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "digital humanities",
+        "performance research"
+      ],
+      "activities": [
+        "encoding",
+        "comparing versions"
+      ],
+      "methods": [
+        "artifact analysis",
+        "draft taxonomy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Text Encoding Initiative",
+        "composite scripts"
+      ],
+      "signals": [
+        "existing solution",
+        "unmet need"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1300Z-O04",
+      "source_id": "S20261220T1300Z-S03",
+      "locator": "Sections 4.4–4.9 and 8.2",
+      "evidence_kind": "documented institutional guidance",
+      "observation": "The handbook assigns version control to the stage manager and says the working prompt book should stay in the theatre from first dress so an assistant can take over if needed. It also describes a managed shared drive for production files and a physical callboard supplemented digitally; individual sensitive matters are routed outside broadly distributed performance reports.",
+      "interpretation": "A shared store, an operational fallback and restricted communication can coexist without being interchangeable.",
+      "limits": "Guidance rather than observed fallback success; no private materials accessed.",
+      "context": "University theatre teaching and production",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice-based research",
+        "theatre production"
+      ],
+      "activities": [
+        "maintaining versions",
+        "planning handoff",
+        "limiting distribution"
+      ],
+      "methods": [
+        "operational documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "prompt book",
+        "Google Drive",
+        "callboard"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for a recipient-led account of taking over a live checklist, or a recording paired with its exact annotated working copy, preferably outside UK/North America."
+}
