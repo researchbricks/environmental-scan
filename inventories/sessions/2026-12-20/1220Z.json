@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1220Z",
+  "scheduled_for": "2026-12-20T12:20:00Z",
+  "recorded_at": "2026-12-20T12:21:45.160Z",
+  "note_path": "rounds/ongoing/2026-12-20/1220Z.md",
+  "status": "evidence",
+  "question": "What can be verified when a map user reports a misidentification, a volunteer edits the data, and the same user says it is fixed?",
+  "queries": [
+    "site:openstreetmap.org/note \"nom\" \"Modifié\" \"résolu\" carte mairie nom erroné OpenStreetMap",
+    "site:forum.openstreetmap.fr correction nom commune note modification IGN données carte changement pourquoi",
+    "site:commons.wikimedia.org \"carte\" \"corrigé\" \"Limites\" atelier graphique demande carte discussion fichier erreur",
+    "Tomba Kanssa OpenStreetMap edvac 27 June 2023 relation history district changeset",
+    "site:community.openstreetmap.org \"j'ai corrigé\" \"changeset\" parc nom erreur correction openstreetmap",
+    "site:forum.openstreetmap.fr \"changeset\" \"j'ai corrigé\" nom commune parc fichier rendu"
+  ],
+  "screened": [
+    {
+      "candidate": "OpenStreetMap France rendering FAQ",
+      "url": "https://forum.openstreetmap.fr/t/affichage-des-modifications-sur-la-carte/2863",
+      "reason": "General guidance and comments, not a reconstruction of the map user's address lookup."
+    },
+    {
+      "candidate": "Versioned member XML/JSON",
+      "reason": "Publicly advertised links and API views did not load in the web text reader; report the descriptive role change only as the editor's account."
+    },
+    {
+      "candidate": "OSM French interface translation files",
+      "reason": "Search false positives: no participant report or matched map revision."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1220Z-S01",
+      "key": "https://help.openstreetmap.org/questions/87314/probleme-sur-la-carte/",
+      "url": "https://help.openstreetmap.org/questions/87314/probleme-sur-la-carte/",
+      "title": "Problème sur la carte",
+      "type": "French-language public support discussion",
+      "reporter_role": "Map user Berete and responding OpenStreetMap contributor edvac",
+      "published": "2023-05-26",
+      "accessed": "2026-12-20",
+      "scope_read": "Original address lookup report, clarification, June 27 answer with changeset, and June 30 response.",
+      "access_limit": "This is a user report and one responder's test, not independently reproduced on the same interface or client.",
+      "evidence_chain": "osm-tomba-kanssa-address-help-2023",
+      "related_ids": [
+        "S20261220T1220Z-S02",
+        "S20261220T1220Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1220Z-S02",
+      "key": "https://www.openstreetmap.org/changeset/137827316",
+      "url": "https://www.openstreetmap.org/changeset/137827316",
+      "title": "OpenStreetMap changeset 137827316 and linked element versions",
+      "type": "public revision record",
+      "reporter_role": "OpenStreetMap contributor edvac and public database history",
+      "published": "2023-06-27",
+      "accessed": "2026-12-20",
+      "scope_read": "Batch metadata, relation 15962609 versions 70 and 71, 15972405 versions 35 and 36; compared visible tag tables.",
+      "access_limit": "Changeset date linked by same day's forum report; relative page timestamps only here. Member XML not available in readable surface; not a replay of address rendering.",
+      "evidence_chain": "osm-tomba-kanssa-address-help-2023",
+      "related_ids": [
+        "S20261220T1220Z-S01",
+        "S20261220T1220Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1220Z-S03",
+      "key": "https://www.openstreetmap.org/changeset/147872602",
+      "url": "https://www.openstreetmap.org/changeset/147872602",
+      "title": "OpenStreetMap changeset 147872602 and deleted district record",
+      "type": "public later deletion record",
+      "reporter_role": "OpenStreetMap contributor Berete Baba and public database history",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Change summary, affected relation and later public status for 15972405 version 50.",
+      "access_limit": "Relative timing only from rendered page; record removal and editor-stated reason do not verify a replacement or prove the 2023 change caused a later complaint.",
+      "evidence_chain": "osm-tomba-kanssa-address-help-2023",
+      "related_ids": [
+        "S20261220T1220Z-S01",
+        "S20261220T1220Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1220Z-O01",
+      "source_id": "S20261220T1220Z-S01",
+      "locator": "Initial report, June 27 reply and June 30 comment",
+      "evidence_kind": "public user complaint, editor explanation and reporter feedback",
+      "observation": "The reporter says a long-press address lookup at their village label surfaced a nearby locality. The editor says a right-click did not reproduce that result, but identified different relation links and edited naming/member attributes. The reporter later said the problem was resolved and separately asked about the Wikipedia link.",
+      "interpretation": "The same issue can have a user-observed symptom, an editor's distinct test interaction, a record change and a user-confirmed outcome without a verified causal chain.",
+      "limits": "No device identity, map tile history, exact address provider or repeated task recording. The asker posted the same thank-you twice in the archive; treated as one account.",
+      "context": "support thread",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "participatory map maintenance",
+        "support reporting"
+      ],
+      "activities": [
+        "reporting an issue",
+        "comparing interfaces",
+        "confirming perceived resolution"
+      ],
+      "methods": [
+        "public support thread",
+        "different interaction paths"
+      ],
+      "frameworks_or_combinations": [
+        "public issue to versioned artifact"
+      ],
+      "tools": [
+        "OpenStreetMap"
+      ],
+      "signals": [
+        "client mismatch",
+        "reported successful follow-up"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1220Z-O02",
+      "source_id": "S20261220T1220Z-S02",
+      "locator": "Changeset relation list and relation 15962609 versions 70–71",
+      "evidence_kind": "public versioned data comparison",
+      "observation": "The batch lists three relations and one node. For the sub-prefecture, v70 used an administrative phrase in the visible language-specific names; v71 uses the locality form in these tags and includes separate language-specific official names. The visible batch records local knowledge as its source.",
+      "interpretation": "Part of the change and its documented rationale are traceable at the element level. It did not merely overwrite an undifferentiated map output.",
+      "limits": "No claim made about every tag, geometry or subsequent address lookup behavior.",
+      "context": "sub-prefecture relation revision",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "volunteer data curation"
+      ],
+      "activities": [
+        "revising a record",
+        "tracking evidence provenance"
+      ],
+      "methods": [
+        "adjacent version comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public issue to versioned artifact"
+      ],
+      "tools": [
+        "OpenStreetMap",
+        "JOSM"
+      ],
+      "signals": [
+        "local knowledge provenance",
+        "data versus rendering"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1220Z-O03",
+      "source_id": "S20261220T1220Z-S02",
+      "locator": "District relation 15972405 versions 35–36 and forum reply",
+      "evidence_kind": "public versioned data and separately reported member change",
+      "observation": "The district display changes the generic name's capitalization and adds local knowledge to the visible source value, while the administrative level remains 10 and both summaries list 33 members. The editor says the member role changed from label to administrative centre; the readable version pages did not expose member roles and the raw XML endpoints did not render here.",
+      "interpretation": "The same member count neither verifies nor disproves the reported role change. Record what the visible data verifies and what is supported only by an editor account.",
+      "limits": "Not an independent member-role diff or proof of the downstream display cause.",
+      "context": "district relation revision",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "volunteer data curation"
+      ],
+      "activities": [
+        "comparing versions",
+        "verifying claims"
+      ],
+      "methods": [
+        "version provenance",
+        "triangulation"
+      ],
+      "frameworks_or_combinations": [
+        "public issue to versioned artifact"
+      ],
+      "tools": [
+        "OpenStreetMap"
+      ],
+      "signals": [
+        "metadata verification boundary",
+        "role versus count"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1220Z-O04",
+      "source_id": "S20261220T1220Z-S03",
+      "locator": "Changeset affected relation and current v50 view",
+      "evidence_kind": "public later deletion and contributor rationale",
+      "observation": "The later changeset deletes district relation 15972405 at v50. Its comment describes the boundary as incorrectly traced and states an intention to redraw it. The separate sub-prefecture relation was still visible at v78 when checked.",
+      "interpretation": "A once-resolved user interaction is not evidence that every underlying geometry or relation remained accepted. A deletion and an intended reconstruction are different states.",
+      "limits": "Later reason is contributor-stated; new district record not verified, and deletion does not invalidate the earlier reported interface experience.",
+      "context": "later district revision",
+      "regions": [
+        "Guinea"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "volunteer data maintenance"
+      ],
+      "activities": [
+        "removing a superseded record",
+        "checking remaining objects"
+      ],
+      "methods": [
+        "revision log comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public issue to versioned artifact"
+      ],
+      "tools": [
+        "OpenStreetMap"
+      ],
+      "signals": [
+        "deletion distinct from replacement",
+        "object identity"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a trace where a correction was rejected or accepted only in a separate layer, with original request, explicit reason and downstream artifact check beyond community mapping."
+}
