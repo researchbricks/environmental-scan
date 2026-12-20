@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1420Z",
+  "scheduled_for": "2026-12-20T14:20:00Z",
+  "recorded_at": "2026-12-20T14:21:16.610Z",
+  "note_path": "rounds/ongoing/2026-12-20/1420Z.md",
+  "status": "evidence",
+  "question": "What separates a maintained UX evidence model, a working repository and a traceable decision?",
+  "queries": [
+    "user research maintained evidence model living claims insight repository decision makers use negative evidence implementation research ops case study access findability protected time",
+    "UX research repository lean research repository maintained findings insights case study evidence adoption GitLab Polaris decision links research findings",
+    "\"The Frame\" \"Constantine Papas\" research operationalization case implemented maintained research insight evidence decision",
+    "site:gitlab.com/gitlab-org/ux-research or site:gitlab.com/gitlab-org/uxr-insights \"research\" \"implemented\" issue insight GitLab UX",
+    "site:gitlab.com/gitlab-org/gitlab \"uxr_insights\" \"research\" design decision issue GitLab"
+  ],
+  "screened": [
+    {
+      "candidate": "Bibiana Nunes LinkedIn original and SharePoint pilot",
+      "reason": "Followed the named conceptual source found at 14:05; permalink, replies, pilot deployment and recipient outcome still unverified."
+    },
+    {
+      "candidate": "How to find existing research",
+      "url": "https://handbook.gitlab.com/handbook/upstream-studios/experience-research/finding-existing-research/",
+      "reason": "Checked terminology continuity and multiple systems; not counted separately from the tool comparison."
+    },
+    {
+      "candidate": "GitLab Web IDE #360971 and System Administrator #1546",
+      "reason": "Publicly visible records list actionable research or coverage gaps, but less direct evidence of a considered product decision than the selected epic."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1420Z-S01",
+      "key": "https://www.thevoiceofuser.com/on-the-concept-of-the-frame-a-definition-and-some-thoughts-on-operationalization/",
+      "url": "https://www.thevoiceofuser.com/on-the-concept-of-the-frame-a-definition-and-some-thoughts-on-operationalization/",
+      "title": "On the Concept of the Frame: A Definition and Some Thoughts on Operationalization",
+      "type": "first-person conceptual proposal",
+      "reporter_role": "Constantine Papas, UX research practitioner",
+      "published": "2026-03-17",
+      "accessed": "2026-12-20",
+      "scope_read": "Full public article, including operational limits and dissent",
+      "access_limit": "No organization case with independently identified outcome; informal observations undefined sample.",
+      "evidence_chain": "papas-frame-proposal",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1420Z-S02",
+      "key": "https://leisareichelt.substack.com/p/re-shaping-public-sector-user-centred",
+      "url": "https://leisareichelt.substack.com/p/re-shaping-public-sector-user-centred",
+      "title": "Re-shaping (public sector) user centred design for an AI assisted world",
+      "type": "public-sector practitioner essay",
+      "reporter_role": "Leisa Reichelt, user-centered design practitioner",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Sections on beta, continuous discovery and shared knowledge, including direct citation to Papas",
+      "access_limit": "Argument and practitioner judgment; no deployed Frame or decision outcome reported.",
+      "evidence_chain": "papas-frame-proposal",
+      "related_ids": [
+        "S20261220T1420Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1420Z-S03",
+      "key": "https://about.gitlab.com/blog/building-a-ux-research-insights-repository/",
+      "url": "https://about.gitlab.com/blog/building-a-ux-research-insights-repository/",
+      "title": "Why we built a UX Research Insights repository",
+      "type": "first-person implementation account",
+      "reporter_role": "GitLab UX Research team, describing its own implementation",
+      "published": "2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Original launch post, design, migration and caveats",
+      "access_limit": "No 90-day evaluation checked; examples of how people could use issues are not recipient outcomes.",
+      "evidence_chain": "gitlab-uxr-repository-practice",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1420Z-S04",
+      "key": "https://handbook.gitlab.com/handbook/upstream-studios/experience-research/research-library/",
+      "url": "https://handbook.gitlab.com/handbook/upstream-studios/experience-research/research-library/",
+      "title": "GitLab Research Library",
+      "type": "public handbook for internal tool",
+      "reporter_role": "GitLab Experience Research team",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Read public descriptions of search, insight clustering, hypothesis scoring and add-research workflow",
+      "access_limit": "Internal product not tested; handbook is not validation of data, weighting or consent practices.",
+      "evidence_chain": "gitlab-uxr-repository-practice",
+      "related_ids": [
+        "S20261220T1420Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1420Z-S05",
+      "key": "https://gitlab.com/groups/gitlab-org/-/work_items/11421",
+      "url": "https://gitlab.com/groups/gitlab-org/-/work_items/11421",
+      "title": "Personalized Home Page, epic 11421",
+      "type": "dated public product decision record",
+      "reporter_role": "GitLab product, UX and engineering team",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Visible January, April, June and July 2025 status history",
+      "access_limit": "Did not read internal repository logs, customer raw sessions or prove that a particular retrieval triggered a decision.",
+      "evidence_chain": "gitlab-homepage-product-research",
+      "related_ids": [
+        "S20261220T1420Z-S03",
+        "S20261220T1420Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1420Z-O01",
+      "source_id": "S20261220T1420Z-S01",
+      "locator": "Four Properties and On Operationalization",
+      "evidence_kind": "conceptual proposal plus reported experience",
+      "observation": "Papas proposes a maintained model of current understanding distinct from an archive; coverage, freshness, confidence and ownership can be discussed separately. He argues for protected time, discovery authority, retiring claims and a process for dissent, while saying that leaders he spoke with mostly agreed but almost none had built it.",
+      "interpretation": "Agreement, authority to maintain and observable use are distinct. A steward can also make a model harder to contest if ownership becomes gatekeeping.",
+      "limits": "Provisional argument and unspecified conversations; no successful third-party case or predictive metric verified.",
+      "context": "UX operations practice essay",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "UX research",
+        "research operations"
+      ],
+      "activities": [
+        "maintaining claims",
+        "retiring evidence",
+        "handling dissent"
+      ],
+      "methods": [
+        "conceptual framework"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported concern",
+        "proposed solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1420Z-O02",
+      "source_id": "S20261220T1420Z-S02",
+      "locator": "Continuous discovery and Creating a shared understanding",
+      "evidence_kind": "practitioner argument",
+      "observation": "Reichelt cites Papas when calling for a resourced owner of shared user knowledge. She separately proposes maintaining contact with actual service users after launch to counter fragmented individual studies and checking interpretations of usage analytics.",
+      "interpretation": "A maintained evidence structure cannot provide missing observation of real use by itself.",
+      "limits": "Related conceptual lineage, not independent outcome confirmation or opinion prevalence.",
+      "context": "UK/Australian public-service design reflection",
+      "regions": [
+        "UK",
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "UX research",
+        "research operations"
+      ],
+      "activities": [
+        "connecting findings to decisions",
+        "organizing ongoing discovery"
+      ],
+      "methods": [
+        "live service research",
+        "analytics triangulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "proposed solution",
+        "concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1420Z-O03",
+      "source_id": "S20261220T1420Z-S03",
+      "locator": "Introducing the UXR Insights repository and migration challenges",
+      "evidence_kind": "reported implementation experience",
+      "observation": "GitLab describes one lightly synthesized insight per issue, underlying clips or statistics and separate study epics for methodology. Staff report compromises moving old reports into this schema and propose templates to train contributors. Putting an insight on a product board is presented as an available workflow.",
+      "interpretation": "Granularity can make items linkable while migration and contributor support remain real work.",
+      "limits": "First iteration; not evidence that the planned 90-day evaluation or individual product decisions occurred.",
+      "context": "Public GitLab research operations",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "UX research",
+        "research operations"
+      ],
+      "activities": [
+        "migrating studies",
+        "writing insights",
+        "linking evidence"
+      ],
+      "methods": [
+        "light synthesis",
+        "issue-based reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GitLab issues",
+        "labels",
+        "epics"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1420Z-O04",
+      "source_id": "S20261220T1420Z-S04",
+      "locator": "Hypothesis Validator and Add Research",
+      "evidence_kind": "documented internal tool description",
+      "observation": "The public handbook describes support, contradictory and neutral results across different internal sources, plus a 0–100 validation score based on the support-to-contradiction ratio. The supported import workflow asks authors to review pre-filled entries.",
+      "interpretation": "A ratio is not calibrated confidence when examples can be redundant, differently sampled or dependent; the handbook does not assert such proof.",
+      "limits": "Not tested and no actual evidence scoring run audited; no private data accessed.",
+      "context": "Public documentation of internal GitLab library",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "UX research",
+        "research operations"
+      ],
+      "activities": [
+        "searching",
+        "checking claims",
+        "curating imports"
+      ],
+      "methods": [
+        "source aggregation",
+        "author review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GitLab Research Library"
+      ],
+      "signals": [
+        "existing solution",
+        "potential concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1420Z-O05",
+      "source_id": "S20261220T1420Z-S05",
+      "locator": "January 14, June 4 and July 8 2025 status updates",
+      "evidence_kind": "documented decision trace",
+      "observation": "The public epic shows PM/UX agreeing not to validate early mockups as they expected low value, aiming to use real data instead. June records an interview-informed choice to extend an existing star pattern and rename its working concept; July points to diary-study results while describing a partly implemented minimal version.",
+      "interpretation": "A dated decision record demonstrates the team attributed a change to interviews, not which repository it searched or whether evidence retrieval caused the choice.",
+      "limits": "Single public record; underlying interview and retrieval details and final release not independently verified.",
+      "context": "GitLab personalized homepage product work",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "UX research",
+        "research operations"
+      ],
+      "activities": [
+        "rejecting a research approach",
+        "iterating design",
+        "logging rationale"
+      ],
+      "methods": [
+        "interviews",
+        "diary study",
+        "dated status logs"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "work item",
+        "prototype"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a maintained claim with a verifiable before/after state and a decision-maker’s direct account that superseding evidence changed or failed to change a specific decision."
+}
