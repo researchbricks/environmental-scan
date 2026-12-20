@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1050Z",
+  "scheduled_for": "2026-12-20T10:50:00Z",
+  "recorded_at": "2026-12-20T10:52:10.473Z",
+  "note_path": "rounds/ongoing/2026-12-20/1050Z.md",
+  "status": "evidence",
+  "question": "Did a process evaluation change expectations about the outcome, and can a published review trail show which part of the evidence was taken up?",
+  "queries": [
+    "process evaluation changed interpretation initial trial null programme process evaluation implementation fidelity primary case peer review",
+    "process evaluation findings changed initial interpretation trial negative qualitative intervention implementation fidelity outcome no change case MRC Moore",
+    "process evaluation revised interpretation peer review author response intervention outcomes process evaluation trial",
+    "3D multimorbidity trial Salisbury Lancet quality life 2018 1546 3D BMJ Open e031438 peer review reports",
+    "\"bmjopen-2019-031438\" \"2019 Nov\" peer review author response exact",
+    "\"Can implementation failure or intervention failure\" \"reviewer\" Mann e031438 peer review mbjopen",
+    "Mann Chilcott Plumb 3D study PPI patient contributors coding interpretation changed 0098-y"
+  ],
+  "screened": [
+    {
+      "candidate": "BMJ Quality & Safety editorial on concurrent process evaluation",
+      "url": "https://qualitysafety.bmj.com/content/31/11/779",
+      "reason": "Useful contrast but direct open failed; no result row based on snippets."
+    },
+    {
+      "candidate": "BMJ Open process paper review endpoint",
+      "url": "https://bmjopen.bmj.com/content/9/11/e031438.peer-review",
+      "reason": "Alternate endpoint did not load; no inference about reports being unavailable elsewhere."
+    },
+    {
+      "candidate": "Springer March 15 author response",
+      "url": "https://link.springer.com/article/10.1186/s40900-018-0098-y/peer-review",
+      "reason": "Public PDF is a cover reference to detailed and tracked attachments; neither was verified. Timeline retained only as a locator."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1050Z-S01",
+      "key": "doi:10.1136/bmjopen-2019-031438",
+      "url": "https://bmjopen.bmj.com/content/9/11/e031438",
+      "title": "Can implementation failure or intervention failure explain the result of the 3D multimorbidity trial in general practice: mixed-methods process evaluation",
+      "type": "mixed-methods primary research",
+      "reporter_role": "Cindy Mann and colleagues, process evaluation researchers",
+      "published": "2019-11-06",
+      "accessed": "2026-12-20",
+      "scope_read": "BMJ Open methods, results including component delivery, and discussion including pre-unblinding prediction.",
+      "access_limit": "Purposive qualitative sample; steering committee minutes and peer-review history not verified.",
+      "evidence_chain": "3d-trial-isrctn06180958",
+      "related_ids": [
+        "S20261220T1050Z-S02",
+        "S20261220T1050Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1050Z-S02",
+      "key": "doi:10.1016/s0140-6736(18)31308-4",
+      "url": "https://doi.org/10.1016/S0140-6736(18)31308-4",
+      "title": "Management of multimorbidity using a patient-centred care model: a pragmatic cluster-randomised trial of the 3D approach",
+      "type": "pragmatic cluster randomised trial report",
+      "reporter_role": "Chris Salisbury and colleagues, trial investigators",
+      "published": "2018-06-28",
+      "accessed": "2026-12-20",
+      "scope_read": "Lancet version-of-record PDF, summary, statistical analysis, trial results and discussion.",
+      "access_limit": "Primary measure and follow-up are specific to this trial; attendance contrasts do not measure quality of delivery.",
+      "evidence_chain": "3d-trial-isrctn06180958",
+      "related_ids": [
+        "S20261220T1050Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1050Z-S03",
+      "key": "doi:10.1186/s40900-018-0098-y",
+      "url": "https://link.springer.com/article/10.1186/s40900-018-0098-y",
+      "title": "Reporting and appraising the context, process and impact of PPI on contributors, researchers and the trial during a randomised controlled trial - the 3D study",
+      "type": "co-authored reflective practice report",
+      "reporter_role": "Cindy Mann and Mei-See Man, trial researchers; Simon Chilcott, Katrina Plumb and Edmund Brooks, public contributors",
+      "published": "2018-05-14",
+      "accessed": "2026-12-20",
+      "scope_read": "Research Involvement and Engagement, Methods, Results, Table 2, Discussion, and publisher's open review timeline.",
+      "access_limit": "Retrospective appraisal using contemporaneous log and 11 end-of-trial questionnaires; original and tracked manuscripts were not accessible from the review index.",
+      "evidence_chain": "3d-trial-isrctn06180958",
+      "related_ids": [
+        "S20261220T1050Z-S01",
+        "S20261220T1050Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1050Z-S04",
+      "key": "https://static-content.springer.com/openpeerreview/art:10.1186%2Fs40900-018-0098-y/40900_2018_98_ReviewerReport_V0_R3.pdf",
+      "url": "https://static-content.springer.com/openpeerreview/art:10.1186%2Fs40900-018-0098-y/40900_2018_98_ReviewerReport_V0_R3.pdf",
+      "title": "Delia Muir's review of the 3D study PPI report, original submission",
+      "type": "open peer-review report",
+      "reporter_role": "Delia Muir, journal reviewer",
+      "published": "2018-01-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Reviewer report pages 1–2 and publisher review index; checked public author response cover entry.",
+      "access_limit": "One of five listed reviews. Public author comment PDF refers to attachments; detailed responses and tracked changes were not verified.",
+      "evidence_chain": "3d-trial-isrctn06180958",
+      "related_ids": [
+        "S20261220T1050Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1050Z-O01",
+      "source_id": "S20261220T1050Z-S01",
+      "locator": "Data analysis; Delivery of 3D review components; Discussion, summary of findings",
+      "evidence_kind": "process measurements, observation and reported prediction",
+      "observation": "The evaluators report predicting better experience but no detected change in health-related quality of life at the steering committee meeting just before trial results were unblinded. The electronic record showed high completion of numerous components, while selected observed encounters revealed perfunctory delivery and little collaborative planning in some reviews.",
+      "interpretation": "Process evidence supported a different expectation from the trial hypothesis, while distinguishing whether a field was completed from whether its intended interaction took place.",
+      "limits": "The presentation order is reported by the evaluators; no contemporaneous committee minute or independent prediction artifact was read. The qualitative sample was purposive.",
+      "context": "3D mixed-methods process evaluation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "process evaluation",
+        "implementation research"
+      ],
+      "activities": [
+        "triangulating",
+        "recording expectations",
+        "interpreting"
+      ],
+      "methods": [
+        "structured observation",
+        "record audit",
+        "interviews",
+        "focus groups"
+      ],
+      "frameworks_or_combinations": [
+        "logic map",
+        "MRC process evaluation",
+        "deductive and inductive thematic analysis"
+      ],
+      "tools": [
+        "NVivo 11",
+        "electronic medical record template"
+      ],
+      "signals": [
+        "pre-unblinding prediction",
+        "form versus function"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1050Z-O02",
+      "source_id": "S20261220T1050Z-S02",
+      "locator": "Summary; Statistical analysis; Results and Discussion, pp. 47–49",
+      "evidence_kind": "trial outcome and rival explanation test",
+      "observation": "Across 33 practices and 1,546 enrolled participants, the 15-month primary EQ-5D-5L difference was 0.00 (95% CI −0.02 to 0.02), while patient-centred care measures improved. A complier analysis did not find evidence that attending both reviews improved the primary outcome.",
+      "interpretation": "Incomplete attendance alone does not account for the divergence on the evidence seen; number of visits is not fidelity of interaction.",
+      "limits": "The same trial produced the process evidence; no independent replication, no equivalence claim, and the complier contrast depends on instrument assumptions and measures attendance rather than quality.",
+      "context": "3D trial in general practices",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "pragmatic trial",
+        "outcome evaluation"
+      ],
+      "activities": [
+        "assessing outcomes",
+        "testing competing explanations"
+      ],
+      "methods": [
+        "cluster randomisation",
+        "intention-to-treat",
+        "instrumental variable analysis"
+      ],
+      "frameworks_or_combinations": [
+        "mixed process and outcome evidence"
+      ],
+      "tools": [],
+      "signals": [
+        "competing explanation",
+        "outcomes diverge"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1050Z-O03",
+      "source_id": "S20261220T1050Z-S03",
+      "locator": "Methods, Data and Analysis; Results, Table 2",
+      "evidence_kind": "recorded workflow changes and author-reported coding agreement",
+      "observation": "Meeting notes were circulated for checks, and later compared against the activity log. Patient/public contributors' input revised interview schedules and observation checklists; the authors say two contributors' coding affirmed the researcher's coding, while discussion of selected recordings helped the team judge patient-centredness.",
+      "interpretation": "An auditable change to a research instrument is different from confirmation of an analysis. The case supplies one of each rather than a proven code reversal.",
+      "limits": "Co-authored retrospective account, with no excerpt-level before/after codes or independently reconstructed change history.",
+      "context": "Patient and public involvement group within the 3D study",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory research",
+        "research process reporting"
+      ],
+      "activities": [
+        "reviewing instruments",
+        "checking coding",
+        "logging changes"
+      ],
+      "methods": [
+        "meeting logs",
+        "questionnaires",
+        "second coding",
+        "group review"
+      ],
+      "frameworks_or_combinations": [
+        "PPI and mixed-methods process evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "actual instrument revision",
+        "coding affirmation"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1050Z-O04",
+      "source_id": "S20261220T1050Z-S04",
+      "locator": "Reviewer report pp. 1–2; final article Research impact and Discussion; publisher review timeline",
+      "evidence_kind": "public reviewer objection and comparison with published text",
+      "observation": "The reviewer requested a clearer account of conflict and contextual assertions and challenged describing contributors in terms of sampling or representativeness. The final paper names an unresolved departure and the group's subsequent appraisal, and retains a researcher's concern about contributor literacy as a possible limitation on advice. The public timeline shows resubmission and acceptance; the public author response points to separate attachments.",
+      "interpretation": "There is a trace of an editorial challenge and a resulting published treatment of the topic, but the available objects cannot identify which passages changed because of that review.",
+      "limits": "Original manuscript, detailed answer and tracked changes were not verified. One reviewer's comments are not the journal's rationale or evidence of changed interpretation.",
+      "context": "Open peer review of the patient/public involvement report",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research reporting",
+        "peer review"
+      ],
+      "activities": [
+        "reviewing manuscripts",
+        "tracing revisions"
+      ],
+      "methods": [
+        "review report to published text comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "provenance gap",
+        "reviewer disagreement"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Move outside clinical trials: look for an open review chain with a verifiable original, response and final text showing an interpretation changed because of process evidence, or return to matched collaborative replay where the revised code is visible."
+}
