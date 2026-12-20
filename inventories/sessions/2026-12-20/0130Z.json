@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0130Z",
+  "scheduled_for": "2026-12-20T01:30:00Z",
+  "recorded_at": "2026-12-20T01:30:49.237Z",
+  "note_path": "rounds/ongoing/2026-12-20/0130Z.md",
+  "status": "evidence",
+  "question": "How does an engaged newsroom decide which questions to set aside, merge or bring back, and what feedback is documented?",
+  "queries": [
+    "newsroom not selected reader questions response hear ken answer outside story feedback WBEZ Curious City evaluation case",
+    "community questions newsroom unanswered respond to every question Curious City feedback research journalist workshop"
+  ],
+  "screened": [
+    {
+      "candidate": "Hearken selected-story case",
+      "url": "https://wearehearken.com/2021/12/30/wbez-poop-story/",
+      "reason": "Same newsroom and selected success, not evidence of disposition for unselected questions."
+    },
+    {
+      "candidate": "International Journalists' Network story",
+      "reason": "Secondary coverage of the same initiative; not counted separately."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0130Z-S01",
+      "key": "https://www.cjr.org/tow_center_reports/curious-communities-online-engagement-meets-old-school-face-to-face-outreach.php",
+      "url": "https://www.cjr.org/tow_center_reports/curious-communities-online-engagement-meets-old-school-face-to-face-outreach.php",
+      "title": "Curious Communities: Online engagement meets old-school, face-to-face outreach",
+      "type": "field-research-report",
+      "reporter_role": "Andrea Wenzel, Tow Center researcher observing outreach and conducting 25 interviews",
+      "published": "2017-05-25",
+      "accessed": "2026-12-20",
+      "scope_read": "Executive summary, methods, selection meeting, distribution and partner relationship sections",
+      "access_limit": "Single initiative; no comprehensive submission-to-notification logs or receipt outcomes",
+      "evidence_chain": "wenzel-curious-city-outreach-2016",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0130Z-O01",
+      "source_id": "S20261220T0130Z-S01",
+      "locator": "Community outreach",
+      "evidence_kind": "reported-practice",
+      "observation": "Question-submitters in 2012–early 2016 clustered geographically. The 2016 project added paper drop boxes, staffed library tables, venue outreach and a targeted online campaign.",
+      "interpretation": "Different intake arrangements change which questions become available for selection. More contact is not evidence that the final journalism reached the same people.",
+      "limits": "Addresses were participant-reported; no causal isolation of outreach modes.",
+      "context": "Local public-media participatory reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism and audience research"
+      ],
+      "activities": [
+        "outreach",
+        "selection",
+        "feedback"
+      ],
+      "methods": [
+        "question mapping",
+        "field observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper forms",
+        "digital question intake"
+      ],
+      "signals": [
+        "coverage blind spots",
+        "non-digital intake"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0130Z-O02",
+      "source_id": "S20261220T0130Z-S01",
+      "locator": "Story selection meeting",
+      "evidence_kind": "reported-practice",
+      "observation": "Observed staff revisited runners-up; set one question aside because the newsroom already covered a similar issue, and tabled a sound-dependent question because of weather.",
+      "interpretation": "A question may be reusable, redundant or temporarily impractical. A generic rejected tag loses those differences.",
+      "limits": "One observed meeting; no audit of later revival or complete selection rates.",
+      "context": "Local public-media participatory reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism and audience research"
+      ],
+      "activities": [
+        "outreach",
+        "selection",
+        "feedback"
+      ],
+      "methods": [
+        "meeting observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper forms",
+        "digital question intake"
+      ],
+      "signals": [
+        "reconsideration",
+        "weather constraint",
+        "overlap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0130Z-O03",
+      "source_id": "S20261220T0130Z-S01",
+      "locator": "Story selection and distribution",
+      "evidence_kind": "reported-practice",
+      "observation": "Staff described notifying people who submitted near-duplicate questions when a similar one would be addressed. The report found approaches were stronger for selection and production than for distribution and feedback.",
+      "interpretation": "A merged input can retain a link to the investigation without a new story; a stated notification practice does not prove receipt or comprehension.",
+      "limits": "No actual notification logs, individual reader reactions or reply rates inspected.",
+      "context": "Local public-media participatory reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism and audience research"
+      ],
+      "activities": [
+        "outreach",
+        "selection",
+        "feedback"
+      ],
+      "methods": [
+        "staff accounts",
+        "workflow observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper forms",
+        "digital question intake"
+      ],
+      "signals": [
+        "duplicate feedback",
+        "unverified receipt"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a primary account from a different domain in which a contributor confirms receipt of a deferral, merge or rejection and reports what they did next."
+}
