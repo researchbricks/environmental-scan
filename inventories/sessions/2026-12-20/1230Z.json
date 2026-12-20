@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1230Z",
+  "scheduled_for": "2026-12-20T12:30:00Z",
+  "recorded_at": "2026-12-20T12:31:47.395Z",
+  "note_path": "rounds/ongoing/2026-12-20/1230Z.md",
+  "status": "evidence",
+  "question": "What happens to an original statistical product when a correction is accepted for a downstream use, and what reason is visible for a separate rejected request?",
+  "queries": [
+    "census count question resolution city challenge denied census bureau why official counts not corrected funding population estimates appeal official records",
+    "statistical agency public request correction rejected historical data methodological correction outside dataset official user comment revision population counts",
+    "request revision correction archive metadata museum response not corrected catalogue user public library transcription original record separate",
+    "site:census.gov 2020 census count question resolution results revised count case Detroit Memphis Urbana certificates city correction results official table",
+    "city census count question resolution accepted official population university dorm corrected letter 2020 Census city release Oxford Ann Arbor",
+    "site:census.gov 2020 CQR revised counts results count question resolution population Syracuse Detroit case review",
+    "site:gov city census correction accepted group quarters 2020 revised count U.S. Census bureau city certificate correction",
+    "\"census bureau\" \"challenge\" \"2020\" population city \"corrected\" city announces census count CQR actual accepted 2023 2024",
+    "\"Census\" \"count\" \"approved\" \"Group Quarters Review\" city press release population actual campus",
+    "2020 Census CQR city challenge city letter errata Cincinnati Toledo Boston Memphis gross undercount denied census 2024",
+    "Detroit Census 2020 corrected Detroit city government 2024 2023 2022 count CQR 1578",
+    "site:tn.gov certified population Tennessee Cleveland 47,779 2024 2025 population state shared revenue certified Cleveland",
+    "site:census.gov quickfacts Cleveland city Tennessee 47,356 2020 Census"
+  ],
+  "screened": [
+    {
+      "candidate": "Cleveland and Bolivar submission ZIPs",
+      "url": "https://tnsdc.utk.edu/data-and-tools/2020-census/2020-census-errata-and-group-quarter-reviews/",
+      "reason": "Publicly listed but ZIP bodies did not open in the search reader; local filing is described from the data centre's contemporaneous update and the determination, not inferred from unopened files."
+    },
+    {
+      "candidate": "GAO program assessment",
+      "url": "https://www.gao.gov/products/gao-24-106594",
+      "reason": "Useful aggregate context, but focused this pass on individual decisions and corresponding downstream products rather than combining program denominators."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1230Z-S01",
+      "key": "https://tnsdc.utk.edu/2022/08/12/new-tnsdc-resources-aid-2020-census-error-review/",
+      "url": "https://tnsdc.utk.edu/2022/08/12/new-tnsdc-resources-aid-2020-census-error-review/",
+      "title": "New TNSDC Resources Aid 2020 Census Error Review in Municipalities",
+      "type": "state data centre practitioner update",
+      "reporter_role": "Tennessee State Data Center, Census Bureau and state partner supporting local data users",
+      "published": "2022-08-12",
+      "accessed": "2026-12-20",
+      "scope_read": "Figure 1 Cleveland caption and municipal review sections.",
+      "access_limit": "State data centre reports the city's filing; original ZIP available from index but not inspected.",
+      "evidence_chain": "census-cqr-cleveland-tn-pl4715400a",
+      "related_ids": [
+        "S20261220T1230Z-S02",
+        "S20261220T1230Z-S03",
+        "S20261220T1230Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1230Z-S02",
+      "key": "https://tnsdc.utk.edu/wp-content/uploads/sites/94/2023/10/2020CQR-L03_Cleveland_PL4715400_A.pdf",
+      "url": "https://tnsdc.utk.edu/wp-content/uploads/sites/94/2023/10/2020CQR-L03_Cleveland_PL4715400_A.pdf",
+      "title": "Official determination for Cleveland, Tennessee, PL4715400_A",
+      "type": "federal determination and revision table",
+      "reporter_role": "U.S. Census Bureau Director Robert L. Santos",
+      "published": "2023-10-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Three-page signed letter, official statement and table of original/revised counts.",
+      "access_limit": "Determines what changes in which products; no line-item histories of every geographic change verified here.",
+      "evidence_chain": "census-cqr-cleveland-tn-pl4715400a",
+      "related_ids": [
+        "S20261220T1230Z-S01",
+        "S20261220T1230Z-S03",
+        "S20261220T1230Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1230Z-S03",
+      "key": "https://comptroller.extglb.tn.gov/content/dam/tn/ecd/documents/2024_Certified_Population_Annual_Report_20240701.pdf",
+      "url": "https://comptroller.extglb.tn.gov/content/dam/tn/ecd/documents/2024_Certified_Population_Annual_Report_20240701.pdf",
+      "title": "2024 Certified Population of Tennessee Incorporated Municipalities and Counties",
+      "type": "downstream administrative table",
+      "reporter_role": "Tennessee Department of Economic and Community Development, hosted by state comptroller",
+      "published": "2024-07-01",
+      "accessed": "2026-12-20",
+      "scope_read": "Stated purpose and Cleveland row of certified population table.",
+      "access_limit": "The administrative input is verified; city-specific disbursements or financial effects were not checked.",
+      "evidence_chain": "census-cqr-cleveland-tn-pl4715400a",
+      "related_ids": [
+        "S20261220T1230Z-S01",
+        "S20261220T1230Z-S02",
+        "S20261220T1230Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1230Z-S04",
+      "key": "https://www.census.gov/quickfacts/fact/table/clevelandcitytennessee/PST040225",
+      "url": "https://www.census.gov/quickfacts/fact/table/clevelandcitytennessee/PST040225",
+      "title": "QuickFacts: Cleveland city, Tennessee",
+      "type": "public federal statistical product",
+      "reporter_role": "U.S. Census Bureau",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Cleveland population census, estimates-base and estimate rows; accessed 20 December 2026.",
+      "access_limit": "Dynamic table; the Vintage 2025 base is not a stand-alone measure of the Cleveland correction's contribution.",
+      "evidence_chain": "census-cqr-cleveland-tn-pl4715400a",
+      "related_ids": [
+        "S20261220T1230Z-S01",
+        "S20261220T1230Z-S02",
+        "S20261220T1230Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1230Z-S05",
+      "key": "https://tnsdc.utk.edu/wp-content/uploads/sites/94/2023/08/2020PCGQR-L03-OutOfScope_044_Bolivar_PL4707180.pdf",
+      "url": "https://tnsdc.utk.edu/wp-content/uploads/sites/94/2023/08/2020PCGQR-L03-OutOfScope_044_Bolivar_PL4707180.pdf",
+      "title": "Determination for Bolivar, Tennessee, 044_Bolivar_PL4707180",
+      "type": "federal program determination, rejected submission",
+      "reporter_role": "U.S. Census Bureau Decennial Census Management Division",
+      "published": "2023-08-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Page 1 as image to identify marked checkbox; text and signatory on pp. 1–2.",
+      "access_limit": "Form combines alternatives in one checkbox; not possible to determine exact alternative selected or independently assess the requested population without the original submission files.",
+      "evidence_chain": "census-pcgqr-bolivar-044",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1230Z-O01",
+      "source_id": "S20261220T1230Z-S01",
+      "locator": "Figure 1 Cleveland caption and review steps",
+      "evidence_kind": "state data centre report of local request",
+      "observation": "The centre reported that the City of Cleveland requested a boundary review because housing and associated residents were assigned to the unincorporated part of Bradley County. Its August 2022 account still described a revised count as contingent on approval.",
+      "interpretation": "A reallocation request is different from recounting people or disputing the true statewide population.",
+      "limits": "Original submission archive was indexed but could not be inspected in this pass.",
+      "context": "Cleveland city, Tennessee",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "census quality review"
+      ],
+      "activities": [
+        "identifying misallocation",
+        "submitting QA evidence"
+      ],
+      "methods": [
+        "boundary comparison",
+        "municipal reporting"
+      ],
+      "frameworks_or_combinations": [
+        "scope-specific data revision trace"
+      ],
+      "tools": [],
+      "signals": [
+        "local challenge",
+        "pending at publication"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1230Z-O02",
+      "source_id": "S20261220T1230Z-S02",
+      "locator": "Determination and Table 1, case PL4715400_A",
+      "evidence_kind": "official decision, table and scope restriction",
+      "observation": "The letter confirms errors in legal-boundary handling and gives revised population 47,779 compared with 47,356, and 20,127 housing units rather than 19,941; group quarters remain 41. Its narrative statement gives total housing of 20,168, numerically matching units plus group quarters. It explicitly says congressional apportionment, redistricting and the original 2020 products are unchanged.",
+      "interpretation": "The same authority issues a valid correction without overwriting the original product; housing-unit and total-housing labels require their own fields.",
+      "limits": "The arithmetic reconciliation is an interpretation of the table, not a population or funding effect estimate.",
+      "context": "Cleveland city, Tennessee",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistical correction"
+      ],
+      "activities": [
+        "reviewing documentation",
+        "recertifying",
+        "preserving prior product"
+      ],
+      "methods": [
+        "case determination",
+        "table audit"
+      ],
+      "frameworks_or_combinations": [
+        "scope-specific data revision trace"
+      ],
+      "tools": [],
+      "signals": [
+        "scoped revision",
+        "different unit labels"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1230Z-O03",
+      "source_id": "S20261220T1230Z-S03",
+      "locator": "Purpose statement and Cleveland (Bradley) row",
+      "evidence_kind": "verified downstream administrative use",
+      "observation": "Tennessee's July 2024 certified table visibly retains the original 47,356 census value and shows 47,779 as the certified value. The report states that the certified figures serve state shared-tax distribution.",
+      "interpretation": "The downstream recipient actually placed the revised value into its own operative table; publication of the correction was not the only evidence.",
+      "limits": "No disbursement ledger or effect on the amount received by Cleveland was read.",
+      "context": "Tennessee certified municipal population",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "administrative statistics"
+      ],
+      "activities": [
+        "reading downstream use",
+        "comparing sources"
+      ],
+      "methods": [
+        "published row comparison"
+      ],
+      "frameworks_or_combinations": [
+        "scope-specific data revision trace"
+      ],
+      "tools": [],
+      "signals": [
+        "revision adopted downstream",
+        "original retained"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1230Z-O04",
+      "source_id": "S20261220T1230Z-S04",
+      "locator": "QuickFacts population rows, Census and V2025 base",
+      "evidence_kind": "federal downstream product with separate baselines",
+      "observation": "The federal city profile still displays 47,356 in the 2020 Census row, while its Vintage 2025 estimates base for the same reference day is 47,810. Neither row has the state report's certified value of 47,779.",
+      "interpretation": "A baseline, an original count and a scoped certified revision must not be used interchangeably, even when they refer to the same date and place.",
+      "limits": "The source does not isolate additional contributions to the estimates base; no arithmetic attribution to the case.",
+      "context": "Federal Cleveland population product",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics reuse"
+      ],
+      "activities": [
+        "comparing versions and measures"
+      ],
+      "methods": [
+        "row comparison",
+        "reference-date verification"
+      ],
+      "frameworks_or_combinations": [
+        "scope-specific data revision trace"
+      ],
+      "tools": [],
+      "signals": [
+        "parallel baseline",
+        "scope matters"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1230Z-O05",
+      "source_id": "S20261220T1230Z-S05",
+      "locator": "Page 1 visual checkbox, case 044",
+      "evidence_kind": "official non-acceptance and broad reason category",
+      "observation": "The Bolivar group-quarters submission was not accepted. The marked box is the combined category of out-of-scope or identification as ordinary housing/nonresidential rather than an eligible group quarter. The boxes for unchanged count, insufficient support and unavailable occupancy are not checked.",
+      "interpretation": "The recipient's reason is available as a category, not a precise case-specific subreason. Text extraction lists all possibilities and does not reveal what was chosen.",
+      "limits": "Separate program from Cleveland CQR; no underlying ZIP or verification details inspected and no claim that the original count was correct.",
+      "context": "Bolivar, Tennessee",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "census quality review"
+      ],
+      "activities": [
+        "rejecting out-of-scope submission",
+        "reading structured decision"
+      ],
+      "methods": [
+        "form image verification",
+        "decision classification"
+      ],
+      "frameworks_or_combinations": [
+        "scope-specific data revision trace"
+      ],
+      "tools": [],
+      "signals": [
+        "checkbox semantics",
+        "scope-based rejection"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a parallel case outside US population statistics with the exact requesting institution's public submission, a decision, and two downstream products checked after it."
+}
