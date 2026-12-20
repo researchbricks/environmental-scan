@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1400Z",
+  "scheduled_for": "2026-12-20T14:00:00Z",
+  "recorded_at": "2026-12-20T14:01:29.830Z",
+  "note_path": "rounds/ongoing/2026-12-20/1400Z.md",
+  "status": "evidence",
+  "question": "Which measures show that interview training carries into real encounters, and which only show readiness or respondent perceptions?",
+  "queries": [
+    "librarian reference interview training standardized patron follow-up evaluation delayed training checklist mock virtual reference study",
+    "public service intake interviewing practice training delayed retention roleplay field transfer transcript non medical social work",
+    "research interview skills training delayed test new interview transfer standardized actors checklist mock qualitative interview retention",
+    "survey interviewer training experiment feedback interviewer deviation observed real interviews randomized Cannell interview training behavior follow up Lerman Fowler Mangione",
+    "library reference interview training virtual transcripts observed behavior pre post librarian question clarification intervention evaluation reference accuracy",
+    "Being a quantitative interviewer qualitatively exploring interviewers experiences longitudinal cohort POIS DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Library reference transcript training",
+      "url": "https://experts.illinois.edu/en/publications/using-virtual-reference-transcripts-for-staff-training/",
+      "reason": "Not counted here; no delayed field behavior outcome verified and reference-chat is already represented in the scan."
+    },
+    {
+      "candidate": "Billiet and Loosveldt field study",
+      "url": "https://doi.org/10.1086/269094",
+      "reason": "Publisher abstract only; response yield not automatically interview quality, reserved for later full-text follow-up."
+    },
+    {
+      "candidate": "Interviewer certification article",
+      "reason": "Direct public route showed a browser challenge; no findings attributed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1400Z-S01",
+      "key": "https://www.asasrms.org/Proceedings/papers/1984_148.pdf",
+      "url": "https://www.asasrms.org/Proceedings/papers/1984_148.pdf",
+      "title": "Standardized Survey Interviewing",
+      "type": "conference field experiment",
+      "reporter_role": "Floyd J. Fowler Jr. and Thomas W. Mangione, survey methods researchers",
+      "published": "1984",
+      "accessed": "2026-12-20",
+      "scope_read": "Full proceedings paper, design and Tables 1–5",
+      "access_limit": "Direct field coding was limited to the intensive taped-supervision arm; table OCR has irregularities.",
+      "evidence_chain": "fowler-mangione-survey-interviewer-experiment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1400Z-S02",
+      "key": "doi:10.1177/1525822x231209254",
+      "url": "https://doi.org/10.1177/1525822X231209254",
+      "title": "How Training Affects Interviewer Performance Over Time: A Field Experiment with a Large-scale National Representative Survey",
+      "type": "peer-reviewed field experiment",
+      "reporter_role": "Hanyu Sun and colleagues, survey researchers",
+      "published": "2023-11-23",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher abstract and metadata",
+      "access_limit": "Full paper restricted; effect sizes and detailed observation instrument unavailable.",
+      "evidence_chain": "sun-meps-interviewer-modes",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1400Z-S03",
+      "key": "doi:10.1186/1471-2288-11-165",
+      "url": "https://doi.org/10.1186/1471-2288-11-165",
+      "title": "Being a quantitative interviewer: qualitatively exploring interviewers’ experiences in a longitudinal cohort study",
+      "type": "peer-reviewed qualitative study",
+      "reporter_role": "Sarah Derrett and Sarah Colhoun, New Zealand cohort researchers",
+      "published": "2011-12-13",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, project training, stories lost or incomplete, telling stories and performance standards",
+      "access_limit": "Single retrospective focus group, no actual participant records copied or checked.",
+      "evidence_chain": "pois-interviewer-experience-otago",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1400Z-S04",
+      "key": "doi:10.1080/00131881.2024.2302156",
+      "url": "https://doi.org/10.1080/00131881.2024.2302156",
+      "title": "Preparing for data collection: the mock interview as a researcher's training tool",
+      "type": "peer-reviewed qualitative methods case",
+      "reporter_role": "Alexis Harerimana and colleagues, education researchers",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "University repository metadata and abstract",
+      "access_limit": "Full text restricted; no retained-skill, later field outcome or probe-frequency estimate verified.",
+      "evidence_chain": "harerimana-online-mock-interview",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1400Z-O01",
+      "source_id": "S20261220T1400Z-S01",
+      "locator": "Method and Table 1",
+      "evidence_kind": "observed behavior in field experiment",
+      "observation": "Sixty novice interviewers were allocated across four training regimes and three supervision levels. In the 20-interviewer recorded arm, the short training had markedly fewer reviews rated satisfactory or better for reading questions as worded (30% vs 83% at two days); closed-answer recording showed no significant difference across durations.",
+      "interpretation": "Training differences can be task-specific rather than a single level of interviewer competence.",
+      "limits": "Tape-arm interviews are clustered. The shortest course differed in supervised practice, not just duration; no universal training threshold.",
+      "context": "U.S. historical standardised field surveys",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "training",
+        "assessing interviewer behavior"
+      ],
+      "methods": [
+        "random assignment",
+        "tape coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "audio recordings"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1400Z-O02",
+      "source_id": "S20261220T1400Z-S01",
+      "locator": "Tables 2, 4 and 5; supervision narrative",
+      "evidence_kind": "observed behavior and respondent reports",
+      "observation": "Most coder-rated measures did not improve significantly between early and late work in the tape arm. Respondent-rated exact wording rose seven percentage points there and fell five in untaped groups. Respondent wording ratings correlated only .35 with coder ratings in the taped interviews.",
+      "interpretation": "Direct recording-based feedback and behavior observation coincide in one arm; across-arm respondent impressions are not a substitute for equivalent direct measurement.",
+      "limits": "Does not establish the size of drift in untaped interviews; supervision was bundled with recording/review.",
+      "context": "U.S. historical standardised field surveys",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "monitoring drift",
+        "validating proxies"
+      ],
+      "methods": [
+        "repeated measurement",
+        "respondent reinterview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "audio recordings"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1400Z-O03",
+      "source_id": "S20261220T1400Z-S02",
+      "locator": "Publisher abstract",
+      "evidence_kind": "reported randomized study outcome",
+      "observation": "The MEPS experiment assigned 242 field interviewers to in-person, videoconference or self-administered training and observed performance before and after. The reported videoconference improvement for higher performers was post-hoc. Videoconference and in-person groups rated experience similarly.",
+      "interpretation": "Similar ratings do not demonstrate equal performance; exploratory subgroup change is not the overall treatment effect.",
+      "limits": "Abstract only; no estimate on sustained performance or exact heterogeneous effects verified.",
+      "context": "U.S. MEPS field interviewer training",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "evaluating training modalities"
+      ],
+      "methods": [
+        "random assignment",
+        "before/after observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "WebEx"
+      ],
+      "signals": [],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1400Z-O04",
+      "source_id": "S20261220T1400Z-S03",
+      "locator": "Methods + Telling the stories + Performance standards",
+      "evidence_kind": "reported experience and workaround",
+      "observation": "A focus group with nine longitudinal interviewers described paper jottings, encouraged during training, to retain accounts raised at the wrong point of a structured computer-assisted interview for later entry in free-text fields. Some felt that important context still could not be represented.",
+      "interpretation": "A successfully completed form can coexist with information lost or deferred to another field. The workaround serves a different purpose than adherence scoring.",
+      "limits": "Retrospective interviewer accounts; no validation of what migrated into records or whether the method changed survey error.",
+      "context": "New Zealand POIS cohort, mostly telephone",
+      "regions": [
+        "NZ"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "longitudinal survey",
+        "qualitative process research"
+      ],
+      "activities": [
+        "interviewing",
+        "capturing contextual notes"
+      ],
+      "methods": [
+        "mock practice",
+        "focus group"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper",
+        "CATI"
+      ],
+      "signals": [
+        "workaround",
+        "unmet need"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1400Z-O05",
+      "source_id": "S20261220T1400Z-S04",
+      "locator": "Institutional repository abstract",
+      "evidence_kind": "reported practice",
+      "observation": "The Australian case uses an online mock interview with seven purposively selected people and reports researcher learning about question phrasing, technical readiness and self-evaluation.",
+      "interpretation": "A mock interview can expose setup and phrasing issues even if durable interviewing performance has not been measured.",
+      "limits": "Abstract only; no later participant-data quality or delayed independent performance verified.",
+      "context": "Australian nursing-education research methods",
+      "regions": [
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "qualitative methods",
+        "interviewer training"
+      ],
+      "activities": [
+        "rehearsing interviews",
+        "evaluating preparation"
+      ],
+      "methods": [
+        "mock interviews",
+        "self-evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "video conferencing"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for a field case with two versions of an interview aid, independently coded encounters on both versions, and known question or case differences; rotate toward an undercovered role if no match."
+}
