@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0700Z",
+  "scheduled_for": "2026-12-20T07:00:00Z",
+  "recorded_at": "2026-12-20T07:00:55.812Z",
+  "note_path": "rounds/ongoing/2026-12-20/0700Z.md",
+  "status": "evidence",
+  "question": "When a learner moves from an example to a changed task, which tests distinguish independent performance from the effect of prompts or prior practice?",
+  "queries": [
+    "worked examples trade apprentices when problem solving superior studying worked examples prior knowledge transfer study participants full pdf",
+    "worked example instructions independent transfer vocational apprentices example fade expertise reversal task performance study no help",
+    "worked example research methods independent transfer failed students experiment methods example study prior knowledge novel problem",
+    "Kalyuga Chandler Tuovinen Sweller 2001 when problem solving superior monash publisher 10.1037 93 3 579 results",
+    "Identifying obstacles to transfer of critical thinking skills 10.1080/20445911.2021.1990302 recognition recall results author outcome"
+  ],
+  "screened": [
+    {
+      "candidate": "Darabi et al., simulator troubleshooting",
+      "url": "https://doi.org/10.1016/j.chb.2005.11.001",
+      "reason": "Useful contrast but different medium and interaction bundle. Held for later rather than treating simulator practice as isolating feedback."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0700Z-S01",
+      "key": "doi:10.1037/0022-0663.93.3.579",
+      "url": "https://doi.org/10.1037/0022-0663.93.3.579",
+      "title": "When Problem Solving Is Superior to Studying Worked Examples",
+      "type": "journal article",
+      "reporter_role": "Slava Kalyuga, Paul Chandler, Juhani Tuovinen and John Sweller, training experiment investigators",
+      "published": "2001",
+      "accessed": "2026-12-20",
+      "scope_read": "Institutional bibliographic record and original article text: experiment 1 design, stage 1–3 contrasts and Table 1",
+      "access_limit": "Educational task; small groups; stage difficulty also varied; full paired publications not compared",
+      "evidence_chain": "kalyuga-chandler-tuovinen-sweller-2001-examples",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0700Z-S02",
+      "key": "doi:10.1080/20445911.2021.1990302",
+      "url": "https://pure.eur.nl/ws/portalfiles/portal/56915413/Identifying_obstacles_to_transfer_of_critical_thinking_skills.pdf",
+      "title": "Identifying obstacles to transfer of critical thinking skills",
+      "type": "journal article",
+      "reporter_role": "Lara M. van Peppen, Tamara van Gog, Peter P.J.L. Verkoeijen and Patricia A. Alexander, two-experiment investigators",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "University full-text deposit and publisher extracts: recruitment, prompting conditions, results and exploratory recall caveats",
+      "access_limit": "Researcher present; no lived workplace practice or long-term use evaluated; prompts test recognition/recall, not application coaching",
+      "evidence_chain": "van-peppen-2021-critical-thinking-transfer",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0700Z-O01",
+      "source_id": "S20261220T0700Z-S01",
+      "locator": "Experiment 1, Methods, Table 1 and discussion",
+      "evidence_kind": "reported experimental result",
+      "observation": "Twenty-four trade apprentices were assigned to example-plus-problem or problem-only sequences. Examples showed a stage-2 test-score advantage; by stage 3 the simple test-score contrast was not significant. The later reversal in mean test time did not itself have a significant simple contrast.",
+      "interpretation": "Experience and where in the sequence a test is given can alter an example’s benefit; elapsed time and correctness need separate reports.",
+      "limits": "This observation is restricted to experiment 1. Stage tasks also changed difficulty, and problem-only trainees got feedback; not evidence that examples always hurt experienced readers.",
+      "context": "Australian manufacturing apprentices, staged classroom training",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "learning research",
+        "controlled transfer evaluation"
+      ],
+      "activities": [
+        "testing adaptation",
+        "distinguishing guidance from task completion"
+      ],
+      "methods": [
+        "random assignment",
+        "stagewise tests"
+      ],
+      "frameworks_or_combinations": [
+        "worked-example study + problem practice + staged tests"
+      ],
+      "tools": [
+        "worked examples",
+        "practice tasks"
+      ],
+      "signals": [
+        "early advantage",
+        "later inconclusive contrast"
+      ],
+      "technology_maturity": "tested learning materials",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0700Z-O02",
+      "source_id": "S20261220T0700Z-S02",
+      "locator": "Methods, both experiments; General Discussion",
+      "evidence_kind": "reported experimental result",
+      "observation": "Both experiments had an unprompted group and comparison groups with relevance or recall support; recruited counts were 196 and 104, analyzed 188 and 97 respectively. Learning and near-transfer performance improved, with smaller far-transfer gains and no significant differences between support conditions.",
+      "interpretation": "Unaided transfer should be checked directly; recognizing that a rule applies and applying it correctly are distinguishable test targets.",
+      "limits": "Null support contrasts do not show equivalence. Generalizes neither to an optional worked example for a specific research method nor to field proficiency.",
+      "context": "Students answered critical-thinking items in lab and classroom settings",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "learning research",
+        "controlled transfer evaluation"
+      ],
+      "activities": [
+        "testing adaptation",
+        "distinguishing guidance from task completion"
+      ],
+      "methods": [
+        "comparative prompt conditions",
+        "pre/post task comparison"
+      ],
+      "frameworks_or_combinations": [
+        "instruction + practice + prompted/unprompted posttest"
+      ],
+      "tools": [
+        "test items",
+        "paper overview",
+        "recognition/recall prompts"
+      ],
+      "signals": [
+        "near versus far transfer",
+        "prompting null"
+      ],
+      "technology_maturity": "tested learning materials",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0700Z-O03",
+      "source_id": "S20261220T0700Z-S02",
+      "locator": "General Discussion, free-recall exploratory analysis",
+      "evidence_kind": "reported experimental result",
+      "observation": "Exploratory results related what participants recalled to their transfer performance. In one far-transfer analysis the reported relation depended on treating blank recall as no recall; the paper identifies alternative interpretations for the blank.",
+      "interpretation": "Failure to provide a recorded answer is not automatically absence of knowledge, and coding decisions can change the evidence for why someone got stuck.",
+      "limits": "Exploratory, not causal, and dependent on analysis of blank entries. No direct observation that a particular participant failed solely due to recall.",
+      "context": "Same critical-thinking experiments, secondary analysis",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "learning research",
+        "controlled transfer evaluation"
+      ],
+      "activities": [
+        "testing adaptation",
+        "distinguishing guidance from task completion"
+      ],
+      "methods": [
+        "sensitivity check",
+        "free recall probing"
+      ],
+      "frameworks_or_combinations": [
+        "instruction + practice + prompted/unprompted posttest"
+      ],
+      "tools": [
+        "free-recall responses",
+        "blank-value coding"
+      ],
+      "signals": [
+        "coding ambiguity",
+        "plausible alternate mechanism"
+      ],
+      "technology_maturity": "tested learning materials",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek novice and experienced readers adapting the same actual research method without its author, with their written interpretation, assistance and resulting method output checked separately."
+}
