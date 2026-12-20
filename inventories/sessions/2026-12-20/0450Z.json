@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0450Z",
+  "scheduled_for": "2026-12-20T04:50:00Z",
+  "recorded_at": "2026-12-20T04:52:26.732Z",
+  "note_path": "rounds/ongoing/2026-12-20/0450Z.md",
+  "status": "evidence",
+  "question": "When museum accessibility studies report route completion, what can their data distinguish about skipped interactions, effort and abandonment?",
+  "queries": [
+    "museum accessibility visitor journey blind wheelchair accompanied visit observation study barriers arrival exit walkthrough user testing museum",
+    "museum accessibility visitor walk through evaluation participants abandoned task wheelchair museum visitor study blind navigation exit observed",
+    "museum blind visitors actual navigation wayfinding tasks exit abandoned study museum accessibility observation",
+    "\"An Indoor Accessibility Assessment Framework\" 13364338 doi authors tactile museum",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC13364338 tactile museum only one participant lounge entrance exhibition hall exit numbers directed instructions exclude",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC13364338 collision events video coding satisfaction distance turns limitation sensors directed walking task"
+  ],
+  "screened": [
+    {
+      "candidate": "Wuhan two-venue exhibition framework",
+      "url": "https://www.mdpi.com/2075-5309/16/11/2110",
+      "reason": "Potential naturalistic contrast; targeted full-text open failed, so not relied on."
+    },
+    {
+      "candidate": "Museums as Safe Spaces",
+      "url": "https://www.mdpi.com/2075-4698/16/2/49",
+      "reason": "Targeted open failed; no claim drawn about whole-journey dropout from snippet."
+    },
+    {
+      "candidate": "Blind MuseumTourer",
+      "url": "https://www.mdpi.com/2227-7080/6/1/4",
+      "reason": "Indexed pilot used blindfolded testers and predefined stops; less direct evidence for the target gap."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0450Z-S01",
+      "key": "doi:10.1145/3315002.3317557",
+      "url": "https://dragan.ahmetovic.it/pdf/asakawa2019independent.pdf",
+      "title": "An Independent and Interactive Museum Experience for Blind People",
+      "type": "conference paper",
+      "reporter_role": "Asakawa and colleagues, accessibility prototype developers and study investigators",
+      "published": "2019-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Author-hosted full paper, abstract, procedure and results §§4–4.2.4, and limitations/discussion §§5–6",
+      "access_limit": "Single museum closed to regular visitors, planned routes, staff nearby; no complete visit journey",
+      "evidence_chain": "asakawa-2019-warhol-museum-route-evaluation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0450Z-S02",
+      "key": "doi:10.3390/s26134198",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13364338/",
+      "title": "An Indoor Accessibility Assessment Framework Based on Multimodal Sensing and Explainable Machine Learning: A Case Study of a Tactile Museum for People with Visual Impairments",
+      "type": "journal article",
+      "reporter_role": "Tao and colleagues, architectural accessibility and sensing researchers",
+      "published": "2026-07-02",
+      "accessed": "2026-12-20",
+      "scope_read": "PubMed bibliographic record; open full-text indexed sections and PDF extracts §3 and discussion, including procedure and correlated-feature caveat",
+      "access_limit": "Underlying recordings and data not inspected; full HTML point navigation did not work; accessible PDF extracts and indexed full text used",
+      "evidence_chain": "tao-2026-china-braille-library-tactile-museum",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0450Z-O01",
+      "source_id": "S20261220T0450Z-S01",
+      "locator": "§§4, 4.1 and 4.2.1",
+      "evidence_kind": "observed behavior",
+      "observation": "All nine participants completed both scheduled indoor routes and switched guidance and appreciation modes. The first task asked them to listen at all eight artworks; the second allowed discretionary skipping.",
+      "interpretation": "Completion had a route-level definition and different stop-level requirements.",
+      "limits": "The museum was closed to the public and a researcher followed nearby. No transport, booking or return trip was evaluated.",
+      "context": "Pittsburgh art museum, rehearsed prototype evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "applied human factors"
+      ],
+      "activities": [
+        "task evaluation",
+        "documenting exceptions"
+      ],
+      "methods": [
+        "observed task test"
+      ],
+      "frameworks_or_combinations": [
+        "task test + log/video review + post-task interview"
+      ],
+      "tools": [
+        "phone-based turn-by-turn and audio guide"
+      ],
+      "signals": [
+        "route success",
+        "scope limits"
+      ],
+      "technology_maturity": "field prototype",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0450Z-O02",
+      "source_id": "S20261220T0450Z-S01",
+      "locator": "§4.2.3",
+      "evidence_kind": "instrumented observation",
+      "observation": "Logs showed 9 of 135 expected announcements were absent. In the first task, where checking was required, 3 of 72 content checks did not occur. Replay showed two cases where the announcement played but the participant did not turn to trigger content.",
+      "interpretation": "A missing trigger, a played prompt without ensuing interaction and discretionary skipping are different events.",
+      "limits": "Denominators are opportunities, not people; the authors suggest distraction but did not establish it. Do not add these counts together as unique failures.",
+      "context": "Same gallery study, logs and video linked to study instructions",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "applied human factors"
+      ],
+      "activities": [
+        "task evaluation",
+        "documenting exceptions"
+      ],
+      "methods": [
+        "event-log review",
+        "video replay"
+      ],
+      "frameworks_or_combinations": [
+        "task test + log/video review + post-task interview"
+      ],
+      "tools": [
+        "audio guide",
+        "app event logs",
+        "video"
+      ],
+      "signals": [
+        "missed prompt",
+        "skipped interaction"
+      ],
+      "technology_maturity": "field prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0450Z-O03",
+      "source_id": "S20261220T0450Z-S02",
+      "locator": "§3 (PDF p.12) and discussion (PDF p.21)",
+      "evidence_kind": "reported study result",
+      "observation": "All 64 participants completed the staged single-visit protocol. The directed walk ran from an indoor lounge entrance to the exhibition-hall exit, one participant at a time. Authors found model associations of lower predicted satisfaction with longer routes and more turns, and discuss correlated route features.",
+      "interpretation": "A full protocol or indoor route can be complete while still generating differing evidence about burden; model attribution is not a causal account of why.",
+      "limits": "Only one directed setting and selected independently mobile participants; not evidence on ordinary visitor flow, voluntary dropout or travel. Authors do not treat associations as general design thresholds.",
+      "context": "Tactile museum at China Braille Library; staged acoustic guidance, movement measures and ratings",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility evaluation",
+        "applied human factors"
+      ],
+      "activities": [
+        "task evaluation",
+        "documenting exceptions"
+      ],
+      "methods": [
+        "directed walking",
+        "video coding",
+        "post-task ratings",
+        "exploratory modeling"
+      ],
+      "frameworks_or_combinations": [
+        "directed walking + multimodal records + post-task ratings"
+      ],
+      "tools": [
+        "indoor positioning",
+        "gait measurement",
+        "video"
+      ],
+      "signals": [
+        "completion",
+        "burden",
+        "external validity"
+      ],
+      "technology_maturity": "research evaluation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek in-service observation that follows self-chosen museum or public-service journeys from entry through help requests, detours and exit or early departure; then rotate to another sector."
+}
