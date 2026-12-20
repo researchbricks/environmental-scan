@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1140Z",
+  "scheduled_for": "2026-12-20T11:40:00Z",
+  "recorded_at": "2026-12-20T11:41:09.349Z",
+  "note_path": "rounds/ongoing/2026-12-20/1140Z.md",
+  "status": "evidence",
+  "question": "What actually happened at Quimper after the Concarneau hospital trial, and what remains unknown about sustained use?",
+  "queries": [
+    "Quimper centre hospitalier Cornouaille vélo cargo logistique expérimentation Barillec 2024 2025 résultat",
+    "\"Barillec\" \"vélo cargo\" Concarneau expérimentation logistique suite achat",
+    "vélo cargo hôpital logistique expérimentation bilan pas poursuivi achats CHU France courrier trajet rapport agents",
+    "\"Quimper\" \"menuiserie\" \"vélo\" hôpital Cornouaille 2025 2026 Vélozen logistique bilan",
+    "\"Pauline Huet Kerviel\" \"cyclo-logistique\" 2024 Cornouaille",
+    "site:ch-niort.fr mobilité Maillon vélo services techniques expérimentation bilan 2026"
+  ],
+  "screened": [
+    {
+      "candidate": "Low-tech Lab territorial report, PDF mirror and Gazette #1 flipbook",
+      "reason": "Existing 11:30 case and extracts from the same material; no second source count for these."
+    },
+    {
+      "candidate": "Hospital sustainability week program",
+      "url": "https://www.ch-cornouaille.fr/wp-content/uploads/2024/09/Programme-semaine-DD-CHIC-2024-v2.pdf",
+      "reason": "Offers a discovery ride in the September 2024 program; no attendance or task-use record, so not used as implementation outcome."
+    },
+    {
+      "candidate": "Niort hospital test registry",
+      "url": "https://wiki.lafabriquedesmobilites.fr/wiki/Centre_Hospitalier_de_Niort",
+      "reason": "Separate useful comparator for task ratings and ongoing tests, not evidence about the Cornouaille continuation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1140Z-S01",
+      "key": "https://achat-logistique.info/durable/la-cyclogistique-cest-chic/",
+      "url": "https://achat-logistique.info/durable/la-cyclogistique-cest-chic/",
+      "title": "La cyclogistique c’est Chic !",
+      "type": "trade reporting with primary stakeholder interviews",
+      "reporter_role": "Fabienne Colin, trade reporter, quoting hospital pilot lead Georgina Le Poul and deputy director Elisabeth Le Floch",
+      "published": "2023-09-22",
+      "accessed": "2026-12-20",
+      "scope_read": "Full article: initial flow audit, week-long local trial, timing and route constraints, and second-site plans.",
+      "access_limit": "Hospital staff report results; no raw trip logs, control, or follow-up measurements shared in this article.",
+      "evidence_chain": "low-tech-lab-concarneau-territory-2022-24",
+      "related_ids": [
+        "S20261220T1140Z-S02",
+        "S20261220T1140Z-S03",
+        "S20261220T1140Z-S04",
+        "S20261220T1130Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1140Z-S02",
+      "key": "https://www.ch-cornouaille.fr/actualites/mobilite-douce-letablissement-de-dote-dun-velo-electrique/",
+      "url": "https://www.ch-cornouaille.fr/actualites/mobilite-douce-letablissement-de-dote-dun-velo-electrique/",
+      "title": "Mobilité douce : L’établissement de dote d’un vélo électrique",
+      "type": "hospital implementation announcement",
+      "reporter_role": "Centre hospitalier de Cornouaille, recipient institution",
+      "published": "2024-12-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Dated institutional article including acquisition, Quimper use group and claimed benefits.",
+      "access_limit": "Early institutional account; no trip counts, duration, season-specific outcomes, or proof of fleet replacement.",
+      "evidence_chain": "low-tech-lab-concarneau-territory-2022-24",
+      "related_ids": [
+        "S20261220T1140Z-S01",
+        "S20261220T1140Z-S03",
+        "S20261220T1140Z-S04",
+        "S20261220T1130Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1140Z-S03",
+      "key": "https://fr.linkedin.com/posts/centre-hospitalier-de-cornouaille-quimper-concarneau_mobilit%C3%A9douce-innovation-d%C3%A9veloppementdurable-activity-7270433850659422210-7ua0",
+      "url": "https://fr.linkedin.com/posts/centre-hospitalier-de-cornouaille-quimper-concarneau_mobilit%C3%A9douce-innovation-d%C3%A9veloppementdurable-activity-7270433850659422210-7ua0",
+      "title": "Une révolution douce sur le site hospitalier de Quimper, public comments",
+      "type": "professional social post and public replies",
+      "reporter_role": "Vélozen, participating vendor; its Quimper shop manager Damien Armal, and EPSM du Finistère Sud among replies",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Accessible LinkedIn comments below hospital post: rental/purchase, site sequence, peer hospital interest, and a weather question.",
+      "access_limit": "Opening post repeats hospital announcement; retained comment evidence only. Relative timestamps, incomplete thread, vendor has promotional interest and did not publish invoices or logs.",
+      "evidence_chain": "low-tech-lab-concarneau-territory-2022-24",
+      "related_ids": [
+        "S20261220T1140Z-S01",
+        "S20261220T1140Z-S02",
+        "S20261220T1140Z-S04",
+        "S20261220T1130Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1140Z-S04",
+      "key": "https://fr.linkedin.com/posts/pauline-huet-kerviel-ab656066_hopital-ecoresponsable-cyclologistique-activity-7270531945598488577-Yrm0",
+      "url": "https://fr.linkedin.com/posts/pauline-huet-kerviel-ab656066_hopital-ecoresponsable-cyclologistique-activity-7270531945598488577-Yrm0",
+      "title": "La cyclo-logistique est lancée à l’hôpital !",
+      "type": "first-person professional social post",
+      "reporter_role": "Pauline Huet Kerviel, named project participant cited in earlier project gazette",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Standalone introduction above the embedded hospital announcement, identifying Low-tech Lab, Barillec and hospital contributor roles.",
+      "access_limit": "Relative date only from thread display; embedded hospital text is same chain, not separate confirmation. Does not name a decision memo or prove the gazette was consulted.",
+      "evidence_chain": "low-tech-lab-concarneau-territory-2022-24",
+      "related_ids": [
+        "S20261220T1140Z-S01",
+        "S20261220T1140Z-S02",
+        "S20261220T1140Z-S03",
+        "S20261220T1130Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1140Z-O01",
+      "source_id": "S20261220T1140Z-S01",
+      "locator": "Sections on flow audit, trial, and Finding an acceptable solution",
+      "evidence_kind": "reported baseline, pilot observation and announced plan",
+      "observation": "The hospital lead said their site audit found the Concarneau van used about 15 minutes per day over 3.3 km. The deputy director reported that deliveries fit within available time during the week but raised previously underappreciated road safety and staff riding-confidence issues. The proposed Quimper repeat was longer, involved other teams and would rent a vehicle.",
+      "interpretation": "The trial checked task feasibility and surfaced inclusion and infrastructure constraints. The reported baseline applies to Concarneau, not Quimper.",
+      "limits": "No raw route or time observations, comparable winter data, or adoption result in this 2023 source.",
+      "context": "Concarneau hospital intra-site logistics",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "field evaluation",
+        "trade reporting"
+      ],
+      "activities": [
+        "auditing workflows",
+        "real-task trial",
+        "eliciting constraints"
+      ],
+      "methods": [
+        "flow audit",
+        "staff interviews"
+      ],
+      "frameworks_or_combinations": [
+        "pilot-to-adoption trace"
+      ],
+      "tools": [
+        "loan vehicles"
+      ],
+      "signals": [
+        "site-specific baseline",
+        "seasonality"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1140Z-O02",
+      "source_id": "S20261220T1140Z-S02",
+      "locator": "Dated announcement, opening paragraphs and benefits list",
+      "evidence_kind": "institutional acquisition and stated initial use",
+      "observation": "In December 2024 the hospital said it had obtained its first staff electric bike with trailer and that volunteer carpentry staff were already testing it on the Quimper site. The announcement lists benefits but presents no measured results.",
+      "interpretation": "Second-site implementation progressed beyond intent. The identified users and activity are narrower than a hospital-wide replacement of van logistics.",
+      "limits": "No confirmed utilization rate, long-term continuation, procurement file or winter impact; voluntary carpentry participants only.",
+      "context": "Quimper hospital carpentry team",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "implementation reporting"
+      ],
+      "activities": [
+        "acquiring equipment",
+        "scoping initial use"
+      ],
+      "methods": [
+        "institutional announcement comparison"
+      ],
+      "frameworks_or_combinations": [
+        "pilot-to-adoption trace"
+      ],
+      "tools": [
+        "electric bike and trailer"
+      ],
+      "signals": [
+        "reported acquisition",
+        "bounded early use"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1140Z-O03",
+      "source_id": "S20261220T1140Z-S03",
+      "locator": "Replies by Vélozen and its Quimper shop manager; EPSM and weather comments",
+      "evidence_kind": "commercial participant testimony and public reactions",
+      "observation": "Vélozen reports an initial rental followed by purchase of a different bike configuration with a trailer. Its store manager refers to involvement from the Concarneau trial through three months at Quimper. A peer hospital says it is considering something similar, and another commenter asks about rain durability.",
+      "interpretation": "Replies add a vendor-reported transition and reveal a comparison question and interest from another site; interest and participation duration do not establish adoption or longitudinal utilization.",
+      "limits": "Same project and commercially interested party, relative timing only, no invoices, monitoring or reply proving the question was resolved.",
+      "context": "Professional discussion about Quimper implementation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "practice discussion",
+        "implementation reporting"
+      ],
+      "activities": [
+        "tracing alternatives",
+        "checking replies"
+      ],
+      "methods": [
+        "public comment review",
+        "stage comparison"
+      ],
+      "frameworks_or_combinations": [
+        "pilot-to-adoption trace"
+      ],
+      "tools": [
+        "LinkedIn"
+      ],
+      "signals": [
+        "rental to purchase",
+        "unverified diffusion",
+        "weather objection"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1140Z-O04",
+      "source_id": "S20261220T1140Z-S04",
+      "locator": "Participant's introduction above the repost",
+      "evidence_kind": "first-person attribution of project lineage",
+      "observation": "The project participant explicitly credits Low-tech Lab for initiation, describes testing with Barillec, and credits a hospital team for implementation when sharing the Quimper announcement.",
+      "interpretation": "A named project account links the sites and parties beyond matching the name of the equipment. It does not show what artifact traveled or which finding changed the decision.",
+      "limits": "Same initiative and announcement; no evidence that managers read the gazette and no other setting's adoption verified.",
+      "context": "Cross-organizational trial-to-implementation handoff",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "practitioner reflection"
+      ],
+      "activities": [
+        "attributing contributions",
+        "sharing outcomes"
+      ],
+      "methods": [
+        "source triangulation"
+      ],
+      "frameworks_or_combinations": [
+        "pilot-to-adoption trace"
+      ],
+      "tools": [
+        "LinkedIn"
+      ],
+      "signals": [
+        "named implementation lineage",
+        "artifact uptake unresolved"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate venue to a documented procurement or service pilot that ended, with a direct recipient stating why and a dated after-pilot usage or decommissioning record."
+}
