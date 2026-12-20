@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0230Z",
+  "scheduled_for": "2026-12-20T02:30:00Z",
+  "recorded_at": "2026-12-20T02:30:50.021Z",
+  "note_path": "rounds/ongoing/2026-12-20/0230Z.md",
+  "status": "evidence",
+  "question": "In historical transcription, when does review with the first reading visible outperform or underperform a second independent reading?",
+  "queries": [
+    "crowdsourced historical transcription independent double keying disagreement adjudication accuracy volunteers experiments Zooniverse consensus manuscripts study transcribe",
+    "distributed proofreaders OCR historical newspaper rekeying accuracy repeated independent transcriptions gold standard FromThePage Zooniverse evaluation"
+  ],
+  "screened": [
+    {
+      "candidate": "Independent vs. Collaborative Transcription (Boston Public Library)",
+      "url": "https://www.bpl.org/blogs/post/independent-vs-collaborative-transcription-zooniverse-research-anti-slavery-manuscripts/",
+      "reason": "Same manuscript experiment as the primary paper, not counted independently."
+    },
+    {
+      "candidate": "Measuring the ANZACs",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10438912/",
+      "reason": "Compares volunteer and paid-transcriber outputs and tolerance metrics; not the same review routing comparison."
+    },
+    {
+      "candidate": "Zooniverse transcription guide",
+      "url": "https://help.zooniverse.org/transcription-project-guide/",
+      "reason": "Workflow documentation, not a separate comparative test."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0230Z-S01",
+      "key": "doi:10.46298/jdmdh.5759",
+      "url": "https://jdmdh.episciences.org/5759",
+      "title": "Individual vs. Collaborative Methods of Crowdsourced Transcription",
+      "type": "journal article",
+      "reporter_role": "Blickhan and colleagues, Zooniverse project and evaluation team",
+      "published": "2019-12-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Article methods on visible previous lines, gold-standard comparison and result sections including Figures 6–7",
+      "access_limit": "Nineteen test pages nested in five letters; no separate open editing comparison",
+      "evidence_chain": "blickhan-zooniverse-boston-asm-ab",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0230Z-S02",
+      "key": "doi:10.1145/2441776.2441848",
+      "url": "https://doi.org/10.1145/2441776.2441848",
+      "title": "Quality control mechanisms for crowdsourcing: Peer review, arbitration, & expertise at FamilySearch indexing",
+      "type": "conference paper",
+      "reporter_role": "Hansen and colleagues, university and FamilySearch researchers",
+      "published": "2013-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Author paper text: workflow, missed and introduced error, Table 4 and review discussion",
+      "access_limit": "Some second entries from a contractor; asymmetry in training and tools; no independent recomputation",
+      "evidence_chain": "hansen-familysearch-indexing-arbitration",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "evidence_kind": "measured outcome",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "transcription",
+        "quality assurance"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "mixed",
+      "id": "S20261220T0230Z-O01",
+      "source_id": "S20261220T0230Z-S01",
+      "locator": "§2.1.3 and §3, Figures 6–7",
+      "observation": "The visible/editable prior-line workflow had lower character error than independent aggregation on 14 of 19 expert-checked pages, tied on one and was worse on four. Both workflows aggregated submissions; the analysis ignored case.",
+      "interpretation": "Prior work can guide correction rather than only anchoring it, but a workflow average does not identify which lines need blind review.",
+      "limits": "Five letters and one expert reference; page outcomes are nested and the workflows include interface differences.",
+      "context": "Boston Public Library Anti-Slavery Manuscripts historical handwriting on Zooniverse",
+      "methods": [
+        "paired comparison",
+        "expert reference",
+        "case-insensitive character error"
+      ],
+      "frameworks_or_combinations": [
+        "visible prior text with aggregation",
+        "independent readings with aggregation"
+      ],
+      "tools": [
+        "Zooniverse"
+      ],
+      "signals": [
+        "existing solution"
+      ]
+    },
+    {
+      "evidence_kind": "measured outcome",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "transcription",
+        "quality assurance"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "mixed",
+      "id": "S20261220T0230Z-O02",
+      "source_id": "S20261220T0230Z-S02",
+      "locator": "Field experiment quality results and Table 4",
+      "observation": "Both review and independent-entry arbitration reduced baseline errors. Reviewing the first entry introduced fewer new errors in nearly all fields, but missed more existing errors. Under the known-variants criterion, arbitration was significantly better in three fields at the study's stated .001 threshold.",
+      "interpretation": "A strategy that avoids creating errors need not be the best at detecting errors already accepted by the first reader.",
+      "limits": "Some second transcriptions involved a contractor and required adjustment; peer reviewers had less experience with their workflow and no customized review tools.",
+      "context": "Genealogical census index field evaluation",
+      "methods": [
+        "field-level validation",
+        "variant matching",
+        "error classification"
+      ],
+      "frameworks_or_combinations": [
+        "one entry plus review",
+        "two entries plus arbitration"
+      ],
+      "tools": [
+        "FamilySearch Indexing"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ]
+    },
+    {
+      "evidence_kind": "measured outcome",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "transcription",
+        "quality assurance"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "challenges",
+      "id": "S20261220T0230Z-O03",
+      "source_id": "S20261220T0230Z-S02",
+      "locator": "Additional arbitration result and Improving Peer Review",
+      "observation": "An additional arbiter who saw disagreements between the original and the peer reviewer did not significantly improve measured accuracy. The point estimates were slightly worse for every measured field, although the reviewers' edits were improvements in 54–86% of cases depending on field.",
+      "interpretation": "Adding a decision step need not improve verification if the reviewer and arbiter encounter different evidence or prefer different readings.",
+      "limits": "Point estimates do not establish harm; arbitration experience was lower than intended, and this result concerns this specific third step.",
+      "context": "Extra arbitration of changes proposed by a peer reviewer",
+      "methods": [
+        "field-level validation",
+        "significance testing"
+      ],
+      "frameworks_or_combinations": [
+        "entry then review then arbitration"
+      ],
+      "tools": [
+        "FamilySearch Indexing"
+      ],
+      "signals": [
+        "concern"
+      ]
+    }
+  ],
+  "next_gap": "Seek an independent audit that specifically samples rows on which two people agreed, including cases where both misread the same source."
+}
