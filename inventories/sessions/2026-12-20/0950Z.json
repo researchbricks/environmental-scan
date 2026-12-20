@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0950Z",
+  "scheduled_for": "2026-12-20T09:50:00Z",
+  "recorded_at": "2026-12-20T09:51:31.086Z",
+  "note_path": "rounds/ongoing/2026-12-20/0950Z.md",
+  "status": "evidence",
+  "question": "What do changed finding-aid granularity and added social tags actually improve: result visibility, a chosen search path, verified retrieval, or perceived usefulness?",
+  "queries": [
+    "archive finding aid user study search task new descriptive metadata failed search terminology user observed archival collection comparative task",
+    "community archive reparative description user testing finding aid renamed search queries researchers archival collection actual retrieval",
+    "museum folksonomy tags user experiment search effectiveness steve museum tags retrieval search tasks failed query",
+    "\"The searching effectiveness of social tagging in museum websites\" full text pdf",
+    "\"Care, Community and Collaboration\" reparative description user experience testing archive query changed labels tasks",
+    "\"Prototyping as a Process for Improved User Experience\" Code4lib finding aids five participants test"
+  ],
+  "screened": [
+    {
+      "candidate": "Romijn-Wixley, de Vries and Kamps, Archival Access from the User's Perspective",
+      "url": "https://e.humanities.uva.nl/publications/2010/romi_arch10.pdf",
+      "reason": "Public one-page conference abstract lacks task-level data."
+    },
+    {
+      "candidate": "IMLS Steve museum project feature",
+      "url": "https://www.imls.gov/grant-spotlights/november-2008-steve-eases-online-searches-museum-web-sites",
+      "reason": "Adjacent grant overview; retained direct test and logged-query evidence instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0950Z-S01",
+      "key": "https://journal.code4lib.org/articles/7394",
+      "url": "https://journal.code4lib.org/articles/7394",
+      "title": "Prototyping as a Process for Improved User Experience with Library and Archives Websites",
+      "type": "technical practitioner article",
+      "reporter_role": "Shaun Ellis and Maureen Callahan, Princeton finding-aids development team",
+      "published": "2012-10-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Background, prototype, testing approach, task and later release feedback.",
+      "access_limit": "Qualitative task observations; small sample, unequal test formats, no matched outcome comparison.",
+      "evidence_chain": "princeton-finding-aid-ellis-callahan-2012",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0950Z-S02",
+      "key": "https://specialcollections.princeton.edu/wp-content/uploads/sites/889/2023/02/Care-Community-and-Collaboration_-A-Feminist-Critical-Praxis-for-Assessing-Reparative-Description-through-User-Experience-Testing.pdf",
+      "url": "https://specialcollections.princeton.edu/wp-content/uploads/sites/889/2023/02/Care-Community-and-Collaboration_-A-Feminist-Critical-Praxis-for-Assessing-Reparative-Description-through-User-Experience-Testing.pdf",
+      "title": "Care, Community, and Collaboration: A Feminist Critical Praxis for Assessing Reparative Description Through User Experience Testing",
+      "type": "institutional research report",
+      "reporter_role": "Quin DeLaRosa and Kate Mitchell, Princeton University Library Special Collections",
+      "published": "2022-08-18",
+      "accessed": "2026-12-20",
+      "scope_read": "Cover/goals and professional survey method and results (document pp. 17–25).",
+      "access_limit": "Voluntary professional listserv sample; proposed protocol, not an outcome test on users of revised finding aids.",
+      "evidence_chain": "reparative-description-delarosa-mitchell-2022",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0950Z-S03",
+      "key": "https://scholar.lib.ntnu.edu.tw/en/publications/the-searching-effectiveness-of-social-tagging-in-museum-websites-2/",
+      "url": "https://scholar.lib.ntnu.edu.tw/en/publications/the-searching-effectiveness-of-social-tagging-in-museum-websites-2/",
+      "title": "The Searching Effectiveness of Social Tagging in Museum Websites",
+      "type": "journal research article",
+      "reporter_role": "Chung-Wen Cho, Ting-Kuang Yeh, Shu-Wen Cheng and Chun-Yen Chang, repository researchers",
+      "published": "2012-10",
+      "accessed": "2026-12-20",
+      "scope_read": "Issue 15(4), pp. 126–136; read reproduced issue text from pp. 129–133; bibliographic record checked against journal index and NTNU.",
+      "access_limit": "Publisher-linked Drive preview exposed no PDF text; full original article text read through public issue mirror. Self-selected respondents, observational query logs and analytic replay of some searches; no task-level verification of intent.",
+      "evidence_chain": "taiwan-ntsec-social-tags-cho-et-al-2012",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0950Z-O01",
+      "source_id": "S20261220T0950Z-S01",
+      "locator": "Our testing approach and observations, Figs. 3–5",
+      "evidence_kind": "reported task observation",
+      "observation": "On a supplied research task, a specialist opened Dulles's own papers first, navigated unsuccessfully and then searched within the collection. Project staff demonstrated results in other collections via cross-collection component search with matching context.",
+      "interpretation": "The new granularity exposed a path, but it did not automatically displace a field-developed strategy.",
+      "limits": "Observed specialist behavior versus demonstrated alternate results; no proof that the same specialist completed retrieval by the alternate route.",
+      "context": "Princeton University Library archival finding-aids site",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "information retrieval",
+        "applied evaluation"
+      ],
+      "activities": [
+        "retrieval",
+        "prototype evaluation"
+      ],
+      "methods": [
+        "moderated think-aloud",
+        "known-item and subject search tasks"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "EAD",
+        "Solr"
+      ],
+      "signals": [
+        "search path habit",
+        "discovery vs completion"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0950Z-O02",
+      "source_id": "S20261220T0950Z-S01",
+      "locator": "Our testing approach and observations; Prototypes in production",
+      "evidence_kind": "reported preference and reported change",
+      "observation": "Some test users preferred a complete long finding aid, so the team added single-page HTML and PDF views. The team reports receiving notices of description errors shortly after public beta; the small task test had not substantially tested commenting.",
+      "interpretation": "Readers' existing format can coexist with more granular results; corrections from release are a separate feedback channel.",
+      "limits": "No log of who used the whole-document views over time or validation that the corrections improved retrieval.",
+      "context": "Princeton University Library archival finding-aids site",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "information retrieval",
+        "applied evaluation"
+      ],
+      "activities": [
+        "design adaptation",
+        "feedback collection"
+      ],
+      "methods": [
+        "observational usability testing",
+        "release feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "HTML",
+        "PDF"
+      ],
+      "signals": [
+        "retain fallback",
+        "description errors"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0950Z-O03",
+      "source_id": "S20261220T0950Z-S02",
+      "locator": "Survey results SQ1–SQ3, pp. 18–25",
+      "evidence_kind": "reported practice",
+      "observation": "58 of 84 respondents said their institution was doing or planning reparative description; 67 of 84 said it had no process for assessing re-described collections. One respondent described changes following researcher requests and supportive email without a formal feedback mechanism.",
+      "interpretation": "Informal feedback can coexist with an evaluation gap. Support for a proposed assessment model does not demonstrate use.",
+      "limits": "Voluntary respondents, not an institution census or a test of retrieving a real item after redescription.",
+      "context": "Professional archivist survey and proposed Princeton assessment model",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "information retrieval",
+        "applied evaluation"
+      ],
+      "activities": [
+        "assessment",
+        "feedback gathering"
+      ],
+      "methods": [
+        "professional listserv survey",
+        "open comments"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Google Forms"
+      ],
+      "signals": [
+        "resource constraints",
+        "informal feedback"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0950Z-O04",
+      "source_id": "S20261220T0950Z-S03",
+      "locator": "Methodology; observations 3–6 and Figs. 4–7, pp. 129–133",
+      "evidence_kind": "reported log analysis and separate survey",
+      "observation": "Tag-mode usage peaked around a promotion, then fell to around 40% of queries in the last months. The authors also report that about 26% of returned answers in their tag-matching analysis matched terms outside document text; some full-text queries were re-run as tag searches. About 85% of 86 survey respondents endorsed search help.",
+      "interpretation": "The promotion, actual mode selection, added result routes and perceived usefulness are different observations. Returned results can be novel without showing users selected the intended item.",
+      "limits": "Only 53.2% of documents were tagged at the reported cutoff; no verified relevance judgments for each logged result, no causal estimate for the promotion.",
+      "context": "Taiwan National Taiwan Science Education Center (NTSEC), science fair document repository",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "English",
+        "Chinese (interface examples)"
+      ],
+      "research_types": [
+        "information retrieval",
+        "applied evaluation"
+      ],
+      "activities": [
+        "search",
+        "query logging",
+        "social tagging",
+        "survey"
+      ],
+      "methods": [
+        "usage-log analysis",
+        "retrospective query replay",
+        "voluntary questionnaire"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "NTSEC science fair digital repository"
+      ],
+      "signals": [
+        "partial tag coverage",
+        "query not person or task",
+        "returned vs retrieved for use"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one successful and one unresolved real patron query using revised description, with an explicit relevance or item-use check and evidence from a venue outside the same university."
+}
