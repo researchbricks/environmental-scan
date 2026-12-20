@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0340Z",
+  "scheduled_for": "2026-12-20T03:40:00Z",
+  "recorded_at": "2026-12-20T03:41:04.018Z",
+  "note_path": "rounds/ongoing/2026-12-20/0340Z.md",
+  "status": "evidence",
+  "question": "When a fisheries survey changes protocol, did downstream researchers retain a converted time series, and when do comparative experiments not justify a single conversion?",
+  "queries": [
+    "fish survey vessel change parallel trawl calibration no conversion species stock assessment use raw adjusted trawl survey vessel comparative fishing case",
+    "fisheries stock assessment survey vessel change use unadjusted index calibration reasons small sample comparative survey Canada NOAA calibration new vessel"
+  ],
+  "screened": [
+    {
+      "candidate": "Contemporary analyses of comparative fishing data: Thorny skate",
+      "url": "https://journal.nafo.int/Volumes/Articles/id/678/Contemporary-analyses-of-comparative-fishing-data--a-case-study-of-Thorny-skate-on-the-Grand-Banks--NAFO-Divisions-3LNOP",
+      "reason": "Potential overlap in historical Newfoundland experiment; not treated as an independent experiment."
+    },
+    {
+      "candidate": "NOAA Statistical Calibration Overview",
+      "url": "https://www.fisheries.noaa.gov/recreational-fishing-data/statistical-calibration-overview",
+      "reason": "Useful alternate survey-design context, not a concrete downstream use case for this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0340Z-S01",
+      "key": "doi:10.1093/icesjms/fsad039",
+      "url": "https://academic.oup.com/icesjms/article/80/4/1087/7080897",
+      "title": "A hierarchical model of the relative efficiency of two trawl survey protocols, with application to flatfish off the coast of Newfoundland",
+      "type": "journal article",
+      "reporter_role": "Cadigan and colleagues, assessment scientists reanalysing two comparative surveys",
+      "published": "2023-03-20",
+      "accessed": "2026-12-20",
+      "scope_read": "Abstract, introduction, historical use and methods context",
+      "access_limit": "No independent assessment reports or original survey files examined; proposed model choice is not verified adoption",
+      "evidence_chain": "cadigan-newfoundland-1995-96-comparative-trawl",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0340Z-S02",
+      "key": "https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2025-025-eng.pdf",
+      "url": "https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2025-025-eng.pdf",
+      "title": "Calibration of Bottom Trawl Survey Vessels: Comparative Fishing on the Scotian Shelf and Bay of Fundy in 2022 and 2023",
+      "type": "government scientific advisory research report",
+      "reporter_role": "Fisheries and Oceans Canada survey and calibration analysts",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Summary, introduction, Table 1, §§3.4 and 4; not all species plots",
+      "access_limit": "Recommendations for specific taxa and survey only; whether a downstream assessment followed each recommendation was not checked.",
+      "evidence_chain": "dfo-maritimes-2022-23-trawl-pairs",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0340Z-O01",
+      "source_id": "S20261220T0340Z-S01",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey",
+        "method evaluation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Introduction, passage on 1978–1994 protocol and stock assessments",
+      "evidence_kind": "documented downstream practice",
+      "observation": "The authors report that assessments still used converted historical Newfoundland and Labrador indices to retain the late-1980s and early-1990s collapse period, which the new protocol did not cover. Conversions were based on 1995–1996 comparative fishing even when some size-specific estimates were uncertain.",
+      "interpretation": "Keeping a long record can be a task-specific reason for using a derived series despite known uncertainty.",
+      "limits": "Evidence of use is the analysts' report, not a sampled review of final assessments. Does not verify use for every species.",
+      "context": "Historic groundfish assessment after a survey protocol change",
+      "activities": [
+        "stock assessment",
+        "selecting an index"
+      ],
+      "methods": [
+        "historical comparison",
+        "paired survey calibration"
+      ],
+      "frameworks_or_combinations": [
+        "multiple protocols plus adjusted history"
+      ],
+      "tools": [
+        "survey indices"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0340Z-O02",
+      "source_id": "S20261220T0340Z-S01",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey",
+        "method evaluation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Abstract and introduction, rationale for hierarchical reanalysis",
+      "evidence_kind": "measured result and proposed method",
+      "observation": "Reanalysis for four flatfish found variation by species, experiment and area with low precision in some groups. The authors propose using unconverted indices in future models with relative efficiency represented as prior uncertainty rather than treating converted values as fixed observations.",
+      "interpretation": "Unconverted does not mean ignoring method change; uncertainty can be retained inside the assessment rather than made invisible in a preprocessing step.",
+      "limits": "Proposed future approach, not demonstrated regime change or better management decisions.",
+      "context": "Newfoundland and Labrador historic paired-tow experiments",
+      "activities": [
+        "method comparison",
+        "representing uncertainty"
+      ],
+      "methods": [
+        "hierarchical modelling",
+        "historical data reanalysis"
+      ],
+      "frameworks_or_combinations": [
+        "paired field data plus model priors"
+      ],
+      "tools": [
+        "survey indices"
+      ],
+      "signals": [
+        "proposed solution",
+        "concern"
+      ],
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0340Z-O03",
+      "source_id": "S20261220T0340Z-S02",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey",
+        "method evaluation"
+      ],
+      "technology_maturity": "in use",
+      "locator": "Maritimes report Table 1, §§3.4 and 4",
+      "evidence_kind": "measured comparison and recommendations",
+      "observation": "The Maritimes experiment tabulates 282 paired sets. For 21 taxa the report recommended no calibration for counts; its recommendations for others varied by fish size and metric. It rejected abundance conversions for two groups while retaining biomass models, and flagged uncertainty at large sizes for cod and haddock.",
+      "interpretation": "No adjustment recommended, model rejected, and an adjustment with poor support outside a size range are different outcomes.",
+      "limits": "Joint change of vessels, gear and survey procedure; one comparison cannot isolate each component, and recommendations are not verified downstream use.",
+      "context": "2022–2023 Scotian Shelf and Bay of Fundy comparative survey",
+      "activities": [
+        "calibration",
+        "quality review",
+        "method transition"
+      ],
+      "methods": [
+        "paired field sampling",
+        "metric-specific model comparison"
+      ],
+      "frameworks_or_combinations": [
+        "counts and biomass kept separate"
+      ],
+      "tools": [
+        "trawl survey index"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an individual downstream assessment that retraces the recommended conversion versus unconverted alternatives and explains what changed in a decision-relevant conclusion."
+}
