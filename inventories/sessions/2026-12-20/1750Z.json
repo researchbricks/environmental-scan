@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1750Z",
+  "scheduled_for": "2026-12-20T17:50:00Z",
+  "recorded_at": "2026-12-20T17:51:48.356Z",
+  "note_path": "rounds/ongoing/2026-12-20/1750Z.md",
+  "status": "evidence",
+  "question": "What made usable input streams insufficient for recipients, and what persisted when the original integration ended?",
+  "queries": [
+    "site:vlaamsparlement.be 699 Athumi Randstad DIBBS datakluizen aanvullende informatie eind 2026 2395794",
+    "site:randstad.be Athumi diploma pilot Randstad stopgezet Q3 2023 WorkID datakluizen",
+    "site:welldata.eu VITO Athumi We Are hergebruik 215 deelnemers praktijkproef 450 december 2026",
+    "site:athumi.eu 2023 jaarverslag Randstad diplomagegevens UX evaluatie productie solide",
+    "\"DIBBS\" \"Athumi\" \"studentenattest\" stopgezet of \"studentenarbeid\" uren klant 2026",
+    "\"Randstad\" \"diplo\" datakluis stopgezet diplomagegevens Randstad woordvoerder 2026",
+    "site:vito.be \"WellData\" \"We Are\" deelnemers 2026 VITO 215",
+    "site:vlaamsparlement.be \"datakluizen\" \"aanvullend antwoord\" \"eind 2026\" Athumi 699",
+    "\"Stichting Nederlandse Datakluizen\" Athumi productiemodel alternatief 2026 pilot eigen technisch datakluis NPO RTL",
+    "site:interregvlaned.eu welldata VITO 450 proef 2026",
+    "site:vito.be \"welldata\" persoonlijke datakluis project",
+    "\"DIBBS\" \"studentenattest\" itsme uren online project 2025"
+  ],
+  "screened": [
+    {
+      "candidate": "Public December supplement",
+      "reason": "No public supplement found from targeted date, question and project search; stated deadline had not passed."
+    },
+    {
+      "candidate": "Upod / Dutch media sandbox",
+      "reason": "The same ministerial reply also describes a separate switch after testing; left out of evidence rows to avoid conflating it with WellData or HR."
+    },
+    {
+      "candidate": "2024 Athumi student-certification preview",
+      "reason": "Discusses a planned rollout; October joint implementation and later administrative use recorded separately.",
+      "url": "https://athumi.eu/en/blog/news/athumi-and-itsme-launch-innovative-solution-to-replace-student-certificates"
+    },
+    {
+      "candidate": "ITF mobility report",
+      "reason": "This is contextual reuse of prior research in another sector, not evidence of these deployments or their cessation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1750Z-S01",
+      "key": "https://www.vlaamsparlement.be/nl/parlementaire-documenten/schriftelijke-vragen/2069828",
+      "url": "https://www.vlaamsparlement.be/nl/parlementaire-documenten/schriftelijke-vragen/2069828",
+      "title": "Schriftelijke vraag 699: Athumi en persoonlijke datakluizen",
+      "type": "parliamentary-response",
+      "reporter_role": "Minister Matthias Diependaele, reporting on Athumi and partner cases",
+      "published": "2026-11-30",
+      "accessed": "2026-12-20",
+      "scope_read": "Question record and attached reply of 30 October 2026, PDF §§2 and 3a–d; detailed scope, use and exit chronology",
+      "access_limit": "Accounts of organization decisions are ministerial, not firsthand Randstad or DIBBS exit interviews. Dated platform figures and historical cohort counts are not current queries.",
+      "evidence_chain": "athumi-parliamentary-reporting",
+      "related_ids": [
+        "S20261220T1750Z-S02",
+        "S20261220T1750Z-S03",
+        "S20261220T1750Z-S05",
+        "S20261220T1750Z-S08"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S02",
+      "key": "https://athumi.eu/assets/uploads/documenten/Athumi_Jaarverslag_2023_digitaal.pdf",
+      "url": "https://athumi.eu/assets/uploads/documenten/Athumi_Jaarverslag_2023_digitaal.pdf",
+      "title": "Athumi Jaarverslag 2023",
+      "type": "annual-report",
+      "reporter_role": "Athumi, service provider and project partner",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "P.21 diploma use case and student-attestation feasibility passage",
+      "access_limit": "Period 2023. No UX method, sample, decisions, or sustained-use measures disclosed there.",
+      "evidence_chain": "athumi-randstad-diploma",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S03",
+      "key": "https://www.randstad.be/over-ons/nieuws/randstad-group-belgium-pioniert-met-eerste-gebruikstoepassing-vlaamse-datakluizen/",
+      "url": "https://www.randstad.be/over-ons/nieuws/randstad-group-belgium-pioniert-met-eerste-gebruikstoepassing-vlaamse-datakluizen/",
+      "title": "Randstad Group Belgium pioniert met eerste gebruikstoepassing Vlaamse datakluizen",
+      "type": "recipient-announcement",
+      "reporter_role": "Randstad Group Belgium, prospective recipient and integration partner",
+      "published": "2023-05-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Public dated launch announcement on diploma proof in recruitment",
+      "access_limit": "Public launch, not recruitment coverage, measured buyer value or exit statement.",
+      "evidence_chain": "athumi-randstad-diploma",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S04",
+      "key": "https://www.randstad.be/over-ons/nieuws/randstad-schaart-zich-achter-workid/",
+      "url": "https://www.randstad.be/over-ons/nieuws/randstad-schaart-zich-achter-workid/",
+      "title": "Randstad schaart zich achter WorkID",
+      "type": "recipient-announcement",
+      "reporter_role": "Randstad Group Belgium; CIO and innovation lead as quoted actors",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Public statement contrasting two initiatives and discussing planned use",
+      "access_limit": "Does not establish later adoption of either or substitution between them.",
+      "evidence_chain": "athumi-randstad-diploma",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S05",
+      "key": "https://press.itsme-id.com/athumi-en-itsmer-lanceren-baanbrekend-digitaal-studentenattest-als-eerste-geimplementeerd-door-dibbs",
+      "url": "https://press.itsme-id.com/athumi-en-itsmer-lanceren-baanbrekend-digitaal-studentenattest-als-eerste-geimplementeerd-door-dibbs",
+      "title": "Athumi en itsme lanceren digitaal studentenattest, als eerste geïmplementeerd door Dibbs",
+      "type": "partner-announcement",
+      "reporter_role": "Joint project announcement hosted by itsme; DIBBS CEO quoted",
+      "published": "2024-10-24",
+      "accessed": "2026-12-20",
+      "scope_read": "Press text on first implementation, declaration of applicant consent and stated recipient benefit",
+      "access_limit": "First implementation announced in 2024; minister dates reported use from 2025. No series of use measurements.",
+      "evidence_chain": "athumi-dibbs-student-status",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S06",
+      "key": "https://athumi.eu/assets/uploads/documenten/ProtocolDibbs.pdf",
+      "url": "https://athumi.eu/assets/uploads/documenten/ProtocolDibbs.pdf",
+      "title": "Protocol betreffende elektronische gegevensmededeling aan Fleggs/Dibbs",
+      "type": "interorganizational-protocol",
+      "reporter_role": "Athumi and Fleggs, published data-sharing protocol",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public purpose and transfer descriptions, including app outcome and renewal interval",
+      "access_limit": "Protocol scope, not production behavior audited; no individual records inspected.",
+      "evidence_chain": "athumi-dibbs-student-status",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S07",
+      "key": "https://www.vlaanderen.be/uw-overheid/mijn-burgerprofiel/privacyverklaring-mijn-burgerprofiel/persoonlijke-datakluis-in-mijn-burgerprofiel",
+      "url": "https://www.vlaanderen.be/uw-overheid/mijn-burgerprofiel/privacyverklaring-mijn-burgerprofiel/persoonlijke-datakluis-in-mijn-burgerprofiel",
+      "title": "Persoonlijke datakluis in Mijn Burgerprofiel",
+      "type": "government-explainer",
+      "reporter_role": "Vlaamse overheid, public-facing pilot guidance",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public explanation of conditional pilot tab and types of qualifications",
+      "access_limit": "Current retrieval of wording but no date or live transaction verified. Still-published page is not evidence of use.",
+      "evidence_chain": "athumi-randstad-diploma",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S08",
+      "key": "https://www.vlaamsparlement.be/nl/parlementaire-documenten/schriftelijke-vragen/2069042",
+      "url": "https://www.vlaamsparlement.be/nl/parlementaire-documenten/schriftelijke-vragen/2069042",
+      "title": "Schriftelijke vraag 687: We Are en WellData",
+      "type": "parliamentary-response",
+      "reporter_role": "Minister Matthias Diependaele, separate parliamentary account",
+      "published": "2026-11-19",
+      "accessed": "2026-12-20",
+      "scope_read": "Question record, attached response dated 23 October 2026, answers 1–3 on project transfer, counts and schedule",
+      "access_limit": "Single timestamped government account. A participant is not an active longitudinal user or validated health outcome; target date wording varies within reply.",
+      "evidence_chain": "we-are-welldata",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1750Z-S09",
+      "key": "https://vito.be/nl/projecten/welldata-dataruimte-voor-preventie",
+      "url": "https://vito.be/nl/projecten/welldata-dataruimte-voor-preventie",
+      "title": "WellData: dataruimte voor preventie",
+      "type": "project-page",
+      "reporter_role": "VITO, follow-on research implementer",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public project description, questions, participants and project period through April 2027",
+      "access_limit": "States programme and objectives, not verified case-by-case reuse, achieved sample size or health impact.",
+      "evidence_chain": "we-are-welldata",
+      "related_ids": [
+        "S20261220T1750Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1750Z-O01",
+      "source_id": "S20261220T1750Z-S02",
+      "locator": "P.21, diploma and student use cases",
+      "evidence_kind": "provider-report",
+      "observation": "Athumi calls diploma sharing the first production implementation and reports a UX evaluation with research partners for later use cases.",
+      "interpretation": "Evaluation and production status are separate from continued demand or full task coverage.",
+      "limits": "Neither the evaluation report nor its dimensions were located; positive student-attestation feasibility is separate.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "implementing pilot",
+        "evaluating UX"
+      ],
+      "methods": [
+        "pilot evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "datapod service"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O02",
+      "source_id": "S20261220T1750Z-S03",
+      "locator": "May 2023 announcement, diploma use case",
+      "evidence_kind": "recipient-statement",
+      "observation": "Randstad publicly described the first use case as easier proof of a diploma, including for care profiles.",
+      "interpretation": "Defines the initial job as diploma proof, not an end-to-end hiring alternative.",
+      "limits": "The launch source does not establish an ongoing volume or give a reason for exit.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "scoping data reuse"
+      ],
+      "methods": [
+        "pilot implementation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "digital diploma stream"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O03",
+      "source_id": "S20261220T1750Z-S01",
+      "locator": "Reply §3a, diploma sharing",
+      "evidence_kind": "ministerial-account",
+      "observation": "The minister reports 15 historical pilot users, active data intake stopped in Q3 2023 and the agreement ended in 2025; the stream remained technically available as of the reply. Missing government data for a whole hiring process and costs of a bespoke link made the case difficult.",
+      "interpretation": "Availability, pilot uptake, operational withdrawal and contract status are four events.",
+      "limits": "Not a first-person Randstad exit statement, nor a cause estimate or current test.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "reporting discontinued activity",
+        "assessing coverage"
+      ],
+      "methods": [
+        "retrospective administrative reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "pilot cohort",
+        "government data source"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O04",
+      "source_id": "S20261220T1750Z-S04",
+      "locator": "WorkID statement, comparison and plans",
+      "evidence_kind": "recipient-statement",
+      "observation": "Randstad's CIO explicitly says WorkID and Athumi were separate initiatives; their verification models differed, and parallel use was then planned.",
+      "interpretation": "An active-looking alternate channel should not be read as proof of continuing the original one or migrating its users.",
+      "limits": "Statement from 2023, not usage proof in 2026. Did not examine security properties.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "comparing workflows"
+      ],
+      "methods": [
+        "recipient case explanation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "WorkID",
+        "Athumi"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O05",
+      "source_id": "S20261220T1750Z-S05",
+      "locator": "24 October 2024, first implementation and CEO statement",
+      "evidence_kind": "partner-report",
+      "observation": "The release announces Dibbs as first implementer and quotes its CEO on one-click status proof. The governmental reply dates reported usage from 2025.",
+      "interpretation": "A launch milestone and the usage reporting start can both be true without sharing a cohort definition.",
+      "limits": "Advertised time savings not measured here.",
+      "context": "student staffing verification",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "launching a data reuse workflow"
+      ],
+      "methods": [
+        "implementation announcement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Dibbs",
+        "itsme"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O06",
+      "source_id": "S20261220T1750Z-S06",
+      "locator": "Protocol, workflow and cached status",
+      "evidence_kind": "public-protocol",
+      "observation": "The published protocol describes recording the presence of a valid student attestation in Dibbs, not the attestation itself, as a time-limited application status.",
+      "interpretation": "The datum that was transferred or shown has narrower evidentiary scope than the whole eligibility record.",
+      "limits": "Documented intended behavior only, not a live implementation or private-data inspection.",
+      "context": "student staffing verification",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "documenting handoff",
+        "checking semantics"
+      ],
+      "methods": [
+        "documentary analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "data-sharing protocol"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O07",
+      "source_id": "S20261220T1750Z-S01",
+      "locator": "Reply §3b, student attestation",
+      "evidence_kind": "ministerial-account",
+      "observation": "The minister reports 54 historical pilot users, non-renewal at the end of Q1 2026, and no active professional consumers despite a technically available status stream. The missing input was remaining student-work entitlement, for which federal access was not provided.",
+      "interpretation": "Proof of student status is not proof of remaining work entitlement; the old process may still be needed.",
+      "limits": "Reasons are ministerial, no DIBBS account of non-renewal or usage traces obtained.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "ending pilot",
+        "identifying missing input"
+      ],
+      "methods": [
+        "administrative account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "student proof",
+        "work-hour entitlement data"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O08",
+      "source_id": "S20261220T1750Z-S01",
+      "locator": "Reply §2, usage indicators and reconstruction",
+      "evidence_kind": "ministerial-account",
+      "observation": "Early billing used fixed capacity prices, not counts. Usage indicators were tracked differently by year; a transaction target appeared in 2025 and was not met. The reply promises a year-end supplement on recoverable historical metrics from audit logs and partner records.",
+      "interpretation": "Original incentives affected what was retained and later knowable; absent usage measures are not recorded zeros.",
+      "limits": "No public supplement found in this pass as of 20 December, before its stated deadline. No obligation to set up a separate watch.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "reporting usage",
+        "reconstructing metrics"
+      ],
+      "methods": [
+        "historical data audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "management reports",
+        "operational logs"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O09",
+      "source_id": "S20261220T1750Z-S07",
+      "locator": "Pilot conditions and qualification sources",
+      "evidence_kind": "public-explainer",
+      "observation": "The government explainer describes access to the relevant tab only for pilot participants and lists qualification evidence from the designated source.",
+      "interpretation": "Public instructions can remain online and conditional after a professional partner stops taking data.",
+      "limits": "No current recruitment, individual access or shared diploma verified.",
+      "context": "Flemish public data-vault deployment and reporting",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "communicating conditional scope"
+      ],
+      "methods": [
+        "public service documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Mijn Burgerprofiel"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O10",
+      "source_id": "S20261220T1750Z-S08",
+      "locator": "Answers 1–3, off-platform continuation",
+      "evidence_kind": "ministerial-account",
+      "observation": "The separate reply says VITO reused We Are components in WellData outside Athumi and reported 215 participants at that point. It gives 450 as a target. Earlier temporary trial stores were emptied as agreed.",
+      "interpretation": "Service termination at one provider is not the same as a dead research project or lost components.",
+      "limits": "The count is dated, categories are not interchangeable with Athumi active vaults, and target attainment not verified.",
+      "context": "cross-border follow-on applied research",
+      "regions": [
+        "Belgium",
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "reusing project components",
+        "tracking participant cohorts"
+      ],
+      "methods": [
+        "practice pilot",
+        "administrative reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "We Are",
+        "WellData"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1750Z-O11",
+      "source_id": "S20261220T1750Z-S09",
+      "locator": "Project scope and term",
+      "evidence_kind": "implementer-report",
+      "observation": "VITO publicly describes WellData as a cross-border follow-on research setting with multiple applications and an end date in 2027 for the project period published there.",
+      "interpretation": "The research team confirms a separate project purpose, not evidence that each participant used several services.",
+      "limits": "Own project page, not a count audit, not a finding about adoption or improved health.",
+      "context": "cross-border follow-on applied research",
+      "regions": [
+        "Belgium",
+        "Netherlands"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "pilot evaluation",
+        "organizational workflow research"
+      ],
+      "activities": [
+        "planning cross-border trial"
+      ],
+      "methods": [
+        "project documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "VITO project page"
+      ],
+      "signals": [
+        "partial workflow coverage",
+        "adoption evidence"
+      ],
+      "technology_maturity": "pilot and operational artefacts",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a future public recipient account or reliably scoped aggregate supplement during ordinary collection; separate maintained technology, captured data points, and the complete operational task."
+}
