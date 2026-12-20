@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1350Z",
+  "scheduled_for": "2026-12-20T13:50:00Z",
+  "recorded_at": "2026-12-20T13:50:55.598Z",
+  "note_path": "rounds/ongoing/2026-12-20/1350Z.md",
+  "status": "evidence",
+  "question": "When training guidance is withdrawn or restored after a delay, which skill, speed and error outcomes are actually tested?",
+  "queries": [
+    "vocational training welding retention no feedback real welding transfer simulation randomized apprentices study gloves physical task",
+    "augmented reality motor skill training retention without guidance vocational repair maintenance controlled experiment paper instructions",
+    "welding simulator apprenticeship physical welding transfer retention test delayed feedback novice vocational study"
+  ],
+  "screened": [
+    {
+      "candidate": "Recent randomized VR welding abstract",
+      "url": "https://research.adra.ac.id/index.php/jseact/article/view/2677",
+      "reason": "Not taken into evidence this session: prioritized primary studies with readable detailed outcome protocols."
+    },
+    {
+      "candidate": "Naval maintenance guidance switching",
+      "reason": "Not necessary to answer the chosen aided-versus-removed contrast."
+    },
+    {
+      "candidate": "Scoping review on assembly",
+      "url": "https://doi.org/10.1177/00187208221105135",
+      "reason": "Used discovery results only, not a separate primary effects count."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1350Z-S01",
+      "key": "doi:10.3390/app16062731",
+      "url": "https://doi.org/10.3390/app16062731",
+      "title": "Evaluation of the Training Efficiency of AR-Based Versus Paper-Based Instruction Methods with Different Levels of Industrial Maintenance Task Complexity",
+      "type": "peer-reviewed study",
+      "reporter_role": "Faisal M. Alessa, Mohammed H. Alhaag and colleagues, industrial engineering researchers",
+      "published": "2026-03-12",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods and outcomes §§2–4; figures 5 and 7–9",
+      "access_limit": "Small laboratory sample; researcher help was available; article phrases delay differently in Methods and Discussion.",
+      "evidence_chain": "alessa-2026-maintenance-recall",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1350Z-S02",
+      "key": "doi:10.1016/j.chbr.2025.100638",
+      "url": "https://doi.org/10.1016/j.chbr.2025.100638",
+      "title": "Productivity and learning effects of augmented reality head-mounted displays",
+      "type": "peer-reviewed study",
+      "reporter_role": "Özgür Gürerk and colleagues, experimental researchers",
+      "published": "2025-03-15",
+      "accessed": "2026-12-20",
+      "scope_read": "Full-text PDF via RWTH: §§3.1–3.5, 4.1–4.2 and quality-check appendix",
+      "access_limit": "Both rounds used assigned display. Small training-center sample; no on-the-job or unassisted check.",
+      "evidence_chain": "gurerk-2025-windshield-display",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1350Z-S03",
+      "key": "doi:10.1007/s12186-021-09273-5",
+      "url": "https://doi.org/10.1007/s12186-021-09273-5",
+      "title": "Effects of Augmented Feedback with Error Self-estimates on Vocational High School Students’ Motor Skill Learning",
+      "type": "peer-reviewed study",
+      "reporter_role": "Taiwan vocational-education intervention researchers",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "Sampling, experimental design and delayed assessment results; appendix was not used for outcomes.",
+      "access_limit": "Only two assigned classes and one practiced task; self-estimation and a physical benchmark introduced together.",
+      "evidence_chain": "taiwan-welding-error-self-estimation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1350Z-O01",
+      "source_id": "S20261220T1350Z-S01",
+      "locator": "Methods and §§3.2–3.3, Figs. 5, 7–8",
+      "evidence_kind": "experimental outcome",
+      "observation": "Twenty-eight men were assigned to paper or augmented reality for training, then repeated the same two pump tasks with materials removed at about 30 minutes and two weeks. In delayed recall, the reported high-demand task times were 11.88 versus 18.73 minutes, AR versus paper; the authors also report fewer errors in the AR group.",
+      "interpretation": "Repeat performance without either assigned guide can distinguish more than operation while assisted.",
+      "limits": "Same tasks, not transfer to unfamiliar equipment. Repeated practice; small lab sample. Methods says two weeks while discussion says 15 days.",
+      "context": "Saudi industrial maintenance lab",
+      "regions": [
+        "SA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "training evaluation",
+        "vocational education"
+      ],
+      "activities": [
+        "assessing retention",
+        "comparing instructions"
+      ],
+      "methods": [
+        "between-groups comparison",
+        "delayed repeated task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "AR display",
+        "paper guide"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "experimental evaluation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1350Z-O02",
+      "source_id": "S20261220T1350Z-S01",
+      "locator": "§§2.4, 3.4 and 3.5; Fig. 9",
+      "evidence_kind": "outcome and measurement protocol",
+      "observation": "The guide was absent at recall but participants could seek help from a researcher. Help-seeking differed for the delayed high-demand task; within each instruction group the authors did not find significant self-corrected error differences across the tested conditions.",
+      "interpretation": "The study can distinguish guide removal from absolutely independent work and logged errors from self-correction.",
+      "limits": "Presence of help cannot be converted into a pass rate for unsupported work; no model-mediated superiority across all outcomes.",
+      "context": "Saudi industrial maintenance lab",
+      "regions": [
+        "SA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "training evaluation",
+        "vocational education"
+      ],
+      "activities": [
+        "tracking assistance",
+        "separating error measures"
+      ],
+      "methods": [
+        "observational error coding",
+        "help-seeking count"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "AR display",
+        "paper guide"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "experimental evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1350Z-O03",
+      "source_id": "S20261220T1350Z-S02",
+      "locator": "§§3.2–3.5; 4.1–4.2 and Appendix quality checklist",
+      "evidence_kind": "repeated supported task outcome",
+      "observation": "Twenty-three of 24 apprentices were analyzed. At four weeks both groups again used their assigned guide; the headset group was faster (34.9 versus 40.1 minutes). Its initial mean quality advantage (19.2 versus 15.9) was not significant at repetition (16.6 versus 19.3).",
+      "interpretation": "A delayed test can still test supported performance, and quality and time need not move together.",
+      "limits": "No feedback or devices between rounds, but guides were reinstated at the repeat; a simulated damage condition and small convenience group.",
+      "context": "Spanish industrial training center",
+      "regions": [
+        "ES"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "training evaluation",
+        "vocational education"
+      ],
+      "activities": [
+        "measuring productivity",
+        "rating quality"
+      ],
+      "methods": [
+        "repeated guided trial",
+        "expert checklist"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "head-mounted display",
+        "smartphone"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "experimental evaluation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1350Z-O04",
+      "source_id": "S20261220T1350Z-S03",
+      "locator": "Sampling, Experimental Design and Results of the Delayed Test",
+      "evidence_kind": "class-assigned comparison",
+      "observation": "Two Taiwanese vocational classes (20 and 21 students) both got periodic feedback in nine practice trials. One also compared its own work with a physical benchmark and used a criteria checklist to estimate errors. Both groups' performance declined from post-test to one-week delayed test; the combined benchmark/self-estimate group retained a larger improvement relative to its first practice trial (19.5 vs 2.62 score units).",
+      "interpretation": "The alternative mechanism is actively judging one's own result, not a new digital display. The documented combined intervention is narrower than a claim about feedback in general.",
+      "limits": "Two clusters only; benchmark access cannot be separated from rubric or self-estimate. No different-task or workplace transfer verified.",
+      "context": "Vocational automotive repair school",
+      "regions": [
+        "TW"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "training evaluation",
+        "vocational education"
+      ],
+      "activities": [
+        "practicing",
+        "self-assessing",
+        "testing retention"
+      ],
+      "methods": [
+        "class-assigned intervention",
+        "comparison to benchmark",
+        "delayed test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "benchmark piece",
+        "criteria checklist"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "experimental evaluation",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Rotate to a non-technical professional skill with a delayed assessment and a published instrument (e.g. interpreting a messy record, resolving an intake request or coaching a newcomer)."
+}
