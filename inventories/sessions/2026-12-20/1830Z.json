@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1830Z",
+  "scheduled_for": "2026-12-20T18:30:00Z",
+  "recorded_at": "2026-12-20T18:31:48.553Z",
+  "note_path": "rounds/ongoing/2026-12-20/1830Z.md",
+  "status": "evidence",
+  "question": "What unit, version and conditions were actually tested when a water-level setup was taught, kept operating, or built on by another organization?",
+  "queries": [
+    "open source stream water level sensor independent build validation low cost stream stage EnviroDIY not ultrasonic wildlife field datalogger same version external assessment",
+    "open source snow depth sensor replication different teams inexpensive validation field open hardware Snow Hydro research DIY stage sensor borrowed design",
+    "low cost water level Open Water Level open source independent validation field stage sensor design adaptation community hydrology version",
+    "\"Open Water Level\" \"COAST-Lab\" \"Lab7\" used calibration deployment water level citizen github student",
+    "\"Open-Water-Level\" \"COAST\" independent validation application benchmark water level 2025 2026 pilot revised",
+    "\"LevelWAN\" \"low-cost\" \"water level\" paper tide gauge 2025 sea river independent commercial comparison calibration lost data"
+  ],
+  "screened": [
+    {
+      "candidate": "Open Water Levels smartphone method",
+      "reason": "Similar title, different team and measurement apparatus; not merged."
+    },
+    {
+      "candidate": "LevelWAN",
+      "reason": "Separate design family; open-access reader failed in this pass and not necessary for the selected comparison."
+    },
+    {
+      "candidate": "Lab7 and Team A candidate downstream repositories",
+      "reason": "Lab7 recorded only as a public fork. No same-version outsider performance test surfaced."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1830Z-S01",
+      "key": "doi:10.5670/oceanog.2023.101",
+      "url": "https://doi.org/10.5670/oceanog.2023.101",
+      "title": "A low-cost, DIY ultrasonic water level sensor for education, citizen science, and research",
+      "type": "journal-article",
+      "reporter_role": "Bresnahan and colleagues, builders, researchers and educators",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Oceanography 36(1) pp.51–58, history, 18-day field comparator, calibration caveats, and kit-assisted teaching",
+      "access_limit": "Own build and guided student deployment, not an unassisted outsider replication or a test of the later cellular version.",
+      "evidence_chain": "coast-open-water-level-versions",
+      "related_ids": [
+        "S20261220T1830Z-S02",
+        "S20261220T1830Z-S03",
+        "S20261220T1830Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1830Z-S02",
+      "key": "https://github.com/COAST-Lab/Open-Water-Level",
+      "url": "https://github.com/COAST-Lab/Open-Water-Level",
+      "title": "Open Water Level",
+      "type": "public-repository",
+      "reporter_role": "COAST Lab maintainers describing variants",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public README distinction between earlier local logging and updated cellular design, plus repository listing",
+      "access_limit": "Not a checkout or operation test. Paths are mutable, and accessible docs do not establish which physical unit ran each revision.",
+      "evidence_chain": "coast-open-water-level-versions",
+      "related_ids": [
+        "S20261220T1830Z-S01",
+        "S20261220T1830Z-S03",
+        "S20261220T1830Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1830Z-S03",
+      "key": "https://github.com/COAST-Lab/Open-Water-Level/blob/main/field_notes.md",
+      "url": "https://github.com/COAST-Lab/Open-Water-Level/blob/main/field_notes.md",
+      "title": "Open Water Level field notes",
+      "type": "maintenance-log",
+      "reporter_role": "COAST Lab service operator, published notes",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Public raw file snapshot with March, May and August 2025 site-service notes",
+      "access_limit": "Short notes, not complete outage logs or recoverable per-device dataset. Private referenced records not accessed.",
+      "evidence_chain": "coast-open-water-level-versions",
+      "related_ids": [
+        "S20261220T1830Z-S01",
+        "S20261220T1830Z-S02",
+        "S20261220T1830Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1830Z-S04",
+      "key": "https://github.com/Joeydunn/Open-Water-Level_Lab7",
+      "url": "https://github.com/Joeydunn/Open-Water-Level_Lab7",
+      "title": "Open-Water-Level_Lab7",
+      "type": "public-fork",
+      "reporter_role": "GitHub owner of a public downstream fork",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Explicit fork attribution, inherited README and top-level listing",
+      "access_limit": "No independently built unit, data trace, tagged release or performance result apparent in reviewed material; not a claim none exists.",
+      "evidence_chain": "coast-open-water-level-versions",
+      "related_ids": [
+        "S20261220T1830Z-S01",
+        "S20261220T1830Z-S02",
+        "S20261220T1830Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1830Z-S05",
+      "key": "https://www.envirodiy.org/evaluation-water-level-monitoring-maxbotix-ultrasonic-sensors/",
+      "url": "https://www.envirodiy.org/evaluation-water-level-monitoring-maxbotix-ultrasonic-sensors/",
+      "title": "Evaluating Maxbotix Ultrasonic Sensors for Monitoring Stream Base Flow",
+      "type": "practitioner-field-report",
+      "reporter_role": "Marion Waggoner and Dave Yake, Save Our Water team",
+      "published": "2020-11-20",
+      "accessed": "2026-12-20",
+      "scope_read": "Comparator and positives/negatives in report; fixed-target tests, changing mounts and fit-for-purpose conclusions",
+      "access_limit": "Different device model and sites than Open Water Level; comparison mount positions and measurement contexts differ.",
+      "evidence_chain": "save-our-water-stream-monitoring",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1830Z-S06",
+      "key": "https://www.envirodiy.org/monitoring-coastal-streams-mayfly-atlas-scientific-sensors/",
+      "url": "https://www.envirodiy.org/monitoring-coastal-streams-mayfly-atlas-scientific-sensors/",
+      "title": "Monitoring Coastal Streams With the Mayfly Data Logger and Atlas Scientific Sensors",
+      "type": "practitioner-field-report",
+      "reporter_role": "Adam Gold, coastal-stream researcher reporting an adaptation with field staff and library contributor",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "Design, revisions, field support and all three public comments",
+      "access_limit": "Different research objective and sensor stack; subsequent suggested probes not verified as adopted.",
+      "evidence_chain": "mayfly-coastal-adaptation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1830Z-S07",
+      "key": "https://www.tu.org/wp-content/uploads/2023/09/TU_EnviroDIYmanual_Ver1.1.pdf",
+      "url": "https://www.tu.org/wp-content/uploads/2023/09/TU_EnviroDIYmanual_Ver1.1.pdf",
+      "title": "Trout Unlimited EnviroDIY field manual v1.1",
+      "type": "recipient-manual",
+      "reporter_role": "Trout Unlimited, community programme integrating a partner technology",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Versioned PDF introduction, scope, types of support and maintenance remit",
+      "access_limit": "Programme self-description, not uptake or independent performance testing.",
+      "evidence_chain": "trout-unlimited-envirodiy-support",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1830Z-O01",
+      "source_id": "S20261220T1830Z-S01",
+      "locator": "Use case and educational application sections",
+      "evidence_kind": "field-report",
+      "observation": "The initial intended California school trips were postponed; later Hawaiʻi students assembled instructor-provided kits, calibrated them, retrieved the units and compared data against a tide station. A North Carolina undergraduate led a separate 18-day deployment.",
+      "interpretation": "Site, cohort, logistics and help distinguish successful educational deployment from unattended independent replication.",
+      "limits": "No measure of how many unaided readers reproduced it or group learning effect.",
+      "context": "coastal water-level monitoring and education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "assembling",
+        "teaching",
+        "deploying"
+      ],
+      "methods": [
+        "guided kit exercise",
+        "reference comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "local logger",
+        "tide station"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O02",
+      "source_id": "S20261220T1830Z-S01",
+      "locator": "Fig. 4, North Carolina comparison",
+      "evidence_kind": "measurement-study",
+      "observation": "The logger recorded at slightly shorter intervals than intended (about 5:57 versus six minutes) with correct timestamps. Authors interpolated to the commercial times and aligned the mean; they report 1.5 cm RMSE and note outliers and likely interpolation effects.",
+      "interpretation": "Agreement after alignment is not raw clock drift, absolute offset or independently calibrated performance.",
+      "limits": "One 18-day deployment, transformations alter the question measured; not later hardware.",
+      "context": "coastal water-level monitoring and education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "processing time series",
+        "benchmarking"
+      ],
+      "methods": [
+        "interval check",
+        "interpolation",
+        "alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "logger timestamps",
+        "commercial tide gauge"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O03",
+      "source_id": "S20261220T1830Z-S02",
+      "locator": "Version distinction in README",
+      "evidence_kind": "version-record",
+      "observation": "The lab directs users to another repository for the less expensive, lower-resolution design in the paper. The actively described design uses cellular reporting and higher resolution.",
+      "interpretation": "The documented result needs a hardware-and-firmware scope, not just a project name.",
+      "limits": "This is a declared branch of the design, not an empirical comparison of old and new.",
+      "context": "coastal water-level monitoring and education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "disambiguating versions"
+      ],
+      "methods": [
+        "repository documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "linked repositories",
+        "README"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O04",
+      "source_id": "S20261220T1830Z-S03",
+      "locator": "Field notes, May/August 2025",
+      "evidence_kind": "maintenance-report",
+      "observation": "Public notes record battery or power trouble, a mount found missing, and a device that did not reconnect after an update despite an ensuing restore reporting success.",
+      "interpretation": "Service interruptions can originate in maintenance, deployment or communication, while a positive progress message still needs a reconnection check.",
+      "limits": "Neither final reconnect outcome nor full duration of gaps recorded in public excerpt.",
+      "context": "coastal water-level monitoring and education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "servicing equipment",
+        "tracking missingness"
+      ],
+      "methods": [
+        "operator incident log"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "field notes",
+        "firmware version record"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O05",
+      "source_id": "S20261220T1830Z-S04",
+      "locator": "GitHub parent attribution and inherited README",
+      "evidence_kind": "artifact-observation",
+      "observation": "A downstream repository is visibly forked from the newer cellular project and keeps the original version caveat. Its public README does not present a successful student build or paired dataset.",
+      "interpretation": "A fork is evidence of copying or opening development work, not physical replication.",
+      "limits": "No exhaustive review of repository history or private class work.",
+      "context": "coastal water-level monitoring and education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "checking provenance"
+      ],
+      "methods": [
+        "public artifact inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public GitHub fork"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O06",
+      "source_id": "S20261220T1830Z-S05",
+      "locator": "Results, fixed-target and stream configurations",
+      "evidence_kind": "field-evaluation",
+      "observation": "The field team describes stable indoor readings, intermittent implausible standpipe readings in the stream, and stronger performance after moving over open water. Temperature shifts still changed apparent absolute distance for fixed targets.",
+      "interpretation": "A successful check for relative changes does not guarantee fit for absolute monitoring. Identified conditions may matter more than nominal specifications.",
+      "limits": "Condensation was a hypothesis, and comparative gauges saw slightly different locations. Not a replication of COAST Lab.",
+      "context": "volunteer stream baseline monitoring",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "comparing setups",
+        "testing alternate mount"
+      ],
+      "methods": [
+        "fixed-reference test",
+        "stream comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "pressure comparator",
+        "ultrasonic sensor"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O07",
+      "source_id": "S20261220T1830Z-S06",
+      "locator": "Design, field performance and contribution sections",
+      "evidence_kind": "practitioner-adaptation",
+      "observation": "A coastal team adapted Mayfly with engineering and maintainer help; some planned discharge work was dropped because channel shape and tides complicated inference. Its code was reportedly refined and incorporated into a shared library.",
+      "interpretation": "A real deployment can document both a dropped analysis and an addition returned to the upstream platform.",
+      "limits": "Practitioner account does not independently verify every library release or subsequent use.",
+      "context": "coastal-stream field research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "adapting instruments",
+        "contributing upstream",
+        "dropping a planned analysis"
+      ],
+      "methods": [
+        "field prototyping",
+        "maintenance"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Mayfly",
+        "ModularSensors"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O08",
+      "source_id": "S20261220T1830Z-S06",
+      "locator": "Public comments, January–March 2020",
+      "evidence_kind": "forum-reply",
+      "observation": "One commenter reports using a different probe; the author says he plans to test it. Another links his own industrial experience while asking about the coastal case.",
+      "interpretation": "Actual experience in one context is not confirmation of the proposed change in the other.",
+      "limits": "No published follow-up result in the reviewed thread.",
+      "context": "coastal-stream field research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "collecting peer alternatives"
+      ],
+      "methods": [
+        "public comment exchange"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "forum thread"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1830Z-O09",
+      "source_id": "S20261220T1830Z-S07",
+      "locator": "Introduction, support model and scope",
+      "evidence_kind": "adopter-description",
+      "observation": "Trout Unlimited describes trained staff advising siting, sometimes partially assembling or helping deploy equipment, and offering ongoing support. Its manual covers a named sensor family and credits Stroud guidance.",
+      "interpretation": "An external organization can adopt and sustain a research tool through human support and adaptations, not just cloning a repo.",
+      "limits": "Support varies by geography, with no quantified independent build success or effect estimate.",
+      "context": "distributed stream monitoring support",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental field research",
+        "physical instrument evaluation"
+      ],
+      "activities": [
+        "supporting local adoption",
+        "training maintainers"
+      ],
+      "methods": [
+        "manual",
+        "assisted deployment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "versioned field manual"
+      ],
+      "signals": [
+        "version provenance",
+        "operational evidence"
+      ],
+      "technology_maturity": "field-tested variants",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a documented second-team build with the same version and an independent reference, or a dataset attaching service/telemetry outages to each record."
+}
