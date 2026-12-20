@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0510Z",
+  "scheduled_for": "2026-12-20T05:10:00Z",
+  "recorded_at": "2026-12-20T05:11:23.507Z",
+  "note_path": "rounds/ongoing/2026-12-20/0510Z.md",
+  "status": "evidence",
+  "question": "What evidence distinguishes seeing a farm demonstration, trying it on one's own land, and adopting it across seasons?",
+  "queries": [
+    "on-farm demonstration farmers adoption observed non adoption reasons follow up farm visits demonstration trial farmers agricultural extension eastern africa observed adaptation",
+    "farmer field day demonstration farmers actually adopted follow-up observed farmers adapted practice declined Uganda Ethiopia extension study",
+    "farmer field school adoption no adoption qualitative follow-up agriculture farmer experiment declined demonstration seed farmers primary study"
+  ],
+  "screened": [
+    {
+      "candidate": "Farmer Field Schools systematic review",
+      "url": "https://onlinelibrary.wiley.com/doi/10.4073/CSR.2014.6",
+      "reason": "Useful for leads; this round used reports from original evaluations."
+    },
+    {
+      "candidate": "Ethiopia knowledge utilization networks",
+      "url": "https://link.springer.com/article/10.1186/s40100-025-00438-7",
+      "reason": "Not used for season-level follow-up comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0510Z-S01",
+      "key": "doi:10.1177/00307270211054112",
+      "url": "https://edepot.wur.nl/559987",
+      "title": "High-yielding seeds in unyielding environments: Examining the learning process of maize and bean producers in eastern and midwestern Uganda",
+      "type": "journal article",
+      "reporter_role": "Claris Riungu, Harro Maat and Marrit Van Den Berg; mixed-methods investigators",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "Open paper: methods, Table 7, and use of promoted seeds including Table 9; focus-group selection and reporting",
+      "access_limit": "Selected interviews, focus groups and surveyed planting reports; no independent plot verification found for the figures",
+      "evidence_chain": "uganda-pearl-seed-ph5052-agra-tegemeo-2014-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0510Z-S02",
+      "key": "doi:10.4102/aej.v6i1.278",
+      "url": "https://aejonline.org/index.php/aej/article/view/278/452",
+      "title": "Early changes in farmers’ adoption and use of an improved maize seed: An assessment of the impact of demos and field days",
+      "type": "journal article",
+      "reporter_role": "Mercy Kamau and colleagues; evaluation investigators including Claris Riungu",
+      "published": "2018",
+      "accessed": "2026-12-20",
+      "scope_read": "Full HTML methods, baseline/midline and attrition, matched comparison, results and acknowledgements",
+      "access_limit": "First-year evaluation, interview outcomes and possible imperfect rollout; abstract count differs from the matched-panel count in the methods",
+      "evidence_chain": "uganda-pearl-seed-ph5052-agra-tegemeo-2014-2016",
+      "related_ids": [
+        "S20261220T0510Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T0510Z-S03",
+      "key": "doi:10.1111/ajae.70032",
+      "url": "https://nru.uncst.go.ug/server/api/core/bitstreams/4eacf196-a2d4-4f89-bbf7-0da7b3685b56/content",
+      "title": "Information flow and the adoption of soil-improving and water conservation measures, and household welfare: Insights from a randomized controlled trial in Uganda",
+      "type": "journal article",
+      "reporter_role": "Esther Gloria Mbabazi, Awudu Abdulai, Enoch M. Kikulwe and Elisabetta Gotor; trial investigators",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Repository full-text abstract, intervention setup, Table 2 and model/result discussion",
+      "access_limit": "Bundled delivery; cannot attribute to demonstrations alone or compare effect sizes directly with the seed campaign",
+      "evidence_chain": "mbabazi-uganda-soil-water-extension-trial",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0510Z-O01",
+      "source_id": "S20261220T0510Z-S01",
+      "locator": "Methods and results on use; Table 9",
+      "evidence_kind": "reported use",
+      "observation": "Some focus-group participants recalled growing the promoted varieties and judging visible or cooking differences. In the survey, fewer than 1% reported planting the promoted maize or bean variety over the two years described.",
+      "interpretation": "A detailed personal trial account can coexist with scarce reported uptake across a differently sampled set.",
+      "limits": "Selection into discussion and self-reported planting; neither interviews nor the percentage establish independently observed use or its duration.",
+      "context": "Seed promotion at demonstration plots in eastern and midwestern Uganda",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "English (publication)"
+      ],
+      "research_types": [
+        "extension evaluation",
+        "applied agricultural research"
+      ],
+      "activities": [
+        "demonstration",
+        "follow-up measurement",
+        "tracking use"
+      ],
+      "methods": [
+        "panel survey",
+        "focus groups",
+        "follow-up interviews"
+      ],
+      "frameworks_or_combinations": [
+        "explanatory sequential mixed methods"
+      ],
+      "tools": [
+        "interview schedule",
+        "attendance records"
+      ],
+      "signals": [
+        "local trial",
+        "selective participation"
+      ],
+      "technology_maturity": "field implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0510Z-O02",
+      "source_id": "S20261220T0510Z-S02",
+      "locator": "Methods, attrition and household results (Table 4)",
+      "evidence_kind": "quantitative study result",
+      "observation": "No detectable first-year difference in planting or acreage for the promoted maize variety in the comparison. The article's attrition section identifies 2,020 households surveyed at both points; its abstract uses a different sample count.",
+      "interpretation": "Record the analysis window and denominator; absence of a detectable early change is not proof of no later uptake.",
+      "limits": "First two seasons; implementation problems and slow diffusion could matter. Overlapping programme and author with the first source, not a replication.",
+      "context": "Evaluation of the same promoted maize and demonstration programme, including contemporaneous radio messages",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "English (publication)"
+      ],
+      "research_types": [
+        "extension evaluation",
+        "applied agricultural research"
+      ],
+      "activities": [
+        "demonstration",
+        "follow-up measurement",
+        "tracking use"
+      ],
+      "methods": [
+        "panel interview",
+        "matched difference-in-differences"
+      ],
+      "frameworks_or_combinations": [
+        "panel + quasi-experimental comparison"
+      ],
+      "tools": [
+        "household questionnaire",
+        "comparison groups"
+      ],
+      "signals": [
+        "no detectable change",
+        "denominator ambiguity"
+      ],
+      "technology_maturity": "field implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0510Z-O03",
+      "source_id": "S20261220T0510Z-S03",
+      "locator": "Table 2 and results around printed pp.15–17",
+      "evidence_kind": "quantitative study result",
+      "observation": "The authors reported increased manure use in the extension intervention, but the result for trenches was not significant in the fully adjusted comparison. The campaign included several delivery channels: media, teaching and practical sessions.",
+      "interpretation": "A contrasting campaign can show uptake at a practice-specific level, without isolating the effect of a demonstration.",
+      "limits": "Different practices, outcome instruments and bundle. No comparable count of how people physically deviated from the supplied method.",
+      "context": "Ugandan soil and water conservation extension trial",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "English (publication)"
+      ],
+      "research_types": [
+        "extension evaluation",
+        "applied agricultural research"
+      ],
+      "activities": [
+        "demonstration",
+        "follow-up measurement",
+        "tracking use"
+      ],
+      "methods": [
+        "randomized comparison",
+        "covariate adjustment"
+      ],
+      "frameworks_or_combinations": [
+        "randomized evaluation + model-adjusted contrasts"
+      ],
+      "tools": [
+        "audio-visual media",
+        "demonstration plots",
+        "follow-up assessment"
+      ],
+      "signals": [
+        "positive uptake",
+        "practice-specific null result"
+      ],
+      "technology_maturity": "field implementation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek farmer-managed on-farm comparisons that directly record adapted components, skipped plots or next-season continuation, including farmer accounts of why."
+}
