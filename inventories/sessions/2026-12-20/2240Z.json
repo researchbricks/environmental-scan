@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2240Z",
+  "scheduled_for": "2026-12-20T22:40:00Z",
+  "recorded_at": "2026-12-20T22:42:37.848Z",
+  "note_path": "rounds/ongoing/2026-12-20/2240Z.md",
+  "status": "evidence",
+  "question": "What counts as successful self-service when different shoppers need staff assistance or an alternate workflow, and which versions were actually changed after evidence?",
+  "queries": [
+    "self checkout customer staff intervention field observation ethnography retail supermarket research task assistance self-service checkout transaction success study",
+    "self checkout removal evidence store trial customer assistance in-store case first hand retail staff field study paper scanner interventions queue",
+    "self service checkout grocery staff work observational research hidden labor accessibility self checkout field usability original study",
+    "supermarket checkout self service worker observation ethnography improvisation intervention independent completion research actual interviews paper",
+    "\"self-service checkout\" ethnography \"intervention\" cashier retail labor supermarket ethnography qualitative 2024 2025",
+    "self checkout hidden work ethnography supermarket employees observation interface sociology DOI",
+    "site:booths.co.uk self checkout removing tills customers stores reasons mixed assisted checkout Booths announcement",
+    "self checkout accessibility field study blind shopper usability actual performance observed grocery self-service checkout 2024 2025",
+    "site:booths.co.uk \"self-service\" \"checkouts\" November Booths staffed manned retailer taking away statement",
+    "site:target.com self-checkout express 10 items pilot 2024 speed survey staffed lanes actual decision Target newsroom",
+    "\"The impact of guidance information\" self checkout \"participants\" Zhang 10.1177/21582440251404195",
+    "site:aaltodoc.aalto.fi Linh Duong self-service checkout interview Finnish store employees thesis 2025",
+    "site:corporate.target.com self-checkout \"twice as fast\" 200 stores March 2024 Target pilot express first announcement",
+    "Booths official FAQ self service checkouts two stores 2023 Booths removing quote online customer feedback",
+    "March 14 2024 Target press release self checkout pilot 200 stores find more checkout choices Target corporate \"twice as fast\""
+  ],
+  "screened": [
+    {
+      "candidate": "Booths withdrawal media reports",
+      "reason": "Original standalone operator report not located, and store-specific outcomes not established. Did not generalise secondary statements as evidence of withdrawal effects."
+    },
+    {
+      "candidate": "Early Target 200-store speed figure in trade coverage",
+      "reason": "Not retained as a primary outcome; updated direct operator fact sheet and follow-up used without treating them as matched."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2240Z-S01",
+      "key": "doi:10.12691/jbms-14-6-1",
+      "url": "https://pubs.sciepub.com/jbms/14/6/1/index.html",
+      "title": "Service Touchpoints, Process Friction, and Support Activation in Smart Unmanned Stores",
+      "type": "original embedded field case",
+      "reporter_role": "Yu-Hsien Wang and Chen-Yu Lin",
+      "published": "2026",
+      "accessed": "2026-12-20",
+      "scope_read": "Sections 3.2–3.4 and 4.1–4.3: settings, sample, withdrawals, on-floor and alternate checkout actions",
+      "access_limit": "Taiwan early operation 2018–2020, not 2026 operations; purposive sample and uneven site exposure.",
+      "evidence_chain": "x-store-taiwan-implementation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2240Z-S02",
+      "key": "doi:10.1177/21582440251404195",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/21582440251404195",
+      "title": "The Impact of Guidance Information on Checkout Efficiency and User Experience in Supermarket Self-Checkout Machines",
+      "type": "original comparative user study",
+      "reporter_role": "Po-Jen Yang, Szu-Chi Chen and Meng-Cong Zheng",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Preliminary tasks, Table 1, design comparison and cumulative time outcome",
+      "access_limit": "Multiple hardware/workflow differences, prototype tasks not shop-level queue time; prose and table disagree on two p-values.",
+      "evidence_chain": "yang-checkout-guidance",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2240Z-S03",
+      "key": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/ce6b7288-aee5-4a7c-bb7f-f238d138b282/content",
+      "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/ce6b7288-aee5-4a7c-bb7f-f238d138b282/content",
+      "title": "Common Grocery Self-Service Checkout Failures That Customers Can Resolve Without Employee Assistance",
+      "type": "applied master’s thesis",
+      "reporter_role": "Linh Duong, Aalto University",
+      "published": "2025-06-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Abstract and method §3.3: interviews with ten employees, sample and construct",
+      "access_limit": "Employee reports, not a random transaction log or test of recommended changes.",
+      "evidence_chain": "duong-finnish-checkout-staff",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2240Z-S04",
+      "key": "https://lauda.ulapland.fi/handle/10024/66754",
+      "url": "https://lauda.ulapland.fi/handle/10024/66754",
+      "title": "Exploring the user experience of self-checkout systems through design",
+      "type": "applied mixed-method thesis",
+      "reporter_role": "Jemina Colley, University of Lapland",
+      "published": "2025",
+      "accessed": "2026-12-20",
+      "scope_read": "Linked PDF §5: staged evaluation, survey and second prototype changes",
+      "access_limit": "Small convenience samples, low-fidelity test and survey not equivalent to a deployed checkout.",
+      "evidence_chain": "colley-finnish-checkout-prototype",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2240Z-S05",
+      "key": "https://corporate.target.com/press/fact-sheet/2024/03/checkout-improvements",
+      "url": "https://corporate.target.com/press/fact-sheet/2024/03/checkout-improvements",
+      "title": "Target Express Self-Checkout",
+      "type": "retailer operations fact sheet",
+      "reporter_role": "Target retail operations communications",
+      "published": "2024 path; subsequently updated",
+      "accessed": "2026-12-20",
+      "scope_read": "Express rollout and concurrent staffed-lane approach",
+      "access_limit": "Self-report, no paired counterfactual, local coverage or basket mix measured in the public document.",
+      "evidence_chain": "target-express-rollout",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2240Z-S06",
+      "key": "https://corporate.target.com/news-features/article/2025/05/self-checkout",
+      "url": "https://corporate.target.com/news-features/article/2025/05/self-checkout",
+      "title": "Celebrating Express Self-Checkout",
+      "type": "retailer reported follow-up",
+      "reporter_role": "Target retail operations communications",
+      "published": "2025-05-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Retrospective rollout scope, staffed checkout count and headline timing metric",
+      "access_limit": "Same company as rollout fact sheet; calculation, sample, baseline time and uncertainty not provided.",
+      "evidence_chain": "target-express-rollout",
+      "related_ids": [
+        "S20261220T2240Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2240Z-O01",
+      "source_id": "S20261220T2240Z-S01",
+      "locator": "§3.2–3.4 plus §4.1, entry flow",
+      "evidence_kind": "embedded field observation and interviews",
+      "observation": "Authors combined ten observation sessions (21 h 45 min) and interviews with five workers/managers and five prior users across three settings. Field observations captured some arrivals who stopped at entry, beyond the formal customer sample that had used a store.",
+      "interpretation": "Sampling prior users can miss abandoned attempts; field observation can recover a different denominator without estimating how common they were.",
+      "limits": "Site exposure differed, first-launch and office settings were not matched, and reported activity dates are 2018–2020.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "participant recruitment",
+        "abandonment observation"
+      ],
+      "methods": [
+        "embedded case study",
+        "field observation",
+        "purposive interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "in-store observation"
+      ],
+      "signals": [
+        "observed withdrawal",
+        "coverage limitation"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2240Z-O02",
+      "source_id": "S20261220T2240Z-S01",
+      "locator": "§4.3, incomplete recognition and fallback",
+      "evidence_kind": "original observed case and worker account",
+      "observation": "Some shoppers moved items repeatedly; one switched to a handheld scanner and others were directed to barcode scanning by staff. Staff reported that unresolved product data or specifications could need staff confirmation rather than repositioning.",
+      "interpretation": "Retry, self-directed fallback and prompted fallback represent different contributions to a completed task.",
+      "limits": "Observed episodes and staff accounts, not systematic scanner accuracy or an estimate of assistance per transaction.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "task recovery",
+        "assistance logging"
+      ],
+      "methods": [
+        "critical incident observation",
+        "role triangulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "image recognition checkout",
+        "barcode scanner"
+      ],
+      "signals": [
+        "reported workaround",
+        "observed intervention"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2240Z-O03",
+      "source_id": "S20261220T2240Z-S02",
+      "locator": "Table 1 and preceding paragraph",
+      "evidence_kind": "comparative task outcomes and discrepancy",
+      "observation": "With 15 participants per store condition, membership and payment showed no statistically significant time difference; product scanning, invoicing and aggregate time differed. The table prints .002/.004/.002 for those three tests, while the introductory prose reports .02/.04/.02.",
+      "interpretation": "Task-by-task null outcomes and inconsistencies can be retained without changing the general direction of results or assuming equivalence.",
+      "limits": "Hardware and process are not isolated; no reconciliation of discrepancy or independent statistics re-analysis.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "task comparison",
+        "result checking"
+      ],
+      "methods": [
+        "comparative usability test",
+        "table-text reconciliation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "checkout stations"
+      ],
+      "signals": [
+        "mixed outcome",
+        "reported inconsistency"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2240Z-O04",
+      "source_id": "S20261220T2240Z-S02",
+      "locator": "Table 1 discussion and prototype cumulative measure",
+      "evidence_kind": "original comparative observation",
+      "observation": "Some participants at one station described ambiguous errors and uncertainty about whether staff knew to help, while the subsequent prototype experiment counted cumulative time from the first interaction to displayed success feedback.",
+      "interpretation": "A precisely bounded timer can be valid while leaving out queue, abandonment, assistance workload and actual payment verification.",
+      "limits": "Prototype output is not the same as an independently settled store purchase, and interviews reflect selected participants.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "measure definition",
+        "error analysis"
+      ],
+      "methods": [
+        "observed tasks",
+        "post-task interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "prototype kiosk"
+      ],
+      "signals": [
+        "reported friction",
+        "scope distinction"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2240Z-O05",
+      "source_id": "S20261220T2240Z-S03",
+      "locator": "§3.3 and abstract",
+      "evidence_kind": "original practitioner inquiry",
+      "observation": "Duong recruited ten current employees from selected Finnish chains via LinkedIn, with at least one year of experience, and elicited recurrent failure categories and proposed changes.",
+      "interpretation": "Staff are well placed to describe intervention calls; shoppers who recover or leave without asking may be invisible to this sampling route.",
+      "limits": "No transaction observation, before/after system check or participant identities collected in this scan.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "worker research",
+        "failure elicitation"
+      ],
+      "methods": [
+        "purposive interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "LinkedIn recruitment"
+      ],
+      "signals": [
+        "documented sampling",
+        "unobserved cases"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2240Z-O06",
+      "source_id": "S20261220T2240Z-S04",
+      "locator": "§§5.2–5.4, samples and second UI iteration",
+      "evidence_kind": "original prototype transfer",
+      "observation": "The thesis reports a 12-person prototype study and separate 41-response online survey. A second design dropped item multiplication because it was not used in the test while retaining help and an exit control.",
+      "interpretation": "This is a documented change made after a test; absence of observed use in one task script is not evidence that no shoppers need the function.",
+      "limits": "Low-fidelity prototype. No installed second version or later matched task comparison observed.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "design iteration",
+        "feature retirement"
+      ],
+      "methods": [
+        "prototype evaluation",
+        "online survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "checkout mock-up"
+      ],
+      "signals": [
+        "documented prototype change"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2240Z-O07",
+      "source_id": "S20261220T2240Z-S04",
+      "locator": "Table 4, ranked desired improvements",
+      "evidence_kind": "original survey result",
+      "observation": "Faster staff assistance ranked first for survey participants, ahead of more packing or overall space; participants also described benefits of self-checkout for particular contexts.",
+      "interpretation": "Preference for autonomy can coexist with preference for fast human recovery; a slower interface is not necessarily the reason to avoid the channel.",
+      "limits": "Small, nonrepresentative stated rankings, not observed purchasing choice or comparative downstream service success.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied user/service research"
+      ],
+      "activities": [
+        "needs elicitation",
+        "prioritisation"
+      ],
+      "methods": [
+        "preference ranking",
+        "open-ended survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "survey form"
+      ],
+      "signals": [
+        "reported benefit",
+        "assistance request"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2240Z-O08",
+      "source_id": "S20261220T2240Z-S05",
+      "locator": "Express rollout statement",
+      "evidence_kind": "operator implementation evidence",
+      "observation": "The fact sheet reports rollout of a ten-or-fewer-item express path at most stores while retaining staffed options for fuller carts.",
+      "interpretation": "A deployment decision can narrow task eligibility rather than conclude one checkout is universally better.",
+      "limits": "No ability to infer treatment assignment, individual-store hours or independent uptake.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational reporting"
+      ],
+      "activities": [
+        "service segmentation",
+        "implementation verification"
+      ],
+      "methods": [
+        "retailer status disclosure"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "express checkout",
+        "staffed tills"
+      ],
+      "signals": [
+        "documented rollout"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2240Z-O09",
+      "source_id": "S20261220T2240Z-S06",
+      "locator": "Later operating report and 8% headline",
+      "evidence_kind": "operator-reported outcome",
+      "observation": "The later announcement reports total transaction times improved nearly 8% with both express lanes and more staffed lanes. The company reports more than 25,600 staffed lanes without exposing the checkout timing dataset.",
+      "interpretation": "The later system result is a package metric that does not isolate a kiosk, staffing, basket or case-mix effect.",
+      "limits": "Company statement, no comparison data, confidence interval or confirmed queue-time definition beyond transaction time.",
+      "context": "Grocery and retail checkout: assisted interventions, field observation and prototype iteration",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational reporting"
+      ],
+      "activities": [
+        "post-rollout reporting",
+        "metric interpretation"
+      ],
+      "methods": [
+        "operator outcome report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "express and staffed checkout"
+      ],
+      "signals": [
+        "reported success",
+        "causal uncertainty"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one retailer or other self-service provider that published per-task abandonment and assistance counts before and after a dated change, with enough detail to distinguish excluded shoppers."
+}
