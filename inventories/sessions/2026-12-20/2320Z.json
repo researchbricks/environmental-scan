@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T2320Z",
+  "scheduled_for": "2026-12-20T23:20:00Z",
+  "recorded_at": "2026-12-20T23:21:52.177Z",
+  "note_path": "rounds/ongoing/2026-12-20/2320Z.md",
+  "status": "evidence",
+  "question": "When a voluntary publishing community rejects broad deployment of structured reader feedback, which evidence, workflows and ownership actually survive?",
+  "queries": [
+    "Wikimedia English Wikipedia pending changes trial 2010 2011 consensus turned off pilot flagged revisions implemented 2012 request for comment",
+    "Wikimedia article feedback tool version 5 2013 English Wikipedia request for comment remove unused feedback 2014 research moderation Wikimedia",
+    "Wikimedia article feedback tool v5 research actionable feedback community disabled actual removal French Wikipedia feedback 2013 2014",
+    "site:en.wikipedia.org \"Article Feedback Tool\" \"Request for comment\" 2013 opt-in February consensus",
+    "Wikimedia Article Feedback Tool removed March 3 2014 dump reader feedback archive dataset articlefeedback",
+    "Halfaker Geiger Terveen Making Peripheral Participation Legitimate Reader Engagement Experiments Wikipedia article feedback DOI",
+    "site:fr.wikipedia.org outil évaluation article article feedback suppression sondage 2013 45% commentaires",
+    "\"Wikipedia Article Feedback Corpus\" \"Wulczyn\" Wikimedia article feedback 2014 dump french",
+    "\"Wikipedia Article Feedback corpus\" 1277784 used dataset article feedback helpful feedback text analysis Wikipedia",
+    "\"Wikipedia Article Feedback corpus\" used comments florin mullie taraborelli studied",
+    "ShoutWiki Brickipedia ArticleFeedbackv5 tool community active feedback September 2016 extension maintained removed Flow Structured Discussions deprecation",
+    "Brickipedia ArticleFeedbackv5 Special ArticleFeedbackv5 Brickipedia Shoutwiki T144677"
+  ],
+  "screened": [
+    {
+      "candidate": "Pending Changes trial",
+      "url": "https://www.mediawiki.org/wiki/Pending_Changes_enwiki_trial",
+      "reason": "Distinct change review workflow, not evidence about AFT5."
+    },
+    {
+      "candidate": "Older AFT ratings dump",
+      "url": "https://www.mediawiki.org/wiki/Article_feedback/Data",
+      "reason": "V4-era ratings, not corpus of V5 comments."
+    },
+    {
+      "candidate": "Original DataHub short link",
+      "url": "https://datahub.io/dataset/wikipedia-article-feedback-corpus",
+      "reason": "Redirects to generic index; archived catalogue had identifiable metadata."
+    },
+    {
+      "candidate": "Figshare direct reader",
+      "url": "https://doi.org/10.6084/m9.figshare.1277784",
+      "reason": "Failed in public reader; dataset metadata available independently of this route through archived DataHub catalogue."
+    },
+    {
+      "candidate": "Brickimedia live feedback queue and version list",
+      "url": "https://en.brickimedia.org/wiki/Special:ArticleFeedbackv5",
+      "reason": "Both routes failed in public reader; contact page only describes intended use."
+    },
+    {
+      "candidate": "Structured Discussions / Flow",
+      "url": "https://www.mediawiki.org/wiki/Structured_Discussions/Deprecation",
+      "reason": "Distinct discussion system, not evidence that AFT5 contributor needs were met or that a transfer occurred."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T2320Z-S01",
+      "key": "doi:10.1145/2441776.2441872",
+      "url": "https://mywikibiz.com/images/a/a3/Halfaker13making-preprint.pdf",
+      "title": "Making Peripheral Participation Legitimate: Reader Engagement Experiments in Wikipedia",
+      "type": "author preprint",
+      "reporter_role": "Aaron Halfaker, Oliver Keyes and Dario Taraborelli, co-developers and researchers",
+      "published": "2013",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, evaluation interface, Table 1, discussion",
+      "access_limit": "Volunteer usefulness ratings and early first-week productivity proxy; not a durable adoption test.",
+      "evidence_chain": "wikimedia-aft5-experiments",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S02",
+      "key": "https://en.wikipedia.org/wiki/Wikipedia:Requests_for_comment/Article_feedback",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Requests_for_comment/Article_feedback",
+      "title": "Requests for comment: Article feedback",
+      "type": "formal consultation closure and public discussion",
+      "reporter_role": "Volunteer editors and closing editor",
+      "published": "2013-02-28",
+      "accessed": "2026-12-20",
+      "scope_read": "Closure, original plan and sampled positions",
+      "access_limit": "Participation was self-selected; argument about article edits was a participant report.",
+      "evidence_chain": "enwiki-aft5-decision",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S03",
+      "key": "https://www.mediawiki.org/wiki/Article_feedback/status",
+      "url": "https://www.mediawiki.org/wiki/Article_feedback/status",
+      "title": "Article feedback status: monthly development records",
+      "type": "delivery team notes",
+      "reporter_role": "Wikimedia Foundation editor engagement team",
+      "published": "2013 updates",
+      "accessed": "2026-12-20",
+      "scope_read": "January to July updates",
+      "access_limit": "Self-reported deployment and constraints; not independent of final report.",
+      "evidence_chain": "wikimedia-aft5-project",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S04",
+      "key": "https://fr.wikipedia.org/wiki/Wikipédia:Le_Bistro/25_janvier_2014",
+      "url": "https://fr.wikipedia.org/wiki/Wikipédia:Le_Bistro/25_janvier_2014",
+      "title": "Le Bistro: Outil de retour des Lecteurs",
+      "type": "public consultation thread",
+      "reporter_role": "Wikimedia project lead and French-language volunteer editors",
+      "published": "2014-01-25 thread",
+      "accessed": "2026-12-20",
+      "scope_read": "Project lead’s message and sampled opt-in discussion replies",
+      "access_limit": "Selected replies, not a census or verification of actual moderation hours.",
+      "evidence_chain": "frwiki-aft5-decision",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S05",
+      "key": "https://www.mediawiki.org/wiki/Article_feedback/Version_5/Report",
+      "url": "https://www.mediawiki.org/wiki/Article_feedback/Version_5/Report",
+      "title": "Article feedback v5: retrospective and pilot results",
+      "type": "operator evaluation and withdrawal record",
+      "reporter_role": "Wikimedia Foundation project team",
+      "published": "2014-03-04 update",
+      "accessed": "2026-12-20",
+      "scope_read": "Overview, recommendation, next steps, retrospective and pilot breakdown",
+      "access_limit": "Approximate figures and operational categories, not audited edit outcomes or a uniform usefulness scale.",
+      "evidence_chain": "wikimedia-aft5-project",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S06",
+      "key": "doi:10.6084/m9.figshare.1277784",
+      "url": "https://api.old.datahub.io/en/dataset/wikipedia-article-feedback-corpus",
+      "title": "Wikipedia Article Feedback corpus",
+      "type": "public data catalogue deposit",
+      "reporter_role": "Fabrice Florin and Wikimedia research/data custodians",
+      "published": "2014-12-23",
+      "accessed": "2026-12-20",
+      "scope_read": "Catalogue description, scope, exclusion policy and named files",
+      "access_limit": "Old endpoint returns metadata; payloads not downloaded. Direct Figshare reader failed. DOI announcement supports identity, not independent evidence.",
+      "evidence_chain": "wikimedia-aft5-research-archive",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S07",
+      "key": "https://phabricator.wikimedia.org/T59185",
+      "url": "https://phabricator.wikimedia.org/T59185",
+      "title": "T59185: Archive and drop all article feedback related tables",
+      "type": "resolved operations record",
+      "reporter_role": "Wikimedia operations and data team",
+      "published": "2016-08-12 closure",
+      "accessed": "2026-12-20",
+      "scope_read": "March 2016 discussion and August operations timeline",
+      "access_limit": "Confirms operational action, not final disposition of every temporary copy.",
+      "evidence_chain": "wikimedia-aft5-retirement-operations",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T2320Z-S08",
+      "key": "https://phabricator.wikimedia.org/T144677",
+      "url": "https://phabricator.wikimedia.org/T144677",
+      "title": "T144677: Extension review permission for a downstream maintainer",
+      "type": "resolved maintainer request",
+      "reporter_role": "Downstream maintainer and repository administrator",
+      "published": "2016-09-10 closure",
+      "accessed": "2026-12-20",
+      "scope_read": "Request, review discussion and closure",
+      "access_limit": "Actual historical reuse is maintainer-reported with concrete production fixes; current deployment could not be verified.",
+      "evidence_chain": "brickimedia-aft5-continuation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T2320Z-O01",
+      "source_id": "S20261220T2320Z-S01",
+      "locator": "Methods, Feedback utility and Table 1",
+      "evidence_kind": "field experimental result",
+      "observation": "Three live experiments used the same random 0.6% article sample with readers assigned to variants and rebucketed between experiments. Prominent links raised submission volume; the investigators did not detect a significant overall change in usefulness with link increased prominence. Raters saw the article version at the time of submission, but not the experimental condition.",
+      "interpretation": "Contextualized review is measurable without assuming that more posts imply less useful posts.",
+      "limits": "Useful meant a recruited editor could imagine acting. It did not mean an edit was subsequently made.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field experiments"
+      ],
+      "activities": [
+        "feedback elicitation",
+        "evidence rating"
+      ],
+      "methods": [
+        "random assignment",
+        "masked rating"
+      ],
+      "frameworks_or_combinations": [
+        "legitimate peripheral participation"
+      ],
+      "tools": [
+        "version-aware feedback preview"
+      ],
+      "signals": [
+        "rating separate from use"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2320Z-O02",
+      "source_id": "S20261220T2320Z-S01",
+      "locator": "Table 1 and discussion",
+      "evidence_kind": "field experimental result",
+      "observation": "New editors whose first edit came through a direct invitation were less likely to contribute productively during their first week; showing a feedback interface did not produce an observed change in conversion through normal edit routes.",
+      "interpretation": "Different facilitation paths can change the contributors who show up and how outcomes should be counted.",
+      "limits": "First-week productivity is a proxy; comparisons by route do not isolate long-term learning or cost.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field experiments"
+      ],
+      "activities": [
+        "onboarding",
+        "editor conversion"
+      ],
+      "methods": [
+        "log data comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Article Feedback Tool v5"
+      ],
+      "signals": [
+        "task route matters"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2320Z-O03",
+      "source_id": "S20261220T2320Z-S02",
+      "locator": "Closure; Background; Discussion near end",
+      "evidence_kind": "documented governance decision",
+      "observation": "The proposed sitewide March rollout was declined. The closing editor considered minority support sufficient for smaller experiments only if this group could manage them without the wider community. In the archived discussion one participant reported bringing feedback into a content argument that ultimately did not retain the disputed material.",
+      "interpretation": "Using comments in deliberation does not establish that the recommendation prevailed. Capacity for running a pilot was itself a decision criterion.",
+      "limits": "Not representative of all readers; the reported edit outcome was not separately traced to a version.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community consultation"
+      ],
+      "activities": [
+        "deliberation",
+        "scope reduction"
+      ],
+      "methods": [
+        "request for comment",
+        "closure review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public wiki archive"
+      ],
+      "signals": [
+        "actual rejection",
+        "minority pathway"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2320Z-O04",
+      "source_id": "S20261220T2320Z-S03",
+      "locator": "2013 March, April and June updates",
+      "evidence_kind": "documented rollout change",
+      "observation": "A temporary English shutdown was attributed to caching; in April the team reported redeploying with English editors opting in per article. The June update records about 40,000 French pilot articles and a German community decision not to adopt.",
+      "interpretation": "An observed interruption, a smaller opt-in reactivation and a governance rejection should be logged as distinct states even when the interface is absent.",
+      "limits": "No article-by-article deployment events or actual reviewer times verified.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product experimentation"
+      ],
+      "activities": [
+        "delivery",
+        "opt-in pilot"
+      ],
+      "methods": [
+        "release-log comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MediaWiki Article Feedback Tool"
+      ],
+      "signals": [
+        "changed rollout",
+        "different local choices"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2320Z-O05",
+      "source_id": "S20261220T2320Z-S04",
+      "locator": "Outil de retour des Lecteurs; limited-use replies",
+      "evidence_kind": "reported experience and proposed workflow",
+      "observation": "The project lead said losing wider support and ending development had affected the French pilot; some editors wanted specific projects or articles to use feedback with someone explicitly monitoring it, and one proposed easier transfer to talk pages. A contributor noted occasional useful comments but that existing talk pages did not suit all readers.",
+      "interpretation": "Threshold, responsible recipient and familiar publication workflow mattered independently of whether comments could be collected.",
+      "limits": "Suggestions and reported experiences; the selected reply threads do not establish which handoffs were actually implemented.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "community consultation"
+      ],
+      "activities": [
+        "moderation",
+        "handoff"
+      ],
+      "methods": [
+        "open discussion",
+        "sampled replies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "article discussion pages",
+        "AFT5"
+      ],
+      "signals": [
+        "organizational barrier",
+        "proposed custodian"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2320Z-O06",
+      "source_id": "S20261220T2320Z-S05",
+      "locator": "Pilot results, English and French",
+      "evidence_kind": "operator-reported operational tallies",
+      "observation": "The English pilot reported 672,000 text comments plus about 259,000 posts without comments, around 65,000 comments featured or resolved and 560,000 posts unreviewed. French figures were reported separately. The English scale later fell to 3,677 opt-in articles at the report’s snapshot.",
+      "interpretation": "A large capture channel is not a traceable use channel. Keep submission, text, unreviewed and status denominators separate.",
+      "limits": "The report mixes posts and comments across categories and gives rounded counts. Featured or resolved cannot be translated into verified edits.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "pilot evaluation"
+      ],
+      "activities": [
+        "feedback review",
+        "monitoring"
+      ],
+      "methods": [
+        "administrative counts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "feedback queue"
+      ],
+      "signals": [
+        "unreviewed backlog",
+        "status denominator"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T2320Z-O07",
+      "source_id": "S20261220T2320Z-S05",
+      "locator": "Recommendation; transition period; removal update",
+      "evidence_kind": "documented retirement",
+      "observation": "The Foundation reported removing AFT5 from English and French Wikipedias on March 3, 2014 after the retrospective discussed moderator work, development and performance. Editors were to get a transition period to copy selected feedback to article talk pages; Flow was proposed as another route.",
+      "interpretation": "The decision retired the channel, not necessarily every item. The transition and the substitute have their own adoption questions.",
+      "limits": "The report does not count how many items were moved, show why one was moved, or demonstrate that Flow replaced AFT5 for the same readers.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product retrospective"
+      ],
+      "activities": [
+        "retirement",
+        "handoff planning"
+      ],
+      "methods": [
+        "team retrospective",
+        "cross-pilot comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "talk pages",
+        "Flow"
+      ],
+      "signals": [
+        "abandoned software",
+        "proposed transfer"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T2320Z-O08",
+      "source_id": "S20261220T2320Z-S06",
+      "locator": "Dataset description and resources",
+      "evidence_kind": "release record",
+      "observation": "The deposited catalogue identifies 1,549,842 reported pilot messages across three languages and lists language-specific resources. It explicitly excludes messages deleted or withheld via oversight by the pilot’s end.",
+      "interpretation": "A bounded research deposit can survive a platform shutdown while retaining documented omissions.",
+      "limits": "No message data examined; count not independently reconciled against the report, nor any later scholarly reanalysis verified.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "research_types": [
+        "research data preservation"
+      ],
+      "activities": [
+        "release",
+        "data curation"
+      ],
+      "methods": [
+        "public metadata inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataHub catalogue",
+        "CSV"
+      ],
+      "signals": [
+        "archived subset",
+        "exclusions"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2320Z-O09",
+      "source_id": "S20261220T2320Z-S07",
+      "locator": "March 21 discussion; Aug 12 activity and resolution",
+      "evidence_kind": "documented operations follow-through",
+      "observation": "Staff separated the already published data from production tables and temporary recovery copies. In August 2016 the operations log records table removal after archiving across hosts and the assigned operator closed the task.",
+      "interpretation": "Verify production deletion and public archive release separately. Neither on its own specifies long-term disposition of restricted copies.",
+      "limits": "No verification of later backup retention, policy compliance or external download/use.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational documentation"
+      ],
+      "activities": [
+        "decommissioning",
+        "preservation"
+      ],
+      "methods": [
+        "public issue and closure review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Phabricator"
+      ],
+      "signals": [
+        "verified operation",
+        "bounded custody"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T2320Z-O10",
+      "source_id": "S20261220T2320Z-S08",
+      "locator": "Description and September 10 closure",
+      "evidence_kind": "reported downstream deployment with verified governance action",
+      "observation": "A Brickimedia maintainer reported the tool was still in use, identified already-submitted fixes for downstream production issues and requested review authority. The repo administrator marked the request done after discussion about sole-maintainer self-review.",
+      "interpretation": "One narrower community retained the software and needed real stewardship authority, while Wikimedia had already withdrawn it.",
+      "limits": "No comparable load, reviews completed, protected time, current instance health or re-use of the original corpus established.",
+      "context": "Volunteer online publishing: feedback, triage, rollout decisions and archive custody",
+      "regions": [
+        "Online multilingual community"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "maintenance case"
+      ],
+      "activities": [
+        "tool reuse",
+        "stewardship"
+      ],
+      "methods": [
+        "issue timeline inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Article Feedback Tool v5",
+        "Phabricator"
+      ],
+      "signals": [
+        "downstream use",
+        "review capacity"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a status-marked comment matched to a later article revision and an editor’s reason for using or rejecting it; also look for a receiving community that measured triage time after adoption."
+}
