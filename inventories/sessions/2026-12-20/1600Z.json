@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1600Z",
+  "scheduled_for": "2026-12-20T16:00:00Z",
+  "recorded_at": "2026-12-20T16:02:46.819Z",
+  "note_path": "rounds/ongoing/2026-12-20/1600Z.md",
+  "status": "evidence",
+  "question": "What exactly happens to two different resident accessibility requests in Helsinki’s participatory budget and how precise is the explanation for not implementing them?",
+  "queries": [
+    "site:paris.fr budget participatif proposition non recevable motif données étude habitants réalisés fiche projet besoin étude reports",
+    "site:decidim.barcelona pressupostos participatius rebutjada motiu proposta barri acceptada estudi observació veïns document evaluació",
+    "participatory budgeting published ineligible reasons project proposal official results accessibility research evaluate scope city participatory budgeting",
+    "site:decidim.barcelona \"No és viable\" pressupostos participatius proposta accessibilitat passo 2025",
+    "site:tartu.ee kaasav eelarve \"ei pääsenud\" 2025 ideed eksperdid põhjus hääletusele",
+    "site:tartu.ee kaasav eelarve 2025 \"ei\" ideed eksperthinnang 2025 2026 Tartu projektid",
+    "site:omastadi.hel.fi ehdotus ei etene perustelut Helsinki OmaStadi esteettömyys 2024",
+    "site:omastadi.hel.fi suunnitelmat \"ei etene\" esteettömyys OmaStadi Helsinki 2024",
+    "site:omastadi.hel.fi \"Hylätty\" \"jo\" \"esteetön\" ehdotus OmaStadi 2024 ei etene",
+    "site:hel.fi Helsinki Service Map Accessibility route accessible outdoor routes accessibility journey planner palvelukartta esteettömät ulkoilureitit",
+    "site:omastadi.hel.fi \"Saavutettavuuden parantaminen Uutelassa\" toteutus 3006 seuranta 2026",
+    "site:paatokset.hel.fi OmaStadi 3209 päätös 2025 2026 pormestari hyväksytyt hylätyt"
+  ],
+  "screened": [
+    {
+      "candidate": "Paris, Barcelona and Tartu portals",
+      "reason": "Search candidates; Helsinki furnished named reasons and version linkage within the slot."
+    },
+    {
+      "candidate": "Earlier Helsinki accessible fishing case 1809",
+      "reason": "Separate voting cycle with similar insufficient-votes outcome; not counted as another result."
+    },
+    {
+      "candidate": "Island proposal 3955 and ballot 2798",
+      "reason": "Another post-merge non-winner; a similarly named implemented 2025 route would not verify this proposal. Not counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1600Z-S01",
+      "key": "https://paatokset.hel.fi/fi/asia/hel-2026-000197/b8dc29cc-4fcd-4e3c-b15f-0c3df879323a",
+      "url": "https://paatokset.hel.fi/fi/asia/hel-2026-000197/b8dc29cc-4fcd-4e3c-b15f-0c3df879323a",
+      "title": "Helsinki mayor’s 2025–26 OmaStadi ballot eligibility decision",
+      "type": "municipal decision",
+      "reporter_role": "Helsinki mayor and executive office",
+      "published": "2026-02-11",
+      "accessed": "2026-12-20",
+      "scope_read": "Decision and list methodology for approved, merged and excluded submissions",
+      "access_limit": "Counts are units at different stages; does not show participant experience.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S02",
+      "key": "https://ahjojulkaisu.hel.fi/3892B467-5FE1-C805-BD88-9C1D86F00000.pdf",
+      "url": "https://ahjojulkaisu.hel.fi/3892B467-5FE1-C805-BD88-9C1D86F00000.pdf",
+      "title": "Annex 3: proposals not advanced to the OmaStadi vote",
+      "type": "decision appendix",
+      "reporter_role": "Helsinki executive office",
+      "published": "2026-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Rejection row 3209 on PDF p.21",
+      "access_limit": "Broad reason category; detailed reason on proposal page.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S03",
+      "key": "https://ahjojulkaisu.hel.fi/179C34FF-5509-C4EA-9603-9C1D82F00000.pdf",
+      "url": "https://ahjojulkaisu.hel.fi/179C34FF-5509-C4EA-9603-9C1D82F00000.pdf",
+      "title": "Annex 2: proposals advanced to the OmaStadi vote",
+      "type": "decision appendix",
+      "reporter_role": "Helsinki executive office",
+      "published": "2026-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Row 3855 on PDF p.5",
+      "access_limit": "Ballot admission and cost estimate, not funds spent or implementation.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S04",
+      "key": "https://omastadi.hel.fi/processes/osbu-2025/f/192/plans/3209",
+      "url": "https://omastadi.hel.fi/processes/osbu-2025/f/192/plans/3209?component_id=192&locale=fi&order=random&page=19&participatory_process_slug=osbu-2025&random_seed=-0.11122047010918457",
+      "title": "Esteetön reittiopas kaupungissa liikkumiseen, proposal 3209",
+      "type": "resident proposal and official response",
+      "reporter_role": "Resident proposal, City of Helsinki decision explanation",
+      "published": "2025-09-25",
+      "accessed": "2026-12-20",
+      "scope_read": "Published proposal, rejection and quoted substitute service",
+      "access_limit": "Clean address was not readable in browser reader; indexed variant worked. Proposal date is not rejection date; no recorded reply from proposer.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S05",
+      "key": "https://www.hel.fi/en/news/availability-of-accessibility-information-on-outdoor-routes-improved",
+      "url": "https://www.hel.fi/en/news/availability-of-accessibility-information-on-outdoor-routes-improved",
+      "title": "Availability of accessibility information on outdoor routes improved",
+      "type": "program implementation notice",
+      "reporter_role": "City of Helsinki, Service Map and outdoor routes team",
+      "published": "2025-11-11",
+      "accessed": "2026-12-20",
+      "scope_read": "Mapped route counts, field collection, source register and publication channels",
+      "access_limit": "No verified match to every feature of proposal, no field access test or before/after use.",
+      "evidence_chain": "finland-helsinki-service-map-outdoors",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S06",
+      "key": "https://kaupunkialustana.hel.fi/en/accessibility-statement-of-the-service-map/",
+      "url": "https://kaupunkialustana.hel.fi/en/accessibility-statement-of-the-service-map/",
+      "title": "Accessibility statement of the Service Map",
+      "type": "operator statement summarizing audit",
+      "reporter_role": "Helsinki City Executive Office",
+      "published": "2026-01",
+      "accessed": "2026-12-20",
+      "scope_read": "Map view limitation and dated audit note",
+      "access_limit": "Audit statement prepared/reviewed November 2024; page publication date January 2026. Did not inspect audit or retest live current behavior.",
+      "evidence_chain": "finland-helsinki-service-map-outdoors",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S07",
+      "key": "https://omastadi.hel.fi/processes/osbu-2025/f/192/plans/3855",
+      "url": "https://omastadi.hel.fi/processes/osbu-2025/f/192/plans/3855",
+      "title": "Saavutettavuuden parantaminen Uutelassa, proposal 3855",
+      "type": "public proposal",
+      "reporter_role": "Resident submission in city register",
+      "published": "2025-10-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Original physical access requests and link to ballot ID 3006",
+      "access_limit": "Participant targets and hoped-for benefit are assertions; no site test.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S08",
+      "key": "https://omastadi.hel.fi/processes/osbu-2025/f/193/budgets/29/projects/3006",
+      "url": "https://omastadi.hel.fi/processes/osbu-2025/f/193/budgets/29/projects/3006",
+      "title": "Improved accessibility in Uutela, ballot project 3006",
+      "type": "ballot result",
+      "reporter_role": "Helsinki OmaStadi staff",
+      "published": "2026",
+      "accessed": "2026-12-20",
+      "scope_read": "Parent submission link, cost band, voting total and disposition",
+      "access_limit": "Not implemented through this ballot; does not show availability of separate budgets or whether issue persisted.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1600Z-S09",
+      "key": "https://paatokset.hel.fi/en/case/hel-2026-000197",
+      "url": "https://paatokset.hel.fi/en/case/hel-2026-000197",
+      "title": "Helsinki mayor §10: one OmaStadi proposal changes district",
+      "type": "municipal corrective decision",
+      "reporter_role": "Helsinki mayor and executive office",
+      "published": "2026-03-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Rationale, proposal ID and transfer from West to South, publication 11 March",
+      "access_limit": "Does not identify who detected the error or supply a before/after outcome.",
+      "evidence_chain": "finland-helsinki-omastadi-2025-26-access",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1600Z-O01",
+      "source_id": "S20261220T1600Z-S01",
+      "locator": "Approved and excluded proposals, annex structure",
+      "evidence_kind": "formal disposition sequence",
+      "observation": "Mayor decision records 1,050 accepted original proposals, 640 ballot items after merging, and 711 rejected from the vote. The approved and rejected lists record different information, with a more detailed rejection reason available on the platform.",
+      "interpretation": "Counts at different stages have different units, and accepted does not mean voted in or built.",
+      "limits": "No individual assessment deliberations or validation of who could participate.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "stage-specific units"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OmaStadi"
+      ],
+      "signals": [
+        "stage-specific units"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1600Z-O02",
+      "source_id": "S20261220T1600Z-S02",
+      "locator": "Annex 3 p.21, proposal 3209",
+      "evidence_kind": "formal coded rejection",
+      "observation": "The council annex codes the accessible-route guide as already in City plans. The proposal page identifies the Service Map as the specific alternative.",
+      "interpretation": "Code and free-text reason are distinguishable, linkable records.",
+      "limits": "Not a validation of exact feature parity or the project’s priority outside the ballot.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "coded rejection"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OmaStadi"
+      ],
+      "signals": [
+        "coded rejection"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1600Z-O03",
+      "source_id": "S20261220T1600Z-S04",
+      "locator": "Proposal and response 3209",
+      "evidence_kind": "resident request and explicit response",
+      "observation": "The proposer asks for a guide to accessible travel around the city, online and possibly in print at service points. City staff exclude it before voting, citing mapped accessible outdoor routes in the Service Map and planned broader mapping.",
+      "interpretation": "A cited substitute is narrower on its face than a general travel brief; this does not establish a remaining validated need or project failure.",
+      "limits": "No confirmation of printed guides, end-to-end accessible navigation or proposer satisfaction.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "scope mismatch"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OmaStadi"
+      ],
+      "signals": [
+        "scope mismatch"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1600Z-O04",
+      "source_id": "S20261220T1600Z-S05",
+      "locator": "11 November 2025 city report",
+      "evidence_kind": "documented alternative implementation",
+      "observation": "The City reports recording accessibility on 14 nature trails and 11 marked trails during summer 2025, plus eight observation structures, distributing data through one official register to the map and outdoor site. It notes no winter maintenance.",
+      "interpretation": "Evidence of mapped routes supports the recipient’s claim of some available data, not citywide completeness, seasonal usability or a response caused by this submission.",
+      "limits": "Outreach article, not route-level verification or a measured navigation outcome.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "documented partial coverage"
+      ],
+      "methods": [
+        "field accessibility inventory"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Helsinki Service Map"
+      ],
+      "signals": [
+        "documented partial coverage"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1600Z-O05",
+      "source_id": "S20261220T1600Z-S06",
+      "locator": "Map view and statement dates",
+      "evidence_kind": "reported access limitation",
+      "observation": "The operator’s published statement says the map view itself is visual-only while service-point locations have text alternatives; it cites third-party assessment and dates its review November 2024.",
+      "interpretation": "Information about physical accessibility and accessibility of the interface that communicates it are different.",
+      "limits": "A dated statement is not current assistive-technology testing or proof a particular route cannot be consulted.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "interface versus physical access"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Helsinki Service Map"
+      ],
+      "signals": [
+        "interface versus physical access"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1600Z-O06",
+      "source_id": "S20261220T1600Z-S03",
+      "locator": "Annex 2 p.5, original ID 3855",
+      "evidence_kind": "formal admission",
+      "observation": "The ballot appendix admits the Uutela physical-access proposal at an estimated €125,000. Original record asks for rest points, wider boardwalks and accessible picnic and parking facilities.",
+      "interpretation": "Unlike the route guide, this sought physical improvements and advanced to the choice stage.",
+      "limits": "No construction or actual access assessment is implied by admission.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "ballot admission"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OmaStadi"
+      ],
+      "signals": [
+        "ballot admission"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1600Z-O07",
+      "source_id": "S20261220T1600Z-S08",
+      "locator": "Uutela 3006 and linked 3855",
+      "evidence_kind": "reported ballot outcome",
+      "observation": "The linked Uutela ballot item records 88 votes and says it did not advance to implementation due to insufficient votes. The key physical requests still appear in the ballot description.",
+      "interpretation": "This is a loss at voting, not an eligibility rejection or evidence the need was absent.",
+      "limits": "No participation denominator specifically for affected groups, and no search for general municipal spending on these works.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "ballot non-implementation"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OmaStadi"
+      ],
+      "signals": [
+        "ballot non-implementation"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1600Z-O08",
+      "source_id": "S20261220T1600Z-S09",
+      "locator": "9 March corrective decision §10, original ID 2744",
+      "evidence_kind": "formal process correction",
+      "observation": "The mayor amended the earlier ballot decision after an erroneous proposal district assignment was found; Hietaniemi beach seating and clock moved from the West district to the South.",
+      "interpretation": "An administrative location error was addressed after assessment, with project identity retained.",
+      "limits": "Detection source, effect on voting and delivery not attributed here.",
+      "context": "Helsinki participatory budgeting and municipal accessibility information",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "Finnish"
+      ],
+      "research_types": [
+        "civic participation",
+        "municipal accessibility documentation"
+      ],
+      "activities": [
+        "metadata correction"
+      ],
+      "methods": [
+        "proposal-to-decision record comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OmaStadi"
+      ],
+      "signals": [
+        "metadata correction"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek a recipient or resident account testing whether the cited existing service actually covers the task, especially for print or end-to-end access, without assuming the difference requires a new tool."
+}
