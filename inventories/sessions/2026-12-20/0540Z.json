@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0540Z",
+  "scheduled_for": "2026-12-20T05:40:00Z",
+  "recorded_at": "2026-12-20T05:40:47.081Z",
+  "note_path": "rounds/ongoing/2026-12-20/0540Z.md",
+  "status": "evidence",
+  "question": "When self-help gives way to human assistance, what evidence separates reformulating the problem, attempting a fix and achieving a durable resolution?",
+  "queries": [
+    "public library technology help troubleshooting user sought help abandoned task digital support ethnographic academic librarian observations episodes",
+    "public library digital help staff observed patrons troubleshooting digital tasks workarounds abandonment ethnographic digital inclusion diaries",
+    "library public computer help observed patron questions digital access research field notes user error getting help turn away",
+    "library digital problem solving Castek observed ethnographic patrons print task abandoned digital problem solving research report libraries pdx Castek",
+    "\"The Practical Indispensability of Articulation Work\" Crabtree DOI 2006",
+    "\"the work of digital inclusion\" 2735357 resume repeated library authors method interviews",
+    "site:tandfonline.com/doi/full/10.1080/1369118X.2026.2735357 \"résumé\" digital inclusion community workers authors library"
+  ],
+  "screened": [
+    {
+      "candidate": "Castek et al., Digital Problem Solving Toolkit",
+      "url": "https://pdxscholar.library.pdx.edu/digital_equity_toolkit/1/",
+      "reason": "Useful observation protocol but designed assessment tasks do not by themselves establish ordinary help trajectories."
+    },
+    {
+      "candidate": "Questions People Ask in NSW Public Libraries",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/24750158.2026.2689215",
+      "reason": "Potential next comparator on coded closure; not used without checking what the tags measure."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0540Z-S01",
+      "key": "https://people.cs.nott.ac.uk/pszaxc/work/CSCW06.pdf",
+      "url": "https://people.cs.nott.ac.uk/pszaxc/work/CSCW06.pdf",
+      "title": "The Practical Indispensability of Articulation Work to Immediate and Remote Help-giving",
+      "type": "conference paper",
+      "reporter_role": "Andy Crabtree, Jacki O’Neill, Peter Tolmie, Stefania Castellani, Tommaso Colombino and Antonietta Grasso; ethnographic researchers",
+      "published": "2006-11",
+      "accessed": "2026-12-20",
+      "scope_read": "Open authors' paper; library help extracts 1–3 and service call extracts including 6; comparison between remote and co-located access",
+      "access_limit": "Selected interaction excerpts, no completion follow-up or frequency estimates",
+      "evidence_chain": "crabtree-2006-immediate-remote-help",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0540Z-S02",
+      "key": "doi:10.1080/1369118x.2026.2735357",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/1369118X.2026.2735357",
+      "title": "The work of digital inclusion: exposing the digital labour of community workers fostering digital participation",
+      "type": "journal article",
+      "reporter_role": "Peta Mitchell, Amber Marshall and Kim Osman; fieldwork and interview researchers",
+      "published": "2026-09-18",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher full-text sections: Australian fieldwork, recruitment and examples of community support, including repeated résumé work",
+      "access_limit": "One outer-urban community in this paper, purposive sampling, not linked to transaction or hiring longitudinal records",
+      "evidence_chain": "mitchell-marshall-osman-2026-digital-inclusion-work",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0540Z-O01",
+      "source_id": "S20261220T0540Z-S01",
+      "locator": "§2, fieldwork extracts 1–3",
+      "evidence_kind": "observed behavior",
+      "observation": "The librarian and users changed from a title search to a serial search, rejected one suggested catalogue item as not what they sought and moved to the reference shelves. The librarian later described a more specific topic to a coworker.",
+      "interpretation": "A familiar term in the opening request may stand for an unstated substantive need; the helpful classification emerges during the encounter.",
+      "limits": "Selected transcript; the final subject is the librarian's report and the users' ultimate retrieval or use is not verified.",
+      "context": "University library help desk",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ethnography",
+        "work-practice research"
+      ],
+      "activities": [
+        "seeking help",
+        "clarifying user intent",
+        "documenting handoffs"
+      ],
+      "methods": [
+        "naturalistic observation",
+        "interaction analysis"
+      ],
+      "frameworks_or_combinations": [
+        "ethnographic observation + interaction sequence analysis"
+      ],
+      "tools": [
+        "shared catalogue",
+        "shelf browse"
+      ],
+      "signals": [
+        "reformulated query",
+        "rejected candidate"
+      ],
+      "technology_maturity": "in-service setting",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0540Z-O02",
+      "source_id": "S20261220T0540Z-S01",
+      "locator": "§3, fieldwork extract 6 and §3.1",
+      "evidence_kind": "observed behavior",
+      "observation": "In a remote equipment-support example, the caller performed checks at the helper's direction and described the results. A remedy was tried unsuccessfully and an engineer was called out.",
+      "interpretation": "Instructions delivered, observation relayed and issue resolved are different states; a handoff preserves partial progress without claiming success.",
+      "limits": "Selected episode; no account of what happened after dispatch or general comparison of resolution rates.",
+      "context": "Remote print-service call centre, not security testing",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ethnography",
+        "work-practice research"
+      ],
+      "activities": [
+        "seeking help",
+        "clarifying user intent",
+        "documenting handoffs"
+      ],
+      "methods": [
+        "call excerpt analysis",
+        "case comparison"
+      ],
+      "frameworks_or_combinations": [
+        "ethnographic observation + interaction sequence analysis"
+      ],
+      "tools": [
+        "phone",
+        "staff-side knowledge base"
+      ],
+      "signals": [
+        "attempted fix",
+        "referral",
+        "unverified outcome"
+      ],
+      "technology_maturity": "in-service setting",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0540Z-O03",
+      "source_id": "S20261220T0540Z-S02",
+      "locator": "Context of the study and repeated résumé example",
+      "evidence_kind": "reported experience",
+      "observation": "Community workers reported helping recreate a résumé for repeat job applications when the person lacked a device or durable place to keep the previous version.",
+      "interpretation": "A one-off task can appear resolved while the output is unavailable for reuse, shifting work to later support encounters.",
+      "limits": "Reported example in one community, not an individually linked log or count of repetitions; no application or hiring result.",
+      "context": "Community digital inclusion support in an outer-urban Australian site",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ethnography",
+        "work-practice research"
+      ],
+      "activities": [
+        "seeking help",
+        "clarifying user intent",
+        "documenting handoffs"
+      ],
+      "methods": [
+        "interviews",
+        "workshops"
+      ],
+      "frameworks_or_combinations": [
+        "interviews + community workshops"
+      ],
+      "tools": [
+        "résumés",
+        "device and storage access"
+      ],
+      "signals": [
+        "repeated work",
+        "reuse barrier"
+      ],
+      "technology_maturity": "in-service setting",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate to handover in a different profession; seek a verified example where completion recorded by the sender diverged from later reuse by a recipient."
+}
