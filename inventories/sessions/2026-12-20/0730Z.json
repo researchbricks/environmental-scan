@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0730Z",
+  "scheduled_for": "2026-12-20T07:30:00Z",
+  "recorded_at": "2026-12-20T07:31:21.882Z",
+  "note_path": "rounds/ongoing/2026-12-20/0730Z.md",
+  "status": "evidence",
+  "question": "What happens when a team routinely returns diary summaries to participants, and what evidence links the process to a concrete change in work?",
+  "queries": [
+    "university extension sistematización bitácoras registros devolución taller cambios propuesta equipo decisiones Argentina \"registros\" \"decidimos\"",
+    "sistematización de experiencias \"bitácora\" \"cambios\" \"decidimos\" taller equipo investigación acción uso de registros latinoamerica",
+    "participatory action research diary entries team meeting changed design specifically diary feedback log change method study",
+    "\"Ethnographic process evaluation in primary care\" implementation diaries bullet point weekly changed format title DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "South African cooperative inquiry diary case",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6263095/",
+      "reason": "Reports group validation and planning, but this pass prioritized studies specifying a diary-linked change or a visible instrument revision."
+    },
+    {
+      "candidate": "EENET Learning from Difference guide",
+      "reason": "Useful practical framing; not counted as primary verification of the selected project outcomes."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0730Z-S01",
+      "key": "doi:10.1007/s11625-023-01317-0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10113976/",
+      "title": "From reflection diaries to practical guidance for transdisciplinary research: learnings from a Kenyan air pollution project",
+      "type": "journal article",
+      "reporter_role": "Heather D. Price and colleagues, project partners and participant investigators",
+      "published": "2023-04-19",
+      "accessed": "2026-12-20",
+      "scope_read": "Public full-text methods on data collection, team feedback, coding and participation limits; availability and recommendations",
+      "access_limit": "Private diary entries unavailable; not a controlled comparison or entry-to-decision ledger",
+      "evidence_chain": "price-2023-nairobi-team-reflection",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0730Z-S02",
+      "key": "doi:10.1186/s12913-014-0607-0",
+      "url": "https://link.springer.com/article/10.1186/s12913-014-0607-0",
+      "title": "Ethnographic process evaluation in primary care: explaining the complexity of implementation",
+      "type": "journal article",
+      "reporter_role": "Arwen E. Bunce and colleagues, implementation and evaluation researchers",
+      "published": "2014",
+      "accessed": "2026-12-20",
+      "scope_read": "Public full-text sections Weekly diaries and complementary ethnographic methods; role of clinic coordinators and examples of feedback/change",
+      "access_limit": "First-party descriptive methods; no controlled measurement of the effect of format versus feedback, no personal data retrieved",
+      "evidence_chain": "bunce-2014-primary-care-ethnographic-diary",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0730Z-O01",
+      "source_id": "S20261220T0730Z-S01",
+      "locator": "Data collection: reflection diaries",
+      "evidence_kind": "reported project change",
+      "observation": "The team returned anonymized diary summaries in monthly meetings. The paper links that process to added meetings, extra support for mini-projects and practical arrangements in workshops.",
+      "interpretation": "A documented channel for reflecting and acting offers more evidence of use than mere availability of a shared form.",
+      "limits": "No item-level trail from one entry to the final action; the authors were team members and no independent estimate isolates the diary contribution.",
+      "context": "Nairobi air-pollution project with academic and community collaborators",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "process evaluation",
+        "participatory action and reflection"
+      ],
+      "activities": [
+        "eliciting reflection",
+        "bringing evidence back to a team"
+      ],
+      "methods": [
+        "solicited diaries",
+        "meeting summaries"
+      ],
+      "frameworks_or_combinations": [
+        "formative reflection + monthly review + later deductive coding"
+      ],
+      "tools": [
+        "mobile form",
+        "anonymized digest"
+      ],
+      "signals": [
+        "reported downstream change",
+        "confidential feedback"
+      ],
+      "technology_maturity": "in-use practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T0730Z-O02",
+      "source_id": "S20261220T0730Z-S01",
+      "locator": "Data collection and later data analysis; data availability",
+      "evidence_kind": "reported participation and analysis",
+      "observation": "Diary completion became uneven and declined over time. Later analysis used two coders, and authors supplemented gaps with their own recollections; the paper notes that the authors contributing to writing were predominantly European-background.",
+      "interpretation": "A later analytic record may combine unequal diary participation and a differently composed author group. Consent-preserving non-release is a separate issue from evidence provenance.",
+      "limits": "No diary corpus released. Do not equate missing diaries with positive or negative views, or infer motives from participation imbalance.",
+      "context": "Same project, retrospective evaluation and writing",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "process evaluation",
+        "participatory action and reflection"
+      ],
+      "activities": [
+        "eliciting reflection",
+        "bringing evidence back to a team"
+      ],
+      "methods": [
+        "deductive coding",
+        "team comparison",
+        "reflexive reporting"
+      ],
+      "frameworks_or_combinations": [
+        "formative reflection + monthly review + later deductive coding"
+      ],
+      "tools": [
+        "forms",
+        "spreadsheet",
+        "NVivo"
+      ],
+      "signals": [
+        "participation attrition",
+        "supplementary recollection",
+        "uneven representation"
+      ],
+      "technology_maturity": "in-use practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T0730Z-O03",
+      "source_id": "S20261220T0730Z-S02",
+      "locator": "Weekly diaries, original and revised format; returned questions",
+      "evidence_kind": "reported method revision",
+      "observation": "After the original five-box diary often produced little or nothing to report, the team redesigned it and made diary work iterative. An ethnographer returned collated entries and follow-up questions; accounts became richer and the authors link emerging issues to changes in clinic communications.",
+      "interpretation": "The instrument and relationship changed together. Richer entries cannot be attributed to removing boxes by itself.",
+      "limits": "First-party process comparison, no matched controls or documented proof that the communication changes improved downstream outcomes.",
+      "context": "Clinic implementation study, evaluation workflow only",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "process evaluation",
+        "participatory action and reflection"
+      ],
+      "activities": [
+        "eliciting reflection",
+        "bringing evidence back to a team"
+      ],
+      "methods": [
+        "weekly diaries",
+        "member clarification",
+        "comparative field accounts"
+      ],
+      "frameworks_or_combinations": [
+        "site diaries + two-way clarification + process evaluation"
+      ],
+      "tools": [
+        "structured and revised forms",
+        "annotated monthly return"
+      ],
+      "signals": [
+        "instrument revision",
+        "two-way interpretation",
+        "reported communication change"
+      ],
+      "technology_maturity": "in-use practice",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a trace with dated diary concern, the team's response, agreed action, and a later check of what changed, while allowing confidential source content to remain private."
+}
