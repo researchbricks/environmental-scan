@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0110Z",
+  "scheduled_for": "2026-12-20T01:10:00Z",
+  "recorded_at": "2026-12-20T01:10:49.077Z",
+  "note_path": "rounds/ongoing/2026-12-20/0110Z.md",
+  "status": "evidence",
+  "question": "What can a service audit recover when a public closure status overstates or predates the action taken?",
+  "queries": [
+    "audit 311 closed service requests site visits found unresolved city auditor sidewalk potholes inspection sampling city audit",
+    "audit closed service requests still not fixed site visits sampled city auditor graffiti illegal dumping 311",
+    "site:edmonton.ca auditor \"City’s Response to 311\" ticket closed actual sampled complete",
+    "government auditor audit graffiti removal complaint site visits sampled closed service requests site:sfgov.org OR site:controller.lacity.gov OR site:comptroller.nyc.gov",
+    "city auditor illegal dumping closed actual completion field visits audit 311 records location sampled site:gov OR site:org",
+    "311 closed complaints actual inspection \"sample\" street tree sidewalk audit closed NYC comptroller site:comptroller.nyc.gov"
+  ],
+  "screened": [
+    {
+      "candidate": "City 311 FAQs and annual audit recap",
+      "reason": "Definitions or duplicate summary, not counted as new evidence."
+    },
+    {
+      "candidate": "Independent site matching",
+      "reason": "No qualifying paired field reinspection verified; administrative comparisons are not ground truth."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0110Z-S01",
+      "key": "https://www.edmonton.ca/sites/default/files/public-files/23511_Citys_Response_to_311_Requests_Audit.pdf",
+      "url": "https://www.edmonton.ca/sites/default/files/public-files/23511_Citys_Response_to_311_Requests_Audit.pdf",
+      "title": "City’s Response to 311 Requests",
+      "type": "audit-report",
+      "reporter_role": "Office of the City Auditor, Edmonton",
+      "published": "2023-11",
+      "scope_read": "Audit objectives, closure definitions, closure-reason chart and reviewed comparison of closure and completion, pp. 2–10",
+      "access_limit": "Small selected completion comparison, not a random field reinspection",
+      "evidence_chain": "edmonton-311-response-audit",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0110Z-S02",
+      "key": "https://www.sf.gov/sites/default/files/2024-09/Illegal%20Dumping%20Final%20Report.pdf",
+      "url": "https://www.sf.gov/sites/default/files/2024-09/Illegal%20Dumping%20Final%20Report.pdf",
+      "title": "Down in the Dumps: Exploring San Francisco's Approach to Illegal Dumping and Recommendations for Optimization",
+      "type": "policy-research-report",
+      "reporter_role": "Claire Wilson, policy analyst reporting graduate work commissioned by the Office of Refuse Rate Administration",
+      "published": "2024-05",
+      "scope_read": "Front matter, executive summary, Findings §II and manually reclassified closure reasons in Table 11",
+      "access_limit": "Recoded records, not an independent site audit; recommendation not confirmed implemented",
+      "evidence_chain": "san-francisco-dumping-closure-recoding",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0110Z-O01",
+      "source_id": "S20261220T0110Z-S01",
+      "locator": "p. 10, Closure of Tickets by Documented Reason and Tickets Closed but Not Completed",
+      "evidence_kind": "documented-audit-result",
+      "observation": "Auditors reported roughly 39,000 tickets classified as scheduled or assigned when closed and 79,000 duplicates. About 67% of closures lacked a documented reason in their aggregation.",
+      "interpretation": "The coded early closures do not estimate all work not completed at closure because most closure reasons were not documented.",
+      "limits": "Rounded counts; exclusions from audit scope, no physical verification for the full category.",
+      "context": "Municipal service response records",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public operations evaluation"
+      ],
+      "activities": [
+        "request review",
+        "outcome checking"
+      ],
+      "methods": [
+        "administrative audit",
+        "closure count"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "311 records"
+      ],
+      "signals": [
+        "missing reason",
+        "denominator"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0110Z-O02",
+      "source_id": "S20261220T0110Z-S01",
+      "locator": "p. 10, Tickets Closed but Not Completed",
+      "evidence_kind": "documented-audit-result",
+      "observation": "A small review found instances in which work completion followed closure by one to five business days; one July closure was still awaiting work in September, deferred to a scheduled route.",
+      "interpretation": "A separate later observation or record can establish lag. Deferment is distinct from never doing the work.",
+      "limits": "Small selected set; later outcome of deferred case and whether original reporters saw it unverified.",
+      "context": "Municipal service response records",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public operations evaluation"
+      ],
+      "activities": [
+        "request review",
+        "outcome checking"
+      ],
+      "methods": [
+        "sample follow-up",
+        "timestamp comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "311 records"
+      ],
+      "signals": [
+        "deferred work",
+        "closure versus completion"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0110Z-O03",
+      "source_id": "S20261220T0110Z-S02",
+      "locator": "Findings §II, p. 26, Table 11",
+      "evidence_kind": "documented-audit-result",
+      "observation": "The analyst hand-coded closure reasons for 88,802 selected tickets, distinguishing 3,394 where the item was not located from 81,257 recoded as resolved, and retaining transfer as a separate outcome.",
+      "interpretation": "Free-text details can expose different outcomes underneath a common public label, but a recoding is not a new inspection.",
+      "limits": "Selected service-provider records; recoding validity not checked against street conditions and implementation of clearer labels not verified.",
+      "context": "Municipal service response records",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public operations evaluation"
+      ],
+      "activities": [
+        "request review",
+        "outcome checking"
+      ],
+      "methods": [
+        "record recoding",
+        "workflow analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "311 records"
+      ],
+      "signals": [
+        "not located",
+        "different decisions beneath common label"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a public outcome study in a different domain that returns an explicit disposition to contributors and measures whether they receive or understand it."
+}
