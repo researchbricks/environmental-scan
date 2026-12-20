@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1310Z",
+  "scheduled_for": "2026-12-20T13:10:00Z",
+  "recorded_at": "2026-12-20T13:11:07.843Z",
+  "note_path": "rounds/ongoing/2026-12-20/1310Z.md",
+  "status": "evidence",
+  "question": "What corroborates a field research handover after the incoming crew takes over, and where does the record stop?",
+  "queries": [
+    "space analog research crew handover habitat log incoming crew field research handover report Mars Desert Research Station observations problems",
+    "Antarctic station science handover field observations successor operations incoming crew checklist interview research ethnography data logs",
+    "scientific research ship cruise handover incoming team log problem operations process field research ethnography researchers",
+    "site:mdrs2013.marssociety.org crew 132 final astronomy handover 133 telescope 2014 telescope crew 134",
+    "site:antarctica.gov.au Mawson 2026 arrival handover new team weather observation Bureau March 13 meteorology",
+    "site:bom.gov.au climate data Mawson 300003 March 2026 daily observations Mawson Antarctic station"
+  ],
+  "screened": [
+    {
+      "candidate": "Mawson 13 March incoming station report",
+      "url": "https://www.antarctica.gov.au/news/stations/mawson/2026/13-march/",
+      "reason": "Same transition; prioritized the meteorology specialists' account and actual published product."
+    },
+    {
+      "candidate": "MDRS Crew 133 first-day shorthand",
+      "url": "https://mdrs2013.marssociety.org/home/crew-133/105-astronomyreport",
+      "reason": "Contains an inconsistent crew attribution and date label; not used to verify exact handover sequence."
+    },
+    {
+      "candidate": "MDRS subsequent Crew 134",
+      "reason": "Crew index alone does not establish transfer/use of the Crew 133 radio setup; focus here is optical."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1310Z-S01",
+      "key": "https://www.antarctica.gov.au/news/stations/mawson/2026/6-march/",
+      "url": "https://www.antarctica.gov.au/news/stations/mawson/2026/6-march/",
+      "title": "This week at Mawson: 6 March 2026",
+      "type": "outgoing station account",
+      "reporter_role": "Outgoing Mawson station leadership speaking about the 78th expedition",
+      "published": "2026-03-06",
+      "accessed": "2026-12-20",
+      "scope_read": "Entire handover section",
+      "access_limit": "No checklist or individual receipt log available in article.",
+      "evidence_chain": "mawson-79th-anare-2026-handover",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1310Z-S02",
+      "key": "https://www.antarctica.gov.au/news/stations/mawson/2026/20-march/",
+      "url": "https://www.antarctica.gov.au/news/stations/mawson/2026/20-march/",
+      "title": "This week at Mawson: 20 March 2026",
+      "type": "incoming team account",
+      "reporter_role": "Incoming Mawson Bureau of Meteorology observer and technician",
+      "published": "2026-03-20",
+      "accessed": "2026-12-20",
+      "scope_read": "Entire incoming Bureau team report",
+      "access_limit": "Public participant account not a timestamped log.",
+      "evidence_chain": "mawson-79th-anare-2026-handover",
+      "related_ids": [
+        "S20261220T1310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1310Z-S03",
+      "key": "https://www.antarctica.gov.au/news/stations/mawson/2026/22-may/",
+      "url": "https://www.antarctica.gov.au/news/stations/mawson/2026/22-may/",
+      "title": "This week at Mawson: 22 May 2026",
+      "type": "practitioner routine description",
+      "reporter_role": "Incoming Mawson Bureau of Meteorology weather observer",
+      "published": "2026-05-22",
+      "accessed": "2026-12-20",
+      "scope_read": "Entire typical-day account",
+      "access_limit": "Typical day, not named records or frequency audit.",
+      "evidence_chain": "mawson-79th-anare-2026-handover",
+      "related_ids": [
+        "S20261220T1310Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1310Z-S04",
+      "key": "https://www.bom.gov.au/climate/dwo/202603/html/IDCJDW9202.202603.shtml",
+      "url": "https://www.bom.gov.au/climate/dwo/202603/html/IDCJDW9202.202603.shtml",
+      "title": "Mawson, Antarctica: March 2026 Daily Weather Observations",
+      "type": "official observation table",
+      "reporter_role": "Australian Bureau of Meteorology",
+      "published": "2026-12-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Header, date rows, data source, time conversion and preparation footer",
+      "access_limit": "Public summary: no observer ID, original log or individual balloon records.",
+      "evidence_chain": "mawson-79th-anare-2026-handover",
+      "related_ids": [
+        "S20261220T1310Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1310Z-S05",
+      "key": "https://mdrs2013.marssociety.org/home/crew-133/final-mission-report",
+      "url": "https://mdrs2013.marssociety.org/home/crew-133/final-mission-report",
+      "title": "Crew 133 Final Mission Report",
+      "type": "mission participant report",
+      "reporter_role": "Incoming Crew 133 field team, astronomer and engineer summaries",
+      "published": "2014-01-21",
+      "accessed": "2026-12-20",
+      "scope_read": "Astronomer and engineer summaries",
+      "access_limit": "Retrospective self-report; original instrument log and prior crew record not verified.",
+      "evidence_chain": "mdrs-crew-133-observatory-transition",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1310Z-S06",
+      "key": "https://mdrs2013.marssociety.org/home/crew-133/114-astronomyreport",
+      "url": "https://mdrs2013.marssociety.org/home/crew-133/114-astronomyreport",
+      "title": "Crew 133 Astronomy Report 01/14",
+      "type": "field session report",
+      "reporter_role": "Pedro Diaz-Rubin, Crew 133 astronomer",
+      "published": "2014-01-14",
+      "accessed": "2026-12-20",
+      "scope_read": "Full dated summary, observation list and problems",
+      "access_limit": "Mentioned image attachments unavailable on this page; no raw signal checked.",
+      "evidence_chain": "mdrs-crew-133-observatory-transition",
+      "related_ids": [
+        "S20261220T1310Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1310Z-O01",
+      "source_id": "S20261220T1310Z-S01",
+      "locator": "Mawson resupply and handover",
+      "evidence_kind": "reported practice",
+      "observation": "The outgoing station account describes trades teams working through checklists and procedures while passing on lessons not written down; Bureau teams shadowed observations, balloon releases and repairs. Field trainers took an overnight trip to rehearse local systems.",
+      "interpretation": "Formal procedure, oral history and shared performance are complementary, not proof the same content was transferred three times.",
+      "limits": "Outbound leadership account; no named checklist version, item sign-off or rate.",
+      "context": "78th to 79th Mawson expedition",
+      "regions": [
+        "AQ",
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field research",
+        "operational meteorology"
+      ],
+      "activities": [
+        "handover",
+        "training successors"
+      ],
+      "methods": [
+        "shadowing",
+        "checklist walkthrough",
+        "field rehearsal"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "checklists"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1310Z-O02",
+      "source_id": "S20261220T1310Z-S02",
+      "locator": "Incoming Bureau team update",
+      "evidence_kind": "reported recipient experience",
+      "observation": "The incoming team reports two to three months of Bureau training before further Antarctic preparation, then resuming three-hourly observations and an afternoon balloon after arriving and overlapping with the departing team.",
+      "interpretation": "The successor verifies its own operational practice but does not attribute it to a particular transferred document or briefing.",
+      "limits": "No observation log compared, no before/after quality test.",
+      "context": "79th Mawson expedition",
+      "regions": [
+        "AQ",
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field research",
+        "operational meteorology"
+      ],
+      "activities": [
+        "resuming measurements",
+        "training"
+      ],
+      "methods": [
+        "manual observations",
+        "instrument operation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "weather balloon"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1310Z-O03",
+      "source_id": "S20261220T1310Z-S03",
+      "locator": "Typical-day table, manual observations and balloon exception",
+      "evidence_kind": "reported operational practice",
+      "observation": "The May observer account lists four manual observation times, uses some manual temperatures to help calibrate automatic systems and says balloon release is omitted in extreme winds.",
+      "interpretation": "A typical routine documents intentional exceptions and overlapping methods, not a row-by-row record of what happened.",
+      "limits": "No mapping to March daily summary entries or delivery logs.",
+      "context": "79th Mawson expedition after the transition",
+      "regions": [
+        "AQ",
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field research",
+        "operational meteorology"
+      ],
+      "activities": [
+        "calibrating",
+        "measuring",
+        "handling exceptions"
+      ],
+      "methods": [
+        "manual checks against automated measurements"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "automatic station",
+        "weather balloon"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1310Z-O04",
+      "source_id": "S20261220T1310Z-S04",
+      "locator": "March table and Source of data footnote",
+      "evidence_kind": "published observation artifact",
+      "observation": "The March table identifies station 300001 and publishes daily aggregates and selected readings in two labelled station-time columns. The printed 9 am and 3 pm are 07:00 and 13:00 local standard time, or 03:00 and 09:00 UTC. Some fields are blank.",
+      "interpretation": "Report timestamp convention and summary granularity cannot be used to identify a specific observer or infer a missed measurement.",
+      "limits": "No raw shift logs or correspondence; March summary and May routine products are not a time-matched pair.",
+      "context": "Bureau public daily observations during the handover month",
+      "regions": [
+        "AQ",
+        "AU"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field research",
+        "operational meteorology"
+      ],
+      "activities": [
+        "publishing observations",
+        "interpreting timestamp conventions"
+      ],
+      "methods": [
+        "daily aggregation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public HTML table"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1310Z-O05",
+      "source_id": "S20261220T1310Z-S05",
+      "locator": "Astronomer summary",
+      "evidence_kind": "reported recipient experience",
+      "observation": "Crew 133 describes an outgoing Crew 132 astronomer demonstrating alignment and aiming on handover. The recipient reports substantive project activity delayed until the second week, then testing the setup with their engineer and recording observations.",
+      "interpretation": "A handover demonstration was followed by actual use, but other constraints and peer help intervened; it does not demonstrate sufficiency of a procedure.",
+      "limits": "Recipient account; no original outgoing checklist and no independent observer-report match.",
+      "context": "Utah Mars analog, Crew 132 to Crew 133",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field research",
+        "analog mission"
+      ],
+      "activities": [
+        "demonstrating instruments",
+        "resuming data collection"
+      ],
+      "methods": [
+        "demonstration",
+        "hands-on calibration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "optical telescope",
+        "CCD"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1310Z-O06",
+      "source_id": "S20261220T1310Z-S06",
+      "locator": "Summary, dated Jan 14",
+      "evidence_kind": "reported operation and remaining difficulty",
+      "observation": "A follow-up Crew 133 report describes working together on calibration and viewing Jupiter, but notes that they did not install the Moon filter because they could not work out where it went. The report mentions two embedded-in-email images, one labelled and one not.",
+      "interpretation": "Later successful use can coexist with a narrower unresolved equipment task. A report that refers to an attachment is not a recovered original image.",
+      "limits": "Same participant chain; no filter procedure or attachment available here and no evidence that filter instruction was promised at handover.",
+      "context": "Utah Mars analog, follow-up session",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field research",
+        "analog mission"
+      ],
+      "activities": [
+        "calibrating",
+        "documenting measurements",
+        "troubleshooting"
+      ],
+      "methods": [
+        "session log"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "optical telescope",
+        "CCD"
+      ],
+      "signals": [
+        "unmet need"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for a versioned shift checklist from a non-field domain paired with a successor’s actual correction, coaching interaction or recorded failure."
+}
