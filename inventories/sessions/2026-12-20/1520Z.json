@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1520Z",
+  "scheduled_for": "2026-12-20T15:20:00Z",
+  "recorded_at": "2026-12-20T15:21:28.404Z",
+  "note_path": "rounds/ongoing/2026-12-20/1520Z.md",
+  "status": "evidence",
+  "question": "How do weather testbeds compare simulated and actual decisions on the same event, and what practice can be verified when an experimental input reaches an operational shift?",
+  "queries": [
+    "NOAA Hazardous Weather Testbed experimental warning forecast compared operational forecasters same storms forecast verification shadow warning FACETs Warn-on-Forecast",
+    "weather forecaster testbed experimental operational same historical cases shadow warning decisions forecasters comparative Warn-on-Forecast survey peer reviewed",
+    "site:noaa.gov Warn on Forecast operational transition forecaster 2026 experimental warning adopted weather forecast office case",
+    "probabilistic hazard information experiment warning forecaster decision official versus experimental forecast false alarms National Weather Service study weather decision",
+    "\"WAF-D-23-0033.1\" pdf NOAA repository WoFS Wisdom Crowd results null outcomes",
+    "\"BAMS-D-21-0017.1\" NOAA repository flash flood lead time operational experimental PDF",
+    "\"Warn-on-Forecast\" operational warning Weather Forecast Offices 2026 experimental report forecast decision bulletin actual use NOAA",
+    "NOAA \"The Warn-on-Forecast System Demonstration at the Aviation Weather Center\" 10.15191 chicago TAF 25 june 2024 archive VCTS"
+  ],
+  "screened": [
+    {
+      "candidate": "WAF-D-23-0033.1",
+      "reason": "Useful experimental comparison, but full NOAA PDF would not open and publisher access was incomplete; not counted."
+    },
+    {
+      "candidate": "Independent Chicago airport forecast artifacts",
+      "reason": "Targeted search returned case paper rather than dated independent forecast revisions; use case remains attributed to authors and forecaster."
+    },
+    {
+      "candidate": "NOAA project publicity and catalog records",
+      "reason": "Used as routes to full papers, not independent outcome evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1520Z-S01",
+      "key": "doi:10.1175/waf-d-14-00163.1",
+      "url": "https://doi.org/10.1175/waf-d-14-00163.1",
+      "title": "Evaluation of a Probabilistic Forecasting Methodology for Severe Convective Weather in the 2014 Hazardous Weather Testbed",
+      "type": "control–test study",
+      "reporter_role": "Karstens et al., testbed researchers",
+      "published": "2015",
+      "accessed": "2026-12-20",
+      "scope_read": "Control/test design, Figs. 10–15, discussion of forecast and verification differences",
+      "access_limit": "Two similar retrospective hail cases; live polygons could include hail and wind, and some location rules differed.",
+      "evidence_chain": "noaa-hwt-probabilistic-hail-2014",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1520Z-S02",
+      "key": "doi:10.1175/bams-d-21-0017.1",
+      "url": "https://doi.org/10.1175/bams-d-21-0017.1",
+      "title": "The Experimental Warning Program of NOAA’s Hazardous Weather Testbed",
+      "type": "program practice report",
+      "reporter_role": "Calhoun et al., testbed investigators",
+      "published": "2021",
+      "accessed": "2026-12-20",
+      "scope_read": "Flash-flood experiments and lightning jump evaluations, pp. E2238–E2241",
+      "access_limit": "Retrospective overview of several experiments, overlaps the larger HWT line; not an independent trial of WoFS.",
+      "evidence_chain": "noaa-hwt-experimental-warning-program",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1520Z-S03",
+      "key": "doi:10.1175/waf-d-23-0174.1",
+      "url": "https://doi.org/10.1175/waf-d-23-0174.1",
+      "title": "Collaborative Exploration of Storm-Scale Probabilistic Guidance for NWS Forecast Operations",
+      "type": "mixed-methods simulation",
+      "reporter_role": "Wilson et al., testbed researchers and NWS collaborators",
+      "published": "2024",
+      "accessed": "2026-12-20",
+      "scope_read": "Two cases, flowcharts, focus groups, challenge themes and data availability",
+      "access_limit": "Sixteen local and national forecasters; flowchart edits were anticipated changes, raw participant data not public and not accessed.",
+      "evidence_chain": "noaa-wofs-virtual-collaboration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1520Z-S04",
+      "key": "doi:10.15191/nwajom.2026.1414",
+      "url": "https://doi.org/10.15191/nwajom.2026.1414",
+      "title": "The Warn-on-Forecast System Demonstration at the Aviation Weather Center",
+      "type": "real-time demonstration with practice accounts",
+      "reporter_role": "Burke et al., researchers and aviation forecast staff",
+      "published": "2026-07-09",
+      "accessed": "2026-12-20",
+      "scope_read": "Chicago case, challenges and summary, pp. 231–234",
+      "access_limit": "Lightweight self-selected feedback, six real-world surveys; no independent airport forecast archive retrieval or traffic outcome verification.",
+      "evidence_chain": "noaa-wofs-aviation-demo-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1520Z-S05",
+      "key": "https://www.ufs.epic.noaa.gov/2025/05/nws-launches-warn-on-forecast-system-demonstration-project/",
+      "url": "https://www.ufs.epic.noaa.gov/2025/05/nws-launches-warn-on-forecast-system-demonstration-project/",
+      "title": "NWS launches Warn-on-Forecast System Demonstration Project",
+      "type": "project announcement",
+      "reporter_role": "NOAA/NWS implementation program",
+      "published": "2025-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Two-year project scope and operational objectives",
+      "access_limit": "Plan, not final results or evidence every local office now uses the tool.",
+      "evidence_chain": "noaa-wofs-nws-transition",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1520Z-O01",
+      "source_id": "S20261220T1520Z-S01",
+      "locator": "Control–test experiment and Figs. 10–13",
+      "evidence_kind": "methods and comparator limits",
+      "observation": "Six forecasters crossed two historical cases between simulated storm-based warnings and probability forecasts, with three outputs of each per case; existing operational warnings were an additional comparator, not the control arm. The experimental task was hail-only and omitted county conformity used in operations.",
+      "interpretation": "Same weather event is not the same decision context or target.",
+      "limits": "Two similar cases; operational differences prevent clean attribution to the interface alone.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "paired replay",
+        "comparison"
+      ],
+      "methods": [
+        "crossover",
+        "historical replay"
+      ],
+      "frameworks_or_combinations": [
+        "event replay plus operational artifact comparator"
+      ],
+      "tools": [
+        "Hazardous Weather Testbed"
+      ],
+      "signals": [
+        "comparison asymmetry"
+      ],
+      "technology_maturity": "simulation or evaluation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1520Z-O02",
+      "source_id": "S20261220T1520Z-S01",
+      "locator": "Results, Figs. 12–15",
+      "evidence_kind": "mixed quantitative result",
+      "observation": "Higher thresholds reduced false-alarm area while traditional false-alarm ratios could worsen; low probabilities showed better detection than experimental deterministic warnings, yet false-alarm ratios were worse overall against that comparator.",
+      "interpretation": "A metric weighted by covered area is not an event-based false-alarm statistic; record the reference, threshold and sampling rule.",
+      "limits": "Small event count, duration and reference interpolation caveats; do not generalize to other weather.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "verification"
+      ],
+      "methods": [
+        "threshold comparison",
+        "metric comparison"
+      ],
+      "frameworks_or_combinations": [
+        "event replay plus operational artifact comparator"
+      ],
+      "tools": [
+        "Hazardous Weather Testbed"
+      ],
+      "signals": [
+        "metric trade-off"
+      ],
+      "technology_maturity": "simulation or evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1520Z-O03",
+      "source_id": "S20261220T1520Z-S02",
+      "locator": "Lightning jump evaluation, pp. E2238–E2239",
+      "evidence_kind": "reported production transition",
+      "observation": "Forecasters used one-minute and five-minute-max lightning views according to operational focus; investigators report that both entered operational MRMS v12 in 2020 and feedback informed training.",
+      "interpretation": "A supported optional pair can survive deployment rather than forcing one winner.",
+      "limits": "This is a neighboring product, not confirmation WoFS or probabilistic warnings entered equivalent production. Reported inclusion, not measured daily adoption.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "training",
+        "rollout"
+      ],
+      "methods": [
+        "iterative design",
+        "operational evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MRMS"
+      ],
+      "signals": [
+        "multiple useful views"
+      ],
+      "technology_maturity": "reported operational",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261220T1520Z-O04",
+      "source_id": "S20261220T1520Z-S03",
+      "locator": "§§2–3, Discussion and data availability",
+      "evidence_kind": "simulation and elicited accounts",
+      "observation": "Sixteen forecasters drew current workflow maps, used WoFS on simulated cases, then revised and discussed how their workflows could change. Focus-group themes include trust, time and information overload. All 16 agreed simulations helped them understand use; the raw participant records were not public.",
+      "interpretation": "Revised maps elicit mechanisms and role handoffs, not measured longitudinal adoption; participant learning is a distinct result.",
+      "limits": "Simulated work with minimal distractions; qualitative results interweave discussion with the same cases.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "workflow mapping",
+        "elicitation"
+      ],
+      "methods": [
+        "simulation",
+        "focus groups",
+        "before/after maps"
+      ],
+      "frameworks_or_combinations": [
+        "simulation plus structured reflection"
+      ],
+      "tools": [
+        "WoFS"
+      ],
+      "signals": [
+        "anticipated use",
+        "capacity constraints"
+      ],
+      "technology_maturity": "simulation or evaluation",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1520Z-O05",
+      "source_id": "S20261220T1520Z-S04",
+      "locator": "§3c(3), Chicago case, pp. 231–233",
+      "evidence_kind": "reported operational decision and shift handoff",
+      "observation": "The Chicago forecaster reported using exploratory runs while omitting thunder from the initial airport forecasts, briefing the incoming shift on a conditional change, and the later addition of vicinity thunderstorms at one airport as storms approached. They also noted early runs missed some storms and were slow.",
+      "interpretation": "Actual consultation need not change the first output; a conditional handoff and a later change should be attached to what was known at each point.",
+      "limits": "Retrospective user report in organizer-authored paper; no independent forecast artifact or causal comparison of how the next shift would have decided.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "recipient use",
+        "handoff"
+      ],
+      "methods": [
+        "case reconstruction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "WoFS"
+      ],
+      "signals": [
+        "deferred action",
+        "mixed benefit"
+      ],
+      "technology_maturity": "limited live demonstration",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1520Z-O06",
+      "source_id": "S20261220T1520Z-S04",
+      "locator": "§3d and summary, pp. 233–234",
+      "evidence_kind": "feedback collection constraints",
+      "observation": "The demonstration combined shift shadowing, chat and optional surveys; only six real-world survey responses were reported. Four center-unit respondents to a revised question cited shift workload. A participant requested phone feedback while working; researchers note chat replies remained infrequent despite solicitation.",
+      "interpretation": "The worker busier with the task also has less time to leave retrospective evidence; an offered channel is not evidence of coverage.",
+      "limits": "No measure of saturation, response bias magnitude or general workforce view.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "shadowing",
+        "feedback collection"
+      ],
+      "methods": [
+        "optional survey",
+        "asynchronous chat",
+        "shift observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "WoFS"
+      ],
+      "signals": [
+        "workaround",
+        "missing feedback"
+      ],
+      "technology_maturity": "limited live demonstration",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1520Z-O07",
+      "source_id": "S20261220T1520Z-S05",
+      "locator": "Demonstration scope and goals",
+      "evidence_kind": "public implementation intent",
+      "observation": "NWS proposed a two-year demonstration to explore implementation options and develop an operational concept and robust next system.",
+      "interpretation": "Permission to use guidance in a real shift, a demonstration program, and a standard policy are distinct milestones.",
+      "limits": "Announcement; no claim about later completion or present deployment across the organization.",
+      "context": "United States public weather research and forecasting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational meteorology",
+        "applied human factors"
+      ],
+      "activities": [
+        "implementation planning"
+      ],
+      "methods": [
+        "program announcement comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "WoFS"
+      ],
+      "signals": [
+        "conditional rollout"
+      ],
+      "technology_maturity": "implementation planning",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a documented case in another setting where researchers adapt data collection to staff workload and measure who or what that change recovers."
+}
