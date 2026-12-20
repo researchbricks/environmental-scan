@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1920Z",
+  "scheduled_for": "2026-12-20T19:20:00Z",
+  "recorded_at": "2026-12-20T19:21:40.730Z",
+  "note_path": "rounds/ongoing/2026-12-20/1920Z.md",
+  "status": "evidence",
+  "question": "When residents submit multiple 311 reports, what does the count mean, how do teams link requests to work, and what independently verifies resolution?",
+  "queries": [
+    "municipal 311 repeat duplicate complaints audit new york potholes service requests distinct same condition inspected closure duplicate report comptroller",
+    "311 service request duplicates same problem repeat contact inspection resident satisfaction audit Boston Calgary San Francisco NYC duplicate independent study 311 pothole reporting real conditions inequity",
+    "city auditor 311 duplicate requests counted one condition 311 service request reopened public audit inspections resolution",
+    "site:igchicago.org 311 Service Request Audit February 2026 follow-up completed duplicate request closure audit Chicago",
+    "Do 311 Service Request Systems Increase Responsiveness Results of a Field Experiment Calgary publisher 2025",
+    "Liu Bhandaram Garg Quantifying spatial under-reporting disparities resident crowdsourcing author preprint GitHub arxiv"
+  ],
+  "screened": [
+    {
+      "candidate": "Chicago OIG press release",
+      "reason": "Drive-through summary of same audit, not a second evidence chain.",
+      "url": "https://igchicago.org/2026/02/26/oig-finds-lack-of-clarity-transparency-in-the-311-request-process/"
+    },
+    {
+      "candidate": "NYC Council overview and duplicate-request bill",
+      "reason": "Proposals and clarification of issue; no enacted law or retest verified or inferred.",
+      "url": "https://council.nyc.gov/data/311-agency/"
+    },
+    {
+      "candidate": "NYC 311 Visibility Audit",
+      "reason": "Lead on spatial visibility; kept out of this round that targets linked incidents, inspections and repeat reports.",
+      "url": "https://www.mdpi.com/2071-1050/18/14/7500"
+    },
+    {
+      "candidate": "ResearchGate Calgary version",
+      "reason": "Same preprint evidence chain; direct author version retained."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1920Z-S01",
+      "key": "https://igchicago.org/wp-content/uploads/2026/02/OIG-Audit-of-311-Service-Request-Process.pdf",
+      "url": "https://igchicago.org/wp-content/uploads/2026/02/OIG-Audit-of-311-Service-Request-Process.pdf",
+      "title": "Audit of 311 Service Request Process",
+      "type": "performance audit",
+      "reporter_role": "Chicago Office of Inspector General; appendices contain management response",
+      "published": "2026-02-26",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods; Findings 1–2; fig. 6; management response pp. 28–30",
+      "access_limit": "No call-center evaluation; interviews and process design do not quantify citywide errors.",
+      "evidence_chain": "chicago-oig-311-2026",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1920Z-S02",
+      "key": "https://comptroller.nyc.gov/wp-content/uploads/documents/MH18-058A.pdf",
+      "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/MH18-058A.pdf",
+      "title": "Audit Report on the Department of Parks and Recreation’s Trees & Sidewalks Program",
+      "type": "management audit",
+      "reporter_role": "New York City Comptroller audit staff",
+      "published": "2019-06-20",
+      "accessed": "2026-12-20",
+      "scope_read": "Summary; duplicate findings; detailed scope and methodology",
+      "access_limit": "Address-based record match; no physical verification for every pair.",
+      "evidence_chain": "nyc-trees-sidewalks-mh18-058a",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1920Z-S03",
+      "key": "https://sfdigitalservices.gitbook.io/dataset-explainers/311-cases",
+      "url": "https://sfdigitalservices.gitbook.io/dataset-explainers/311-cases",
+      "title": "311 Cases",
+      "type": "data documentation",
+      "reporter_role": "DataSF, dataset publisher",
+      "published": "",
+      "accessed": "2026-12-20",
+      "scope_read": "Scope, duplicate examples, status notes, disclosure limits",
+      "access_limit": "Illustrations and dataset rules, not an incidence study.",
+      "evidence_chain": "sf311-dataset-documentation",
+      "related_ids": [
+        "S20261220T1920Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1920Z-S04",
+      "key": "https://sfbos.org/sites/default/files/061421_PA_of_DPW_Street_Resurfacing_Prog_%26_StreetTreeSF%20Prog.pdf",
+      "url": "https://sfbos.org/sites/default/files/061421_PA_of_DPW_Street_Resurfacing_Prog_%26_StreetTreeSF%20Prog.pdf",
+      "title": "Performance Audit of the Department of Public Works’ Street Resurfacing Program and StreetTreeSF Program",
+      "type": "performance audit",
+      "reporter_role": "San Francisco Budget and Legislative Analyst",
+      "published": "2021-06-14",
+      "accessed": "2026-12-20",
+      "scope_read": "§2 pp. 21–28, exhibits 2.1–2.5",
+      "access_limit": "District-level observational comparison; pavement score is an unweighted proxy.",
+      "evidence_chain": "sf-bla-street-resurfacing-2021",
+      "related_ids": [
+        "S20261220T1920Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1920Z-S05",
+      "key": "doi:10.1038/s43588-023-00572-6",
+      "url": "https://www.nature.com/articles/s43588-023-00572-6",
+      "title": "Quantifying spatial under-reporting disparities in resident crowdsourcing",
+      "type": "peer-reviewed article",
+      "reporter_role": "Zhi Liu and Nikhil Garg, Cornell Tech; Uma Bhandaram, NYC Parks",
+      "published": "2023-12-05",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher abstract/data availability; author version arXiv:2204.08620v4 §§2, 5–7, Appendix D.1",
+      "access_limit": "Model estimates and approximate validation, not a census of unreported issues or proof of policy use.",
+      "evidence_chain": "liu-bhandaram-garg-311-reporting-rates",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1920Z-S06",
+      "key": "https://lucasjacklucas.github.io/calgary311.pdf",
+      "url": "https://lucasjacklucas.github.io/calgary311.pdf",
+      "title": "Do 311 Service Request Systems Increase Responsiveness? Results of a Field Experiment",
+      "type": "author working paper",
+      "reporter_role": "Ahmad et al., University of Calgary course field experiment",
+      "published": "2025-05-07",
+      "accessed": "2026-12-20",
+      "scope_read": "Methods, Table 1, discussion, supplemented with author PDF",
+      "access_limit": "Selected visible cases in one city/season; follow-up limited to 3–10 days and no long-term durability.",
+      "evidence_chain": "calgary-311-field-experiment-2025",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1920Z-O01",
+      "source_id": "S20261220T1920Z-S01",
+      "locator": "Finding 1B–C; fig. 6",
+      "evidence_kind": "performance audit",
+      "observation": "Auditor documents that coupled requests receive the same update from the originating request. Staff said automatic linkage often missed equivalents; field staff could not manually couple requests, and work-order outcomes lacked a duplicate label. Teams used different closure statuses, including no cause.",
+      "interpretation": "Repeated reports, links between requests, work orders and explanations given to residents belong in separate fields.",
+      "limits": "Interviews/process paths, not a quantified error rate; field observation of every reported issue not conducted.",
+      "context": "Chicago 311 and responding agencies",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "public service audit"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "document review",
+        "interviews",
+        "process mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Salesforce",
+        "CHI311"
+      ],
+      "signals": [
+        "duplicate risk",
+        "workaround"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O02",
+      "source_id": "S20261220T1920Z-S01",
+      "locator": "Finding 2 B; Appendix B response to #6",
+      "evidence_kind": "audit and management response",
+      "observation": "Auditor reports two staff carrying out analyst/support functions for more than 40 departments, no citywide owner for cross-department improvement, and monthly reports sent without monitoring their use. Management says the formally named Service Advocacy Unit no longer exists, while confirming monthly open-request emails and training.",
+      "interpretation": "An organization can have a reporting workflow without a team authorized or resourced to act across recipients; distinguish actual duties from formal unit existence.",
+      "limits": "Different descriptions from the parties, not evidence no department uses the reports; earlier performance-meeting contents not retained by 311.",
+      "context": "Chicago audit of analytics capacity and responsibility",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "public service audit"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "interviews",
+        "management response"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Salesforce",
+        "CHI311"
+      ],
+      "signals": [
+        "capacity barrier",
+        "organizational barrier"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O03",
+      "source_id": "S20261220T1920Z-S01",
+      "locator": "Appendix B recommendation #2",
+      "evidence_kind": "planned process change",
+      "observation": "Management agreed to add a duplicate work-order outcome, targeting Q1 2028 subject to cross-department collaboration, funding, vendor customization and training changes.",
+      "interpretation": "A recommendation accepted on paper is not a feature deployed or a changed field practice.",
+      "limits": "Target in February 2026 response, not independent evidence of implementation or present delivery status.",
+      "context": "Chicago 311 work-order process",
+      "regions": [
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "public service audit"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "management response"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Salesforce",
+        "CHI311"
+      ],
+      "signals": [
+        "proposed solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1920Z-O04",
+      "source_id": "S20261220T1920Z-S02",
+      "locator": "Summary; duplicate findings; detailed methodology",
+      "evidence_kind": "record audit",
+      "observation": "In the July 2015–June 2017 scope, auditors found 1,494 of 6,446 requests from 2,706 repeat addresses not marked duplicate; for 72 of 2,741 marked duplicates they could not find a companion original in the datasets checked. They manually checked variant spellings and punctuation.",
+      "interpretation": "False consolidation and missed consolidation impose different risks; unmatched audit records are an uncertainty category.",
+      "limits": "Sample subset, not an all-311 error rate. Same address does not itself prove the same physical condition.",
+      "context": "NYC Parks Trees & Sidewalks; ForMS records",
+      "regions": [
+        "New York City",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "public service audit"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "record linkage",
+        "manual audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ForMS",
+        "Excel"
+      ],
+      "signals": [
+        "duplicate risk",
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O05",
+      "source_id": "S20261220T1920Z-S03",
+      "locator": "How can I identify duplicate requests?; text/photo disclosure",
+      "evidence_kind": "data provider guidance",
+      "observation": "Publisher illustrates how four requests could be repeated calls by one resident, four people reporting one object, a recurrence after pickup, or four different objects. It also says some identifying evidence is not published.",
+      "interpretation": "Public data can reliably preserve the count of requests without identifying their equivalence; missing detail can be deliberate.",
+      "limits": "Examples are hypothetical, not measured frequencies; actual city coverage depends on the issue and publication frame.",
+      "context": "DataSF public 311 records",
+      "regions": [
+        "San Francisco",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "administrative data documentation"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "documentation",
+        "unit definition"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSF",
+        "311"
+      ],
+      "signals": [
+        "coverage gap",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O06",
+      "source_id": "S20261220T1920Z-S04",
+      "locator": "§2, exhibits 2.1–2.5",
+      "evidence_kind": "benchmarking audit",
+      "observation": "The audit found districts with similar 2019 pavement condition averages but different complaint rates; in the highest-score group, District 6 reported 8.1 pavement defects and received 11.9 pothole repairs per mile versus District 11's 2.4 and 4.7. The report notes that a request can cover multiple defects or duplicate another request.",
+      "interpretation": "A request-volume target can track responsiveness without tracking citywide physical need or completed repairs one-to-one.",
+      "limits": "Unweighted segment averages across differently sized road areas and periodically assessed segments; district association is not a causal effect.",
+      "context": "San Francisco street defects and repairs, FY 2019–20 comparison",
+      "regions": [
+        "San Francisco",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "public service audit"
+      ],
+      "activities": [
+        "outcome tracking",
+        "measurement"
+      ],
+      "methods": [
+        "administrative data comparison",
+        "condition index"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSF",
+        "311"
+      ],
+      "signals": [
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O07",
+      "source_id": "S20261220T1920Z-S05",
+      "locator": "Author v4 §§2.2, 5, 7.1 and Appendix D.1",
+      "evidence_kind": "statistical method with applied evidence",
+      "observation": "Authors treat later linked reports as information about reporting rates rather than discarding them. NYC data supplied incident links for inspected requests (63%); the analysis excluded uninspected requests and used a repeat-caller sensitivity check. Public records could not remove same-caller repeats as in the restricted dataset.",
+      "interpretation": "Grouping and retaining linked observations gives a different analysis option from deleting all duplicates; validity depends on grouping and how reports are generated.",
+      "limits": "Requires assumptions about reporting independence and censoring; agency-supplied links and potentially dependent repeat callers affect transferability. No private records accessed.",
+      "context": "New York City tree incidents and two Chicago agencies",
+      "regions": [
+        "New York City",
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "computational social science"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "censoring",
+        "sensitivity analysis",
+        "Bayesian Poisson regression"
+      ],
+      "frameworks_or_combinations": [
+        "model + external validation"
+      ],
+      "tools": [
+        "311"
+      ],
+      "signals": [
+        "existing solution",
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O08",
+      "source_id": "S20261220T1920Z-S05",
+      "locator": "Author v4 §6.2 and Fig. 4",
+      "evidence_kind": "model validation",
+      "observation": "For storm-associated incidents, the model's estimates correlated about 0.20 with the storm-time-based delay at case level, versus 0.88 when averaged into 30 bins by predicted delay.",
+      "interpretation": "Validation at group level should not be read as precise prediction for a particular case.",
+      "limits": "Storm arrival approximates rather than observes each onset, and reporting behavior during a storm may differ.",
+      "context": "NYC storm validation in the same project rather than independent replication",
+      "regions": [
+        "New York City",
+        "Chicago",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "computational social science"
+      ],
+      "activities": [
+        "outcome tracking",
+        "record linkage"
+      ],
+      "methods": [
+        "external benchmark",
+        "model validation"
+      ],
+      "frameworks_or_combinations": [
+        "model + external validation"
+      ],
+      "tools": [
+        "311"
+      ],
+      "signals": [
+        "coverage gap"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1920Z-O09",
+      "source_id": "S20261220T1920Z-S06",
+      "locator": "§§3–5; Table 1",
+      "evidence_kind": "randomized field experiment",
+      "observation": "University students paired visible issues within neighborhood and issue type, randomly submitted one and reinspected both in 3–10 days. In 250 observations, submission increased observed resolution by about 26 percentage points, with about six-point standard error in the unadjusted estimate; the paper reports no evidence of heterogeneity by the studied neighborhood index.",
+      "interpretation": "Submission can have a real short-run effect even where another city's closure codes cannot verify completion.",
+      "limits": "Working paper, not repeated-contact intervention; before/after photos define disappearance of the issue, not cause of each repair, durability or all-city equity.",
+      "context": "Calgary class field experiment in February 2025",
+      "regions": [
+        "Calgary",
+        "Canada"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "outcome tracking",
+        "measurement"
+      ],
+      "methods": [
+        "paired randomization",
+        "field observation",
+        "photographic documentation"
+      ],
+      "frameworks_or_combinations": [
+        "randomized submission + independent inspection"
+      ],
+      "tools": [
+        "311"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": "",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Seek an observed local case connecting submitted repeats, assigned work orders, a resident’s own follow-up and a verified repair, or a separately documented department that actively uses recurring aggregate reports to change resource allocation."
+}
