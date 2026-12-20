@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1800Z",
+  "scheduled_for": "2026-12-20T18:00:00Z",
+  "recorded_at": "2026-12-20T18:01:55.171Z",
+  "note_path": "rounds/ongoing/2026-12-20/1800Z.md",
+  "status": "evidence",
+  "question": "What turns work experience into credible evidence for a new certifier, and what gets lost when we count only files and awards?",
+  "queries": [
+    "recognition of prior learning portfolio vocational assessment candidates barriers no evidence assessor rejected portfolio workplace assessors evaluation empirical study Australia learning assessment",
+    "validation of prior learning portfolio apprenticeship evidence rejected authentic workplace observed assessor study France VAE dossier abandons comparatif entretiens",
+    "France VAE dossier jury validation partielle étude suivi abandon aide preuves validation acquis expérience recherche Céreq",
+    "site:cereq.fr VAE jury dossier abandon validation formation écriture métier accompagnement étude candidates",
+    "\"validation des acquis\" \"jurys\" \"jugement\" dossier reconnaissance expérience observations enquête ethnographique France jury",
+    "site:education.gouv.fr validation acquis expérience bilan VAE nombre candidats 2024 diplôme recevabilité validation totale 2025 DEPP",
+    "\"Elaboration et réduction\" expérience validation acquis jury dossier Clot Prot étude observation",
+    "\"Pour un accompagnement global des parcours de VAE\" Céreq 1911 échantillon candidats validation"
+  ],
+  "screened": [
+    {
+      "candidate": "Generic VAE practitioner and legal manuals",
+      "reason": "Not independent observations of jury or candidate behavior. One official service description retained as baseline."
+    },
+    {
+      "candidate": "Individual court challenges",
+      "reason": "No personal case details needed; skipped to focus on observed methods and programme-level evidence."
+    },
+    {
+      "candidate": "French application count increase",
+      "reason": "Annual report records changes, not causal proof from the reform or longitudinal applicant conversion."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1800Z-S01",
+      "key": "https://vae.gouv.fr/savoir-plus/articles/comment-se-deroule-un-jury-vae/",
+      "url": "https://vae.gouv.fr/savoir-plus/articles/comment-se-deroule-un-jury-vae/",
+      "title": "Comment se déroule un jury VAE ?",
+      "type": "service-guidance",
+      "reporter_role": "France VAE public service, explaining the assessment path",
+      "published": null,
+      "accessed": "2026-12-20",
+      "scope_read": "Public page, jury roles, oral/situation assessment, and full/partial/refusal outcomes",
+      "access_limit": "Describes intended process and qualification-specific variants, not observed implementation.",
+      "evidence_chain": "france-vae-jury",
+      "related_ids": [
+        "S20261220T1800Z-S02",
+        "S20261220T1800Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1800Z-S02",
+      "key": "https://pmb.cereq.fr/doc_num.php?explnum_id=1808",
+      "url": "https://pmb.cereq.fr/doc_num.php?explnum_id=1808",
+      "title": "Élaboration et réduction de l’expérience dans la validation des acquis de l’expérience",
+      "type": "observational-research",
+      "reporter_role": "Céreq volume edited by Patrick Mayen and Alain Savoyant; researchers observing juries",
+      "published": "2009",
+      "accessed": "2026-12-20",
+      "scope_read": "Observed BTS jury example, sequence figure and section on reconstruction of frame of reference, with nearby interpretation excerpts",
+      "access_limit": "Detailed single illustrated sequence inside broader observations; no inference of systematic current frequency or outcome disparities.",
+      "evidence_chain": "france-vae-jury",
+      "related_ids": [
+        "S20261220T1800Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1800Z-S03",
+      "key": "https://pmb.cereq.fr/doc_num.php?explnum_id=1911",
+      "url": "https://pmb.cereq.fr/doc_num.php?explnum_id=1911",
+      "title": "Pour un accompagnement global des parcours de VAE",
+      "type": "programme-evaluation",
+      "reporter_role": "Nathalie Beaupère and Gérard Podevin, Céreq-associated CREM researchers",
+      "published": "2012",
+      "accessed": "2026-12-20",
+      "scope_read": "Brief pp.1–3, Brittany agreement evaluation, sequencing and workarounds in collective and supported pathways",
+      "access_limit": "Historic regional programme; effects difficult to isolate, information systems did not reliably link complete candidate paths.",
+      "evidence_chain": "brittany-vae-trajectory",
+      "related_ids": [
+        "S20261220T1800Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1800Z-S04",
+      "key": "doi:10.48464/ni-26-53",
+      "url": "https://doi.org/10.48464/ni-26-53",
+      "title": "La reprise des candidatures à la validation des acquis de l’expérience se confirme en 2025",
+      "type": "official-statistics",
+      "reporter_role": "David Abriac, French DEPP",
+      "published": "2026-12-03",
+      "accessed": "2026-12-20",
+      "scope_read": "Ministry record and note 26.53, pp.1–2 and figures 1–2",
+      "access_limit": "Professional qualifications of National Education only; distinct calendar-year stage counts, not a joined longitudinal population.",
+      "evidence_chain": "depp-vae-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1800Z-S05",
+      "key": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/recognising-non-formal-and-informal-learning-participant-insights-and-perspectives",
+      "url": "https://www.ncver.edu.au/research-and-statistics/publications/all-publications/recognising-non-formal-and-informal-learning-participant-insights-and-perspectives",
+      "title": "Recognising non-formal and informal learning: Participant insights and perspectives",
+      "type": "interview-research",
+      "reporter_role": "NCVER research team interviewing Australian recognition-route participants",
+      "published": "2008",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher summary and PDF findings at printed p.21 and interview methods/three cases at pp.32–33",
+      "access_limit": "Selected people who accessed a qualification through recognition; not a sample of nonapplicants or all applicants.",
+      "evidence_chain": "ncver-rpl-participant-insights",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T1800Z-S06",
+      "key": "https://ncver.edu.au/research-and-statistics/publications/all-publications/quality-assessments-practice-and-perspectives",
+      "url": "https://ncver.edu.au/research-and-statistics/publications/all-publications/quality-assessments-practice-and-perspectives",
+      "title": "Quality assessments: practice and perspectives",
+      "type": "comparative-report",
+      "reporter_role": "NCVER researchers reporting provider interviews and linked student statistics",
+      "published": "2014",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher summary and research overview, RPL provider variation and linked 2010–11 programmes",
+      "access_limit": "Scope of methods and provider perceptions; no causal or reliability comparison across assessment procedures in this pass.",
+      "evidence_chain": "ncver-vet-assessment-paths",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1800Z-O01",
+      "source_id": "S20261220T1800Z-S01",
+      "locator": "Jury role, conduct and outcomes",
+      "evidence_kind": "service-description",
+      "observation": "The public guidance separates the feasibility step from the validation dossier and a jury oral interview or demonstration, depending on qualification. Decisions include full or partial validation or refusal.",
+      "interpretation": "Initial eligibility and final proof refer to different tasks and statuses.",
+      "limits": "Service guidance describes procedure, not panel interpretation or candidate experience.",
+      "context": "French certification of experience",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "screening",
+        "assessing",
+        "notifying decision"
+      ],
+      "methods": [
+        "assessment interview",
+        "work simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "feasibility dossier",
+        "validation dossier"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O02",
+      "source_id": "S20261220T1800Z-S02",
+      "locator": "Observed sequence figure and §3",
+      "evidence_kind": "observation",
+      "observation": "In an observed BTS jury, reviewers first framed the task, discussed the candidate before formal review, prepared questions and then interviewed and deliberated. Researchers note that appraisal could already appear in the opening framing.",
+      "interpretation": "Stage diagrams miss the moment a reviewer begins judging or carrying context between steps.",
+      "limits": "Illustrated case and authors' synthesis; no estimated effect on outcomes.",
+      "context": "French certification of experience",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "framing assessment",
+        "interpreting portfolio"
+      ],
+      "methods": [
+        "observation",
+        "sequence analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "jury reference framework",
+        "candidate dossier"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O03",
+      "source_id": "S20261220T1800Z-S02",
+      "locator": "Rapporteur and reference-system sections",
+      "evidence_kind": "researcher-interpretation",
+      "observation": "A panel member's opening summary mixed description and personal judgments; researchers distinguish the reference document from how jurors collectively interpret and use evidence of prior experience.",
+      "interpretation": "A received, reduced packet can shape what the team probes even when everyone works against the same criteria.",
+      "limits": "No causal test of ordering or estimate of disagreement across qualifications.",
+      "context": "French certification of experience",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "summarizing evidence",
+        "deliberating"
+      ],
+      "methods": [
+        "observed deliberation analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "initial summary",
+        "qualification rubric"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O04",
+      "source_id": "S20261220T1800Z-S03",
+      "locator": "Pp.1–2, sequencing and monitoring",
+      "evidence_kind": "programme-evaluation",
+      "observation": "Researchers report that fragmented transitions left some candidates alone at dossier or jury stage. Different certificate issuers' systems rarely linked eligibility, submission, jury and later outcomes for the same people.",
+      "interpretation": "The evidence burden belongs partly to coordination, not only writing forms or speeding up individual stages.",
+      "limits": "Historical regional evaluation, not current process or an identified causal effect.",
+      "context": "French certification of experience",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "supporting transitions",
+        "monitoring attrition"
+      ],
+      "methods": [
+        "programme evaluation",
+        "workflow description"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "separate certificate systems"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O05",
+      "source_id": "S20261220T1800Z-S03",
+      "locator": "P.2, collective and enhanced support",
+      "evidence_kind": "programme-evaluation",
+      "observation": "Some employers coordinated finance, logistics and calendars collectively while dossiers remained individual. Enhanced support could extend upstream of the jury, and training could follow a partial award before another jury.",
+      "interpretation": "Shared infrastructure can reduce navigation effort without replacing individual demonstration of skill.",
+      "limits": "No comparable longitudinal effect size or financing generalization.",
+      "context": "French certification of experience",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "coordinating support",
+        "handling partial decision"
+      ],
+      "methods": [
+        "collective pathway",
+        "second assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "schedule",
+        "individual dossier"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O06",
+      "source_id": "S20261220T1800Z-S04",
+      "locator": "Figures 1–2, 2025 annual activity",
+      "evidence_kind": "official-statistics",
+      "observation": "DEPP reports 21,737 eligibility decisions granted, 19,200 applications examined by a jury and 16,700 partial-or-full validations including 12,800 full. Eligibility fell 23% while jury reviews rose 19% relative to 2024.",
+      "interpretation": "Calendar-year counts move in different directions without establishing an individual eligible-to-jury dropout rate.",
+      "limits": "Rounded figures for the covered system, not all VAE certifications or causal reform effects.",
+      "context": "French certification of experience",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "reporting cohorts"
+      ],
+      "methods": [
+        "administrative statistics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DEPP survey 62"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O07",
+      "source_id": "S20261220T1800Z-S05",
+      "locator": "Findings and methods, pp.21 and 32–33",
+      "evidence_kind": "reported-experience",
+      "observation": "The interview study covers 72 people who had entered a qualification using recognition. Forty-three complained about document turnaround; the authors also report strong support for available mentors and concerns about assessor currency. Three selected first-person cases illustrate experiences.",
+      "interpretation": "Someone can succeed in accessing recognition and still face time and documentation burdens; the interview frame misses those who never got in.",
+      "limits": "Historical selected interview sample, not the share of all users or nonusers.",
+      "context": "Australian vocational training recognition",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "interviewing",
+        "seeking support"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "thematic analysis",
+        "autobiographic cases"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "documentation",
+        "mentoring"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1800Z-O08",
+      "source_id": "S20261220T1800Z-S06",
+      "locator": "Summary, provider variation in assessing recognition",
+      "evidence_kind": "provider-research",
+      "observation": "Researchers found streamlined approaches using workplace observation, questioning and third-party reports, versus dossier-intensive unit mapping. They attribute some elaborate mapping to anticipated audit demands.",
+      "interpretation": "The same recipient task can accept direct observation or documentary evidence; assessors' expectations about auditing may shape the artifact more than candidate needs do.",
+      "limits": "Reported reasons, not a test of auditors' actual requirements or equivalence of validity.",
+      "context": "Australian vocational training recognition",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "vocational assessment",
+        "recognition of prior learning"
+      ],
+      "activities": [
+        "assessing competence",
+        "documenting audit evidence"
+      ],
+      "methods": [
+        "workplace observation",
+        "questioning",
+        "portfolio mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "third-party reports",
+        "audit trail"
+      ],
+      "signals": [
+        "evidence translation",
+        "participant burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a linked, anonymous candidate-path study or an assessor comparison of the same competency judged from workplace observation versus a dossier."
+}
