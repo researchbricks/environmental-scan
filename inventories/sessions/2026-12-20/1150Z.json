@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1150Z",
+  "scheduled_for": "2026-12-20T11:50:00Z",
+  "recorded_at": "2026-12-20T11:51:39.633Z",
+  "note_path": "rounds/ongoing/2026-12-20/1150Z.md",
+  "status": "evidence",
+  "question": "When an on-demand public service pilot ends, which workflow actually stops and which evidence supports the decision?",
+  "queries": [
+    "on demand transit pilot evaluation discontinued council staff report replaced fixed route ridership opt out after operator canceled following launch municipality",
+    "public service pilot evaluation discontinued after trial decision operational wind down library book locker government staff report",
+    "council shared mobility pilot evaluation ended not renewed public officer report usage timeline rides scheme official",
+    "site:collingwood.ca February 2 2026 Sandy Falcon on demand Crosstown weekend transit fixed staff report rides implementation",
+    "Collingwood 2026 cross town weekend fixed route restored official collingwood February transit 50 percent council staff report esribemeetings",
+    "site:cobourg.ca on demand pilot permanent May 2022 Cobourg official staff report schedule",
+    "site:guelph.ca Guelph RideCo mobility pilot approved 2020 permanent on demand August council minutes mobility",
+    "site:collingwood.ca Crosstown temporary replacement November 17 2026 bus accessibility official",
+    "site:collingwood.ca \"Crosstown\" \"weekend\" March April July 2026 fixed service boardings ridership post pilot",
+    "Collingwood February 2 2026 council minutes Crosstown Motion PW2026-001 site:pub-collingwood.escribemeetings.com",
+    "site:guelph.ca \"mobility services\" RideCo booking Guelph transit specialized"
+  ],
+  "screened": [
+    {
+      "candidate": "Crosstown East and West schedules",
+      "url": "https://www.collingwood.ca/community-access-mobility/public-transit",
+      "reason": "Published schedules linked from the current service page, with discontinuation label; tables do not separately identify day of week, so not proof of actual weekend passenger recovery."
+    },
+    {
+      "candidate": "Cobourg Transit",
+      "url": "https://www.cobourg.ca/transit",
+      "reason": "Separate hybrid model; not analysed after selecting Guelph as the specialized comparator."
+    },
+    {
+      "candidate": "Collingwood December 2026 discussions with another operator",
+      "reason": "Secondary lead about a later possibility, not primary evidence of reinstating or continuing the discontinued weekend pilot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1150Z-S01",
+      "key": "https://pub-collingwood.escribemeetings.com/filestream.ashx?DocumentId=8178",
+      "url": "https://pub-collingwood.escribemeetings.com/filestream.ashx?DocumentId=8178",
+      "title": "Transit Update, PW2026-01 / IN2026-01",
+      "type": "municipal staff evaluation",
+      "reporter_role": "Daniel Cole and Sandy Falcon, Town of Collingwood staff",
+      "published": "2026-02-02",
+      "accessed": "2026-12-20",
+      "scope_read": "Recommendation and pp. 2–9, conventional ridership, separate accessible rides and implementation rationale.",
+      "access_limit": "Different date/cutoff wording within the report; raw boardings and feedback not inspected. Committee date used.",
+      "evidence_chain": "collingwood-crosstown-weekend-ondemand",
+      "related_ids": [
+        "S20261220T1150Z-S02",
+        "S20261220T1150Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1150Z-S02",
+      "key": "https://www.collingwood.ca/governance-engagement/news-notices/town-collingwood-return-scheduled-transit-service",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/town-collingwood-return-scheduled-transit-service",
+      "title": "Town of Collingwood to Return to Scheduled Transit Service",
+      "type": "municipal service change notice",
+      "reporter_role": "Town of Collingwood, service owner",
+      "published": "2026-02-26",
+      "accessed": "2026-12-20",
+      "scope_read": "Entire notice and the linked transit parent's discontinuation label.",
+      "access_limit": "Notice and service information document scope of the change, not rider recovery or closure of the software contract.",
+      "evidence_chain": "collingwood-crosstown-weekend-ondemand",
+      "related_ids": [
+        "S20261220T1150Z-S01",
+        "S20261220T1150Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1150Z-S03",
+      "key": "https://www.collingwood.ca/governance-engagement/news-notices/temporary-service-disruption-crosstown-bus-updated",
+      "url": "https://www.collingwood.ca/governance-engagement/news-notices/temporary-service-disruption-crosstown-bus-updated",
+      "title": "Temporary Service Disruption: Crosstown Bus (updated)",
+      "type": "municipal operating notice",
+      "reporter_role": "Town of Collingwood, service owner",
+      "published": "2026-11-17",
+      "accessed": "2026-12-20",
+      "scope_read": "Original notice and dated 18 November resolution.",
+      "access_limit": "One weekday incident, not direct proof of weekend operations or the frequency of accessibility disruptions.",
+      "evidence_chain": "collingwood-crosstown-weekend-ondemand",
+      "related_ids": [
+        "S20261220T1150Z-S01",
+        "S20261220T1150Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1150Z-S04",
+      "key": "https://pub-guelph.escribemeetings.com/filestream.ashx?DocumentId=8480",
+      "url": "https://pub-guelph.escribemeetings.com/filestream.ashx?DocumentId=8480",
+      "title": "RideCo Pilot Project Transition to Permanent Program",
+      "type": "municipal procurement recommendation and pilot report",
+      "reporter_role": "Jason Simmons, Guelph Transit Operations report author",
+      "published": "2020-08-24",
+      "accessed": "2026-12-20",
+      "scope_read": "Five-page staff report, recommendation, Goals/Outcome and February 2019–February 2020 KPI table.",
+      "access_limit": "Before/after months with changed vehicle hours, missing baseline punctuality, not a rider survey or causal design.",
+      "evidence_chain": "guelph-rideco-mobility-2019-20",
+      "related_ids": [
+        "S20261220T1150Z-S05"
+      ]
+    },
+    {
+      "id": "S20261220T1150Z-S05",
+      "key": "https://guelph.ca/living/getting-around/bus/mobility-service/",
+      "url": "https://guelph.ca/living/getting-around/bus/mobility-service/",
+      "title": "Mobility Services (Accessible Service)",
+      "type": "municipal operational guidance",
+      "reporter_role": "City of Guelph, Guelph Transit",
+      "published": "undated",
+      "accessed": "2026-12-20",
+      "scope_read": "Door-to-door shared-ride description, operating information and delay-notification options.",
+      "access_limit": "Current listing at access, not actual booking trace, response times, retention study or contract read.",
+      "evidence_chain": "guelph-rideco-mobility-2019-20",
+      "related_ids": [
+        "S20261220T1150Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1150Z-O01",
+      "source_id": "S20261220T1150Z-S01",
+      "locator": "pp. 4–6, weekend ridership table, following prose and count disruption",
+      "evidence_kind": "municipal administrative data with provenance conflict",
+      "observation": "Weekend counts in the table decline from 6,037 in 2022 and 5,456 in 2023 to 3,633 in 2024 and 2,970 in 2025. The prose gives a 2,616 year-to-date count instead and describes 2023 as the introduction year while another paragraph dates the transition to June 2022. The report notes system-wide equipment-related undercount.",
+      "interpretation": "A downward trend informed the decision, but the publication does not support a clean single treatment date or silently interchangeable 2025 counts.",
+      "limits": "Data capture changed, no matched rider cohort or isolated causal effect, and a year-to-date and annual value may reflect different cutoffs.",
+      "context": "Collingwood conventional Crosstown weekend pilot",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service evaluation"
+      ],
+      "activities": [
+        "monitoring",
+        "checking denominators"
+      ],
+      "methods": [
+        "administrative counts",
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "pilot measurement and post-pilot operational trace"
+      ],
+      "tools": [
+        "ridership records"
+      ],
+      "signals": [
+        "cutoff ambiguity",
+        "instrumentation change"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1150Z-O02",
+      "source_id": "S20261220T1150Z-S01",
+      "locator": "pp. 7–9, analysis and phased recommendation",
+      "evidence_kind": "service operator explanation with separate utilization data",
+      "observation": "Staff attributed difficulty to booking friction, narrower shared pickup windows and predictability for time-sensitive trips. The separate specialized service began logging rejected and no-show rides in 2025, including 465 rejected requests and 267 no-shows; previous columns have no entries for those outcomes.",
+      "interpretation": "A bureau can stop one workflow while learning about unmet demand in another. Historical blanks are not zeros and booking refusals are not boardings.",
+      "limits": "Staff interpretation and newly tracked events; no directly linked rider interview or individual mode change.",
+      "context": "Collingwood public and specialized services",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public-service research"
+      ],
+      "activities": [
+        "interpreting workflow mismatch",
+        "tracking unmet demand"
+      ],
+      "methods": [
+        "operations analysis",
+        "support feedback"
+      ],
+      "frameworks_or_combinations": [
+        "pilot measurement and post-pilot operational trace"
+      ],
+      "tools": [
+        "Blaise"
+      ],
+      "signals": [
+        "time-window mismatch",
+        "new outcome logging"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1150Z-O03",
+      "source_id": "S20261220T1150Z-S02",
+      "locator": "Dated service change and TransitPlus caveat",
+      "evidence_kind": "operator discontinuation record",
+      "observation": "The town announced 1 March 2026 as the end of conventional on-demand rides and reinstatement of scheduled weekend Crosstown service. It retained Blaise for the separate specialized booking service and directed those riders to continue phone booking.",
+      "interpretation": "The decision applies to a use case, not to the underlying technology across the institution.",
+      "limits": "The public service page labels on-demand discontinued; no passenger-level recovery evidence, journey logs or contract review.",
+      "context": "Collingwood service change",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public service implementation"
+      ],
+      "activities": [
+        "communicating withdrawal",
+        "separating exceptions"
+      ],
+      "methods": [
+        "public service notices"
+      ],
+      "frameworks_or_combinations": [
+        "pilot measurement and post-pilot operational trace"
+      ],
+      "tools": [
+        "Blaise"
+      ],
+      "signals": [
+        "scoped decommissioning"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1150Z-O04",
+      "source_id": "S20261220T1150Z-S03",
+      "locator": "Original 17 November notice and 18 November update",
+      "evidence_kind": "post-change operating incident",
+      "observation": "The town reported a temporary Crosstown replacement bus with lift access for wheelchair users but stair boarding for others, including passengers with walkers; it then reported the kneeling mechanism restored.",
+      "interpretation": "A post-change operating artifact documents a distinct barrier for a differently situated group. The route and platform decisions do not by themselves establish accessibility on every run.",
+      "limits": "Single weekday disruption and restoration, not systematic evidence of post-switch access or weekend patronage.",
+      "context": "Collingwood Crosstown later operations",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "service operations follow-up"
+      ],
+      "activities": [
+        "recording exceptions",
+        "updating rider guidance"
+      ],
+      "methods": [
+        "incident notice"
+      ],
+      "frameworks_or_combinations": [
+        "pilot measurement and post-pilot operational trace"
+      ],
+      "tools": [],
+      "signals": [
+        "access dependency",
+        "dated restoration"
+      ],
+      "technology_maturity": "not-applicable",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1150Z-O05",
+      "source_id": "S20261220T1150Z-S04",
+      "locator": "KPI table p. 4 and optimization goals",
+      "evidence_kind": "pilot comparison and procurement recommendation",
+      "observation": "Guelph staff recommended retaining on-demand scheduling for specialized Mobility Services. Passengers rose from 4,069 to 4,350 between the two February periods while available bus hours also increased. Reported 96% pickup and 98% drop-off punctuality have no baseline percentages. The current service guidance still names RideCo among agreed delay channels.",
+      "interpretation": "Retained by a different service setting and endpoint. Punctual levels are not measured improvements without comparable baseline, and institutional continuity does not imply user preference or causal benefit.",
+      "limits": "Different municipality/eligibility and short KPI periods; service listing is a separate artifact but not a trip audit.",
+      "context": "Guelph specialized door-to-door service",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "procurement evaluation",
+        "service operations"
+      ],
+      "activities": [
+        "reviewing trial",
+        "checking baseline",
+        "tracking retention"
+      ],
+      "methods": [
+        "before/after KPI",
+        "operations guidance"
+      ],
+      "frameworks_or_combinations": [
+        "pilot measurement and post-pilot operational trace"
+      ],
+      "tools": [
+        "RideCo"
+      ],
+      "signals": [
+        "bounded continuation",
+        "missing baseline"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1150Z-O06",
+      "source_id": "S20261220T1150Z-S05",
+      "locator": "Service Delays and shared-ride description",
+      "evidence_kind": "current operating guidance",
+      "observation": "Guelph names telephone, TTY or RideCo app as mutually agreed notification channels for qualifying pickup delays. The stated notification rule does not cover delays arising during trips.",
+      "interpretation": "Channel availability and what event triggers use matter more than saying an app was retained.",
+      "limits": "No notification receipt, timely delivery or take-up counts reported on the page.",
+      "context": "Guelph accessible-service notification",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational documentation"
+      ],
+      "activities": [
+        "communicating exceptions"
+      ],
+      "methods": [
+        "policy document review"
+      ],
+      "frameworks_or_combinations": [
+        "pilot measurement and post-pilot operational trace"
+      ],
+      "tools": [
+        "RideCo",
+        "telephone",
+        "TTY"
+      ],
+      "signals": [
+        "channel alternatives",
+        "rule scope"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek measured after-withdrawal weekend boarding and direct rider accounts matched to the same previous trip; otherwise rotate to a non-transport case with verified termination and a comparable recipient decision."
+}
