@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1650Z",
+  "scheduled_for": "2026-12-20T16:50:00Z",
+  "recorded_at": "2026-12-20T16:52:18.787Z",
+  "note_path": "rounds/ongoing/2026-12-20/1650Z.md",
+  "status": "evidence",
+  "question": "Where can we trace citizen-generated census evidence into adoption, update and actual payment records, and where do the counts stop matching?",
+  "queries": [
+    "Strengthening the Role of Local Governments in Citizen Data Production Waste Picker Census Bogotá WIEGO 2026 census conduct list results excluded workers",
+    "Bogotá recicladores RURO censo 2024 2025 2026 UAESP listado exclusiones registro actualizado censo reciclador organizaciones datos contrato",
+    "Bogotá censo recicladores WIEGO UAESP actualización RURO 2021 2023 fuentes exclusión censistas pagados",
+    "site:uaesp.gov.co \"Resolución 086\" RURO corte actualizado 2025 inclusiones exclusiones sala pública UAESP",
+    "site:uaesp.gov.co Bogotá censo 2012 \"13.757\" recicladores pago 2013 2014 UAESP censo",
+    "site:corteconstitucional.gov.co Bogotá auto 275 2011 censo recicladores información actualizar Censo 2012 Auto 366 2014 UAESP",
+    "\"recicladores\" \"primer pago\" \"2013\" Bogotá UAESP 2013 2014 pagos inscritos pesaje informe",
+    "site:uaesp.gov.co \"toneladas\" \"recicladores\" \"pago\" 2013 plan de inclusión 2013 2014 corte"
+  ],
+  "screened": [
+    {
+      "candidate": "UAESP 196/2022 and 492/2023",
+      "reason": "2022 text repealed by 2023 per later 2025 recital; no separate current legal claims."
+    },
+    {
+      "candidate": "YouTube overview of three registries",
+      "reason": "Search metadata only; no transcript read, and registry facts checked against official actions.",
+      "url": "https://www.youtube.com/watch?v=Rc9rhAXAq6U"
+    },
+    {
+      "candidate": "Other monthly payment releases and beneficiary notices",
+      "reason": "No personal or nominative lists needed; later aggregate checks can be distinct."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1650Z-S01",
+      "key": "https://www.wiego.org/research-library-publications/waste-picker-census-bogota/",
+      "url": "https://www.wiego.org/research-library-publications/waste-picker-census-bogota/",
+      "title": "The Waste Picker Census in Bogotá",
+      "type": "research-case",
+      "reporter_role": "WIEGO and Collaborative on Citizen Data",
+      "published": "2026-10-19",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher and linked PDF pp.2–10, enumeration, design, household follow-up and registration",
+      "access_limit": "Retrospective case account, relies in part on the earlier WIEGO work. No survey microdata or sampling files examined.",
+      "evidence_chain": "bogota-2012-census-ruro",
+      "related_ids": [
+        "S20261220T1650Z-S02",
+        "S20261220T1650Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1650Z-S02",
+      "key": "https://www.wiego.org/research-library-publications/collection-data-waste-pickers-colombia-2012-2022/",
+      "url": "https://www.wiego.org/research-library-publications/collection-data-waste-pickers-colombia-2012-2022/",
+      "title": "The Collection of Data on Waste Pickers in Colombia, 2012–2022",
+      "type": "research-brief",
+      "reporter_role": "Federico Parra and Joann Vanek",
+      "published": "2023",
+      "accessed": "2026-12-20",
+      "scope_read": "Publisher and linked brief pp.5–9, census fieldwork and RURO table",
+      "access_limit": "Earlier related account, not independent corroboration of the 2026 case. Exact cross-site deduplication not disclosed in passages read.",
+      "evidence_chain": "bogota-2012-census-ruro",
+      "related_ids": [
+        "S20261220T1650Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1650Z-S03",
+      "key": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52101",
+      "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52101",
+      "title": "Resolución 61 de 2013 (UAESP)",
+      "type": "administrative-decision",
+      "reporter_role": "UAESP, district agency accepting the census",
+      "published": "2013",
+      "accessed": "2026-12-20",
+      "scope_read": "Official indexed recitals on January acceptance and adoption as registry base; corroborating attached-record summary in Auto 366",
+      "access_limit": "Direct reader failed; no examination of the incorporated individual-level files.",
+      "evidence_chain": "bogota-2012-census-ruro",
+      "related_ids": [
+        "S20261220T1650Z-S01",
+        "S20261220T1650Z-S04"
+      ]
+    },
+    {
+      "id": "S20261220T1650Z-S04",
+      "key": "https://www.corteconstitucional.gov.co/relatoria/autos/2014/a366-14.htm",
+      "url": "https://www.corteconstitucional.gov.co/relatoria/autos/2014/a366-14.htm",
+      "title": "Auto 366 de 2014",
+      "type": "judicial-record",
+      "reporter_role": "Colombian Constitutional Court summarizing worker submissions and district responses",
+      "published": "2014",
+      "accessed": "2026-12-20",
+      "scope_read": "Accessible portions of petition and evidentiary record, paras. on earlier census, RURO and RUOR",
+      "access_limit": "Quoted case submissions are not findings of fact; no current legal advice or claim of ultimate disposition.",
+      "evidence_chain": "bogota-2012-census-ruro",
+      "related_ids": [
+        "S20261220T1650Z-S03",
+        "S20261220T1650Z-S07"
+      ]
+    },
+    {
+      "id": "S20261220T1650Z-S05",
+      "key": "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?i=176838",
+      "url": "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?i=176838",
+      "title": "Resolución 086 de 2025 (UAESP)",
+      "type": "administrative-decision",
+      "reporter_role": "UAESP Subdirección de Aprovechamiento",
+      "published": "2025-03-04",
+      "accessed": "2026-12-20",
+      "scope_read": "Official indexed recitals and municipal thematic index entry on update adding 360",
+      "access_limit": "Full text reader inaccessible; nominative annex not opened. No total applicants, denials, runtime or disbursements verified.",
+      "evidence_chain": "bogota-2012-census-ruro",
+      "related_ids": [
+        "S20261220T1650Z-S03"
+      ]
+    },
+    {
+      "id": "S20261220T1650Z-S06",
+      "key": "https://bogota.gov.co/mi-ciudad/habitat/bogota-humana-ha-pagado-casi-3000-millones-los-recicladores-de",
+      "url": "https://bogota.gov.co/mi-ciudad/habitat/bogota-humana-ha-pagado-casi-3000-millones-los-recicladores-de",
+      "title": "Bogotá Humana ha pagado casi $3.000 millones a los recicladores de oficio",
+      "type": "municipal-announcement",
+      "reporter_role": "Bogotá portal, published by Javier Cortés, reporting UAESP",
+      "published": "2013-10-24",
+      "accessed": "2026-12-20",
+      "scope_read": "Full short article and four-period payment table",
+      "access_limit": "Program announcement; narrative/table disagree on some quantities and do not show person-level matching.",
+      "evidence_chain": "bogota-2013-reclaimer-payments",
+      "related_ids": [
+        "S20261220T1650Z-S03",
+        "S20261220T1650Z-S07"
+      ]
+    },
+    {
+      "id": "S20261220T1650Z-S07",
+      "key": "https://portal1.contraloriabogota.gov.co/sites/default/files/Contenido/Informes/Auditoria/Direcci%C3%B3n%20Sector%20Servicios%20P%C3%BAblicos/PAD_2013/Visitas%20Fiscales/VF_UAESP_PAGO_RECICLADORES.pdf",
+      "url": "https://portal1.contraloriabogota.gov.co/sites/default/files/Contenido/Informes/Auditoria/Direcci%C3%B3n%20Sector%20Servicios%20P%C3%BAblicos/PAD_2013/Visitas%20Fiscales/VF_UAESP_PAGO_RECICLADORES.pdf",
+      "title": "Contraloría visita fiscal: pago a recicladores",
+      "type": "fiscal-audit",
+      "reporter_role": "Contraloría de Bogotá, district fiscal auditor",
+      "published": "2013",
+      "accessed": "2026-12-20",
+      "scope_read": "Public audit printed pp.6–7, 14–16 and 39–40; Cuadro 1 and weighing validation finding",
+      "access_limit": "Audit objections and administrative data sources, not proof of confirmed fraud or final fiscal liability; no row-level reproduction.",
+      "evidence_chain": "bogota-2013-reclaimer-payments",
+      "related_ids": [
+        "S20261220T1650Z-S04",
+        "S20261220T1650Z-S06"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1650Z-O01",
+      "source_id": "S20261220T1650Z-S01",
+      "locator": "PDF printed pp.6–7; field design",
+      "evidence_kind": "research-case",
+      "observation": "Some warehouses declined as intake points; 1,536 served. The design scheduled eight hours on six selected days per site and added 33 routes mapped with worker organizations. Worker leaders reviewed the form and observed implementation.",
+      "interpretation": "A separate sampling route was needed for workers selling outside warehouses.",
+      "limits": "No refusal denominator or independent itinerary audit.",
+      "context": "Bogotá census, registry and public administration",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory census",
+        "administrative research"
+      ],
+      "activities": [
+        "site selection",
+        "field enumeration"
+      ],
+      "methods": [
+        "venue-based sampling",
+        "participatory mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "questionnaire",
+        "route maps"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O02",
+      "source_id": "S20261220T1650Z-S01",
+      "locator": "PDF printed pp.7–8; household supplement",
+      "evidence_kind": "research-case",
+      "observation": "A later household survey sought contributions by people who might not visit warehouses, including women, older adults and disabled people.",
+      "interpretation": "An eligibility-oriented census venue can miss household labor. A different instrument addressed a different phenomenon.",
+      "limits": "No separate household sample size established here; not added to the registry count.",
+      "context": "Bogotá census, registry and public administration",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory census",
+        "administrative research"
+      ],
+      "activities": [
+        "household characterization"
+      ],
+      "methods": [
+        "post-census survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "household questionnaire"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O03",
+      "source_id": "S20261220T1650Z-S02",
+      "locator": "Brief pp.6–7; screening",
+      "evidence_kind": "research-case",
+      "observation": "The 2023 brief reports 14,414 after warehouse collection and mentions 855 additional route records before 13,984 verified. The 2026 case describes 14,414 collected with 13,984 formally registered by September 2012.",
+      "interpretation": "The wording leaves the pooled pre-screen denominator uncertain. Source versions must be retained rather than calculating an apparent rejection rate.",
+      "limits": "No raw merged file or dedup trail. 'Registered' in the 2026 text should not be equated to a formal RURO launch.",
+      "context": "Bogotá census, registry and public administration",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory census",
+        "administrative research"
+      ],
+      "activities": [
+        "checking denominator",
+        "screening"
+      ],
+      "methods": [
+        "case-report comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "census records"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O04",
+      "source_id": "S20261220T1650Z-S03",
+      "locator": "Recitals and adoption as base",
+      "evidence_kind": "institutional-record",
+      "observation": "The adopting resolution cites internal January 2013 acceptance of the university census database, while the technical office stated that basic requirements were met; the 2013 resolution adopts the census as the registry base.",
+      "interpretation": "Here the agency's actual adoption is visible, but acceptance and technical confidence are not interchangeable.",
+      "limits": "Official index and court evidentiary summary only, no original acceptance record or internal testing.",
+      "context": "Bogotá census, registry and public administration",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory census",
+        "administrative research"
+      ],
+      "activities": [
+        "accepting deliverable",
+        "building registry"
+      ],
+      "methods": [
+        "institutional handover"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "census database",
+        "RURO"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O05",
+      "source_id": "S20261220T1650Z-S04",
+      "locator": "Worker representations and agency evidence, paras. on census integration",
+      "evidence_kind": "stakeholder-submission",
+      "observation": "The Court records petitioners questioning publication of official results and why the 2010 and 2012 exercises were not integrated; the district described its identification efforts via the census and individual and organization registers.",
+      "interpretation": "Earlier work can be reviewed and still not be integrated; actors contested that step.",
+      "limits": "Parties' statements, not judicial verification of an actual merge or its absence. The fiscal audit separately criticized non-use of prior products.",
+      "context": "Bogotá census, registry and public administration",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory census",
+        "administrative research"
+      ],
+      "activities": [
+        "contesting evidence",
+        "reconciling vintages"
+      ],
+      "methods": [
+        "evidentiary review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "2010 and 2012 censuses",
+        "RURO",
+        "RUOR"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O06",
+      "source_id": "S20261220T1650Z-S05",
+      "locator": "2025 update and municipal thematic index",
+      "evidence_kind": "institutional-record",
+      "observation": "The municipal index says this March 2025 update adds 360 people who applied and met requirements, under a regime using field verification.",
+      "interpretation": "A dated register change is not a new census, nor a record of payment.",
+      "limits": "Count is additions for this act only, not a population or denial rate.",
+      "context": "Bogotá census, registry and public administration",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "participatory census",
+        "administrative research"
+      ],
+      "activities": [
+        "updating registry"
+      ],
+      "methods": [
+        "administrative application and verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RURO"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O07",
+      "source_id": "S20261220T1650Z-S06",
+      "locator": "24 October article, eligibility and payment schedule",
+      "evidence_kind": "municipal-report",
+      "observation": "The district says payments required census inclusion, weighing at an authorized site and banking, and lists 3,469 workers in the fourth period after 2,120 in the first.",
+      "interpretation": "Payment is positive evidence of downstream use of census eligibility, not completion for all screened workers.",
+      "limits": "Period totals cannot be summed as unique people. City table's mass/text inconsistencies and differing audit counts are retained, not resolved.",
+      "context": "Bogotá district reclaimer service fees",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "administrative evidence",
+        "fiscal audit"
+      ],
+      "activities": [
+        "linking eligibility to payment"
+      ],
+      "methods": [
+        "administrative reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "authorized weighing",
+        "banking"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O08",
+      "source_id": "S20261220T1650Z-S07",
+      "locator": "Cuadro 1 and Graph 2, pp.14–16",
+      "evidence_kind": "fiscal-audit",
+      "observation": "From agency resolutions, the auditor reports 790 and 1,323 entries for two resolutions at the first cutoff (graph 2,113) and 3,469 at the fourth cutoff, with 12,854,560 kg for the fourth. The city table instead has 2,120 in the first and shows 3,469 in both fourth-period cells.",
+      "interpretation": "Use bimonthly cutoff, resolution and unit as explicit provenance; aligned dates alone do not reconcile differing first-period values.",
+      "limits": "No individual reconciliation. The audit's 10,465 is the sum of resolution counts; unique count is not established by that table.",
+      "context": "Bogotá district reclaimer service fees",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "administrative evidence",
+        "fiscal audit"
+      ],
+      "activities": [
+        "audit reconciliation",
+        "validating units"
+      ],
+      "methods": [
+        "resolution comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "payment resolutions",
+        "audit tables"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T1650Z-O09",
+      "source_id": "S20261220T1650Z-S07",
+      "locator": "Fiscal finding, pp.39–40",
+      "evidence_kind": "fiscal-audit",
+      "observation": "The auditor questioned independent assurance of authorized private warehouse operators' signed weighing sheets and controls against repeated weighing.",
+      "interpretation": "A signed record can trigger a real payment while underlying transaction measurement remains disputed.",
+      "limits": "Audit concern, not proof of duplicate weights in a specific case or final responsibility.",
+      "context": "Bogotá district reclaimer service fees",
+      "regions": [
+        "Colombia"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "research_types": [
+        "administrative evidence",
+        "fiscal audit"
+      ],
+      "activities": [
+        "auditing transaction evidence"
+      ],
+      "methods": [
+        "document validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "signed weighing sheets"
+      ],
+      "signals": [
+        "measurement coverage",
+        "evidence handoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek aggregate uncertainty or coverage documentation from a currently participating and a refusing intake site, or rotate to another sector for matched dated decisions."
+}
