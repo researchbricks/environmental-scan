@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T1210Z",
+  "scheduled_for": "2026-12-20T12:10:00Z",
+  "recorded_at": "2026-12-20T12:11:16.894Z",
+  "note_path": "rounds/ongoing/2026-12-20/1210Z.md",
+  "status": "evidence",
+  "question": "Can a reader's correction be traced through the original historical claim to an explicit public revision?",
+  "queries": [
+    "community mapping residents corrected map after publication wrong names boundaries updated community feedback project case first person",
+    "public history map corrected after reader pointed out correction archive community map publication original newspaper",
+    "site:capradio.org Meadowview map boundary correction updates submitted responses 50",
+    "\"an earlier version of this map\" \"reader\" correction map neighborhood journalism map public news",
+    "map corrected \"a reader pointed out\" neighborhood map correction cartographer historical geography",
+    "\"The anxiety of (mis)naming\" \"corrected\" land survey placenames author repository Meixian",
+    "Library of Congress Sanborn map correction record visible original printed edition corrected image Library of Congress",
+    "site:ferringhistorygroup.co.uk Pound Gate relic gate 1911 map June 2020 Ferring history magazine correction"
+  ],
+  "screened": [
+    {
+      "candidate": "CapRadio Meadowview map revisitation",
+      "reason": "Already indexed at 12:00. Search did not establish a named reader correction or amended map; collecting extra responses is not equivalent."
+    },
+    {
+      "candidate": "Meixian land parcel place-name ethnography",
+      "url": "https://doi.org/10.1080/02757206.2025.2497253",
+      "reason": "Potential different setting, but direct full-text reading did not load for verification of what was actually corrected."
+    },
+    {
+      "candidate": "Library of Congress Sanborn guidance",
+      "url": "https://www.loc.gov/static/collections/sanborn-maps/about-this-collection/overview.html",
+      "reason": "Describes historical update layers, which can reflect changing buildings rather than corrections supplied by a reader; left as comparator lead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T1210Z-S01",
+      "key": "https://www.ferringhistorygroup.co.uk/wp-content/uploads/2024/05/FH-Magazine-05-2019.pdf",
+      "url": "https://www.ferringhistorygroup.co.uk/wp-content/uploads/2024/05/FH-Magazine-05-2019.pdf",
+      "title": "Another relic… and a mystery, Ferring History Magazine 2019",
+      "type": "local history society magazine field note",
+      "reporter_role": "Ferring History Group; Ed Miller identifies himself as author in his correction",
+      "published": "2019",
+      "accessed": "2026-12-20",
+      "scope_read": "Printed pp. 19–20, photograph, 1911 map extract, identification and invitation to readers.",
+      "access_limit": "Issue year, not PDF upload date. The original article did not establish the identification independently of its map reading.",
+      "evidence_chain": "ferring-history-pound-gate",
+      "related_ids": [
+        "S20261220T1210Z-S02"
+      ]
+    },
+    {
+      "id": "S20261220T1210Z-S02",
+      "key": "https://www.ferringhistorygroup.co.uk/wp-content/uploads/2024/05/FH-Magazine-06-2020.pdf",
+      "url": "https://www.ferringhistorygroup.co.uk/wp-content/uploads/2024/05/FH-Magazine-06-2020.pdf",
+      "title": "Pound Gate, Ferring History Magazine 2020",
+      "type": "local history society magazine correction",
+      "reporter_role": "Ed Miller, local history writer",
+      "published": "2020",
+      "accessed": "2026-12-20",
+      "scope_read": "Printed p. 8, reader correction, check against historical maps and alternative explanation.",
+      "access_limit": "Reader's original message and exact date not public in this issue; no independent measurement or verification of final origin.",
+      "evidence_chain": "ferring-history-pound-gate",
+      "related_ids": [
+        "S20261220T1210Z-S01"
+      ]
+    },
+    {
+      "id": "S20261220T1210Z-S03",
+      "key": "https://mattlandfield.com/?p=522",
+      "url": "https://mattlandfield.com/?p=522",
+      "title": "Requiem for a Living City: Notes on a Home in TriBeCa",
+      "type": "personal local history article with appended correction",
+      "reporter_role": "Matt Landfield, author and former resident",
+      "published": "2019-02-19",
+      "accessed": "2026-12-20",
+      "scope_read": "Date line, historical photo caption in the body and correction in closing notes.",
+      "access_limit": "Original online version and reader's original message were not verified; correction has no separately visible publication date.",
+      "evidence_chain": "landfield-tribeca-photo-correction",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T1210Z-O01",
+      "source_id": "S20261220T1210Z-S01",
+      "locator": "Printed pp. 19–20, Another relic… and a mystery",
+      "evidence_kind": "published original with photo, historical map and interpretation",
+      "observation": "The original identifies the visible iron gate with the Ferring Grange boundary and reads a short line on an excerpt of the 1911 map as the likely gate mark. It specifically asks readers to help explain the physical orientation of the gate.",
+      "interpretation": "A reader can help resolve an unexpected question, not only the discrepancy the author originally noticed.",
+      "limits": "Original claim and documented invitation only; the nearby physical and historic features had not been established as the same object.",
+      "context": "Ferring, West Sussex",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "local historical inquiry"
+      ],
+      "activities": [
+        "matching field observations to maps",
+        "asking for feedback"
+      ],
+      "methods": [
+        "photographic observation",
+        "historical map comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public correction and evidence recheck"
+      ],
+      "tools": [
+        "magazine",
+        "Ordnance Survey map"
+      ],
+      "signals": [
+        "inferred object identity",
+        "open invitation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261220T1210Z-O02",
+      "source_id": "S20261220T1210Z-S02",
+      "locator": "Printed p. 8, first three paragraphs",
+      "evidence_kind": "reader objection as reported by author, with subsequent check",
+      "observation": "Miller says a reader observed that the 1911 symbol was about 100 yards farther north than today's relic. The author re-checked the 1911 map at the relic location, found no gate shown there, and withdrew the Grange gate identification.",
+      "interpretation": "A comment is stronger when it can be tied to the exact original proposition and an author confirms what they checked rather than merely changing the text.",
+      "limits": "Approximate distance in the author's account. Neither reader's message nor the independent survey measurements were reviewed.",
+      "context": "Ferring, West Sussex",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "local historical inquiry",
+        "public correction"
+      ],
+      "activities": [
+        "verifying reader feedback",
+        "retracting identification"
+      ],
+      "methods": [
+        "map-to-place comparison",
+        "serial publication comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public correction and evidence recheck"
+      ],
+      "tools": [
+        "magazine",
+        "historical map"
+      ],
+      "signals": [
+        "reader-triggered correction",
+        "reason preserved"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1210Z-O03",
+      "source_id": "S20261220T1210Z-S02",
+      "locator": "Printed p. 8, later map comparison and final paragraphs",
+      "evidence_kind": "reported reanalysis with unresolved competing hypotheses",
+      "observation": "The follow-up says the 1932 and 1943 maps show no gate there, while 1962 and 1969 show an unusual entrance near the cottage. It describes a possible association with an animal pound or a moved gate but leaves the object's actual origin and mechanism unresolved.",
+      "interpretation": "A correction can invalidate one inference without proving an alternative. A map's omission is not proof of physical absence.",
+      "limits": "The later map feature is an entrance, not a proven depiction of the same gate; no continuous provenance between mapped dates.",
+      "context": "Ferring, West Sussex",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "local historical inquiry"
+      ],
+      "activities": [
+        "rechecking versions",
+        "retaining uncertainty"
+      ],
+      "methods": [
+        "historical map series comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public correction and evidence recheck"
+      ],
+      "tools": [
+        "Ordnance Survey maps"
+      ],
+      "signals": [
+        "alternative remains unverified",
+        "representational gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261220T1210Z-O04",
+      "source_id": "S20261220T1210Z-S03",
+      "locator": "Appended Correction and publication date line",
+      "evidence_kind": "author-visible correction after reader report",
+      "observation": "Landfield says a reader corrected the location assigned to a 1965 urban-renewal photograph in his TriBeCa article. The appended note names the earlier and replacement street references; the public evidence for this pass does not include the reader's original message or a separately dated earlier page.",
+      "interpretation": "An appended correction is discoverable even when the original page version and reasoning are missing. It is not equivalent to a verified historical photo analysis.",
+      "limits": "Exact correction date and independent source for the revised location were not established.",
+      "context": "TriBeCa, New York",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "local history",
+        "public reporting"
+      ],
+      "activities": [
+        "receiving corrections",
+        "annotating a public article"
+      ],
+      "methods": [
+        "caption comparison"
+      ],
+      "frameworks_or_combinations": [
+        "public correction and evidence recheck"
+      ],
+      "tools": [
+        "blog",
+        "archival photograph"
+      ],
+      "signals": [
+        "explicit correction",
+        "original version unavailable"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek a trace where the reader's original correction is public and the editor accepted or rejected it with reasons, preferably in a different language and with the affected artifact or dataset version available."
+}
