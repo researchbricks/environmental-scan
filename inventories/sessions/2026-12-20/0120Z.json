@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261220T0120Z",
+  "scheduled_for": "2026-12-20T01:20:00Z",
+  "recorded_at": "2026-12-20T01:20:58.708Z",
+  "note_path": "rounds/ongoing/2026-12-20/0120Z.md",
+  "status": "evidence",
+  "question": "When local readers propose questions, what work turns those questions into publishable evidence and what outcomes are actually measured?",
+  "queries": [
+    "site:journalism.co.uk newsroom experiments local community readers workflow reporter",
+    "site:citizensandtech.org community journalism research project local news community",
+    "site:current.org local newsroom lessons experiment public media community data",
+    "NottinghamshireLive people powered journalism Association Journalism Education research article reader widget authors 2021",
+    "Hearken randomized local newsroom reader questions engagement news experiment primary research Curry Stroud",
+    "randomized experiment engaged journalism local news answer reader submitted questions Curry Stroud 20 news sites Center Media Engagement",
+    "Stroud Van Duyn 20 local news Hearken randomized audience questions subscriptions field experiment DOI no page views",
+    "\"Curbing the decline of local news by building relationships\" PDF Stroud Van Duyn methods pdf repository jqad018"
+  ],
+  "screened": [
+    {
+      "candidate": "Local newsroom job posting",
+      "reason": "Stated duties rather than work observed."
+    },
+    {
+      "candidate": "University research summary and original journal abstract",
+      "url": "https://academic.oup.com/joc/article-abstract/73/5/452/7226248",
+      "reason": "Same experiment, not two independent sources; full paper not inspected."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261220T0120Z-S01",
+      "key": "https://www.journalism.co.uk/nottinghamshirelive-experiments-with-people-powered-journalism/",
+      "url": "https://www.journalism.co.uk/nottinghamshirelive-experiments-with-people-powered-journalism/",
+      "title": "NottinghamshireLive experiments with people-powered journalism",
+      "type": "practitioner-interview-report",
+      "reporter_role": "Marcela Kunova, trade reporter directly interviewing the newsroom editor and academic lead",
+      "published": "2021-07-28",
+      "scope_read": "Full account, reporting workflow, editor's claims and measurement caveat",
+      "access_limit": "Selected project coverage; reader-level outcomes not measured in report",
+      "evidence_chain": "nottinghamshirelive-asknottslive",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261220T0120Z-S02",
+      "key": "doi:10.1093/joc/jqad018",
+      "url": "https://mediaengagement.org/research/local-news-engaged-journalism/",
+      "title": "Curbing the decline of local news by building relationships with the audience",
+      "type": "research-article",
+      "reporter_role": "Natalie Jomini Stroud and Emily Van Duyn; study details and results reported by their university center",
+      "published": "2023-07-19",
+      "scope_read": "Journal abstract and study organization's full explainer, site allocation, outcomes and workload report",
+      "access_limit": "Full journal article not verified; sites share a parent company, intervention bundled",
+      "evidence_chain": "stroud-van-duyn-engaged-local-news-2023",
+      "accessed": "2026-12-20",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261220T0120Z-O01",
+      "source_id": "S20261220T0120Z-S01",
+      "locator": "Project implementation and editor interview",
+      "evidence_kind": "reported-practice",
+      "observation": "Readers suggested topics via a widget and four journalism students worked on stories with the local newsroom. The editor described additional investigation and legal input for one sensitive story.",
+      "interpretation": "A topic submission is a lead. The time and authority to verify it came from the reporting partnership, not from intake alone.",
+      "limits": "No unselected-topic denominator; no formal audience metric evaluation was reported.",
+      "context": "Local newsroom community reporting",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism and audience research"
+      ],
+      "activities": [
+        "topic intake",
+        "verification",
+        "assessment"
+      ],
+      "methods": [
+        "direct practitioner interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "question widget"
+      ],
+      "signals": [
+        "lead versus verification",
+        "institutional access"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0120Z-O02",
+      "source_id": "S20261220T0120Z-S02",
+      "locator": "Study details and audience relationship",
+      "evidence_kind": "reported-study-result",
+      "observation": "Twenty US local news sites under one parent company were grouped by size and randomized to a six-month initiative or ordinary practice. The initiative combined question intake, voting and planned reporting of top requests.",
+      "interpretation": "A public vote and journalistic assignment are distinct filters. The study compares the whole process rather than isolating any one step.",
+      "limits": "Research summary plus abstract, not full article; no tracking of all submitters or unselected questions.",
+      "context": "Local newsroom community reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism and audience research"
+      ],
+      "activities": [
+        "topic intake",
+        "verification",
+        "assessment"
+      ],
+      "methods": [
+        "cluster randomized field experiment",
+        "two-wave audience survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Hearken"
+      ],
+      "signals": [
+        "bundled intervention",
+        "audience influence"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261220T0120Z-O03",
+      "source_id": "S20261220T0120Z-S02",
+      "locator": "Effect on Revenue and Takeaways",
+      "evidence_kind": "reported-study-result",
+      "observation": "New subscriptions increased in the intervention group, while the university account reports no effect on renewals or web traffic. Workload was a concern for most of the participating newsrooms.",
+      "interpretation": "Outcome-specific success need not imply broader engagement, lower reporting cost or sustainability.",
+      "limits": "No magnitude or training-versus-platform effect verified; no post-trial follow-up inspected.",
+      "context": "Local newsroom community reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journalism and audience research"
+      ],
+      "activities": [
+        "topic intake",
+        "verification",
+        "assessment"
+      ],
+      "methods": [
+        "publisher metrics",
+        "staff accounts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Hearken"
+      ],
+      "signals": [
+        "positive outcome",
+        "null outcomes",
+        "staff burden"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one newsroom that records what happened to questions not selected, including an explicit response and what the original contributor understood from it."
+}
