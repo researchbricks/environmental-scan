@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2040Z",
+  "scheduled_for": "2026-12-21T20:40:00Z",
+  "recorded_at": "2026-12-21T20:40:52.723Z",
+  "note_path": "rounds/ongoing/2026-12-21/2040Z.md",
+  "status": "evidence",
+  "question": "Which sources document what was stated, scored and actually observed when firms decided to bid or ask for clarification?",
+  "queries": [
+    "bid no bid tender decision contractors empirical interviews actual bids reasons construction selection tender opportunity empirical multi contractor Indonesia Ghana Brazil study",
+    "decisão participar licitações pesquisa entrevista empresas orçamento licitação decisão não competir construção método estudo"
+  ],
+  "screened": [
+    {
+      "candidate": "Additional Qatar rankings",
+      "reason": "More rankings without matched decision evidence; deferred for geographic follow-up."
+    },
+    {
+      "candidate": "Proceedings translations",
+      "reason": "Same work; used Portuguese record and a single canonical DOI."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2040Z-S01",
+      "key": "doi:10.1108/ecam-01-2016-0029",
+      "url": "https://www.sciencedirect.com/org/science/article/pii/S0969998817000649",
+      "title": "Bid or no-bid decision factors of indigenous contractors in Nigeria",
+      "type": "journal article",
+      "reporter_role": "O. A. Olatunji, O. I. Aje and S. Makanjuola",
+      "published": "2017",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract with sample and factor results",
+      "access_limit": "No underlying bid logs or full calibration procedure in accessible abstract",
+      "evidence_chain": "olatunji-nigeria-bid-factors-2017",
+      "related_ids": [
+        "S20261221T2040Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T2040Z-S02",
+      "key": "doi:10.3390/buildings12030379",
+      "url": "https://www.mdpi.com/2075-5309/12/3/379",
+      "title": "Critical Factors Affecting Contractors’ Decision to Bid: A Global Perspective",
+      "type": "journal article",
+      "reporter_role": "Construction management review authors",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Selection criteria, table of studies and limitations",
+      "access_limit": "No consistent prospective decision records in eligibility; cannot infer absence from excluded studies",
+      "evidence_chain": "review-construction-bid-factors-2022",
+      "related_ids": [
+        "S20261221T2040Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T2040Z-S03",
+      "key": "doi:10.3390/buildings14103114",
+      "url": "https://www.mdpi.com/2075-5309/14/10/3114",
+      "title": "Exploring Bid/No-Bid Decision Factors of Construction Contractors for Building and Infrastructure Projects",
+      "type": "journal article",
+      "reporter_role": "Saudi construction sector study authors",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Practitioner screening, survey subgroup methods and factor grouping",
+      "access_limit": "Ranking measures not joined to an observed decision about a specific tender",
+      "evidence_chain": "saudi-bid-factors-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2040Z-S04",
+      "key": "doi:10.59254/sbpo-2021-131369",
+      "url": "https://proceedings.science/proceedings/sbpo-2021/paper/131369?lang=pt-br",
+      "title": "Modelo multicritério para decisão acerca de participação em processo licitatório",
+      "type": "conference paper",
+      "reporter_role": "Naiara Silva Nascimento, Jordana de Souza Nogueira and Maria Creuza Borges de Araújo",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "Portuguese proceedings abstract and metadata",
+      "access_limit": "No accessible full follow-up or outcomes in the abstract checked",
+      "evidence_chain": "nascimento-brazil-electre-tri-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2040Z-S05",
+      "key": "url:https://centaur.reading.ac.uk/16293",
+      "url": "https://centaur.reading.ac.uk/16293/1/The_tendering_process_and_performance_analysis_of_a_public_building_project_in_Ghana.pdf",
+      "title": "The tendering process and performance analysis of a public building project in Ghana",
+      "type": "conference paper",
+      "reporter_role": "Samuel Laryea",
+      "published": "2008",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, research method, query table and procurement process sections",
+      "access_limit": "One retrospective case, consultant rather than bidders as main interviewees",
+      "evidence_chain": "laryea-ghana-tender-queries-2008",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2040Z-S06",
+      "key": "url:https://repositorio.ufscar.br/server/api/core/bitstreams/ab25f337-ca94-4dfe-bc56-84d4bd2d11b3/content",
+      "url": "https://repositorio.ufscar.br/server/api/core/bitstreams/ab25f337-ca94-4dfe-bc56-84d4bd2d11b3/content",
+      "title": "UFSCar doctoral study on tender decision modeling",
+      "type": "doctoral thesis",
+      "reporter_role": "Jadilson, UFSCar thesis author",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Portuguese decision model chapter, simulation appendix and further work",
+      "access_limit": "Historical and simulated timing should not be confused with prospective use; model not rerun",
+      "evidence_chain": "ufscar-jadilson-tender-decisions",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2040Z-O01",
+      "source_id": "S20261221T2040Z-S01",
+      "locator": "Publisher abstract with sample and factor results",
+      "evidence_kind": "reported finding or research method",
+      "observation": "Questionnaires from 64 engineering management employees covered 41 factors. Authors report that most of the 11 factors retained as statistically significant were among those respondents rated low.",
+      "interpretation": "Stated importance and a statistical grouping or selection criterion can diverge; neither alone verifies a reason recorded before a bid.",
+      "limits": "Abstract gives no linked opportunity-level decisions to audit. Avoid treating the factor analysis as actual behavior validation.",
+      "context": "Bidding, nonparticipation and project-evidence decisions",
+      "regions": [
+        "Nigeria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "construction management survey"
+      ],
+      "activities": [
+        "eliciting selection factors"
+      ],
+      "methods": [
+        "questionnaire and principal components"
+      ],
+      "frameworks_or_combinations": [
+        "importance rating and factor analysis"
+      ],
+      "tools": [
+        "questionnaire"
+      ],
+      "signals": [
+        "rated and retained differ"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2040Z-O02",
+      "source_id": "S20261221T2040Z-S02",
+      "locator": "Selection criteria, table of studies and limitations",
+      "evidence_kind": "reported finding or research method",
+      "observation": "A review combined 24 studies that supplied mean ratings or comparable importance statistics. Its evidence table explicitly includes the 2017 Olatunji study as S14.",
+      "interpretation": "A secondary review can clarify factor vocabulary and variation but is not independent confirmation of the included data.",
+      "limits": "Selection required reported summaries; decision diaries or noncomparable qualitative evidence need a separate basis.",
+      "context": "Bidding, nonparticipation and project-evidence decisions",
+      "regions": [
+        "Multiple countries"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-analysis"
+      ],
+      "activities": [
+        "harmonizing evidence"
+      ],
+      "methods": [
+        "systematic selection and comparative ranking"
+      ],
+      "frameworks_or_combinations": [
+        "survey-based factor synthesis"
+      ],
+      "tools": [
+        "reference database and extraction spreadsheet"
+      ],
+      "signals": [
+        "measurement inclusion boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T2040Z-O03",
+      "source_id": "S20261221T2040Z-S03",
+      "locator": "Practitioner screening, survey subgroup methods and factor grouping",
+      "evidence_kind": "reported finding or research method",
+      "observation": "Three experienced practitioners vetted factors for local relevance. Analyses then distinguish how respondents rank their importance from the grouping obtained by factor analysis. A retained single-item group was not included in the eventual six group interpretation.",
+      "interpretation": "Expert review and statistical grouping are separate decisions: a factor can be meaningful to practitioners without surviving the analytic representation.",
+      "limits": "Not a tender case series, and project type and respondent role can complicate comparisons.",
+      "context": "Bidding, nonparticipation and project-evidence decisions",
+      "regions": [
+        "Saudi Arabia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey instrument and subgroup study"
+      ],
+      "activities": [
+        "screening and grouping criteria"
+      ],
+      "methods": [
+        "practitioner interview, survey and components"
+      ],
+      "frameworks_or_combinations": [
+        "elicitation plus factor analysis"
+      ],
+      "tools": [
+        "questionnaire and grouping matrix"
+      ],
+      "signals": [
+        "item dropped versus judged unimportant"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2040Z-O04",
+      "source_id": "S20261221T2040Z-S04",
+      "locator": "Portuguese proceedings abstract and metadata",
+      "evidence_kind": "reported finding or research method",
+      "observation": "Authors adapted an ELECTRE TRI attractiveness classifier and report applying it in a construction company, distinguishing basic participation requirements from organizational attractiveness.",
+      "interpretation": "An available score can be reused as a decision input without showing that it determined actual selection.",
+      "limits": "Abstract reports ease and structure; no durable adoption or outcome comparison verified.",
+      "context": "Bidding, nonparticipation and project-evidence decisions",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "applied decision-method case"
+      ],
+      "activities": [
+        "classifying opportunities"
+      ],
+      "methods": [
+        "multicriteria sorting"
+      ],
+      "frameworks_or_combinations": [
+        "basic eligibility plus attraction assessment"
+      ],
+      "tools": [
+        "ELECTRE TRI"
+      ],
+      "signals": [
+        "model tested versus routine adoption"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T2040Z-O05",
+      "source_id": "S20261221T2040Z-S05",
+      "locator": "Abstract, research method, query table and procurement process sections",
+      "evidence_kind": "reported finding or research method",
+      "observation": "Five bids were examined together with 239 written queries to consultants. Bidders flagged inconsistencies between drawings and difficulty linking some items to locations. The author compared planned cost and schedule with the final account and found overruns.",
+      "interpretation": "Actual tender artifacts can show what clarifications were sought, but not every reason for a missing bid or an outcome at award time.",
+      "limits": "Single selected public project, not experimental randomization or demonstration that another procurement method would have worked.",
+      "context": "Bidding, nonparticipation and project-evidence decisions",
+      "regions": [
+        "Ghana"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "construction project case"
+      ],
+      "activities": [
+        "linking queries and later performance"
+      ],
+      "methods": [
+        "document review and unstructured interviews"
+      ],
+      "frameworks_or_combinations": [
+        "tender-stage records plus final account"
+      ],
+      "tools": [
+        "written clarifications, bids and final account"
+      ],
+      "signals": [
+        "documented predecision questions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T2040Z-O06",
+      "source_id": "S20261221T2040Z-S06",
+      "locator": "Portuguese decision model chapter, simulation appendix and further work",
+      "evidence_kind": "reported finding or research method",
+      "observation": "The thesis separates entering a tender from preparing a proposal, and proposal preparation from execution. Its appendices show comparative simulations, while checking the decision after project execution is identified as future work.",
+      "interpretation": "Preserve which decision each data item supports and whether it is simulation output or commercial history.",
+      "limits": "Selected technical sections rather than independent replication; no linked ongoing adoption or later decision benefits established.",
+      "context": "Bidding, nonparticipation and project-evidence decisions",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "doctoral design and simulation"
+      ],
+      "activities": [
+        "separating stages of procurement decision"
+      ],
+      "methods": [
+        "case-informed model and comparison runs"
+      ],
+      "frameworks_or_combinations": [
+        "decision stages and post-execution validation proposed"
+      ],
+      "tools": [
+        "rule-based decision support"
+      ],
+      "signals": [
+        "simulation versus actual contract outcome"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a retained corporate no-bid case with a dated screening criterion and reason from the decision-maker, compared against a relevant official notice and a real case later reconsidered."
+}
