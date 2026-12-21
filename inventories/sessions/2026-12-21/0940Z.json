@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0940Z",
+  "scheduled_for": "2026-12-21T09:40:00Z",
+  "recorded_at": "2026-12-21T09:41:09.916Z",
+  "note_path": "rounds/ongoing/2026-12-21/0940Z.md",
+  "status": "evidence",
+  "question": "What survives a product relaunch in consumer price research, and what can outside users still reconstruct?",
+  "queries": [
+    "statistical office scanner data CPI package size unit prices shrinkflation linking product codes study consumer prices checklist audit official",
+    "scanner data CPI product relaunch replacement size changes unable match GTIN statistical office index empirical paper quality adjustment",
+    "instituto nacional estatística dados scanner índice preços consumidor alteração quantidade embalagem código de barras França Insee prix données caisse taille",
+    "site:ons.gov.uk consumer price inflation grocery scanner data first introduced 2026 March 2026 ONS February consumer price bulletin scanner"
+  ],
+  "screened": [
+    {
+      "candidate": "ONS methodology and indicative simulations for January 2026",
+      "reason": "Same transition as the bulletin; use the dated release for actual incorporation and avoid counting planned adoption separately."
+    },
+    {
+      "candidate": "IMF scanner-data handbook",
+      "reason": "Standard methods guidance rather than another test; not counted."
+    },
+    {
+      "candidate": "Mirror on Welsh-language ONS host",
+      "reason": "Same 2021 study, not distinct evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0940Z-S01",
+      "key": "url:https://www.ons.gov.uk/economy/inflationandpriceindices/articles/researchintotheuseofscannerdataforconstructingukconsumerpricestatistics/2021-04-06",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/articles/researchintotheuseofscannerdataforconstructingukconsumerpricestatistics/2021-04-06",
+      "title": "Research into the use of scanner data for constructing UK consumer price statistics",
+      "type": "official methodological experiment",
+      "reporter_role": "ONS consumer price statisticians",
+      "published": "2021-04-06",
+      "accessed": "2026-12-21",
+      "scope_read": "Product identifiers, relaunches, and notes for Figures 1–4.",
+      "access_limit": "Single retailer's experimental aggregates, not replicates of the national index.",
+      "evidence_chain": "ons-uk-grocery-scanner-cpi-transition",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0940Z-S02",
+      "key": "url:https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/february2026",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/february2026",
+      "title": "Consumer price inflation, UK: February 2026",
+      "type": "official statistical release",
+      "reporter_role": "ONS consumer price statisticians",
+      "published": "2026-03-25",
+      "accessed": "2026-12-21",
+      "scope_read": "Section 8: scanner introduction and changes to published microdata.",
+      "access_limit": "February observation period differs from March publication. Old-method comparison is internal, not an independent replication.",
+      "evidence_chain": "ons-uk-grocery-scanner-cpi-transition",
+      "related_ids": [
+        "S20261221T0940Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0940Z-S03",
+      "key": "url:https://www.insee.fr/fr/information/4254225",
+      "url": "https://www.insee.fr/fr/information/4254225",
+      "title": "Utiliser les données de caisses pour le calcul de l’indice des prix à la consommation",
+      "type": "statistical agency methods article",
+      "reporter_role": "Insee consumer price statistics team",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Sections covering data scope and pilot, especially Au final, quel impact des données de caisses?",
+      "access_limit": "French language pre-launch documentation. 2019 comparison and intended initial rollout, not separate proof of exact release date.",
+      "evidence_chain": "insee-cpi-scanner-transition",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0940Z-S04",
+      "key": "url:https://blog.insee.fr/comment-l-insee-mesure-t-il-le-juste-prix/",
+      "url": "https://blog.insee.fr/comment-l-insee-mesure-t-il-le-juste-prix/",
+      "title": "Comment l’Insee mesure-t-il le juste prix ?",
+      "type": "practitioner methods account",
+      "reporter_role": "Insee statisticians",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Sections on shrinkflation, replacement search, overlapping old/new records and quality interpretation.",
+      "access_limit": "Agency description and illustrative example, not product-level linkage audit.",
+      "evidence_chain": "insee-cpi-scanner-transition",
+      "related_ids": [
+        "S20261221T0940Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T0940Z-S05",
+      "key": "doi:10.1016/j.ijindorg.2026.103261",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167718726000147",
+      "title": "How package size changes affect food inflation: evidence from scanner data",
+      "type": "journal article",
+      "reporter_role": "Christian Rojas, Edward Jaenicke and Elina T. Page, study authors",
+      "published": "2026-04",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract and introductory methods/definitions; not every specification or robustness table.",
+      "access_limit": "US packaged foods in 2012–19, not the current UK or French national CPI and not independently reproduced.",
+      "evidence_chain": "rojas-jaenicke-page-us-packaged-food-2012-19",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0940Z-O01",
+      "source_id": "S20261221T0940Z-S01",
+      "locator": "Product identification; Figures 1–4",
+      "evidence_kind": "reported model comparison",
+      "observation": "ONS compared product identifiers for one UK retailer. Retailer stock identifiers sometimes grouped old and relaunched items, while barcodes often changed; researchers saw differences at detailed aggregate level without an apparent consistent direction in this comparison.",
+      "interpretation": "An identifier can be precise for a package yet miss continuity for a longitudinal price comparison. The uncertainty includes the identity definition, not just sampling.",
+      "limits": "Only one retailer, not all relaunches recognized, and no implication of zero bias or direction in the national index.",
+      "context": "UK consumer price statistics change",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied official statistics",
+        "measurement research"
+      ],
+      "activities": [
+        "data linkage"
+      ],
+      "methods": [
+        "identifier comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "retail scanner data"
+      ],
+      "signals": [
+        "coverage limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0940Z-O02",
+      "source_id": "S20261221T0940Z-S02",
+      "locator": "§8, scanner introduction",
+      "evidence_kind": "dated operational release and paired calculation",
+      "observation": "The February 2026 index published on 25 March used checkout data for about half the grocery market, retaining manual collection for the remainder. For the same month the published all-items comparison was CPIH 3.2% and CPI 3.0% with scanner inputs, versus 3.3% and 3.1% respectively without them.",
+      "interpretation": "A parallel output tied to a specific release makes the transition visible without labelling the new series as interchangeable with the former method.",
+      "limits": "That one comparison gives neither an isolated package-size effect nor the direction of all future differences. Market share is not share of overall consumption.",
+      "context": "UK consumer price statistics change",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied official statistics",
+        "measurement research"
+      ],
+      "activities": [
+        "deployment validation"
+      ],
+      "methods": [
+        "parallel series"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "retail scanner data"
+      ],
+      "signals": [
+        "deployed method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0940Z-O03",
+      "source_id": "S20261221T0940Z-S02",
+      "locator": "§8, Changes to published microdata",
+      "evidence_kind": "official data-sharing decision",
+      "observation": "The first new release discontinued the formerly published price-quote series in two named divisions because of retailer data-sharing agreements, replacing it with some regional aggregate indices, weights and counts. Traditional collection still continues elsewhere.",
+      "interpretation": "Richer producer-side data can narrow what an outside analyst can reproduce. Preserve that boundary separately from the published estimator and notice of release.",
+      "limits": "The notice does not establish how many downstream analyses were abandoned or whether every old public use has a substitute.",
+      "context": "UK consumer price statistics change",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied official statistics",
+        "measurement research"
+      ],
+      "activities": [
+        "data dissemination"
+      ],
+      "methods": [
+        "publication scope audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "retail scanner data"
+      ],
+      "signals": [
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0940Z-O04",
+      "source_id": "S20261221T0940Z-S03",
+      "locator": "Au final, quel impact des données de caisses?",
+      "evidence_kind": "reported implementation rehearsal",
+      "observation": "Insee ran an unpublished scanner-based CPI in parallel during 2019 while the published monthly figure used traditional inputs. It estimated coverage at around 11% of overall consumption in the new source's remit and described retaining other collection for areas like services and some fresh goods.",
+      "interpretation": "A rehearsal serves both testing operations and comparing outputs. Scope must include channels not represented by checkout data.",
+      "limits": "Historical programme description; January 2020 was the stated first-use point in this pre-launch source. Do not equate reported figures for direct prices with a count of comparable distinct products.",
+      "context": "French consumer price statistics practice",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "applied official statistics",
+        "measurement research"
+      ],
+      "activities": [
+        "parallel testing"
+      ],
+      "methods": [
+        "parallel operation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "retail scanner data"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0940Z-O05",
+      "source_id": "S20261221T0940Z-S04",
+      "locator": "Barcode replacements and retrospective overlap",
+      "evidence_kind": "reported workflow",
+      "observation": "Insee describes searching for a replacement by product characteristics and using a product reference to convert a resized item to comparable units. Overlap in old and new sales often provides retrospective comparisons; a small share of replacement searches must be widened beyond the store.",
+      "interpretation": "Keep the measured price, barcode change, linked replacement, and analyst comparability judgment distinct.",
+      "limits": "The chocolate case is illustrative; overlap does not independently establish a pure quality difference, and the article does not validate the match for external readers.",
+      "context": "French consumer price statistics practice",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "applied official statistics",
+        "measurement research"
+      ],
+      "activities": [
+        "replacement"
+      ],
+      "methods": [
+        "unit-value comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "retail scanner data"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0940Z-O06",
+      "source_id": "S20261221T0940Z-S05",
+      "locator": "Abstract and introduction, product turnover and paired indexes",
+      "evidence_kind": "reported quantitative analysis",
+      "observation": "In US 2012–19 scanner data the authors report a 14.6% decline in average grams per UPC. They attribute the trend mostly to entry and exit, not a repeatedly identified item getting smaller. Their model omitting size estimates cumulative inflation 3.7 percentage points below the otherwise adjusted model.",
+      "interpretation": "A same-product resize tracker can miss changing composition. This comparison tests a different choice than the ONS barcode-versus-stock-ID comparison, so different directions do not imply a contradiction.",
+      "limits": "Specific US dataset and model; not a claim that official US CPI missed 3.7 points, and not proof of causal producer or consumer motives.",
+      "context": "US packaged food scanner panel",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied official statistics",
+        "measurement research"
+      ],
+      "activities": [
+        "sensitivity analysis"
+      ],
+      "methods": [
+        "hedonic model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "retail scanner data"
+      ],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a recipient who actually rebuilt a result after a separate public data transition, documenting which alternate source or aggregation enabled it and what remained impossible."
+}
