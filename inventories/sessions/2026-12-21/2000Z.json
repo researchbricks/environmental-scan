@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2000Z",
+  "scheduled_for": "2026-12-21T20:00:00Z",
+  "recorded_at": "2026-12-21T20:01:04.369Z",
+  "note_path": "rounds/ongoing/2026-12-21/2000Z.md",
+  "status": "evidence",
+  "question": "How do wayfinding evaluations distinguish understanding a map, reporting confidence and completing routes with or without support?",
+  "queries": [
+    "tactile maps blind navigation training research comparative route performance preference map testing accessible indoor wayfinding actual prototype trial",
+    "日本 触地図 視覚障害 歩行 実験 地図 利用 評価 触覚 地図 ルート 研究",
+    "tactile guide map co design blind evaluators changed orientation signs real building route field study"
+  ],
+  "screened": [
+    {
+      "candidate": "PubMed and PMC copies of the vibro-audio study",
+      "reason": "Same source; retain the journal full text."
+    },
+    {
+      "candidate": "ECOMO PDF summary",
+      "reason": "Same project; checked organization-hosted findings instead."
+    },
+    {
+      "candidate": "Blindfolded sighted participants study",
+      "reason": "Different participant population than the field cases emphasized here."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2000Z-S01",
+      "key": "doi:10.3389/fnhum.2020.00087",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2020.00087/full",
+      "title": "Cognitive Mapping Without Vision: Comparing Wayfinding Performance After Learning From Digital Touchscreen-Based Multimodal Maps vs. Embossed Tactile Overlays",
+      "type": "journal article",
+      "reporter_role": "Giudice and colleagues",
+      "published": "2020",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, study procedure and equivalence approach",
+      "access_limit": "Eight participants and two constrained building layouts; no long-term use",
+      "evidence_chain": "giudice-tactile-transfer-2020",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2000Z-S02",
+      "key": "doi:10.3389/feduc.2021.723098",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.723098/full",
+      "title": "Seamless Wayfinding by a Deafblind Adult on an Urban College Campus",
+      "type": "journal article",
+      "reporter_role": "Martin Swobodzinski and colleagues",
+      "published": "2021-09-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Study design, route results and Tables 2–3",
+      "access_limit": "Single participant and three different routes fixed to tool conditions",
+      "evidence_chain": "swobodzinski-deafblind-route-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2000Z-S03",
+      "key": "doi:10.1016/j.promfg.2015.07.716",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2351978915007179",
+      "title": "Analysis of Wayfinding Strategies of Blind People Using Tactile Maps",
+      "type": "research proceedings",
+      "reporter_role": "Federal University of Pernambuco study team",
+      "published": "2015",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract with study design and reported findings",
+      "access_limit": "Detailed timings, interventions and full paper not inspected",
+      "evidence_chain": "recife-tactile-map-strategies-2015",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2000Z-S04",
+      "key": "doi:10.6033/tokkyou.59.245",
+      "url": "https://www.jstage.jst.go.jp/article/tokkyou/59/4/59_245/_article/-char/ja/",
+      "title": "視覚障害児の触地図を使った歩行指導について",
+      "type": "journal article",
+      "reporter_role": "Japanese Journal of Special Education study authors",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Japanese original abstract and metadata",
+      "access_limit": "Full PDF did not load in reader; no route traces or isolated effects",
+      "evidence_chain": "jstage-tactile-route-training-2022",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2000Z-S05",
+      "key": "url:https://www.ecomo.or.jp/barrierfree/bfjyosei/2017/bfjyosei_2017result_188-5.html",
+      "url": "https://www.ecomo.or.jp/barrierfree/bfjyosei/2017/bfjyosei_2017result_188-5.html",
+      "title": "歩行訓練用触地図キットの有効性評価に関する研究",
+      "type": "research grant outcomes",
+      "reporter_role": "Wataru Toyoda, Seikei University",
+      "published": "2017–2018 field period",
+      "accessed": "2026-12-21",
+      "scope_read": "Researcher outcomes including nine cases and comparison methods",
+      "access_limit": "No effect estimates or participant count in comparison summary checked",
+      "evidence_chain": "ecomo-toyoda-walking-map-kit-2017",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2000Z-S06",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/28873872",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28873872/",
+      "title": "Six-and-a-Half-Year Practice of Tactile Map Creation Service",
+      "type": "research proceedings",
+      "reporter_role": "Tetsuya Watanabe and Toshimitsu Yamaguchi",
+      "published": "2017",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher-indexed proceedings abstract",
+      "access_limit": "No user feedback sample or repeat behavior in accessible abstract",
+      "evidence_chain": "watanabe-yamaguchi-tactile-map-service-2017",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2000Z-O01",
+      "source_id": "S20261221T2000Z-S01",
+      "locator": "Abstract, study procedure and equivalence approach",
+      "evidence_kind": "reported finding",
+      "observation": "After learning two maps and reaching a criterion, eight people navigated real corresponding building layouts from memory, without their learning map. Authors report similar target location and route efficiency for a vibro-audio interface and a hardcopy overlay.",
+      "interpretation": "Transfer from training to a location can be assessed without conflating it with in-route use.",
+      "limits": "Small study and particular outcome measures; no universal equivalence or live-app result.",
+      "context": "Nonvisual wayfinding aid development and evaluation",
+      "regions": [
+        "Maine, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "within-person behavioral test"
+      ],
+      "activities": [
+        "checking transfer"
+      ],
+      "methods": [
+        "map learning and field task"
+      ],
+      "frameworks_or_combinations": [
+        "learning criterion followed by unaided transfer"
+      ],
+      "tools": [
+        "vibro-audio map and embossed overlay"
+      ],
+      "signals": [
+        "transfer separates phases"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2000Z-O02",
+      "source_id": "S20261221T2000Z-S02",
+      "locator": "Study design, route results and Tables 2–3",
+      "evidence_kind": "reported finding",
+      "observation": "The tactile-map route took 9:14 with three facilitator interventions, versus 17:07 with four in the phone-app route. Yet the participant's overall confidence rating was higher for the written directions than for the tactile map. Some app errors were attributed to first-waypoint location problems.",
+      "interpretation": "Route completion, facilitator dependence, preferences and implementation errors are separate evidence columns.",
+      "limits": "Route demand and order differ; no generalized ordering of tools or unassisted effectiveness.",
+      "context": "Nonvisual wayfinding aid development and evaluation",
+      "regions": [
+        "Portland, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "single-participant field case"
+      ],
+      "activities": [
+        "capturing performance and confidence"
+      ],
+      "methods": [
+        "route observation and interview"
+      ],
+      "frameworks_or_combinations": [
+        "preview plus tool-specific route plus post-rating"
+      ],
+      "tools": [
+        "written directions, map and phone app"
+      ],
+      "signals": [
+        "confidence and completion diverge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2000Z-O03",
+      "source_id": "S20261221T2000Z-S03",
+      "locator": "Publisher abstract with study design and reported findings",
+      "evidence_kind": "reported finding",
+      "observation": "Twelve participants planned, performed and represented routes. Researchers report route-only reading often accompanied memorization, hesitation and deviation, while more general map readers oriented via broader layout relationships.",
+      "interpretation": "A route aid can support immediate execution or build recoverable spatial knowledge; the study instruments should keep these tasks distinct.",
+      "limits": "Observed reading strategy rather than randomized intervention, matches only the text available in the abstract.",
+      "context": "Nonvisual wayfinding aid development and evaluation",
+      "regions": [
+        "Recife, Brazil"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field study"
+      ],
+      "activities": [
+        "observing strategy and representation"
+      ],
+      "methods": [
+        "route planning and recall tasks"
+      ],
+      "frameworks_or_combinations": [
+        "learning, physical route and representation"
+      ],
+      "tools": [
+        "textured physical map"
+      ],
+      "signals": [
+        "strategies have distinct loci"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T2000Z-O04",
+      "source_id": "S20261221T2000Z-S04",
+      "locator": "Japanese original abstract and metadata",
+      "evidence_kind": "reported finding",
+      "observation": "A person familiar with the route walked it first to help identify necessary information. The team built a map for one student's learning, examined travel in both directions and evaluated practice on location. Direction finding remained difficult.",
+      "interpretation": "Testing the inverse journey can expose missing information even if an outward route appears learned.",
+      "limits": "Combined rehearsal and field coaching, one learner, no unbundled map effect.",
+      "context": "Nonvisual wayfinding aid development and evaluation",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "education case study"
+      ],
+      "activities": [
+        "eliciting route cues and checking transfer"
+      ],
+      "methods": [
+        "familiar-route walkthrough and instruction"
+      ],
+      "frameworks_or_combinations": [
+        "outward and return route, classroom and field"
+      ],
+      "tools": [
+        "tactile map"
+      ],
+      "signals": [
+        "direction-specific evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2000Z-O05",
+      "source_id": "S20261221T2000Z-S05",
+      "locator": "Researcher outcomes including nine cases and comparison methods",
+      "evidence_kind": "reported finding",
+      "observation": "The project summary reports nine practice cases and describes comparing audio-only explanation with audio plus a tactile kit, then observing walking and asking participants about future use. One case needed more three-dimensional material before a flatter map became useful.",
+      "interpretation": "Use difficulty and preference can change during training, not just between interface types.",
+      "limits": "Investigator summary; the purposefully selected example does not identify a general best sequence.",
+      "context": "Nonvisual wayfinding aid development and evaluation",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "practice-case and comparison study"
+      ],
+      "activities": [
+        "designing and evaluating tactile instruction"
+      ],
+      "methods": [
+        "observations, questions and semistructured interviews"
+      ],
+      "frameworks_or_combinations": [
+        "audio comparison plus independent-stage observation"
+      ],
+      "tools": [
+        "modular tactile kit"
+      ],
+      "signals": [
+        "training-sensitive fit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T2000Z-O06",
+      "source_id": "S20261221T2000Z-S06",
+      "locator": "Publisher-indexed proceedings abstract",
+      "evidence_kind": "reported finding",
+      "observation": "The authors reported producing 151 on-demand maps from June 2010 to December 2016, primarily for outdoor places. User comments were useful but also flagged map complexity for some people with later sight loss.",
+      "interpretation": "Track artifacts delivered separately from the tasks and groups whose use was directly verified.",
+      "limits": "Counts are of maps, not unique users or successful routes; comments cannot establish a usability denominator.",
+      "context": "Nonvisual wayfinding aid development and evaluation",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "longitudinal service report"
+      ],
+      "activities": [
+        "delivering bespoke map artifacts"
+      ],
+      "methods": [
+        "service count and user comments"
+      ],
+      "frameworks_or_combinations": [
+        "demand-driven production and feedback"
+      ],
+      "tools": [
+        "tactile map creation service"
+      ],
+      "signals": [
+        "production is not use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a maintained accessibility map with dated revisions after a field recheck and an attributed reason why an existing cue was removed or altered."
+}
