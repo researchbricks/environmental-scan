@@ -1,0 +1,666 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0210Z",
+  "scheduled_for": "2026-12-21T02:10:00Z",
+  "recorded_at": "2026-12-21T02:11:38.980Z",
+  "note_path": "rounds/ongoing/2026-12-21/0210Z.md",
+  "status": "evidence",
+  "question": "What counts as a requested, matched, delivered or declined interpretation encounter in school and social services?",
+  "queries": [
+    "community interpreting language access schools interpretation scheduling missed no show interpreter feedback evaluation audit local authorities multilingual parent telephone in person",
+    "community interpreting language access housing homelessness interpreter refusal family evaluation public report formerly refugee",
+    "interprétariat social demande interprète non recours association service social évaluation consultation rapport France Belgique refus",
+    "school district language access audit family interviews interpreter no show Boston Language Access Services evaluation translated individualized education program audit",
+    "language access audit school district attendance requests liaisons interpretation parent translated complaints auditor report multilingual schools",
+    "Brussel Onthaal sociaal tolken jaarverslag aanvragen niet uitgevoerd annulering taal school 2024 2025 subsidie sociaal tolken",
+    "site:brusselonthaalvzw.be jaarverslag 2025 sociaal tolken weigering VGC aanvragen",
+    "VGC evaluatie sociaal tolken onderwijs Brussel ontha al aantal oudercontacten terugkoppeling onderzoek bereik",
+    "Boston Public Schools language access family translation interpretation audit language access corrective action report 2025 parents unavailable interpreter DOJ settlement",
+    "Brussel Onthaal doorschakeling Tolkentelefoon 2025 2026 agii rechtstreeks aanvullende aanbod proef 2026",
+    "Brussel Onthaal nieuw portaal 2026 oude platform annuleren aanvraag Odoo sociaal tolken bestelportaal"
+  ],
+  "screened": [
+    {
+      "candidate": "Unverified Boston audit completion",
+      "reason": "Audit permission form is public; no completed study or family case suitable for documenting verified refusal."
+    },
+    {
+      "candidate": "Full-year Brussels Onthaal headline impact claims",
+      "reason": "Used annual tables and explicit definitions instead; 2024 BOBA combined activity and 2025 BO figures are not equivalent."
+    },
+    {
+      "candidate": "New Brussels intake software",
+      "reason": "Public landing links and planned rollout do not establish migrated records or deploy date."
+    },
+    {
+      "candidate": "Wallonia and France interpreting material",
+      "reason": "Screened as adjacent services; retained deeper bounded records from three settings."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0210Z-S01",
+      "key": "https://brusselonthaalvzw.be/web/content/50081?download=true&unique=31c219358d79f46eef1f1c41f92793e04a2c17e3",
+      "url": "https://brusselonthaalvzw.be/web/content/50081?download=true&unique=31c219358d79f46eef1f1c41f92793e04a2c17e3",
+      "title": "Brussel Onthaal Jaarverslag 2025",
+      "type": "annual service report",
+      "reporter_role": "Brussel Onthaal",
+      "published": "2026",
+      "accessed": "2026-12-21",
+      "scope_read": "pp.8–9, 14–18, 26–31, definition boxes, chart totals, and partnerships",
+      "access_limit": "operator totals and separate chart units; no recipient-level comprehension data",
+      "evidence_chain": "bo-service-monitoring",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0210Z-S02",
+      "key": "https://www.sociaalvertaalbureau.be/wp-content/uploads/2025/05/jaarverslag-2024-BO.pdf",
+      "url": "https://www.sociaalvertaalbureau.be/wp-content/uploads/2025/05/jaarverslag-2024-BO.pdf",
+      "title": "Brussel Onthaal / Bruxelles Accueil Jaarverslag 2024",
+      "type": "annual service report",
+      "reporter_role": "Brussel Onthaal and Bruxelles Accueil",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "requests and nonexecution; §2.8 Actiris, AGII, Fedasil and education",
+      "access_limit": "two organisations in some totals, so not directly comparable with 2025 report",
+      "evidence_chain": "bo-service-monitoring",
+      "related_ids": [
+        "S20261221T0210Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0210Z-S03",
+      "key": "https://www.servicedinterpretariatsocial.be/wp-content/uploads/2024/07/jaarverslag-2023-BO-NL.FINAAL.pdf",
+      "url": "https://www.servicedinterpretariatsocial.be/wp-content/uploads/2024/07/jaarverslag-2023-BO-NL.FINAAL.pdf",
+      "title": "Brussel Onthaal / Bruxelles Accueil Jaarverslag 2023",
+      "type": "annual service report",
+      "reporter_role": "Brussel Onthaal / Bruxelles Accueil",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "pp.26–29, performance by modality, subsidy change, user/account definition",
+      "access_limit": "operator account; no counterfactual on demand",
+      "evidence_chain": "bo-service-monitoring",
+      "related_ids": [
+        "S20261221T0210Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0210Z-S04",
+      "key": "https://besluitvorming.vgc.be/Besluiten%2020212022/cbbij1-2122-0396.pdf",
+      "url": "https://besluitvorming.vgc.be/Besluiten%2020212022/cbbij1-2122-0396.pdf",
+      "title": "VGC annex: social interpreting in Dutch-language Brussels education",
+      "type": "official reporting specification",
+      "reporter_role": "Vlaamse Gemeenschapscommissie",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "pp.1–2, monitoring scope and completion or noncompletion fields",
+      "access_limit": "specified reporting, not the underlying monthly dataset",
+      "evidence_chain": "vgc-bo-school-monitoring",
+      "related_ids": [
+        "S20261221T0210Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0210Z-S05",
+      "key": "https://publicaties.vlaanderen.be/view-file/75339",
+      "url": "https://publicaties.vlaanderen.be/view-file/75339",
+      "title": "Agentschap Integratie en Inburgering strategic plan 2021–2025 update",
+      "type": "operational programme update",
+      "reporter_role": "Agentschap Integratie en Inburgering",
+      "published": "2024-03-22",
+      "accessed": "2026-12-21",
+      "scope_read": "pp.22–23, interpretation project milestone status and minimum fallback",
+      "access_limit": "milestone wording does not prove a linked matching system",
+      "evidence_chain": "agii-bo-routing",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0210Z-S06",
+      "key": "https://www.sociaalvertaalbureau.be/gebruikers/aanvullend-aanbod/",
+      "url": "https://www.sociaalvertaalbureau.be/gebruikers/aanvullend-aanbod/",
+      "title": "Brussel Onthaal aanvullend aanbod",
+      "type": "provider workflow",
+      "reporter_role": "Brussel Onthaal",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "telephone overflow rule and accredited versus trained paths",
+      "access_limit": "no attempted transfer trace or completion counts",
+      "evidence_chain": "agii-bo-routing",
+      "related_ids": [
+        "S20261221T0210Z-S05",
+        "S20261221T0210Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0210Z-S07",
+      "key": "https://www.eani.org.uk/services/support-for-schools/intercultural-education-service-ies/newcomers/interpreting-and",
+      "url": "https://www.eani.org.uk/services/support-for-schools/intercultural-education-service-ies/newcomers/interpreting-and",
+      "title": "Interpreting and Translation Services",
+      "type": "service commissioner instructions",
+      "reporter_role": "Education Authority Northern Ireland",
+      "published": "2025-09-25",
+      "accessed": "2026-12-21",
+      "scope_read": "information calls, change in invoicing and workaround options",
+      "access_limit": "published policy, no negotiated exceptions or school attendance outcomes",
+      "evidence_chain": "eani-confirmation-cost",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0210Z-S08",
+      "key": "https://sites.google.com/bostonpublicschools.org/languageaccessservices/resources-tips",
+      "url": "https://sites.google.com/bostonpublicschools.org/languageaccessservices/resources-tips",
+      "title": "Boston Public Schools OLAS Resources & Tips",
+      "type": "service forms directory",
+      "reporter_role": "Office of Language Access Services",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "separate waiver, preference change, telephonic and audit consent; feedback routes",
+      "access_limit": "public form descriptions; no completed forms, audit or refusal rate",
+      "evidence_chain": "bps-language-access",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0210Z-S09",
+      "key": "https://www.bostonpublicschools.org/students-families/office-of-language-access-services-olas/telephonic-interpretation-services-for-staff",
+      "url": "https://www.bostonpublicschools.org/students-families/office-of-language-access-services-olas/telephonic-interpretation-services-for-staff",
+      "title": "Telephonic Interpretation Services for Staff",
+      "type": "service operator workflow",
+      "reporter_role": "Boston Public Schools OLAS",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "consent, conditions and absent interpreter callback",
+      "access_limit": "documented operating route not a test of connection or service quality",
+      "evidence_chain": "bps-language-access",
+      "related_ids": [
+        "S20261221T0210Z-S08"
+      ]
+    },
+    {
+      "id": "S20261221T0210Z-S10",
+      "key": "https://www.bostonpublicschools.org/students-families/office-of-language-access-services-olas/how-to-request-translation-and-interpretation-services",
+      "url": "https://www.bostonpublicschools.org/students-families/office-of-language-access-services-olas/how-to-request-translation-and-interpretation-services",
+      "title": "Veoci: request translation and interpretation services",
+      "type": "service operator workflow",
+      "reporter_role": "Boston Public Schools OLAS",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "scope and staff submission/tracking",
+      "access_limit": "documentation, no efficiency proof or access to cases",
+      "evidence_chain": "bps-language-access",
+      "related_ids": [
+        "S20261221T0210Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0210Z-O01",
+      "source_id": "S20261221T0210Z-S01",
+      "locator": "Key figures and pp.14–16",
+      "evidence_kind": "operator operational data",
+      "observation": "For 34,160 requests, the headline reports 92.5% answered versus 7.5% with no interpreter found. The status chart records 23,444 (about 69%) actually going ahead, 3,064 late user cancellations, 3,050 timely user cancellations and 2,561 no match; the report calls a late user cancellation executed for another metric.",
+      "interpretation": "A provider can answer a request and count reserved effort without any meeting taking place; dashboard labels require their original definitions.",
+      "limits": "No conversion to unique service recipients or outcome; the modality totals are a different view whose reconciliation was not established.",
+      "context": "service monitoring",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "service monitoring"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "report definition and counts"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "request status"
+      ],
+      "signals": [
+        "nonexecution vs no match"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O02",
+      "source_id": "S20261221T0210Z-S01",
+      "locator": "p.17 active users and p.26 sectors",
+      "evidence_kind": "operator usage counts",
+      "observation": "The sector chapter records 1,175 education requests. The body counts 503 of 1,466 active user accounts making a request, while the key-figures page separately says 494 users made at least one request. The narrative explains some new accounts are departments or projects of already registered organisations.",
+      "interpretation": "Account count, organisation count and requests should be stored separately; preserve discrepant headlines with locators.",
+      "limits": "No reconciliation between 494 and 503; no classroom-level counts or individual attendance.",
+      "context": "education, mixed sectors",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "education, mixed sectors"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "denominator review"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "account and request records"
+      ],
+      "signals": [
+        "account vs organization"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O03",
+      "source_id": "S20261221T0210Z-S01",
+      "locator": "pp.17–18 written translation and revision",
+      "evidence_kind": "operator reported practice",
+      "observation": "The provider reports 121 translation requests, 81 executed, including 13 revision jobs. It reports a trainee developed a review model for staff- or AI-translated drafts, in use across Dutch-speaking services, and did not add translator recruitment efforts that year.",
+      "interpretation": "A named assessment tool may have institutional adoption even when users rarely request the new service; a positive supply decision can use matching rather than delivery figures.",
+      "limits": "No samples checked, no recipient quality or AI causal proof; OP's expectation for future demand is not observed uptake.",
+      "context": "translation work",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "translation work"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "workflow observation from annual report"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "revision rubric"
+      ],
+      "signals": [
+        "internal tool use vs client uptake"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0210Z-O04",
+      "source_id": "S20261221T0210Z-S02",
+      "locator": "General requests and §2.8 Actiris",
+      "evidence_kind": "operator operational account",
+      "observation": "The 2024 report separates unavailable languages from duplicate, late, changed, cancelled and no-show requests. Under a renewed Actiris arrangement allowing French as well as Dutch routings, it reports 102 requests and 71 performed across 21 languages, and no information sessions for Actiris advisers that year despite advocating them.",
+      "interpretation": "Expanding eligible mode or languages need not trigger adviser learning or increase observed requests; no-match and late cancellation merit distinct statuses.",
+      "limits": "Actiris/non-school case in operator account; reasons not individually linked, cannot attribute low uptake to missing sessions.",
+      "context": "employment services",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "employment services"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "qualitative process plus operational counts"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "Actiris collaboration"
+      ],
+      "signals": [
+        "availability without demonstrated take-up"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O05",
+      "source_id": "S20261221T0210Z-S02",
+      "locator": "§2.8 Fedasil",
+      "evidence_kind": "operator reported actual workflow",
+      "observation": "The partners report continuing quarterly review of interpreter desks and adding a daily presence at the Bordet information point. A coordinator employed at the service side organised assignments; coverage languages were reassessed against who sought help.",
+      "interpretation": "An staffed physical desk plus coordinator is a concrete alternative to intake solely by self-service web portal.",
+      "limits": "Report does not show individual attendance, matched case outcomes or benefit of the extension.",
+      "context": "multilingual reception",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "multilingual reception"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "programme report review"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "on-site staffing and reviews"
+      ],
+      "signals": [
+        "nonsoftware alternative"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0210Z-O06",
+      "source_id": "S20261221T0210Z-S03",
+      "locator": "pp.27–28 VGC Welfare subsidy and modality table",
+      "evidence_kind": "operator report of continuation without subsidy",
+      "observation": "Brussel Onthaal reports 854 performances under the welfare arrangement through October 2023, with spending beyond its allocated budget, then another 120 at full provider tariffs beginning in November. The report separately describes an education arrangement.",
+      "interpretation": "Continued delivery after a financial change is observable without claiming unchanged access for all. Keep education and welfare funding streams separate.",
+      "limits": "No matched pre/post organisations, causal comparison or reason for individual repeat requests.",
+      "context": "social welfare versus education",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "social welfare versus education"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "across-period operator tally"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "tariff and delivery tables"
+      ],
+      "signals": [
+        "continued use after funding boundary"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0210Z-O07",
+      "source_id": "S20261221T0210Z-S04",
+      "locator": "p.2 reporting specification",
+      "evidence_kind": "funder documentation",
+      "observation": "The VGC annex asks for separate monthly reporting of completed and requested-but-not-delivered school sessions, including the latter's reason such as no interpreter or school cancellation; completed records have mode, duration and charges.",
+      "interpretation": "There is an existing reporting design that distinguishes why a service was not used rather than calling every noncompletion unmet supply.",
+      "limits": "Contractual requirement, no reviewed monthly claims or family records.",
+      "context": "funder and school administration",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "funder and school administration"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "specification analysis"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "monthly operational return"
+      ],
+      "signals": [
+        "separate reason codes"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0210Z-O08",
+      "source_id": "S20261221T0210Z-S05",
+      "locator": "p.23 Project Optimaliseren en vergroten aanbod sociaal tolken",
+      "evidence_kind": "programme milestone with explicit alternative",
+      "observation": "The agency marked its 2024 referral-business-case milestone realized; the wording covers starting the case for linking matching systems and a minimum referral without interoperating systems. It separately marked agreement on uniform registration and complaints management realized.",
+      "interpretation": "Do not upgrade the milestone to technical integration. Keep terminology alignment, routing and shared matching separate.",
+      "limits": "Plan update does not specify which technical route handled particular referrals.",
+      "context": "interagency delivery",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "interagency delivery"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "status readback"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "referral business case"
+      ],
+      "signals": [
+        "manual routing alternative"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O09",
+      "source_id": "S20261221T0210Z-S06",
+      "locator": "Telephone overflow section; compared with 2025 report p.9",
+      "evidence_kind": "provider service workflow and account of implementation",
+      "observation": "Brussel Onthaal says the Flemish Tolkentelefoon switches a call to its supplemental service if no interpreter is available; its annual report also describes this direct routing. It distinguishes certified provision from trained supplementary provision.",
+      "interpretation": "Direct operational routing can exist without demonstrating integrated scheduling databases or preserved request IDs.",
+      "limits": "Same provider accounts; no transfer success or matching rate tied to that route.",
+      "context": "interagency overflow",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "interagency overflow"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "compare operational description and annual report"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "Tolkentelefoon"
+      ],
+      "signals": [
+        "fallback delivery vs technical integration"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0210Z-O10",
+      "source_id": "S20261221T0210Z-S07",
+      "locator": "Information Calls, options 1–4",
+      "evidence_kind": "dated commissioner change",
+      "observation": "From July 2025 the Intercultural Education Service said it would no longer pay routine Flex confirmation-call invoices without prior approval after a charge was introduced. Schools could self-fund, staff a call with another provider, send visual/translated letters or skip confirmation and accept the attendance risk.",
+      "interpretation": "Funding and booking a meeting does not guarantee someone was told about it; moving confirmation work to a school changes who must act.",
+      "limits": "No records of uptake, actual skipped confirmation, or effect on attendance.",
+      "context": "Northern Ireland schools",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "Northern Ireland schools"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "procedure change analysis"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "phone, video, visual letters"
+      ],
+      "signals": [
+        "unfunded handoff alternative"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O11",
+      "source_id": "S20261221T0210Z-S08",
+      "locator": "Waiver and Consent Forms",
+      "evidence_kind": "published consent workflow",
+      "observation": "Boston lists different forms for declining service without changing preferred language, changing language preference, agreeing to telephone interpretation for special education and permitting an observer to audit the meeting.",
+      "interpretation": "A refusal for one offer is not an enduring preference; participation and research observation require distinct records.",
+      "limits": "No completed forms or audit observation outcomes accessed.",
+      "context": "Boston school/family communication",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "Boston school/family communication"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "instrument inventory"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "separate forms and I-Speak cards"
+      ],
+      "signals": [
+        "consent granularity"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O12",
+      "source_id": "S20261221T0210Z-S09",
+      "locator": "Usage requirements and callback",
+      "evidence_kind": "published fallback workflow",
+      "observation": "Boston documents telephone as a routine fallback or, for specified special-education meetings after attempts to secure in-person help, only with prior written consent. An unavailable phone interpreter can result in a callback instruction rather than connection.",
+      "interpretation": "The fallback can itself be pending or declined. Count contact attempts or permissions separately from delivered interpretation.",
+      "limits": "District policy text and cited contract, no evidence of consent rate, completed callbacks or language coverage during an actual episode.",
+      "context": "Boston special education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "Boston special education"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "workflow comparison"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "telephone interpreting"
+      ],
+      "signals": [
+        "fallback can fail"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0210Z-O13",
+      "source_id": "S20261221T0210Z-S10",
+      "locator": "Veoci workflow",
+      "evidence_kind": "operator platform documentation",
+      "observation": "Boston documents that staff can submit and track language-service requests in a dashboard. The family's feedback/waiver and consent pathways are documented separately.",
+      "interpretation": "A staff queue is useful administrative infrastructure, not automatically a family outcome measure.",
+      "limits": "No observed use or efficiency validated, authenticated dashboard not entered.",
+      "context": "Boston district operations",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "Boston district operations"
+      ],
+      "activities": [
+        "documenting and evaluating interpreting"
+      ],
+      "methods": [
+        "documentation review"
+      ],
+      "frameworks_or_combinations": [
+        "intake, matching, handoff and outcome"
+      ],
+      "tools": [
+        "Veoci"
+      ],
+      "signals": [
+        "request owner versus recipient"
+      ],
+      "technology_maturity": "documented service workflow or reported implementation",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find an anonymised recipient account or independent meeting observation tying specific refusal, misunderstanding or successful agency switching to the reported appointment outcome. Test whether the event was cancelled by the service provider, school, or recipient before attributing fault."
+}
