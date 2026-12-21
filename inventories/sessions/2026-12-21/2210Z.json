@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2210Z",
+  "scheduled_for": "2026-12-21T22:10:00Z",
+  "recorded_at": "2026-12-21T22:11:52.860Z",
+  "note_path": "rounds/ongoing/2026-12-21/2210Z.md",
+  "status": "evidence",
+  "question": "After a statistics page or metric is retired, which pieces of evidence distinguish a retained file, a continuing research workflow, and a recipient whose task no longer works?",
+  "queries": [
+    "official public dashboard decommission discontinued usage feedback discontinued unused statistics dashboard government evaluation methodology statistical bulletin improvement user research retirement",
+    "public data dashboard retired decision research usage user needs statistics discontinuing dashboard government decision evidence analytics interviews",
+    "government dashboard discontinued user feedback replacement usage evidence national statistics website closure decision lessons actual example",
+    "\"Neighbourhood Statistics\" closed 2017 ONS consultation response users comparable replacement January 2017 NeSS archive",
+    "\"great.gov.uk\" digital services performance statistics trade 2024 trade support performance metrics publication decision DBT February 2024"
+  ],
+  "screened": [
+    {
+      "candidate": "Government Analysis Function dashboard guidance",
+      "reason": "Useful as source discovery and normative comparison, not another independent retirement or evaluation.",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-building-and-managing-dashboards/"
+    },
+    {
+      "candidate": "ONS service listings and third-party coverage",
+      "reason": "Prefer official transition and direct user responses; do not infer replaced feature parity."
+    },
+    {
+      "candidate": "Scottish executive summary and paginated version",
+      "reason": "Same public research; one source record."
+    },
+    {
+      "candidate": "Retired UK Climate Change dashboard example",
+      "reason": "Guidance reports an archive route; not enough analyzed here to assess affected workflows or subsequent usage."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2210Z-S01",
+      "key": "url:https://digitalblog.ons.gov.uk/2017/04/19/goodbye-to-old-friends-and-hello-to-the-new/",
+      "url": "https://digitalblog.ons.gov.uk/2017/04/19/goodbye-to-old-friends-and-hello-to-the-new/",
+      "title": "Goodbye to old friends and hello to the new",
+      "type": "producer blog and public commentary",
+      "reporter_role": "Darren Barnes, ONS Digital, with public statistics users in replies",
+      "published": "2017-04-19",
+      "accessed": "2026-12-21",
+      "scope_read": "Shutdown decision and accessible April–August comments and staff replies",
+      "access_limit": "Commenters self-selected; staff statements and user accounts separate; no post-transition cohort study.",
+      "evidence_chain": "ons-ness-discontinuation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2210Z-S02",
+      "key": "url:https://committees.parliament.uk/writtenevidence/99464/html/",
+      "url": "https://committees.parliament.uk/writtenevidence/99464/html/",
+      "title": "Statistics User Forum evidence to Parliament on governance of official statistics",
+      "type": "public stakeholder submission",
+      "reporter_role": "Statistics User Forum chair, drawing on user-group material and consultation",
+      "published": "2019-02",
+      "accessed": "2026-12-21",
+      "scope_read": "Case study 3, introduction, and related user-engagement context",
+      "access_limit": "Advocacy submission; not a sample survey, audit or proof of universe-wide impact.",
+      "evidence_chain": "ons-ness-discontinuation",
+      "related_ids": [
+        "S20261221T2210Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T2210Z-S03",
+      "key": "url:https://www.gov.uk/government/consultations/changes-to-official-statistics-on-the-greatgovuk-performance-dashboard/outcome/response-to-public-consultation-on-greatgovuk-official-statistics-2023",
+      "url": "https://www.gov.uk/government/consultations/changes-to-official-statistics-on-the-greatgovuk-performance-dashboard/outcome/response-to-public-consultation-on-greatgovuk-official-statistics-2023",
+      "title": "Response to public consultation on great.gov.uk official statistics, 2023",
+      "type": "official consultation outcome",
+      "reporter_role": "Department for Business and Trade, Digital, Data and Technology team",
+      "published": "2024-04-08",
+      "accessed": "2026-12-21",
+      "scope_read": "Response totals, proposal-specific counts, metric decisions and planned rollout",
+      "access_limit": "Four responding organizations and three internal contributors overall; only one response on the withdrawal proposal.",
+      "evidence_chain": "dbt-great-performance-statistics-transition",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2210Z-S04",
+      "key": "url:https://www.gov.uk/government/statistics/greatgovuk-performance-dashboard",
+      "url": "https://www.gov.uk/government/statistics/greatgovuk-performance-dashboard",
+      "title": "great.gov.uk performance dashboard",
+      "type": "official statistical release record",
+      "reporter_role": "Department for Business and Trade, statistical publisher",
+      "published": "2024-06-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Release metadata, retained historical CSV link and monthly update history",
+      "access_limit": "Inspected public release page only, not the live tool or claimed subsequent management releases.",
+      "evidence_chain": "dbt-great-performance-statistics-transition",
+      "related_ids": [
+        "S20261221T2210Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T2210Z-S05",
+      "key": "url:https://www.stats.govt.nz/assets/Uploads/Corporate/Stats-NZ-annual-report-2023/Stats-NZs-annual-report-Purongo-a-tau-o-Tatauranga-Aotearoa-for-the-year-ended-30-June-2023.pdf",
+      "url": "https://www.stats.govt.nz/assets/Uploads/Corporate/Stats-NZ-annual-report-2023/Stats-NZs-annual-report-Purongo-a-tau-o-Tatauranga-Aotearoa-for-the-year-ended-30-June-2023.pdf",
+      "title": "Stats NZ annual report for the year ended 30 June 2023",
+      "type": "corporate performance report",
+      "reporter_role": "Stats NZ, national statistics publisher",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Replaced and retired performance measures, pp. 75–82",
+      "access_limit": "Own report of why measures changed; no independent comparison of old and new user tasks.",
+      "evidence_chain": "stats-nz-2023-retired-ux-indicators",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2210Z-S06",
+      "key": "url:https://www.gov.scot/publications/near-time-data-service-dashboard-user-engagement-research-findings/",
+      "url": "https://www.gov.scot/publications/near-time-data-service-dashboard-user-engagement-research-findings/",
+      "title": "Near time data service: dashboard user engagement – research findings",
+      "type": "government research report",
+      "reporter_role": "Scottish Government with health-service partners, reporting internal user research",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, usage logs, self-reported professional use and lessons",
+      "access_limit": "41 of 809 survey invitees, 24 qualitative participants; combined results for two internal dashboards.",
+      "evidence_chain": "scotland-near-time-dashboard-engagement",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2210Z-O01",
+      "source_id": "S20261221T2210Z-S01",
+      "locator": "Main announcement; replies 4, 6–10, 25 and 27–32",
+      "evidence_kind": "documented decision and reported experience",
+      "observation": "ONS announced the closure of Neighbourhood Statistics and Data Explorer beta, giving sustainability and fragmented dissemination as reasons. After closure, one user reported needing parish-to-district comparisons for neighbourhood planning and another could not find local data; one said the new site’s help was useful. ONS staff recounted redirects and a banner and offered further routes to users.",
+      "interpretation": "Data supply can continue while a practical workflow fails to transfer. Advance notice is distinct from reaching the audience at the point of need.",
+      "limits": "No evidence that a specific commenter ultimately completed their task after being redirected. No claim that datasets were lost.",
+      "context": "England and Wales neighbourhood statistics transition",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "service transition documentation"
+      ],
+      "activities": [
+        "publication retirement",
+        "source discovery"
+      ],
+      "methods": [
+        "public feedback",
+        "comment analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "NeSS",
+        "Nomis"
+      ],
+      "signals": [
+        "workaround",
+        "reported friction",
+        "positive experience"
+      ],
+      "technology_maturity": "retired",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2210Z-O02",
+      "source_id": "S20261221T2210Z-S02",
+      "locator": "Case study 3, paragraph 20 and lessons",
+      "evidence_kind": "reported stakeholder critique",
+      "observation": "The forum identified uses such as parish planning and classroom learning which it said appeared poorly understood by the publisher. It described loss of comparable functionality at the time and called for communication targeted at more than known central users.",
+      "interpretation": "A list of known users is not a map of actual uses. A counterparty’s critique is informative without being an independent closure event.",
+      "limits": "Retrospective submission by interested parties; same service and overlapping concerns with replies in the producer blog.",
+      "context": "User-group evidence about Neighbourhood Statistics",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "policy testimony"
+      ],
+      "activities": [
+        "impact review",
+        "user engagement"
+      ],
+      "methods": [
+        "case evidence from user groups"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "NeSS"
+      ],
+      "signals": [
+        "underrepresented user group",
+        "unmet need"
+      ],
+      "technology_maturity": "retired",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2210Z-O03",
+      "source_id": "S20261221T2210Z-S03",
+      "locator": "§§2–4",
+      "evidence_kind": "documented decision",
+      "observation": "The response records no formal objection to changing publication status and replacement reporting. Only one response addressed the withdrawal proposal, while evidence from department staff prompted retention of registered-user series as quarterly management information. Other indicators were to be stopped or replaced.",
+      "interpretation": "Keep response counts per question, the decision by metric, and the supplier of evidence separate. Non-objection from a small group is not consent from all users.",
+      "limits": "Decision and intended timetable only; not proof the new dashboard was delivered or used.",
+      "context": "DBT digital services performance reporting",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "public consultation"
+      ],
+      "activities": [
+        "measurement redesign",
+        "publication retirement"
+      ],
+      "methods": [
+        "consultation responses",
+        "internal expert input"
+      ],
+      "frameworks_or_combinations": [
+        "decision by metric"
+      ],
+      "tools": [
+        "GOV.UK"
+      ],
+      "signals": [
+        "partial retention",
+        "limited participation"
+      ],
+      "technology_maturity": "transition announced",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2210Z-O04",
+      "source_id": "S20261221T2210Z-S04",
+      "locator": "Documents and publication/update history",
+      "evidence_kind": "documented publication artifact",
+      "observation": "The official statistics page lists a separate downloadable legacy CSV with data through May 2024 and retains the dashboard reference. This verifies a publicly listed historical artifact distinct from the consultation’s proposed future quarterly releases.",
+      "interpretation": "Keeping files and preserving a working dashboard are distinct; a visible legacy file is not proof of replacement availability.",
+      "limits": "No download or reconstruction through the new system and no adoption outcome checked.",
+      "context": "Historical performance-statistics access",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "publication history"
+      ],
+      "activities": [
+        "archive access",
+        "dissemination"
+      ],
+      "methods": [
+        "artifact inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CSV",
+        "GOV.UK"
+      ],
+      "signals": [
+        "existing solution",
+        "unverified replacement"
+      ],
+      "technology_maturity": "historical publication",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T2210Z-O05",
+      "source_id": "S20261221T2210Z-S05",
+      "locator": "pp. 75–76 and 82, adjacent current and retired measures",
+      "evidence_kind": "documented implemented change",
+      "observation": "Stats NZ retired pop-up measures it said captured too little of customer experience, introduced another user-experience measure, and retired an open-standard measure because it did not describe ability to use extracted data. It separately replaced Data Lab counts with customer-experience measures.",
+      "interpretation": "Readily counted access or format compliance is not evidence that a person can use the result. A trend break can be deliberate and needs a reason.",
+      "limits": "No evidence here that usability improved or that the new measures preserve comparability to old ones.",
+      "context": "Official performance indicators and public access",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "institutional evaluation"
+      ],
+      "activities": [
+        "replacing indicators",
+        "publication reporting"
+      ],
+      "methods": [
+        "report analysis",
+        "survey metrics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "website feedback prompt",
+        "annual report"
+      ],
+      "signals": [
+        "retired proxy",
+        "method change"
+      ],
+      "technology_maturity": "implemented",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2210Z-O06",
+      "source_id": "S20261221T2210Z-S06",
+      "locator": "Methodology; Dashboard indicators; Use and impact; Usage metrics",
+      "evidence_kind": "mixed-methods observation and reports",
+      "observation": "Page logs corroborated that introduction and summary pages were opened most often. Respondents separately said they used the data to prepare briefings or share with colleagues; 79% reported at least weekly use and 49% said it informed decisions or conclusions. Exports were valued in replies.",
+      "interpretation": "Logs can verify that the dashboard was opened, not whether a chart changed a decision. A small satisfaction sample should not determine which capability to remove.",
+      "limits": "5% response rate; no direct observation of decision outcomes, internal users only; public report, not public dashboard.",
+      "context": "Existing internal public-service dashboards as a counterexample to closure",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "mixed methods",
+        "service evaluation"
+      ],
+      "activities": [
+        "usage review",
+        "interpretation",
+        "knowledge sharing"
+      ],
+      "methods": [
+        "survey",
+        "interviews",
+        "focus groups",
+        "access analytics"
+      ],
+      "frameworks_or_combinations": [
+        "triangulation of self-report and logs"
+      ],
+      "tools": [
+        "Microsoft Forms",
+        "PDF export",
+        "PowerPoint export"
+      ],
+      "signals": [
+        "positive experience",
+        "measurement limitation"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a non-UK retirement with an archived original and direct pre/post usability evidence for each important task; prefer examples showing both successful substitutes and failed migration."
+}
