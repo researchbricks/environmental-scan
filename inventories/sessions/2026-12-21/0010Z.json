@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0010Z",
+  "scheduled_for": "2026-12-21T00:10:00Z",
+  "recorded_at": "2026-12-21T00:12:00.259Z",
+  "note_path": "rounds/ongoing/2026-12-21/0010Z.md",
+  "status": "evidence",
+  "question": "How do shared observatories distinguish allocated and executed access, usability and charging, and when do other researchers demonstrably reuse what was collected?",
+  "queries": [
+    "ESO telescope service mode completed observing programme weather allocated observing blocks uncompleted grade C user statistics report archive publication independent",
+    "astronomy observatory telescope queue time requested allocated observed usable data weather lost completion Gemini annual science operations statistics queue observational astronomy",
+    "ESO telescope archive data raw science service mode quality class failed observations grades repeated data publication archival only report ESO messenger science research",
+    "astronomy \"usable\" \"Gemini\" \"data were\" \"not used\" observations weather queue GMOS paper poor conditions discarded archive program ID",
+    "ESO \"grade C\" \"discarded\" service mode weather observations programme astronomy paper data archival",
+    "ESO archive peer reviewed paper archival only unused observations identifiers 2025 The Messenger Phase 3 data retracted quality",
+    "Gemini GN-2011A-Q-126 archival data paper science observation near infrared poor weather data",
+    "ESO data archival \"using public archival\" \"V346 Nor\" XSHOOTER 2024 paper observations Paranal",
+    "Gemini \"observations\" \"discarded\" \"due to poor weather\" GMOS \"Gemini\" paper spectroscopy",
+    "\"10.1088/0067-0049/185/1/186\" Winge Gemini stellar template subsequent \"Winge et al. (2009)\" used stellar library",
+    "\"Winge et al. (2009)\" \"Gemini\" \"templates\" pPXF archival 2023 stellar kinematics observations used",
+    "A quartet of black holes and a missing duo 477 3030 Krajnovic DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Gemini poor-weather case GN-2011A-Q-126",
+      "url": "https://www2.gemini.edu/instrumentation/gnirs/data-reduction",
+      "reason": "Direct page blocked; used peer-reviewed library chain instead."
+    },
+    {
+      "candidate": "NGC 5273 modeling paper",
+      "url": "https://doi.org/10.3847/1538-4357/acc4bc",
+      "reason": "Reader could not open DOI route; other full-text methods available."
+    },
+    {
+      "candidate": "Gemini library provider page",
+      "url": "https://www2.gemini.edu/observing/resources/near-ir-resources/spectroscopy?q=node/10483",
+      "reason": "Same library provenance as original paper; no evidence by itself of downstream use."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0010Z-S01",
+      "key": "https://www2.gemini.edu/observing/science-operations-statistics",
+      "url": "https://www2.gemini.edu/observing/science-operations-statistics",
+      "title": "Gemini Science Operations Statistics",
+      "type": "operator monitoring",
+      "reporter_role": "Gemini instrument and queue operations staff",
+      "published": "figures through 2024A",
+      "accessed": "2026-12-21",
+      "scope_read": "Completion sections and Figure 7 definitions, omissions and accounting",
+      "access_limit": "Threshold uses time consumed, not whether science goals were met.",
+      "evidence_chain": "gemini-queue-governance",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0010Z-S02",
+      "key": "https://www2.gemini.edu/observing/policies?q=node/11521",
+      "url": "https://www2.gemini.edu/observing/policies?q=node/11521",
+      "title": "Gemini observing policies",
+      "type": "operator rules",
+      "reporter_role": "Gemini facility operators",
+      "published": "2024-08-27",
+      "accessed": "2026-12-21",
+      "scope_read": "Queue time charging, proprietary periods and data distribution",
+      "access_limit": "Rules not instance-level accounting, and historical durations may differ.",
+      "evidence_chain": "gemini-queue-governance",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0010Z-S03",
+      "key": "https://support.eso.org/en-GB/kb/articles/after-the-execution-my-obs-have-status-c-or-a-and-m-what-does-it-mean",
+      "url": "https://support.eso.org/en-GB/kb/articles/after-the-execution-my-obs-have-status-c-or-a-and-m-what-does-it-mean",
+      "title": "ESO execution help: statuses C, A, M and F",
+      "type": "operator knowledge base",
+      "reporter_role": "Paola Popesso and ESO science operations",
+      "published": "2022-04-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Status and handoff paragraphs",
+      "access_limit": "Published process, not a southern facility incident or applicant record.",
+      "evidence_chain": "eso-operations-quality",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0010Z-S04",
+      "key": "https://www.hq.eso.org/sci/observing/phase3/overview.html",
+      "url": "https://www.hq.eso.org/sci/observing/phase3/overview.html",
+      "title": "ESO Phase 3 overview: release changes and deprecation",
+      "type": "archive operating documentation",
+      "reporter_role": "ESO Archive Science Group",
+      "published": "2026-06-23",
+      "accessed": "2026-12-21",
+      "scope_read": "Data release description, update result, problem handling and roles",
+      "access_limit": "No particular old or revised file retrieved here.",
+      "evidence_chain": "eso-archive-publishing",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0010Z-S05",
+      "key": "doi:10.1088/0067-0049/185/1/186",
+      "url": "https://iopscience.iop.org/article/10.1088/0067-0049/185/1/186",
+      "title": "Winge et al.: Gemini spectral library of near-infrared stellar templates",
+      "type": "original research and data resource",
+      "reporter_role": "Cláudia Winge, Rogemar Riffel and Thaisa Storchi-Bergmann",
+      "published": "2009",
+      "accessed": "2026-12-21",
+      "scope_read": "Introduction, collections, sample selection, caveats and comparison",
+      "access_limit": "Resource team, not downstream adoption; historical 18-month locks are not present rules.",
+      "evidence_chain": "gemini-stellar-library-original",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0010Z-S06",
+      "key": "doi:10.1093/mnras/sty778",
+      "url": "https://academic.oup.com/mnras/article/477/3/3030/4952019",
+      "title": "Krajnović et al.: A quartet of black holes and a missing duo",
+      "type": "independent primary research using the resource",
+      "reporter_role": "Davor Krajnović and coauthors",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods §§3.1–3.2 and limits for one target",
+      "access_limit": "Study-specific model judgement, no raw template lineage audit.",
+      "evidence_chain": "gemini-stellar-library-krajnovic-use",
+      "related_ids": [
+        "S20261221T0010Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0010Z-S07",
+      "key": "doi:10.3847/1538-4357/aa662d",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/aa662d/pdf",
+      "title": "Durré et al.: IC 630, Piercing the Veil of the Nuclear Gas",
+      "type": "primary application study",
+      "reporter_role": "Mark Durré and coauthors",
+      "published": "2017",
+      "accessed": "2026-12-21",
+      "scope_read": "Accepted manuscript title and spectral fitting method",
+      "access_limit": "States sample version, not complete list of reference files or an independent check of library validity.",
+      "evidence_chain": "gemini-stellar-library-durre-use",
+      "related_ids": [
+        "S20261221T0010Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0010Z-S08",
+      "key": "https://www.eso.org/sci/libraries/telbib_methodology.html",
+      "url": "https://www.eso.org/sci/libraries/telbib_methodology.html",
+      "title": "ESO telescope bibliography methodology",
+      "type": "curator workflow documentation",
+      "reporter_role": "ESO Library bibliographers",
+      "published": "undated process page",
+      "accessed": "2026-12-21",
+      "scope_read": "Scanning, tagging, use criteria, verification and authority",
+      "access_limit": "Defines what enters telbib and its matching constraints, not all reuse or the state of any one archived file.",
+      "evidence_chain": "eso-telbib",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0010Z-S09",
+      "key": "doi:10.18727/docs/12",
+      "url": "https://www.eso.org/sci/php/libraries/pubstats/?wcmmode=disabled",
+      "title": "ESO basic publication statistics",
+      "type": "operator report derived from curated bibliography",
+      "reporter_role": "Uta Grothkopf, Sarah Meakins and ESO library colleagues",
+      "published": "2026 July snapshot",
+      "accessed": "2026-12-21",
+      "scope_read": "Scope and Table 10, 2025 row",
+      "access_limit": "Publication snapshot lag, selective scope, not archive accessibility or experiments.",
+      "evidence_chain": "eso-telbib",
+      "related_ids": [
+        "S20261221T0010Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0010Z-O01",
+      "source_id": "S20261221T0010Z-S01",
+      "locator": "Completion rates and completion expectations",
+      "evidence_kind": "operator time series",
+      "observation": "Gemini separates the fraction of queue programmes using at least 80% of allocated time from those using 100%, excluding event-triggered and block-scheduled instruments. It reports redistribution to Gemini South after the North mirror disruption in semesters 2022B–2023A. Poor conditions can favour lower-priority fillers with relaxed constraints.",
+      "interpretation": "Completion rates should retain the assigned queue, exclusions and opportunity shifts.",
+      "limits": "Not independent of the operator. Time used does not mean usable or published outputs.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operations monitoring"
+      ],
+      "activities": [
+        "resource allocation",
+        "timekeeping"
+      ],
+      "methods": [
+        "comparison across semesters",
+        "completion thresholds"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "operating logs"
+      ],
+      "signals": [
+        "threshold not goal",
+        "observable contingency"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0010Z-O02",
+      "source_id": "S20261221T0010Z-S02",
+      "locator": "Telescope Time Charging and Data Rights",
+      "evidence_kind": "documented operational rules",
+      "observation": "For regular queue bands an executed Pass is charged, an executed Usable or Fail is not, and planned but unexecuted observations do not affect charges. Poor-weather Band 4 has separate programme versus partner accounting. Baseline calibrations are released immediately; most regular pixel data have a 12-month default proprietary period.",
+      "interpretation": "Measure requested, allocated, observed, quality-assessed, charged and released states separately.",
+      "limits": "Policy does not tell how often Usable data are later used or whether any one investigator was denied.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "policy documentation"
+      ],
+      "activities": [
+        "accounting",
+        "archive access"
+      ],
+      "methods": [
+        "status classification"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "observational archive",
+        "quality flags"
+      ],
+      "signals": [
+        "usable yet uncharged",
+        "different rights"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0010Z-O03",
+      "source_id": "S20261221T0010Z-S03",
+      "locator": "Status explanation and example",
+      "evidence_kind": "documented exception handling",
+      "observation": "An executed observation block can be Complete, Must be repeated, Aborted pending a support handoff, or Failed when not executable or a requested time window has expired. If the support astronomer and investigator resolve an abort it may be requeued as Must be repeated.",
+      "interpretation": "An interrupted or unusable attempt can involve a named support responsibility; failed is not the same as never started or requeued.",
+      "limits": "No rate or individual outcome verified. The support example illustrates workflow only.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "workflow documentation"
+      ],
+      "activities": [
+        "queue review",
+        "support handoff"
+      ],
+      "methods": [
+        "state-machine description"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "run progress report"
+      ],
+      "signals": [
+        "repeat versus terminal status"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0010Z-O04",
+      "source_id": "S20261221T0010Z-S04",
+      "locator": "Updating releases; Reporting a Data Problem",
+      "evidence_kind": "versioning and deprecation policy",
+      "observation": "Processed products can undergo a content check before public release; an owner or delegate can report affected products, and the archive can deprecate after validation. The default query switches to the newest version; old versions or deprecated data may still be accessible on demand.",
+      "interpretation": "Default visibility and data existence are different; preserve exact version and reason for selection rather than newer equals only available.",
+      "limits": "Policy not evidence an individual version changed, or that end users saw a warning.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "archive governance"
+      ],
+      "activities": [
+        "quality review",
+        "release updates"
+      ],
+      "methods": [
+        "document review",
+        "file-level deprecation"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "data release manager"
+      ],
+      "signals": [
+        "version survives default hiding"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0010Z-O05",
+      "source_id": "S20261221T0010Z-S05",
+      "locator": "Introduction and Observations",
+      "evidence_kind": "documented alternative use of constrained facility",
+      "observation": "Winge et al. report that repeated private calibration observations had limited sharing. During an unusually poor Gemini South semester, a Director’s discretionary poor-weather programme collected reference spectra; North datasets later broadened the library. Choice of Southern targets reflected observational feasibility, not representative coverage.",
+      "interpretation": "Restricted inputs can be usable for a different research question. Shared references can replace repeat capture, but the history behind them matters.",
+      "limits": "Does not establish the quantity of saved time or which exact frames later researchers selected.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "data resource creation"
+      ],
+      "activities": [
+        "alternative capture",
+        "resource assembly"
+      ],
+      "methods": [
+        "constrained sampling",
+        "calibration reuse"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "stellar spectral library"
+      ],
+      "signals": [
+        "documented alternative path",
+        "measurement limits"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0010Z-O06",
+      "source_id": "S20261221T0010Z-S06",
+      "locator": "Stellar kinematics; template sensitivity",
+      "evidence_kind": "documented downstream analytical use",
+      "observation": "A recipient team tried both Winge libraries. The overall kinematics were consistent; one library commonly reduced mismatch artifacts and was chosen as an input for this step, but additional changes did not resolve certain higher-order estimates for one galaxy. The team marked those estimates likely unreliable.",
+      "interpretation": "The recipient’s own methods can document comparative use and a limit after adaptation, not just a citation.",
+      "limits": "No file-by-file proof the selected stars were specifically collected under the 2006B fallback programme.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy"
+      ],
+      "activities": [
+        "comparing reference inputs",
+        "quality appraisal"
+      ],
+      "methods": [
+        "sensitivity checks",
+        "model fitting"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "GNIRS and NIFS template libraries",
+        "pPXF"
+      ],
+      "signals": [
+        "actual downstream reuse",
+        "unresolved mismatch"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0010Z-O07",
+      "source_id": "S20261221T0010Z-S07",
+      "locator": "Methods, stellar kinematics",
+      "evidence_kind": "downstream use of a specified version",
+      "observation": "A separate team specifies Winge’s NIFS sample version 2 as its fitting input and reports processing its own observations for comparison. This contrasts with the GNIRS preference in the other study.",
+      "interpretation": "The same resource’s collections can be appropriate for different tasks. A paper can record exactly which family/version it reused.",
+      "limits": "No inference that version 2 is universally better or that all source targets came from poor-weather observing.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy"
+      ],
+      "activities": [
+        "template reuse",
+        "documenting materials"
+      ],
+      "methods": [
+        "spectral fitting",
+        "version citation"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "NIFS v2",
+        "pPXF"
+      ],
+      "signals": [
+        "actual named-version reuse"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0010Z-O08",
+      "source_id": "S20261221T0010Z-S08",
+      "locator": "Sections 4–6",
+      "evidence_kind": "documented evidence curation workflow",
+      "observation": "Librarians verify programme IDs and reconstruct missing ones from dates, instruments and schedules. Direct scientific use qualifies; a review or a merely illustrative overlay does not. When uncertainty about actual use remains, the paper may be excluded. Data entries link both directions via programme IDs.",
+      "interpretation": "Metadata stewardship includes recoverable human decisions about use and exclusion, not just generating a citation.",
+      "limits": "Raw and processed links may both be present without specifying which a paper used; activities outside published papers are not enumerated.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research bibliography",
+        "data curation"
+      ],
+      "activities": [
+        "attribution",
+        "triage"
+      ],
+      "methods": [
+        "curated DOI and programme ID matching"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "telbib",
+        "science archive"
+      ],
+      "signals": [
+        "named curator role",
+        "evidence of use vs link"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0010Z-O09",
+      "source_id": "S20261221T0010Z-S09",
+      "locator": "Table 10 and methods",
+      "evidence_kind": "curator-derived outcome count",
+      "observation": "The library’s July 2026 snapshot counted 320 archive-only, 222 mixed and 620 PI-only publications for 2025. None of these counts covers datasets downloaded but never published, and an archive-only designation refers to the ESO data used, not exclusion of all other inputs.",
+      "interpretation": "Independent-paper use is countable within a curated frame, not interchangeable with file downloads or a full reuse rate.",
+      "limits": "Publication year figures may change with ingestion and omit unrefereed and other excluded cases.",
+      "context": "Shared astronomical facilities and archival research",
+      "regions": [
+        "International observatories",
+        "Chile",
+        "USA"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "bibliometrics"
+      ],
+      "activities": [
+        "reuse monitoring",
+        "classification"
+      ],
+      "methods": [
+        "curated publication count"
+      ],
+      "frameworks_or_combinations": [
+        "telescope queue and data lifecycle"
+      ],
+      "tools": [
+        "telbib"
+      ],
+      "signals": [
+        "bounded numerator",
+        "curated coverage"
+      ],
+      "technology_maturity": "deployed or documented historical use",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a public archive deprecation notice linked to the exact predecessor and replacement, and an independent account of why a restricted or not-yet-released observation was abandoned."
+}
