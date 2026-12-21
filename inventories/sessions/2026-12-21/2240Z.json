@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2240Z",
+  "scheduled_for": "2026-12-21T22:40:00Z",
+  "recorded_at": "2026-12-21T22:41:22.105Z",
+  "note_path": "rounds/ongoing/2026-12-21/2240Z.md",
+  "status": "evidence",
+  "question": "Which records show that a winning proposal was implemented, split or absorbed, and what is missing about follow-up with the people who proposed it?",
+  "queries": [
+    "participatory budgeting project tracking proposals winning projects not implemented reasons progress monitoring primary audit municipality implementation data",
+    "orçamento participativo propostas aprovadas não executadas monitoramento prefeitura Porto Alegre implementação auditoria vencedores pesquisa",
+    "budget participatif projets lauréats abandonnés suivi données audit Paris Montréal Bruxelles rapport non réalisés",
+    "\"budget participatif\" Montréal projets abandonnés \"suivi\" lauréats rapport 2025 causes Montréal réalise état",
+    "site:montreal.ca budget participatif projets lauréats état avancement ville Montréal projet réalisé projets en cours trois éditions liste"
+  ],
+  "screened": [
+    {
+      "candidate": "Paris Data operations and project tables",
+      "reason": "Useful for differentiating project and worksite records; core audit already documents the dated extraction. Current browse is not a matched historical resample.",
+      "url": "https://opendata.paris.fr/explore/dataset/budget-participatif_operations-projets-gagnants-realisations/"
+    },
+    {
+      "candidate": "Participation.brussels project card",
+      "reason": "Current direct page says it awaits updating, so indexed older claims were not treated as verified current project status.",
+      "url": "https://participation.brussels/initiatives/97-budget-participatif-de-la-ville-de-bruxelles"
+    },
+    {
+      "candidate": "Montréal end-of-program reporting",
+      "reason": "Not taken as a claim about canceled projects; sources inspected here concern specific ongoing or completed operations."
+    },
+    {
+      "candidate": "Other news and comparative secondary articles",
+      "reason": "Prioritized operator records and actual evaluations for this pass; did not re-count projects based on reports quoting the same officials."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2240Z-S01",
+      "key": "url:https://cdn.paris.fr/paris/2021/07/13/af32e49527a756e733457ba07e3f147c.pdf",
+      "url": "https://cdn.paris.fr/paris/2021/07/13/af32e49527a756e733457ba07e3f147c.pdf",
+      "title": "Le budget participatif et les services parisiens",
+      "type": "municipal inspectorate report",
+      "reporter_role": "Inspection générale, Ville de Paris",
+      "published": "2020-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Audit methods; declared project stages; duration denominator; recommendation 12",
+      "access_limit": "18 February 2020 snapshot; cohort maturity, completeness and delay in updates constrain comparisons.",
+      "evidence_chain": "paris-budget-participatif-monitoring",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2240Z-S02",
+      "key": "url:https://cdn.paris.fr/paris/2025/07/08/rapport-paris-demain-2024-vdef-lBgR.pdf",
+      "url": "https://cdn.paris.fr/paris/2025/07/08/rapport-paris-demain-2024-vdef-lBgR.pdf",
+      "title": "Rapport annuel sur la Transition écologique et sociale 2024",
+      "type": "municipal annual report",
+      "reporter_role": "Ville de Paris, reporting authority",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "Participatory-budget narrative and indicators 26a–b, pp. 62–63",
+      "access_limit": "Prose, heading and chart use apparently different cutoffs or inconsistent labels; city report not an external outcome audit.",
+      "evidence_chain": "paris-budget-participatif-monitoring",
+      "related_ids": [
+        "S20261221T2240Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T2240Z-S03",
+      "key": "url:https://www.opengovpartnership.org/documents/end-of-commitment-report-operationalization-of-participatory-budgeting/",
+      "url": "https://www.opengovpartnership.org/documents/end-of-commitment-report-operationalization-of-participatory-budgeting/",
+      "title": "End of Commitment Report – Operationalization of participatory budgeting",
+      "type": "independent local monitoring report",
+      "reporter_role": "Calin Rus and Corina Tursie, local commitment evaluators",
+      "published": "2025-10-17",
+      "accessed": "2026-12-21",
+      "scope_read": "Sections on completion, feedback and lessons for implementation",
+      "access_limit": "Report evaluates the commitment and campaign; missing project-level outcome percentage, not an audit of every worksite.",
+      "evidence_chain": "timisoara-ogp-participatory-budget",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2240Z-S04",
+      "key": "url:https://prefeitura.poa.br/smgov/noticias/gerenciamento-de-demandas-do-orcamento-participativo-ganha-agilidade-com-novo",
+      "url": "https://prefeitura.poa.br/smgov/noticias/gerenciamento-de-demandas-do-orcamento-participativo-ganha-agilidade-com-novo",
+      "title": "Gerenciamento de demandas do Orçamento Participativo ganha agilidade com novo sistema",
+      "type": "municipal practitioner update",
+      "reporter_role": "Prefeitura de Porto Alegre, service officials and quoted participatory council member",
+      "published": "2026-06-10",
+      "accessed": "2026-12-21",
+      "scope_read": "Deployment article, legacy process description and partial results",
+      "access_limit": "Partial 2026 counts compared with 2025 without equal denominators or measured processing time.",
+      "evidence_chain": "porto-alegre-op-mais-tracking",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2240Z-S05",
+      "key": "url:https://montreal.ca/articles/corridor-ecologique-du-grand-sud-ouest-30154",
+      "url": "https://montreal.ca/articles/corridor-ecologique-du-grand-sud-ouest-30154",
+      "title": "Corridor écologique du grand Sud-Ouest",
+      "type": "municipal project record",
+      "reporter_role": "Ville de Montréal, participating boroughs",
+      "published": "2025-10-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Project description, per-borough delivery records, map and stated benefits",
+      "access_limit": "Producer status and delivery seasons; no ecological or recipient outcome evaluation.",
+      "evidence_chain": "montreal-ecological-corridor-participatory-budget",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2240Z-S06",
+      "key": "url:https://portail-m4s.s3.montreal.ca/pdf/lsl_accent_octobre_2023.pdf",
+      "url": "https://portail-m4s.s3.montreal.ca/pdf/lsl_accent_octobre_2023.pdf",
+      "title": "Accent LaSalle, octobre 2023: projets du budget participatif",
+      "type": "municipal borough bulletin",
+      "reporter_role": "Arrondissement de LaSalle, publication and project team",
+      "published": "2023-10",
+      "accessed": "2026-12-21",
+      "scope_read": "Public progress table on first-edition projects, printed p. 4",
+      "access_limit": "Historical status and planned tender; no later completion of the merged project checked.",
+      "evidence_chain": "lasalle-2021-winning-projects-tracking",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2240Z-O01",
+      "source_id": "S20261221T2240Z-S01",
+      "locator": "pp. 83–86, Figures 35–36 and recommendation 12",
+      "evidence_kind": "documented audit calculation",
+      "observation": "Within 792 winning proposals before the 2019 edition, 432 (54.5%) had both study start and opening dates, and the 20-month mean applies to those only. For multi-operation projects, the last site’s opening marked completion. The inspection noted that statuses were not necessarily updated in real time.",
+      "interpretation": "Comparisons by age or department are partly comparisons of record completeness; the rule for aggregating subprojects affects the computed completion date.",
+      "limits": "Snapshot and complete-case estimate, not the mean of all winners and not proof of independently inspected completion.",
+      "context": "Project delivery data and service-department reporting in Paris",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "municipal audit"
+      ],
+      "activities": [
+        "missingness assessment",
+        "project tracking"
+      ],
+      "methods": [
+        "registry snapshot analysis",
+        "departmental consultation"
+      ],
+      "frameworks_or_combinations": [
+        "complete-case duration",
+        "multi-operation roll-up"
+      ],
+      "tools": [
+        "Paris Open Data",
+        "BPnet"
+      ],
+      "signals": [
+        "missing metadata",
+        "timeliness"
+      ],
+      "technology_maturity": "operational",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2240Z-O02",
+      "source_id": "S20261221T2240Z-S02",
+      "locator": "pp. 62–63, paragraph and cumulative graph",
+      "evidence_kind": "reported performance and discrepancy",
+      "observation": "The report distinguishes a winning proposal from multiple resulting worksites. It reports 232 of 5,027 approved worksites abandoned and says reasons were given to residents. The surrounding prose and heading present 3,517 and 3,537 with seemingly different timing, while the chart labels 3,333 in 2024 and 3,517 in 2025.",
+      "interpretation": "A dashboard status summary can report outcomes but requires unit and cutoff alignment before use in a trend or comparison.",
+      "limits": "No independent evidence recipients received a particular reason. Numerical inconsistency was not reconciled; do not use the delivery count as a harmonized estimate.",
+      "context": "Paris participatory-budget reporting across editions",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "operational monitoring"
+      ],
+      "activities": [
+        "status communication",
+        "public reporting"
+      ],
+      "methods": [
+        "count comparison",
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "project vs operation reporting"
+      ],
+      "tools": [
+        "municipal report"
+      ],
+      "signals": [
+        "unclear cutoff",
+        "reported abandonment"
+      ],
+      "technology_maturity": "operational",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2240Z-O03",
+      "source_id": "S20261221T2240Z-S03",
+      "locator": "Sections 1.1–1.3, 2.1.2 and 3",
+      "evidence_kind": "documented evaluation and recommendation",
+      "observation": "The evaluators marked the action-plan commitment complete after three campaigns but recorded some winning projects still underway, workload delays, and insufficient project-level implementation detail in reported results. They recommended a person to liaise with residents through implementation and changes.",
+      "interpretation": "A program can meet launch or procedural milestones while its constituent projects remain open. Someone must own follow-up outside the campaign team.",
+      "limits": "A recommendation for ownership is not proof of adoption or a causal effect. Participation counts do not measure project completion.",
+      "context": "Municipal citizen budgeting and external accountability review",
+      "regions": [
+        "Romania"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "implementation evaluation"
+      ],
+      "activities": [
+        "monitoring",
+        "handoff",
+        "feedback"
+      ],
+      "methods": [
+        "commitment review",
+        "campaign counts"
+      ],
+      "frameworks_or_combinations": [
+        "commitment-level vs project-level reporting"
+      ],
+      "tools": [
+        "municipal participation platform"
+      ],
+      "signals": [
+        "missing data",
+        "coordination need"
+      ],
+      "technology_maturity": "operational",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2240Z-O04",
+      "source_id": "S20261221T2240Z-S04",
+      "locator": "System description and Impacto positivo",
+      "evidence_kind": "reported workflow change",
+      "observation": "The city said OP Mais replaced case-by-case manual tracking of processes with a single flow that attaches dates to feasibility responses. It reported 233 proposals considered feasible in 2025 versus 325 in partial reporting for 2026; a council member said replies were quicker.",
+      "interpretation": "A quicker intake reply and a larger count of feasible requests are not the same as delivery. Record the decision stage and occupation of the next queue.",
+      "limits": "Self-reported platform rollout; no denominator all submissions, elapsed-time distribution, or matched delivery evidence.",
+      "context": "Porto Alegre participatory-budget operations",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "operational rollout"
+      ],
+      "activities": [
+        "request routing",
+        "feasibility screening"
+      ],
+      "methods": [
+        "process description",
+        "counts",
+        "practitioner account"
+      ],
+      "frameworks_or_combinations": [
+        "lifecycle tracking"
+      ],
+      "tools": [
+        "OP Mais",
+        "SEI"
+      ],
+      "signals": [
+        "existing solution",
+        "reported acceleration"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2240Z-O05",
+      "source_id": "S20261221T2240Z-S05",
+      "locator": "État d’avancement, LaSalle and Le Sud-Ouest",
+      "evidence_kind": "documented implementation status",
+      "observation": "One first-edition winning project is marked realized in each of two boroughs, with separate delivery periods and distinct implemented work. The project states improvement to access and biodiversity as intended benefits.",
+      "interpretation": "Concrete completion evidence is useful even if community use and ecological effect remain unmeasured.",
+      "limits": "No comparison to previous access or evidence that residents used the result as expected.",
+      "context": "Multi-borough ecological corridor in Montréal",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "project monitoring"
+      ],
+      "activities": [
+        "delivery reporting",
+        "public documentation"
+      ],
+      "methods": [
+        "municipal artifact inspection"
+      ],
+      "frameworks_or_combinations": [
+        "parent initiative and borough outcomes"
+      ],
+      "tools": [
+        "project progress page"
+      ],
+      "signals": [
+        "reported completion",
+        "unmeasured impact"
+      ],
+      "technology_maturity": "delivered",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2240Z-O06",
+      "source_id": "S20261221T2240Z-S06",
+      "locator": "p. 4, Budget participatif 2021 de LaSalle",
+      "evidence_kind": "documented scope change and delivery",
+      "observation": "The borough reports merging a winning accessible-fruit proposal with a similar city project in order to extend its reach, with tender still in progress at publication. In a separate proposal, it reports three outdoor table-tennis installations staged across 2022 and 2023.",
+      "interpretation": "Merger and delivery are both progress states but not equivalent. A project can be delivered in several pieces without treating those pieces as separate votes.",
+      "limits": "No evidence that proposal supporters approved the merge or that the merged project was ultimately delivered in this bulletin.",
+      "context": "Borough participatory budget and cross-level project alignment",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "project monitoring"
+      ],
+      "activities": [
+        "scope management",
+        "public reporting"
+      ],
+      "methods": [
+        "status-table examination"
+      ],
+      "frameworks_or_combinations": [
+        "proposal-to-operation mapping"
+      ],
+      "tools": [
+        "borough bulletin"
+      ],
+      "signals": [
+        "merge workaround",
+        "reported completion"
+      ],
+      "technology_maturity": "operational",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a matched same-project trail from public selection to revised scope and actual operation with a citizen initiator’s documented acceptance, objection or reuse of the progress record."
+}
