@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1850Z",
+  "scheduled_for": "2026-12-21T18:50:00Z",
+  "recorded_at": "2026-12-21T18:51:24.309Z",
+  "note_path": "rounds/ongoing/2026-12-21/1850Z.md",
+  "status": "evidence",
+  "question": "In a non-US comparison, can public records distinguish what happened to a report from what the reporter or a follow-up visit could verify?",
+  "queries": [
+    "Japan pedestrian sidewalk barrier inspection citizen reports municipal repair before after record field audit 住民 通報 道路 補修 ビフォー アフター 実証",
+    "自治体 道路 通報 修繕 対応 完了 検証 フィールド 実証 My City Report 職員 現地",
+    "Japanese My City Report road damages user reported comparison city inspection repair posts managed verification Chiba Yokohama data study",
+    "FixMyStreet Japan citizen report physical repair municipality official case independent Porto Alegre road pothole verification deadline before after",
+    "世田谷区議会 2025 10 8 My City Report 情報提供先 処理完了 時間 会議録",
+    "幕別町議会 令和5年6月21日 岡本 道路 公園 LINE 通報 会議録",
+    "KitaQ 市民レポート 投稿 対応 補修完了 北九州 公開 site:city.kitakyushu.lg.jp"
+  ],
+  "screened": [
+    {
+      "candidate": "My City Report government FAQ",
+      "reason": "Anonymous timing example lacks location, denominator or matched cases; no inferred effects."
+    },
+    {
+      "candidate": "Setagaya committee mirror",
+      "reason": "Official index found, but quoted committee exchange not matched to original official transcript in this slot."
+    },
+    {
+      "candidate": "Kitakyushu FAQ",
+      "reason": "Policy/workflow pointer; retained the actual dated status artifact and hearing instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1850Z-S01",
+      "key": "url:https://www.city.kitakyushu.lg.jp/files/001192464.pdf",
+      "url": "https://www.city.kitakyushu.lg.jp/files/001192464.pdf",
+      "title": "KitaQ citizen report status for the August 2025 intake",
+      "type": "administrative register",
+      "reporter_role": "City of Kitakyushu",
+      "published": "2026-02-04 snapshot",
+      "accessed": "2026-12-21",
+      "scope_read": "Count table, legend and sampled case rows in municipal PDF",
+      "access_limit": "A dated snapshot, not matched work orders or later field visits",
+      "evidence_chain": "kitaq-citizen-report-kitakyushu",
+      "related_ids": [
+        "S20261221T1850Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1850Z-S02",
+      "key": "url:https://www.city.kitakyushu.lg.jp/files/001119708.pdf",
+      "url": "https://www.city.kitakyushu.lg.jp/files/001119708.pdf",
+      "title": "Kitakyushu city assembly minutes, September 18",
+      "type": "official hearing transcript",
+      "reporter_role": "Kitakyushu municipal official answering assembly questions",
+      "published": "2024-09-18",
+      "accessed": "2026-12-21",
+      "scope_read": "Relevant assembly exchange around printed p. 290",
+      "access_limit": "No underlying linked work-order export or controlled evaluation",
+      "evidence_chain": "kitaq-citizen-report-kitakyushu",
+      "related_ids": [
+        "S20261221T1850Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T1850Z-S03",
+      "key": "url:https://www.city.machida.tokyo.jp/shisei/gyousei/keiei/machidashiwake/jigyohyoka2019.files/19shiryo1.pdf",
+      "url": "https://www.city.machida.tokyo.jp/shisei/gyousei/keiei/machidashiwake/jigyohyoka2019.files/19shiryo1.pdf",
+      "title": "Machida 2019 programme evaluation materials: road reporting app",
+      "type": "municipal evaluation dossier",
+      "reporter_role": "City of Machida evaluation staff",
+      "published": "2019",
+      "accessed": "2026-12-21",
+      "scope_read": "Road app workflow and metrics, printed pp. 30–31",
+      "access_limit": "Selected segment only; no individual repair files",
+      "evidence_chain": "machida-machipika-2019",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1850Z-S04",
+      "key": "doi:10.3390/ijgi8030115",
+      "url": "https://doi.org/10.3390/ijgi8030115",
+      "title": "Trends in Citizen-Generated and Collaborative Urban Infrastructure Feedback Data",
+      "type": "journal article",
+      "reporter_role": "Toshikazu Seto and Yoshihide Sekimoto",
+      "published": "2019-02-28",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, spatial analysis, sections 6–7 and linked table captions",
+      "access_limit": "No access to raw reports; no independent comparison of equally severe defects",
+      "evidence_chain": "chiba-repo-seto-sekimoto-2019",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1850Z-S05",
+      "key": "url:https://www.komei.or.jp/km/tama-ikeda-keiko/2023/02/22/%E9%81%93%E8%B7%AF%E9%80%9A%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmy-city-report%E3%80%8D%E3%80%80",
+      "url": "https://www.komei.or.jp/km/tama-ikeda-keiko/2023/02/22/%E9%81%93%E8%B7%AF%E9%80%9A%E5%A0%B1%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmy-city-report%E3%80%8D%E3%80%80/",
+      "title": "道路通報システム「My City Report」",
+      "type": "practitioner blog",
+      "reporter_role": "Keiko Ikeda, Tama city councillor",
+      "published": "2023-02-22",
+      "accessed": "2026-12-21",
+      "scope_read": "Article body and transcribed reply; not original app report metadata",
+      "access_limit": "Photograph attachment described but not forensically matched; no second site visit reported",
+      "evidence_chain": "tama-ikeda-tactile-block-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1850Z-S06",
+      "key": "url:https://note.com/ripe_hare6241/n/ne28c69f2ce49",
+      "url": "https://note.com/ripe_hare6241/n/ne28c69f2ce49",
+      "title": "Toda roadway repair near Ipponbashi: retrospective of 2022 case",
+      "type": "practitioner blog",
+      "reporter_role": "Soko Miyauchi, Toda city councillor",
+      "published": "2026-09-30",
+      "accessed": "2026-12-21",
+      "scope_read": "Dated framing, initial walking check and later resident photo and repeat visit",
+      "access_limit": "Author's retrospective; no independently paired municipal ticket or work order",
+      "evidence_chain": "toda-miyauchi-road-repair-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1850Z-O01",
+      "source_id": "S20261221T1850Z-S01",
+      "locator": "First page count table and legend",
+      "evidence_kind": "observed artifact",
+      "observation": "Of 228 intake records, 110 were classified repaired, 58 in progress, 19 under review, 14 monitored, 5 damage not confirmed and 22 outside jurisdiction. One pavement-hole case was explicitly referred outside the city.",
+      "interpretation": "Referral, consideration, monitoring and completed repair are queryable separately in the published artifact.",
+      "limits": "No dates for individual changes or recipient follow-through in this table.",
+      "context": "Road and public-space defect follow-up in Kitakyushu",
+      "regions": [
+        "Kitakyushu, Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "administrative monitoring"
+      ],
+      "activities": [
+        "publishing dispositions"
+      ],
+      "methods": [
+        "register review"
+      ],
+      "frameworks_or_combinations": [
+        "status table with per-row classifications"
+      ],
+      "tools": [
+        "KitaQ report"
+      ],
+      "signals": [
+        "explicit nonrepair dispositions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1850Z-O02",
+      "source_id": "S20261221T1850Z-S02",
+      "locator": "Assembly response on uptake and repairs",
+      "evidence_kind": "reported finding",
+      "observation": "The official reported 1,517 reports over 11 months, 1,143 assessed to need repair, and about 85% of those addressed. Overall annual repair work remained around 25,000 before and after the system.",
+      "interpretation": "A completion percentage on the screened subset does not estimate all reported cases or additional citywide repairs.",
+      "limits": "Different period from the August 2025 register and not an independent data chain. Earlier detection was an expectation, not a measured outcome here.",
+      "context": "Road and public-space defect follow-up in Kitakyushu",
+      "regions": [
+        "Kitakyushu, Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "administrative evaluation"
+      ],
+      "activities": [
+        "reporting service performance"
+      ],
+      "methods": [
+        "before-after descriptive comparison"
+      ],
+      "frameworks_or_combinations": [
+        "intake and filter counts"
+      ],
+      "tools": [
+        "KitaQ report"
+      ],
+      "signals": [
+        "unchanged output volume"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1850Z-O03",
+      "source_id": "S20261221T1850Z-S03",
+      "locator": "Notification-to-repair diagram and performance tables",
+      "evidence_kind": "observed artifact",
+      "observation": "The diagram allows a same-day choice of action when app location and defect are clear, while investigation and repairs have different time expectations. In FY2018 the app accounted for 695 of 8,678 road reports; 577 of the 695 were recorded repaired.",
+      "interpretation": "Good photos can shorten intake without making the repair same-day. Keep channel reach separate from work completed.",
+      "limits": "No controlled assignment or matched timing by channel; a task diagram is not actual service time.",
+      "context": "Road and public-space defect follow-up in Machida",
+      "regions": [
+        "Machida, Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "municipal programme evaluation"
+      ],
+      "activities": [
+        "describing intake and repair"
+      ],
+      "methods": [
+        "workflow mapping and descriptive counts"
+      ],
+      "frameworks_or_combinations": [
+        "case qualities plus channel and outcome"
+      ],
+      "tools": [
+        "Machipika app"
+      ],
+      "signals": [
+        "decision time versus repair time"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1850Z-O04",
+      "source_id": "S20261221T1850Z-S04",
+      "locator": "Sections 6.1–6.2 and conclusion",
+      "evidence_kind": "reported finding",
+      "observation": "The analysis categorized over 40,000 records. App and website reports tended to take longer to process than traditional channels yet showed higher resolution rates; the platform also separately recorded resident self-resolution and collaboration.",
+      "interpretation": "A convenient capture process need not predict short processing time. Different types of resolution and actor roles are meaningful distinctions.",
+      "limits": "Channels select different users and conditions; severity, jurisdiction and case mix not held constant here.",
+      "context": "Road and public-space defect follow-up in Chiba",
+      "regions": [
+        "Chiba, Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "academic retrospective study"
+      ],
+      "activities": [
+        "characterizing report channels"
+      ],
+      "methods": [
+        "text and spatial analysis"
+      ],
+      "frameworks_or_combinations": [
+        "multi-channel intake plus GIS"
+      ],
+      "tools": [
+        "Chiba-repo, KH Coder and OpenStreetMap"
+      ],
+      "signals": [
+        "timing and resolution diverge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1850Z-O05",
+      "source_id": "S20261221T1850Z-S05",
+      "locator": "Sequence from on-site photo to completion reply",
+      "evidence_kind": "reported experience",
+      "observation": "After visiting with a resident, the councillor submitted a damaged tactile-paving report and received a reply saying repairs were complete, with a photograph attached. She reports that the map showed the defect site despite submitting away from it.",
+      "interpretation": "This case includes a recipient describing the return message, beyond a promise that the app can do so. Capture location and submission location can differ.",
+      "limits": "Selected positive case. No full reporting latency or independent on-site confirmation after closure.",
+      "context": "Road and public-space defect follow-up in Tama",
+      "regions": [
+        "Tama, Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "practitioner account"
+      ],
+      "activities": [
+        "returning evidence to reporter"
+      ],
+      "methods": [
+        "case narrative"
+      ],
+      "frameworks_or_combinations": [
+        "joint visit plus report and photo reply"
+      ],
+      "tools": [
+        "My City Report"
+      ],
+      "signals": [
+        "feedback reached recipient"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1850Z-O06",
+      "source_id": "S20261221T1850Z-S06",
+      "locator": "Before-and-after and completion notification sections",
+      "evidence_kind": "reported experience",
+      "observation": "The councillor normally cycled through the location and had overlooked the step described by a pedestrian. She reports walking the site, forwarding the case to staff, hearing completion from the resident rather than the city about two months later, then revisiting and seeing the surface leveled.",
+      "interpretation": "The repeat visit checked the specific condition that a different travel mode had concealed; a resident could close the information loop without a platform.",
+      "limits": "No matched rain conditions, measured accessibility, duration of repair or proof that this route is representative.",
+      "context": "Road and public-space defect follow-up in Toda",
+      "regions": [
+        "Toda, Japan"
+      ],
+      "languages": [
+        "Japanese"
+      ],
+      "research_types": [
+        "practitioner retrospective"
+      ],
+      "activities": [
+        "checking original and final site"
+      ],
+      "methods": [
+        "repeat site visit"
+      ],
+      "frameworks_or_combinations": [
+        "walk-through plus resident multichannel feedback"
+      ],
+      "tools": [
+        "direct contact and photos"
+      ],
+      "signals": [
+        "nontechnical closure loop"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek a city with successive dated public dispositions joined by stable ID and a matched resident recheck or receiving-agency assessment; retain separate cohorts when comparison is not possible."
+}
