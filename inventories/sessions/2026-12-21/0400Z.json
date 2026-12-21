@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0400Z",
+  "scheduled_for": "2026-12-21T04:00:00Z",
+  "recorded_at": "2026-12-21T04:01:44.639Z",
+  "note_path": "rounds/ongoing/2026-12-21/0400Z.md",
+  "status": "evidence",
+  "question": "When researchers measure small-business cash flows that are partly undocumented, what do short questions, books, recurring interviewer diaries and narrower digital traces substantiate, and where does the record change during collection or cleaning?",
+  "queries": [
+    "microenterprise profit survey measurement daily diary direct question de Mel McKenzie Woodruff bookkeeping Sri Lanka experiments underreporting methods profits",
+    "microenterprise small firms measuring sales profits informal business diary survey experiment bill records Kenya Uganda small firms measurement accounting",
+    "medición ingresos micronegocios diarios ventas entrevista registros estudio experimento informal América Latina encuesta",
+    "\"measuring profits\" microenterprises administrative data mobile money surveys experiment Bryant measurement self-reported sales comparison African firms",
+    "business diaries vs survey microenterprise profits contradictory measurement \"diaries\" McKenzie Woodruff small business financial data",
+    "\"measure business profits\" reporting experiment Ghana Uganda Ethiopia enumerator diary business training short survey McKenzie",
+    "microenterprise \"financial diaries\" turnover business Ghana Tanzania informal microenterprise diaries business owners case validation",
+    "informal business mobile money payment merchant transaction data measure sales cash share Kenya randomized experiment business outcomes",
+    "ENAMIN INEGI cuestionario ganancia mensual ingresos gastos encuesta nacional micronegocios 2012",
+    "\"financial diaries\" \"small businesses\" \"diaries\" financial inclusion BFA Mexico Kenya India small firms CGAP methods non-response",
+    "financial diaries methodology cash business owner observed recording missing data microenterprises South Africa Collins Portfolios of Poor methodology",
+    "microenterprise Ghana profit measurement \"daily\" diaries sales measurement experiments reporting self reported Fafchamps McKenzie Quinn Woodruff",
+    "small firm diaries Kenya methodology transaction interviews firm sample exclusion data quality purposive \"Small Firm Diaries\" researchers",
+    "small firm diaries kenya public data field researchers monthly interview missing money paper records no receipts publication small firm diaries"
+  ],
+  "screened": [
+    {
+      "candidate": "Sri Lanka working-paper and journal versions",
+      "reason": "Same paired surveys; registered as one chain and marked which sections were read in the working version."
+    },
+    {
+      "candidate": "Mobile payment impacts in Kenya",
+      "reason": "Study varies adoption to estimate commercial outcomes, not a validation of bank traces against total recorded sales; not included."
+    },
+    {
+      "candidate": "Portfolios of the Poor and household diaries",
+      "reason": "Different unit of observation; left for a separate household-to-firm comparison."
+    },
+    {
+      "candidate": "Field supervisor job advertisement",
+      "reason": "Recruitment description is not observed field practice; lead not relied upon."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0400Z-S01",
+      "key": "doi:10.1016/j.jdeveco.2008.01.007",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304387808000138",
+      "title": "Measuring microenterprise profits: Must we ask how the sausage is made?",
+      "type": "field measurement experiments",
+      "reporter_role": "De Mel, McKenzie and Woodruff, research team comparing methods in Sri Lanka",
+      "published": "2009-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Journal abstract and introduction; linked 2007 working-paper text read for §§4, 6–8 and ledger follow-up",
+      "access_limit": "Published full-text access limited; detailed process from working version, same evidence. Spot-visit extrapolations not an audited total.",
+      "evidence_chain": "sri-lanka-microprofits-delmel-2005-07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0400Z-S02",
+      "key": "url:https://www.inegi.org.mx/programas/enamin/2012/",
+      "url": "https://www.inegi.org.mx/programas/enamin/2012/",
+      "title": "Encuesta Nacional de Micronegocios 2012",
+      "type": "official survey design",
+      "reporter_role": "Mexican statistics institute INEGI and labour ministry",
+      "published": "2012",
+      "accessed": "2026-12-21",
+      "scope_read": "Design, sampling frame, universe, fieldwork and topics",
+      "access_limit": "Describes historic collection rather than accuracy or completeness of profit measurements.",
+      "evidence_chain": "mexico-enamin-2012",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0400Z-S03",
+      "key": "url:https://www.inegi.org.mx/contenidos/programas/enamin/2012/doc/enamin12_inst_llenado.pdf",
+      "url": "https://www.inegi.org.mx/contenidos/programas/enamin/2012/doc/enamin12_inst_llenado.pdf",
+      "title": "ENAMIN 2012: Instructivo de llenado",
+      "type": "field interviewer manual",
+      "reporter_role": "INEGI documenting classifications and question purposes",
+      "published": "2013",
+      "accessed": "2026-12-21",
+      "scope_read": "Introduction, Q5/Q8 and Q79, ordinary profit, nonresponse and helper definitions",
+      "access_limit": "Field instruction, not actual compliance or analysed response counts.",
+      "evidence_chain": "mexico-enamin-2012",
+      "related_ids": [
+        "S20261221T0400Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T0400Z-S04",
+      "key": "url:https://www.fsdkenya.org/wp-content/uploads/2023/04/23-04-11-SFD-Draft-Report.pdf",
+      "url": "https://www.fsdkenya.org/wp-content/uploads/2023/04/23-04-11-SFD-Draft-Report.pdf",
+      "title": "Kenya Small Firm Diaries country report (April 2023 version)",
+      "type": "research team report",
+      "reporter_role": "Financial Access Initiative and FSD Kenya country research team",
+      "published": "2023-04",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, location and industry choices, sampling and cleaning, owner employment reporting",
+      "access_limit": "File is labelled draft; retain its cohort and cleaning definitions. Purposive selection and judgement-based exclusions constrain generalisation.",
+      "evidence_chain": "small-firm-diaries-kenya",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0400Z-S05",
+      "key": "url:https://www.smallfirmdiaries.org/kenya",
+      "url": "https://www.smallfirmdiaries.org/kenya",
+      "title": "Small Firm Diaries: Kenya",
+      "type": "research programme dashboard",
+      "reporter_role": "NYU Financial Access Initiative presenting Kenya study",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Public study overview headline and metric labels",
+      "access_limit": "Snapshot does not specify cleaning denominator next to the headline; compare dated country report rather than silently normalising.",
+      "evidence_chain": "small-firm-diaries-kenya",
+      "related_ids": [
+        "S20261221T0400Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T0400Z-S06",
+      "key": "url:https://www.smallfirmdiaries.org/post/a-new-framework-for-understanding-small-firms",
+      "url": "https://www.smallfirmdiaries.org/post/a-new-framework-for-understanding-small-firms",
+      "title": "A New Framework for Understanding Small Firms",
+      "type": "programme methods account",
+      "reporter_role": "Research team explaining derived metrics and limitations",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Framework setup, anonymised Kenyan illustration and methodological endnotes",
+      "access_limit": "Selected example and author explanation, not a sector benchmark or causal reliability test.",
+      "evidence_chain": "small-firm-diaries-kenya",
+      "related_ids": [
+        "S20261221T0400Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T0400Z-S07",
+      "key": "url:https://l-ift.com/interview-with-mekdes-hailegiorgis-about-the-sfd-project/",
+      "url": "https://l-ift.com/interview-with-mekdes-hailegiorgis-about-the-sfd-project/",
+      "title": "Interview with Mekdes Hailegiorgis about the SFD Project",
+      "type": "field implementer interview",
+      "reporter_role": "Research implementer describing on-site process and digital capture",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Census/intake filtering, repeat diary visits and ancillary interviews",
+      "access_limit": "Implementer account in same international effort; stated benefits not outcome evidence. No participant records accessed.",
+      "evidence_chain": "small-firm-diaries-field-implementation",
+      "related_ids": [
+        "S20261221T0400Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0400Z-O01",
+      "source_id": "S20261221T0400Z-S01",
+      "locator": "Introduction and working-paper §§4, 7–8",
+      "evidence_kind": "randomized measurement experiment",
+      "observation": "For the studied Sri Lankan enterprises, adding books changed reports for components without sizeable detectable change to directly reported profit; reinterviewing discrepant cases surfaced household use of stock. Separately, trader revenue reports were about 31% below an estimate extrapolated from unannounced visits.",
+      "interpretation": "A derived difference between two partially missing quantities need not outperform a direct question; a spot-based comparator estimates revenue rather than true profitability.",
+      "limits": "Visit estimates and two local panels are not audited books or a universal correction; lack of a significant effect does not establish exact equality.",
+      "context": "Sri Lankan retail microenterprises and household-firm panels",
+      "regions": [
+        "Sri Lanka"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "experimental",
+        "evaluative"
+      ],
+      "activities": [
+        "measurement"
+      ],
+      "methods": [
+        "random ledger allocation and spot observations"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [
+        "paper ledger"
+      ],
+      "signals": [
+        "counterevidence",
+        "metric boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0400Z-O02",
+      "source_id": "S20261221T0400Z-S01",
+      "locator": "Working-paper §7 ledger maintenance",
+      "evidence_kind": "field follow-up",
+      "observation": "In Kandy, 71% expressed an intention to continue the simple daily ledgers whereas 52% were found keeping them on unannounced follow-up one month later. In the longer separate SLMS exercise, use fell from 68% in month one to 43% in the final full month, with an interim rebound after a collection visit.",
+      "interpretation": "Observe persistence after incentives and research attention; distinguish recontact effects from ordinary use.",
+      "limits": "Separate samples and visit schedules, short post-experiment window, and no commercial effects measured here.",
+      "context": "Sri Lankan retail microenterprises and household-firm panels",
+      "regions": [
+        "Sri Lanka"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "experimental",
+        "evaluative"
+      ],
+      "activities": [
+        "follow-up"
+      ],
+      "methods": [
+        "unannounced follow-up and logs"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [
+        "paper ledger"
+      ],
+      "signals": [
+        "actual continuation",
+        "attrition"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0400Z-O03",
+      "source_id": "S20261221T0400Z-S02",
+      "locator": "Design and sample frame",
+      "evidence_kind": "official survey design",
+      "observation": "The 2012 survey selected one owner per eligible home drawn from a previous complete labour survey; employees' limits differed between manufacturing and other covered sectors. It measured records, costs and income among other business features.",
+      "interpretation": "Household sampling can include owners absent from a firm register, but the choice of household and eligibility matter.",
+      "limits": "Sampling frame excludes some businesses and is not the selected populations of the contrasted panels.",
+      "context": "Mexican national household-based business measurement",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "es"
+      ],
+      "research_types": [
+        "observational",
+        "applied"
+      ],
+      "activities": [
+        "sampling"
+      ],
+      "methods": [
+        "stratified household-based survey"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [],
+      "signals": [
+        "existing approach",
+        "coverage boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0400Z-O04",
+      "source_id": "S20261221T0400Z-S03",
+      "locator": "Q8 helper counts and Q79 profits",
+      "evidence_kind": "field coding rule",
+      "observation": "Interviewers kept refusal separate from reported absence of profit, even if a no-profit label mentions a new business. For helper counts, the manual excluded unknown subtotals from the sum and used unknown for the total when every applicable value was unknown.",
+      "interpretation": "Preserve the distinction between absent activity, non-disclosure and partially observed totals at calculation time.",
+      "limits": "Intended coding; no check here whether staff or downstream analysts followed it.",
+      "context": "Mexican national household-based business measurement",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "es"
+      ],
+      "research_types": [
+        "observational",
+        "applied"
+      ],
+      "activities": [
+        "data collection"
+      ],
+      "methods": [
+        "question routing and missingness codes"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "nonresponse distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0400Z-O05",
+      "source_id": "S20261221T0400Z-S04",
+      "locator": "Sampling results and recruitment",
+      "evidence_kind": "cleaning and sampling account",
+      "observation": "The April country report follows 166 starters to 155 with active entries after 11 dropouts, then excludes 13 whose interviewer judged disclosure incomplete or unreliable; 142 enter its clean sample. The study selected sectors and purposely omitted retail.",
+      "interpretation": "Attrition and judgement-based cleaning are separate filters; tailored fieldwork does not remove selection.",
+      "limits": "No independent verification of excluded groups' business results; cannot treat removed firms as dishonest based on reviewer judgement.",
+      "context": "Kenyan small firm diary evidence",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational",
+        "applied"
+      ],
+      "activities": [
+        "quality assurance"
+      ],
+      "methods": [
+        "purposive sampling and fieldworker validation"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [],
+      "signals": [
+        "selective coverage",
+        "analyst exclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0400Z-O06",
+      "source_id": "S20261221T0400Z-S05",
+      "locator": "Overview headline",
+      "evidence_kind": "direct public record observation",
+      "observation": "The programme page shows 155 firms as its overview, consistent with the earlier draft report's active cohort, not with that draft's 142 after cleaning.",
+      "interpretation": "Two published numbers can be legitimate at different stages, without assuming the headline documents a later expansion.",
+      "limits": "No explicit denominator reconciliation from overview page; wording is consistent rather than proven identical.",
+      "context": "Kenyan small firm diary evidence",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational",
+        "applied"
+      ],
+      "activities": [
+        "reporting"
+      ],
+      "methods": [
+        "cross-document count comparison"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [],
+      "signals": [
+        "denominator shift"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0400Z-O07",
+      "source_id": "S20261221T0400Z-S06",
+      "locator": "Kenya example and framework notes",
+      "evidence_kind": "reported analytical practice",
+      "observation": "One profiled Kenyan producer recorded only 25% of transaction value via electronic bank transfer or mobile money. Separately the team excluded the first two months in its framework analysis and omitted growth pending a better way to handle seasonality and inflation.",
+      "interpretation": "A digital trace can confirm channel use but not total activity. A deliberate analytic start boundary, and omitting an unstable metric, can be method choices.",
+      "limits": "One example cannot estimate national cash coverage; improved initial-versus-later data quality is offered as an explanation.",
+      "context": "Kenyan small firm diary evidence",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational",
+        "applied"
+      ],
+      "activities": [
+        "analysis"
+      ],
+      "methods": [
+        "longitudinal profiles and exclusion"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [],
+      "signals": [
+        "deliberate omission",
+        "cash coverage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0400Z-O08",
+      "source_id": "S20261221T0400Z-S07",
+      "locator": "Survey intake and what happens weekly",
+      "evidence_kind": "implementer account",
+      "observation": "The implementer described listings and intake, and willingness to participate in weekly interviews for a year as a selection filter. Fieldworkers prompted repeated transaction accounts through FINBIT and collected separate observation notes and one-off interviews with business contacts.",
+      "interpretation": "An interviewer-assisted diary is not passive digital capture or a diary that owners filled alone.",
+      "limits": "Process account, not proof all entries were contemporaneous or that every business benefited.",
+      "context": "Small Firm Diaries field implementation",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational",
+        "applied"
+      ],
+      "activities": [
+        "collection"
+      ],
+      "methods": [
+        "repeated assisted interviews and triangulation"
+      ],
+      "frameworks_or_combinations": [
+        "small enterprise outcome measurement"
+      ],
+      "tools": [
+        "FINBIT"
+      ],
+      "signals": [
+        "existing workflow",
+        "consent selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek paid fieldworkers' and owner participants' matched descriptions of a disputed diary entry, plus an explicit rule for marking instead of dropping incomplete or differently defined records."
+}
