@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0930Z",
+  "scheduled_for": "2026-12-21T09:30:00Z",
+  "recorded_at": "2026-12-21T09:30:56.505Z",
+  "note_path": "rounds/ongoing/2026-12-21/0930Z.md",
+  "status": "evidence",
+  "question": "What counts as workplace transfer after cashier or call-centre training?",
+  "queries": [
+    "call center employee training transfer novel customer calls post training field experiment role play simulation study coaching",
+    "retail on the job training transfer new task call center simulation transfer training authenticity field study longitudinal",
+    "workplace training transfer call center randomized coaching simulation work performance no improvement support study primary",
+    "Oprins transfer of gaming Cashier Trainer cashiers Springer chapter DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Cashier Trainer Springer chapter and TNO catalogue",
+      "reason": "Same case as the linked author manuscript (cover explicitly says adapted chapter). Used manuscript details; not counted separately."
+    },
+    {
+      "candidate": "Call-centre vendor simulation case and underlying Murthy et al. paper",
+      "reason": "Vendor reprises research; the author copy did not establish sufficient exact scope/procedures in the available passages. Not counted."
+    },
+    {
+      "candidate": "Call-centre tacit-knowledge ethnography",
+      "reason": "Full study did not open; available text insufficient for verifying which stage was unsupervised."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0930Z-S01",
+      "key": "url:https://publications.tno.nl/publication/101322/KAYzbP/oprins-2012-transfer.pdf",
+      "url": "https://publications.tno.nl/publication/101322/KAYzbP/oprins-2012-transfer.pdf",
+      "title": "Transfer of gaming: effectiveness of a Cashier Trainer",
+      "type": "author manuscript",
+      "reporter_role": "Esther Oprins and Hans Korteling, TNO researchers",
+      "published": "2012",
+      "accessed": "2026-12-21",
+      "scope_read": "TNO manuscript §§13.3–13.5, including group assignment, actual duration, actor test, figures, results and discussion.",
+      "access_limit": "45 workers in one Dutch chain. The cover identifies an adapted later chapter, not counted separately. No longer-term independent performance measured here.",
+      "evidence_chain": "oprins-korteling-dutch-cashier-trainer",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0930Z-S02",
+      "key": "doi:10.1111/jems.12419",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jems.12419",
+      "title": "Worker reciprocity and the returns to training: Evidence from a field experiment",
+      "type": "journal article",
+      "reporter_role": "Jan Sauermann, field experiment analyst",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract and §§2.1–2.2, estimates setup and footnotes concerning sample and work throughput. Journal issue date used.",
+      "access_limit": "One call centre and one intervention. Same underlying experiment credited to De Grip and Sauermann; not an independent replication.",
+      "evidence_chain": "de-grip-sauermann-dutch-call-centre-training",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0930Z-S03",
+      "key": "url:https://digitalcommons.lib.uconn.edu/dissertations/AAI9821919/",
+      "url": "https://digitalcommons.lib.uconn.edu/dissertations/AAI9821919/",
+      "title": "Contextual barriers to transfer of training",
+      "type": "doctoral dissertation",
+      "reporter_role": "Karen Ann Meers, field researcher",
+      "published": "1997-01",
+      "accessed": "2026-12-21",
+      "scope_read": "UConn repository abstract, design, time points, outcomes and qualification of findings.",
+      "access_limit": "Only abstract read; site country, effect intervals, intervention adherence and predefined analysis uncertain.",
+      "evidence_chain": "meers-telemarketing-training-transfer",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0930Z-O01",
+      "source_id": "S20261221T0930Z-S01",
+      "locator": "§13.3.2 and §13.5.3",
+      "evidence_kind": "reported experimental design",
+      "observation": "45 new employees were assigned to on-the-job training (23) or Cashier Trainer (22). Both took the same first-day test at the real checkout with a role-player and preselected groceries, including special cases. Access at home preceded the first working day; actual mean training time was 188 versus 213 minutes.",
+      "interpretation": "Moving from a simulation to the real interface with a staged customer is stronger evidence than repeating the simulator, but weaker than observing unfamiliar live work.",
+      "limits": "Mean duration and dispersion differed. The paper does not establish that the specific special cases were novel or report later performance under normal queues.",
+      "context": "Dutch supermarket cashier evaluation",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "workplace training research"
+      ],
+      "activities": [
+        "assessment"
+      ],
+      "methods": [
+        "random assignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Cashier Trainer",
+        "cash register"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0930Z-O02",
+      "source_id": "S20261221T0930Z-S01",
+      "locator": "§§13.4.1–2, Figures 13.2–13.5",
+      "evidence_kind": "reported measured outcomes",
+      "observation": "The observers counted technical errors and separately rated competence. Although the simulation group generally scored a little better, neither observer measure showed a significant group difference in the reported tests. Three of five global self-ratings of task performance were reported as higher; directly timed scanning of 15 ordinary items averaged 34.7 seconds in conventional training and 35.4 seconds in simulation.",
+      "interpretation": "The abstract's directional language is not a significance result. Self-reported capability, measured errors and performance time should remain different outcomes.",
+      "limits": "No equivalence test. Small groups, multiple self-rating comparisons, and no direct estimate of performance with unpredictable real customers.",
+      "context": "Dutch supermarket first-day checkout test",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "workplace training research"
+      ],
+      "activities": [
+        "measurement"
+      ],
+      "methods": [
+        "structured observation and self-assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Cashier Trainer",
+        "cash register"
+      ],
+      "signals": [
+        "measurement disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0930Z-O03",
+      "source_id": "S20261221T0930Z-S01",
+      "locator": "§§13.3.2, 13.5.1 and 13.5.3",
+      "evidence_kind": "reported manager estimation and author boundary",
+      "observation": "Retail managers interviewed for the study estimated training cost savings of 50–70%; the authors explicitly say the estimate was not quantified. They also say that workers still need some on-the-job training to develop routine.",
+      "interpretation": "A buyer's cost estimate and the remaining work for learners can coexist with a modest assessment result. This is not a binary replace/not-replace decision.",
+      "limits": "No measured costs, later independence or paired public participant and manager accounts of the same shift.",
+      "context": "Dutch supermarket training economics",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "workplace training research"
+      ],
+      "activities": [
+        "implementation"
+      ],
+      "methods": [
+        "manager interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Cashier Trainer",
+        "cash register"
+      ],
+      "signals": [
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0930Z-O04",
+      "source_id": "S20261221T0930Z-S02",
+      "locator": "Abstract and §§2.1–2.2",
+      "evidence_kind": "reported field experiment and outcome definition",
+      "observation": "The Dutch mobile operator selected 74 of 157 agents nonrandomly before random assignment; 34 attended the paid training during the study period. The week combined group discussions and coach-assisted calls; weekly handling times were compared in the following 10 weeks and the comparison group started training afterward.",
+      "interpretation": "Actual customer calls after scheduled training differ from actor assessments. Delayed training supplies a comparison window but does not show generalization to a new case type.",
+      "limits": "Call speed is the employer's target outcome, not proof of resolution or customer experience. Ongoing supervision/peer assistance was not removed; agent selection limits generalization.",
+      "context": "Dutch mobile network call centre",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "workplace training research"
+      ],
+      "activities": [
+        "follow-up"
+      ],
+      "methods": [
+        "delayed-start comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "call-performance records"
+      ],
+      "signals": [
+        "scope limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0930Z-O05",
+      "source_id": "S20261221T0930Z-S03",
+      "locator": "Repository Abstract",
+      "evidence_kind": "reported null result and interpretation",
+      "observation": "68 representatives were randomized among three combinations of formal training and training for supervisors. The reported comparison of effectiveness ratios one week before versus eight weeks after found no significant relation to either training intervention; adjustment attributed observed group differences to starting conditions.",
+      "interpretation": "Recording a coaching programme and collecting follow-up do not guarantee an observed benefit; baseline and eligibility should travel with the outcome.",
+      "limits": "Abstract-only. No group receiving neither intervention was described; no tested equivalence or independent account of why an individual rejected feedback.",
+      "context": "Multinational telemarketing centre; geography not established",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme evaluation",
+        "workplace training research"
+      ],
+      "activities": [
+        "follow-up"
+      ],
+      "methods": [
+        "random assignment and baseline adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "call-performance records"
+      ],
+      "signals": [
+        "null finding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look in a different setting for a paired account of a specific second problem handled without the trainer and record whether a checklist, colleague or other support was still used."
+}
