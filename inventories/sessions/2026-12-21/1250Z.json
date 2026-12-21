@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1250Z",
+  "scheduled_for": "2026-12-21T12:50:00Z",
+  "recorded_at": "2026-12-21T12:52:13.243Z",
+  "note_path": "rounds/ongoing/2026-12-21/1250Z.md",
+  "status": "evidence",
+  "question": "After browsing photo-archive communities: when does an identification stay a lead, change an official field, or get preserved without adoption?",
+  "queries": [
+    "site:loc.gov pictures flickr commons blog photographs researched corrections community",
+    "site:flickr.org commons family historical photos community research metadata stories",
+    "site:communityhistoryarchives.com volunteer photos community archives local history research anecdotes",
+    "Flickr Commons National Library Ireland photo identification official catalogue originally unidentified community comment corrected NLI",
+    "Flickr Commons historical photo comment identification rejected uncertain National Library Ireland catalogue sources",
+    "Flickr Commons Library of Congress photo identified catalog title source Flickr Commons 1900 Bain example correction",
+    "site:loc.gov \"LC-B2- 2791-10\" Kuhl",
+    "site:catalogue.nli.ie \"vtls000328517\" OR \"vtls000643495\"",
+    "beeldbank onbekende foto's crowdsourcing correcties archief wie weet locatie fotodetectives catalogus",
+    "site:nvbs-actueel.com zoekplaatjes antwoorden juni 2017 Z 121 Voerman juli"
+  ],
+  "screened": [
+    {
+      "candidate": "LoC Information Bulletin and MARC alias",
+      "url": "https://www.loc.gov/loc/lcib/09012/flickr.html",
+      "reason": "Same pilot announcement and underlying item, not independent. Used the MARC rendering to cross-check fields only."
+    },
+    {
+      "candidate": "NLI Flickr cases NPA POLF192 and L_IMP_2295",
+      "url": "https://www.nli.ie/learn/flickr",
+      "reason": "Flickr descriptions opened but comments did not render and institutional item pages were inaccessible; no inferred catalogue update."
+    },
+    {
+      "candidate": "Search index and Wikimedia duplicate image",
+      "reason": "Same photo distribution is not an independent identification. No private contact details or photo copies collected."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1250Z-S01",
+      "key": "url:https://blogs.loc.gov/loc/2008/12/library-releases-report-on-flickr-pilot/",
+      "url": "https://blogs.loc.gov/loc/2008/12/library-releases-report-on-flickr-pilot/",
+      "title": "Library Releases Report on Flickr Pilot",
+      "type": "agency blog and comments",
+      "reporter_role": "Matt Raymond, Library of Congress, and readers commenting",
+      "published": "2008-12-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Pilot summary, example and substantive early comments",
+      "access_limit": "Original report could not be opened; project totals reported by operator, unresolved denominator not established.",
+      "evidence_chain": "loc-flickr-commons-bain-pilot",
+      "related_ids": [
+        "S20261221T1250Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1250Z-S02",
+      "key": "url:https://www.loc.gov/pictures/item/2014691295/",
+      "url": "https://www.loc.gov/pictures/item/2014691295/",
+      "title": "Reid Funeral, Library of Congress record 2014691295",
+      "type": "catalogue record",
+      "reporter_role": "Library of Congress catalogue staff",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "Indexed item fields and separately indexed MARC 245, 500, 520 entries",
+      "access_limit": "Item body could not be reopened directly; indexed item and MARC matched. No original comments treated as verified.",
+      "evidence_chain": "loc-flickr-commons-bain-pilot",
+      "related_ids": [
+        "S20261221T1250Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T1250Z-S03",
+      "key": "url:https://nvbs-actueel.com/2017-06-juni/zoekplaatje/",
+      "url": "https://nvbs-actueel.com/2017-06-juni/zoekplaatje/",
+      "title": "Zoekplaatjes – de vragen – juni 2017",
+      "type": "specialist newsletter",
+      "reporter_role": "Oege Kleijne for NVBS Actueel and the digital collection team",
+      "published": "2017-06",
+      "accessed": "2026-12-21",
+      "scope_read": "All four descriptions and publication's request for evidence",
+      "access_limit": "Initial attribution state only; a provisional statement may be wrong.",
+      "evidence_chain": "nvbs-actueel-2017-june-september-photo-identification",
+      "related_ids": [
+        "S20261221T1250Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T1250Z-S04",
+      "key": "url:https://nvbs-actueel.com/2017-08-september/zoekplaat-a/",
+      "url": "https://nvbs-actueel.com/2017-08-september/zoekplaat-a/",
+      "title": "Zoekplaatjes – de antwoorden – september 2017",
+      "type": "specialist newsletter",
+      "reporter_role": "Oege Kleijne reporting readers' documented identifications and unresolved questions",
+      "published": "2017-09-21",
+      "accessed": "2026-12-21",
+      "scope_read": "Published reply digest and captions, especially opening, Roermond and Pétange",
+      "access_limit": "Curated reply excerpts; not a full inbox or independent verification of the present collections database.",
+      "evidence_chain": "nvbs-actueel-2017-june-september-photo-identification",
+      "related_ids": [
+        "S20261221T1250Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T1250Z-S05",
+      "key": "doi:10.3389/feart.2024.1328883",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2024.1328883/full",
+      "title": "Building and maintaining a volunteer community: experiences of an image archive",
+      "type": "journal article",
+      "reporter_role": "Nicole Graf, ETH Library Image Archive",
+      "published": "2024-07-16",
+      "accessed": "2026-12-21",
+      "scope_read": "Process description, volunteer checks, survey methods and sample notes",
+      "access_limit": "Operator-researcher account; no representative comparison of submission channels.",
+      "evidence_chain": "eth-archive-graf-volunteer-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1250Z-S06",
+      "key": "url:https://data-lifeboat.flickr.org/dl-showcase/Thats_My_Grandma/README.html",
+      "url": "https://data-lifeboat.flickr.org/dl-showcase/Thats_My_Grandma/README.html",
+      "title": "That's my grandma! Found Family on Flickr Commons",
+      "type": "public export artifact",
+      "reporter_role": "Flickr Foundation, package builder",
+      "published": "2025-09-29",
+      "accessed": "2026-12-21",
+      "scope_read": "Public package README, selection purpose and metadata counts; no image files copied",
+      "access_limit": "Curated demonstration, not full catalog transfer, identity validation or successful destination ingest.",
+      "evidence_chain": "flickr-foundation-lifeboat-family-showcase-2025",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1250Z-O01",
+      "source_id": "S20261221T1250Z-S01",
+      "locator": "Pilot milestones and reader comment of February 7, 2009",
+      "evidence_kind": "operator report and counter-question",
+      "observation": "The Library said verified Flickr corrections updated more than 500 catalogue records. A commenter asked how many leads could not be verified and whether there were conflicting labels or a backlog; that denominator was not established in the material read.",
+      "interpretation": "An uptake count demonstrates activity but does not estimate the success rate of contributed identifications or the staff time they require.",
+      "limits": "No full report access or case-level attempt data.",
+      "context": "National photography archive pilot",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community archival research"
+      ],
+      "activities": [
+        "community moderation",
+        "verification"
+      ],
+      "methods": [
+        "project reporting",
+        "public follow-up"
+      ],
+      "frameworks_or_combinations": [
+        "professional check after community reports"
+      ],
+      "tools": [
+        "Flickr",
+        "catalogue"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1250Z-O02",
+      "source_id": "S20261221T1250Z-S02",
+      "locator": "Item title and summary; MARC 245, 500 and 520",
+      "evidence_kind": "catalogue evidence",
+      "observation": "The current indexed catalogue retains the negative's short Reid Funeral title and attributes a more precise description in the summary field to the Flickr Commons project in 2008. The stable reproduction number is shared with the pilot account.",
+      "interpretation": "The institutional update is observable at field level, not just asserted in an announcements page; original titling and accepted provenance can coexist.",
+      "limits": "Same institutional workflow as the pilot, not independent historical authentication or a usage event by a later researcher.",
+      "context": "Bain collection catalogue entry",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community archival research"
+      ],
+      "activities": [
+        "catalogue enrichment",
+        "provenance tracking"
+      ],
+      "methods": [
+        "field comparison",
+        "record linkage"
+      ],
+      "frameworks_or_combinations": [
+        "title retained plus augmented summary"
+      ],
+      "tools": [
+        "MARC",
+        "Flickr"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1250Z-O03",
+      "source_id": "S20261221T1250Z-S03",
+      "locator": "Four requests; Limburg and Luxembourg cases",
+      "evidence_kind": "published request",
+      "observation": "The Digital Team exposed different kinds of uncertainty: one photo had a specific 1931 date but no exact place, while another had a named photographer and railcar but only a decade and unknown place.",
+      "interpretation": "Preserving what was thought known makes it possible to detect when later volunteers correct an unrequested field.",
+      "limits": "No evidence in this issue alone that anyone answered the questions.",
+      "context": "Railway enthusiast archive request",
+      "regions": [
+        "Netherlands",
+        "Luxembourg"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "community archival research"
+      ],
+      "activities": [
+        "lead solicitation"
+      ],
+      "methods": [
+        "targeted open calls"
+      ],
+      "frameworks_or_combinations": [
+        "field-specific uncertainty"
+      ],
+      "tools": [
+        "newsletter"
+      ],
+      "signals": [
+        "need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T1250Z-O04",
+      "source_id": "S20261221T1250Z-S04",
+      "locator": "Opening, Goederenwagen and Luxemburgs motorrijtuig sections",
+      "evidence_kind": "documented community triangulation",
+      "observation": "For the LTM wagon, the follow-up reported a different date, 22 July 1933, and Roermond after comparing an analog copy, excursion record and the surviving facade. For the Luxembourg railcar, it gave Pétange and a two-year range rather than claiming an exact year. Two of the original requests reportedly drew no responses.",
+      "interpretation": "Allow accepted location, revised date, narrowed range and unanswered request to coexist as different statuses. Evidence can invalidate the premise of the original request.",
+      "limits": "Published editorial conclusions, not an audit of separate source accuracy, private replies or catalogue ingestion.",
+      "context": "Rail-collection follow-up digest",
+      "regions": [
+        "Netherlands",
+        "Luxembourg"
+      ],
+      "languages": [
+        "Dutch"
+      ],
+      "research_types": [
+        "community archival research"
+      ],
+      "activities": [
+        "identification",
+        "uncertainty revision"
+      ],
+      "methods": [
+        "cross-copy comparison",
+        "document checking",
+        "field revisit"
+      ],
+      "frameworks_or_combinations": [
+        "archival and local evidence"
+      ],
+      "tools": [
+        "analog two-copy record",
+        "newsletter"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1250Z-O05",
+      "source_id": "S20261221T1250Z-S05",
+      "locator": "Open crowdsourcing workflow and section 3.6",
+      "evidence_kind": "operator study with volunteer survey",
+      "observation": "ETH staff reported doing plausibility checks before incorporating emailed volunteer evidence, while volunteers sometimes corrected one another. The work became routine indexing, and a 2017 volunteer survey obtained a reported 27.6% response rate.",
+      "interpretation": "An existing workflow can succeed without public comment threads; it still depends on staff attention and the volunteer pool is not the whole audience.",
+      "limits": "Operator-reported work, not an independent time audit or channel comparison; no inference to nonresponders.",
+      "context": "ETH Library Image Archive",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community archival research"
+      ],
+      "activities": [
+        "metadata maintenance",
+        "volunteer research"
+      ],
+      "methods": [
+        "community survey",
+        "workflow reporting"
+      ],
+      "frameworks_or_combinations": [
+        "plausibility check plus staff indexing"
+      ],
+      "tools": [
+        "email",
+        "image archive"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1250Z-O06",
+      "source_id": "S20261221T1250Z-S06",
+      "locator": "README selection and Statistics",
+      "evidence_kind": "published export artifact",
+      "observation": "A Data Lifeboat package dated 29 September 2025 reports 27 photos and 396 comments in a curated archive about relatives identifying subjects. The package makes social context available alongside the selected image collection.",
+      "interpretation": "Portability is different from institutional acceptance of every comment. A deliberate selection can preserve context without copying a whole community.",
+      "limits": "Demonstration README only; exported assertions were not validated and no destination import studied.",
+      "context": "Flickr Commons curated preservation exercise",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community archival research"
+      ],
+      "activities": [
+        "evidence preservation",
+        "export"
+      ],
+      "methods": [
+        "artifact inspection"
+      ],
+      "frameworks_or_combinations": [
+        "curated image and discussion package"
+      ],
+      "tools": [
+        "Data Lifeboat"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a second paired catalogue record and discussion, ideally a formally rejected proposal with a preserved reason, or evidence that a different archive ingested and reused a contextual export."
+}
