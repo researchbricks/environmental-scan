@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1750Z",
+  "scheduled_for": "2026-12-21T17:50:00Z",
+  "recorded_at": "2026-12-21T17:50:58.166Z",
+  "note_path": "rounds/ongoing/2026-12-21/1750Z.md",
+  "status": "evidence",
+  "question": "How do field sampling, museum processing and database exchange change what a fossil record counts or appears to contain?",
+  "queries": [
+    "paleontology fossil field collection screen wash hand collected sampling bias paired same site methods fossil size empirical paper",
+    "fossil collecting field sampling taphonomy bulk sample surface collection biased sample actual European archaeology paleontology study",
+    "recolección fósiles campo muestra tamizado sesgo paleontología método comparación superficie resultados estudio",
+    "Finis Shale collection method in place surface collected PLOS DOI authors 2020 Leonard",
+    "Whitaker Kimmig 2020 Spence Shale collections biases 10.26879 pdf collector 2016 shake"
+  ],
+  "screened": [
+    {
+      "candidate": "Time Scavengers explanation of the Finis Shale study",
+      "url": "https://timescavengers.org/2020/12/28/how-fossil-collection-methods-can-affect-paleoecological-datasets/",
+      "reason": "Readable non-independent summary of Forcino and Stafford; not counted as replication."
+    },
+    {
+      "candidate": "PMC HTML mirror of the Finis Shale article",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012410/",
+      "reason": "Public reader hit a CAPTCHA; original publisher HTML and accessible text were used instead."
+    },
+    {
+      "candidate": "Ten simple rules to follow when cleaning occurrence data in palaeobiology",
+      "url": "https://doi.org/10.1111/pala.70028",
+      "reason": "Useful practical guidance, not an additional direct comparison or observed correction for this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1750Z-S01",
+      "key": "doi:10.3390/d15020135",
+      "url": "https://doi.org/10.3390/d15020135",
+      "title": "Testing the Usefulness of the Surface Collecting Method in a Vertebrate Microfossil Site from the Barremian of Spain (Los Menires, Mirambel Formation)",
+      "type": "peer-reviewed article",
+      "reporter_role": "José M. Gasca and colleagues, vertebrate palaeontologists",
+      "published": "2023-01-18",
+      "accessed": "2026-12-21",
+      "scope_read": "Field methods, screen-washing results, discussion and Tables 2–3.",
+      "access_limit": "One site, differing observation frames and no equal-effort design. Fragment counts are not individual animals or unbiased measures of historic abundance.",
+      "evidence_chain": "gasca-los-menires-sampling",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1750Z-S02",
+      "key": "doi:10.1371/journal.pone.0228944",
+      "url": "https://doi.org/10.1371/journal.pone.0228944",
+      "title": "The influence of collection method on paleoecological datasets: In-place versus surface-collected fossil samples in the Pennsylvanian Finis Shale, Texas, USA",
+      "type": "peer-reviewed article",
+      "reporter_role": "Frank L. Forcino and Emily S. Stafford, palaeoecologists",
+      "published": "2020-02-11",
+      "accessed": "2026-12-21",
+      "scope_read": "PLOS methods, Table 4, Figs. 7–8 and discussion of alternative explanations and unpublished difficulties.",
+      "access_limit": "Three related outcrops; subsampling check of only one outcrop and one collector. Collector preferences, weathering and spatial/stratigraphic frame are competing factors.",
+      "evidence_chain": "forcino-stafford-finis-shale",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1750Z-S03",
+      "key": "doi:10.4202/app.01050.2022",
+      "url": "https://doi.org/10.4202/app.01050.2022",
+      "title": "Post-collection taphonomy, sampling effects and the role of the collector in palaeontological collections: A case study from an early Late Triassic bone accumulation in southernmost Brazil",
+      "type": "peer-reviewed article",
+      "reporter_role": "Francesco Battista, Ana Maria Ribeiro, Fernando Erthal and Cesar L. Schultz, cross-institutional collection researchers",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods and early collection history, Table 1, discussion and the rejoined lower-jaw case.",
+      "access_limit": "Multiple institutions’ records differ in detail and timing. Up to 75% breakage is a reported maximum, not overall rate; causes and historical counts cannot be reconstructed fully.",
+      "evidence_chain": "battista-schoenstatt-collections",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1750Z-S04",
+      "key": "doi:10.26879/1106",
+      "url": "https://doi.org/10.26879/1106",
+      "title": "Anthropologically introduced biases in natural history collections, with a case study on the invertebrate paleontology collections from the middle Cambrian Spence Shale Lagerstätte",
+      "type": "peer-reviewed article",
+      "reporter_role": "Anna F. Whitaker and Julien Kimmig, museum and palaeontology researchers",
+      "published": "2020-12",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods overview, publication-bias and digitization sections and mitigation limits in the original article PDF.",
+      "access_limit": "Specific databases and release states described as of the study. No matched large-scale field sampling to quantify overall bias in the collection; a count match alone is not validation.",
+      "evidence_chain": "whitaker-kimmig-spence-shale-audit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1750Z-S05",
+      "key": "doi:10.1017/pab.2017.39",
+      "url": "https://doi.org/10.1017/pab.2017.39",
+      "title": "Breaking down the lithification bias: the effect of preferential sampling of larger specimens on the estimate of species richness, evenness, and average specimen size",
+      "type": "peer-reviewed article",
+      "reporter_role": "Andrew D. Hawkins, Michał Kowalewski and Shuhai Xiao, palaeobiology researchers",
+      "published": "2018-05",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract with simulator setup and reported ranges; full text not accessible.",
+      "access_limit": "Model compares idealized mechanisms; reported ranges are not correction factors or independent field findings. Other mechanisms remain necessary for observed richness differences.",
+      "evidence_chain": "hawkins-lithification-simulation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1750Z-O01",
+      "source_id": "S20261221T1750Z-S01",
+      "locator": "§§3, 4.2, 5.1 and Tables 2–3",
+      "evidence_kind": "paired site comparison",
+      "observation": "Four trained observers searched the exposed surface; a separate 15 kg sample from the fossil-bearing layer was screen-washed in five subsamples. Both detected several main groups; screen-washing recovered small lizard and amphibian remains absent in the surface sample, while the surface records include dinosaur and coprolite remains absent from that washed sample.",
+      "interpretation": "Operational value depends on whether the question needs a broad overview or credible detection of the smallest categories. Zero needs a method and a coverage qualifier.",
+      "limits": "One site, differing observation frames and no equal-effort design. Fragment counts are not individual animals or unbiased measures of historic abundance.",
+      "context": "Barremian microfossil sampling in Spain",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field method comparison"
+      ],
+      "activities": [
+        "field sampling",
+        "sensitivity checking"
+      ],
+      "methods": [
+        "systematic surface survey",
+        "stratified subsampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sieves",
+        "count tables"
+      ],
+      "signals": [
+        "partial convergence",
+        "method-specific omission"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1750Z-O02",
+      "source_id": "S20261221T1750Z-S02",
+      "locator": "Methods; Post hoc subsampling; Discussion",
+      "evidence_kind": "paired comparison and sensitivity check",
+      "observation": "At three outcrops, in-place and surface collections targeting corresponding strata differed in composition, and surface richness was higher. The authors reduced one collector’s surface samples to 25% of original size in a post hoc check; comparable-size subsets still separated from corresponding in-place samples in ordination. Some genera from the overlying unit were plausible signs of mixing.",
+      "interpretation": "A larger count and even a reasonable downsampling check do not guarantee a better record of the intended layer. Keep the question, frame and alternative explanations linked.",
+      "limits": "Three related outcrops; subsampling check of only one outcrop and one collector. Collector preferences, weathering and spatial/stratigraphic frame are competing factors.",
+      "context": "Pennsylvanian marine invertebrate field collection",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "palaeoecological method validation"
+      ],
+      "activities": [
+        "field sampling",
+        "sensitivity checking"
+      ],
+      "methods": [
+        "matched strata",
+        "subsampling",
+        "ordination"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sample splits",
+        "count tables"
+      ],
+      "signals": [
+        "larger sample not equivalent",
+        "competing explanations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1750Z-O03",
+      "source_id": "S20261221T1750Z-S03",
+      "locator": "Material and methods, sampling products and Conclusions",
+      "evidence_kind": "museum collection and fragment audit",
+      "observation": "Researchers compared records from three institutions and distinguished 2,562 physical elements from roughly 407 specimen entries in the compiled account. Examination showed catalogued fragments could be complementary parts of one jaw. They used field notes when available but some dates were known only to month or year.",
+      "interpretation": "A label denotes a record unit, not necessarily a physical individual. Give links from separate records to the reconstructed element while preserving identifiers and imprecise dates.",
+      "limits": "Multiple institutions’ records differ in detail and timing. Up to 75% breakage is a reported maximum, not overall rate; causes and historical counts cannot be reconstructed fully.",
+      "context": "Multi-institutional reuse of a Rio Grande do Sul fossil collection",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "collections audit"
+      ],
+      "activities": [
+        "secondary analysis",
+        "provenance audit"
+      ],
+      "methods": [
+        "cross-catalogue comparison",
+        "historical reconstruction",
+        "physical reassembly"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "museum catalogues",
+        "field notes"
+      ],
+      "signals": [
+        "changed entity count",
+        "provenance gaps"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1750Z-O04",
+      "source_id": "S20261221T1750Z-S04",
+      "locator": "Study and Publication Bias; Digitization and database bias; Mitigations",
+      "evidence_kind": "database and collections comparison",
+      "observation": "Authors found that iDigBio reflected the collection’s number of specimens but could change the identifier meaning during transfer: a record identified to the trilobite class in Specify appeared under a modern insect genus in the aggregator. A separate public database and a recent faunal list had only 77% overlap in genera despite similar totals.",
+      "interpretation": "Validation should compare identities, rank and provenance in addition to row counts. A syntactically valid standardized term can still be wrong for the source.",
+      "limits": "Specific databases and release states described as of the study. No matched large-scale field sampling to quantify overall bias in the collection; a count match alone is not validation.",
+      "context": "University of Kansas collection, museum systems and database reuse",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "collections informatics"
+      ],
+      "activities": [
+        "secondary analysis",
+        "provenance audit"
+      ],
+      "methods": [
+        "inventory audit",
+        "stakeholder interviews",
+        "cross-database comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Specify",
+        "iDigBio",
+        "Paleobiology Database"
+      ],
+      "signals": [
+        "semantic migration error",
+        "misleading totals"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1750Z-O05",
+      "source_id": "S20261221T1750Z-S05",
+      "locator": "Publisher abstract",
+      "evidence_kind": "reported simulation comparison",
+      "observation": "Nine combinations of species abundance and size distributions compared preferential intersection from exposed surfaces with random draws approximating sieving. In most modeled comparisons, preferential intersection produced lower richness (5–23%), lower evenness (5–25%) and larger mean specimens (24–150%). The authors say the mechanism alone does not account for the empirical richness difference.",
+      "interpretation": "Simulation can isolate a plausible source of measurement bias, but it does not identify the causal mix at a particular deposit. Keep modeled and field evidence distinct.",
+      "limits": "Model compares idealized mechanisms; reported ranges are not correction factors or independent field findings. Other mechanisms remain necessary for observed richness differences.",
+      "context": "Analogue modelling of fossil recovery",
+      "regions": [
+        "Not site-specific"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method simulation"
+      ],
+      "activities": [
+        "method comparison",
+        "simulation"
+      ],
+      "methods": [
+        "analogue model",
+        "synthetic sampling comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "simulation",
+        "modeled size distributions"
+      ],
+      "signals": [
+        "partial explanation",
+        "unaccounted mechanism"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an independently documented correction showing the exact pre- and post-migration record for a fossil, with a steward’s reason for editing or leaving it unresolved. Rotate outside fossil collections before following that branch."
+}
