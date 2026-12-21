@@ -1,0 +1,686 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0100Z",
+  "scheduled_for": "2026-12-21T01:00:00Z",
+  "recorded_at": "2026-12-21T01:02:30.604Z",
+  "note_path": "rounds/ongoing/2026-12-21/0100Z.md",
+  "status": "evidence",
+  "question": "What survives when farm energy evaluation loses data access or a tool loses maintenance, and which alternatives are actually adopted?",
+  "queries": [
+    "NYSERDA agricultural energy audit impact evaluation key parameter measurement survey fatigue farm billing analysis report Phase primary",
+    "agricultural farm energy audit evaluation metered savings interviews irrigation USA program public baseline no utility data agriculture audit adoption report",
+    "France diagnostic énergie exploitation agricole évaluation mise en œuvre audit énergie mesures consommation exploitations CUMA Dia'terre abandon",
+    "site:nyserda.ny.gov agriculture impact evaluation final report \"2025\" \"energy audit\" agricultural 2021 2023 2026 realization",
+    "site:documents.dps.ny.gov NYSERDA \"Agriculture\" \"Key Parameter Measurement\" impact 2025 2026 agriculture energy audit",
+    "Dia'terre remplacement arrêt maintenance transfert diagnostics base données ADEME ACCT France agricoles retour CUMA",
+    "\"agricultural energy audit impact evaluation\" \"cancelled\" 2026 NYSERDA 121% Clean Energy Fund",
+    "site:nyserda.ny.gov \"Agricultural Energy Audit\" \"121%\" 2026 cancellation",
+    "France PCAE \"auto-diagnostic\" \"PCAE\" 2019 Dia'terre grille points DRAAF chambres téléchargement région",
+    "\"jediagnostiquemaferme\" diagnostics réalisés \"agriculteurs\" résultats 2025 2026 IRA2E plan actions usage CUMA",
+    "\"Dia'terre\" \"base\" ADEME 2800 diagnostics résultats traitement échantillon agriculture",
+    "Oklahoma state extension irrigation audit farmer case audit actual savings measured Taghvaeian pump telemetry abandoned comparison audits follow up",
+    "FABACÉÉ 2026 résultats premiers diagnostics mesures économies réelles exploitations 796 rapport FNCUMA Solagro",
+    "NYSERDA \"Phase Three have been cancelled\" \"Agricultural Energy Audit\" docket 2025 2026",
+    "\"FABACÉÉ\" \"diagnostic\" 2026 \"mesuré\" groupe suivi consommation bilan 2026 cuma"
+  ],
+  "screened": [
+    {
+      "candidate": "AEAP solicitation/offer",
+      "url": "https://www.nyserda.ny.gov/All-Programs/Agriculture-Energy-Assistance/Agriculture-Energy-Audit",
+      "reason": "Distinct operating service still described, not evidence that cancelled evaluation phases resumed."
+    },
+    {
+      "candidate": "Y2026 new agriculture phase or alternative use",
+      "reason": "Targeted NYSERDA and DPS results returned the dated 2025 filing and old reports; nearby Q2 2026 estimate concerns Multifamily FlexTech, not this study."
+    },
+    {
+      "candidate": "2019/2020 prefectural livestock call",
+      "url": "https://www.prefectures-regions.gouv.fr/content/download/76253/493166/file/RAA%20n%C2%B0100%20du%2024%20d%C3%A9cembre%202020_Hebdo.pdf",
+      "reason": "Annex names both Dia’terre and the newer self-tool after maintenance ended; being listed is not availability or actual use."
+    },
+    {
+      "candidate": "ACCT-FNAB and other successor tools",
+      "url": "https://solagro.org/travaux-et-productions/outils/outil-acct-fnab",
+      "reason": "Developer reports adopting methods, no record-level migration of Dia’terre archive demonstrated."
+    },
+    {
+      "candidate": "Oklahoma irrigation extension",
+      "url": "https://extension.okstate.edu/fact-sheets/understanding-the-results-of-master-irrigator-center-pivot-energy-efficiency-test",
+      "reason": "Describes report of measured pumping efficiency plus projected saving, useful comparator but no verified participant action or remeasurement in this pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0100Z-S01",
+      "key": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/Program-Evaluation/2024-Agriculture-Impact-Evaluation-Final-Report.pdf",
+      "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/Program-Evaluation/2024-Agriculture-Impact-Evaluation-Final-Report.pdf",
+      "title": "Agricultural Impact Evaluation 2017–2020",
+      "type": "commissioned evaluation",
+      "reporter_role": "Michaels Energy impact evaluators",
+      "published": "2024-05",
+      "accessed": "2026-12-21",
+      "scope_read": "Cover, Tables 2-1, 2-2, 2-6, 2-8, §§2.2, 2.5 and 3.2, findings and responses",
+      "access_limit": "No microdata; inconsistent 43/45 counts and different method-specific denominators retained",
+      "evidence_chain": "nyserda-ag-impact",
+      "related_ids": [
+        "S20261221T0100Z-S02",
+        "S20261221T0100Z-S03",
+        "S20261221T0050Z-S10"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S02",
+      "key": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/Program-Evaluation/2024-Agriculture-Market-Update-2-Final-Report.pdf",
+      "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/Program-Evaluation/2024-Agriculture-Market-Update-2-Final-Report.pdf",
+      "title": "Agriculture Market Evaluation: Agriculture Technical Services, Market Update 2",
+      "type": "commissioned market evaluation",
+      "reporter_role": "Guidehouse and APPRISE survey and interview evaluators",
+      "published": "2024-10",
+      "accessed": "2026-12-21",
+      "scope_read": "Cover, §§2.1–2.2, Fig. 1, survey fielding and follow-up method",
+      "access_limit": "Some survey data shared with impact evaluation; conflicting year labels near Fig. 1; respondents not all farms",
+      "evidence_chain": "nyserda-ag-impact",
+      "related_ids": [
+        "S20261221T0100Z-S01",
+        "S20261221T0100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S03",
+      "key": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/About/Clean-Energy-Fund/CEF-CIP-21-November-2025.pdf",
+      "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/About/Clean-Energy-Fund/CEF-CIP-21-November-2025.pdf",
+      "title": "Clean Energy Fund Compiled Investment Plans, November 2025",
+      "type": "agency filing",
+      "reporter_role": "NYSERDA as commissioning agency",
+      "published": "2025-11-21",
+      "accessed": "2026-12-21",
+      "scope_read": "Verified Gross Savings Specifications pp. 36–37 with section date and agriculture-specific passage",
+      "access_limit": "Contradictory adjacent language on scoping vs cancellation; parsed text available but page render unavailable; no newer substitute verified",
+      "evidence_chain": "nyserda-ag-impact",
+      "related_ids": [
+        "S20261221T0100Z-S01",
+        "S20261221T0050Z-S10"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S04",
+      "key": "https://solagro.org/travaux-et-productions/outils/dia-terre",
+      "url": "https://solagro.org/travaux-et-productions/outils/dia-terre",
+      "title": "Dia’terre: diagnostic énergie–GES",
+      "type": "developer case description",
+      "reporter_role": "Solagro, contributing design partner to ADEME",
+      "published": "2009 project; 2015 count",
+      "accessed": "2026-12-21",
+      "scope_read": "Workflow, people, certification, local/online distinction, outputs and September 2015 counts",
+      "access_limit": "Historical description; not current service or evidence of database retention",
+      "evidence_chain": "pcae-diagnostics",
+      "related_ids": [
+        "S20261221T0100Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S05",
+      "key": "https://info.agriculture.gouv.fr/boagri/instruction-2018-382/telechargement",
+      "url": "https://info.agriculture.gouv.fr/boagri/instruction-2018-382/telechargement",
+      "title": "Instruction DGPE/SDC/2018-382 on farm energy/GHG self-diagnosis",
+      "type": "ministerial instruction",
+      "reporter_role": "French Ministry of Agriculture, DGPE",
+      "published": "2018-05-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Official PDF and public institutional mirror, sections I–III on maintenance cessation, new qualification route and transmission",
+      "access_limit": "Dated historical rules for State credits; no individual award or replacement database verified",
+      "evidence_chain": "pcae-diagnostics",
+      "related_ids": [
+        "S20261221T0100Z-S04",
+        "S20261221T0100Z-S06",
+        "S20261221T0100Z-S07"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S06",
+      "key": "https://draaf.nouvelle-aquitaine.agriculture.gouv.fr/IMG/pdf/AAP_2019_PME_Avicole_cle0c1cbb.pdf",
+      "url": "https://draaf.nouvelle-aquitaine.agriculture.gouv.fr/IMG/pdf/AAP_2019_PME_Avicole_cle0c1cbb.pdf",
+      "title": "PCAE poultry project call in Nouvelle-Aquitaine, 2019",
+      "type": "regional project call",
+      "reporter_role": "Regional public funders issuing the poultry call",
+      "published": "2019",
+      "accessed": "2026-12-21",
+      "scope_read": "Energy diagnostic eligibility paragraph and Annex 3",
+      "access_limit": "Call documents do not demonstrate ranking, award or later resource use",
+      "evidence_chain": "pcae-diagnostics",
+      "related_ids": [
+        "S20261221T0100Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S07",
+      "key": "https://ira2e.fr/jediagnostiquemaferme/",
+      "url": "https://ira2e.fr/jediagnostiquemaferme/",
+      "title": "Je diagnostique ma ferme",
+      "type": "network tool documentation",
+      "reporter_role": "IRA2E advisory network, tool owner",
+      "published": "undated; describes 2017 introduction and 2025 phase",
+      "accessed": "2026-12-21",
+      "scope_read": "Audience, paper preparation, benchmark basis and validated-diagnostic action planner",
+      "access_limit": "No data entered; separate current action planner requirements from historic access; no reuse of historical rows shown",
+      "evidence_chain": "ira2e-fabacee",
+      "related_ids": [
+        "S20261221T0100Z-S05",
+        "S20261221T0100Z-S08",
+        "S20261221T0100Z-S09"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S08",
+      "key": "https://www.fabacee.fr/faq",
+      "url": "https://www.fabacee.fr/faq",
+      "title": "FABACÉÉ: diagnostic scope and data gathering",
+      "type": "program FAQ",
+      "reporter_role": "FABACÉÉ organizers",
+      "published": "undated; 2025–27 programme",
+      "accessed": "2026-12-21",
+      "scope_read": "Farm/group boundaries, estimated collection time, and annual diagnostic design",
+      "access_limit": "Design description, not timed field measurement or proof of effect; per-farm scope differs from programme scope",
+      "evidence_chain": "ira2e-fabacee",
+      "related_ids": [
+        "S20261221T0100Z-S07",
+        "S20261221T0100Z-S09"
+      ]
+    },
+    {
+      "id": "S20261221T0100Z-S09",
+      "key": "https://aura.cuma.fr/economiser-lenergie-ca-se-fait-mieux-ensemble-viticulteurs-et-eleveurs-font-le-point-sur-fabacee/",
+      "url": "https://aura.cuma.fr/economiser-lenergie-ca-se-fait-mieux-ensemble-viticulteurs-et-eleveurs-font-le-point-sur-fabacee/",
+      "title": "Économiser l’énergie, ça se fait mieux ensemble: FABACÉÉ progress review",
+      "type": "practitioner field report",
+      "reporter_role": "FRCUMA Auvergne-Rhône-Alpes group facilitator",
+      "published": "2026-12-16",
+      "accessed": "2026-12-21",
+      "scope_read": "Read full case report: meetings, tests, deployments and future reassessment",
+      "access_limit": "Implementer report for two groups; no paired meter file or verified savings",
+      "evidence_chain": "ira2e-fabacee",
+      "related_ids": [
+        "S20261221T0100Z-S07",
+        "S20261221T0100Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0100Z-O01",
+      "source_id": "S20261221T0100Z-S01",
+      "locator": "Tables 2-1–2-2 and §3.2",
+      "evidence_kind": "sample attrition",
+      "observation": "From 933 audit records, evaluators logged 327 surveys, 108 utility authorizations and 43 usable data records in Table 2-1. Adjacent prose says 45 sites’ bills were used. A separately described 49-site disposition has 15 complete regressions, six engineering cases, nine failed regressions, four incomplete baselines, plus phone-only and no-measure cases.",
+      "interpretation": "Track consent, utility delivery, data usability and valid analysis separately instead of using one coverage percentage.",
+      "limits": "43 and 45 are left unresolved rather than equated; counts cross different stages. Some utilities provided shorter histories and invalid account numbers were also reported.",
+      "context": "Farm utility and audit records",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "data collection",
+        "attrition tracking",
+        "baseline construction"
+      ],
+      "methods": [
+        "utility authorization",
+        "billing regression",
+        "site review"
+      ],
+      "frameworks_or_combinations": [
+        "energy audit + follow-up evaluation"
+      ],
+      "tools": [
+        "utility records"
+      ],
+      "signals": [
+        "unmet need",
+        "measurement barrier"
+      ],
+      "technology_maturity": "evaluation carried out",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O02",
+      "source_id": "S20261221T0100Z-S01",
+      "locator": "§2.2, Tables 2-6 and 2-8, discussion of non-routine events",
+      "evidence_kind": "method contrast",
+      "observation": "The evaluators report a 33% five-year adoption estimate weighted by recommended kWh, not by number of measures. A separately highlighted 121% direct electricity realization rate is for five key-parameter sites; the report also evaluates a broader set of 21 sites and cautions against total-program savings estimates.",
+      "interpretation": "Replacing a whole-site model with a measure-level estimate changes which sites and effects count, not just how a single number is calculated.",
+      "limits": "Five sites are not representative proof of whole-program realized savings. Engineering estimates reduce some confounding by narrowing the question, not by measuring whole-farm totals.",
+      "context": "Audit realization evaluation",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "evidence comparison",
+        "impact attribution"
+      ],
+      "methods": [
+        "whole-site regression",
+        "key parameter measurement"
+      ],
+      "frameworks_or_combinations": [
+        "energy audit + follow-up evaluation"
+      ],
+      "tools": [
+        "IPMVP Options C and A"
+      ],
+      "signals": [
+        "workaround",
+        "uncertainty"
+      ],
+      "technology_maturity": "tested methods; narrow sample",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O03",
+      "source_id": "S20261221T0100Z-S01",
+      "locator": "Finding 2 and Recommendations 2a/2b",
+      "evidence_kind": "reported implementation barrier",
+      "observation": "Evaluator interviews found some participants chose a narrow solar audit while other interventions might have been feasible, and generic motor recommendations did not make specific changes clear. The report attributes reluctance to put drives near cattle to a perceived noise concern; requests to capture why equipment was not installed were pending in the response.",
+      "interpretation": "A recommendation can fail at scope selection, specificity or a local concern before any actual trial.",
+      "limits": "Not evidence that noise caused an animal outcome; no measured reason frequency or rerun for those farms.",
+      "context": "Farm auditors and supervisors",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "problem framing",
+        "recommendation design",
+        "non-adoption inquiry"
+      ],
+      "methods": [
+        "phone interviews",
+        "program document review"
+      ],
+      "frameworks_or_combinations": [
+        "energy audit + follow-up evaluation"
+      ],
+      "tools": [
+        "audit report"
+      ],
+      "signals": [
+        "reported concern",
+        "unmet need"
+      ],
+      "technology_maturity": "recommendation pending",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0100Z-O04",
+      "source_id": "S20261221T0100Z-S02",
+      "locator": "§§2.1.1–2.1.2, Fig. 1, §2.1.5 and survey method",
+      "evidence_kind": "reported experience",
+      "observation": "Respondents reported 26% of recommended measures installed, 72% not installed and 2% unknown; 4 percentage points of recommendations were reportedly installed before the audit. Some non-recommenders cited late/no follow-up, equipment failure or high cost. EnSave stopped routine contact at one year, the stated boundary for direct vs indirect installs.",
+      "interpretation": "Reported non-use and program follow-up can be investigated even when metered realization is unavailable.",
+      "limits": "Survey sample, unequal follow-up windows and recall error; narrative swaps a year label around Fig. 1. Count-weighted 26% not comparable to kWh-weighted 33%; same collection chain in part.",
+      "context": "Farm participants and market evaluators",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "surveying uptake",
+        "reviewing handoff"
+      ],
+      "methods": [
+        "participant survey",
+        "auditor interviews"
+      ],
+      "frameworks_or_combinations": [
+        "energy audit + follow-up evaluation"
+      ],
+      "tools": [
+        "EnSave follow-up"
+      ],
+      "signals": [
+        "frustration",
+        "non-adoption"
+      ],
+      "technology_maturity": "fielded evaluation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O05",
+      "source_id": "S20261221T0050Z-S10",
+      "locator": "Appendix C pp. C-16–C-18, Agriculture Impact Evaluation",
+      "evidence_kind": "commissioner response",
+      "observation": "NYSERDA’s annual report marks the bottom-up method and earlier follow-up recommendations implemented, but describes them as future arrangements for the next phase; it calls for contact after about one year where possible and coordination to reduce overlapping outreach.",
+      "interpretation": "A status label can register the commissioner’s formal acceptance without recording fieldwork completion.",
+      "limits": "The text does not show visits under the new design. The same source describes incentives as only under consideration; no incentive payments inferred.",
+      "context": "Commissioned Agricultural Energy Audit impact evaluation response",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "recommendation tracking",
+        "participant recontact design"
+      ],
+      "methods": [
+        "published management response",
+        "staged follow-up"
+      ],
+      "frameworks_or_combinations": [
+        "energy audit + follow-up evaluation"
+      ],
+      "tools": [
+        "CEF annual report"
+      ],
+      "signals": [
+        "survey fatigue",
+        "intended change"
+      ],
+      "technology_maturity": "accepted approach; fieldwork unverified",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O06",
+      "source_id": "S20261221T0100Z-S03",
+      "locator": "Verified Gross Savings Specifications pp. 36–37",
+      "evidence_kind": "phase cancellation and reuse",
+      "observation": "The November 2025 filing repeats Phase One’s 121% as an electric realization figure and explicitly says Phases Two and Three were cancelled due to low response rates and other data collection challenges. The preceding sentence still calls the same phases in scoping.",
+      "interpretation": "The owner’s later explicit cancellation and earlier implementation language belong in a versioned decision trail; a headline can persist after planned validation ends.",
+      "limits": "Contradiction preserved verbatim in meaning, not resolved by inferring the exact cancellation date. Repetition in a filing is observed; application in a settlement not verified, and cancellation is of the evaluation phases, not the audit service.",
+      "context": "Agency planning and evidence reuse",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "filing review",
+        "flagging inconsistency",
+        "research cancellation"
+      ],
+      "methods": [
+        "version comparison",
+        "evaluator-to-commissioner handoff"
+      ],
+      "frameworks_or_combinations": [
+        "energy audit + follow-up evaluation"
+      ],
+      "tools": [
+        "CEF Compiled Investment Plans"
+      ],
+      "signals": [
+        "abandonment",
+        "actual reference reuse"
+      ],
+      "technology_maturity": "later phases explicitly cancelled in filing",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O07",
+      "source_id": "S20261221T0100Z-S04",
+      "locator": "Users, access and results",
+      "evidence_kind": "historical deployed workflow",
+      "observation": "Solagro described trained advisers using local Java software and validating diagnostics through a web link into a national database. It reported over 550 users and 2,800 validated diagnostics in September 2015.",
+      "interpretation": "Local field work, software update access and national submission were distinct even in the same tool.",
+      "limits": "A cumulative validated-file count does not establish eligible projects, the number of unique farms or access after 2017.",
+      "context": "Dia’terre contributor and farm advisers",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "agricultural practice research"
+      ],
+      "activities": [
+        "field intake",
+        "centralization",
+        "valorization"
+      ],
+      "methods": [
+        "standardized diagnostic",
+        "cross-farm benchmarking"
+      ],
+      "frameworks_or_combinations": [
+        "whole-farm energy diagnosis"
+      ],
+      "tools": [
+        "Dia’terre"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "historically deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0100Z-O08",
+      "source_id": "S20261221T0100Z-S05",
+      "locator": "Sections I–III",
+      "evidence_kind": "retirement and process replacement",
+      "observation": "The ministry says ADEME stopped maintenance in June 2017 after reduced use, poor fit for some farms and expensive upkeep. The 2018 instruction moved from a requirement to a points advantage for the specified State credits, allowed other tools meeting the specification, and called for regional summaries pending automated data retrieval.",
+      "interpretation": "A shared submission specification can outlive one application, but may shift synthesis work to regional staff.",
+      "limits": "Reasons are the ministry’s account. Evidence of submission design and administrative change, not proof of transfer of old rows, automated capture or present eligibility.",
+      "context": "French PCAE State-credit workflow",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "agricultural practice research"
+      ],
+      "activities": [
+        "tool retirement",
+        "criteria revision",
+        "evidence aggregation"
+      ],
+      "methods": [
+        "optional self-assessment",
+        "selection rubric"
+      ],
+      "frameworks_or_combinations": [
+        "whole-farm energy diagnosis"
+      ],
+      "tools": [
+        "Dia’terre",
+        "Je diagnostique ma ferme"
+      ],
+      "signals": [
+        "abandonment",
+        "manual workaround"
+      ],
+      "technology_maturity": "historical rule change",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O09",
+      "source_id": "S20261221T0100Z-S06",
+      "locator": "Energy paragraph and Annex 3",
+      "evidence_kind": "regional recipient use",
+      "observation": "The Nouvelle-Aquitaine 2019 poultry call explicitly cited the 2018 instruction, accepted the named self-tool or conforming equivalents, and required the diagnostic above its EUR 10,000 before-tax threshold for energy-category spending.",
+      "interpretation": "This is a demonstrated downstream use of a specification, and a reminder that local call requirements can differ from general descriptions.",
+      "limits": "Historical call text only. No submitted diagnostic, evaluator score or individual grant traced; this is not current funding advice.",
+      "context": "Regional poultry investment application",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "agricultural practice research"
+      ],
+      "activities": [
+        "citation of specification",
+        "eligibility screening"
+      ],
+      "methods": [
+        "threshold and conforming alternatives"
+      ],
+      "frameworks_or_combinations": [
+        "whole-farm energy diagnosis"
+      ],
+      "tools": [
+        "Je diagnostique ma ferme",
+        "PCAE call"
+      ],
+      "signals": [
+        "actual reference reuse"
+      ],
+      "technology_maturity": "published call",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O10",
+      "source_id": "S20261221T0100Z-S07",
+      "locator": "Collecte; Visualiser; Réaliser un plan d’actions",
+      "evidence_kind": "documented role and workflow",
+      "observation": "IRA2E describes preparing inputs on paper, comparing production-system benchmarks and an action-plan capability added in 2025 for account holders with a validated initial diagnostic. It identifies farmers, non-specialist advisers and teachers as intended users.",
+      "interpretation": "Fast entry time is not total time to find the data, and viewing a profile is distinct from producing a durable action plan.",
+      "limits": "Public documentation not a usability test; no tracked validation rates or import from Dia’terre confirmed.",
+      "context": "IRA2E/Solagro practice tool",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "agricultural practice research"
+      ],
+      "activities": [
+        "gathering inputs",
+        "benchmarking",
+        "planning"
+      ],
+      "methods": [
+        "paper-first collection",
+        "self-assessment"
+      ],
+      "frameworks_or_combinations": [
+        "whole-farm energy diagnosis"
+      ],
+      "tools": [
+        "Je diagnostique ma ferme"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": "deployed feature according to operator",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0100Z-O11",
+      "source_id": "S20261221T0100Z-S08",
+      "locator": "Diagnostic boundary; collection time",
+      "evidence_kind": "method boundary",
+      "observation": "Programme organisers estimate 2–3 hours for initial data collection and about one hour for annual updates. They explicitly exclude off-farm operations and certain collective work from the tool, even where the programme can support those actions alongside farm-level ones.",
+      "interpretation": "A unit funded by the programme can extend beyond the unit measured by its standard inventory.",
+      "limits": "Organiser estimates not timed observation; no claim that every collective activity is excluded from all evidence.",
+      "context": "FABACÉÉ programme and group facilitators",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "agricultural practice research"
+      ],
+      "activities": [
+        "scope setting",
+        "effort estimation",
+        "annual reporting"
+      ],
+      "methods": [
+        "diagnostic specification"
+      ],
+      "frameworks_or_combinations": [
+        "whole-farm energy diagnosis"
+      ],
+      "tools": [
+        "FABACÉÉ energy diagnostic"
+      ],
+      "signals": [
+        "measurement boundary",
+        "organizational constraint"
+      ],
+      "technology_maturity": "operational specification",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0100Z-O12",
+      "source_id": "S20261221T0100Z-S09",
+      "locator": "16 Dec 2026; 1 Dec meetings and 2027 reassessment",
+      "evidence_kind": "reported implementation",
+      "observation": "The regional federation describes two groups of ten, nearly all taking training and having a tractor bench-tested, and actual electrical submeter installations in the livestock group. Participants compared results and planned further actions; new farm diagnostics are planned after the programme ends in 2027.",
+      "interpretation": "The intermediary reports real tests and changed data-collection capacity now, with quantified change still pending.",
+      "limits": "Implementer account, no raw paired measurements, causal estimate, or proof that the action-plan module generated specific purchases.",
+      "context": "Savoie winegrowers and Isère livestock farmers",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "agricultural practice research"
+      ],
+      "activities": [
+        "peer review",
+        "submetering",
+        "group planning"
+      ],
+      "methods": [
+        "bench test",
+        "comparative discussion"
+      ],
+      "frameworks_or_combinations": [
+        "whole-farm energy diagnosis"
+      ],
+      "tools": [
+        "electrical submeters"
+      ],
+      "signals": [
+        "existing solution",
+        "reported positive experience"
+      ],
+      "technology_maturity": "implemented activity; outcome pending",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Sample a non-energy cooperative or advisory venue next; later check an anonymised regional call decision, population benchmark lineage or actual year-on-year diagnostic update rather than another program brochure."
+}
