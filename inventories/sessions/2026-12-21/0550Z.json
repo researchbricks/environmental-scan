@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0550Z",
+  "scheduled_for": "2026-12-21T05:50:00Z",
+  "recorded_at": "2026-12-21T05:52:40.521Z",
+  "note_path": "rounds/ongoing/2026-12-21/0550Z.md",
+  "status": "evidence",
+  "question": "Emergent after an unstructured venue scan: when do cataloguers decline to reconcile a name, and what must remain visible after a match or a deliberate refusal?",
+  "queries": [
+    "site:community.osgeo.org working group field notebook transcript lessons public participation",
+    "site:community.woodmagazine.com measuring work sketch shared actual feedback",
+    "site:forum.openrefine.org first time didn't work workaround research collections data",
+    "site:describecollections.org practitioner changed mind field notes workshop written",
+    "site:forum.openrefine.org research library museum \"reconciliation\" \"we\" duplicate manual volunteer",
+    "site:forum.openrefine.org museum library archives dates data history cleaning practice decisions",
+    "site:publiclab.org notes volunteers workshop collected surprising paper maps who translation context",
+    "site:forum.openrefine.org reconciliation archival identity manually keep both different similar name forum openrefine",
+    "site:forum.openrefine.org \"dates\" \"reconciliation\" \"Wikidata\" archive manual reconciliation person unresolved",
+    "digital humanities reconciliation homonyms library matching false positives manual case study OpenRefine Wikidata reconciliation archives survey",
+    "OpenRefine reconciliation case studies actual numbers unmatched false match digital humanities archives OpenRefine Wikidata authority files names ambiguous",
+    "OpenRefine reconciliation GLAM case study library archives false matches hand verification manual OpenRefine ethnographic issues matching addresses names case",
+    "site:forum.openrefine.org reconciliation false positive manually unmatched rows project archives names match accepted",
+    "\"OpenRefine\" reconciliation \"manual\" \"matches\" \"Wikidata\" project case lookup museums authors archives quantitative",
+    "Wikidata reconciliation digital humanities wrong links unmatched manual results personography OpenRefine case study institutional OA",
+    "OpenRefine reconciliation ArchivesSpace staff authority matching case study sample match catalog project scholarly publication",
+    "Wikidata reconciliation OpenRefine case study linked data 'unmatched' cultural heritage reporting manually Smithsonian university",
+    "Wikidata OpenRefine data study 'automatically matched' 'manual' librarian reconciliation authors composers case study union subject catalog numbers",
+    "name authority reconciliation manually rejected sample evidence 'OpenRefine' LIBER code4lib journal people names surname date",
+    "\"Using OpenRefine’s Reconciliation to Validate Local Authority Headings\" institutional repository Estep full pdf",
+    "\"BIPOC Checklist\" \"reconciliation\" Morgan checklist data 15828 library manually unreconciled details",
+    "\"OpenRefine\" entity reconciliation missed records historical names thresholds precision recall human verification heritage research ORCID author OpenAlex case study",
+    "site:themorgan.org BIPOC checklist 11435 unmatched 4057 15828 manual OpenRefine Wikidata",
+    "OpenRefine reconciliation case studies use cases library 'false positives' Wikidata data identity matching linked data D-Lib CrossRef",
+    "Europeana OpenRefine reconciliation case study false positive names unmatched automatic library wikidata OpenRefine cleanup results manually",
+    "\"Morgan Library & Museum Printed Books BIPOC Checklist Project: An Update\"",
+    "\"Using OpenRefine’s Reconciliation to Validate Local Authority Headings\"",
+    "OpenRefine reconciliation case studies linked data libraries names reports manual matching code4lib",
+    "\"OpenRefine\" \"matching\" \"Wikidata\" \"manually\" reconciliation authority names site:journal.code4lib.org OR site:dh-abstracts.library.virginia.edu",
+    "\"11,435\" \"4,057\" \"OpenRefine\" Morgan",
+    "site:forum.openrefine.org reconciliation \"same name\" different dates",
+    "site:forum.openrefine.org reconciliation \"wrong matches\" people \"select\"",
+    "\"The Drawings of The Florentine Painters\" Villa I Tatti digital collection Berenson Raffaellino"
+  ],
+  "screened": [
+    {
+      "candidate": "Open community threads of general project or version support",
+      "reason": "Set aside unrelated support announcements; the later evidence checks concern historical and bibliographic identity decisions only."
+    },
+    {
+      "candidate": "digiTatti project listings",
+      "url": "https://dh.itatti.harvard.edu/",
+      "reason": "Checked as evidence that the I Tatti project is listed as a research resource; not a separate verification of all linked items or independent usage evidence."
+    },
+    {
+      "candidate": "Wikimedia/W3C proposal and issue links referenced in discussion",
+      "reason": "Not used to infer current standards status or completed implementation; no outside requests followed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0550Z-S01",
+      "key": "url:https://forum.openrefine.org/t/reconciliation-to-a-subset-of-wd/363",
+      "url": "https://forum.openrefine.org/t/reconciliation-to-a-subset-of-wd/363",
+      "title": "Reconciliation to a subset of WD",
+      "type": "practitioner support discussion",
+      "reporter_role": "OpenRefine users contributing under public forum handles",
+      "published": "2023-02",
+      "accessed": "2026-12-21",
+      "scope_read": "Thread through later dated replies on candidate sets, contextual properties, hover interaction and disagreement over competing matching services",
+      "access_limit": "Reported experiences on heterogeneous datasets, not replicated or controlled; software behavior may change after the discussion.",
+      "evidence_chain": "openrefine-subset-reconciliation-discussion-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0550Z-S02",
+      "key": "url:https://forum.openrefine.org/t/reconciliation-service-use-and-creation/3260",
+      "url": "https://forum.openrefine.org/t/reconciliation-service-use-and-creation/3260",
+      "title": "Reconciliation service use and creation",
+      "type": "practitioner support discussion",
+      "reporter_role": "Wikimedia residency participant, reconciliation community group member and forum contributors",
+      "published": "2026-12-18",
+      "accessed": "2026-12-21",
+      "scope_read": "Original request and replies about implementation guidance, extending a record, and test fixtures with unresolved cases",
+      "access_limit": "A dated public proposal, not independently verified implementation, adoption, or decision by the standards body.",
+      "evidence_chain": "openrefine-reconciliation-service-discussion-2026",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0550Z-S03",
+      "key": "url:https://www.themorgan.org/blog/morgan-library-museum-printed-books-bipoc-checklist-project-update",
+      "url": "https://www.themorgan.org/blog/morgan-library-museum-printed-books-bipoc-checklist-project-update",
+      "title": "The Morgan Library & Museum Printed Books BIPOC Checklist Project: An Update",
+      "type": "curatorial practitioner report",
+      "reporter_role": "Sam Mohite, Belle da Costa Greene Curatorial Fellow",
+      "published": "2025-08",
+      "accessed": "2026-12-21",
+      "scope_read": "Indexed primary report read through Completing the Survey and Conclusion, dates as printed not reconciled to weekday",
+      "access_limit": "Curator self-report about a historical catalogue snapshot; no independent validation of match accuracy or new published catalogue edits; first-pass totals do not reconcile exactly.",
+      "evidence_chain": "morgan-printed-books-creator-checklist",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0550Z-S04",
+      "key": "url:https://journal.code4lib.org/articles/12902",
+      "url": "https://journal.code4lib.org/articles/12902",
+      "title": "The Drawings of the Florentine Painters: From Print Catalog to Linked Open Data",
+      "type": "project methods article",
+      "reporter_role": "I Tatti-linked project team, art-history catalogers and linked-data specialists",
+      "published": "2017",
+      "accessed": "2026-12-21",
+      "scope_read": "Text encoding, transformation, data enrichment and interlinking passages, plus I Tatti digital resource listing",
+      "access_limit": "Project-reported design decisions, not a usability trial or a fresh verification of each resource identifier.",
+      "evidence_chain": "itatti-berenson-florentine-drawings-lod",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0550Z-S05",
+      "key": "doi:10.1080/01639374.2016.1245693",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/01639374.2016.1245693",
+      "title": "Using OpenRefine's Reconciliation to Validate Local Authority Headings",
+      "type": "library research article",
+      "reporter_role": "Scott Carlson and Amber Seely, library cataloguing practitioners",
+      "published": "2016-11-18",
+      "accessed": "2026-12-21",
+      "scope_read": "Indexed original abstract: project scope, reported result, and maintenance goal",
+      "access_limit": "Full-text availability not verified; denominator, unmatched categories and continuing monthly performance not independently inspected.",
+      "evidence_chain": "fondren-local-authority-reconciliation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0550Z-S06",
+      "key": "url:https://openrefine.org/docs/manual/reconciling/",
+      "url": "https://openrefine.org/docs/manual/reconciling/",
+      "title": "Reconciling",
+      "type": "primary product documentation",
+      "reporter_role": "OpenRefine documentation maintainers",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Overview, candidate display, judgments/actions, copying, scores and property qualifier sections",
+      "access_limit": "Current documented semantics only; cannot establish quality, perceived usability or feature availability at earlier deployments.",
+      "evidence_chain": "openrefine-reconciling-product-documentation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0550Z-O01",
+      "source_id": "S20261221T0550Z-S01",
+      "locator": "Thread replies 4–8, candidate filtering and alternative services",
+      "evidence_kind": "contested practitioner reports",
+      "observation": "Some users say a person search needs a narrower authority subset. One reports frequent success adding occupation or citizenship context to the default service, but describes repeated hovering and clicking, and reports very confident wrong names from an alternative. Another describes different tooling as effective when several attributes are present.",
+      "interpretation": "A score, a candidate pool constraint and the cost of checking cases are different requirements. Opposite product experiences are compatible with different fields and coverage.",
+      "limits": "Self-selected historical comments, no shared evaluation set, version equivalence or observed error rate.",
+      "context": "People-record reconciliation support, including historical legislature reference set",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "candidate review",
+        "tool comparison",
+        "making ambiguity visible"
+      ],
+      "methods": [
+        "discussion analysis",
+        "experience comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenRefine",
+        "Wikidata"
+      ],
+      "signals": [
+        "workaround",
+        "false-match concern",
+        "positive experience"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0550Z-O02",
+      "source_id": "S20261221T0550Z-S02",
+      "locator": "Replies 2–4, guidance and expected-results suggestion",
+      "evidence_kind": "documented proposal",
+      "observation": "The thread starts from a Wikimedia residency trainer's search for guidance. Contributors discuss costs of reverse-reading implementations and propose an example set with ambiguous names, conflicting fields and absent entities that are expected to remain unresolved. They explicitly describe risk of copying facts from the wrong person after a confident false match.",
+      "interpretation": "An unresolved outcome can be part of a reference answer, not merely a failed run. A test set should separate missing entities from competing candidates.",
+      "limits": "Proposal and reported friction, not evidence that a reference set exists or reduces error; no outside requests followed.",
+      "context": "New reconciliation service and training context",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "practitioner inquiry",
+        "test design discussion"
+      ],
+      "activities": [
+        "evaluating tools",
+        "training",
+        "defining abstention examples"
+      ],
+      "methods": [
+        "forum discussion",
+        "proposed reference dataset"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "reconciliation service"
+      ],
+      "signals": [
+        "emerging practice",
+        "unmet need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0550Z-O03",
+      "source_id": "S20261221T0550Z-S03",
+      "locator": "Completing the Survey, VIAF/Wikidata chain and first-pass counts",
+      "evidence_kind": "documented workflow and numerical gap",
+      "observation": "A curatorial fellow split dates and names, used VIAF authority records before a secondary Wikidata pass, then manually examined unresolved rows. The account reports 15,828 input, 11,435 matched and 4,057 unmatched; the last two sum to 15,492, so the state of 336 rows cannot be inferred from those published counts.",
+      "interpretation": "Do not build an apparent two-category coverage table without reconciling its denominators. An external link is a intermediate evidence step, not a final inclusion judgment.",
+      "limits": "Index provided substantive report; no underlying crosswalk re-counted. No diagnosis of whether the difference is a transcription error, excluded subset or another status.",
+      "context": "Historical printed-books creator checklist",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "collection metadata research"
+      ],
+      "activities": [
+        "cleaning",
+        "linkage",
+        "reconciling denominators"
+      ],
+      "methods": [
+        "row audits",
+        "two-stage matching",
+        "manual review"
+      ],
+      "frameworks_or_combinations": [
+        "VIAF then Wikidata"
+      ],
+      "tools": [
+        "OpenRefine",
+        "VIAF",
+        "Wikidata"
+      ],
+      "signals": [
+        "workaround",
+        "denominator discrepancy"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0550Z-O04",
+      "source_id": "S20261221T0550Z-S03",
+      "locator": "Final investigation and Conclusion",
+      "evidence_kind": "reported decision boundaries",
+      "observation": "After a manual follow-up and a public catalogue cross-check, the author reports a checklist of 238 unique creators. The checklist is a snapshot rather than ongoing maintenance; entries with only unresolved initials could be discarded, and the author flags limitations of third-person information for historical creators.",
+      "interpretation": "Published coverage is an outcome of selection and scope; silence cannot stand in for one of the substantive categories. Preserve access and evidence criteria without copying sensitive biographical inferences.",
+      "limits": "No individual inclusion or identity inference reproduced; reported number is not a completeness or correctness measure across all collections.",
+      "context": "Published account of a collection survey and curated checklist",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "collection metadata research"
+      ],
+      "activities": [
+        "defining scope",
+        "public display check",
+        "documenting exclusions"
+      ],
+      "methods": [
+        "manual research",
+        "catalogue verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CORSAIR",
+        "OpenRefine"
+      ],
+      "signals": [
+        "coverage limit",
+        "research ethics"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0550Z-O05",
+      "source_id": "S20261221T0550Z-S04",
+      "locator": "Transcription, versioned spreadsheets and enrichment",
+      "evidence_kind": "documented workflow",
+      "observation": "The catalog team retained historical spellings while adding links for normalized searching. They kept numbered copies of spreadsheets for failed or unexpected transformations and reconciled content in a separate sheet before joining by drawing identifier. Missing external identifiers became project-local identifiers in cases the team describes.",
+      "interpretation": "Preserving original spelling and intermediate work need not prevent interoperability; a reversible spreadsheet process met part of the need without replacing the source.",
+      "limits": "Article account and listed public resource, not a measured rate of review or an audit of every join.",
+      "context": "Art history, librarianship and linked-data collaboration",
+      "regions": [
+        "Italy and United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "digital humanities project"
+      ],
+      "activities": [
+        "transcribing",
+        "versioning",
+        "manual reconciliation"
+      ],
+      "methods": [
+        "spreadsheet history",
+        "crosswalk",
+        "identifier join"
+      ],
+      "frameworks_or_combinations": [
+        "linked open data and historical source preservation"
+      ],
+      "tools": [
+        "Excel",
+        "Google Sheets",
+        "OpenRefine"
+      ],
+      "signals": [
+        "low-tech solution",
+        "provenance need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0550Z-O06",
+      "source_id": "S20261221T0550Z-S04",
+      "locator": "Data Enrichment, del Garbo / di Carli example",
+      "evidence_kind": "reported deliberate non-merge",
+      "observation": "The institutional authority treats two historical names as alternatives for one person, but the project's team assigned separate dataset identifiers to preserve distinctions made by Berenson in all three editions. It set identity links for matched British Museum objects, versus related links for some manually added museum URLs.",
+      "interpretation": "Do not replace an older source's assertion with current identity resolution. Make the intended semantics of a cross-link explicit.",
+      "limits": "Historical viewpoint preservation is not a modern claim of two real people. No net accuracy improvement or contemporary usage rate claimed.",
+      "context": "Florentine drawings catalogue across editions and museum holdings",
+      "regions": [
+        "Italy, United Kingdom and United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "digital humanities project"
+      ],
+      "activities": [
+        "adjudicating identity",
+        "retaining historical attribution",
+        "interlinking"
+      ],
+      "methods": [
+        "artifact comparison",
+        "source-aware entity modeling"
+      ],
+      "frameworks_or_combinations": [
+        "CIDOC CRM and authority data"
+      ],
+      "tools": [
+        "Getty ULAN",
+        "OpenRefine"
+      ],
+      "signals": [
+        "existing solution",
+        "deliberate non-merge"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0550Z-O07",
+      "source_id": "S20261221T0550Z-S05",
+      "locator": "Author abstract, historical project",
+      "evidence_kind": "reported project outcome",
+      "observation": "Rice library practitioners report reconciling four years of local authority headings with an internal thesaurus, achieving 99.6% reconciliation and developing a monthly verification workflow.",
+      "interpretation": "Good coverage in a designed local authority context is a counterexample to generic frustration; reconciliation rate is not verified precision and monthly process existence is not long-term uptake.",
+      "limits": "Abstract-only. Unknown measurement denominator, exact treatment of exceptions, and independent quality outcome.",
+      "context": "University library internal authority maintenance",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "cataloguing process evaluation"
+      ],
+      "activities": [
+        "authority cleanup",
+        "monthly verification"
+      ],
+      "methods": [
+        "local reference matching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenRefine",
+        "internal thesaurus"
+      ],
+      "signals": [
+        "positive experience",
+        "maintenance plan"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0550Z-O08",
+      "source_id": "S20261221T0550Z-S06",
+      "locator": "Results and judgment facets in manual",
+      "evidence_kind": "documented product behavior",
+      "observation": "The manual distinguishes single-cell and same-string mass judgments; an accepted link can coexist with the original string, and a plain value copy can drop the match metadata. Candidate scores are service-specific; unknown, matched and new labels differ.",
+      "interpretation": "A successful export may retain text but lose the act of aligning it; check identity links and human decision provenance separately.",
+      "limits": "Current manual not a comparison of actual error rates; an interface's reported confidence is not ground truth.",
+      "context": "Documented data cleaning software",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "data interpretation",
+        "export preservation",
+        "judgment tracking"
+      ],
+      "methods": [
+        "reference documentation analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenRefine"
+      ],
+      "signals": [
+        "existing solution",
+        "metadata loss risk"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a project with an evaluator-checked set of known true matches, truly absent entities, and identical strings deliberately not merged, plus a reported export or follow-up audit of propagated attributes."
+}
