@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0630Z",
+  "scheduled_for": "2026-12-21T06:30:00Z",
+  "recorded_at": "2026-12-21T06:32:48.862Z",
+  "note_path": "rounds/ongoing/2026-12-21/0630Z.md",
+  "status": "evidence",
+  "question": "Emergent after an unstructured venue scan: what makes usability research findable versus actionable to an open-source project, and what public record shows a decision rather than merely a shared result?",
+  "queries": [
+    "site:forum.inaturalist.org field observation notebooks interpretation conflict long-running practice",
+    "site:discourse.opensourcedesign.net design research community notes lessons learned",
+    "site:permaculture.org.uk learn experiment unusual practices trial visitors reports",
+    "site:discourse.mcneel.com \"field\" archival practice research handwritten sketch",
+    "site:forum.inaturalist.org field notebooks long term not uploaded location notes",
+    "site:discourse.opensourcedesign.net \"research\" \"interviews\" open source design decisions lessons",
+    "site:discourse.mcneel.com \"field\" \"research\" sketch community research rework discoveries",
+    "site:permaculture.org.uk \"experiment\" \"results\" \"volunteers\" LAND demonstration",
+    "site:discourse.opensourcedesign.net \"research\" \"interviews\" open source design decisions handoff contributor research not implemented",
+    "open source design user research designer contributor maintainers accepted rejected study free open source project UX interview successful coordination barriers Eriol Fox designer",
+    "open source user experience designers field study contribution ownership not accepted empirical design project FOSS usability interviews design handoff ethnography",
+    "Superbloom open source designers diary study findings github prioritizing 16 weeks OSS design Oct 2023",
+    "open source UX design research evidence design contributions accepted merged usability study unsolicited changes project researchers interviews design participation repository data",
+    "open source design contributions study designers code not accepted project maintainer viewpoints interviews usability project GNOME LibreOffice user research contribution UX",
+    "GNOME usability testing design open source usability test results renamed redesigned panel issue usability tests GNOME Jim Hall subsequent implementation",
+    "GNOME user research usability study iteration implemented design contributing study GNOME Files usability rename user testing actual shipped open source",
+    "LibreOffice UX survey actual design decision reverted default survey rejected design open source user feedback maintainer HIG case",
+    "GNOME 3.36 release notes Settings new layout rearranged Date and Time grouping network devices details Settings 3.36 2020",
+    "GNOME 3.36 settings sidebar removed devices details relnotes layout March 2020 official"
+  ],
+  "screened": [
+    {
+      "candidate": "Superbloom public summary",
+      "url": "https://superbloom.design/articles/the-secret-life-of-open-source-designers/",
+      "reason": "Same cohort and project as the findings report, used to identify relevant sections, not a second diary study."
+    },
+    {
+      "candidate": "Open tools for interviews discussion",
+      "reason": "Useful venue landing, but tool suggestions not followed; the later question was uptake and governance rather than selecting interview software."
+    },
+    {
+      "candidate": "LibreOffice Design Team slides",
+      "reason": "Advice and team description; did not verify a corresponding dated usability research-to-decision pair in this pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0630Z-S01",
+      "key": "url:https://discourse.opensourcedesign.net/t/monthly-open-source-design-call/253?page=6",
+      "url": "https://discourse.opensourcedesign.net/t/monthly-open-source-design-call/253?page=6",
+      "title": "Open Source Design monthly call, July to September 2021 excerpts",
+      "type": "public practitioner meeting records",
+      "reporter_role": "Open Source Design contributors, posted by Eriol Fox among others",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "Thread posts 118–120 and adjoining notes about job review and design readiness",
+      "access_limit": "Public minutes and participant advice, not a usability trial or verified record of individual requester satisfaction; no personal contacts accessed.",
+      "evidence_chain": "osd-monthly-calls-2021-design-readiness",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0630Z-S02",
+      "key": "url:https://github.com/sprblm/Diary-Studies-Designers-in-OSS/blob/main/findings-report.md",
+      "url": "https://github.com/sprblm/Diary-Studies-Designers-in-OSS/blob/main/findings-report.md",
+      "title": "Designers in OSS: Summary of diary studies of designers contributing to OSS",
+      "type": "diary-study research report",
+      "reporter_role": "Superbloom and Eriol Fox, design researchers and community contributors",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Formal findings report and linked public October 2023 summary; methods, contribution artifacts, decision ownership, feedback and release timing",
+      "access_limit": "Five contributors already in OSS for a year or more; reports principally from designers, not independently paired with maintainers' decisions or releases.",
+      "evidence_chain": "superbloom-oss-designer-diary-study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0630Z-S03",
+      "key": "url:https://www.opensourcestories.org/stories/2022/eriol-fox/",
+      "url": "https://www.opensourcestories.org/stories/2022/eriol-fox/",
+      "title": "Eriol Fox on open source design",
+      "type": "first-person practitioner interview",
+      "reporter_role": "Eriol Fox, former Ushahidi lead designer and Open Food Network contributor, interviewed by Open Source Stories",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Interview sections on team research publication, contributions and different audiences",
+      "access_limit": "Different project examples from some of the same professional community as the diaries; a practitioner interview, not independent outcome validation.",
+      "evidence_chain": "eriol-fox-ushahidi-open-source-stories",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0630Z-S04",
+      "key": "url:https://blogs.gnome.org/aday/2020/03/04/settings-ux-testing-for-gnome-3-36/",
+      "url": "https://blogs.gnome.org/aday/2020/03/04/settings-ux-testing-for-gnome-3-36/",
+      "title": "Settings UX testing for GNOME 3.36",
+      "type": "project investigator case account",
+      "reporter_role": "Allan Day, GNOME designer and organizer of iteration",
+      "published": "2020-03-04",
+      "accessed": "2026-12-21",
+      "scope_read": "Contributor complaints, pilot, task script link, two rounds and what was reported included, deferred or unresolved",
+      "access_limit": "Small internal case; official release notes read separately, no interaction logs or independent post-release test.",
+      "evidence_chain": "gnome-settings-336-paper-prototype-testing",
+      "related_ids": [
+        "S20261221T0630Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0630Z-S05",
+      "key": "url:https://help.gnome.org/misc/release-notes/3.36/",
+      "url": "https://help.gnome.org/misc/release-notes/3.36/",
+      "title": "GNOME 3.36 Release Notes",
+      "type": "public release document",
+      "reporter_role": "GNOME project release documentation contributors",
+      "published": "2020",
+      "accessed": "2026-12-21",
+      "scope_read": "Versioned public notes, Settings section",
+      "access_limit": "Same project and version as investigator case, not an independent usability replication or a complete change log.",
+      "evidence_chain": "gnome-settings-336-paper-prototype-testing",
+      "related_ids": [
+        "S20261221T0630Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T0630Z-S06",
+      "key": "url:https://technicallywewrite.com/2025/01/06/gnomeusability",
+      "url": "https://technicallywewrite.com/2025/01/06/gnomeusability",
+      "title": "Usability testing with GNOME and Outreachy",
+      "type": "research practitioner methods report",
+      "reporter_role": "GNOME Outreachy study contributor reporting collaborative work with Tamnjong Larry Tabeh and project mentors",
+      "published": "2025-01-06",
+      "accessed": "2026-12-21",
+      "scope_read": "Participant criteria, development build IDs, tests and synthesis; results about shortcut and menu behavior",
+      "access_limit": "Six novices in purpose-built test environment, two development builds with reportedly identical tested functions; no later issue-to-release trace verified here.",
+      "evidence_chain": "gnome-outreachy-files-47-usability",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0630Z-O01",
+      "source_id": "S20261221T0630Z-S01",
+      "locator": "September preparation discussion and August checklist entries",
+      "evidence_kind": "reported practice and proposed support",
+      "observation": "One contributor described doing desk research, observing project chat and asking user-centered questions before deciding whether to stay. Separately, contributors used a Google sheet plus outreach to check which old listings should stay open, tracked migration to Nextcloud, and marked a comparison of closed repository issues with the live jobs page done in the meeting notes.",
+      "interpretation": "Readiness includes knowing who can respond and how the actual publication surface maps to a tracker. A simple intermediary spreadsheet can help while decisions still depend on external replies.",
+      "limits": "Account in public minutes, not confirmation of each listing state, redesign delivery or a successful onboarding cohort; contributor advice not validated as a decision rule.",
+      "context": "Volunteer design community and jobs-board maintenance",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "design operations",
+        "community practice"
+      ],
+      "activities": [
+        "desk research",
+        "verifying publication state",
+        "checking recipient response"
+      ],
+      "methods": [
+        "practitioner discussion",
+        "tracking action log"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "spreadsheet",
+        "issue tracker",
+        "Nextcloud"
+      ],
+      "signals": [
+        "workaround",
+        "authority gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0630Z-O02",
+      "source_id": "S20261221T0630Z-S02",
+      "locator": "Method, recruitment, weekly entries and choices of format",
+      "evidence_kind": "documented research workflow",
+      "observation": "Five designers in Canada, the US, Nigeria, Brazil and the Netherlands with at least a year of OSS experience started with interviews and could write or record diary responses over 16 weeks. Most chose the form, while some used discussion or clarifying calls. The study chiefly heard already-contributing designers.",
+      "interpretation": "A flexible diary design captures work that may not be visible on a pull-request timeline, but recruitment omits many people who never got in.",
+      "limits": "Small purposive group, roles and experience vary; no separate first-time applicant sample or matched account from maintainers.",
+      "context": "Longitudinal open-source design labor study",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "longitudinal qualitative research"
+      ],
+      "activities": [
+        "interviewing",
+        "prompting diaries",
+        "collecting artifact descriptions"
+      ],
+      "methods": [
+        "diaries",
+        "semi-structured interviews"
+      ],
+      "frameworks_or_combinations": [
+        "interview plus diary study"
+      ],
+      "tools": [
+        "Google Forms",
+        "Slack",
+        "freeform documents"
+      ],
+      "signals": [
+        "existing solution",
+        "sampling limitation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0630Z-O03",
+      "source_id": "S20261221T0630Z-S02",
+      "locator": "Success themes, feedback and implementation timing",
+      "evidence_kind": "reported experience and author framing",
+      "observation": "Participants differentiated actionable critique from generic approval and described difficulty identifying who set priorities. Investigators describe privately held or published research summaries and other design artifacts, and the difference between design completion and a release that people can use.",
+      "interpretation": "Making findings accessible does not grant decision authority, engineering time or a useful review response. Release can be a meaningful success measure for one role but not a full decision trace.",
+      "limits": "Anonymous diaries and author's own professional comparisons, not evidence that a specific report was ignored or eventually implemented.",
+      "context": "Design contributors, some paid and some volunteering",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "longitudinal qualitative research"
+      ],
+      "activities": [
+        "artifact handover",
+        "eliciting success definitions",
+        "reviewing feedback"
+      ],
+      "methods": [
+        "diary synthesis",
+        "role-based interpretation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "research notes",
+        "issue trackers",
+        "design files"
+      ],
+      "signals": [
+        "unusable feedback",
+        "unmet authority",
+        "release uncertainty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0630Z-O04",
+      "source_id": "S20261221T0630Z-S03",
+      "locator": "Interview, Examining the core of open source design",
+      "evidence_kind": "first-person retrospective",
+      "observation": "Fox describes the Ushahidi team putting interface design and research materials in open repositories and explicitly inviting more than code contributions. They distinguish technically involved user-maintainers from people who use tools without entering issue or contribution channels, and frame community listening as design work.",
+      "interpretation": "Publication solves a location problem at most; recruitment channels and audiences can still be systematically different.",
+      "limits": "One team member's account; no comparison of contribution volume or recipient evidence directly after policy change.",
+      "context": "Civic software team and open-project design",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "design practitioner research"
+      ],
+      "activities": [
+        "publishing design work",
+        "recruiting contributors",
+        "community listening"
+      ],
+      "methods": [
+        "first-person account",
+        "audience distinction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "open repositories",
+        "community channels"
+      ],
+      "signals": [
+        "existing solution",
+        "coverage concern"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0630Z-O05",
+      "source_id": "S20261221T0630Z-S04",
+      "locator": "Starting out, pilot and two rounds",
+      "evidence_kind": "reported research and decision trace",
+      "observation": "Contributor complaints and event observations informed lightweight tests. A pilot prompted a switch from individually cut paper cards to a printed list; five facilitators in four countries ran 11 tests using a common script across the version iterations. The designer reports dropping some draft directions and describes what passed the second round.",
+      "interpretation": "A low-tech protocol can be cheap to change and distributed without a new application. Keep pilot change separate from change to the tested product.",
+      "limits": "Convenience samples and facilitator summary; not a controlled comparison of paper with built UI.",
+      "context": "Open-source Settings design, GNOME 3.36 development",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "formative usability research"
+      ],
+      "activities": [
+        "piloting",
+        "iterative testing",
+        "facilitator handoff"
+      ],
+      "methods": [
+        "paper prototyping",
+        "scripted task tests",
+        "retest"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper list",
+        "test script"
+      ],
+      "signals": [
+        "low-tech solution",
+        "iterative decision"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0630Z-O06",
+      "source_id": "S20261221T0630Z-S04",
+      "locator": "Findings and future work",
+      "evidence_kind": "designer-reported partial implementation",
+      "observation": "Day says Devices and Details were removed as submenus in the upcoming release, while Wi-Fi and Network consolidation and moving other categories were future plans despite doing well in testing. Other search or keyboard navigation issues still required work.",
+      "interpretation": "Research passed, team intends to change, and version includes a change are separate status values. Future coverage should not be inferred from encouraging retest results.",
+      "limits": "Contributor account published ahead of release, no usage after inclusion and no verification that later proposals shipped.",
+      "context": "GNOME Settings release planning",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "formative usability research"
+      ],
+      "activities": [
+        "tracking change decision",
+        "distinguishing future work"
+      ],
+      "methods": [
+        "iterative prototype testing",
+        "designer narration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "release notes"
+      ],
+      "signals": [
+        "partial adoption",
+        "unresolved need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0630Z-O07",
+      "source_id": "S20261221T0630Z-S05",
+      "locator": "Settings section, release 3.36",
+      "evidence_kind": "published release artifact",
+      "observation": "The project release notes record a reorganized Settings sidebar where sections are easier to navigate. They do not enumerate all constituent draft options or confirm the later consolidation proposals from the designer's account.",
+      "interpretation": "A release artifact independently establishes the published version by a distinct artifact type, not an independent team replication. Avoid projecting every proposed option onto a high-level release note.",
+      "limits": "No fresh install/feature verification here and notes' ease statement is not a measured post-release result.",
+      "context": "Versioned open-source release documentation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "product documentation review"
+      ],
+      "activities": [
+        "corroborating packaged change"
+      ],
+      "methods": [
+        "release record inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "release notes"
+      ],
+      "signals": [
+        "documented outcome",
+        "adoption evidence gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0630Z-O08",
+      "source_id": "S20261221T0630Z-S06",
+      "locator": "Methods and findings about familiar actions",
+      "evidence_kind": "observed behavior and synthesis convention",
+      "observation": "Six new users used two named development builds with reportedly identical targeted implementation. Moderated tasks were recorded with consent, then summarized by task and difficulty, including a separate category for an out-of-scope route. Some finished tasks via familiar shortcuts or by learning a file location without using the target menu command.",
+      "interpretation": "Successful task completion does not prove discovery of the specific feature being evaluated; design implications require the actual path and exact build.",
+      "limits": "Short convenience sample with a prepared fictional workspace; no independent downstream retest or changes to consumption of the research report verified.",
+      "context": "GNOME Files testing by Outreachy researchers",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "formative usability research"
+      ],
+      "activities": [
+        "testing tasks",
+        "coding completion paths"
+      ],
+      "methods": [
+        "moderated tasks",
+        "heat-map synthesis",
+        "thematic analysis"
+      ],
+      "frameworks_or_combinations": [
+        "task outcomes plus post-test interviews"
+      ],
+      "tools": [
+        "versioned Files build",
+        "heatmap"
+      ],
+      "signals": [
+        "workaround",
+        "feature discovery gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a public paired issue and implementation/rejection record with a maintainer's explicit reason and an independent user retest. Check whether specific findings remain attached when copied between issue trackers, private notes and release documentation."
+}
