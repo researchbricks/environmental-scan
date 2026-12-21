@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2310Z",
+  "scheduled_for": "2026-12-21T23:10:00Z",
+  "recorded_at": "2026-12-21T23:10:45.930Z",
+  "note_path": "rounds/ongoing/2026-12-21/2310Z.md",
+  "status": "evidence",
+  "question": "When these volunteers say a source or campaign is ready, what was checked, who checked it, and did a later user get a readable result?",
+  "queries": [
+    "site:lists.wikimedia.org Wikisource proofreading volunteers validation backlog survey",
+    "site:forum.inaturalist.org field notebooks hand drawings observations volunteer researcher",
+    "site:forum.openstreetmap.org community paper field mapping field papers survey actually used",
+    "site:meta.wikimedia.org Wikisource Loves Proofreading 2025 campaign results validation Indic Proofreadthon 2020 report",
+    "site:phabricator.wikimedia.org Wikisource T97014 validation export ready badges",
+    "site:meta.wikimedia.org Indic Wikisource Proofreadthon 2020 report contest results validated pages"
+  ],
+  "screened": [
+    {
+      "candidate": "May contest result redirect",
+      "reason": "Same May event chain and scoreboard; not a separate confirmation of organizer counts."
+    },
+    {
+      "candidate": "Call for Ambassadors, 2025 global campaign",
+      "reason": "Read alongside final report; outreach plan is not evidence that the campaign occurred."
+    },
+    {
+      "candidate": "iNaturalist personal records and field journals",
+      "reason": "Venue scan only; no matching validation-and-publication trail followed in this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2310Z-S01",
+      "key": "url:https://lists.wikimedia.org/hyperkitty/list/wikisource-l@lists.wikimedia.org/thread/YELNAJ66Z4RLH3EPG3SOHN3U7LIVPZDE/",
+      "url": "https://lists.wikimedia.org/hyperkitty/list/wikisource-l@lists.wikimedia.org/thread/YELNAJ66Z4RLH3EPG3SOHN3U7LIVPZDE/",
+      "title": "Outreach from the Wikisource community",
+      "type": "mailing-list",
+      "reporter_role": "David Cuenca, Wikisource community organizer",
+      "published": "2014-08-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Entire message and visible reply count",
+      "access_limit": null,
+      "evidence_chain": "wikisource-2014-belarusian-ocr-outreach",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2310Z-S02",
+      "key": "url:https://phabricator.wikimedia.org/T97014",
+      "url": "https://phabricator.wikimedia.org/T97014",
+      "title": "Wikidata badges for Wikisource validation status",
+      "type": "issue",
+      "reporter_role": "Aude, Billinghurst and other Wikidata/Wikisource contributors",
+      "published": "2015-04-23",
+      "accessed": "2026-12-21",
+      "scope_read": "Task header, August deliberation, merge and later contributor comments",
+      "access_limit": null,
+      "evidence_chain": "wikisource-status-badges-2015",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2310Z-S03",
+      "key": "url:https://meta.wikimedia.org/wiki/User:Jayanta_(CIS-A2K)/Impact_report_2019-20",
+      "url": "https://meta.wikimedia.org/wiki/User:Jayanta_(CIS-A2K)/Impact_report_2019-20",
+      "title": "CIS-A2K impact report: May Indic Proofreadthon and follow-up",
+      "type": "report",
+      "reporter_role": "Jayanta, CIS-A2K project contributor",
+      "published": "2020-09-29",
+      "accessed": "2026-12-21",
+      "scope_read": "Proofreadthon and follow-up webinar sections; displayed revision date",
+      "access_limit": null,
+      "evidence_chain": "indic-wikisource-proofreadthon-may-2020",
+      "related_ids": [
+        "S20261221T2310Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T2310Z-S04",
+      "key": "url:https://meta.wikimedia.org/wiki/Indic_Wikisource_Proofreadthon_2020/Rules/en",
+      "url": "https://meta.wikimedia.org/wiki/Indic_Wikisource_Proofreadthon_2020/Rules/en",
+      "title": "Indic Wikisource Proofreadthon 2020: Rules",
+      "type": "documentation",
+      "reporter_role": "CIS-A2K and community event organizers",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Proofreading, review, scoring and language-specific exception",
+      "access_limit": null,
+      "evidence_chain": "indic-wikisource-proofreadthon-nov-2020",
+      "related_ids": [
+        "S20261221T2310Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T2310Z-S05",
+      "key": "url:https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund/Wikisource_Loves_Proofreading_Campaign_(ID:_23091842)/Final_Report",
+      "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund/Wikisource_Loves_Proofreading_Campaign_(ID:_23091842)/Final_Report",
+      "title": "Wikisource Loves Proofreading Campaign: final grant report",
+      "type": "report",
+      "reporter_role": "Campaign grantee and organizer",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Project and impact, learning, targets and results; report 12662; displayed revision June 2026",
+      "access_limit": null,
+      "evidence_chain": "wikisource-loves-proofreading-2025",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2310Z-O01",
+      "source_id": "S20261221T2310Z-S01",
+      "locator": "Verification levels and Wikimania discussion",
+      "evidence_kind": "reported experience",
+      "observation": "Cuenca relayed that the Belarusian project used two scripts without commercial OCR support in that context, so volunteers typed pages by hand. He proposed reusing text already keyed by volunteers as training material.",
+      "interpretation": "Coverage at a script level can change who performs the first pass, without changing who should check the finished page.",
+      "limits": "Historical participant account, not an OCR comparison; no replies or later model results in the thread.",
+      "context": "Volunteer digitization; multilingual historical text",
+      "regions": [
+        "Belarus",
+        "UK"
+      ],
+      "languages": [
+        "Belarusian"
+      ],
+      "research_types": [
+        "digital humanities"
+      ],
+      "activities": [
+        "capture",
+        "proofreading"
+      ],
+      "methods": [
+        "manual transcription",
+        "second-person review"
+      ],
+      "frameworks_or_combinations": [
+        "scan-linked text plus human review"
+      ],
+      "tools": [
+        "Wikisource",
+        "Tesseract"
+      ],
+      "signals": [
+        "workaround",
+        "unmet need"
+      ],
+      "technology_maturity": "proposal",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2310Z-O02",
+      "source_id": "S20261221T2310Z-S02",
+      "locator": "Aug 4 categories; Aug 12/19 merges; Aug 27 migration question",
+      "evidence_kind": "documented outcome",
+      "observation": "A contributor argued the old percentage display did not express the difference between scan-backed and other works or the distinction between completed and independently validated transcription. Two badge changes were merged; a contributor then asked how to update the status of a few thousand existing works.",
+      "interpretation": "Agreement on and implementation of a state model need not resolve backfill and existing-work maintenance.",
+      "limits": "Merges and a planned deployment are visible; no counts of updated works, independent accuracy checks or usability outcomes.",
+      "context": "Volunteer content curation across wiki language editions",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "digital humanities"
+      ],
+      "activities": [
+        "status design",
+        "migration"
+      ],
+      "methods": [
+        "issue discussion",
+        "version tracing"
+      ],
+      "frameworks_or_combinations": [
+        "status model plus local display"
+      ],
+      "tools": [
+        "Wikidata",
+        "Wikisource"
+      ],
+      "signals": [
+        "existing solution",
+        "unmet need"
+      ],
+      "technology_maturity": "implemented",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2310Z-O03",
+      "source_id": "S20261221T2310Z-S03",
+      "locator": "Proofreadthon How/Learning and May webinar",
+      "evidence_kind": "reported outcome",
+      "observation": "The organizer reported 195 participants in ten language communities, 22,446 pages proofread and 10,617 validated. Two contest tools made live comparison difficult; the follow-up webinar covered assembling reviewed pages into readable works. Hindi and Malayalam were invited in the announcement but did not take part according to this report.",
+      "interpretation": "Separate runs can produce high verification activity while still needing coordination and a follow-on work-assembly step.",
+      "limits": "Organizer metrics do not establish unique-page overlap, time saved, subsequent reader use or improved retention.",
+      "context": "India-wide volunteer multilingual event in lockdown",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "multiple Indic languages"
+      ],
+      "research_types": [
+        "digital humanities",
+        "programme monitoring"
+      ],
+      "activities": [
+        "proofreading",
+        "progress comparison",
+        "publication"
+      ],
+      "methods": [
+        "event metrics",
+        "follow-up webinar"
+      ],
+      "frameworks_or_combinations": [
+        "volunteer competition plus publication support"
+      ],
+      "tools": [
+        "Wikisource",
+        "indic-wscontest",
+        "wscontest"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2310Z-O04",
+      "source_id": "S20261221T2310Z-S04",
+      "locator": "Proofreading; Guidelines for administrators/reviewers; Notes",
+      "evidence_kind": "documented procedure",
+      "observation": "Rules name distinct proofread, validated, problematic and no-text states. A different person validates; that person may correct errors. Bengali Wikisource did not award validation points in the contest.",
+      "interpretation": "If a shared label is retained while an incentive differs locally, a score cannot serve as a uniform proxy for verification activity.",
+      "limits": "November event rules, not May rules; instructions are not proof that each editor complied. Public English revision has later edits.",
+      "context": "Multilingual collaborative digitization contest",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "multiple Indic languages",
+        "English"
+      ],
+      "research_types": [
+        "digital humanities"
+      ],
+      "activities": [
+        "text checking",
+        "scoring"
+      ],
+      "methods": [
+        "second-person review",
+        "exception tagging"
+      ],
+      "frameworks_or_combinations": [
+        "shared review stages with local scoring"
+      ],
+      "tools": [
+        "Wikisource",
+        "ProofreadPage"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2310Z-O05",
+      "source_id": "S20261221T2310Z-S05",
+      "locator": "Parts 1–3, especially metrics",
+      "evidence_kind": "reported outcome",
+      "observation": "The grantee reported that planning and candidate selection happened, but the campaign did not finish. The report lists zero participant and editor results and zero index, page and transclusion outputs. It separates smaller language editions from underrepresented communities using larger editions and gives unclear leadership as a lesson.",
+      "interpretation": "A visible call and willingness to participate are not delivery; naming who can restart a stalled handoff is a non-software issue.",
+      "limits": "One organizer's account, not independently reconstructed; invitations and interest are not measured participation or proof of unmet demand.",
+      "context": "International volunteer campaign design and non-delivery",
+      "regions": [
+        "Africa",
+        "Philippines",
+        "multinational"
+      ],
+      "languages": [
+        "English",
+        "French",
+        "multiple languages"
+      ],
+      "research_types": [
+        "digital humanities",
+        "programme evaluation"
+      ],
+      "activities": [
+        "recruitment",
+        "campaign coordination",
+        "output tracking"
+      ],
+      "methods": [
+        "grant reporting",
+        "target-versus-result comparison"
+      ],
+      "frameworks_or_combinations": [
+        "local ambassadors plus international coordination"
+      ],
+      "tools": [
+        "Wikisource",
+        "Meta-Wiki"
+      ],
+      "signals": [
+        "abandonment",
+        "concern",
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Trace one scan-backed, one alternate-source and one born-digital work through their actual edit histories to discover how reviewers and readers distinguish the evidence basis; look for whether language-specific status labels lead to misunderstandings."
+}
