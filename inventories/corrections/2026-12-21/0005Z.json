@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-20/2330Z.json",
+  "checkpoint": "342591ed61fcba57421c969e5aabd7f7de14fca7",
+  "reason": "Restore displaced observation metadata found during the hourly check; retain original evidence, versions and attribution.",
+  "corrections": [
+    {
+      "observation_id": "S20261220T2330Z-O01",
+      "replace": {
+        "languages": [
+          "en"
+        ],
+        "research_types": [
+          "artifact tracing"
+        ],
+        "activities": [
+          "issue reporting",
+          "map correction",
+          "follow-up discussion"
+        ],
+        "methods": [
+          "identifier join",
+          "version inspection"
+        ],
+        "tools": [
+          "OSM Notes",
+          "iD",
+          "changeset history"
+        ],
+        "signals": [
+          "versioned downstream use",
+          "named recipient role"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O02",
+      "replace": {
+        "languages": [
+          "it"
+        ],
+        "research_types": [
+          "artifact tracing"
+        ],
+        "activities": [
+          "queue review",
+          "reopening"
+        ],
+        "methods": [
+          "event history reading"
+        ],
+        "tools": [
+          "OSM Notes"
+        ],
+        "signals": [
+          "closed without verified repair",
+          "status reversed"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O03",
+      "replace": {
+        "languages": [
+          "en"
+        ],
+        "research_types": [
+          "community discussion"
+        ],
+        "activities": [
+          "triage",
+          "prioritization"
+        ],
+        "methods": [
+          "qualitative counterexamples"
+        ],
+        "tools": [
+          "OSM community forum"
+        ],
+        "signals": [
+          "local context",
+          "workload barrier"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O04",
+      "replace": {
+        "languages": [
+          "es"
+        ],
+        "research_types": [
+          "participatory mapping"
+        ],
+        "activities": [
+          "backlog reduction",
+          "case classification",
+          "communication"
+        ],
+        "methods": [
+          "coordinated review sessions",
+          "note-to-edit linking"
+        ],
+        "tools": [
+          "JOSM",
+          "note listings",
+          "OSM Notes"
+        ],
+        "signals": [
+          "nontechnical coordination",
+          "different types of closure"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O05",
+      "replace": {
+        "languages": [
+          "en"
+        ],
+        "research_types": [
+          "community programme"
+        ],
+        "activities": [
+          "cross-team reuse",
+          "field issue tracking"
+        ],
+        "methods": [
+          "separate unit definitions",
+          "baseline inventory"
+        ],
+        "tools": [
+          "OSM Notes",
+          "fixme tags"
+        ],
+        "signals": [
+          "named downstream transfer",
+          "metric incentive"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O06",
+      "replace": {
+        "languages": [
+          "en"
+        ],
+        "research_types": [
+          "programme reporting"
+        ],
+        "activities": [
+          "counting closures",
+          "reporting results"
+        ],
+        "methods": [
+          "administrative counts"
+        ],
+        "tools": [
+          "note and data-tag records"
+        ],
+        "signals": [
+          "different units",
+          "outcome gap"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O07",
+      "replace": {
+        "languages": [
+          "en"
+        ],
+        "research_types": [
+          "historical log analysis"
+        ],
+        "activities": [
+          "data preparation",
+          "status monitoring"
+        ],
+        "methods": [
+          "spatial join",
+          "status extraction"
+        ],
+        "tools": [
+          "QGIS",
+          "OSM note archive"
+        ],
+        "signals": [
+          "reuse of operational records",
+          "status not ground truth"
+        ]
+      }
+    },
+    {
+      "observation_id": "S20261220T2330Z-O08",
+      "replace": {
+        "languages": [
+          "en"
+        ],
+        "research_types": [
+          "practitioner log analysis"
+        ],
+        "activities": [
+          "cohort segmentation",
+          "recipient tracing"
+        ],
+        "methods": [
+          "time threshold",
+          "status-user join"
+        ],
+        "tools": [
+          "note archive",
+          "app text marker"
+        ],
+        "signals": [
+          "self-closure",
+          "response metric caveat"
+        ]
+      }
+    }
+  ]
+}
