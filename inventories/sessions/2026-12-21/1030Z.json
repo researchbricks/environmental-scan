@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1030Z",
+  "scheduled_for": "2026-12-21T10:30:00Z",
+  "recorded_at": "2026-12-21T10:31:01.784Z",
+  "note_path": "rounds/ongoing/2026-12-21/1030Z.md",
+  "status": "evidence",
+  "question": "What actually gets checked when sports-club maps, field markers and results disagree?",
+  "queries": [
+    "site:orienteering.org volunteer club mapping controller case study forum course planning mapper feedback",
+    "orienteering club forum course controller volunteer mapping event retrospective lessons practices",
+    "orienteering \"controller\" \"planner\" \"map\" \"wrong\" post race event report course voided club organizer",
+    "site:attackpoint.org orienteering \"map\" \"wrong\" \"course setter\" map update course notes committee complaint",
+    "site:orienteering.sport orienteering course voided map error review jury race event statement map printing"
+  ],
+  "screened": [
+    {
+      "candidate": "Generic federation planning descriptions",
+      "reason": "Useful venue entry point, but did not count them as evidence of actual checking or participant feedback."
+    },
+    {
+      "candidate": "Unofficial copies of handbooks and competition rules",
+      "reason": "No current rule interpretation attempted. Recorded what organizers said they did, rather than asserting a current legal or sporting rule."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1030Z-S01",
+      "key": "url:https://cornwallorienteering.org.uk/main/results/results_comments.php",
+      "url": "https://cornwallorienteering.org.uk/main/results/results_comments.php",
+      "title": "Cornwall Orienteering Club: Results Comments (Craddock Moor)",
+      "type": "paired practitioner postmortem",
+      "reporter_role": "Course planner and controller; published by Cornwall Orienteering Club",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Craddock Moor subsection only; planner, controller and first-time organiser accounts. Underlying date not specified in entry.",
+      "access_limit": "Retrospective accounts hosted together, not a reconstruction from the original maps or software files.",
+      "evidence_chain": "cornwall-craddock-moor-map-postmortem",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1030Z-S02",
+      "key": "url:https://www.guildfordorienteers.co.uk/events/redlands-04-02-2024",
+      "url": "https://www.guildfordorienteers.co.uk/events/redlands-04-02-2024",
+      "title": "The Redlands Return",
+      "type": "club event report and correction record",
+      "reporter_role": "Guildford Orienteers organiser, controller and planner",
+      "published": "2024-02-13",
+      "accessed": "2026-12-21",
+      "scope_read": "4 February event page last updated 13 February; organiser's adjustment statement and controller/organiser accounts.",
+      "access_limit": "Does not establish fair outcomes for every competitor; no identifying participant details carried into inventory.",
+      "evidence_chain": "guildford-redlands-return-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1030Z-S03",
+      "key": "url:https://www.claro-orienteering.org.uk/wp/harlow-hill-30-sep-18/",
+      "url": "https://www.claro-orienteering.org.uk/wp/harlow-hill-30-sep-18/",
+      "title": "Harlow Hill – 30 Sep 18",
+      "type": "club event report",
+      "reporter_role": "Claro Orienteering event report authors",
+      "published": "2018-09-30",
+      "accessed": "2026-12-21",
+      "scope_read": "Results notes concerning the moved marker and Final Details. Date is event date.",
+      "access_limit": "Club account of actions; no separate competitor explanation or evidence on missed timings.",
+      "evidence_chain": "claro-harlow-hill-2018",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1030Z-S04",
+      "key": "url:https://www.attackpoint.org/discussionthread.jsp/message_99149",
+      "url": "https://www.attackpoint.org/discussionthread.jsp/message_99149",
+      "title": "Protests requesting removal of leg splits",
+      "type": "participant forum thread",
+      "reporter_role": "Attackpoint participants discussing organizer and competitor experiences",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Read replies around an Australian disputed marker and contrasting reasoning for preserving results.",
+      "access_limit": "Event left unnamed in the selected reply, jury findings not inspected. A report of later confirmation rather than confirmation independently verified here.",
+      "evidence_chain": "attackpoint-orienteering-split-protests",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1030Z-S05",
+      "key": "url:https://wellingtonorienteering.org.nz/resources/event-planning/",
+      "url": "https://wellingtonorienteering.org.nz/resources/event-planning/",
+      "title": "Event planning",
+      "type": "club workflow guidance",
+      "reporter_role": "Orienteering Wellington event team",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Planner's schedule, review, final PDF/XML handoff and mapping-officer return.",
+      "access_limit": "Declared workflow, not evidence that checks happen at every event; no access details recorded.",
+      "evidence_chain": "orienteering-wellington-event-planning",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1030Z-O01",
+      "source_id": "S20261221T1030Z-S01",
+      "locator": "Craddock Moor, planner and controller statements",
+      "evidence_kind": "paired first-person accounts",
+      "observation": "The controller approved initial courses and checked field tags. After rotating an older base map, the planner manually transferred 41 points and misplaced two printed locations. The controller says the revised file opened only afterwards, and was not sure the discrepancies would have been noticed even with pre-event access.",
+      "interpretation": "Approval must attach to a specific artifact and version. Access, successful opening and actual checking are independent states; the earlier ground check did not validate the later print.",
+      "limits": "No files or software behaviour independently tested; the source recounts a specific old handoff, not general compatibility.",
+      "context": "Cornwall event map review",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "handoff"
+      ],
+      "methods": [
+        "paired retrospective"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OCAD files and printed maps"
+      ],
+      "signals": [
+        "delivery failure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1030Z-O02",
+      "source_id": "S20261221T1030Z-S01",
+      "locator": "Craddock Moor, controller statement",
+      "evidence_kind": "reported remediation decision",
+      "observation": "The planner said the target markers were originally where intended while the maps showed different places. The controller described removing one incoming leg for a marker everyone reached and a wider timing interval for another that no one reached; they also report an in-event repositioning.",
+      "interpretation": "A fault can arise in the representation versus the physical placement. The measurement correction and the physical change need separate records so simultaneous versions do not overwrite each other.",
+      "limits": "No recalculation independently verified; wording about misplaced controls here describes the results treatment, not a separate cause.",
+      "context": "Cornwall event results",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "correction"
+      ],
+      "methods": [
+        "time interval exclusion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "course splits"
+      ],
+      "signals": [
+        "reported workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1030Z-O03",
+      "source_id": "S20261221T1030Z-S02",
+      "locator": "Organiser's statement; event last updated 13 February",
+      "evidence_kind": "official correction outcome",
+      "observation": "The organiser reports two markers swapped then restored during the event. Following advice, the published statement says selected timing segments were excluded and details which class placings changed; photos of the earlier awards remain explicitly identified as preceding the adjustment.",
+      "interpretation": "A public results page can preserve the original audience-facing artifact while distinguishing corrected outcomes; a later adjustment was not a rerun of the event.",
+      "limits": "Statement focuses on medal effects by organiser's account of the rule. No independent proof each affected runner was compensated; participant names omitted.",
+      "context": "Redlands adjusted results",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "results revision"
+      ],
+      "methods": [
+        "dated correction report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "timing results and podium photos"
+      ],
+      "signals": [
+        "verified intervention report"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1030Z-O04",
+      "source_id": "S20261221T1030Z-S02",
+      "locator": "Organiser's post-event note",
+      "evidence_kind": "first-person report of a distinct delivery fault",
+      "observation": "A separate issue was that at least one junior received the wrong map. The organiser associates this with the registration-by-class scheme and unfamiliar start process, not the physical marker swap.",
+      "interpretation": "A correct file variant available on site does not establish that each participant received it. Distribution and design can fail separately.",
+      "limits": "Association is the organiser's retrospective explanation, not a controlled comparison. No identifying details recorded.",
+      "context": "Redlands map distribution",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "distribution"
+      ],
+      "methods": [
+        "organiser postmortem"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "printed maps"
+      ],
+      "signals": [
+        "scope limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1030Z-O05",
+      "source_id": "S20261221T1030Z-S03",
+      "locator": "Results comments",
+      "evidence_kind": "reported participant intervention and correction",
+      "observation": "The event report says several competitors agreed that a correctly placed marker was wrong and moved it. The controller then restored it.",
+      "interpretation": "Multiple reports agreeing can still be wrong; distinguish report, adjudication and authorized state change.",
+      "limits": "Only club account read; no independent timing or effect on other competitors.",
+      "context": "Harlow Hill field-marker report",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "in-event adjudication"
+      ],
+      "methods": [
+        "club event notes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "field markers"
+      ],
+      "signals": [
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1030Z-O06",
+      "source_id": "S20261221T1030Z-S04",
+      "locator": "Reply on Australian protest and subsequent discussion",
+      "evidence_kind": "reported disagreement",
+      "observation": "One forum participant says later mapper feedback contradicted a jury's correct-placement finding after the window to challenge it closed. The participant reports others thought the disposition could still stand on materiality grounds.",
+      "interpretation": "Quality of the underlying finding, the available correction window, and the decision threshold can differ. The report is a countercase to assuming the official disposition resolves factual accuracy.",
+      "limits": "Forum account only, event not identified here; no independent ruling or interview with the mapper verified.",
+      "context": "Australian event account",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "appeal"
+      ],
+      "methods": [
+        "forum discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "discussion forum"
+      ],
+      "signals": [
+        "unresolved disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1030Z-O07",
+      "source_id": "S20261221T1030Z-S05",
+      "locator": "Pre-event and after-event checklists",
+      "evidence_kind": "practitioner policy",
+      "observation": "Course design may begin on paper. Draft routes go to the controller, final maps and a separate XML file to equipment, and any revised base map returns to the mapping officer after the event.",
+      "interpretation": "Multiple ordinary artifacts solve different coordination problems, but each handoff needs to be tied to the correct version and recipient.",
+      "limits": "No actual review opened, delivery measured or correction outcome established for this club guidance.",
+      "context": "Wellington club event workflow",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practice account",
+        "event evaluation"
+      ],
+      "activities": [
+        "workflow design"
+      ],
+      "methods": [
+        "planning checklist"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper draft, PDF and XML"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Rotate outside sport; seek one reviewed version, a later distributed variant, and a recipient account of why an ordinary check did or did not catch the difference."
+}
