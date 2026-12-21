@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-21/1210Z.json",
+  "checkpoint": "7aafeef96a3ed6f30868b20dc93361ab6ca23720",
+  "reason": "Restore six observations' shifted categorization fields found in hourly validation. Preserve original evidence text and provenance.",
+  "corrections": [
+    {
+      "observation_id": "S20261221T1210Z-O01",
+      "replace": {
+        "languages": [
+          "English"
+        ],
+        "research_types": [
+          "consumer research"
+        ],
+        "activities": [
+          "visitor intercept"
+        ],
+        "methods": [
+          "visitor survey"
+        ],
+        "frameworks_or_combinations": [],
+        "tools": [],
+        "signals": [
+          "concern"
+        ],
+        "assumption_relation": "not-tested"
+      }
+    },
+    {
+      "observation_id": "S20261221T1210Z-O02",
+      "replace": {
+        "languages": [
+          "English",
+          "Spanish"
+        ],
+        "research_types": [
+          "prospective-adopter decision research"
+        ],
+        "activities": [
+          "information seeking",
+          "decision reflection"
+        ],
+        "methods": [
+          "post-choice survey",
+          "visual analog rating"
+        ],
+        "frameworks_or_combinations": [
+          "open answers and scaling"
+        ],
+        "tools": [
+          "cage card",
+          "paper survey"
+        ],
+        "signals": [
+          "positive experience"
+        ],
+        "assumption_relation": "mixed"
+      }
+    },
+    {
+      "observation_id": "S20261221T1210Z-O03",
+      "replace": {
+        "languages": [
+          "English"
+        ],
+        "research_types": [
+          "workplace research"
+        ],
+        "activities": [
+          "case documentation",
+          "status monitoring"
+        ],
+        "methods": [
+          "institutional ethnography",
+          "document tracing"
+        ],
+        "frameworks_or_combinations": [
+          "local observations and formal assessment"
+        ],
+        "tools": [
+          "clipboards",
+          "observation forms",
+          "shelter database"
+        ],
+        "signals": [
+          "concern",
+          "existing solution"
+        ],
+        "assumption_relation": "mixed"
+      }
+    },
+    {
+      "observation_id": "S20261221T1210Z-O04",
+      "replace": {
+        "languages": [
+          "English"
+        ],
+        "research_types": [
+          "workplace research"
+        ],
+        "activities": [
+          "intake",
+          "service exception"
+        ],
+        "methods": [
+          "focus groups"
+        ],
+        "frameworks_or_combinations": [
+          "online application plus face-to-face conversation"
+        ],
+        "tools": [
+          "forms",
+          "shelter database"
+        ],
+        "signals": [
+          "concern",
+          "workaround"
+        ],
+        "assumption_relation": "mixed"
+      }
+    },
+    {
+      "observation_id": "S20261221T1210Z-O05",
+      "replace": {
+        "languages": [
+          "English"
+        ],
+        "research_types": [
+          "workplace research"
+        ],
+        "activities": [
+          "follow-up",
+          "information delivery"
+        ],
+        "methods": [
+          "focus groups"
+        ],
+        "frameworks_or_combinations": [
+          "proactive and reactive support"
+        ],
+        "tools": [
+          "handoff packs",
+          "email",
+          "phone"
+        ],
+        "signals": [
+          "unmet need",
+          "concern"
+        ],
+        "assumption_relation": "supports"
+      }
+    },
+    {
+      "observation_id": "S20261221T1210Z-O06",
+      "replace": {
+        "languages": [
+          "English"
+        ],
+        "research_types": [
+          "service experience research"
+        ],
+        "activities": [
+          "sampling non-completion",
+          "decision support"
+        ],
+        "methods": [
+          "semi-structured interviews",
+          "purposive sampling"
+        ],
+        "frameworks_or_combinations": [
+          "phenomenology and teach-back consent"
+        ],
+        "tools": [
+          "interview guide",
+          "REDCap"
+        ],
+        "signals": [
+          "positive experience",
+          "unmet need"
+        ],
+        "assumption_relation": "challenges"
+      }
+    }
+  ]
+}
