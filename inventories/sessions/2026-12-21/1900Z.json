@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1900Z",
+  "scheduled_for": "2026-12-21T19:00:00Z",
+  "recorded_at": "2026-12-21T19:01:56.932Z",
+  "note_path": "rounds/ongoing/2026-12-21/1900Z.md",
+  "status": "evidence",
+  "question": "When is a prediction sufficiently early and interpretable for a specific farming or planning decision, and how is use actually measured?",
+  "queries": [
+    "weather forecast decision produce harvest grower interviews forecast bulletin decisions ignored forecaster farmer study India seasonal farmer verification agronomy practice",
+    "prévisions agricoles bulletin paysans étude utilisation décisions calendrier prévisions échec Sénégal Burkina Faso observations prospectives étude",
+    "growers flower harvest weather forecasting packing schedule lead time interviews seasonal forecast decision not used fruit New Zealand farmer forecast study",
+    "\"Management Information Systems for Tree Fruit–2\" Design Mango Harvest Forecast Engine MDPI",
+    "\"Monsoon Forecasts, Insurance, and Agricultural Outcomes in India\" working paper pdf",
+    "Beliefs Forecasts and Investments Experimental Evidence India Burlig Jina NBER October 2025 forecasts"
+  ],
+  "screened": [
+    {
+      "candidate": "J-PAL summary and earlier NBER monsoon revisions",
+      "reason": "Same Telangana trial; canonicalized under the NBER working-paper DOI and linked the April 2026 manuscript read here."
+    },
+    {
+      "candidate": "NIVA copy of Nesheim et al.",
+      "reason": "Same article; used to compare access to detailed examples."
+    },
+    {
+      "candidate": "AgriCoach consolidated report",
+      "reason": "Promising French-language extension for later review; search excerpt alone cannot establish decision change."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1900Z-S01",
+      "key": "doi:10.3390/agriculture7080070",
+      "url": "https://www.mdpi.com/2077-0472/7/8/70",
+      "title": "What Is the Role of Agro-Met Information Services in Farmer Decision-Making?",
+      "type": "journal article",
+      "reporter_role": "Ingrid Nesheim, Line Barkved and Neha Bharti",
+      "published": "2017-08-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Journal article findings and discussion, linked institute PDF examples",
+      "access_limit": "Three case villages; no verified effect on crop outcomes",
+      "evidence_chain": "maharashtra-agromet-nesheim-2017",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1900Z-S02",
+      "key": "doi:10.3386/w32173",
+      "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/20260403_BJKLS_forecasts.pdf",
+      "title": "Beliefs, Forecasts, and Investments: Experimental Evidence from India",
+      "type": "working paper",
+      "reporter_role": "Fiona Burlig, Amir Jina, Erin M. Kelley, Gregory Lane and Harshil Sahai",
+      "published": "2026-04",
+      "accessed": "2026-12-21",
+      "scope_read": "April author manuscript, abstract, introduction, experimental design",
+      "access_limit": "One local seasonal intervention; not a new experiment relative to NBER w32173",
+      "evidence_chain": "telangana-monsoon-forecast-burlig",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1900Z-S03",
+      "key": "doi:10.1016/j.agrformet.2016.04.010",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0168192316302416",
+      "title": "Assessing the benefits of weather and seasonal forecasts to millet growers in Niger",
+      "type": "journal article",
+      "reporter_role": "Agricultural and Forest Meteorology modeling research team",
+      "published": "2016-06-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract, introduction and discussion excerpt",
+      "access_limit": "Full model estimates and tables not independently reproduced",
+      "evidence_chain": "niger-millet-forecast-simulation-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1900Z-S04",
+      "key": "doi:10.1038/s41598-022-05561-9",
+      "url": "https://www.nature.com/articles/s41598-022-05561-9.pdf",
+      "title": "A forecast of staple crop production in Burkina Faso to enable early warnings of shortages in domestic food availability",
+      "type": "journal article",
+      "reporter_role": "Rahel Laudien, Bernhard Schauberger, Jillian Waid and Christoph Gornott",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Article PDF abstract, hindcast comparison and operational lead-time discussion",
+      "access_limit": "No observed agency procurement or program decisions resulting from the forecast",
+      "evidence_chain": "burkina-faso-crop-production-laudien",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1900Z-S05",
+      "key": "doi:10.3389/fclim.2020.565500",
+      "url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2020.565500/full",
+      "title": "Exploring the Need for Developing Impact-Based Forecasting in West Africa",
+      "type": "journal article",
+      "reporter_role": "Workshop researchers with forecasters and sector representatives",
+      "published": "2020",
+      "accessed": "2026-12-21",
+      "scope_read": "Workshop methods, participant table, forecast use and trust sections",
+      "access_limit": "Mainly sector representatives, not directly representative of farmers; responses partly hypothetical",
+      "evidence_chain": "west-africa-impact-forecast-workshops-2020",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1900Z-S06",
+      "key": "doi:10.3390/horticulturae10030301",
+      "url": "https://www.mdpi.com/2311-7524/10/3/301",
+      "title": "Management Information Systems for Tree Fruit–2: Design of a Mango Harvest Forecast Engine",
+      "type": "research and design article",
+      "reporter_role": "Hari Krishna Dhonju, Thakur Bhattarai, Marcelo H. Amaral, Martina Matzner and Kerry B. Walsh",
+      "published": "2024-03-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Methodology, external feedback, Table 2 and design scope",
+      "access_limit": "Prototype displays illustrative; no end-to-end software evaluation or order-level outcomes",
+      "evidence_chain": "australia-mango-harvest-dhonju",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1900Z-O01",
+      "source_id": "S20261221T1900Z-S01",
+      "locator": "Findings and discussion",
+      "evidence_kind": "reported experience",
+      "observation": "Subscribers described using forecasts for precautions around harvest and sometimes reading them as a check on a decision they had already made. Informal discussions also carried information to nonsubscribers.",
+      "interpretation": "Delivery, confirmation and changed action are distinct; a users list misses secondary recipients.",
+      "limits": "Examples such as families protecting harvest are reported stories; phone messages were seen but behavior was not externally tracked per message.",
+      "context": "Agricultural forecast interpretation and decision timing",
+      "regions": [
+        "Maharashtra, India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "multi-site case study"
+      ],
+      "activities": [
+        "interpreting advisories"
+      ],
+      "methods": [
+        "interviews and field observations"
+      ],
+      "frameworks_or_combinations": [
+        "situated decisions plus social circulation"
+      ],
+      "tools": [
+        "SMS and informal meetings"
+      ],
+      "signals": [
+        "use-without-change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1900Z-O02",
+      "source_id": "S20261221T1900Z-S02",
+      "locator": "Abstract and section 4.1",
+      "evidence_kind": "reported experimental finding",
+      "observation": "Authors allocated 250 Telangana villages across control, forecast and insurance arms, elicited prior and later beliefs, then measured investment behavior at endline. They report changes in beliefs and decisions after a high-quality early monsoon-onset forecast.",
+      "interpretation": "Measuring a recipient's prior expectation helps identify when a forecast carries new information; scheduled delivery alone would not demonstrate uptake.",
+      "limits": "Restricted sampling and chosen forecast context; an average result does not transfer to later or less accurate forecasts. Intake survey and endline are not continuous observation.",
+      "context": "Agricultural forecast interpretation and decision timing",
+      "regions": [
+        "Telangana, India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "cluster-randomized field research"
+      ],
+      "activities": [
+        "evaluating uptake and decisions"
+      ],
+      "methods": [
+        "baseline and endline measurement"
+      ],
+      "frameworks_or_combinations": [
+        "forecast experiment plus prior elicitation"
+      ],
+      "tools": [
+        "monsoon onset forecast"
+      ],
+      "signals": [
+        "measured uptake in context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1900Z-O03",
+      "source_id": "S20261221T1900Z-S03",
+      "locator": "Abstract and discussion excerpt",
+      "evidence_kind": "reported simulation finding",
+      "observation": "A crop model coupled to economic choice simulates 24 strategies. Seasonal forecasts alone yielded little benefit in this model; forecast combinations could help but approximately one fifth of modeled cases could see losses.",
+      "interpretation": "Keep simulated option sets and downside visible as scenario assumptions, not as evidence that growers switched practices.",
+      "limits": "Simulated in a limited Niger setting with assumptions about risk behavior and viable alternatives; no observed household income change from sharing a forecast.",
+      "context": "Agricultural forecast interpretation and decision timing",
+      "regions": [
+        "Niger"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ex-ante scenario research"
+      ],
+      "activities": [
+        "testing counterfactual forecast value"
+      ],
+      "methods": [
+        "coupled crop and economic modeling"
+      ],
+      "frameworks_or_combinations": [
+        "forecast horizons and adaptation capacity"
+      ],
+      "tools": [
+        "SARRA-H"
+      ],
+      "signals": [
+        "downside conditional on options"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1900Z-O04",
+      "source_id": "S20261221T1900Z-S04",
+      "locator": "Abstract and discussion on forecast lead",
+      "evidence_kind": "reported validation finding",
+      "observation": "The hindcast explained less production variation using modeled harvest areas than when areas were known (0.88 versus 0.95 reported R²). Authors say aggregate practical lead time is shorter than the crop-specific month because data can arrive late and harvest dates differ.",
+      "interpretation": "A test can ask what information was available by decision time, not just how much lead time the prediction nominally had.",
+      "limits": "Historical predictive validation, not live impact; national food availability does not establish household access.",
+      "context": "Agricultural forecast interpretation and decision timing",
+      "regions": [
+        "Burkina Faso"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "statistical hindcast validation"
+      ],
+      "activities": [
+        "checking input availability"
+      ],
+      "methods": [
+        "historical out-of-sample validation"
+      ],
+      "frameworks_or_combinations": [
+        "crop prediction with alternate area inputs"
+      ],
+      "tools": [
+        "weather-driven yield model"
+      ],
+      "signals": [
+        "nominal versus practical lead time"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1900Z-O05",
+      "source_id": "S20261221T1900Z-S05",
+      "locator": "Workshop methods, Table 2, Forecast Use and Trust",
+      "evidence_kind": "reported experience",
+      "observation": "Participants perceived improved forecasts but described late delivery and absent notices ending warnings as reasons for distrust. Senegal participants mapped institutional stages that could slow advisories; a Tamale exercise compared game choices and group interpretations.",
+      "interpretation": "A signal that an old warning has expired may matter as much as the next issue. Simulated choices are not actual field use.",
+      "limits": "Perceptions do not measure objectively missed updates, and proposals were not verified as adopted.",
+      "context": "Agricultural forecast interpretation and decision timing",
+      "regions": [
+        "Ghana",
+        "Nigeria",
+        "Senegal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "stakeholder workshop research"
+      ],
+      "activities": [
+        "mapping advisory handoffs"
+      ],
+      "methods": [
+        "stakeholder mapping and scenario game"
+      ],
+      "frameworks_or_combinations": [
+        "discussion and action-card exercise"
+      ],
+      "tools": [
+        "radio, SMS and warning cards"
+      ],
+      "signals": [
+        "perceived stale state"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1900Z-O06",
+      "source_id": "S20261221T1900Z-S06",
+      "locator": "Sections 1.3, 2–3 and Table 2",
+      "evidence_kind": "reported experience and proposal",
+      "observation": "Eight farm managers, three advisors or researchers and three marketers contributed interview feedback; labor and packaging could need decisions months earlier, and pack-line settings depended on sizes rather than just yield. Host farms generally got development data within a day.",
+      "interpretation": "A single dataset may serve several decision clocks and needed fields. An early rough estimate may be the only one timely for staffing.",
+      "limits": "Trial-linked participants; interviews and prototype outputs do not show whether orders or schedules actually changed.",
+      "context": "Agricultural forecast interpretation and decision timing",
+      "regions": [
+        "Tropical Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "user-informed prototype research"
+      ],
+      "activities": [
+        "eliciting scheduling and packaging requirements"
+      ],
+      "methods": [
+        "semi-structured interviews plus illustrative field data"
+      ],
+      "frameworks_or_combinations": [
+        "manual and sensor sampling with decision horizons"
+      ],
+      "tools": [
+        "developmental harvest MIS and manual records"
+      ],
+      "signals": [
+        "multiple decision clocks"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a forecast or advisory as actually sent, with its version or cancellation, plus a matched recipient's reason for rejecting it before a documented decision; distinguish lack of authority from credible disagreement."
+}
