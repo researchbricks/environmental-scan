@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1840Z",
+  "scheduled_for": "2026-12-21T18:40:00Z",
+  "recorded_at": "2026-12-21T18:41:09.686Z",
+  "note_path": "rounds/ongoing/2026-12-21/1840Z.md",
+  "status": "evidence",
+  "question": "Which different events get counted as response, closure or repair when municipal staff, reviewers and residents track road defects?",
+  "queries": [
+    "trade association field notes maintenance case study practitioners lessons learned textile laundry cold storage highway maintenance elevator railway archive workshop",
+    "site:apwa.org public works crew lessons learned field observation maintenance case study operators",
+    "site:retailwire.com discussion store operations observations inventory discrepancy workaround employees",
+    "Houston pothole next business day audit 98% pothole city controller actual work orders validation Houston",
+    "pothole repair resident complaints compared independently road inspection equity empirical 311 street potholes Kansas Boston Houston",
+    "pothole report repaired independently city auditor work order verification closed not fixed Toronto New York performance audit pothole"
+  ],
+  "screened": [
+    {
+      "candidate": "ABC13 response-goal story",
+      "reason": "Coverage of the Chronicle analysis; not a new verification chain.",
+      "url": "https://abc13.com/post/houston-falls-short-pothole-repair-goal-analysis-finds/20169892/"
+    },
+    {
+      "candidate": "KPRC follow-up",
+      "reason": "Publisher copy unavailable in direct reader; search snippets not used as evidence."
+    },
+    {
+      "candidate": "Kinder full report",
+      "reason": "The linked file did not load; used the university’s documented summary and landing page.",
+      "url": "https://kinder.rice.edu/research/filling-potholes-analyzing-city-houstons-response"
+    },
+    {
+      "candidate": "APWA Cartegraph sewer session",
+      "reason": "A distinct workflow to return to; excluded from this street-repair record."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1840Z-S01",
+      "key": "url:https://www.apwa.org/resource/houston-weve-had-a-pothole-problem",
+      "url": "https://www.apwa.org/resource/houston-weve-had-a-pothole-problem/",
+      "title": "Houston, We've Had a Pothole Problem",
+      "type": "conference session description",
+      "reporter_role": "Houston Public Works operational presenters",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "APWA listing, description and contributors",
+      "access_limit": "Member video and Q&A not read",
+      "evidence_chain": "houston-pothole-program",
+      "related_ids": [
+        "S20261221T1840Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1840Z-S02",
+      "key": "url:https://www.houstonpotholes.org",
+      "url": "https://www.houstonpotholes.org/",
+      "title": "Houston Potholes Tracker",
+      "type": "government dashboard",
+      "reporter_role": "City of Houston",
+      "published": "rolling",
+      "accessed": "2026-12-21",
+      "scope_read": "Public table, dashboard headings and pavement definitions",
+      "access_limit": "Rendered 2026 historical-table row blank in accessible copy; no individual work orders read",
+      "evidence_chain": "houston-pothole-program",
+      "related_ids": [
+        "S20261221T1840Z-S01",
+        "S20261221T1840Z-S03",
+        "S20261221T1840Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T1840Z-S03",
+      "key": "url:https://kinder.rice.edu/urbanedge/does-houston-really-fill-93-percent-its-potholes-next-business-day",
+      "url": "https://kinder.rice.edu/urbanedge/does-houston-really-fill-93-percent-its-potholes-next-business-day",
+      "title": "Does Houston Really Fill 93 Percent of Its Potholes the Next Business Day?",
+      "type": "institutional research summary",
+      "reporter_role": "Ryan Holeywell reporting the Kinder Institute analysis by Kyle Shelton and Kelsey Walker",
+      "published": "2016-02-17",
+      "accessed": "2026-12-21",
+      "scope_read": "University story and linked report landing page: Jan 4–21 review scope",
+      "access_limit": "Linked Box full report did not load; no raw requests or repairs examined",
+      "evidence_chain": "houston-pothole-program",
+      "related_ids": [
+        "S20261221T1840Z-S02",
+        "S20261221T1840Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T1840Z-S04",
+      "key": "url:https://www.houstonchronicle.com/politics/houston/article/potholes-311-houston-response-22497657.php",
+      "url": "https://www.houstonchronicle.com/politics/houston/article/potholes-311-houston-response-22497657.php",
+      "title": "Houston says 99% of pothole requests are resolved by the next business day. Here’s what 311 data shows.",
+      "type": "original data journalism",
+      "reporter_role": "Olivia Borgula, Houston Chronicle data reporter",
+      "published": "2026-12-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Article, department response and About the data",
+      "access_limit": "No dashboard work-order join or repair field check underlying article",
+      "evidence_chain": "houston-311-chronicle-2026",
+      "related_ids": [
+        "S20261221T1840Z-S02",
+        "S20261221T1840Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T1840Z-S05",
+      "key": "url:https://www.boston.gov/departments/analytics-team/automated-pothole-detection-0",
+      "url": "https://www.boston.gov/departments/analytics-team/automated-pothole-detection-0",
+      "title": "Automated Pothole Detection",
+      "type": "municipal pilot account",
+      "reporter_role": "Betty Fang, Boston Analytics Team, with New Urban Mechanics",
+      "published": "2023 (pilot)",
+      "accessed": "2026-12-21",
+      "scope_read": "Why, method and results sections",
+      "access_limit": "No numerical inspection denominator, eventual repair rate or subsequent vendor release established",
+      "evidence_chain": "boston-road-detection-pilot-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1840Z-S06",
+      "key": "doi:10.1016/j.scs.2020.102503",
+      "url": "https://doi.org/10.1016/j.scs.2020.102503",
+      "title": "Bias in smart city governance: How socio-spatial disparities in 311 complaint behavior impact the fairness of data-driven decisions",
+      "type": "journal article",
+      "reporter_role": "Constantine E. Kontokosta and Boyeong Hong",
+      "published": "2021-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract, introduction, and results excerpts",
+      "access_limit": "Full accepted manuscript redirect not read; model and complete table not independently checked",
+      "evidence_chain": "kansas-city-311-bias-kontokosta-hong",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1840Z-S07",
+      "key": "url:https://www.apwa.org/resource/let-the-operators-take-the-lead-on-everything",
+      "url": "https://www.apwa.org/resource/let-the-operators-take-the-lead-on-everything/",
+      "title": "Let the Operators Take the Lead on Everything!",
+      "type": "conference session description",
+      "reporter_role": "Brian Hommer, presenter on Des Moines winter operations",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Public APWA description and contributor metadata",
+      "access_limit": "Member video, discussions, outcomes and recommendations log not available",
+      "evidence_chain": "des-moines-winter-operator-committee",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1840Z-O01",
+      "source_id": "S20261221T1840Z-S01",
+      "locator": "Session description",
+      "evidence_kind": "reported practice",
+      "observation": "Staff describe adding a quality-check group and weekly discussions with crews and supervisors alongside digital work orders. The program separated proactive crew finds from citizen reports and classified defects over 25 square feet differently.",
+      "interpretation": "Classification and human review were part of the rollout, not just a new reporting interface.",
+      "limits": "Bundle of self-reported changes; no isolated effect or audit sample.",
+      "context": "Houston public-works operations",
+      "regions": [
+        "Houston, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program case study"
+      ],
+      "activities": [
+        "triage and quality review"
+      ],
+      "methods": [
+        "practitioner account"
+      ],
+      "frameworks_or_combinations": [
+        "inspection plus escalation"
+      ],
+      "tools": [
+        "digital work orders"
+      ],
+      "signals": [
+        "operational process change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T1840Z-O02",
+      "source_id": "S20261221T1840Z-S02",
+      "locator": "Pothole Activity Over Time; pavement conditions",
+      "evidence_kind": "observed artifact",
+      "observation": "The 2025 row splits 53,257 proactively filled holes from 1,430 filled after 311 reporting and publishes 98.95% next-business-day performance. The page treats filling as short-term work distinct from rehabilitation.",
+      "interpretation": "A good reported-fill metric need not describe the throughput of all incoming cases or durability.",
+      "limits": "Aggregate table shows neither all requests nor how many cases were referred or switched category.",
+      "context": "Municipal public reporting",
+      "regions": [
+        "Houston, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "operational monitoring"
+      ],
+      "activities": [
+        "dashboard publishing"
+      ],
+      "methods": [
+        "administrative aggregation"
+      ],
+      "frameworks_or_combinations": [
+        "separate proactive and reactive counts"
+      ],
+      "tools": [
+        "Houston Potholes Tracker"
+      ],
+      "signals": [
+        "definition and denominator"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T1840Z-O03",
+      "source_id": "S20261221T1840Z-S03",
+      "locator": "Reported findings and methodology explanation",
+      "evidence_kind": "reported finding",
+      "observation": "The university reports 93–96% reproducible for much of January under the city's method, which counted eventually filled reports. It describes jurisdiction and hazard-related nonfills and says the business-calendar rule gave an average deadline of 45 hours.",
+      "interpretation": "Reproducing the published number can confirm its calculation while challenging how audiences use it.",
+      "limits": "City requested the check; independent analysis of shared records, not independent observation of holes. Early 2016 only.",
+      "context": "Short-window commissioned analytical replication",
+      "regions": [
+        "Houston, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "audit and replication"
+      ],
+      "activities": [
+        "checking published performance"
+      ],
+      "methods": [
+        "administrative-data replication"
+      ],
+      "frameworks_or_combinations": [
+        "replication plus metric-scope review"
+      ],
+      "tools": [
+        "city records"
+      ],
+      "signals": [
+        "conditional verification"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1840Z-O04",
+      "source_id": "S20261221T1840Z-S04",
+      "locator": "Lead, department response, About the data",
+      "evidence_kind": "reported finding",
+      "observation": "Reporter calculated 89% on-time closure among analyzed 2026 pothole requests, excluding still-open cases and removing marked or defined repeat calls. The department noted that 311 resolve-by dates do not align with dashboard methodology and some defects are recategorized.",
+      "interpretation": "This is a different estimand, not a clean 10-point replication failure. Both measures can describe downstream events without verifying durable repairs.",
+      "limits": "Calendar-day handling, same-block/month deduplication and missing labels can affect the estimate; main figures cover January to early December, not the full year.",
+      "context": "Newsroom analysis of city service requests",
+      "regions": [
+        "Houston, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data journalism"
+      ],
+      "activities": [
+        "performance challenge"
+      ],
+      "methods": [
+        "secondary administrative-data analysis"
+      ],
+      "frameworks_or_combinations": [
+        "deadline comparison and deduplication"
+      ],
+      "tools": [
+        "311 calls-for-service records"
+      ],
+      "signals": [
+        "closure versus repair"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1840Z-O05",
+      "source_id": "S20261221T1840Z-S05",
+      "locator": "What We Did; Results",
+      "evidence_kind": "reported finding",
+      "observation": "After deduplication and sample field checks, vehicle reports contributed different streets than 311; inspectors also encountered non-pothole irregularities near utility covers. Boston provided feedback to the vehicle supplier.",
+      "interpretation": "Sensor and resident records can complement each other without either being a verified or assignable request. A forwarding event does not establish a vendor fix.",
+      "limits": "Street-avoidance mechanism presented as a hypothesis; no sample accuracy or subsequent adoption measured on this page.",
+      "context": "City/vendor infrastructure-sensing pilot",
+      "regions": [
+        "Boston, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field validation pilot"
+      ],
+      "activities": [
+        "verifying machine-generated leads"
+      ],
+      "methods": [
+        "sample visual inspection"
+      ],
+      "frameworks_or_combinations": [
+        "sensor comparison plus ownership join"
+      ],
+      "tools": [
+        "Mercedes-Benz vehicle reports and 311"
+      ],
+      "signals": [
+        "complementarity with false positives"
+      ],
+      "technology_maturity": "pilot",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1840Z-O06",
+      "source_id": "S20261221T1840Z-S06",
+      "locator": "Introduction, data and pothole-repair excerpts",
+      "evidence_kind": "reported finding",
+      "observation": "Authors compare over 500,000 service reports, 21,046 survey records and assessed paving condition for 29,884 street segments. Neighborhood classifications show differences in requests relative to assessed need; authors propose weights for unequal reporting behavior.",
+      "interpretation": "Complaint absence can be informative about collection behavior rather than street condition. Linking a separately measured baseline can change interpretation.",
+      "limits": "The neighborhood categories are model dependent, not individual motives; no routine uptake of weights established.",
+      "context": "Academic research using local administrative and survey archives",
+      "regions": [
+        "Kansas City, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational quantitative research"
+      ],
+      "activities": [
+        "evaluating reporting coverage"
+      ],
+      "methods": [
+        "spatial join and model-based comparison"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus condition assessment plus complaint data"
+      ],
+      "tools": [
+        "KC311 and pavement assessments"
+      ],
+      "signals": [
+        "unequal coverage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1840Z-O07",
+      "source_id": "S20261221T1840Z-S07",
+      "locator": "APWA overview",
+      "evidence_kind": "reported practice",
+      "observation": "Operator representatives participated in the internal winter committee and started an informal coffee hour to discuss equipment and procedures. The description credits operators with developing training and recommending operational changes.",
+      "interpretation": "A recurring conversation and representation offer an ordinary route for frontline observations to enter decisions without a separate research repository.",
+      "limits": "No specific recommendation traced into a final decision, and no comparator or performance measure.",
+      "context": "Municipal winter maintenance",
+      "regions": [
+        "Des Moines, US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner case description"
+      ],
+      "activities": [
+        "surfacing operator feedback"
+      ],
+      "methods": [
+        "peer discussion"
+      ],
+      "frameworks_or_combinations": [
+        "committee and informal discussion"
+      ],
+      "tools": [
+        "operator coffee hour"
+      ],
+      "signals": [
+        "nontechnical alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a non-US service office with a paired work-order disposition history and repeat site visits, or a documented crew committee recommendation and its later decision."
+}
