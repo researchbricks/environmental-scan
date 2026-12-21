@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1430Z",
+  "scheduled_for": "2026-12-21T14:30:00Z",
+  "recorded_at": "2026-12-21T14:31:39.250Z",
+  "note_path": "rounds/ongoing/2026-12-21/1430Z.md",
+  "status": "evidence",
+  "question": "Do building environmental assessments arrive with comparable quantities and data when a material choice is made, and can the choice be checked against construction records?",
+  "queries": [
+    "building embodied carbon LCA design decision case actual architects options rejected structure EPD data limitations interview carbon early design case study",
+    "early design embodied carbon comparative life cycle assessment design decisions as built did not select option stakeholder architects case study low carbon",
+    "avaliação ciclo vida carbono incorporado tomada decisão projeto edifício estudo caso Brasil orçamento modelo as built",
+    "Avaliação do ciclo de vida de emissões de carbono de uma edificação residencial multifamiliar Brasília doi authors 2026",
+    "Negotiating net-zero carbon ANT two buildings 2026 DOI contractor structure interviews"
+  ],
+  "screened": [
+    {
+      "candidate": "UnB thesis on Brasília quantities",
+      "url": "https://repositorio.unb.br/handle/10482/53911",
+      "reason": "Appears to report the same site, scope and material streams; no separate corroboration inferred."
+    },
+    {
+      "candidate": "Industrial heritage roof counterfactual",
+      "url": "https://www.mdpi.com/2071-1050/17/1/72",
+      "reason": "Useful as a modeled alternative; this pass prioritized dated budget/site comparison and traced choice."
+    },
+    {
+      "candidate": "Strategies for connecting whole-building LCA to design",
+      "url": "https://doi.org/10.1088/2634-4505/ad17ce",
+      "reason": "Useful software-and-script workflow, not added as a second independent decision example."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1430Z-S01",
+      "key": "doi:10.1016/j.enbuild.2018.05.039",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378778818308946",
+      "title": "Why method matters: Temporal, spatial and physical variations in LCA and their impact on choice of structural system",
+      "type": "journal article",
+      "reporter_role": "Moncaster, Pomponi, Symons and Guthrie, engineering researchers",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract and case-method excerpts, including alternatives and life-cycle boundary variations.",
+      "access_limit": "One student housing case; modeled footprints, not emissions independently measured on constructed alternatives.",
+      "evidence_chain": "moncaster-cambridge-structural-lca",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1430Z-S02",
+      "key": "doi:10.5334/bc.807",
+      "url": "https://journal-buildingscities.org/articles/807/files/6a59f2475173a.pdf",
+      "title": "Negotiating net-zero carbon: an ANT analysis of two buildings",
+      "type": "journal article",
+      "reporter_role": "Schweber and Green, design-process researchers",
+      "published": "2026",
+      "accessed": "2026-12-21",
+      "scope_read": "Author PDF, abstract, interviews and Case 1 structural-choice excerpt.",
+      "access_limit": "Two non-domestic cases and retrospective interviews; selected design not an observed realized carbon outcome.",
+      "evidence_chain": "schweber-green-nzc-negotiations-two-buildings",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1430Z-S03",
+      "key": "doi:10.1590/s1678-86212026000100997",
+      "url": "https://www.scielo.br/j/ac/a/YLP5XmqsxLnKYFwRXBSXnbw/?lang=pt",
+      "title": "Avaliação do ciclo de vida de emissões de carbono de uma edificação residencial multifamiliar em Brasília, DF: comparação entre dados de projeto e dados reais de obra",
+      "type": "journal article",
+      "reporter_role": "Ambiente Construído field-study authors, design and site inventory comparison",
+      "published": "2026",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher methods, site description, inventory and finishes results.",
+      "access_limit": "One high-end building and limited cradle-to-site stages; carbon totals modeled from material data. Real site quantities do not mean measured emissions.",
+      "evidence_chain": "brasilia-residential-carbon-estimate-versus-site",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1430Z-S04",
+      "key": "doi:10.7771/3067-4883.2048",
+      "url": "https://docs.lib.purdue.edu/cib-conferences/vol1/iss1/40/",
+      "title": "Practical Challenges in Assessing Embodied Carbon and Cost Trade-offs in the Design Phase",
+      "type": "conference paper",
+      "reporter_role": "Scagliotti and Fischer, case researchers",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "Proceedings extended abstract and methods/results summary.",
+      "access_limit": "Denominators are shares of carbon or estimated cost, not fractions of materials; single case and no verified evaluation of recommendations.",
+      "evidence_chain": "scagliotti-fischer-carbon-cost-alignment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1430Z-S05",
+      "key": "url:https://clfbritishcolumbia.com/cost-neutral-embodied-carbon-reduction-strategies-for-residential-and-commercial-buildings/",
+      "url": "https://clfbritishcolumbia.com/cost-neutral-embodied-carbon-reduction-strategies-for-residential-and-commercial-buildings/",
+      "title": "Cost-Neutral Embodied Carbon Reduction Strategies for Residential and Commercial Buildings",
+      "type": "practitioner case",
+      "reporter_role": "Carbon Leadership Forum British Columbia, practitioner case publisher",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Seymour case account, alternatives and canceled project status.",
+      "access_limit": "No completed whole-building assessment, construction or delivered savings for Seymour.",
+      "evidence_chain": "vancouver-seymour-carbon-option-cancellation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1430Z-O01",
+      "source_id": "S20261221T1430Z-S01",
+      "locator": "Abstract and case-method excerpts",
+      "evidence_kind": "sensitivity modeling and artifact review",
+      "observation": "The team reanalyzed a Cambridge housing decision using four structural options and varied life-cycle stages, physical scope and data factors. The paper reports a wide change in absolute estimates, but still finds timber lowest for this building.",
+      "interpretation": "A decision can be more robust than the absolute quantity used to justify it; both claims need their own scope.",
+      "limits": "One student housing case; modeled footprints, not emissions independently measured on constructed alternatives.",
+      "context": "Why method matters: Temporal, spatial and physical variations in LCA and their impact on choice of structural system",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design workflow research",
+        "environmental assessment"
+      ],
+      "activities": [
+        "sensitivity and alternative comparison"
+      ],
+      "methods": [
+        "boundary comparison",
+        "drawing review",
+        "engineer and architect discussion"
+      ],
+      "frameworks_or_combinations": [
+        "life cycle assessment"
+      ],
+      "tools": [
+        "design drawings",
+        "data coefficients"
+      ],
+      "signals": [
+        "methodological sensitivity",
+        "stable case ordering"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1430Z-O02",
+      "source_id": "S20261221T1430Z-S02",
+      "locator": "Case 1 and abstract",
+      "evidence_kind": "interviews and design documentation",
+      "observation": "The client-side architect initially wanted timber. Interviewees described decision matrices shaping the option set, but the eventual choice over a steel–timber hybrid was a slimmed-down steel-and-concrete solution, on cost grounds.",
+      "interpretation": "Evidence can alter an option before it is selected without making the earliest preference the winner. Distinguish contested goal, evaluated alternatives and decision owner.",
+      "limits": "Two non-domestic cases and retrospective interviews; selected design not an observed realized carbon outcome.",
+      "context": "Negotiating net-zero carbon: an ANT analysis of two buildings",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design workflow research",
+        "environmental assessment"
+      ],
+      "activities": [
+        "design negotiation and disposition"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "documentary analysis"
+      ],
+      "frameworks_or_combinations": [
+        "actor–network theory"
+      ],
+      "tools": [
+        "option matrices"
+      ],
+      "signals": [
+        "explicit override",
+        "follow-through limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1430Z-O03",
+      "source_id": "S20261221T1430Z-S03",
+      "locator": "§2.3 and results for internal finishes",
+      "evidence_kind": "comparison of budget and site quantities",
+      "observation": "The project estimates came from a preconstruction budget, not model extraction. For product stages A1–A3, reported internal finishes rose from 35.92 to 58.11 kg CO₂e per square metre in the site-quantity inventory, with omitted materials from the preliminary estimate among the reasons.",
+      "interpretation": "A later apparent increase may reflect fuller coverage as well as a design or procurement change. It is not necessarily a change in emissions attributable to one decision.",
+      "limits": "One high-end building and limited cradle-to-site stages; carbon totals modeled from material data. Real site quantities do not mean measured emissions.",
+      "context": "Avaliação do ciclo de vida de emissões de carbono de uma edificação residencial multifamiliar em Brasília, DF: comparação entre dados de projeto e dados reais de obra",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "design workflow research",
+        "environmental assessment"
+      ],
+      "activities": [
+        "reconciling estimated and recorded quantities"
+      ],
+      "methods": [
+        "material inventory",
+        "paired quantity comparison"
+      ],
+      "frameworks_or_combinations": [
+        "cradle-to-site life cycle assessment"
+      ],
+      "tools": [
+        "preconstruction budget",
+        "site consumption data"
+      ],
+      "signals": [
+        "missing coverage",
+        "later version"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1430Z-O04",
+      "source_id": "S20261221T1430Z-S04",
+      "locator": "Abstract, quantity and time coverage results",
+      "evidence_kind": "project process and data-source audit",
+      "observation": "Only 11% of modeled carbon came from elements whose quantities were sourced from the building model; the rest relied on drawings or scattered sources. Product-specific declarations supplied factors for 20% of calculated carbon. Carbon was finalized later than the iterative cost estimates; covered scope accounted for 55% of estimated cost.",
+      "interpretation": "A model is not necessarily the authoritative source for all quantities, and two breakdowns with different scope cannot always be joined at a decision point.",
+      "limits": "Denominators are shares of carbon or estimated cost, not fractions of materials; single case and no verified evaluation of recommendations.",
+      "context": "Practical Challenges in Assessing Embodied Carbon and Cost Trade-offs in the Design Phase",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design workflow research",
+        "environmental assessment"
+      ],
+      "activities": [
+        "quantity takeoff and cost linkage"
+      ],
+      "methods": [
+        "source and timing audit"
+      ],
+      "frameworks_or_combinations": [
+        "embodied-carbon and cost comparison"
+      ],
+      "tools": [
+        "BIM quantities",
+        "drawings",
+        "product declarations"
+      ],
+      "signals": [
+        "handoff friction",
+        "data coverage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1430Z-O05",
+      "source_id": "S20261221T1430Z-S05",
+      "locator": "Seymour project section",
+      "evidence_kind": "practitioner account of a stopped project",
+      "observation": "The authors describe an early targeted analysis of materials in the nine-storey Vancouver scheme. It identified lower-impact mix options, but the project stopped before the whole-building assessment; later reductions did not take place.",
+      "interpretation": "Preserve a useful evaluated alternative without counting it as a decision implemented or tonnes of reduction delivered.",
+      "limits": "No completed whole-building assessment, construction or delivered savings for Seymour.",
+      "context": "Cost-Neutral Embodied Carbon Reduction Strategies for Residential and Commercial Buildings",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design workflow research",
+        "environmental assessment"
+      ],
+      "activities": [
+        "early scoping and cancellation"
+      ],
+      "methods": [
+        "scenario comparison",
+        "practitioner case documentation"
+      ],
+      "frameworks_or_combinations": [
+        "targeted life cycle comparison"
+      ],
+      "tools": [
+        "carbon calculation",
+        "cost and supply checks"
+      ],
+      "signals": [
+        "abandoned project",
+        "proposed reduction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a public versioned procurement substitution with the original factor, accepted substitute, and as-delivered quantities linked. Rotate away from building design for the next domain."
+}
