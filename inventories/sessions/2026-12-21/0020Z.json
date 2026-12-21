@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0020Z",
+  "scheduled_for": "2026-12-21T00:20:00Z",
+  "recorded_at": "2026-12-21T00:21:59.884Z",
+  "note_path": "rounds/ongoing/2026-12-21/0020Z.md",
+  "status": "evidence",
+  "question": "Emergent after venue-first browsing: what evidence does a textile damage investigator need to distinguish appearance from cause, who asks for a study, and what happens when the evidence cannot establish responsibility?",
+  "queries": [
+    "France magazine professionnels pressing blanchisserie réparation retouche enquête praticiens 2025 2026 entretien métiers",
+    "Québec organismes collectifs actualités témoignages bénévoles atelier réparation vélo radio locale 2026",
+    "Brasil associações profissionais revista reportagem cooperativa trabalhadoras lavanderia serviço trabalho diário 2025 2026",
+    "CTTN IREN bilan 2025 articles endommagés entretien origine pressing analyse réclamation textile bilan 2024 ETN tissu",
+    "site:cttn-iren.com articles endommagés entretien pressing analyse responsabilité 2025 2024 professionnels rapport",
+    "pressing expertise textile CTTN rapport dommage irrécupérable défaut étiquette étude réclamation laboratoire décision médiateur France pressing bilan",
+    "France pressing réclamation analyse textile CTTN pressing cas imperméable responsabilité étiquette DGCCRF médiateur étude",
+    "\"24/0619\" pressing tapis \"5 juillet 2024\" cour décisions justice",
+    "\"85-15.779\" pressing blouse soie étude technique cour cassation legifrance",
+    "site:cttn-iren.com/pdf \"Analyses d’articles endommagés à l’entretien en 2025\" dossiers",
+    "pressing CTTN \"analyse\" condamnation pressing site:courdecassation.fr textile rapport pressing",
+    "\"robe de mariée\" \"pressing\" \"15 mai 2025\" Montpellier courdecassation",
+    "\"le tribunal\" \"les dégradations\" \"qualité de la fabrication\" robe mariée 15 mai 2025 pressing justice",
+    "site:courdecassation.fr \"24/01741\" couette pressing Chartres",
+    "médiateur pressing blanchisserie rapport annuel cas textile analyse étude technique pressing rapport médiateur FFPB"
+  ],
+  "screened": [
+    {
+      "candidate": "Entretien Textile trade magazine archive",
+      "url": "https://www.entretien-textile.fr/archives-magazine",
+      "reason": "First venue locator; recent issue indexes alone do not substantiate industry practice."
+    },
+    {
+      "candidate": "Québec community bike programming",
+      "url": "https://www.lacyclerie.ca/programmation",
+      "reason": "Exploratory venue; not pursued after pivot to trade forensics."
+    },
+    {
+      "candidate": "Brazilian sewer cooperative story",
+      "url": "https://diariogaucho.clicrbs.com.br/dia-a-dia/noticia/2026/07/e-mais-que-um-trabalho-e-um-compromisso-com-a-vida-como-costureiras-mudaram-a-realidade-de-bairro-em-porto-alegre-cmr84tuea02lo015toide8m16.html",
+      "reason": "Different possible venue for later exploration, not part of this diagnostic trail."
+    },
+    {
+      "candidate": "CTTN 2025 case summary index",
+      "url": "https://www.cttn-iren.com/formation-blanchisserie/revue/",
+      "reason": "2026 issue index identifies article, but full recent report remained inaccessible from index and exact search. Used older accessible primary series."
+    },
+    {
+      "candidate": "Paris carpet case 24/0619",
+      "url": "https://www.inc-conso.fr/content/les-teinturiers-et-pressings",
+      "reason": "Only consumer summary found for that case; not used as a decision record."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0020Z-S01",
+      "key": "https://www.cttn-iren.com/pdf/bilan-des-dossiers-accidents-en-2024-699.pdf",
+      "url": "https://www.cttn-iren.com/pdf/bilan-des-dossiers-accidents-en-2024-699.pdf",
+      "title": "CTTN analysis of textiles damaged during care in 2024",
+      "type": "case-series report",
+      "reporter_role": "CTTN textile damage lab",
+      "published": "Jan–Feb 2025 issue; 2024 cases",
+      "accessed": "2026-12-21",
+      "scope_read": "Intake, attribution, labelling and treatment scope sections",
+      "access_limit": "Selected disputed or diagnostic requests, not a population survey.",
+      "evidence_chain": "cttn-textile-damage-case-series",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0020Z-S02",
+      "key": "https://www.cttn-iren.com/pdf/revue-etn-n320-2024-642.pdf",
+      "url": "https://www.cttn-iren.com/pdf/revue-etn-n320-2024-642.pdf",
+      "title": "CTTN analysis of textiles damaged during care in 2023",
+      "type": "earlier case-series report",
+      "reporter_role": "CTTN textile damage lab",
+      "published": "2024 issue; 2023 cases",
+      "accessed": "2026-12-21",
+      "scope_read": "Pages 4–6, source of requests, methods and responsibility categories",
+      "access_limit": "Same service reporting chain; differences may be case mix rather than changes in incident frequency.",
+      "evidence_chain": "cttn-textile-damage-case-series",
+      "related_ids": [
+        "S20261221T0020Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0020Z-S03",
+      "key": "https://www.cttn-iren.com/pdf/revue-etn-n325-2024-658.pdf",
+      "url": "https://www.cttn-iren.com/pdf/revue-etn-n325-2024-658.pdf",
+      "title": "CTTN case cards: damaged textiles, ETN 325",
+      "type": "primary technical case notes",
+      "reporter_role": "CTTN textile analysts",
+      "published": "Nov–Dec 2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Pages 8–11, distinct garment, curtain and comparison examples",
+      "access_limit": "Summarized analyst findings; not repair records or settlements.",
+      "evidence_chain": "cttn-textile-case-cards-325",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0020Z-S04",
+      "key": "https://www.cttn-iren.com/prestations/textile-degrade/",
+      "url": "https://www.cttn-iren.com/prestations/textile-degrade/",
+      "title": "CTTN laboratory: examination of damaged textiles",
+      "type": "service and cost disclosure",
+      "reporter_role": "CTTN Studies of Damaged Articles laboratory",
+      "published": "2026 tariff page",
+      "accessed": "2026-12-21",
+      "scope_read": "Categories, reports included, shipping and site role",
+      "access_limit": "Advertised price is not actual uptake or payer identity.",
+      "evidence_chain": "cttn-textile-damage-service",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0020Z-S05",
+      "key": "https://www.ffpb.fr/accompagner-les-adherents/espace-consommateur/",
+      "url": "https://www.ffpb.fr/accompagner-les-adherents/espace-consommateur/",
+      "title": "FFPB consumer space: record and claim workflow",
+      "type": "industry workflow description",
+      "reporter_role": "French dry-cleaning and laundry federation",
+      "published": "page © 2024; accessed 2026",
+      "accessed": "2026-12-21",
+      "scope_read": "Handling routes, written reservations, stated federation role",
+      "access_limit": "Sector guidance, no verified outcome, legal advice or baseline rate inferred.",
+      "evidence_chain": "ffpb-complaints-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0020Z-S06",
+      "key": "https://www.doctrine.fr/d/TJ/Montpellier/2025/TJP4C22156DAB2ECF4E7173",
+      "url": "https://www.doctrine.fr/d/TJ/Montpellier/2025/TJP4C22156DAB2ECF4E7173",
+      "title": "Montpellier trial court, 24/01351",
+      "type": "primary ruling reproduced by legal publisher",
+      "reporter_role": "Tribunal judiciaire de Montpellier",
+      "published": "2025-05-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Full judgment proof section and disposition; matched official index by number",
+      "access_limit": "French official rendering required JavaScript. Reproduction used the judgment body, not the AI-generated summary.",
+      "evidence_chain": "montpellier-textile-case-24-01351",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0020Z-S07",
+      "key": "https://www.doctrine.fr/d/CASS/1987/CASSPDF0B363B284CBDC88B57",
+      "url": "https://www.doctrine.fr/d/CASS/1987/CASSPDF0B363B284CBDC88B57",
+      "title": "Cour de cassation, 85-15.779",
+      "type": "primary judgment reproduced by legal publisher",
+      "reporter_role": "Cour de cassation, first civil chamber",
+      "published": "1987-03-24",
+      "accessed": "2026-12-21",
+      "scope_read": "Original full text and disposition; matched official catalog identifiers",
+      "access_limit": "Original study and remand result not read; private identities not retained.",
+      "evidence_chain": "cass-textile-case-85-15779",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0020Z-S08",
+      "key": "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/2019-08/Conv1558_LUMIEAU_3.1.d%20Coiffure.pdf",
+      "url": "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/2019-08/Conv1558_LUMIEAU_3.1.d%20Coiffure.pdf",
+      "title": "LUMIEAU-Stra trade sampling and methods report",
+      "type": "primary applied research report",
+      "reporter_role": "LUMIEAU-Stra study teams, hosted by French biodiversity office",
+      "published": "public report hosted in 2019 archive",
+      "accessed": "2026-12-21",
+      "scope_read": "Trade selection and definition of methods around printed pp.14–15",
+      "access_limit": "Decision about a separate monitoring project, not general safety or legal claims.",
+      "evidence_chain": "lumieau-trade-sampling-decision",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0020Z-O01",
+      "source_id": "S20261221T0020Z-S01",
+      "locator": "Articles, request origin and technical attribution tables",
+      "evidence_kind": "service intake and technical coding",
+      "observation": "Of 105 analyzed articles, 81 were submitted by professionals, 11 by insurers, 10 by consumers, and three by cleaning material/product manufacturers. The lab notes that asking for analysis depends on price or emotional value and that shops may settle known faults without requesting analysis. It reports 19.8% with shared or unclear attribution.",
+      "interpretation": "The submission route is part of the denominator. Silent settlements and people who did not commission analysis are invisible to the series.",
+      "limits": "Reported motivations and share of submitted cases, not the underlying frequency of defects or liability. Rounded listed attribution groups do not exhaust the table total.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "case-series research"
+      ],
+      "activities": [
+        "triaging requests",
+        "classifying causes"
+      ],
+      "methods": [
+        "artifact analysis",
+        "administrative intake tally"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "lab dossier"
+      ],
+      "signals": [
+        "selected intake",
+        "ambiguous attribution"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0020Z-O02",
+      "source_id": "S20261221T0020Z-S02",
+      "locator": "Request and technical responsibility tables",
+      "evidence_kind": "operator research findings",
+      "observation": "The earlier report gives 92 items: 61 submitted by professionals and 23 by consumers. It describes combining visual and chemical evidence, the treatment record and submitted information, and explicitly notes that a physical cause can be known without reasonable attribution to a party.",
+      "interpretation": "Document first-person claims and artifact findings as distinct inputs, including which baseline evidence was available.",
+      "limits": "Comparing counts with 2024 does not isolate a cause for any change in submissions.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "case-series research"
+      ],
+      "activities": [
+        "examining objects",
+        "annual reporting"
+      ],
+      "methods": [
+        "visual testing",
+        "process history"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "case review report"
+      ],
+      "signals": [
+        "uncertain actor",
+        "yearly mix"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0020Z-O03",
+      "source_id": "S20261221T0020Z-S03",
+      "locator": "Wedding dresses and curtains, pp.8–11",
+      "evidence_kind": "technical observations and alternative explanations",
+      "observation": "One silk dress had a probable change in finish but no reference fabric to judge its reported colour change, and the analyst attributed tears to wear based on appearance and position. A different dress showed estimated shrinkage using the lining as a reference, but cleaning conditions were only a possible cause. In one curtain case, examinations attributed weakness to light exposure that became visible after handling.",
+      "interpretation": "One artifact may support different confidence for distinct damage claims. The stage at which a problem appears is not necessarily when it was caused.",
+      "limits": "Different objects, not linked to the court decisions; no access to the full claimant dossier, baseline measurements or remedies.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "technical case analysis"
+      ],
+      "activities": [
+        "case comparison",
+        "material inspection"
+      ],
+      "methods": [
+        "reference comparison",
+        "rival diagnosis"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "condition photos",
+        "item label",
+        "internal lining reference"
+      ],
+      "signals": [
+        "missing baseline",
+        "qualified diagnosis"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0020Z-O04",
+      "source_id": "S20261221T0020Z-S04",
+      "locator": "2026 laboratory service section",
+      "evidence_kind": "documented access condition",
+      "observation": "An article can be sent for technical analysis with a report included. Published 2026 textile and apparel analysis is €127.20 including tax, and shipment is separately priced; several categories require a quote.",
+      "interpretation": "A numeric price barrier provides a concrete check on how claims might be filtered before a study starts.",
+      "limits": "No evidence that a specific omitted case was deterred by the fee, and no turnaround verified.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "research service operations"
+      ],
+      "activities": [
+        "commissioning examinations",
+        "routing physical items"
+      ],
+      "methods": [
+        "service-document review"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "physical sample",
+        "technical report"
+      ],
+      "signals": [
+        "potential price barrier",
+        "not observed abandonment"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0020Z-O05",
+      "source_id": "S20261221T0020Z-S05",
+      "locator": "Consumer information and Bon à savoir",
+      "evidence_kind": "documented stakeholder roles",
+      "observation": "The trade body describes documenting discernible risks on the deposit ticket and points to direct settlement or insurance as separate outcomes. It says it does not intervene in individual relationships between operators and customers.",
+      "interpretation": "Capture the baseline and its author at the handoff; do not assume the professional body is the decision maker or custodian of case outcomes.",
+      "limits": "No systematic evidence of how often anyone wrote a reservation, who reads it or whether paying the claim followed.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "practice guidance"
+      ],
+      "activities": [
+        "initial intake",
+        "routing claims"
+      ],
+      "methods": [
+        "workflow documentation"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "deposit ticket",
+        "insurer claim"
+      ],
+      "signals": [
+        "different custodians",
+        "workflow assumption"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0020Z-O06",
+      "source_id": "S20261221T0020Z-S06",
+      "locator": "Sur la preuve; disposition",
+      "evidence_kind": "documented decision and unresolved cause",
+      "observation": "The court could not tell whether seam damage was due to construction or cleaning. It noted no expert examination, no demonstrated dates for the pictures and no reservation at pickup; the claim was dismissed.",
+      "interpretation": "A final procedural outcome is compatible with unresolved technical causation. An undated image can be evidence of current condition without fixing timing.",
+      "limits": "Does not establish that cleaning was definitively not involved; not legal advice or a representative verdict.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "decision record analysis"
+      ],
+      "activities": [
+        "reviewing evidence",
+        "decision review"
+      ],
+      "methods": [
+        "provenance and date verification"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "case decision",
+        "intake and photo evidence"
+      ],
+      "signals": [
+        "absence of expertise",
+        "no confirmed cause"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0020Z-O07",
+      "source_id": "S20261221T0020Z-S07",
+      "locator": "First ground and final disposition",
+      "evidence_kind": "recorded use of a study on appeal",
+      "observation": "A cleaner invoked a study that reportedly found damage not visible even to a specialist at intake and proposed prior treatment by the customer. The higher court quashed the lower ruling framed as a result obligation and referred the dispute back.",
+      "interpretation": "The study was brought into deliberation; the recipient's action was remand, not certification of the study’s technical mechanism.",
+      "limits": "The reproduced decision reports the party’s argument and procedural reasoning. It does not show a final ruling after remand.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "decision record analysis"
+      ],
+      "activities": [
+        "receiving an expert study",
+        "review and remand"
+      ],
+      "methods": [
+        "judgment comparison"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "court record",
+        "study cited by a party"
+      ],
+      "signals": [
+        "study used in argument",
+        "no final technical validation"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0020Z-O08",
+      "source_id": "S20261221T0020Z-S08",
+      "locator": "Trade selection and rationale",
+      "evidence_kind": "documented decision not to collect",
+      "observation": "A local study shortlisted dry-cleaning shops but did not take them into its next sampling phase. It cited overlapping research already started by CTTN and water agencies, few relevant locally available shops using the process under study, and a comparison with another trade’s expected flows.",
+      "interpretation": "A missing sector can reflect explicit duplication avoidance and feasibility, rather than irrelevance. Record where previous work remains discoverable.",
+      "limits": "Does not verify outcomes of the third-party studies or extrapolate local availability beyond that period.",
+      "context": "French textile care, laboratory referrals and evidence handoffs",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "applied environmental study"
+      ],
+      "activities": [
+        "defining sample",
+        "declining duplicative work"
+      ],
+      "methods": [
+        "trade scoping",
+        "feasibility screening"
+      ],
+      "frameworks_or_combinations": [
+        "diagnostic case comparison"
+      ],
+      "tools": [
+        "sampling protocol"
+      ],
+      "signals": [
+        "documented abandoned collection",
+        "eligibility limits"
+      ],
+      "technology_maturity": "documented practice",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a laboratory case matched to an actual shop intake redesign, settlement or repeated service outcome; seek garment claims abandoned before referral from the owner’s perspective."
+}
