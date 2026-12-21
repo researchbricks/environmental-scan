@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2100Z",
+  "scheduled_for": "2026-12-21T21:00:00Z",
+  "recorded_at": "2026-12-21T21:01:27.929Z",
+  "note_path": "rounds/ongoing/2026-12-21/2100Z.md",
+  "status": "evidence",
+  "question": "Can a dated register entry be matched to the changed article and an older or distributed copy, and which of these remain unknown?",
+  "queries": [
+    "newsroom corrections link changed headline original updated public record article fact checking correction study readers notice online newsroom version experimental corpus primary",
+    "journalisme corrections versions article erreurs mise à jour étude médiateur rédaction lecteurs analyse corrections article média étude",
+    "Appelman Hettinga 2021 corrections credibility audiences notice actual news correction correction size experiment primary correcting the record journalism",
+    "News in Motion quantitative incremental news updates Flemish Walgrave Vandenberghe research ugent repository 2262976"
+  ],
+  "screened": [
+    {
+      "candidate": "Timmerman et al. Flemish increment study",
+      "reason": "Already registered as S20261220T1840Z-S01; no new observation credited.",
+      "url": "https://github.com/researchbricks/environmental-scan/blob/main/rounds/ongoing/2026-12-20/1840Z.md"
+    },
+    {
+      "candidate": "Appelman and Hettinga placement study",
+      "reason": "Publisher blocked reader; held for future accessible full text."
+    },
+    {
+      "candidate": "Older AFP article versions",
+      "reason": "No successful earlier snapshot compared; preserve uncertainty about exact old value."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2100Z-S01",
+      "key": "doi:10.1145/3485447.3512219",
+      "url": "https://www.securitee.org/files/scripta_volant_www2022.pdf",
+      "title": "Verba Volant, Scripta Volant: Understanding Post-publication Title Changes in News Outlets",
+      "type": "research proceedings",
+      "reporter_role": "Xingzhi Guo, Brian Kondracki, Nick Nikiforakis and Steven Skiena",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, headline corpus, category coverage and conclusion",
+      "access_limit": "Not a recipient-belief study; edit categories use a model and a hand-developed taxonomy",
+      "evidence_chain": "guo-postpublication-headlines-2022",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2100Z-S02",
+      "key": "url:https://factcheck.afp.com/corrections",
+      "url": "https://factcheck.afp.com/corrections",
+      "title": "AFP Fact Check corrections register",
+      "type": "public corrections register",
+      "reporter_role": "Agence France-Presse Fact Check team",
+      "published": "rolling register",
+      "accessed": "2026-12-21",
+      "scope_read": "Selected dated entries and link corresponding to June 12, 2024",
+      "access_limit": "No independent proof of completeness or redistribution",
+      "evidence_chain": "afp-produce-date-correction",
+      "related_ids": [
+        "S20261221T2100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T2100Z-S03",
+      "key": "url:https://factcheck.afp.com/doc.afp.com.9E89TH",
+      "url": "https://factcheck.afp.com/doc.afp.com.9E89TH",
+      "title": "AFP Fact Check: corrected reference date in produce labeling article",
+      "type": "publication with correction notice",
+      "reporter_role": "Marisha Goldhamer and AFP Fact Check",
+      "published": "2021 article; 2024-06-12 correction",
+      "accessed": "2026-12-21",
+      "scope_read": "Visible date, body locator and correction note on the live article",
+      "access_limit": "Initial wrong date not recovered; no independent matching of older snapshots",
+      "evidence_chain": "afp-produce-date-correction",
+      "related_ids": [
+        "S20261221T2100Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T2100Z-S04",
+      "key": "url:https://cdjm.org/rectification-des-erreurs-les-bonnes-pratiques",
+      "url": "https://cdjm.org/rectification-des-erreurs-les-bonnes-pratiques/",
+      "title": "Rectification des erreurs : les bonnes pratiques",
+      "type": "professional council guide",
+      "reporter_role": "Conseil de déontologie journalistique et de médiation",
+      "published": "2021-05-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Principles and severity-based case distinctions",
+      "access_limit": "Illustrative examples are fictional; no compliance sample or independent reader test",
+      "evidence_chain": "cdjm-correction-practice-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2100Z-S05",
+      "key": "url:https://rjionline.org/news/memory-holes-and-permanent-errors-part-4",
+      "url": "https://rjionline.org/news/memory-holes-and-permanent-errors-part-4/",
+      "title": "Memory holes and permanent errors: Part 4",
+      "type": "archival research report",
+      "reporter_role": "Tamar Wilner, Reynolds Journalism Institute",
+      "published": "2017-05-25",
+      "accessed": "2026-12-21",
+      "scope_read": "Appendix case interviews and analysis of newsroom-to-vendor copies",
+      "access_limit": "No matching database receipt logs or current practice verified",
+      "evidence_chain": "wilner-news-preservation-2017",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2100Z-O01",
+      "source_id": "S20261221T2100Z-S01",
+      "locator": "Abstract, headline corpus, category coverage and conclusion",
+      "evidence_kind": "reported finding or practice",
+      "observation": "Tracking roughly 411,000 articles yielded over 41,000 altered-headline pairs and about 7.5% of articles with a captured headline edit. Some articles generated multiple changes. The authors distinguish paraphrase and other types, and discuss stale platform copies.",
+      "interpretation": "Measure page identities and edit events separately. A title pair does not establish journalistic intent, which version a reader saw or that any belief was corrected.",
+      "limits": "Periodic observation and selected outlets and months constrain coverage; category estimates do not verify individual intent or reception.",
+      "context": "Newsroom corrections and cross-copy evidence preservation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational news corpus"
+      ],
+      "activities": [
+        "capturing title revisions"
+      ],
+      "methods": [
+        "snapshot and change classification"
+      ],
+      "frameworks_or_combinations": [
+        "article monitoring plus taxonomy"
+      ],
+      "tools": [
+        "headline snapshot corpus"
+      ],
+      "signals": [
+        "edited pair versus article"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2100Z-O02",
+      "source_id": "S20261221T2100Z-S02",
+      "locator": "Selected dated entries and link corresponding to June 12, 2024",
+      "evidence_kind": "observed artifact",
+      "observation": "A dated register entry specifies which paragraph's reference date was changed and links to the article. Other entries separately describe changes to headings, metadata or body text.",
+      "interpretation": "A correction index can preserve the repair route across a body link and a changed locator.",
+      "limits": "Published entries are not all edits and don't enumerate prior recipients or archived partner copies.",
+      "context": "Newsroom corrections and cross-copy evidence preservation",
+      "regions": [
+        "France",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public newsroom artifact"
+      ],
+      "activities": [
+        "indexing corrections"
+      ],
+      "methods": [
+        "register-to-article cross-check"
+      ],
+      "frameworks_or_combinations": [
+        "dated log plus target URL"
+      ],
+      "tools": [
+        "AFP Fact Check register"
+      ],
+      "signals": [
+        "explicit locator for change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T2100Z-O03",
+      "source_id": "S20261221T2100Z-S03",
+      "locator": "Visible date, body locator and correction note on the live article",
+      "evidence_kind": "observed artifact",
+      "observation": "The live article preserves its original publication date and later update date, a current reference date in its body, and a dated note specifying the paragraph affected. The note says that the date was corrected but does not state the old value.",
+      "interpretation": "An alert can confirm the existence and location of a change without making an exact old/new diff reconstructable.",
+      "limits": "Live text and public register are the same newsroom chain. Not an audience-impact or historical-source audit.",
+      "context": "Newsroom corrections and cross-copy evidence preservation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "direct artifact verification"
+      ],
+      "activities": [
+        "checking revised article"
+      ],
+      "methods": [
+        "paired register and current article read"
+      ],
+      "frameworks_or_combinations": [
+        "publication metadata plus local note"
+      ],
+      "tools": [
+        "AFP article and corrections index"
+      ],
+      "signals": [
+        "old value remains missing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2100Z-O04",
+      "source_id": "S20261221T2100Z-S04",
+      "locator": "Principles and severity-based case distinctions",
+      "evidence_kind": "reported finding or practice",
+      "observation": "The French council separates minor substitutions from material inaccuracies, and distinguishes changed online items from fixed editions. It proposes addressing multiple publication routes rather than only modifying an article's copy.",
+      "interpretation": "The obligation described by a guide is not evidence that a team followed it. Different transport formats can require different later verification.",
+      "limits": "Practice proposal after newsroom dialogue, not quantified evidence of trust gain.",
+      "context": "Newsroom corrections and cross-copy evidence preservation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "professional guidance"
+      ],
+      "activities": [
+        "classifying severity and update format"
+      ],
+      "methods": [
+        "methods and artifact review"
+      ],
+      "frameworks_or_combinations": [
+        "issue type by publication channel"
+      ],
+      "tools": [
+        "editorial correction guide"
+      ],
+      "signals": [
+        "channel-specific follow-through"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T2100Z-O05",
+      "source_id": "S20261221T2100Z-S05",
+      "locator": "Appendix case interviews and analysis of newsroom-to-vendor copies",
+      "evidence_kind": "reported finding or practice",
+      "observation": "The interviewed New York Times standards editor said factual corrections are appended and corrected text also sent to external databases. The case account distinguishes significant changes that receive an editor's note from many other article updates.",
+      "interpretation": "A publisher sending a corrected copy is distinct from a distributor replacing it. The canonical newsroom URL cannot prove subscriber-facing state elsewhere.",
+      "limits": "Interview-based historical account; mentioned practice is not a verified property of the current newsroom or all providers.",
+      "context": "Newsroom corrections and cross-copy evidence preservation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative archival research"
+      ],
+      "activities": [
+        "tracing correction handoffs"
+      ],
+      "methods": [
+        "case interviews"
+      ],
+      "frameworks_or_combinations": [
+        "newsroom practice and archive workflows"
+      ],
+      "tools": [
+        "publisher archive and database vendors"
+      ],
+      "signals": [
+        "send versus downstream receipt"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek changes with a dated archived before/after text pair, a separate downstream feed version and evidence of receipt by an already exposed group, with confidential data left out."
+}
