@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0530Z",
+  "scheduled_for": "2026-12-21T05:30:00Z",
+  "recorded_at": "2026-12-21T05:31:58.540Z",
+  "note_path": "rounds/ongoing/2026-12-21/0530Z.md",
+  "status": "evidence",
+  "question": "What do paired rainfall observations reveal about the different meanings of no measurement, a measured zero, instrument disagreement, and a change to the eventual research result?",
+  "queries": [
+    "volunteer weather observer transition manual rain gauges automated parallel observations NOAA Environment Canada continuity missed observations volunteer station comparison report",
+    "weather observations volunteer paper logs duplicate automatic records hydrology manual rain gauge low cost observer parallel gauge retention citizen science evaluation volunteer",
+    "station bénévoles observateurs météo manuels mesure pluie automatisation comparaison réseau volontaire observations pluie rétention études",
+    "Quiahua volunteer rain observation Mexico Enrique data retention compensation follow-up citizen science 316",
+    "parallel manual automatic precipitation gauges observer NOAA move missing record rain gauge reproducibility historical network report rain monitoring volunteer low cost quality data comparison",
+    "site:cocorahs.org observer retire stations 20 years multi day report zero missed days replacing observer precipitation station",
+    "site:weather.gov cooperative observer retirement replaced station long continuous manual automated same gauge record rainfall",
+    "site:metoffice.gov.uk volunteer rainfall observer 40 years handover gauge archived days manual station"
+  ],
+  "screened": [
+    {
+      "candidate": "CoCoRaHS network history (BAMS)",
+      "url": "https://journals.ametsoc.org/doi/full/10.1175/BAMS-D-14-00213.1",
+      "reason": "Search snippets established related network context; direct lookup insufficient for full review, and its 2002 comparison is described as unpublished. Not treated as independent field validation."
+    },
+    {
+      "candidate": "Copernicus alternate index pages",
+      "reason": "Same papers; prefer stable DOI keys, not separate sources."
+    },
+    {
+      "candidate": "Retirement/handover searches for volunteer station replacement",
+      "reason": "No verified paired before/after station replacement in the inspected sources; kept as a gap."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0530Z-S01",
+      "key": "doi:10.5334/cstp.316",
+      "url": "https://reference-global.com/article/10.5334/cstp.316?tab=article",
+      "title": "Quiahua, the First Citizen Science Rainfall Monitoring Network in Mexico",
+      "type": "research article",
+      "reporter_role": "Xoco A. Shinbrot et al., citizen-science and hydrologic project evaluators",
+      "published": "2020-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods: training, data collection, gauges and validation; survey response, Table 4, missingness decomposition and Figures 3–4",
+      "access_limit": "Small regional project with support and paired instruments; model usefulness is not verification of policy changes or of independent ongoing operation.",
+      "evidence_chain": "quiahua-mexico-rainfall-citizen-science",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0530Z-S02",
+      "key": "doi:10.5194/hess-29-4585-2025",
+      "url": "https://hess.copernicus.org/articles/29/4585/2025/hess-29-4585-2025.html",
+      "title": "Evaluation of high-intensity rainfall observations from personal weather stations in the Netherlands",
+      "type": "research article",
+      "reporter_role": "N. Rombeek et al., rainfall measurement researchers",
+      "published": "2025-09-24",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract and introduction on sensor handling, spatiotemporal error and reference choice",
+      "access_limit": "Context-specific observed intervals, study's adjustment and maxima; no broader performance guarantee or evidence of routine adoption in real-time decisions.",
+      "evidence_chain": "rombeek-netherlands-personal-rain-gauges",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0530Z-S03",
+      "key": "doi:10.5194/amt-18-3229-2025",
+      "url": "https://amt.copernicus.org/articles/18/3229/2025/index.html",
+      "title": "Adaptation of RainGaugeQC algorithms for quality control of rain gauge data from professional and non-professional measurement networks",
+      "type": "research article",
+      "reporter_role": "Katarzyna Ośródka et al., Poland's operational precipitation quality-control researchers",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, §4.5 examples and §5 conclusions; operational status distinguished from network expansion plans",
+      "access_limit": "Manual daily references are a comparison point, not ground truth at every location or for all time intervals; case outcomes are not national effectiveness rates.",
+      "evidence_chain": "osrodka-poland-raingaugeqc-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0530Z-S04",
+      "key": "url:https://media.cocorahs.org/docs/Hoosier0224.pdf",
+      "url": "https://media.cocorahs.org/docs/Hoosier0224.pdf",
+      "title": "The Hoosier Observer, February 2024",
+      "type": "volunteer network operational newsletter",
+      "reporter_role": "Indiana CoCoRaHS coordinators and Steve Hilberg, network contributor",
+      "published": "2024-02",
+      "accessed": "2026-12-21",
+      "scope_read": "January report table, report editing and multi-day troubleshooting, 'When You Have Nothing to Report' and inactive station handling",
+      "access_limit": "Operator newsletter, not independently audited completeness; described reactivation/editor help not a confirmed count of resolved cases.",
+      "evidence_chain": "cocorahs-indiana-hoosier-monthly-reporting",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0530Z-O01",
+      "source_id": "S20261221T0530Z-S01",
+      "locator": "Methods, workshop and local data handling",
+      "evidence_kind": "documented collection workflow",
+      "observation": "Of 16 trained volunteers, 12 participated throughout the study at nine locations. At three locations two volunteers covered one site. Technicians made monthly visits to collect forms and download the paired automatic gauge and manually entered the handwritten observations into Excel.",
+      "interpretation": "A volunteer sensor network includes ongoing paid or technical support, manual transfer and paired roles; people retained and stations active are separate units.",
+      "limits": "Local watersheds and study period only. No person-day counterfactual for dropping technical support.",
+      "context": "Quiahua in Veracruz area, volunteer–technician partnership",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "citizen science",
+        "field validation"
+      ],
+      "activities": [
+        "training",
+        "measurements",
+        "manual data transfer"
+      ],
+      "methods": [
+        "paired gauges",
+        "daily forms",
+        "monthly rounds"
+      ],
+      "frameworks_or_combinations": [
+        "community monitoring plus collocated comparison"
+      ],
+      "tools": [
+        "manual rain gauge",
+        "automatic rain gauge",
+        "Excel"
+      ],
+      "signals": [
+        "existing solution",
+        "maintenance need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0530Z-O02",
+      "source_id": "S20261221T0530Z-S01",
+      "locator": "Results, Table 4 and paired error decomposition",
+      "evidence_kind": "measured comparison",
+      "observation": "Researchers report 5,083 volunteer observations over 621 study days; on average 91% of days per monitoring series. Relative to the automatic comparator, the volunteer data underestimated average rainfall by about 12%. The decomposition set absent manual amounts to zero only to estimate a missing-reading contribution; that is distinct from real dry-day zeros.",
+      "interpretation": "A derived error for unobserved values needs provenance; suppressing the distinction would turn a modeling convention into a false observation.",
+      "limits": "Automatic comparator itself is an instrument, not error-free; published 29% missing versus 71% observed-day contribution describes this specific calculation, not missing-at-random.",
+      "context": "Paired site observations with pronounced wet season",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "measurement comparison"
+      ],
+      "activities": [
+        "missingness assessment",
+        "validation"
+      ],
+      "methods": [
+        "paired readings",
+        "season stratification"
+      ],
+      "frameworks_or_combinations": [
+        "comparison plus error decomposition"
+      ],
+      "tools": [
+        "rain gauges",
+        "field logs"
+      ],
+      "signals": [
+        "measurement limit",
+        "provenance need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0530Z-O03",
+      "source_id": "S20261221T0530Z-S01",
+      "locator": "Results, Figures 3–4 and hydrologic modeling methods",
+      "evidence_kind": "model comparison",
+      "observation": "Mapped precipitation using either of the new datasets with national stations differed substantially from using only national sites. The volunteer-input and automatic-input patterns showed broad similarities but had lower volunteer amounts in some central areas, and changes in simulated baseflow were not proportional to rainfall changes.",
+      "interpretation": "A less accurate local observation may improve coverage relative to no local observation; evaluate the effect on the end task separately from per-record disagreement.",
+      "limits": "Interpolation approaches differed for sparse national-only arm versus combined inputs; simulated baseflow is not measured policy impact.",
+      "context": "Regional hydrology and evaluation of a conservation program",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "hydrologic modeling"
+      ],
+      "activities": [
+        "interpolation",
+        "sensitivity check"
+      ],
+      "methods": [
+        "contrasting datasets",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [
+        "field comparison plus downstream modeling"
+      ],
+      "tools": [
+        "ArcGIS",
+        "SWAT"
+      ],
+      "signals": [
+        "coverage benefit",
+        "decision-evidence gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0530Z-O04",
+      "source_id": "S20261221T0530Z-S02",
+      "locator": "Abstract and introduction, sampling versus instrument explanation",
+      "evidence_kind": "comparative measurement finding",
+      "observation": "Authors describe widespread detection up to roughly 30 mm per hour, but not the most intense events in their comparison. With spatial adjustments and a study-specific bias correction they report about −5% bias at one-hour intervals and almost zero at three hours or longer. They say storm localization likely explains some misses, not just device limitations.",
+      "interpretation": "A known station nearby is not proof of observing the event itself; corrections and performance labels need time bins and sample coverage.",
+      "limits": "Group bias is not a guarantee of accuracy at an individual station or in an extreme event; no direct operational decisions verified.",
+      "context": "Dutch personal-weather station network against dedicated stations",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "environmental measurement validation"
+      ],
+      "activities": [
+        "instrument comparison",
+        "aggregation",
+        "calibration"
+      ],
+      "methods": [
+        "spatial adjustment",
+        "relative bias analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "personal weather stations",
+        "dedicated gauges"
+      ],
+      "signals": [
+        "coverage benefit",
+        "uncertainty"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0530Z-O05",
+      "source_id": "S20261221T0530Z-S03",
+      "locator": "§4.5 and §5, case examples",
+      "evidence_kind": "production-adjacent comparison",
+      "observation": "In one storm, adding nonprofessional inputs moved an estimate at a reference station with 46.8 mm from 37.8 to 47.1 mm, but at another with 23.3 mm shifted it from 24.2 to 31.0 mm. The authors identify estimates that got worse as well as examples that improved after incorporation.",
+      "interpretation": "Record beneficial and adverse effects of the same additional evidence in different locations, not just net improvement.",
+      "limits": "Case study of multi-source estimates judged against independent manual daily gauges; these numbers are not a performance benchmark for other networks.",
+      "context": "Polish hydrometeorological service",
+      "regions": [
+        "Poland"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "operational method evaluation"
+      ],
+      "activities": [
+        "validating combined estimates",
+        "counterexample checking"
+      ],
+      "methods": [
+        "paired estimates",
+        "independent references",
+        "spatial case analysis"
+      ],
+      "frameworks_or_combinations": [
+        "quality control plus validation"
+      ],
+      "tools": [
+        "RainGaugeQC",
+        "RainGRS",
+        "manual gauges"
+      ],
+      "signals": [
+        "counterexample",
+        "existing solution"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0530Z-O06",
+      "source_id": "S20261221T0530Z-S04",
+      "locator": "January stats and 'When You Have Nothing to Report'",
+      "evidence_kind": "operator report and guidance",
+      "observation": "Indiana coordinators report 467 observers submitting at least a report for January, of whom 299 had no missing reports. They caution that some people had entered zero after being unable to measure snow, and advise distinguishing a known zero from a missed measurement or a subsequent multi-day report.",
+      "interpretation": "An active station count conceals a different completeness denominator. A blank is useful evidence of a collection gap and should not be coerced into a value.",
+      "limits": "Newsletter snapshot and operator descriptions; no rate or independent audit of misentered zeroes.",
+      "context": "Volunteer weather reporting and coordinator review",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "network operations"
+      ],
+      "activities": [
+        "monitoring completeness",
+        "data review"
+      ],
+      "methods": [
+        "activity tally",
+        "operator case reports"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "online form",
+        "volunteer gauge"
+      ],
+      "signals": [
+        "missingness pitfall",
+        "operational workaround"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0530Z-O07",
+      "source_id": "S20261221T0530Z-S04",
+      "locator": "Reporting and reactivation sections",
+      "evidence_kind": "operator guidance",
+      "observation": "The coordinator requests that people notify them about records entered as all NA so they can be removed from the database, suggests web editing when mobile entry causes trouble, and describes reactivating a station after a gap through staff contact.",
+      "interpretation": "Correction and reactivation routes reveal labor around standardized reporting; replacing a missing record should not silently change the original reason.",
+      "limits": "Instructions as published, not evidence that a specific report was deleted or a particular station came back online.",
+      "context": "Volunteer network support and administrative correction",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "network operations"
+      ],
+      "activities": [
+        "record correction",
+        "station reactivation"
+      ],
+      "methods": [
+        "operator troubleshooting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "mobile app",
+        "web form",
+        "email"
+      ],
+      "signals": [
+        "workaround",
+        "support need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek one dated station handover (site change, instrument replacement or observer change) with simultaneous old/new records and an operator correction log, showing whether the resulting break was retained or harmonized."
+}
