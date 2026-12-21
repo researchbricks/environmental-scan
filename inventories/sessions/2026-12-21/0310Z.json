@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0310Z",
+  "scheduled_for": "2026-12-21T03:10:00Z",
+  "recorded_at": "2026-12-21T03:11:25.510Z",
+  "note_path": "rounds/ongoing/2026-12-21/0310Z.md",
+  "status": "evidence",
+  "question": "Starting with Francophone technical heritage associations and practitioner outlets, the emerging trail was how volunteer cataloguing, selective digitisation and interpretation reach actual recipients without erasing unverified operational or rights status.",
+  "queries": [
+    "forum restaurateurs patrimoine technique association collection informatique ancienne comptes rendus archives",
+    "digital preservation small museum practitioner blog association vintage computing oral history community archives field notes",
+    "site:forum.museumscomputer.org.uk collections documentation practitioner",
+    "association musée informatique ancienne restauration comptes rendus Aconit MO5 Silicium inventaire",
+    "association preservation computing museum blog Bell Labs computer restoration CHM vintage records",
+    "site:aconit.org patrimoine restauration collection inventaire actualités",
+    "site:aconit.org droits inventaire doublons restauration échec choix prototypes Aconit",
+    "Silicium forum collection inventaire don restauration archive documentation usage ACONIT Grenoble inventaire étude",
+    "\"Tedimage38\" \"ACONIT\" archives association fichiers récupération exposition",
+    "\"Musée grenoblois des sciences médicales\" DBAconit inventaire base musée",
+    "site:computerhistory.org \"Hidden No More\" DEC archives requests processed collection volunteers"
+  ],
+  "screened": [
+    {
+      "candidate": "Early ACONIT bulletin and Destins d’objets collective history",
+      "reason": "Useful historical locators; retained the later association history for overlap, not extra corroboration."
+    },
+    {
+      "candidate": "Echosciences Disqus replies",
+      "reason": "Reader displays a JavaScript placeholder; no discussion text verified."
+    },
+    {
+      "candidate": "Silicium and MO5",
+      "reason": "Parallel venue leads, not counted here; association reach and forum activity were not verified together."
+    },
+    {
+      "candidate": "Tedimage38 file-level reuse",
+      "reason": "Recipient confirms wider partnership but did not find a matching public statement or a documented downstream use for individually recovered files."
+    },
+    {
+      "candidate": "Museum computing oral histories",
+      "reason": "Parallel English venue browsed for context; retained the CHM processing case as contrasting-depth comparator."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0310Z-S01",
+      "url": "https://www.echosciences-grenoble.fr/articles/aconit-pstc-histoire-de-la-gestion-d-une-collection-d-informatique-version-2022",
+      "key": "url:https://www.echosciences-grenoble.fr/articles/aconit-pstc-histoire-de-la-gestion-d-une-collection-d-informatique-version-2022",
+      "title": "ACONIT-PSTC : Histoire de la gestion d’une collection d’informatique (version 2022)",
+      "type": "association practitioner history",
+      "reporter_role": "ACONIT collection team recounting its own records, constraints and partnerships",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Move and re-inventory, PATSTEC alignment, inventory/acquisitions, partnerships and selective triage; comment body unavailable",
+      "access_limit": "Retrospective and institution-authored; reported transfer, selected volumes and a pending report do not independently establish later outcomes.",
+      "evidence_chain": "aconit-db-collection-history",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0310Z-S02",
+      "url": "https://www.echosciences-grenoble.fr/articles/aconit-pstc-mise-en-place-d-un-projet-d-archivage-logiciel-au-sein-de-la-collection-de-l-aconit",
+      "key": "url:https://www.echosciences-grenoble.fr/articles/aconit-pstc-mise-en-place-d-un-projet-d-archivage-logiciel-au-sein-de-la-collection-de-l-aconit",
+      "title": "ACONIT-PSTC : Mise en place d’un projet d’archivage logiciel",
+      "type": "project practitioner report",
+      "reporter_role": "ACONIT volunteers and collection manager documenting their pilot",
+      "published": "2022-01-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Project scope, inventory and preservation outputs, provisional conclusion",
+      "access_limit": "Supplier-side pilot account. No independent execution check of the collection or later completion; Disqus replies not readable.",
+      "evidence_chain": "aconit-software-archiving-pilot-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0310Z-S03",
+      "url": "https://db.aconit.org/dbaconit/consulter.php?db=0&idcollection=163",
+      "key": "url:https://db.aconit.org/dbaconit/consulter.php?db=0&idcollection=163",
+      "title": "DBAconit entry 163: micro-ordinateur MO5",
+      "type": "live catalogue record",
+      "reporter_role": "Association's public collection catalogue authoring team",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Public summary: item identity, state, reported operation, and description",
+      "access_limit": "Accessible snapshot of one item; inventoried status does not prove a new condition test.",
+      "evidence_chain": "aconit-db-collection-history",
+      "related_ids": [
+        "S20261221T0310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0310Z-S04",
+      "url": "https://musee-sciences-medicales.fr/collections/",
+      "key": "url:https://musee-sciences-medicales.fr/collections/",
+      "title": "Les collections du Musée grenoblois des Sciences médicales",
+      "type": "recipient collection page",
+      "reporter_role": "Medical museum's own public site",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Collections and first-party public inventory link",
+      "access_limit": "Identifies the inventory service in public; no evidence here of a staff inventory audit, individual barcode use or search hit-rate.",
+      "evidence_chain": "aconit-db-collection-history",
+      "related_ids": [
+        "S20261221T0310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0310Z-S05",
+      "url": "https://www.tedimage38.org/10-ans-de-tedimage38-une-retrospective/",
+      "key": "url:https://www.tedimage38.org/10-ans-de-tedimage38-une-retrospective/",
+      "title": "10 ans de Tedimage38, une rétrospective",
+      "type": "association participant retrospective",
+      "reporter_role": "Industrial heritage volunteers recounting inventory, exhibitions and interviews",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "Preliminaries, association formation, cession and activities, first exhibition and causeries",
+      "access_limit": "Participant account links some archival materials. Dates of agreement and later count not used as current totals; links not all inspected.",
+      "evidence_chain": "tedimage38-heritage-practice",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0310Z-S06",
+      "url": "https://www.echosciences-grenoble.fr/articles/le-patrimoine-scientifique-et-technique-contemporain-pstc-en-action-voyage-dans-la-genealogie-du-smartphone",
+      "key": "url:https://www.echosciences-grenoble.fr/articles/le-patrimoine-scientifique-et-technique-contemporain-pstc-en-action-voyage-dans-la-genealogie-du-smartphone",
+      "title": "Voyage dans la généalogie du smartphone",
+      "type": "exhibition practitioner account",
+      "reporter_role": "Tedimage38's Jean-Luc Berger describing the exhibition team's choices",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Origin of collecting, exhibition narrative, models and resource links",
+      "access_limit": "Producer account of models and presentation; no visitor learning outcome, rights audit or evidence restored computer files were used.",
+      "evidence_chain": "tedimage38-heritage-practice",
+      "related_ids": [
+        "S20261221T0310Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0310Z-S07",
+      "url": "https://computerhistory.org/blog/hidden-no-more-chms-archives-processing-project-wraps-up/",
+      "key": "url:https://computerhistory.org/blog/hidden-no-more-chms-archives-processing-project-wraps-up/",
+      "title": "Hidden No More: CHM’s Archives Processing Project Wraps Up",
+      "type": "archivist completion report",
+      "reporter_role": "Computer History Museum senior archives manager Sara Lott reporting grant work",
+      "published": "2017-08-14",
+      "accessed": "2026-12-21",
+      "scope_read": "Project aims, staffing, backlog, DEC scope and published finding aids",
+      "access_limit": "Institutional output account. Processing level, finding aids and cataloguing do not imply all objects digitized or independently accessed.",
+      "evidence_chain": "chm-app-2015-2017",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0310Z-O01",
+      "source_id": "S20261221T0310Z-S01",
+      "locator": "PATSTEC alignment and 2005 move",
+      "evidence_kind": "reported practice",
+      "observation": "ACONIT adjusted its catalogue for a national inventory while preserving local distinctions among machines, documents and software. Moving large equipment exposed it for marking and photography that had been difficult in the previous arrangement.",
+      "interpretation": "An organizational and physical intervention altered what the team could record; harmonisation did not require eliminating its local data model.",
+      "limits": "Participant account, without an item-level before/after study.",
+      "context": "Grenoble volunteer technical collections and regional partner museum",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "cataloguing"
+      ],
+      "methods": [
+        "physical inventory"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [
+        "inventory catalogue"
+      ],
+      "signals": [
+        "workaround",
+        "local specificity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0310Z-O02",
+      "source_id": "S20261221T0310Z-S01",
+      "locator": "Inventory, partnerships and selective triage",
+      "evidence_kind": "reported practice",
+      "observation": "The association applied a revised acquisition protocol from 2005 as volunteers worked through donated and pre-database stock. The medical museum's workbook records were converted into its own database. ACONIT says a 20-page stakeholder report on collection selection was awaiting use at publication.",
+      "interpretation": "The same team had known successful handoff and still-pending use, with different recipients and artifacts.",
+      "limits": "No evidence that the pending report was rejected or later used, nor a confirmed retained/delisted proportion.",
+      "context": "Grenoble volunteer technical collections and regional partner museum",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "decision-making"
+      ],
+      "methods": [
+        "acquisition triage and retrospective"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [
+        "inventory catalogue"
+      ],
+      "signals": [
+        "existing solution",
+        "unverified downstream use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0310Z-O03",
+      "source_id": "S20261221T0310Z-S02",
+      "locator": "Scope and December 2021 test",
+      "evidence_kind": "pilot report",
+      "observation": "The volunteers report producing archival copies from about ten trial media and recovering old files for Tedimage38. They linked digital copies to existing inventory numbers and noted remaining barriers involving compatible use contexts and imperfect media.",
+      "interpretation": "Capture, representation, intelligibility and ordinary reuse are distinctly verifiable stages.",
+      "limits": "Full production run was planned. The recipient's use of the recovered files and any distribution rights were not established.",
+      "context": "Grenoble volunteer technical collections and regional partner museum",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "preservation"
+      ],
+      "methods": [
+        "bounded trial"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [
+        "inventory catalogue"
+      ],
+      "signals": [
+        "reported success",
+        "remaining barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0310Z-O04",
+      "source_id": "S20261221T0310Z-S03",
+      "locator": "Public item state and operation fields",
+      "evidence_kind": "direct interface observation",
+      "observation": "The public MO5 record labels the ensemble complete and of medium condition but leaves operation unknown. The technical description and associated media fields do not convert the unknown into an operating result.",
+      "interpretation": "Existing catalogues can encode uncertainty without hiding richer item context.",
+      "limits": "One accessible record, not a usability or physical test.",
+      "context": "Grenoble volunteer technical collections and regional partner museum",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "documentation"
+      ],
+      "methods": [
+        "catalogue inspection"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [
+        "inventory catalogue"
+      ],
+      "signals": [
+        "existing solution",
+        "explicit unknown"
+      ],
+      "technology_maturity": "public implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0310Z-O05",
+      "source_id": "S20261221T0310Z-S04",
+      "locator": "Collections links and description",
+      "evidence_kind": "direct interface observation",
+      "observation": "The medical museum links from its own collection navigation to a public ACONIT-based inventory and also publishes curated entry routes by collection type.",
+      "interpretation": "Recipient-side evidence of a maintained public entry point is stronger than a provider handover claim alone, though not proof ordinary recipients retrieved an item.",
+      "limits": "Public catalogue route only; internal workflow or usage frequency not verified.",
+      "context": "Grenoble volunteer technical collections and regional partner museum",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "handoff"
+      ],
+      "methods": [
+        "recipient publication inspection"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [
+        "inventory catalogue"
+      ],
+      "signals": [
+        "existing solution",
+        "public access"
+      ],
+      "technology_maturity": "public implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0310Z-O06",
+      "source_id": "S20261221T0310Z-S05",
+      "locator": "Preliminaries, cession and national inventory",
+      "evidence_kind": "reported practice",
+      "observation": "Employees informally put discontinued examples aside; a one-day inventory opened 18 pallets and invited curators. The association records a signed 2011 cession covering the inventoried products. Around twenty representative products had been entered at its 2021 retrospective.",
+      "interpretation": "Saving, inventorying, title transfer and selecting for a public catalogue are fundamentally different events.",
+      "limits": "Cession as reported is not authority over every associated file or recorded testimony; no complete item-level records checked.",
+      "context": "Industrial alumni's heritage association in Isère",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "collection"
+      ],
+      "methods": [
+        "physical inventory and custody history"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [],
+      "signals": [
+        "reported transfer",
+        "selective coverage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0310Z-O07",
+      "source_id": "S20261221T0310Z-S05",
+      "locator": "Early activities and causeries",
+      "evidence_kind": "reported practice",
+      "observation": "The association credits a 2013 interview for the basis of its medical-radiology exhibition. Staff and retirees worked on inventory days in 2014, generating product focus notes and national register entries; it set up fortnightly work sessions.",
+      "interpretation": "Oral knowledge supported interpretation while ordinary recurring volunteer meetings made continued documentation possible.",
+      "limits": "Retrospective credits; no complete interview transcript, contributor agreement or matched input-output list inspected.",
+      "context": "Industrial alumni's heritage association in Isère",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "interpretation"
+      ],
+      "methods": [
+        "oral history and object-centred discussion"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [],
+      "signals": [
+        "reported reuse",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0310Z-O08",
+      "source_id": "S20261221T0310Z-S06",
+      "locator": "Narrative choice, three discovery demonstrations and links",
+      "evidence_kind": "reported exhibition workflow",
+      "observation": "The exhibit team described moving beyond objects, captions and videos alone by selecting three historical discoveries and building live educational models. It links the catalogue separately from the demonstrations and the online tour.",
+      "interpretation": "A replica is an interpretive device, distinct from an original artifact, catalogue entry or recorded presentation.",
+      "limits": "A maker account reports what was built, not whether visitors learnt or whether recovered legacy files were used.",
+      "context": "Industrial alumni's heritage association in Isère",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "communication"
+      ],
+      "methods": [
+        "model-building and curated demonstration"
+      ],
+      "frameworks_or_combinations": [
+        "collection stewardship"
+      ],
+      "tools": [],
+      "signals": [
+        "method combination",
+        "reported adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0310Z-O09",
+      "source_id": "S20261221T0310Z-S07",
+      "locator": "Completion, staffing and finding aids",
+      "evidence_kind": "programme completion account",
+      "observation": "CHM reports two full-time archivists and nine part-time volunteers spent about two and a half years minimally processing 26 collections of roughly 1,944 linear feet, about 40% of its 2014 backlog. The museum made finding aids available; the DEC component alone took 14 months and over 5,000 hours.",
+      "interpretation": "A deliberately limited level of description can improve discoverability for a large backlog without waiting for exhaustive item cataloguing.",
+      "limits": "Institutional quantities and delivered finding aids, no claims of all-item digitisation or observed external use.",
+      "context": "Large US computing heritage archive",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "historical",
+        "applied"
+      ],
+      "activities": [
+        "documentation"
+      ],
+      "methods": [
+        "minimal archival processing"
+      ],
+      "frameworks_or_combinations": [
+        "minimal processing"
+      ],
+      "tools": [
+        "finding aids"
+      ],
+      "signals": [
+        "existing solution",
+        "scope trade-off"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Follow a recipient's published finding aid, labelled exhibit or researcher work back to a named transferred object and distinguish display rights, technical access and actual reuse."
+}
