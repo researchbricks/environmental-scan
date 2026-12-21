@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0410Z",
+  "scheduled_for": "2026-12-21T04:10:00Z",
+  "recorded_at": "2026-12-21T04:11:43.030Z",
+  "note_path": "rounds/ongoing/2026-12-21/0410Z.md",
+  "status": "evidence",
+  "question": "How do researchers and local makers distinguish formal performance, low-friction use, stated preference, actual sale and subsequent retention when testing smallholder farm tools?",
+  "queries": [
+    "farmer participatory ergonomics field testing women farmers wheel hoe implement rejected modifications follow-up adoption agricultural extension case participatory evaluation",
+    "farmer participatory machinery prototype design users rejected seed planter tool trials women adaptation research extension adoption Africa",
+    "herramientas agrícolas agricultores evaluación participativa prototipo adopción deshierbe trabajo agricultores ensayo mejora extensión",
+    "\"Redesigning Agricultural Hand Tools in Western Kenya\" full PDF \"Sino\" DOI",
+    "\"Tools for Women’s Empowerment\" forage chopper Uganda dissertation repository download",
+    "\"Wheeled toolcarriers\" rejected Starkey animal traction farming impact evaluation field methods toolcarrier"
+  ],
+  "screened": [
+    {
+      "candidate": "Gambian publisher, CDC deposit and university record",
+      "reason": "Same trial. Used full CDC copy and DOI from matching metadata; not counted as separate evidence."
+    },
+    {
+      "candidate": "Ugandan forage chopper thesis",
+      "reason": "Repository and DOI open failed; unverified secondary copy not relied upon."
+    },
+    {
+      "candidate": "Indian wheel-hoe study",
+      "reason": "Abstract only in this round; no detailed claims from it."
+    },
+    {
+      "candidate": "Organisations' generic adoption advice",
+      "reason": "Did not treat recommendations or rollout aspirations as observed outcomes."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0410Z-S01",
+      "key": "doi:10.1016/j.apergo.2010.12.002",
+      "url": "https://stacks.cdc.gov/view/cdc/225399/cdc_225399_DS1.pdf",
+      "title": "Evaluation of long- and short-handled hand hoes for land preparation in The Gambia",
+      "type": "mixed-methods field test",
+      "reporter_role": "Vanderwal and Gambian/US research collaborators",
+      "published": "2011",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, field outcomes, individual follow-up and focus groups, Tables 4–6 and discussion",
+      "access_limit": "48 farmers in a limited setting; the variants also differed in other ways and post-trial use was self-reported.",
+      "evidence_chain": "gambia-vanderwal-hoes-2008-09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0410Z-S02",
+      "key": "url:https://itidjournal.org/index.php/itid/article/download/1731/1731-5363-1-PB.pdf",
+      "url": "https://itidjournal.org/index.php/itid/article/download/1731/1731-5363-1-PB.pdf",
+      "title": "Redesigning Agricultural Hand Tools in Western Kenya",
+      "type": "participatory design case study",
+      "reporter_role": "Wyche, Olson and Karanu, researchers working with field assistant, farmers and local makers",
+      "published": "2019",
+      "accessed": "2026-12-21",
+      "scope_read": "Understand, ideate, prototype, evaluate, analysis and sales/limitations passages",
+      "access_limit": "NGO-network groups; evaluation survey at group level with short wear-in, reported sales only.",
+      "evidence_chain": "kenya-wyche-jua-kali-tools",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0410Z-S03",
+      "key": "url:https://www.ssatp.org/sites/default/files/publication/SSATPWP56.pdf",
+      "url": "https://www.ssatp.org/sites/default/files/publication/SSATPWP56.pdf",
+      "title": "Local Transport Solutions: People, Paradoxes and Progress",
+      "type": "retrospective case review",
+      "reporter_role": "Paul Starkey reviewing field equipment projects and referring to his earlier work",
+      "published": "2001-05",
+      "accessed": "2026-12-21",
+      "scope_read": "Box on wheeled toolcarriers and surrounding discussion, printed pp.50–51",
+      "access_limit": "Author's historical cross-country synthesis; no individual sales ledger or systematic representativeness check.",
+      "evidence_chain": "starkey-wheeled-toolcarriers-review",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0410Z-S04",
+      "key": "url:https://www.suaire.sua.ac.tz/bitstream/123456789/1784/1/chove01.pdf",
+      "url": "https://www.suaire.sua.ac.tz/bitstream/123456789/1784/1/chove01.pdf",
+      "title": "CTI/ICRISAT/SUA Year Four Final Project Report, groundnut technology appendix",
+      "type": "project report",
+      "reporter_role": "Project engineering, research and extension partners reporting to funder",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Appendix A, baseline, stages of mechanical testing and research/station versus field indicators",
+      "access_limit": "Project report; these sections are not a longitudinal adoption check. Older project dates not inferred from repository indexing.",
+      "evidence_chain": "cti-icrisat-sua-groundnut-tools",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0410Z-O01",
+      "source_id": "S20261221T0410Z-S01",
+      "locator": "Trial methods and timed results",
+      "evidence_kind": "mixed-method trial measurement",
+      "observation": "48 women used their traditional tool and one of the proposed tools in alternating conditions on matched plots; interview instruments were translated into Mandinka with local team input. Compared to the traditional method, the proposed long hoe took 22% less time and the proposed short hoe 20% more.",
+      "interpretation": "Hold the assigned task and measured outcome apart from social or whole-season preference.",
+      "limits": "Tool variants differed beyond handle length. Trial conditions, task and brief period do not model every farm or use.",
+      "context": "Women vegetable growers in The Gambia",
+      "regions": [
+        "The Gambia"
+      ],
+      "languages": [
+        "en",
+        "mnk"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "evaluation"
+      ],
+      "methods": [
+        "alternating timed field trial"
+      ],
+      "frameworks_or_combinations": [
+        "participatory design and evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "comparison baseline"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0410Z-O02",
+      "source_id": "S20261221T0410Z-S01",
+      "locator": "Two-month reinterview and discussion",
+      "evidence_kind": "reported behaviour and experience",
+      "observation": "At two months, 75% preferred the new short over the new long tool; 34 of 48 reported using the short version for at least 75% of preparation time and 25% reported no use of the long one. Focus groups cited versatility for weeding, availability, handling and prior breakage among considerations.",
+      "interpretation": "A seemingly slower choice can be reasonable for the broader job; interview use and measured task times should be recorded side by side.",
+      "limits": "Self-report rather than usage logs; separate preferences and use answers; no actual purchase denominator.",
+      "context": "Women vegetable growers in The Gambia",
+      "regions": [
+        "The Gambia"
+      ],
+      "languages": [
+        "en",
+        "mnk"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "follow-up"
+      ],
+      "methods": [
+        "follow-up interview and focus group"
+      ],
+      "frameworks_or_combinations": [
+        "participatory design and evaluation"
+      ],
+      "tools": [],
+      "signals": [
+        "reported non-use",
+        "broader job fit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0410Z-O03",
+      "source_id": "S20261221T0410Z-S02",
+      "locator": "Workshops and transfer to local makers",
+      "evidence_kind": "observed project method",
+      "observation": "Farmers sketched in groups before imported examples were revealed. Researchers asked for verbal permission to share the drawings; in a later visit five makers received sketches and example tools and produced 17 variants combining drawn ideas, material constraints and maker decisions.",
+      "interpretation": "Preserve separate contributor, sharing permission and interpretation stages; visual artefacts can guide rather than dictate fabrication.",
+      "limits": "Permission as reported for these sketches, not a transfer of unlimited rights or a measure of how much each contributor influenced the result.",
+      "context": "Farmer groups, NGO fieldworker and local craftspeople in Western Kenya",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "en",
+        "Luhya",
+        "sw"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "design handoff"
+      ],
+      "methods": [
+        "co-design sketches and staged demos"
+      ],
+      "frameworks_or_combinations": [
+        "participatory design and evaluation"
+      ],
+      "tools": [
+        "paper sketches"
+      ],
+      "signals": [
+        "documented permission",
+        "interpreted handoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0410Z-O04",
+      "source_id": "S20261221T0410Z-S02",
+      "locator": "Evaluation and analysis methods",
+      "evidence_kind": "reported field test",
+      "observation": "19 previously uninvolved groups with 233 farmers tested prototype samples, usually reviewing after a week. Orally administered surveys captured group responses, then separate return visits contributed observation and interviews from two groups. A translator rendered recordings into English for analysis.",
+      "interpretation": "Group-scale preference data, respondent membership and field observation are distinct evidential layers; local interpretation belongs in provenance.",
+      "limits": "Not 233 independent survey scores. Short trial, potential courtesy or novelty effects, and not a controlled performance evaluation.",
+      "context": "Farmer groups, NGO fieldworker and local craftspeople in Western Kenya",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "en",
+        "Luhya",
+        "sw"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "evaluation"
+      ],
+      "methods": [
+        "prototype trials and oral group survey"
+      ],
+      "frameworks_or_combinations": [
+        "participatory design and evaluation"
+      ],
+      "tools": [
+        "paper sketches"
+      ],
+      "signals": [
+        "metric boundary",
+        "method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0410Z-O05",
+      "source_id": "S20261221T0410Z-S02",
+      "locator": "Maker process, reported sales and field evaluations",
+      "evidence_kind": "reported purchase and alternative",
+      "observation": "The paper reports 19 forked tools and 12 stirrup weeders sold by makers by publication, alongside groups proposing pooled ownership of the more expensive wheel hoe or making their own handles for simpler purchases.",
+      "interpretation": "An actual sale report differs from suggested group sharing and from continued successful use; the latter could exist without ownership.",
+      "limits": "No buyer follow-up, transaction inspection or evidence the proposed purchase arrangements happened.",
+      "context": "Farmer groups, NGO fieldworker and local craftspeople in Western Kenya",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "en",
+        "Luhya",
+        "sw"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "adoption follow-up"
+      ],
+      "methods": [
+        "maker interviews and participant feedback"
+      ],
+      "frameworks_or_combinations": [
+        "participatory design and evaluation"
+      ],
+      "tools": [
+        "paper sketches"
+      ],
+      "signals": [
+        "reported sales",
+        "proposed workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0410Z-O06",
+      "source_id": "S20261221T0410Z-S03",
+      "locator": "Toolcarrier case and design/field contrast",
+      "evidence_kind": "historical retrospective",
+      "observation": "Station trials and favourable economic assumptions promoted multipurpose carriers. Starkey contrasts more than 10,000 built historically with negligible multi-year multipurpose use: the account says many lay unused or became carts, with cost and cumbersome switching among reasons.",
+      "interpretation": "Repurposing is not adoption of the original workflow. Favourable test reports can persist beyond their boundary; single-purpose tools are a relevant counterfactual.",
+      "limits": "Historical account from synthesis author, not comparable denominator to either hand-tool trial. No exact country-by-country retained-use rate.",
+      "context": "Historic intermediate rural transport and agriculture programmes",
+      "regions": [
+        "Sub-Saharan Africa",
+        "international"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "evaluation"
+      ],
+      "methods": [
+        "historical case review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported abandonment",
+        "repurposing"
+      ],
+      "technology_maturity": "historic deployment",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0410Z-O07",
+      "source_id": "S20261221T0410Z-S04",
+      "locator": "Appendix A baseline methods and preference ranking",
+      "evidence_kind": "field needs assessment",
+      "observation": "The programme pretested the survey in a Malawi study village, trained locally hired enumerators and used a questionnaire followed by focus groups with 248 households overall. It used perceived difficulty scores to identify multiple burdensome harvest and processing jobs before selecting devices.",
+      "interpretation": "Local practice and perceived work burden were evidence guiding the research boundary, not measured cycle-time rankings.",
+      "limits": "Purposive regions; survey and groups are part of the same evidence chain and not more independent households.",
+      "context": "Research and extension with smallholder producers",
+      "regions": [
+        "Malawi",
+        "Tanzania"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "scoping"
+      ],
+      "methods": [
+        "questionnaire pretest and follow-up groups"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "stopwatch"
+      ],
+      "signals": [
+        "participant priority",
+        "method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0410Z-O08",
+      "source_id": "S20261221T0410Z-S04",
+      "locator": "Appendix A comparison of station and field evidence",
+      "evidence_kind": "reported methods comparison",
+      "observation": "Project engineers moved from proof-of-concept to replicated stopwatch and output measurements on station, then field trials and qualitative evaluations where farmers assessed acceptable damage, operation and possible modifications. Some field capacity observations were discussion estimates rather than repeated quantitative tests.",
+      "interpretation": "A difference in evidence purpose is worth explicit metadata; the field work is not automatically a replication of station measurements.",
+      "limits": "Funded-project report; these sections do not show repeat voluntary use, measured market purchase, or independent downstream outcomes.",
+      "context": "Research and extension with smallholder producers",
+      "regions": [
+        "Malawi",
+        "Tanzania"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "evaluation"
+      ],
+      "methods": [
+        "staged on-station and farm trials"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "stopwatch"
+      ],
+      "signals": [
+        "measurement boundary",
+        "field context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Trace maintenance and repeat borrowing or use from users and providers for a dated batch of rural shared equipment, using a distinct setting or method rather than another initial tool trial."
+}
