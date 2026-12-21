@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1540Z",
+  "scheduled_for": "2026-12-21T15:40:00Z",
+  "recorded_at": "2026-12-21T15:41:48.726Z",
+  "note_path": "rounds/ongoing/2026-12-21/1540Z.md",
+  "status": "evidence",
+  "question": "How can an audit distinguish whether a peer-review request was seen, declined, reframed, or implemented, and who sees the reason?",
+  "queries": [
+    "peer review author response refused reviewer suggestions empirical open peer review revision study authors resisted comments role editor tracked changes",
+    "scientific peer review reviewer recommendations authors decline revise rebuttal empirical analysis open reports revisions reviewer requests coding journal",
+    "editorial peer review suggestions rejected yet paper accepted qualitative study author disagreement open peer review change content empirical",
+    "Impact of peer review on reports of randomised trials g4145 PMC",
+    "Transparency in peer review confidential comments PLOS 8629260",
+    "Rolling with the punches prescriptive emotion management DOI journal repository",
+    "Exploring the Reasons for Low Cataract Surgery Uptake Cameroon study JMIR published methods author response DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Stephen preprint/publication analysis",
+      "url": "https://doi.org/10.1007/s11192-022-04357-y",
+      "reason": "Already registered as S20261221T0700Z-S01; not counted again. This session adds a new corpus and distinguishes reviewer, author and editor roles."
+    },
+    {
+      "candidate": "Cameroon individual JMIRx reviewer report e38872",
+      "url": "https://xmed.jmir.org/2022/2/e38872",
+      "reason": "Public publisher link did not open; reviewer wording below comes from the author response's reproduced prompts, not another independently inspected receipt."
+    },
+    {
+      "candidate": "Interactive open-access publishing review",
+      "url": "https://acp.copernicus.org/articles/25/13903/2025/",
+      "reason": "Editor workflow form is a later comparator; instructions about process not counted as evidence of completion."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1540Z-S01",
+      "key": "doi:10.1136/bmj.g4145",
+      "url": "https://www.bmj.com/content/bmj/349/bmj.g4145.full.pdf",
+      "title": "Impact of peer review on reports of randomised trials published in open peer review journals: retrospective before and after study",
+      "type": "journal article",
+      "reporter_role": "Sally Hopewell and colleagues, trial-report auditors",
+      "published": "2014-07-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher PDF abstract and results, including the reviewer request and reporting impact comparison.",
+      "access_limit": "93 published trial reports from BMC-series journals in 2012. A review of reporting, not re-execution of trials or an estimate for rejected articles.",
+      "evidence_chain": "hopewell-bmc-trial-peer-review-2012",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1540Z-S02",
+      "key": "doi:10.1371/journal.pone.0260558",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260558",
+      "title": "Transparency in peer review: Exploring the content and tone of reviewers’ confidential comments to editors",
+      "type": "journal article",
+      "reporter_role": "O’Brien, Artino, Costello, Driessen and Maggio; several held editorial roles in site journal",
+      "published": "2021-11-29",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher methods and results for paired confidential and author-facing comments.",
+      "access_limit": "358 reviews of 168 new submissions to one health professions journal; alignment analysis focused on 86 reject recommendations. Document comparison does not show how editors weighed comments or why an author declined a revision.",
+      "evidence_chain": "obrien-pme-confidential-peer-review",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1540Z-S03",
+      "key": "doi:10.1080/14759551.2020.1837829",
+      "url": "https://www.academia.edu/82128663/Rolling_with_the_punches_receiving_peer_reviews_as_prescriptive_emotion_management",
+      "title": "Rolling with the punches: receiving peer reviews as prescriptive emotion management",
+      "type": "journal article",
+      "reporter_role": "Jo Brewis, insider researcher interviewing management and organization scholars",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "Accepted author manuscript methodology, interviews about appeals, and editorial handling.",
+      "access_limit": "12 purposively and conveniently recruited personal contacts at research-intensive universities. Selective accounts, not an incidence estimate or editor-side verification.",
+      "evidence_chain": "brewis-receiving-peer-reviews",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1540Z-S04",
+      "key": "doi:10.2196/38899",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10414451/",
+      "title": "Authors’ Response to Peer Reviews of Exploring the Reasons for Low Cataract Surgery Uptake Among Patients Detected in a Community Outreach Program in Cameroon",
+      "type": "published response letter",
+      "reporter_role": "Mathew Mbwogge and Henry Ebong Nkumbe, responding authors; letter reproduces referee prompts",
+      "published": "2022-06-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Full round-one and round-two response relevant to sample and revision visibility.",
+      "access_limit": "One accepted article; no original submission/track-change file checked. Source does not independently confirm whether the round-one attachment was visible to reviewers.",
+      "evidence_chain": "mbwogge-nkumbe-jmirx-cameroon-review",
+      "related_ids": [
+        "S20261221T1540Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T1540Z-S05",
+      "key": "doi:10.2196/35044",
+      "url": "https://xmed.jmir.org/2022/2/e35044",
+      "title": "Exploring the Reasons for Low Cataract Surgery Uptake Among Patients Detected in a Community Outreach Program in Cameroon: Focused Ethnographic Mixed Methods Study",
+      "type": "published article",
+      "reporter_role": "Mathew Mbwogge and Henry Ebong Nkumbe, study authors",
+      "published": "2022-06-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Final methods, discussion and conclusion; verified the link to the companion author reply and editorial timeline.",
+      "access_limit": "This verifies content in the published version only; additional details could predate review, no reanalysis. This entry is about editorial workflow, not clinical advice.",
+      "evidence_chain": "mbwogge-nkumbe-jmirx-cameroon-review",
+      "related_ids": [
+        "S20261221T1540Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1540Z-O01",
+      "source_id": "S20261221T1540Z-S01",
+      "locator": "Nature of changes requested; Tables 4–5",
+      "evidence_kind": "matched version and correspondence audit",
+      "observation": "Reviewers' requests were associated with reporting improvements but the auditors found 16 instances of no manuscript change despite a request, including ignored comments and replies confined to the response letter. They also counted 15 requested additional analyses whose unplanned status was not apparent in publication; two requests for changed or added analyses/outcomes were rejected as outside study purpose.",
+      "interpretation": "Documenting a refusal can be more methodologically appropriate than complying. Whether the reader can tell that an analysis was added after the protocol is a separate outcome.",
+      "limits": "93 published trial reports from BMC-series journals in 2012. A review of reporting, not re-execution of trials or an estimate for rejected articles.",
+      "context": "Impact of peer review on reports of randomised trials published in open peer review journals: retrospective before and after study",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "scholarly publishing"
+      ],
+      "activities": [
+        "auditing scientific reports"
+      ],
+      "methods": [
+        "before/after comparison",
+        "review-response coding"
+      ],
+      "frameworks_or_combinations": [
+        "CONSORT-based reporting audit"
+      ],
+      "tools": [
+        "version comparisons"
+      ],
+      "signals": [
+        "undisclosed analytic change",
+        "request declined"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1540Z-O02",
+      "source_id": "S20261221T1540Z-S02",
+      "locator": "Methods and Results, editor/comment alignment",
+      "evidence_kind": "paired content analysis of review records",
+      "observation": "176 of 358 reviews included an editor-only comment. In the 86 reject recommendations examined, the study reported largely overlapping substantive content and 91% tone alignment, with some additional material not relevant to the manuscript.",
+      "interpretation": "A private channel does not always contain contradictory content. Visibility, agreement, and editorial influence should not be inferred from the presence of the channel alone.",
+      "limits": "358 reviews of 168 new submissions to one health professions journal; alignment analysis focused on 86 reject recommendations. Document comparison does not show how editors weighed comments or why an author declined a revision.",
+      "context": "Transparency in peer review: Exploring the content and tone of reviewers’ confidential comments to editors",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "scholarly publishing"
+      ],
+      "activities": [
+        "analyzing decision channels"
+      ],
+      "methods": [
+        "conventional and directed content analysis",
+        "paired comparison"
+      ],
+      "frameworks_or_combinations": [
+        "single-blind peer review"
+      ],
+      "tools": [
+        "Editorial Manager exports"
+      ],
+      "signals": [
+        "audience distinction",
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1540Z-O03",
+      "source_id": "S20261221T1540Z-S03",
+      "locator": "Methodology; appeals and editor emotion work findings",
+      "evidence_kind": "qualitative interview account",
+      "observation": "Some authors said they moved on instead of challenging decisions because they feared antagonizing editors. Others described appeals where explicit procedural unfairness made an objection seem defensible, while editors described sometimes rewording or deleting harsh critiques. Participants disagreed about the desirability of a formal appeals procedure.",
+      "interpretation": "An empty response channel can mean deliberate withdrawal, not agreement. An editorially modified review may differ from what a reviewer supplied without making all modifications inappropriate.",
+      "limits": "12 purposively and conveniently recruited personal contacts at research-intensive universities. Selective accounts, not an incidence estimate or editor-side verification.",
+      "context": "Rolling with the punches: receiving peer reviews as prescriptive emotion management",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "scholarly publishing"
+      ],
+      "activities": [
+        "appealing, withdrawing and mediating review"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "thematic coding"
+      ],
+      "frameworks_or_combinations": [
+        "prescriptive emotion management"
+      ],
+      "tools": [
+        "NVivo"
+      ],
+      "signals": [
+        "withheld disagreement",
+        "editorial mediation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1540Z-O04",
+      "source_id": "S20261221T1540Z-S04",
+      "locator": "Round 1 Reviewer Q #7, Reviewer BJ #2; Round 2 Reviewer Q #1 and Reviewer BJ #1",
+      "evidence_kind": "first-person response with reproduced reviewer request",
+      "observation": "The authors declined to expand Results citing editorial pressure to shorten and defended interviewing people other than patients while adding context. In round two a reviewer said completion-only replies made changes unclear; the authors said they supplied a paired response and tracked version. They shortened the article but reported 7,329 words, not the reviewer target below 6,500–7,000.",
+      "interpretation": "Distinguish a reasoned rejection, partial compliance, a visibility problem, and an implementation claim. The editor's rationale is not independently known.",
+      "limits": "One accepted article; no original submission/track-change file checked. Source does not independently confirm whether the round-one attachment was visible to reviewers.",
+      "context": "Authors’ Response to Peer Reviews of Exploring the Reasons for Low Cataract Surgery Uptake Among Patients Detected in a Community Outreach Program in Cameroon",
+      "regions": [
+        "Cameroon"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "scholarly publishing"
+      ],
+      "activities": [
+        "responding to review",
+        "manuscript handover"
+      ],
+      "methods": [
+        "document tracing"
+      ],
+      "frameworks_or_combinations": [
+        "open peer review",
+        "point-by-point replies"
+      ],
+      "tools": [
+        "tracked changes"
+      ],
+      "signals": [
+        "editor constraint",
+        "partial compliance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1540Z-O05",
+      "source_id": "S20261221T1540Z-S05",
+      "locator": "Participants; Discussion/Conclusions; prepublication history",
+      "evidence_kind": "inspected publication endpoint",
+      "observation": "The accepted article embodies an integrated discussion/conclusion structure and explicitly discusses the influence of indirect subjects; its timeline confirms acceptance and its page links to the response. The final structure and argument can be inspected apart from the authors' explanation of which requests they followed.",
+      "interpretation": "The final artifact substantiates some outcomes of a negotiation without establishing how much was changed or whether the choice improved study quality.",
+      "limits": "This verifies content in the published version only; additional details could predate review, no reanalysis. This entry is about editorial workflow, not clinical advice.",
+      "context": "Exploring the Reasons for Low Cataract Surgery Uptake Among Patients Detected in a Community Outreach Program in Cameroon: Focused Ethnographic Mixed Methods Study",
+      "regions": [
+        "Cameroon"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research on research",
+        "scholarly publishing"
+      ],
+      "activities": [
+        "verifying final publication"
+      ],
+      "methods": [
+        "review correspondence and artifact cross-check"
+      ],
+      "frameworks_or_combinations": [
+        "matched process artifact"
+      ],
+      "tools": [],
+      "signals": [
+        "visible disposition",
+        "causal boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Shift to a non-academic inquiry practice. Keep the missing evidence class: who had the authority to resolve a disagreement, what they saw at decision time, and whether a trace survives for the person who first raised it."
+}
