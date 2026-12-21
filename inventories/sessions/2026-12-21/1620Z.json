@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1620Z",
+  "scheduled_for": "2026-12-21T16:20:00Z",
+  "recorded_at": "2026-12-21T16:21:28.028Z",
+  "note_path": "rounds/ongoing/2026-12-21/1620Z.md",
+  "status": "evidence",
+  "question": "How do odor-reporting studies distinguish sensation, absence of detection, inferred source and action by an institutional recipient?",
+  "queries": [
+    "citizen science odor diary complaint map community odor study compared field olfactometry intervention incomplete logs source municipal Spain OdourCollect",
+    "odour citizen science Smell Pittsburgh residents regulatory response complaints count no confirmation academic study odor map underreporting",
+    "olfactory research field odor diary smartphone Spain Netherlands citizen observation comparison days absence negative reports OdourCollect",
+    "The politics of airing grievances Togami Murphy doi Pittsburgh",
+    "Tackling Odour Issues Mapping for Change case refuse outcome 12 months no odours report",
+    "site:aroundealing.com Odours in Southall New officer appointed",
+    "site:ealing.gov.uk Southall odours OdourCollect specialist officer Ealing council monitoring"
+  ],
+  "screened": [
+    {
+      "candidate": "Generic OdourCollect product description",
+      "url": "https://scienceforchange.eu/en/project/odourcollect/",
+      "reason": "Not independent evidence of follow-through; used the site's pilot study and separate council documents instead."
+    },
+    {
+      "candidate": "Pittsburgh smell prediction study",
+      "url": "https://www.mdpi.com/2073-4433/15/6/731",
+      "reason": "Dataset overlaps with Smell Pittsburgh; direct results reader unavailable and model prediction is not evidence that an agency acted."
+    },
+    {
+      "candidate": "Ealing 2021 updated action plan",
+      "url": "https://www.ealing.gov.uk/download/downloads/id/16685/legal_advice_action_plan.pdf",
+      "reason": "Corroborates that data sharing was set up and reporting role existed, not an independent trial or a log of resolved cases."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1620Z-S01",
+      "key": "doi:10.1145/3369397",
+      "url": "https://yenchiah.me/file/smell-pgh-journal.pdf",
+      "title": "Smell Pittsburgh: Engaging Community Citizen Science for Air Quality",
+      "type": "journal article",
+      "reporter_role": "Yen-chia Hsu and colleagues, developer-investigators",
+      "published": "2020-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Author manuscript and CMU abstract; reporting interface, system design and agency delivery discussion.",
+      "access_limit": "Platform delivery and engagement evaluation, not receipt-by-receipt administrative handling or independent emissions verification.",
+      "evidence_chain": "smell-pittsburgh-reporting",
+      "related_ids": [
+        "S20261221T1620Z-S02",
+        "S20261221T1620Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T1620Z-S02",
+      "key": "url:https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/citizen_science_programs_at_environmental_agencies_case_studies.pdf",
+      "url": "https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/citizen_science_programs_at_environmental_agencies_case_studies.pdf",
+      "title": "Citizen Science Programs at Environmental Agencies: Case Studies",
+      "type": "government case report",
+      "reporter_role": "US EPA compiling environmental agency experiences, Pittsburgh example",
+      "published": "2020-10",
+      "accessed": "2026-12-21",
+      "scope_read": "Smell Pittsburgh case: project outcomes and barriers.",
+      "access_limit": "Snapshot, not current process. The cited top-reporter statistic comes from an underlying study and is not independently estimated here.",
+      "evidence_chain": "smell-pittsburgh-reporting",
+      "related_ids": [
+        "S20261221T1620Z-S01",
+        "S20261221T1620Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T1620Z-S03",
+      "key": "doi:10.1080/13549839.2023.2300961",
+      "url": "https://static1.squarespace.com/static/61747354593c762f6c3c9a64/t/66033b804caf1873f93b59bb/1711487872814/TogamiMurphy2024.pdf",
+      "title": "The politics of airing grievances: an analysis of air quality knowledge and ignorance in Pittsburgh",
+      "type": "journal article",
+      "reporter_role": "Chie Togami and Michael Warren Murphy, environmental sociology investigators",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Author-posted article, methods and pp. 450–452 on Board reporting and channel change.",
+      "access_limit": "20 advocacy interviews, observed meetings, document review and coded app reports. Observed reporting change does not prove all ingestion ceased or prove an institutional motive.",
+      "evidence_chain": "smell-pittsburgh-reporting",
+      "related_ids": [
+        "S20261221T1620Z-S01",
+        "S20261221T1620Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1620Z-S04",
+      "key": "doi:10.3303/cet2295021",
+      "url": "https://www.cetjournal.it/index.php/cet/article/view/CET2295021",
+      "title": "Validation of Citizen Observations to Assess the Odour Impact: the Barcelona Case Study of D-NOSES",
+      "type": "journal article",
+      "reporter_role": "Rosa Arias, Nora Salas Seoane, Johana Burbano and Miguel Hernández, pilot team",
+      "published": "2022-10-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher PDF §§3–4, plausibility checks and event rules.",
+      "access_limit": "Voluntary participation; 86 contributors and 600 observations. Reassignments are inferred from spatial/context cues, not measurements of each source. A blank time slot is not a negative report.",
+      "evidence_chain": "d-noses-barcelona-forum",
+      "related_ids": [
+        "S20261221T1620Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T1620Z-S05",
+      "key": "url:https://mappingforchange.org.uk/wp-content/uploads/2022/01/Tackling-Odour-Issues-UK-Case-Study-Brief.pdf",
+      "url": "https://mappingforchange.org.uk/wp-content/uploads/2022/01/Tackling-Odour-Issues-UK-Case-Study-Brief.pdf",
+      "title": "Using Citizen Science to Address Odour Concerns",
+      "type": "practitioner case report",
+      "reporter_role": "Mapping for Change, Southall/Hayes D-NOSES pilot coordinator",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Full pilot brief pp. 2–4, reporting table and outcomes; year taken from hosted publication path.",
+      "access_limit": "Self-selected reporting; 41 registered, 19 repeated at least three times, 487 observations. Reported action and resource targeting, not case-level closure or efficacy evaluation.",
+      "evidence_chain": "southall-hayes-d-noses-ealing",
+      "related_ids": [
+        "S20261221T1620Z-S04",
+        "S20261221T1620Z-S06"
+      ]
+    },
+    {
+      "id": "S20261221T1620Z-S06",
+      "key": "url:https://www.ealing.gov.uk/info/201283/our_neighbourhoods/2613/southall_gasworks/6",
+      "url": "https://www.ealing.gov.uk/info/201283/our_neighbourhoods/2613/southall_gasworks/6",
+      "title": "Southall Gasworks: Air quality concerns",
+      "type": "government public notice",
+      "reporter_role": "Ealing Council, recipient and operator of dedicated reporting routes",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "Direct page text and indexed query variant; both describe end of dedicated monitoring, differing in contact details.",
+      "access_limit": "No exact cessation date or case-level final dispositions established. Do not copy contact strings from the conflicting renders. Not a notice that the app itself ceased to work.",
+      "evidence_chain": "southall-hayes-d-noses-ealing",
+      "related_ids": [
+        "S20261221T1620Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1620Z-O01",
+      "source_id": "S20261221T1620Z-S01",
+      "locator": "System design, discussion of ACHD reporting, and evaluation scope",
+      "evidence_kind": "implemented reporting design and developer account",
+      "observation": "The platform's public map showed citizen reports alongside instrumentation data while the system separately forwarded records to the health department. Authors describe integrating the agency's feedback on forwarding all reports, rather than filtering by the citizen's rating.",
+      "interpretation": "A transmitted record, its public display and its institutional evaluation are distinct end states.",
+      "limits": "Platform delivery and engagement evaluation, not receipt-by-receipt administrative handling or independent emissions verification.",
+      "context": "Smell Pittsburgh: Engaging Community Citizen Science for Air Quality",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory environmental research",
+        "institutional evidence use"
+      ],
+      "activities": [
+        "collecting community observations"
+      ],
+      "methods": [
+        "participatory system design",
+        "usage analysis"
+      ],
+      "frameworks_or_combinations": [
+        "citizen science and public visualization"
+      ],
+      "tools": [
+        "Smell Pittsburgh"
+      ],
+      "signals": [
+        "successful transmission",
+        "unverified recipient use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1620Z-O02",
+      "source_id": "S20261221T1620Z-S02",
+      "locator": "Project outcomes and barriers",
+      "evidence_kind": "agency case account of operational workload",
+      "observation": "The case reports 8,570 submissions in 2017 and 18,337 in 2019, both including about 1,700 favorable ratings. It says normal complaint handling could not absorb volume, and incomplete location or qualitative entries sometimes required staff review; aggregate analysis was used instead.",
+      "interpretation": "A system can serve aggregation yet fail as a route to obtain individual response. Count reports separately from users and investigated incidents.",
+      "limits": "Snapshot, not current process. The cited top-reporter statistic comes from an underlying study and is not independently estimated here.",
+      "context": "Citizen Science Programs at Environmental Agencies: Case Studies",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory environmental research",
+        "institutional evidence use"
+      ],
+      "activities": [
+        "triaging observations"
+      ],
+      "methods": [
+        "case study",
+        "report aggregation"
+      ],
+      "frameworks_or_combinations": [
+        "institutional program evaluation"
+      ],
+      "tools": [
+        "interactive map"
+      ],
+      "signals": [
+        "staff capacity limit",
+        "incomplete fields"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1620Z-O03",
+      "source_id": "S20261221T1620Z-S03",
+      "locator": "Methods; transition in Board reporting, p. 451",
+      "evidence_kind": "ethnography and observed recipient change",
+      "observation": "The authors describe app reports being included in Board meeting totals in September 2018–May 2019, then not included in July 2019 when the official encouraged hotline and webform submission. One staffer doubted report integrity, whereas researchers found few apparently insincere comments; the two judgments used no matched reference standard.",
+      "interpretation": "Document what stopped: inclusion in the reported totals and the direction toward other routes, not necessarily every receipt or use. Distinguish workload and credibility explanations from the authors’ political interpretation.",
+      "limits": "20 advocacy interviews, observed meetings, document review and coded app reports. Observed reporting change does not prove all ingestion ceased or prove an institutional motive.",
+      "context": "The politics of airing grievances: an analysis of air quality knowledge and ignorance in Pittsburgh",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory environmental research",
+        "institutional evidence use"
+      ],
+      "activities": [
+        "tracing organizational receipt and reporting"
+      ],
+      "methods": [
+        "meeting observation",
+        "interviews",
+        "content coding"
+      ],
+      "frameworks_or_combinations": [
+        "environmental sociology with multiple evidence streams"
+      ],
+      "tools": [
+        "public meeting records"
+      ],
+      "signals": [
+        "documented channel change",
+        "conflicting interpretations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1620Z-O04",
+      "source_id": "S20261221T1620Z-S04",
+      "locator": "Results: odor episodes and relabeling; conclusion",
+      "evidence_kind": "project analysis of citizen observations",
+      "observation": "The Barcelona team grouped reports from at least two people about the same odor type in a three-hour window: 38 episodes on 33 of 483 days. About 14% of reports were relabeled after location-based plausibility assessment. The same record can therefore be a person's unmodified sensation and a later expert attribution.",
+      "interpretation": "Store raw category, corrected category, rationale and clustering rule; avoid reading the 7% of days with clustered reports as exposure prevalence.",
+      "limits": "Voluntary participation; 86 contributors and 600 observations. Reassignments are inferred from spatial/context cues, not measurements of each source. A blank time slot is not a negative report.",
+      "context": "Validation of Citizen Observations to Assess the Odour Impact: the Barcelona Case Study of D-NOSES",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory environmental research",
+        "institutional evidence use"
+      ],
+      "activities": [
+        "checking and linking community observations"
+      ],
+      "methods": [
+        "geolocation analysis",
+        "practitioner plausibility assessment"
+      ],
+      "frameworks_or_combinations": [
+        "participatory mapping; event clustering"
+      ],
+      "tools": [
+        "OdourCollect"
+      ],
+      "signals": [
+        "inferred attribution",
+        "coverage unknown"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1620Z-O05",
+      "source_id": "S20261221T1620Z-S05",
+      "locator": "Collaborative approach; Making sense of data; Outcome",
+      "evidence_kind": "participatory field study and reported administrative response",
+      "observation": "Participants could explicitly report no odor; the team separated these observations from industrial odor reports. The report says the council agreed to supplement its existing process and the app sent real-time alerts for investigation. The case does not show most reports were verified or resolved.",
+      "interpretation": "Structured negative reports can be useful without implying a sampling frame. Institutional operating support must be tracked separately from collection and dissemination.",
+      "limits": "Self-selected reporting; 41 registered, 19 repeated at least three times, 487 observations. Reported action and resource targeting, not case-level closure or efficacy evaluation.",
+      "context": "Using Citizen Science to Address Odour Concerns",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory environmental research",
+        "institutional evidence use"
+      ],
+      "activities": [
+        "collecting negative observations and feeding back"
+      ],
+      "methods": [
+        "co-design",
+        "resident diary reporting",
+        "comparisons with operations"
+      ],
+      "frameworks_or_combinations": [
+        "D-NOSES participatory monitoring"
+      ],
+      "tools": [
+        "OdourCollect"
+      ],
+      "signals": [
+        "explicit absence",
+        "reported government adoption"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1620Z-O06",
+      "source_id": "S20261221T1620Z-S06",
+      "locator": "Air quality concerns, end-of-monitoring notice",
+      "evidence_kind": "directly inspected recipient statement",
+      "observation": "Ealing states special monitoring arrangements are winding down after site remediation, including dedicated monitoring of the app channel, and points readers toward general pollution control. This is a recipient-side public statement about the service pathway, not an observation of no future complaints.",
+      "interpretation": "A published data route can outlive its active institutional consumer. Record the date/version of the recipient’s disposition separately from app availability.",
+      "limits": "No exact cessation date or case-level final dispositions established. Do not copy contact strings from the conflicting renders. Not a notice that the app itself ceased to work.",
+      "context": "Southall Gasworks: Air quality concerns",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory environmental research",
+        "institutional evidence use"
+      ],
+      "activities": [
+        "tracking closure of institutional monitoring"
+      ],
+      "methods": [
+        "official document cross-check"
+      ],
+      "frameworks_or_combinations": [
+        "recipient-side process verification"
+      ],
+      "tools": [
+        "public council notice"
+      ],
+      "signals": [
+        "monitoring withdrawn",
+        "unresolved follow-up"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Rotate away from municipal and environmental reporting. A reusable unresolved question is whether similarly formatted observations reach different recipients and whether an abandoned route was redirected, archived, or left apparently live."
+}
