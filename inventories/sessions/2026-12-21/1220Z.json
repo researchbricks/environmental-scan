@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1220Z",
+  "scheduled_for": "2026-12-21T12:20:00Z",
+  "recorded_at": "2026-12-21T12:21:48.509Z",
+  "note_path": "rounds/ongoing/2026-12-21/1220Z.md",
+  "status": "evidence",
+  "question": "After community browsing surfaced testsolving: what differs between passing a component test, finishing a whole-event trial, and deciding what to publish or reuse?",
+  "queries": [
+    "puzzle hunt organizing postmortem puzzle hunt author community blog puzzle hunt writing playtesting",
+    "site:blog.puzzlers.club puzzle hunt postmortem author OR organizer",
+    "site:blog.vero.site puzzle hunt retrospectives author community",
+    "MIT mystery hunt 2024 Widerman Luxor Badges test solve negative live solver 2024 mystery hunt postmortem puzzles",
+    "Galactic Puzzle Hunt 2023 card game wrapup testing solver feedback puzzlehunt independent survey versus logs"
+  ],
+  "screened": [
+    {
+      "candidate": "Widerman writing retrospective",
+      "url": "https://puzzle-hunt.blogspot.com/2024/06/post-to-be-named-later-writing-2024.html",
+      "reason": "Direct open failed; did not rely on indexed score snippets."
+    },
+    {
+      "candidate": "Epilogue FAQ and listing",
+      "url": "https://epilogue.mitmh2024.com/faq",
+      "reason": "Same organizer chain; used wrap-up as the primary source for eventual published outcomes."
+    },
+    {
+      "candidate": "Galactic 2023 organizer AMA and Quines retrospective",
+      "url": "https://blog.cjquines.com/post/puzzlehunts-institutions/",
+      "reason": "Same event and organizing community; not counted as independent outcomes."
+    },
+    {
+      "candidate": "Participant alternative scoring or solution walkthroughs",
+      "reason": "Outside scope of evaluating test and publication workflows; no puzzle solutions captured."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1220Z-S01",
+      "key": "url:https://puzzlvaria.wordpress.com/2017/10/05/watercooler-puzzlehunt-testing-practices/",
+      "url": "https://puzzlvaria.wordpress.com/2017/10/05/watercooler-puzzlehunt-testing-practices/",
+      "title": "Watercooler: Puzzlehunt Testing Practices",
+      "type": "community blog discussion",
+      "reporter_role": "Dan Katz and other puzzle writers and testsolvers",
+      "published": "2017-10-05",
+      "accessed": "2026-12-21",
+      "scope_read": "Opening and published replies, including Scott Weiss, Rahul, eudaemon and Joel P.",
+      "access_limit": "Accounts concern differently scoped events; no matched costs or defect rates.",
+      "evidence_chain": "puzzlvaria-testing-practices-2017",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1220Z-S02",
+      "key": "url:https://devjoe.appspot.com/hunt24/",
+      "url": "https://devjoe.appspot.com/hunt24/",
+      "title": "/dev/joe's Experience Constructing MIT Mystery Hunt 2024",
+      "type": "practitioner blog",
+      "reporter_role": "2024 puzzle writer and test participant writing as /dev/joe",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Opening, construction and selected examples of live and pre-event work",
+      "access_limit": "One retrospective; logs and the original full-dress test materials were not checked.",
+      "evidence_chain": "mit-mystery-hunt-2024-testing-and-followthrough",
+      "related_ids": [
+        "S20261221T1220Z-S03",
+        "S20261221T1220Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T1220Z-S03",
+      "key": "url:https://goodatinter.net/2024/03/01/mystery-hunt-2024/",
+      "url": "https://goodatinter.net/2024/03/01/mystery-hunt-2024/",
+      "title": "Hit by the Dodgeball of Prophecy: Mystery Hunt 2024",
+      "type": "participant blog",
+      "reporter_role": "Captain of Palindrome, live participant",
+      "published": "2024-03-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Sections on testing, too much, progress visibility and ending",
+      "access_limit": "One experienced team; test protocol heard secondhand and no matching individual test data.",
+      "evidence_chain": "mit-mystery-hunt-2024-testing-and-followthrough",
+      "related_ids": [
+        "S20261221T1220Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1220Z-S04",
+      "key": "url:https://epilogue.mitmh2024.com/wrapup",
+      "url": "https://epilogue.mitmh2024.com/wrapup",
+      "title": "MITMH 2024 Epilogue Wrap-Up",
+      "type": "organizer report",
+      "reporter_role": "TTBNL Epilogue organizers, including writing leads",
+      "published": "2025-03",
+      "accessed": "2026-12-21",
+      "scope_read": "Overview and Writing, checked against event homepage, FAQ and puzzle listing",
+      "access_limit": "Organizer-published stats; no comparison of the same version under the earlier live constraints.",
+      "evidence_chain": "mit-mystery-hunt-2024-testing-and-followthrough",
+      "related_ids": [
+        "S20261221T1220Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1220Z-S05",
+      "key": "url:https://2023.galacticpuzzlehunt.com/wrapup",
+      "url": "https://2023.galacticpuzzlehunt.com/wrapup",
+      "title": "Galactic Puzzle Hunt 2023 Wrap-Up",
+      "type": "organizer report",
+      "reporter_role": "Galactic Trendsetters writing team",
+      "published": "2023-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Pre-release testing, reflections and later authoring barriers",
+      "access_limit": "Self-selected audience feedback as reported by organizers; no representative sample or causal attribution.",
+      "evidence_chain": "galactic-puzzle-hunt-2023-program-and-test",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1220Z-O01",
+      "source_id": "S20261221T1220Z-S01",
+      "locator": "Scott Weiss, Rahul, eudaemon and Joel P. comments",
+      "evidence_kind": "practitioner comparison",
+      "observation": "A writer reported early defect screening, later general testing and a final release-copy test. Replies distinguished testing for solving from checking data skipped during solving, and a small-event organizer reported assigning a second pass of fact-checking to the same people when separate personnel were unavailable. Another tester described different questions for a paper-form beta versus on-location tests.",
+      "interpretation": "Evidence should say which material, role and test goal it covers. Distinct test purposes do not require distinct people in every constraint.",
+      "limits": "Self-selected accounts at several events; no measured superiority of one staffing model.",
+      "context": "Amateur puzzle design discussion",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "participatory testing",
+        "discussion"
+      ],
+      "methods": [
+        "peer test",
+        "fact checking"
+      ],
+      "frameworks_or_combinations": [
+        "early beta and release review"
+      ],
+      "tools": [
+        "paper proofs"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1220Z-O02",
+      "source_id": "S20261221T1220Z-S02",
+      "locator": "Opening and Construction",
+      "evidence_kind": "practitioner report",
+      "observation": "The constructor reports 129 scheduled testsolve sessions in a personal tally that includes cancellations or merged sessions. During a December mostly full-event test, enough testers dropped out that experienced writers read through later content and selected parts to retest.",
+      "interpretation": "The review pass mitigates a coverage gap but is not equivalent to independent participants reaching all of that content in sequence.",
+      "limits": "No full test ledger showing timings, denominator or which participants knew answers.",
+      "context": "2024 hunt building and test coverage",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "test scheduling",
+        "triage"
+      ],
+      "methods": [
+        "dry run",
+        "expert walkthrough"
+      ],
+      "frameworks_or_combinations": [
+        "whole event plus targeted retest"
+      ],
+      "tools": [
+        "test session tally"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1220Z-O03",
+      "source_id": "S20261221T1220Z-S03",
+      "locator": "Testing; Too much; Knowing Where We Were",
+      "evidence_kind": "participant report",
+      "observation": "The captain found individual puzzles clean and appreciated a short puzzle round for small teams, but reported difficulty directing teammates when the map did not show how much remained and the overall event ran long. The reported count of clean tests came from a conversation with an organizer.",
+      "interpretation": "Praise for component quality can coexist with poor planning visibility or excessive total effort.",
+      "limits": "A live team account, not a population survey or independent check of organizers' pre-release counts.",
+      "context": "2024 hunt from one team captain's perspective",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "coordinating participation",
+        "progress tracking"
+      ],
+      "methods": [
+        "participant retrospective"
+      ],
+      "frameworks_or_combinations": [
+        "component and event-level evaluation"
+      ],
+      "tools": [
+        "progress map"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1220Z-O04",
+      "source_id": "S20261221T1220Z-S04",
+      "locator": "Overview and Writing",
+      "evidence_kind": "organizer report and release record",
+      "observation": "Organizers report that Ripple Effect passed two testsolves but was unsuitable for presentation in the original event. They published it separately in the epilogue and listed eight solving teams. A separate puzzle whose rewrite depended heavily on live actors is described as not having passed testing in either event.",
+      "interpretation": "Passing a test, fitting a session's delivery constraints and getting eventual use at another venue are distinct. A published creative artifact also need not count as a validated puzzle.",
+      "limits": "Reported solves apply to the standalone format and participants who reached it; no matched original event comparison.",
+      "context": "March 2025 follow-on event preserving some rejected work",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "release triage",
+        "reuse"
+      ],
+      "methods": [
+        "testsolving",
+        "organizer log summary"
+      ],
+      "frameworks_or_combinations": [
+        "context-sensitive publishing"
+      ],
+      "tools": [
+        "public wrap-up",
+        "scoreboard"
+      ],
+      "signals": [
+        "abandonment",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1220Z-O05",
+      "source_id": "S20261221T1220Z-S05",
+      "locator": "Testsolving and Reflections",
+      "evidence_kind": "organizer reports",
+      "observation": "The team ran three broad tests: the first covered about half the card battles, later ones covered all battles and most or all optional answerable puzzles. Even so, they reported both strong enthusiasm and disappointment with the new format, including some players warming to it over time.",
+      "interpretation": "Broader test coverage does not remove a disagreement in participants' preferences, or reveal the reasons of participants who dropped out.",
+      "limits": "Feedback as selected by organizing authors; not separate cohorts or balanced sampling.",
+      "context": "Galactic Puzzle Hunt 2023",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "test coverage",
+        "feedback capture"
+      ],
+      "methods": [
+        "staged playtesting",
+        "post-event feedback"
+      ],
+      "frameworks_or_combinations": [
+        "prototype and whole-event trials"
+      ],
+      "tools": [
+        "testsolve rounds"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1220Z-O06",
+      "source_id": "S20261221T1220Z-S05",
+      "locator": "Puzzle design; Mastery Tree and answerables",
+      "evidence_kind": "organizer reports",
+      "observation": "Authors had trouble contributing to an unfamiliar card-game format without understanding the game or involving an implementer. Organizers described getting a few example puzzles into a testable state and retaining a traditional contribution route; it gave newer or less involved writers another way to participate.",
+      "interpretation": "A successful novel format can increase entry work for contributors, while a familiar alternative keeps contribution possible.",
+      "limits": "No contributor-level comparison or test of whether accessibility improved for new solvers.",
+      "context": "Volunteer contributor onboarding and parallel formats",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "onboarding",
+        "prototype authoring"
+      ],
+      "methods": [
+        "worked examples",
+        "process reflection"
+      ],
+      "frameworks_or_combinations": [
+        "new-format and familiar-format tracks"
+      ],
+      "tools": [
+        "testable puzzle examples"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for a comparable community outside US puzzle hunts, with an explicit release-version verification and observations from groups that dropped out rather than only finishers."
+}
