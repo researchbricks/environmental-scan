@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0510Z",
+  "scheduled_for": "2026-12-21T05:10:00Z",
+  "recorded_at": "2026-12-21T05:12:00.018Z",
+  "note_path": "rounds/ongoing/2026-12-21/0510Z.md",
+  "status": "evidence",
+  "question": "Emergent after an unstructured venue scan: what changes when a collaborator needs only research outputs versus when someone has to run or maintain the producing workflow?",
+  "queries": [
+    "site:lists.openstreetmap.org community volunteers 'field notes' unexpected discussion mailing list",
+    "site:community.inaturalist.org field notes 'stopped' 'spreadsheet' volunteers discussion",
+    "site:discourse.julialang.org research group notes abandoned tool working practice",
+    "site:community.hackaday.io volunteer 'documenting' workshop observations",
+    "site:discourse.julialang.org research group Julia colleagues supervisor R Python incompatible handoff PhD collaborators reproducibility rewrite to share",
+    "site:discourse.julialang.org research code handoff colleague Julia port published package maintain postdoc regret Python",
+    "site:discourse.julialang.org researchers Julia lab all use collaborators paper switch back workflow PhD share code concrete",
+    "scientific code handing over to other research lab staff lab software first person moved on research code trained researcher took over failed reuse postdoc case study maintainability",
+    "site:discourse.julialang.org PhD postdoc research inability reproduce other Julia collaborators didn't use package case python package shared no adoption",
+    "scientific software research collaborator reuse case study lab research group interviews postdoc code turnover research software engineering handoff academic",
+    "empirical researchers research software handover academic group reuse interviews research software maintenance code lab departure HCI study scientific software RSE",
+    "research software engineering interviewing scientists code reuse peer collaborators qualitative study academic software career turnover RSE sharing tools not maintained",
+    "qualitative study academic researchers software reuse lab communications code scripts coauthors prefer intermediate data file interviews scientific software ethnography code handoff",
+    "\"research software\" survey respondents handover software original developer leaves academia empirical SSI RSE maintenance surveys",
+    "site:software.ac.uk research software staff leave software maintenance interviews support study scientific code collaboration actual",
+    "site:software.ac.uk case study research software handover university researcher retired excel spreadsheets maintained successor software scientific handover documentation",
+    "site:software.ac.uk \"handover\" \"case study\" research software engineer legacy code researchers support adopted"
+  ],
+  "screened": [
+    {
+      "candidate": "Volunteer field-notes communities",
+      "reason": "First pass also opened this direction; did not deepen after the doctoral forum surfaced a distinct output-versus-executable boundary."
+    },
+    {
+      "candidate": "Forum claims of general language superiority",
+      "reason": "Not entered: comments contain preferences and comparisons without matched verified runs; some also cover irrelevant technical domains."
+    },
+    {
+      "candidate": "Bioinformatics teamwork article",
+      "reason": "Not used; selected disciplinary and professional accounts on handoff rather than branch into specialist technical applications."
+    },
+    {
+      "candidate": "Research software sustainability opinion",
+      "reason": "Useful competing perspective about selective retirement, but kept this session to accounts and documented practices rather than adding an untested argument."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0510Z-S01",
+      "key": "url:https://discourse.julialang.org/t/your-opinion-on-use-of-julia-in-phd/66062",
+      "url": "https://discourse.julialang.org/t/your-opinion-on-use-of-julia-in-phd/66062",
+      "title": "Your opinion on use of Julia in PhD",
+      "type": "public practitioner discussion",
+      "reporter_role": "PhD applicants, current students and former researchers posting under forum handles",
+      "published": "2021-08",
+      "accessed": "2026-12-21",
+      "scope_read": "Original post and replies 4–7, plus later disagreements about collaboration and tool choice",
+      "access_limit": "Self-selected language community; different respondents describe different teams, not the same production pipeline. Outcomes after applicant's decision not verified.",
+      "evidence_chain": "julia-phd-collaboration-forum",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0510Z-S02",
+      "key": "url:https://discourse.julialang.org/t/encouraging-adoption-story/119098",
+      "url": "https://discourse.julialang.org/t/encouraging-adoption-story/119098",
+      "title": "Encouraging adoption story",
+      "type": "public practitioner discussion",
+      "reporter_role": "Former postdoctoral researcher posting as ElOceanografo, with forum comments",
+      "published": "2024-09-06",
+      "accessed": "2026-12-21",
+      "scope_read": "Opening account of hand-off and later reported contact, plus distinction from replies",
+      "access_limit": "The maintainer is quoted or paraphrased by the author; not a direct recipient post or a verified benchmark.",
+      "evidence_chain": "el-oceanografo-research-package-handoff",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0510Z-S03",
+      "key": "url:https://www.research.ed.ac.uk/files/27976858/WSSSPE4_paper_19.pdf",
+      "url": "https://www.research.ed.ac.uk/files/27976858/WSSSPE4_paper_19.pdf",
+      "title": "Preliminary analysis of a survey of Research Software Engineers",
+      "type": "research conference paper",
+      "reporter_role": "Olivier Philippe, Neil Chue Hong and Simon Hettrick, RSE survey authors",
+      "published": "2016",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, sample method, Table I and Section IV.A",
+      "access_limit": "Historical UK network survey; item counts vary, plans self-reported, no test of transfer survival.",
+      "evidence_chain": "rse-inaugural-uk-survey-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0510Z-S04",
+      "key": "doi:10.1371/journal.pone.0239216",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0239216",
+      "title": "Search, reuse and sharing of research data in materials science and engineering: a qualitative interview study",
+      "type": "research article",
+      "reporter_role": "Bettina Suhr, Johanna Dungl and Alexander Stocker, disciplinary and qualitative researchers",
+      "published": "2020-09-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Introduction, data-availability boundaries, methods and discussion of bilateral sharing and incomplete reuse context",
+      "access_limit": "Thirteen interviewees from a professional network; participant reports, not a population survey or matched validation of each reported reuse.",
+      "evidence_chain": "suhr-materials-science-data-reuse-interviews",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0510Z-S05",
+      "key": "url:https://www.software.ac.uk/blog/developing-database-handle-dark-matter-experiment-data",
+      "url": "https://www.software.ac.uk/blog/developing-database-handle-dark-matter-experiment-data",
+      "title": "Developing a database to handle dark matter experiment data",
+      "type": "research support case account",
+      "reporter_role": "Software Sustainability Institute contributor and quoted experiment recipients Alex Lindote and Jim Dobson",
+      "published": "2018-02-02",
+      "accessed": "2026-12-21",
+      "scope_read": "Case body describing 43-sheet workbook, initial transfer from Google, external mapping of dependencies, test database and proposed overlap",
+      "access_limit": "Public provider account with direct recipient quotations. Project dates in write-up do not establish later completion; actual production cutover and comparison results not verified.",
+      "evidence_chain": "ssi-lz-screening-spreadsheet-transition",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0510Z-O01",
+      "source_id": "S20261221T0510Z-S01",
+      "locator": "Post 6, current doctoral research account",
+      "evidence_kind": "first-person reported workflow",
+      "observation": "An atmospheric-science doctoral researcher describes using Julia throughout data analysis while collaborating with an advisor through results rather than shared code. They say their work did not require incoming scripts in another language and distinguish that case from modifying models maintained by others.",
+      "interpretation": "Sharing an artifact versus sharing an executable workflow can change the acceptable range of personal tools.",
+      "limits": "No advisor confirmation or downstream reproduction test; this participant's case, not a recommendation for applicants.",
+      "context": "Doctoral climate research collaboration",
+      "regions": [],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "researcher practice"
+      ],
+      "activities": [
+        "analysis",
+        "sharing outputs"
+      ],
+      "methods": [
+        "practitioner account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Julia",
+        "other established research tools"
+      ],
+      "signals": [
+        "positive experience",
+        "conditional autonomy"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0510Z-O02",
+      "source_id": "S20261221T0510Z-S01",
+      "locator": "Posts 4–5, on support bounds and collaboration",
+      "evidence_kind": "first-person account and contrasting advice",
+      "observation": "Another poster reports mentors requiring a wrapper in the project's officially supported environment if they chose a different personal tool, with no mentor troubleshooting for that choice. A separate reply warns that producing tools can displace the research it was meant to help.",
+      "interpretation": "A compatibility wrapper can preserve collaborator access yet move untracked maintenance and training costs onto the researcher.",
+      "limits": "The poster says it worked for them; no collaborator maintenance record. Opportunity-cost warning is reported judgment, not measured delay.",
+      "context": "Research course/project conventions, self-selected discussion",
+      "regions": [],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "researcher practice"
+      ],
+      "activities": [
+        "negotiating support",
+        "exchanging code"
+      ],
+      "methods": [
+        "practitioner account",
+        "discussion comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "wrapper",
+        "project-supported environment"
+      ],
+      "signals": [
+        "workaround",
+        "support barrier"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0510Z-O03",
+      "source_id": "S20261221T0510Z-S02",
+      "locator": "Opening post, transitions at departure and later port experiment",
+      "evidence_kind": "author's account with attributed recipient reports",
+      "observation": "A departing postdoc reports transferring a batch-processing package by a walkthrough plus written instructions. The engineer unfamiliar with the language reported frustrating maintenance and planned to port it, then later reported a slower attempted port and easier tooling in the original environment. The author's account does not say whether the engineer currently writes new work in that language.",
+      "interpretation": "An accepted handover, a decision to maintain, a test of migration and wider tool adoption should remain separate. The reported problem could lie in original packaging, tool maturity, or both.",
+      "limits": "Single favorable-story venue, reported recipient impressions through the original author, not recipient logs. Hardware, timing, parity and final port status not established; not a language benchmark.",
+      "context": "Postdoc-to-engineer handover of academic analysis software",
+      "regions": [],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "research software case"
+      ],
+      "activities": [
+        "handover",
+        "maintenance",
+        "migration decision"
+      ],
+      "methods": [
+        "paired walkthrough and instructions",
+        "retrospective account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Julia",
+        "Python",
+        "VS Code"
+      ],
+      "signals": [
+        "workaround",
+        "positive experience",
+        "maintenance friction"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0510Z-O04",
+      "source_id": "S20261221T0510Z-S03",
+      "locator": "Sample, Table I and Section IV.A",
+      "evidence_kind": "self-reported survey result",
+      "observation": "Analysis focused on 335 complete UK responses. The paper's continuity table records 143 respondents in the one-understanding-developer category (44.69% for that table); around 24% reported having a technical handover plan.",
+      "interpretation": "Potential capacity and documented preparation are different from whether a new maintainer later completed a run.",
+      "limits": "The respondent counts are not a census of distinct projects and the project-specific item denominator differs from 335; this is historical and not actual failure probability.",
+      "context": "UK academic software engineering roles surveyed in 2016",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "professional survey"
+      ],
+      "activities": [
+        "measuring maintenance capacity",
+        "handover planning"
+      ],
+      "methods": [
+        "survey",
+        "technical continuity proxy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "handover plan"
+      ],
+      "signals": [
+        "single-maintainer risk",
+        "unmet need"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0510Z-O05",
+      "source_id": "S20261221T0510Z-S04",
+      "locator": "Introduction, results and discussion RQ3–RQ4",
+      "evidence_kind": "researcher experience and qualitative findings",
+      "observation": "A disciplinary author reports finding processed results in publications while needing raw records for new work. Interviewees describe using literature and personal contacts, and identify missing experimental context and differences in research focus as barriers after access. Open sharing anticipated by some was not observed as completed in the study.",
+      "interpretation": "The published artifact can be sufficient for the author's communication task yet inadequate for direct reuse by another researcher. Some barriers are irrecoverable, not simply bad discoverability.",
+      "limits": "Small network-based sample, several research settings; no rate estimate of abandoned reuse.",
+      "context": "Materials science and engineering data production and reuse",
+      "regions": [
+        "Several European countries and China"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "research data practice study"
+      ],
+      "activities": [
+        "searching",
+        "requesting data",
+        "assessing reuse"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "comparative coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "publications",
+        "professional networks"
+      ],
+      "signals": [
+        "unmet context",
+        "bilateral workaround"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0510Z-O06",
+      "source_id": "S20261221T0510Z-S04",
+      "locator": "Data availability and methods",
+      "evidence_kind": "documented evidence boundary",
+      "observation": "The authors describe recorded interviews, iterative team coding and quote authentication, but released an interview guide and quote summary instead of transcripts because consent and reidentification risk limited reuse.",
+      "interpretation": "It is possible to document a method and limited extract without treating sensitive source material as owed to downstream users.",
+      "limits": "The study reports participant permissions; underlying transcripts were intentionally not inspected.",
+      "context": "Researchers studying their own professional domain",
+      "regions": [
+        "Several European countries and China"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "qualitative research"
+      ],
+      "activities": [
+        "authorization",
+        "coding",
+        "controlled dissemination"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "quote authentication"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Transcriber",
+        "QDA Miner Lite"
+      ],
+      "signals": [
+        "existing solution",
+        "consent boundary"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0510Z-O07",
+      "source_id": "S20261221T0510Z-S05",
+      "locator": "Description of existing workbook, test database and switching memo",
+      "evidence_kind": "recipient testimony and documented proposal",
+      "observation": "Experiment leads said a shared Google sheet was moved into an Excel workbook under local control, eventually 43 sheets and used heavily. They describe an external software specialist tracing input/output dependencies, preparing a test database and documenting a proposed spreadsheet/database parallel-run check before switching.",
+      "interpretation": "The old workbook demonstrably served collaboration according to the recipients, despite burdens. A written parity plan and successful parallel verification should be different records.",
+      "limits": "No execution of the parallel comparison or completed production switch verified; named recipients are in a hosted case from the support provider.",
+      "context": "International LZ research collaboration, coordination across institutions",
+      "regions": [
+        "Portugal, United Kingdom and United States"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "research infrastructure case"
+      ],
+      "activities": [
+        "workflow documentation",
+        "migration preparation",
+        "handover"
+      ],
+      "methods": [
+        "dependency mapping",
+        "prototype",
+        "planned parallel comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Google Sheets",
+        "Excel",
+        "test database"
+      ],
+      "signals": [
+        "existing solution",
+        "migration gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a published successor's own case comparing a documented successful first task run with a later modification or maintenance attempt, and a deliberate decision to keep only outputs that names what was lost."
+}
