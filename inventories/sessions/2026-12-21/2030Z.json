@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2030Z",
+  "scheduled_for": "2026-12-21T20:30:00Z",
+  "recorded_at": "2026-12-21T20:31:17.493Z",
+  "note_path": "rounds/ongoing/2026-12-21/2030Z.md",
+  "status": "evidence",
+  "question": "How can review records distinguish new measurement, model revision, explicit nonchange and actual influence on the final decision?",
+  "queries": [
+    "public consultation hearing noise environmental impact study community comments revised environmental assessment response matrix actual changes alternatives primary wind farm road noise",
+    "étude impact acoustique enquête publique réponses observations modification étude acoustique riverains projet abandon dossier PDF",
+    "RD 769 Caudan 2022 mesures acoustiques 2020 protections enquête 2019 mémoire département acoustique Morbihan",
+    "Winterbourne Wind Farm Walcha noise response submissions planning portal revised noise response appeal Australian planning status NSW",
+    "site:planningportal.nsw.gov.au winterbourne amendment noise vibration assessment removing turbines submissions 2024 pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Contemporaneous planning status mirrors and project-timeline page",
+      "reason": "Different crawl dates, no need to identify the current determination for this evidence chain."
+    },
+    {
+      "candidate": "Lorient Agglomération impact file",
+      "reason": "Different project near the same named road; not matched to Caudan's earlier measurements."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2030Z-S01",
+      "key": "url:https://www.morbihan.gouv.fr/content/download/63846/449516/file/Conclusions%20et%20avis%20CE_%20EP%20DAE%20RD%20769%20Caudan.pdf",
+      "url": "https://www.morbihan.gouv.fr/content/download/63846/449516/file/Conclusions%20et%20avis%20CE_%20EP%20DAE%20RD%20769%20Caudan.pdf",
+      "title": "Enquête publique E22000088/35: conclusions et avis, RD 769 Caudan",
+      "type": "official inquiry report",
+      "reporter_role": "Public inquiry commissioner in Morbihan",
+      "published": "2022 proceeding",
+      "accessed": "2026-12-21",
+      "scope_read": "Printed pp. 12–14, consultation record, responses and commissioner assessment",
+      "access_limit": "Earlier measurement file and later committee minutes not inspected",
+      "evidence_chain": "caudan-rd769-inquiry",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2030Z-S02",
+      "key": "url:https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/memoire-reponse_AE-CNPN-CLE_09052016.pdf",
+      "url": "https://www.bretagne.developpement-durable.gouv.fr/IMG/pdf/memoire-reponse_AE-CNPN-CLE_09052016.pdf",
+      "title": "RN164 mémoire en réponse to environmental and advisory bodies",
+      "type": "proponent response dossier",
+      "reporter_role": "Road project's commissioning authority in Brittany",
+      "published": "2016",
+      "accessed": "2026-12-21",
+      "scope_read": "Response section on dossier composition and initial acoustic state",
+      "access_limit": "Original assessment and later monitoring not checked",
+      "evidence_chain": "rn164-response-to-ae-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2030Z-S03",
+      "key": "url:https://winterbournewindfarm.com",
+      "url": "https://winterbournewindfarm.com/",
+      "title": "Voice for Walcha Winterbourne Wind EIS Submission",
+      "type": "community submission including consultant critique",
+      "reporter_role": "Voice for Walcha and its acoustic consultant",
+      "published": "2023 submission",
+      "accessed": "2026-12-21",
+      "scope_read": "Public technical critique around candidate assumptions and summary",
+      "access_limit": "Claims evaluated as submissions only; no recalculation or identifiable receiver data repeated",
+      "evidence_chain": "winterbourne-noise-review-2024",
+      "related_ids": [
+        "S20261221T2030Z-S04",
+        "S20261221T2030Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T2030Z-S04",
+      "key": "url:https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10471%2120240924T045422.947+GMT",
+      "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10471%2120240924T045422.947+GMT",
+      "title": "Winterbourne Wind Farm Addendum Noise Assessment",
+      "type": "consultant assessment",
+      "reporter_role": "Chris Turnbull, Sonus for Vestas",
+      "published": "2024-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Method comparison, dwelling prediction section and revised-layout figures",
+      "access_limit": "Predictions only; no field verification or final determination assessed",
+      "evidence_chain": "winterbourne-noise-review-2024",
+      "related_ids": [
+        "S20261221T2030Z-S03",
+        "S20261221T2030Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T2030Z-S05",
+      "key": "url:https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10471%2120241003T232738.119+GMT",
+      "url": "https://majorprojects.planningportal.nsw.gov.au/prweb/PRRestService/mp/01/getContent?AttachRef=SSD-10471%2120241003T232738.119+GMT",
+      "title": "Winterbourne Wind Farm Amendment Report",
+      "type": "proponent report in official project portal",
+      "reporter_role": "ERM for WinterbourneWind Pty Ltd",
+      "published": "2024-10-03",
+      "accessed": "2026-12-21",
+      "scope_read": "Section 6.4 and description of revised environmental inputs",
+      "access_limit": "No causal mapping of each individual public comment to a design relocation",
+      "evidence_chain": "winterbourne-noise-review-2024",
+      "related_ids": [
+        "S20261221T2030Z-S03",
+        "S20261221T2030Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T2030Z-S06",
+      "key": "doi:10.1016/j.landusepol.2019.104024",
+      "url": "https://www.sciencedirect.com/science/article/pii/S026483771831915X",
+      "title": "Considering time in land use planning: an assessment of end-of-life decision making for commercially managed onshore wind schemes",
+      "type": "journal article",
+      "reporter_role": "Land Use Policy research team",
+      "published": "2019-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Public response and planning-history sections",
+      "access_limit": "Public comments available in full for nine repowering cases only; no causal design",
+      "evidence_chain": "uk-wind-end-of-life-landuse-2019",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2030Z-O01",
+      "source_id": "S20261221T2030Z-S01",
+      "locator": "Printed pp. 12–14, consultation record, responses and commissioner assessment",
+      "evidence_kind": "observed document or reported finding",
+      "observation": "The commissioner reports new acoustic measurements after the 2019 inquiry and communication of results in 2020. A participant criticized the meeting venue; others requested oversight. The department accepted a semiannual committee format, and the commissioner added a recommendation.",
+      "interpretation": "The chain distinguishes actual additional measurement and dissemination from a recommendation to continue tracking.",
+      "limits": "Records how the commissioner characterized the exchange; committee operation and post-construction effects not demonstrated.",
+      "context": "Public review and evidence versioning in environmental assessments",
+      "regions": [
+        "Morbihan, France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "official public inquiry"
+      ],
+      "activities": [
+        "reviewing comment dispositions"
+      ],
+      "methods": [
+        "document and testimony review"
+      ],
+      "frameworks_or_combinations": [
+        "measurement plus public consultation"
+      ],
+      "tools": [
+        "inquiry records"
+      ],
+      "signals": [
+        "actual study plus conditional follow-up"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2030Z-O02",
+      "source_id": "S20261221T2030Z-S02",
+      "locator": "Response section on dossier composition and initial acoustic state",
+      "evidence_kind": "observed document or reported finding",
+      "observation": "The authority kept the initial assessment unchanged, pointing readers to two supplements and an explanatory notice. It explicitly declined to change dossier composition after the environmental authority's recommendation and said the original annex already accounted for the disputed sound case.",
+      "interpretation": "A refusal to consolidate isn't an absence of response; a claim that existing analysis suffices should be linked and attributed.",
+      "limits": "Interested authority's explanation. No independent proof that readers could combine the files or that the technical disagreement was resolved.",
+      "context": "Public review and evidence versioning in environmental assessments",
+      "regions": [
+        "Brittany, France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "proponent review response"
+      ],
+      "activities": [
+        "rejecting a document revision"
+      ],
+      "methods": [
+        "historical version tracing"
+      ],
+      "frameworks_or_combinations": [
+        "original plus targeted addenda"
+      ],
+      "tools": [
+        "response memorandum"
+      ],
+      "signals": [
+        "explicit nonchange"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2030Z-O03",
+      "source_id": "S20261221T2030Z-S03",
+      "locator": "Public technical critique around candidate assumptions and summary",
+      "evidence_kind": "reported critique",
+      "observation": "The community submission disputes whether the original assumptions represent other equipment alternatives and the local setting, and asks for a revised sensitivity analysis and repeat background measurements.",
+      "interpretation": "Record which forecast version and assumptions are being challenged rather than transforming a counter-submission into a validated correction.",
+      "limits": "Advocacy record with expert input; did not independently verify its estimates or every claim against the reviewer response.",
+      "context": "Public review and evidence versioning in environmental assessments",
+      "regions": [
+        "New South Wales, Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "stakeholder critique"
+      ],
+      "activities": [
+        "challenging assumptions"
+      ],
+      "methods": [
+        "review of published assessment"
+      ],
+      "frameworks_or_combinations": [
+        "technical critique with alternative scenarios"
+      ],
+      "tools": [
+        "community submission"
+      ],
+      "signals": [
+        "explicit contradictory claim"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2030Z-O04",
+      "source_id": "S20261221T2030Z-S04",
+      "locator": "Method comparison, dwelling prediction section and revised-layout figures",
+      "evidence_kind": "observed document or reported finding",
+      "observation": "The addendum reports applying two propagation models with different methodological settings to a revised layout. It reports retaining the original overall conclusion despite changed calculations and comparison surfaces.",
+      "interpretation": "A revised analysis can retain a conclusion; version, model inputs and decision should be preserved separately.",
+      "limits": "Proponent-commissioned and predictive. Does not verify site outcomes or that the community agreed with the response.",
+      "context": "Public review and evidence versioning in environmental assessments",
+      "regions": [
+        "New South Wales, Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "consultant modeling assessment"
+      ],
+      "activities": [
+        "re-evaluating a revised design"
+      ],
+      "methods": [
+        "comparative model outputs"
+      ],
+      "frameworks_or_combinations": [
+        "two models plus revised layout"
+      ],
+      "tools": [
+        "noise predictions and contour comparison"
+      ],
+      "signals": [
+        "new analysis same conclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2030Z-O05",
+      "source_id": "S20261221T2030Z-S05",
+      "locator": "Section 6.4 and description of revised environmental inputs",
+      "evidence_kind": "observed document or reported finding",
+      "observation": "Section 6.4 distinguishes changes attributable to assessing the amended project and relevant matters raised in submissions; the amended acoustic assessment is filed in a separate appendix.",
+      "interpretation": "Track whether a change was made to the proposal, triggered by a comment, or actually used in a determination. A cross-reference helps but does not settle attribution.",
+      "limits": "Same project as the critique and technical addendum. No independent confirmation of a final decision, and no implication every request was accepted.",
+      "context": "Public review and evidence versioning in environmental assessments",
+      "regions": [
+        "New South Wales, Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "project amendment assessment"
+      ],
+      "activities": [
+        "cross-referencing revisions"
+      ],
+      "methods": [
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "amendment dossier plus appendix"
+      ],
+      "tools": [
+        "environmental impact assessment"
+      ],
+      "signals": [
+        "documented version linkage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T2030Z-O06",
+      "source_id": "S20261221T2030Z-S06",
+      "locator": "Public response and planning-history sections",
+      "evidence_kind": "observed document or reported finding",
+      "observation": "Researchers report recurring support and objections in available comments, while judging that visible public opinions appeared to have little direct influence on application outcomes. Identifying life-extension applications required separately reviewing existing farms' histories.",
+      "interpretation": "Comment frequency and public availability are not measures of influence, and different procedures create different levels of discoverability.",
+      "limits": "Public online corpus is incomplete; opposition or supporting outcomes may also reflect unobserved negotiation and decision rules.",
+      "context": "Public review and evidence versioning in environmental assessments",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative planning research"
+      ],
+      "activities": [
+        "assessing comment visibility and outcome relation"
+      ],
+      "methods": [
+        "planning history and comment coding"
+      ],
+      "frameworks_or_combinations": [
+        "file tracing plus content analysis"
+      ],
+      "tools": [
+        "application histories"
+      ],
+      "signals": [
+        "influence not readable from counts"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek one published before-and-after response with a specific model assumption linked to a comment, treatment in final review, and field monitoring when available."
+}
