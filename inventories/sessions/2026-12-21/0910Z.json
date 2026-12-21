@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0910Z",
+  "scheduled_for": "2026-12-21T09:10:00Z",
+  "recorded_at": "2026-12-21T09:13:01.318Z",
+  "note_path": "rounds/ongoing/2026-12-21/0910Z.md",
+  "status": "evidence",
+  "question": "What survives when volunteer astronomy records move between archives or change calibration?",
+  "queries": [
+    "site:aavso.org forums observing community unexpected observations archives volunteers discussions methodology",
+    "site:britastro.org variable star section observers discussion logs decades comparing visual observations",
+    "AAVSO historical visual photometry old comparison magnitude chart not recorded can't recalibrate visual observations database BAA independent paper"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier BAA circulars and programme histories",
+      "reason": "Browse led to the forum and traceable comparison-star cases; unrelated circulars not read to evidence depth."
+    },
+    {
+      "candidate": "AAVSO validation project and applied astronomy papers",
+      "reason": "Searched for counterexamples but did not trace a named researcher reuse decision in this slot. Archive operator's actual guidance supplied a contrary retention case."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0910Z-S01",
+      "key": "url:https://britastro.org/forums/topic/where-do-the-observations-go",
+      "url": "https://britastro.org/forums/topic/where-do-the-observations-go",
+      "title": "Where do the observations go?",
+      "type": "public forum discussion",
+      "reporter_role": "British Astronomical Association contributors, database manager and observers",
+      "published": "2018-02",
+      "accessed": "2026-12-21",
+      "scope_read": "Opened posts including the manager's explanation of quarterly exports, a contributor's direct-upload workaround, and the Mars Section response.",
+      "access_limit": "Self-selected 2018 accounts, not verified present-day transfer settings or representative observer experience.",
+      "evidence_chain": "baa-aavso-observation-export-discussion-2018",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0910Z-S02",
+      "key": "url:https://britastro.org/2019/enhancements-to-the-baa-photometry-database",
+      "url": "https://britastro.org/2019/enhancements-to-the-baa-photometry-database",
+      "title": "Enhancements to the BAA Photometry Database",
+      "type": "maintainer release account",
+      "reporter_role": "Andy Wilson, BAA Photometry Database Manager",
+      "published": "2019-01-13",
+      "accessed": "2026-12-21",
+      "scope_read": "Recalculation section, its comparison plot for TZ And, and format section.",
+      "access_limit": "One demonstrated example and maintainer account; not independently reproduced. Some records could not be recalculated.",
+      "evidence_chain": "baa-photometry-recalculation-validation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0910Z-S03",
+      "key": "url:https://britastro.org/vss/VSSC189.pdf#page=13",
+      "url": "https://britastro.org/vss/VSSC189.pdf#page=13",
+      "title": "Uploading observations and investigating stray estimates (VSSC 189)",
+      "type": "practitioner methods and case report",
+      "reporter_role": "Tracie Louise Heywood, BAA Variable Star Section contributor",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Circular 189, printed pp.13–19: recognised sequence names, rho Cas, Z/RY UMa, and U Ori. Page anchor identifies the first of two related pieces.",
+      "access_limit": "Retrospective selection of cases; observer confirmation reported by the author, not separately published here.",
+      "evidence_chain": "baa-photometry-recalculation-validation",
+      "related_ids": [
+        "S20261221T0910Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T0910Z-S04",
+      "key": "url:https://archive.aavso.org/quickstart-guide-using-aavso-data/",
+      "url": "https://archive.aavso.org/quickstart-guide-using-aavso-data/",
+      "title": "Quickstart Guide to using AAVSO data",
+      "type": "archive operator's guidance",
+      "reporter_role": "AAVSO International Database guidance authors",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Long-term light curves and historical chart revisions.",
+      "access_limit": "Explains stored visual magnitudes in general; not a test of the BAA export or a categorical statement about every individual submission.",
+      "evidence_chain": "aavso-international-database-calibration-guidance",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0910Z-S05",
+      "key": "url:https://britastro.org/vssdb/updates.php",
+      "url": "https://britastro.org/vssdb/updates.php",
+      "title": "BAA Photometry Database updates",
+      "type": "maintainer change log",
+      "reporter_role": "BAA database maintainers",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Entries dated 6 January 2019, 17 and 27 June 2023; read relevant newer recalculation test entry.",
+      "access_limit": "Historical change log. Explicitly disabled at the cited 2019 entry, not verified across all future versions.",
+      "evidence_chain": "baa-photometry-recalculation-validation",
+      "related_ids": [
+        "S20261221T0910Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0910Z-O01",
+      "source_id": "S20261221T0910Z-S01",
+      "locator": "Manager post and 28 February participant reply",
+      "evidence_kind": "first-person workflow accounts",
+      "observation": "The manager described sending copies quarterly from BAA to AAVSO and keeping chart and comparison-star context in the local database. A contributor reported not seeing the context they supplied in forwarded records and switching to direct AAVSO submission, where they said they could see their chart and other details.",
+      "interpretation": "A record can be distributed successfully while some supporting fields do not survive, or do not appear in the recipient view. The workaround appears to have mattered to this contributor.",
+      "limits": "Unknown whether fields were absent from underlying storage or only not displayed; personal account, period-specific. Do not equate search visibility with data retention.",
+      "context": "British Astronomical Association volunteer observation and curation",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "handoff"
+      ],
+      "methods": [
+        "data export"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA Photometry Database / section records"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0910Z-O02",
+      "source_id": "S20261221T0910Z-S01",
+      "locator": "3 March Mars Section response",
+      "evidence_kind": "first-person curation account",
+      "observation": "The section lead said they filed submitted images by observer and apparition; they deliberately used a wider range of contributors in published collages rather than choosing only the sharpest work. Posting every submission would displace analysis time and external galleries already existed.",
+      "interpretation": "Selection can serve fair visibility and scientific illustration separately from highest technical resolution. The solution may be a curated report plus an existing specialist gallery, not mirroring everything.",
+      "limits": "Reported editorial practice, not observed readership or proof all images were preserved. Different part of the forum from photometry transfer.",
+      "context": "British Astronomical Association volunteer observation and curation",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "curation"
+      ],
+      "methods": [
+        "editorial selection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA Photometry Database / section records"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0910Z-O03",
+      "source_id": "S20261221T0910Z-S02",
+      "locator": "Recalculation of historic visual observations",
+      "evidence_kind": "reported implementation and worked example",
+      "observation": "The maintainer described two views of TZ And: a brightness dip around early 2017 in submitted magnitudes disappears after historic observations are recalculated against modern comparison values. The previous chart lineage dated back to 1977, with a new chart in 2016. Some old comparison stars are missing from the newer sequence, so affected estimates cannot be recalculated.",
+      "interpretation": "Versioned references can create or remove an apparent break; retain the originally submitted value alongside any recalculation and show which records cannot be recalculated.",
+      "limits": "One example; a smoother result does not by itself prove every corrected value is true. Chart change is the maintainer's explanation.",
+      "context": "British Astronomical Association volunteer observation and curation",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "reanalysis"
+      ],
+      "methods": [
+        "reference-version comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA Photometry Database / section records"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0910Z-O04",
+      "source_id": "S20261221T0910Z-S03",
+      "locator": "Printed pp.13–16, upload validation",
+      "evidence_kind": "reported operational guidance",
+      "observation": "An unrecognized chart sequence yields a warning, not a blocking error, because charts used elsewhere may be valid even when absent from the BAA catalogue. Some mismatches detectable against known charts are blocking errors.",
+      "interpretation": "The accepted-but-unverified state preserves coverage at the cost of later comparability. Do not infer validation success from successful ingestion.",
+      "limits": "Behaviour documented for that system version; does not report the prevalence of ignored warnings.",
+      "context": "British Astronomical Association volunteer observation and curation",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "quality assurance"
+      ],
+      "methods": [
+        "sequence validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA Photometry Database / section records"
+      ],
+      "signals": [
+        "trade-off"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0910Z-O05",
+      "source_id": "S20261221T0910Z-S03",
+      "locator": "Printed pp.16–18, two corrected or uncertain cases",
+      "evidence_kind": "reported retrospective investigation",
+      "observation": "The author reports that paired Z UMa and RY UMa observations were confirmed by their observer to have been swapped, despite a recognized sequence. A separate set of U Ori observations suggested missing fainter-than qualifiers, but original observer confirmation was not possible.",
+      "interpretation": "An identifier can validate while the observation is attached to the wrong entity. A plausible repair of a series should remain separate from an observer-confirmed correction.",
+      "limits": "No assertion that the suspected U Ori explanation was established, or that published raw values were edited. Selected cases do not estimate error rates.",
+      "context": "British Astronomical Association volunteer observation and curation",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "error adjudication"
+      ],
+      "methods": [
+        "log verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA Photometry Database / section records"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0910Z-O06",
+      "source_id": "S20261221T0910Z-S04",
+      "locator": "Long-term light curves and historical chart revisions",
+      "evidence_kind": "archive documentation",
+      "observation": "The archive operator explains that visual observations can be stored as derived magnitudes rather than the original relative steps, which loses some calibration information. They caution that abrupt changes may reflect changes of comparison sequences.",
+      "interpretation": "This is a distinct constraint from losing a chart label at one export boundary. An aggregator can remain useful for long-term discovery without retaining every ingredient for reanalysis.",
+      "limits": "Documentation, not record-level audit. Does not disprove that some directly submitted records display chart identifiers.",
+      "context": "International volunteer astronomy data archive",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "data reuse"
+      ],
+      "methods": [
+        "historical calibration review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "AAVSO International Database"
+      ],
+      "signals": [
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0910Z-O07",
+      "source_id": "S20261221T0910Z-S05",
+      "locator": "6 January 2019 and June 2023 dated entries",
+      "evidence_kind": "documented maintenance decision",
+      "observation": "The change log states that code for recalculating CCD and DSLR observations existed but was not enabled at the cited 2019 release: missing digital charts and calibration uncertainty limited the output, and recalculation was only possible for V-filter data. Later entries document CSV field cleanup and changes to nullable-field duplicate checks.",
+      "interpretation": "Working code is not an implemented analytic capability when the needed inputs are absent; even an export adjustment changes what a downstream parser sees.",
+      "limits": "Historical entries only. Current digital recalculation behaviour was not tested. No unreported security or exploitation inference.",
+      "context": "British Astronomical Association volunteer observation and curation",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "citizen science"
+      ],
+      "activities": [
+        "maintenance"
+      ],
+      "methods": [
+        "change log"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BAA Photometry Database / section records"
+      ],
+      "signals": [
+        "documented non-release"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a case outside astronomy where the recipient independently reconstructs an older result from the original capture and timestamped reference, and records the alternative that was not recoverable."
+}
