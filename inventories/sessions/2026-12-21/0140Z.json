@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0140Z",
+  "scheduled_for": "2026-12-21T01:40:00Z",
+  "recorded_at": "2026-12-21T01:42:15.667Z",
+  "note_path": "rounds/ongoing/2026-12-21/0140Z.md",
+  "status": "evidence",
+  "question": "What distinguishes an initial check or repair attempt from later repair, resale, or continued use when equipment leaves the original operator?",
+  "queries": [
+    "theatre prop hire stock condition repair inspection database withdrawn items stage equipment shared reported case inventory",
+    "repair café repairmonitor follow up still in use repaired items follow-up survey restart project",
+    "re-use electrical charity rejected repair passed test sold asset tracking repair refurbishment reuse audit case study",
+    "ressourcerie suivi objets réparation remis vente refus diagnostic ressourcerie étude traçabilité réemploi",
+    "Farnham Repair Cafe 2020 survey follow up Sung Cooper 82 products repair how long published research further survey replacement repair",
+    "The Restart Project Fixometer repair follow up brought back item repair later participant survey follow up still using followup repair London",
+    "Open Repair Alliance standard fixed repairable end of life repair attempt follow up subsequent repair durability",
+    "Kringwinkel opvolging hergebruik elektrisch toestel herstel nazorg defect garantie onderzoek hergebruik gemeten Vlaanderen",
+    "Farnham Repair Cafe 2020 survey report 5588 Charter Farnham Repair Café visitor survey repair research 2020",
+    "flagging potential cases of devices coming back to Restart Parties 2510 duplicate linked repair status Fixometer GitHub",
+    "community repair returned device linked records reappears repair café longitudinal repair follow-up dashboard empirical"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier Restart follow-up and ORA dashboard guide",
+      "reason": "Already registered in Dec20 19:10 and 19:00 sessions; only new table/prose distinction retained with existing ID."
+    },
+    {
+      "candidate": "Fixometer user guide on outcome semantics",
+      "url": "https://therestartproject.org/fixometer-2/get-started/entering-data/",
+      "reason": "Same entry rules as the existing guide underlying Dec20 19:10; reviewed without copying a prior observation."
+    },
+    {
+      "candidate": "Restarters thread 2510",
+      "url": "https://talk.restarters.net/t/flagging-potential-cases-of-devices-coming-back-to-restart-parties/2510",
+      "reason": "Reader could not open; no findings attributed."
+    },
+    {
+      "candidate": "Foix association profile",
+      "url": "https://www.fne-op.fr/2018/01/04/14-donner-une-nouvelle-vie-aux-objets-du-quotidien/",
+      "reason": "Headline and prose do not fully reconcile the reported mass flows; underlying reconciliation not retrieved. Kept more explicit Regain definitions."
+    },
+    {
+      "candidate": "Theatre Inventory Database feature pages",
+      "reason": "Templates and repair work orders, no studied time-to-reuse trace; chose named operator account instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0140Z-S01",
+      "key": "https://research.uca.ac.uk/5588/1/FRC%20Survey%202020.pdf",
+      "url": "https://research.uca.ac.uk/5588/1/FRC%20Survey%202020.pdf",
+      "title": "Farnham Repair Café: Survey of Customers: Motivations, Experiences & Behaviour",
+      "type": "research report",
+      "reporter_role": "Martin Charter (research centre director/café trustee), Paul Whitehead (research consultant)",
+      "published": "2020-11",
+      "accessed": "2026-12-21",
+      "scope_read": "cover, introduction, Q14–15 results, Appendix A wording",
+      "access_limit": "last item brought and last item repaired can differ; no matched dataset",
+      "evidence_chain": "farnham2019survey",
+      "related_ids": [
+        "S20261220T1900Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0140Z-S02",
+      "key": "discourse:talk.restarters.net:1333",
+      "url": "https://talk.restarters.net/t/repeat-return-items-logging-best-practice/1333",
+      "title": "Repeat/return items logging best practice",
+      "type": "practitioner forum thread",
+      "reporter_role": "community organiser and project responder",
+      "published": "2019-04",
+      "accessed": "2026-12-21",
+      "scope_read": "entire two-post thread",
+      "access_limit": "historical guidance; no observed number of duplicates or trace across visits",
+      "evidence_chain": "fixometer-attempts",
+      "related_ids": [
+        "S20261220T1910Z-S04",
+        "S20261220T1910Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T0140Z-S03",
+      "key": "discourse:talk.restarters.net:1474",
+      "url": "https://talk.restarters.net/t/repair-cafes-repairmonitor-now-free-to-access/1474",
+      "title": "Repair Café’s RepairMonitor now free-to-access",
+      "type": "practitioner forum thread",
+      "reporter_role": "community participants testing and comparing interfaces",
+      "published": "2019-07",
+      "accessed": "2026-12-21",
+      "scope_read": "posts 15–19 including corrections to the outstanding queue and entry burden",
+      "access_limit": "point-in-time test of interface, not proof actual cross-site follow-through",
+      "evidence_chain": "repairmonitor-workflow",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0140Z-S04",
+      "key": "https://therestartproject.org/fixometer-2/why-we-collect-repair-data/",
+      "url": "https://therestartproject.org/fixometer-2/why-we-collect-repair-data/",
+      "title": "Why we collect repair data",
+      "type": "operator data disclosure note",
+      "reporter_role": "Fixometer team",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "data sharing and exclusions subsections",
+      "access_limit": "operator’s stated policy; did not audit individual exports",
+      "evidence_chain": "restarters-recording-guidance",
+      "related_ids": [
+        "S20261220T1910Z-S04",
+        "S20261220T1910Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T0140Z-S05",
+      "key": "https://standard.openrepair.org/standard.html",
+      "url": "https://standard.openrepair.org/standard.html",
+      "title": "Open Repair Data Standard",
+      "type": "data specification",
+      "reporter_role": "Open Repair Alliance maintainers",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "sections 3.3.2 and 3.4 on repair status, identifiers and partner mapping",
+      "access_limit": "specification not demonstration a partner implements longitudinal identity",
+      "evidence_chain": "ords-spec",
+      "related_ids": [
+        "S20261220T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261221T0140Z-S06",
+      "key": "https://therestartproject.org/news/recycling-reusable-products/",
+      "url": "https://therestartproject.org/news/recycling-reusable-products/",
+      "title": "What a waste: our study shows almost half of electricals sent for recycling could be reused",
+      "type": "research operator results",
+      "reporter_role": "Restart Project field research team",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "sampling description, classifications, exclusions and explicitly unrealized reuse",
+      "access_limit": "one site and one week; site activities not the same as downstream reuse",
+      "evidence_chain": "restart-brent-audit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0140Z-S07",
+      "key": "https://shareandrepair.org.uk/weve-pat-tested-2000-items/",
+      "url": "https://shareandrepair.org.uk/weve-pat-tested-2000-items/",
+      "title": "We’ve PAT Tested 2,000 Items!",
+      "type": "operator report",
+      "reporter_role": "Share and Repair reuse collaboration",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "partner workflow and two testing milestones",
+      "access_limit": "no matched checked-to-sold records",
+      "evidence_chain": "keynsham-operator",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0140Z-S08",
+      "key": "https://www.regain-figeac.fr/wp-content/uploads/2024/09/202409-Rapport-annuel.pdf",
+      "url": "https://www.regain-figeac.fr/wp-content/uploads/2024/09/202409-Rapport-annuel.pdf",
+      "title": "Rapport annuel 2023 – Regain",
+      "type": "annual operating report",
+      "reporter_role": "Regain recyclerie operator",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Apports, Traitement des flux and flow definitions/charts",
+      "access_limit": "mass accounting, not individual downstream use",
+      "evidence_chain": "regain-figeac-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0140Z-S09",
+      "key": "https://coop.tierslieux.net/wp-content/uploads/2024/10/Observatoire_Annuel_des_Ressourceries_et_Recycleries_Donnees_2022.pdf",
+      "url": "https://coop.tierslieux.net/wp-content/uploads/2024/10/Observatoire_Annuel_des_Ressourceries_et_Recycleries_Donnees_2022.pdf",
+      "title": "Observatoire annuel des Ressourceries et Recycleries, données 2022",
+      "type": "network observatory",
+      "reporter_role": "national reuse-centre network",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "pp.49–51, traceability tools and purpose",
+      "access_limit": "network results; software categories not proven to capture unit-level outcomes",
+      "evidence_chain": "france-reuse-observatory-2022",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0140Z-S10",
+      "key": "https://itemit.com/case-studies/fixed-asset-management-and-prop-tracking-chichester-festival-theatre-and-itemit/",
+      "url": "https://itemit.com/case-studies/fixed-asset-management-and-prop-tracking-chichester-festival-theatre-and-itemit/",
+      "title": "Chichester Festival Theatre Uses itemit for Asset Management",
+      "type": "vendor customer case",
+      "reporter_role": "software vendor quoting props store coordinator",
+      "published": "2020",
+      "accessed": "2026-12-21",
+      "scope_read": "challenge, stated deployment, current usage versus future bookings, named operator quotation",
+      "access_limit": "vendor-selected case; repairs and external reservations not validated",
+      "evidence_chain": "chichester-itemit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0140Z-S11",
+      "key": "https://www.kringwinkel.be/klantendienst/garantie-reparatie",
+      "url": "https://www.kringwinkel.be/klantendienst/garantie-reparatie",
+      "title": "Garantie & reparatie",
+      "type": "operator service documentation",
+      "reporter_role": "Kringwinkel customer service",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "pre-sale checks, requested defect evidence and response options",
+      "access_limit": "published process, not legal assessment or observed return/refund",
+      "evidence_chain": "kringwinkel-defect-process",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0140Z-O01",
+      "source_id": "S20261221T0140Z-S01",
+      "locator": "Introduction and Q14, p.19",
+      "evidence_kind": "retrospective survey",
+      "observation": "In a July 2019 SurveyMonkey survey, 94 of 426 Farnham customers replied. Approximately 55% of 91 responding about the last item they brought reported successful repair, versus around 65% quoted from session data; the survey also distinguishes partial repair, advice without an attempt and unsuccessful repair.",
+      "interpretation": "Administrative and recall estimates can both be true with different sampling frames, items and outcome definitions.",
+      "limits": "Low response, not an item-level validation against the session register; data collected 2019, report cover November 2020.",
+      "context": "Farnham repair café",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community evaluation",
+        "retrospective survey"
+      ],
+      "activities": [
+        "measuring",
+        "comparing estimates"
+      ],
+      "methods": [
+        "online questionnaire",
+        "descriptive comparison"
+      ],
+      "frameworks_or_combinations": [
+        "visitor recall plus administrative comparator"
+      ],
+      "tools": [
+        "SurveyMonkey"
+      ],
+      "signals": [
+        "denominator shift",
+        "definition mismatch"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O02",
+      "source_id": "S20261221T0140Z-S01",
+      "locator": "Q15 and Appendix A",
+      "evidence_kind": "retrospective survey",
+      "observation": "The separate prompt about the last item that had actually been repaired drew 82 answers; the report says more than 56% were usable or used for 4–18 months and 7% beyond 25 months. The questionnaire did not offer a still-working censor flag in the displayed duration choices.",
+      "interpretation": "The instrument adds a time dimension, but duration reported to date cannot automatically be treated as time until failure.",
+      "limits": "Q14 referred to the last item brought, potentially not the same item. Published bins and response counts do not supply item matches or repair-survival curves.",
+      "context": "Farnham repair café",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "community evaluation"
+      ],
+      "activities": [
+        "follow-up",
+        "questionnaire design"
+      ],
+      "methods": [
+        "retrospective duration bands",
+        "instrument review"
+      ],
+      "frameworks_or_combinations": [
+        "event attribution plus survey recall"
+      ],
+      "tools": [
+        "SurveyMonkey"
+      ],
+      "signals": [
+        "conditional selection",
+        "unmarked censoring"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O03",
+      "source_id": "S20261220T1910Z-S02",
+      "locator": "Table 4 versus adjacent prose, pp.4–5",
+      "evidence_kind": "reported experience and source discrepancy",
+      "observation": "In the small London follow-up, one of five items rated about the same after the event was marked still used, one still used but faulty, and one had a later self-repair; the prose summarizes 60% as still used including faults. The table does not explicitly say whether the repaired item remained in use.",
+      "interpretation": "A coarse headline can subsume an adjacent outcome that the recorded response does not itself verify.",
+      "limits": "Small self-report cohort; adds a table/prose distinction to the already inventoried follow-up, not a second study or new repair group.",
+      "context": "London community repair",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "longitudinal evaluation"
+      ],
+      "activities": [
+        "follow-up",
+        "reconciling report with table"
+      ],
+      "methods": [
+        "repeat survey",
+        "cross-tabulation"
+      ],
+      "frameworks_or_combinations": [
+        "baseline and later participant report"
+      ],
+      "tools": [
+        "SurveyMonkey"
+      ],
+      "signals": [
+        "derived category",
+        "ambiguity"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O04",
+      "source_id": "S20261221T0140Z-S02",
+      "locator": "Posts 1–2, April 2019",
+      "evidence_kind": "practitioner question and operator reply",
+      "observation": "An organiser asked whether to omit the first visit if a visitor returned with parts. The project reply said the database counted each attempt as unique, advised logging both, and suggested a dated description note for possible later linkage or later editing when the same object was certain.",
+      "interpretation": "Treat a repair attempt as the workflow event and the object match as a distinct, confidence-qualified relationship.",
+      "limits": "2019 guidance, not current UI test. The responder’s estimate that few records were affected was not accompanied by counts; no evidence a suggested cross-link was made.",
+      "context": "Fixometer support",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "operational data collection"
+      ],
+      "activities": [
+        "linking attempts",
+        "logging"
+      ],
+      "methods": [
+        "practitioner support exchange"
+      ],
+      "frameworks_or_combinations": [
+        "event records plus retrospective linkage"
+      ],
+      "tools": [
+        "Fixometer",
+        "Discourse"
+      ],
+      "signals": [
+        "duplicate unit",
+        "manual workaround"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O05",
+      "source_id": "S20261221T0140Z-S03",
+      "locator": "Posts 15–19, July 2019",
+      "evidence_kind": "practitioner interface test and proposed workflow",
+      "observation": "After trying RepairMonitor, a forum participant corrected the assumption that Outstanding lists partially repaired objects: it showed drafts instead. A closed record could be retrieved by its number and edited. Cross-café return by number was proposed, not reported. The participant also described perceived time and computer-comfort barriers to individual entry.",
+      "interpretation": "Reopenable records do not make a follow-up queue or assure portability between organisations.",
+      "limits": "Historical version, screenshots/context only; no observed cross-café completed return or current feature judgment.",
+      "context": "RepairMonitor/Fixometer comparison",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practitioner evaluation"
+      ],
+      "activities": [
+        "testing interface",
+        "reopening records"
+      ],
+      "methods": [
+        "exploratory walkthrough",
+        "forum exchange"
+      ],
+      "frameworks_or_combinations": [
+        "record search and status distinctions"
+      ],
+      "tools": [
+        "RepairMonitor",
+        "Fixometer",
+        "Discourse"
+      ],
+      "signals": [
+        "draft versus open job",
+        "data-entry burden",
+        "hypothetical transfer"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0140Z-O06",
+      "source_id": "S20261221T0140Z-S04",
+      "locator": "What data do we share? and Why don't we publicly share all data?",
+      "evidence_kind": "operator publication policy",
+      "observation": "Fixometer’s operator says it publishes common product, outcome and event fields but withholds model, need for spare parts and intended follow-up type; it cites partial completion and possible value of model-level data in the explanation.",
+      "interpretation": "An export can erase a captured handoff context without the underlying workflow having failed to collect it.",
+      "limits": "Stated policy and reasons, not an audit of every published extract; field for intended follow-up is not a completion measure.",
+      "context": "Restart public data",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "research data sharing"
+      ],
+      "activities": [
+        "selecting export fields"
+      ],
+      "methods": [
+        "operator documentation review"
+      ],
+      "frameworks_or_combinations": [
+        "private capture and public aggregate"
+      ],
+      "tools": [
+        "Fixometer",
+        "Open Repair Data Standard"
+      ],
+      "signals": [
+        "publication omissions",
+        "incomplete fields"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0140Z-O07",
+      "source_id": "S20261221T0140Z-S05",
+      "locator": "§§3.3.2.2–3.3.2.3 and §3.4",
+      "evidence_kind": "data schema",
+      "observation": "The Open Repair Data Standard defines an event-level attempt outcome. Its ID is a partner record identifier, not a durable object identifier; the repair status includes an unknown value and requires partner mapping. A specified barrier field corresponds to end-of-life status.",
+      "interpretation": "Schema-level record uniqueness can support interoperable attempt data without supporting deduplicated objects or future use.",
+      "limits": "Definition and partner mapping guidance; not evidence of full partner compliance, diagnosis completeness, or policy adoption.",
+      "context": "Community repair data standards",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data standardization"
+      ],
+      "activities": [
+        "mapping statuses",
+        "aggregating attempts"
+      ],
+      "methods": [
+        "schema inspection"
+      ],
+      "frameworks_or_combinations": [
+        "partner mapping plus normalized record"
+      ],
+      "tools": [
+        "Open Repair Data Standard"
+      ],
+      "signals": [
+        "identifier scope",
+        "conditional field"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O08",
+      "source_id": "S20261221T0140Z-S06",
+      "locator": "Lead results; testing and exclusions",
+      "evidence_kind": "field audit and nonimplementation",
+      "observation": "Restart reported 217 of 599 products with immediate reuse potential, another 57 needing minor repairs, and noted about 34% lacked what was needed for full functional testing. The research project itself could not reuse the tested products; 32 laptops were outside the analysis because an existing route diverted them.",
+      "interpretation": "Capture testability and whether the operator can act separately. A study can document an unrealized pathway and exclude already handled items from its denominator.",
+      "limits": "One site, short window, selective streams; no reuse or savings realized on audited items demonstrated, no direct trend from different older studies.",
+      "context": "Brent waste centre",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "waste composition study"
+      ],
+      "activities": [
+        "triage",
+        "testing",
+        "bounding sample"
+      ],
+      "methods": [
+        "on-site functional assessment",
+        "classification"
+      ],
+      "frameworks_or_combinations": [
+        "inspection then potential classification, separate operating route"
+      ],
+      "tools": [
+        "operator triage categories"
+      ],
+      "signals": [
+        "untestable",
+        "already diverted",
+        "restricted authority"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O09",
+      "source_id": "S20261221T0140Z-S07",
+      "locator": "2023 collaboration; 2025 milestones and change in sessions",
+      "evidence_kind": "operator account",
+      "observation": "Share and Repair reports checking electricals at the Keynsham reuse shop and putting working units up for sale. The council and charity moved from fortnightly to weekly sessions; the account reports more than 2,000 tests by September 2025.",
+      "interpretation": "A named staffing decision and a route to sale can be documented separately from actual sale or time in use.",
+      "limits": "The test count is not reconciled against passing, sale, later failures or appliance replacements; operator promotional account.",
+      "context": "Keynsham reuse shop",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "service monitoring"
+      ],
+      "activities": [
+        "scheduling",
+        "screening",
+        "routing"
+      ],
+      "methods": [
+        "operational tally"
+      ],
+      "frameworks_or_combinations": [
+        "test then shop listing"
+      ],
+      "tools": [
+        "testing workflow"
+      ],
+      "signals": [
+        "weekly capacity",
+        "process versus outcome"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0140Z-O10",
+      "source_id": "S20261221T0140Z-S08",
+      "locator": "Apports and Traitement des flux, 2023 charts",
+      "evidence_kind": "operator aggregate statistics",
+      "observation": "Regain reported 221.52 tonnes of incoming material in 2023 and defined its 72.7% overall reuse share as sold or donated items with or without repair. Electrical/electronic waste was about one-third reuse by its category chart; the workshop is a sorting destination, not a separate repaired-and-reused outcome.",
+      "interpretation": "Flow accounting distinguishes routing and mass, but cannot supply an item-level repair success rate.",
+      "limits": "No sale-to-use tracking; approximate rounded charts, and the repair subset is not isolated.",
+      "context": "Figeac recyclerie",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "operational monitoring"
+      ],
+      "activities": [
+        "weighing",
+        "triage",
+        "public reporting"
+      ],
+      "methods": [
+        "mass-flow accounting"
+      ],
+      "frameworks_or_combinations": [
+        "incoming and outgoing streams"
+      ],
+      "tools": [
+        "weight registers"
+      ],
+      "signals": [
+        "weight denominator",
+        "repair not isolated"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O11",
+      "source_id": "S20261221T0140Z-S09",
+      "locator": "p.50 La traçabilité and p.51 scope caution",
+      "evidence_kind": "network observatory",
+      "observation": "The network reports 95% using a traceability or internal tool in the 2022 survey, including GDR 54%, spreadsheets 17% and no tool 5%. Its described traceability measures tonnes and outgoing destinations; the next chapter explicitly distinguishes social effects from tonnes.",
+      "interpretation": "High tool adoption need not imply adoption of item-level follow-up. Spreadsheet and shop software may meet the measured need already.",
+      "limits": "Survey/chart from a reuse network; no inference to every reuse operator or tool’s complete capabilities; chart per-tool values as printed.",
+      "context": "French reuse-centre network",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "network survey"
+      ],
+      "activities": [
+        "inventorying software",
+        "tracking material streams"
+      ],
+      "methods": [
+        "descriptive survey",
+        "operational metric comparison"
+      ],
+      "frameworks_or_combinations": [
+        "network observatory"
+      ],
+      "tools": [
+        "GDR",
+        "TF-Shop",
+        "O-Ressource",
+        "spreadsheet"
+      ],
+      "signals": [
+        "adequate existing tools",
+        "coverage boundary"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0140Z-O12",
+      "source_id": "S20261221T0140Z-S10",
+      "locator": "Challenge, Results and props coordinator quotation",
+      "evidence_kind": "vendor case with operator report",
+      "observation": "Chichester’s props-store coordinator describes colleagues actually browsing tagged stock on phones instead of searching the off-site store; the same coordinator describes booking and checkout as future expansion. The vendor describes scanning for last-seen location and access to condition reporting.",
+      "interpretation": "This example provides operator-reported lookup behavior; don't promote future capability to deployment or the last scan to physical condition confirmation.",
+      "limits": "Single dated vendor-selected case; no verified repair-to-return chain, independent time comparison or third-party rental booking.",
+      "context": "Theatre props store",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "vendor case",
+        "practitioner account"
+      ],
+      "activities": [
+        "remote stock lookup",
+        "asset check"
+      ],
+      "methods": [
+        "product case with attributed account"
+      ],
+      "frameworks_or_combinations": [
+        "physical tag plus digital inventory"
+      ],
+      "tools": [
+        "itemit",
+        "asset tags"
+      ],
+      "signals": [
+        "successful lookup",
+        "planned workflow"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0140Z-O13",
+      "source_id": "S20261221T0140Z-S11",
+      "locator": "FAQ subsections on incoming checks and problems after receipt",
+      "evidence_kind": "operator process documentation",
+      "observation": "Kringwinkel says it checks offered electricals before sale, distinguishes more extensive testing of some appliances, and requests an order reference, fault description and optional photo or video when failure is reported after receipt.",
+      "interpretation": "Posthandoff evidence can be attached to a transaction without claiming the earlier check was false or a remedy completed.",
+      "limits": "Published service process only. No warranty interpretation, sampled cases, completion rates or item-level outcome.",
+      "context": "Flemish reuse retail",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "nl"
+      ],
+      "research_types": [
+        "service workflow documentation"
+      ],
+      "activities": [
+        "pre-sale checks",
+        "post-sale exception handling"
+      ],
+      "methods": [
+        "policy/workflow review"
+      ],
+      "frameworks_or_combinations": [
+        "test record and customer report"
+      ],
+      "tools": [
+        "order reference",
+        "photos",
+        "video"
+      ],
+      "signals": [
+        "after-sale evidence",
+        "failure after check"
+      ],
+      "technology_maturity": "established or historical workflow; replication not established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a public, consented object-level post-sale or post-loan check that records later non-use or independent reuse, and verify whether traceability identifiers persist across organisations without collecting owner identity."
+}
