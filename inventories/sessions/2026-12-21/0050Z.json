@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0050Z",
+  "scheduled_for": "2026-12-21T00:50:00Z",
+  "recorded_at": "2026-12-21T00:52:46.202Z",
+  "note_path": "rounds/ongoing/2026-12-21/0050Z.md",
+  "status": "evidence",
+  "question": "When forecast and metered retrofit results disagree, which evidence is suitable for research, contracting or reporting, and what do named recipients actually do with it?",
+  "queries": [
+    "building energy retrofit measured savings rejected model baseline monitoring evaluation field trial Weatherization Assistance Program Fowlie Michigan reanalysis Oak Ridge",
+    "measured vs modelled energy savings home retrofit evaluation contractor rejected deemed savings baseline decision Ofgem metered tests",
+    "France rénovation énergétique économies mesurées conventionnelles évaluation panel ONRE 2024 consommation I4CE",
+    "Fowlie Greenstone Wolfram weatherization ORNL response disagreement 2015 Oak Ridge DOE evaluation Michigan methodological critique reply",
+    "RetroMeter Energy Systems Catapult Manchester actual retrofit payment grant measured savings closed report lessons missing gas meter partner decision",
+    "site:statistiques.developpement-durable.gouv.fr rénovations énergétiques consommation réelle observatoire appariement Linky Gazpar impact évaluations économies 2025 2026",
+    "weatherization Fowlie Oak Ridge national evaluation response weatherization program ACEEE 2015 methodological low takeup 6 percent 2018",
+    "RetroMeter beta closedown Carbon Co-op pilots retrofit Manchester metered savings payment actual decision BETA SIF",
+    "site:ofgem.gov.uk ECO4 metered energy savings alternative methodology rejected measured savings baseline consultation response energy efficiency",
+    "\"10130943\" RetroMeter Smarter Networks second phase project home retrofit reference",
+    "site:ofgem.gov.uk \"RetroMeter\" \"Beta\" decision",
+    "site:nyserda.ny.gov residential pay for performance metered energy savings pilot final evaluation settlement actual NYSERDA Recurve",
+    "California PG&E measured residential pay for performance energy efficiency Home Energy Rewards program CalTRACK meter based actual payments evaluation opinion implemented",
+    "site:cpuc.ca.gov residential normalized metered energy consumption program evaluation pay for performance actual residential BayREN PGE report 2024",
+    "NYSERDA residential energy assessment \"38%\" forecasting 2024 actual annual report measure adoption 46 38 Phase 2 2025 2026",
+    "\"Phase 2\" \"Residential Energy Assessments\" \"Measure Adoption\" NYSERDA 2025 2026",
+    "RetroMeter SIF Beta funding not funded alpha closedown did not proceed Manchester retrometer project innovation",
+    "NYSERDA residential energy assessments pilots 38% MAR rate attribution Residential Energy Assessment Pearl home energy score market attribution evaluation report 2023",
+    "\"110235\" Cozza energy savings deficit Swiss 1172 open archive unige pdf",
+    "\"Early M&V\" \"PY 2020\" Res P4P final CALMAC PG&E 903 729 2022"
+  ],
+  "screened": [
+    {
+      "candidate": "WAP 2015 NBER and university outreach",
+      "url": "https://www.nber.org/papers/w21331",
+      "reason": "Indexed working-paper abstract gives about 2.5×; direct NBER reader unavailable. Earlier versions and mirrors of the Michigan chain are not independent replications; final journal PDF controls the cited claim."
+    },
+    {
+      "candidate": "Portal cross-link to project 10130943",
+      "url": "https://smarter.energynetworks.org/projects/10130943/",
+      "reason": "Number resolves to CoolDown Alpha, despite a stray RetroMeter label on a predecessor page. Its Beta transition is not evidence that RetroMeter continued."
+    },
+    {
+      "candidate": "Carbon Co-op RetroMeter portfolio page",
+      "url": "https://carbon.coop/portfolio/retrometer-sif-project/",
+      "reason": "Partner corroborates that Manchester and area-based routes were explored, not that a live settlement occurred; same project chain."
+    },
+    {
+      "candidate": "NYSERDA follow-up forecast and Phase 2",
+      "reason": "Targeted results reproduced initial 38% response in commissioner and evaluation documents; no actual later forecast input/output calculation or Phase 2 outcome was established."
+    },
+    {
+      "candidate": "French Trelo apartment survey",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/la-renovation-energetique-des-appartements-resultats-de-lenquete-trelo-2023",
+      "reason": "Contrasts conventional DPE savings and reported comfort motives but not the same single-family insulation population."
+    },
+    {
+      "candidate": "CALMAC final-vs-draft check",
+      "reason": "PY2020 draft final publicly inspectable. No verified superseding final for those exact cohort numbers was located; secondary reporting and contract opportunities are not individual payments."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0050Z-S01",
+      "key": "doi:10.1093/qje/qjy005",
+      "url": "https://epic.uchicago.edu/wp-content/uploads/sites/5/2019/07/Publication-1-1.pdf",
+      "title": "Do Energy Efficiency Investments Deliver? Evidence from the Weatherization Assistance Program",
+      "type": "journal article",
+      "reporter_role": "Fowlie, Greenstone and Wolfram, university economists",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, design, household temperature methods and discussion",
+      "access_limit": "No household microdata accessed",
+      "evidence_chain": "wap-mi",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0050Z-S02",
+      "key": "doi:10.1016/j.enpol.2018.03.051",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301421518301836",
+      "title": "Evaluation of the U.S. department of energy’s weatherization assistance program: Impact results",
+      "type": "journal article",
+      "reporter_role": "National Weatherization Assistance Program evaluation researchers",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, overview, research-design excerpt and conclusion excerpt",
+      "access_limit": "Publisher exposed sections, not full underlying studies",
+      "evidence_chain": "wap-national",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0050Z-S03",
+      "key": "doi:10.1016/j.enbuild.2020.110235",
+      "url": "https://archive-ouverte.unige.ch/unige:140496",
+      "title": "Do energy performance certificates allow reliable predictions of actual energy consumption and savings?",
+      "type": "journal article",
+      "reporter_role": "Stefano Cozza and university coauthors",
+      "published": "2020",
+      "accessed": "2026-12-21",
+      "scope_read": "University-hosted paper, matched certificates, §3.3–3.4, Fig. 5 and conclusion",
+      "access_limit": "No building-level data checked",
+      "evidence_chain": "swiss-cecb",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0050Z-S04",
+      "key": "https://www.statistiques.developpement-durable.gouv.fr/effets-de-lisolation-thermique-des-logements-sur-la-consommation-reelle-denergie-residentielle",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/effets-de-lisolation-thermique-des-logements-sur-la-consommation-reelle-denergie-residentielle",
+      "title": "Effets de l’isolation thermique des logements sur la consommation réelle d’énergie résidentielle",
+      "type": "government working paper",
+      "reporter_role": "Wissem Baba Moussa, Adrien Pauron, Jean-Bernard Salomond and Julie Sixou, SDES/Insee analysts",
+      "published": "2025-07-10",
+      "accessed": "2026-12-21",
+      "scope_read": "Landing-page September 2026 revision notice and linked 56-page revised PDF: study design, key results, heterogeneity and appendix excerpt",
+      "access_limit": "Earlier estimates verified from official revision notice; earlier PDF not independently retrieved; authors’ working paper",
+      "evidence_chain": "sdes-insee-retrofit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0050Z-S05",
+      "key": "https://assets.publishing.service.gov.uk/media/68b1af753f3e5483efdba816/GHG-SMETER-report.pdf",
+      "url": "https://assets.publishing.service.gov.uk/media/68b1af753f3e5483efdba816/GHG-SMETER-report.pdf",
+      "title": "Green Homes Grant SMETER Project Final Report",
+      "type": "commissioned evaluation",
+      "reporter_role": "UK Department for Energy Security and Net Zero and commissioned evaluation team",
+      "published": "2025-09-04",
+      "accessed": "2026-12-21",
+      "scope_read": "Commissioner landing page, executive summary, final report sections on individual properties, aggregation and conclusions",
+      "access_limit": "No household files or further policy decision checked",
+      "evidence_chain": "ghg-smeter",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0050Z-S06",
+      "key": "https://www.ofgem.gov.uk/sites/default/files/2023-10/SIF%20Funding%20Decision%20-%20Rd%202%20Alpha%20v161696850128719.pdf",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2023-10/SIF%20Funding%20Decision%20-%20Rd%202%20Alpha%20v161696850128719.pdf",
+      "title": "Decision on the Strategic Innovation Fund: Round 2 Alpha Phase",
+      "type": "funding decision",
+      "reporter_role": "Ofgem decision maker, incorporating expert assessors’ feedback",
+      "published": "2023-10",
+      "accessed": "2026-12-21",
+      "scope_read": "RetroMeter decision, assessors’ comments and first eligibility criteria",
+      "access_limit": "Alpha award only; no Beta ruling",
+      "evidence_chain": "retrometer",
+      "related_ids": [
+        "S20261221T0050Z-S07",
+        "S20261221T0050Z-S08"
+      ]
+    },
+    {
+      "id": "S20261221T0050Z-S07",
+      "key": "https://es.catapult.org.uk/insight/retrometer-methods-for-uk-metered-energy-savings-connor-galbraith-and-paula-bendiek/",
+      "url": "https://es.catapult.org.uk/insight/retrometer-methods-for-uk-metered-energy-savings-connor-galbraith-and-paula-bendiek/",
+      "title": "RetroMeter: methods for UK Metered Energy Savings",
+      "type": "practitioner methods post",
+      "reporter_role": "Connor Galbraith and Paula Bendiek, Energy Systems Catapult data scientists",
+      "published": "2024-04-05",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, baseline/reporting periods, accuracy metric, comparison table and physics caveat",
+      "access_limit": "Assumed no retrofit in benchmark houses; no independent replication",
+      "evidence_chain": "retrometer",
+      "related_ids": [
+        "S20261221T0050Z-S06",
+        "S20261221T0050Z-S08"
+      ]
+    },
+    {
+      "id": "S20261221T0050Z-S08",
+      "key": "https://www.enwl.co.uk/globalassets/innovation/strategic-innovation-fund/retrometer/alpha/retrometer-alpha-end-of-phase-report.pdf",
+      "url": "https://www.enwl.co.uk/globalassets/innovation/strategic-innovation-fund/retrometer/alpha/retrometer-alpha-end-of-phase-report.pdf",
+      "title": "RetroMeter Alpha End of Phase Report",
+      "type": "project closeout",
+      "reporter_role": "Electricity North West, lead distribution network operator",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Project ID, tested activities, value case, risks, continuation decision and dissemination; compared §8.1 of same operator’s annual summary",
+      "access_limit": "Operator’s account, not independent outcome validation; no other-host rollout established",
+      "evidence_chain": "retrometer",
+      "related_ids": [
+        "S20261221T0050Z-S06",
+        "S20261221T0050Z-S07"
+      ]
+    },
+    {
+      "id": "S20261221T0050Z-S09",
+      "key": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/Program-Evaluation/Matter-No1602180NYSERDAResidentialAuditsRatingsMarketImpactEvaluationReportSeptember-2024.pdf",
+      "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/Program-Evaluation/Matter-No1602180NYSERDAResidentialAuditsRatingsMarketImpactEvaluationReportSeptember-2024.pdf",
+      "title": "Measure Adoption Rate and Attitudinal Survey for Residential Energy Assessments and Rating Projects",
+      "type": "commissioned impact evaluation",
+      "reporter_role": "DNV evaluation team; APPRISE administered the survey",
+      "published": "2024-04",
+      "accessed": "2026-12-21",
+      "scope_read": "Cover, §§2.1, 2.2.4, 3.2–3.5; comparison and attrition tables; docket mirror screened",
+      "access_limit": "Self-report for installation; preliminary matched billing analysis limited by data; exact forecast not retrieved",
+      "evidence_chain": "nyserda-rea",
+      "related_ids": [
+        "S20261221T0050Z-S10"
+      ]
+    },
+    {
+      "id": "S20261221T0050Z-S10",
+      "key": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/NYSERDA/CEF-2024-annual-Final-Report.pdf",
+      "url": "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Publications/PPSER/NYSERDA/CEF-2024-annual-Final-Report.pdf",
+      "title": "Clean Energy Fund Annual Performance Report through December 31, 2024",
+      "type": "agency performance report",
+      "reporter_role": "NYSERDA as recipient of commissioned evaluation and separate pilot administrator",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "Appendix C REA findings/responses and single-family Pay for Performance milestones and output table",
+      "access_limit": "Same evaluation response as in DNV report; forecast outputs and unit payments not reconciled",
+      "evidence_chain": "nyserda-cef",
+      "related_ids": [
+        "S20261221T0050Z-S09"
+      ]
+    },
+    {
+      "id": "S20261221T0050Z-S11",
+      "key": "https://pda.energydataweb.com/api/view/2653/Early%20M%26V%20Report%20PY%202020%20PGE%20Res%20P4P%2007-12-2022%20Draft%20Final.pdf",
+      "url": "https://pda.energydataweb.com/api/view/2653/Early%20M%26V%20Report%20PY%202020%20PGE%20Res%20P4P%2007-12-2022%20Draft%20Final.pdf",
+      "title": "Early M&V Report for Program Year 2020 Residential Pay-for-Performance Program",
+      "type": "commissioned evaluation draft",
+      "reporter_role": "Demand Side Analytics for Pacific Gas and Electric",
+      "published": "2022-07-12",
+      "accessed": "2026-12-21",
+      "scope_read": "Draft final cover, executive summary, payment rule, cohort and methods sections",
+      "access_limit": "Public draft final version; not an invoice, household file or subsequent decision",
+      "evidence_chain": "pge-res-p4p",
+      "related_ids": [
+        "S20261221T0050Z-S12"
+      ]
+    },
+    {
+      "id": "S20261221T0050Z-S12",
+      "key": "https://www.auditor.ca.gov/reports/2023-127/",
+      "url": "https://www.auditor.ca.gov/reports/2023-127/",
+      "title": "The California Public Utilities Commission: Energy efficiency program audit (2023-127)",
+      "type": "public oversight audit",
+      "reporter_role": "California State Auditor, independent regulator oversight",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "Pay-for-performance section, coverage limits and Appendix B.2",
+      "access_limit": "Reported aggregate spending is across four utilities and sectors, not Franklin Energy’s receipts",
+      "evidence_chain": "pge-res-p4p",
+      "related_ids": [
+        "S20261221T0050Z-S11"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0050Z-O01",
+      "source_id": "S20261221T0050Z-S01",
+      "locator": "Abstract; §III.B.2 and temperature analysis",
+      "evidence_kind": "field study",
+      "observation": "The Michigan WAP experiment (~30,000 in study population) found model-projected savings over three times the measured-data-based estimates; a temperature substudy did not detect significantly higher indoor temperatures at weatherized homes.",
+      "interpretation": "A plausible behavioral explanation is not established by the performance gap itself.",
+      "limits": "Encouragement design with low take-up; study population is not treatment count; sampled temperature checks do not capture all comfort changes.",
+      "context": "Low-income residential weatherization",
+      "regions": [
+        "US—Michigan"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field experiment",
+        "program evaluation"
+      ],
+      "activities": [
+        "recruitment",
+        "model validation"
+      ],
+      "methods": [
+        "randomized encouragement",
+        "utility records",
+        "indoor temperature measurement"
+      ],
+      "frameworks_or_combinations": [
+        "engineering forecast + empirical comparison"
+      ],
+      "tools": [
+        "home energy audit model"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "field-evaluated",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O02",
+      "source_id": "S20261221T0050Z-S02",
+      "locator": "Abstract, research design and conclusion excerpts",
+      "evidence_kind": "comparison case",
+      "observation": "National evaluators sampled agencies using probability proportional to size and used homes weatherized the following year as a comparison for 2008. They reported positive estimated combined benefits for PY 2008 and 2010 and variation by house type, climate and fuel.",
+      "interpretation": "A national program judgment need not match a Michigan energy-focused estimate when samples, timing and monetized co-benefits differ.",
+      "limits": "Not a reanalysis of the same sample or proof of a competing causal explanation; public publisher extracts only.",
+      "context": "National weatherization evaluation",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "estimating net benefit",
+        "design comparison"
+      ],
+      "methods": [
+        "agency sampling",
+        "comparison group"
+      ],
+      "frameworks_or_combinations": [
+        "energy + non-energy benefits"
+      ],
+      "tools": [],
+      "signals": [
+        "contradictory evidence"
+      ],
+      "technology_maturity": "operational program",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0050Z-O03",
+      "source_id": "S20261221T0050Z-S03",
+      "locator": "§§3.3–3.4; Fig. 5 and Table 2",
+      "evidence_kind": "comparative measurement",
+      "observation": "In 1,172 Swiss buildings with paired readings and certificates, authors’ median savings deficit was 37.3% using theoretical consumption both sides versus 3.6% with measured pre-retrofit use and modelled post-retrofit use.",
+      "interpretation": "A model can still be useful when the baseline and decision purpose are changed.",
+      "limits": "Not an independent test of contractor workmanship; authors excluded buildings with a worse post-retrofit label and note possible selection bias.",
+      "context": "Cantonal Energy Certificate for Buildings",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "building performance research"
+      ],
+      "activities": [
+        "baseline comparison",
+        "data cleaning"
+      ],
+      "methods": [
+        "registry linkage",
+        "pre/post comparison"
+      ],
+      "frameworks_or_combinations": [
+        "measured baseline + theoretical target"
+      ],
+      "tools": [
+        "CECB"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "field-tested analytic method",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O04",
+      "source_id": "S20261221T0050Z-S04",
+      "locator": "Avertissement; revised report introduction, method and results",
+      "evidence_kind": "version revision",
+      "observation": "The September 2026 revision changed earlier estimated use reductions from 5.4% to 5.0% for electrically heated houses and 8.9% to 6.6% for gas-heated houses. The updated paper reports actual-consumption estimates around 42% of conventional savings for both fuels.",
+      "interpretation": "Traceable replacement should expose the affected estimates as well as what changed in the data pipeline.",
+      "limits": "Revision combines better identification of treated homes and main heating fuel with a longer window through 2024; contributions of each change and policy uptake not verified. The comparator is not known to be untouched by unsubsidized works.",
+      "context": "Subsidized single-family insulation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "fr"
+      ],
+      "research_types": [
+        "government statistical research"
+      ],
+      "activities": [
+        "data linkage",
+        "method revision",
+        "revision communication"
+      ],
+      "methods": [
+        "staggered difference-in-differences",
+        "smart meter records"
+      ],
+      "frameworks_or_combinations": [
+        "administrative aid records + consumption + covariates"
+      ],
+      "tools": [
+        "Linky",
+        "Gazpar"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "revised working paper",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0050Z-O05",
+      "source_id": "S20261221T0050Z-S05",
+      "locator": "Executive summary; final report pp. 75, 82–83, 91–92",
+      "evidence_kind": "observed method limitation",
+      "observation": "Investigators recruited 2,455 voucher and 105 local-authority scheme homes. Type A smart-meter methods could detect change for some insulation types at cohort level, but uncertainty ruled them out for judging individual-property changes in this sample. Type B added in-home temperatures and had higher plausibility rates.",
+      "interpretation": "The same pipeline can support stock-level inquiry yet be unsuitable for accepting one contractor’s work.",
+      "limits": "Plausibility is not accuracy against a gold standard; equipment, use and temperatures affect the in-use heat loss measure (W/K), not a direct bill-saving calculation.",
+      "context": "UK Green Homes Grant",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "commissioned field evaluation"
+      ],
+      "activities": [
+        "remote measurement",
+        "comparative validation"
+      ],
+      "methods": [
+        "smart-meter modelling",
+        "room temperature sensing",
+        "sub-sampling"
+      ],
+      "frameworks_or_combinations": [
+        "Type A/B SMETER + EPC-based comparator"
+      ],
+      "tools": [
+        "EDF Deconstruct+",
+        "UCL-PTG"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "field tested",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O06",
+      "source_id": "S20261221T0050Z-S06",
+      "locator": "RetroMeter decision pp. 76–78",
+      "evidence_kind": "funding decision",
+      "observation": "Ofgem approved Alpha funding. Assessors flagged implementation barriers beyond the demand model while still recommending funding.",
+      "interpretation": "Initial acceptance had a bounded exploratory purpose, not approval of routine deployment.",
+      "limits": "Potential benefits, not actual delivery; this decision did not review a Beta application.",
+      "context": "Strategic Innovation Fund",
+      "regions": [
+        "Great Britain"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "innovation appraisal"
+      ],
+      "activities": [
+        "funding review"
+      ],
+      "methods": [
+        "expert assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "SIF Alpha"
+      ],
+      "signals": [
+        "proposed solution"
+      ],
+      "technology_maturity": "funded experiment",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0050Z-O07",
+      "source_id": "S20261221T0050Z-S07",
+      "locator": "Baseline/reporting periods and model comparison table",
+      "evidence_kind": "method benchmark",
+      "observation": "On an assumed-no-retrofit sample, the data scientists reported annual median CVRMSE of 19% for weather-only baselines, 9.4% for consumption-profile matching and 5% for an aggregated group of 25 homes.",
+      "interpretation": "A comparison cohort can improve prediction while introducing additional data and stewardship dependencies.",
+      "limits": "Benchmarks across distinct aggregation units; assumes no intervention in test homes; not a reading of actual retrofit savings or a universal minimum sample.",
+      "context": "RetroMeter Alpha technical work",
+      "regions": [
+        "Great Britain"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "baseline validation",
+        "match selection"
+      ],
+      "methods": [
+        "out-of-period prediction",
+        "profile matching"
+      ],
+      "frameworks_or_combinations": [
+        "meter records + weather + comparators"
+      ],
+      "tools": [
+        "OpenEEmeter"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": "prototype tested",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0050Z-O08",
+      "source_id": "S20261221T0050Z-S08",
+      "locator": "Alpha closeout §§1, 4–5, 7; operator FY2024/25 summary §8.1",
+      "evidence_kind": "non-continuation decision",
+      "observation": "Electricity North West said it did not submit a Beta application: the team saw merit in the method but judged the distribution-network innovation funding route a poor fit as much of the benefit accrued elsewhere. The report described planned trials and still-open access/acceptance risks.",
+      "interpretation": "A named project owner can choose not to carry a useful method forward because costs and value fall on different parties.",
+      "limits": "Not a rejected grant, not proof other organisations stopped; no completed live-scale trial or resulting payment established in this chain. Same operator’s later summary is not independent.",
+      "context": "RetroMeter Alpha 10084666",
+      "regions": [
+        "Great Britain"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "innovation implementation study"
+      ],
+      "activities": [
+        "pilot planning",
+        "risk review",
+        "funding exit"
+      ],
+      "methods": [
+        "partner engagement",
+        "value mapping"
+      ],
+      "frameworks_or_combinations": [
+        "network innovation business case"
+      ],
+      "tools": [
+        "risk register",
+        "Smarter Networks Portal"
+      ],
+      "signals": [
+        "abandonment",
+        "organizational barrier"
+      ],
+      "technology_maturity": "Alpha closed; no Beta application",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O09",
+      "source_id": "S20261221T0050Z-S09",
+      "locator": "§§2.1.1 and 2.2.4, Tables 2-1, 2-7 and 2-8",
+      "evidence_kind": "measurement attrition",
+      "observation": "DNV measured adoption using self-reported installation weighted by recommended savings (Pearl used points); separate matched bill analysis required sufficient actual reads plus a comparator. Electric cases used varied from 218/291 for National Grid to 14/641 for RG&E and 0/92 for Central Hudson.",
+      "interpretation": "Receiving bills and having usable research data are separate states with differing geographic representation.",
+      "limits": "Counts are pooled roster rows across the studied programs for 2020; survey measure adoption is not verified installation or realized bill savings.",
+      "context": "Residential assessment and rating projects",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation",
+        "survey research"
+      ],
+      "activities": [
+        "attrition analysis",
+        "recruitment",
+        "billing linkage"
+      ],
+      "methods": [
+        "stratified survey",
+        "matched consumption analysis"
+      ],
+      "frameworks_or_combinations": [
+        "self-report + energy model + separate billing analysis"
+      ],
+      "tools": [
+        "utility billing records"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": "operational evaluation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O10",
+      "source_id": "S20261221T0050Z-S10",
+      "locator": "Appendix C pp. C-20–C-21; DNV §§3.3–3.5",
+      "evidence_kind": "recipient decision",
+      "observation": "NYSERDA marked the recommendation to retain the 46% fossil-measure adoption assumption as rejected, stating 38% would be used in the 2024 forecast for conservatism. It deferred gas realization rates for reported savings pending Phase 2, and separately chose to study rather than exclude fuel switching.",
+      "interpretation": "An evidence recipient can accept a new estimate, reject the evaluator’s recommendation, and still defer using a different metric.",
+      "limits": "Recipient’s published decision, not a recalculation or proof of final forecast execution; 38% fossil adoption is not metered savings or the Pearl metric.",
+      "context": "REA commissioned evaluation response",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evaluation use",
+        "program evaluation"
+      ],
+      "activities": [
+        "assumption review",
+        "forecasting",
+        "response tracking"
+      ],
+      "methods": [
+        "documented response to recommendations"
+      ],
+      "frameworks_or_combinations": [
+        "phase-gated evaluation"
+      ],
+      "tools": [
+        "CEF annual report"
+      ],
+      "signals": [
+        "recipient disagreement"
+      ],
+      "technology_maturity": "published decision; execution unverified",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O11",
+      "source_id": "S20261221T0050Z-S10",
+      "locator": "Single-family Pay for Performance milestones and output table",
+      "evidence_kind": "program discontinuation",
+      "observation": "NYSERDA reported National Grid’s residential pilot publicly launched April 2022, one participating aggregator and zero residential projects implemented as of end-2024. PSEG Long Island received no procurement proposals and stopped pursuing its pilot. The parent program closed in early 2023 and redirected unspent funds.",
+      "interpretation": "Launch, aggregator participation and completed jobs are not interchangeable as evaluation denominators.",
+      "limits": "Separate program from REA; no inference that the homes failed to save energy or that a meter model was rejected on accuracy grounds.",
+      "context": "Clean Energy Fund pay-for-performance pilot",
+      "regions": [
+        "US—New York"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program monitoring"
+      ],
+      "activities": [
+        "procurement",
+        "milestone tracking",
+        "closure"
+      ],
+      "methods": [
+        "administrative metrics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CEF milestone ledger"
+      ],
+      "signals": [
+        "abandonment",
+        "organizational barrier"
+      ],
+      "technology_maturity": "closed pilot",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0050Z-O12",
+      "source_id": "S20261221T0050Z-S11",
+      "locator": "Executive summary, Tables 1-2/1-3 and §§2–3",
+      "evidence_kind": "operational workflow",
+      "observation": "The PG&E draft reports a per-unit aggregator payment rule based on gross portfolio savings from weather-normalized site records; the evaluation used matched adjustments for COVID-era changes, reporting 331.81 MWh for 903 electric participants and 19,753 therms for 729 gas participants in the 2019-installation cohort.",
+      "interpretation": "Paid, evaluated and claimed values can have different baselines even when fed by the same meters.",
+      "limits": "Draft final; different fuel denominators can overlap; three program models include non-retrofit interventions. No invoices or settlement amounts were read.",
+      "context": "Pacific Gas and Electric residential Pay for Performance",
+      "regions": [
+        "US—California"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "program evaluation"
+      ],
+      "activities": [
+        "payment assessment",
+        "out-of-sample validation"
+      ],
+      "methods": [
+        "weather-normalized pre/post",
+        "comparison group"
+      ],
+      "frameworks_or_combinations": [
+        "gross CalTRACK + COVID-adjusted evaluation"
+      ],
+      "tools": [
+        "CalTRACK"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": "deployed program; provisional evaluation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0050Z-O13",
+      "source_id": "S20261221T0050Z-S12",
+      "locator": "Pay-for-performance section and Appendix B.2",
+      "evidence_kind": "independent audit",
+      "observation": "State auditors identified PG&E’s Comfortable Home Rebates as using a performance-contingent contractor rule; in 2022 the four audited utilities spent $23.5m on pay-for-performance programs (5.5% of $425m across sectors). The CPUC did not identify why expansion had been limited.",
+      "interpretation": "There is an operational counterexample to non-continuation, not evidence that the route scaled uniformly.",
+      "limits": "California audit does not establish a Franklin Energy transaction amount or purely residential spending; premise concerns design and use, not effectiveness everywhere.",
+      "context": "Four utility portfolios, 2012–22",
+      "regions": [
+        "US—California"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "oversight audit"
+      ],
+      "activities": [
+        "expenditure verification",
+        "policy implementation review"
+      ],
+      "methods": [
+        "administrative record audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "utility spending records"
+      ],
+      "signals": [
+        "existing solution",
+        "limited adoption"
+      ],
+      "technology_maturity": "operational but limited scale",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Locate a versioned forecast, settlement or methods register recording an actual adoption/appeal and which baseline was used; try agricultural energy audits or another non-household evaluation setting with incomplete utility access."
+}
