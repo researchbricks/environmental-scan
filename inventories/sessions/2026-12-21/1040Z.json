@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1040Z",
+  "scheduled_for": "2026-12-21T10:40:00Z",
+  "recorded_at": "2026-12-21T10:41:27.841Z",
+  "note_path": "rounds/ongoing/2026-12-21/1040Z.md",
+  "status": "evidence",
+  "question": "What gets kept when a library’s list says a book is no longer used?",
+  "queries": [
+    "library weeding collection circulation data deselection faculty review kept overrides case study library books withdrawal retention spreadsheet actual outcomes",
+    "descarte expurgo bibliotecas universidade circulação avaliação acervo comissão critérios estudo caso devolução descarte dados",
+    "library shared print withdrawal error holdings retained HathiTrust false matches staff verification evaluation",
+    "desbastamento descarte livros biblioteca universitária estudo de caso uso dados circulação avaliação relatório artigo Brasil descarte livros"
+  ],
+  "screened": [
+    {
+      "candidate": "BYU large-scale weeding article",
+      "reason": "Repository landing and abstract read, but the article download did not open. Not counted as a full case."
+    },
+    {
+      "candidate": "Several publisher mass-deselection case studies",
+      "reason": "Publisher blocked relevant full view. Not used for outcomes from snippets."
+    },
+    {
+      "candidate": "Brazilian university policies",
+      "reason": "Used a descriptive case about actual stages rather than interpreting current rules."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1040Z-S01",
+      "key": "url:https://portal.febab.org.br/snbu2025/article/view/3664",
+      "url": "https://portal.febab.org.br/snbu2025/article/view/3664",
+      "title": "Avaliação, desbastamento e descarte de acervo: relato de experiência do SiB/FURG",
+      "type": "descriptive practice research",
+      "reporter_role": "Vanessa Dias Santiago and colleagues, Federal University of Rio Grande",
+      "published": "2025-11",
+      "accessed": "2026-12-21",
+      "scope_read": "SNBU 2025 PDF, methods and pp.4–8, covering 2018 cohort and reported 2024 follow-through.",
+      "access_limit": "Report concerns two of seven libraries. Authors describe changes to internal rules, not a basis for legal advice or proof of patron outcomes.",
+      "evidence_chain": "furg-brazil-library-deselection-2018-cohort",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1040Z-S02",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC64764/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC64764/",
+      "title": "Comprehensive weeding of an academic health sciences collection: the Briscoe Library experience",
+      "type": "peer-reviewed practice report",
+      "reporter_role": "Rajia C. Tobia, Associate Library Director for Collection Development",
+      "published": "2002-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, shelf check, results, reader feedback, final dispositions and limitations.",
+      "access_limit": "Historical case, one institution; no later circulation improvement data at publication and no per-title audit repeated here.",
+      "evidence_chain": "tobia-briscoe-library-deselection",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1040Z-S03",
+      "key": "url:https://www.southwestern.edu/library/a-z/deselection-process/",
+      "url": "https://www.southwestern.edu/library/a-z/deselection-process/",
+      "title": "Deselection Process",
+      "type": "institutional procedure with practice notes",
+      "reporter_role": "Southwestern University Library staff",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Public deselection process, retention criteria and day-to-day main-list and duplicate-list notes.",
+      "access_limit": "Public guide describes procedures and local discrepancies; whole project outcomes not established.",
+      "evidence_chain": "southwestern-library-sleeve-and-spreadsheet-review",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1040Z-S04",
+      "key": "url:https://help.hathitrust.universityofcalifornia.edu/support/solutions/articles/9000236284-shared-print-uc-faq",
+      "url": "https://help.hathitrust.universityofcalifornia.edu/support/solutions/articles/9000236284-shared-print-uc-faq",
+      "title": "Shared Print: UC FAQ",
+      "type": "programme operator documentation",
+      "reporter_role": "California Digital Library Shared Print Program staff",
+      "published": "2025-11-13",
+      "accessed": "2026-12-21",
+      "scope_read": "FAQ marked modified 13 November 2025; retention validation, registry disclosure and local status.",
+      "access_limit": "General operator disclosure, not evidence that a specific committed volume was missing or an error rate.",
+      "evidence_chain": "uc-hathitrust-shared-print-retention-registration",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1040Z-O01",
+      "source_id": "S20261221T1040Z-S01",
+      "locator": "pp.4–6, triage and status transitions",
+      "evidence_kind": "reported operational workflow",
+      "observation": "FURG librarians list books with at least five years without recorded lending or on-site consultation; faculty representatives help evaluate them. The case describes a searchable inactive status that still permits retrieval and a rule for returning items to active status when requested.",
+      "interpretation": "Low recorded use triggers a review, not an irreversible judgment. Retrievability is a deliberate feature of the intermediate state.",
+      "limits": "Report gives the process and disposition counts, not item-level logs verifying each reinstatement. No claim about present-day official policy beyond the described case.",
+      "context": "FURG inactive academic collection",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "library practice evaluation",
+        "observational documentation"
+      ],
+      "activities": [
+        "triage"
+      ],
+      "methods": [
+        "circulation review and faculty assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ARGO"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1040Z-O02",
+      "source_id": "S20261221T1040Z-S01",
+      "locator": "pp.6–7, cohort and later disposition",
+      "evidence_kind": "reported outcomes and dated change",
+      "observation": "About 3,528 books in two libraries were reviewed: nine marked special/historical, 15 for active shelves and 166 for remaining inactive; the rest were assessed for disposal. A 2018-specific label distinguished the group later reviewed in 2024, when removals from the inactive room went to community donation instead of the earlier recycling route.",
+      "interpretation": "Cohort marking preserves later eligibility to review and historical context. A disposal decision, its route and actual receipt should be different fields.",
+      "limits": "Counts are reported dispositions, not a verified exact count of items physically discarded. The report says people took offered books but supplies neither a recipient follow-up nor a count.",
+      "context": "FURG 2018 cohort and 2024 follow-through",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "library practice evaluation",
+        "observational documentation"
+      ],
+      "activities": [
+        "disposition"
+      ],
+      "methods": [
+        "cohort tracking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ARGO and physical labels"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1040Z-O03",
+      "source_id": "S20261221T1040Z-S02",
+      "locator": "Methods and Discussion: bookmark sampling",
+      "evidence_kind": "reported observation and decision",
+      "observation": "Briscoe librarians left bookmarks in candidate items for two to six months. Reshelving staff removed them when items circulated or were noticed in use on site. The report says those signals were the most useful source for retention and items flagged that way were usually kept; on-site use was not routinely logged.",
+      "interpretation": "A physical trace supplied evidence absent from the catalogue. Being observed off the shelf produced a different result than having no loan record.",
+      "limits": "Not randomized or comprehensive observation of in-library use; retains books noticed by staff, not all uses.",
+      "context": "Briscoe Library shelf check",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "library practice evaluation",
+        "observational documentation"
+      ],
+      "activities": [
+        "observing use"
+      ],
+      "methods": [
+        "shelf bookmark observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper bookmarks"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1040Z-O04",
+      "source_id": "S20261221T1040Z-S02",
+      "locator": "Results and Discussion: removal and transfers",
+      "evidence_kind": "reported implementation and non-use",
+      "observation": "The authors report 11,777 books and audiovisual items withdrawn over eighteen months, no transfer requests from sister libraries and only a few acquisitions by charities after examining samples. They expected later visibility and circulation benefits but had no evidence of improved circulation at publication.",
+      "interpretation": "Items can be offered but not taken. A completed withdrawal and cleared shelf space say little about future readership or transfers.",
+      "limits": "One historical case, no effect estimate on circulation or comprehensive downstream recipient tracking.",
+      "context": "Briscoe Library disposition",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "library practice evaluation",
+        "observational documentation"
+      ],
+      "activities": [
+        "transfer"
+      ],
+      "methods": [
+        "transfer and disposal records"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "III catalogue"
+      ],
+      "signals": [
+        "reported non-use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1040Z-O05",
+      "source_id": "S20261221T1040Z-S03",
+      "locator": "Basic Procedures and Duplicates",
+      "evidence_kind": "declared decision process and practitioner observation",
+      "observation": "The library documents reducing the candidate export with newer usage data, distinguishing checked-out, missing and already-removed books at shelf check, and accepting feedback using a paper sleeve or a shared spreadsheet. It notes a small subset of items marked as duplicates did not appear in the export.",
+      "interpretation": "The last export is not the whole review population. A potentially missing item is not deleted until evidence reconciles the catalogue and shelf.",
+      "limits": "The guide records workflow and a local mismatch without quantified prevalence, representative feedback or verified final dispositions.",
+      "context": "Southwestern University library list and shelf review",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "library practice evaluation",
+        "observational documentation"
+      ],
+      "activities": [
+        "record validation"
+      ],
+      "methods": [
+        "catalogue reconciliation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Google Sheets and book sleeves"
+      ],
+      "signals": [
+        "scope limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1040Z-O06",
+      "source_id": "S20261221T1040Z-S04",
+      "locator": "For Retention Libraries and Commitments at the RLFs",
+      "evidence_kind": "operator disclosure",
+      "observation": "The FAQ says physical validation of each copy is not required for commitment, and errors such as an unowned copy or incorrect identifiers may be discovered. UC describes registering commitments in a shared catalogue to make them discoverable to partners and separately updating local identifiers.",
+      "interpretation": "A searchable preservation promise is not a physically inspected object or a confirmed usable alternative that an independent library can rely on without qualification.",
+      "limits": "Operator guidance and project status; no physical validation rate, and planned local updates are not treated as complete.",
+      "context": "UC shared-print library commitments",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "library practice evaluation",
+        "observational documentation"
+      ],
+      "activities": [
+        "preservation disclosure"
+      ],
+      "methods": [
+        "shared registry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "HathiTrust and WorldCat"
+      ],
+      "signals": [
+        "verification limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a dated recipient record of reuse after library transfer or donation, or a recipient rejecting a specific offered item for a documented reason. Do not equate taking a copy with later use."
+}
