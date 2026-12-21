@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1000Z",
+  "scheduled_for": "2026-12-21T10:00:00Z",
+  "recorded_at": "2026-12-21T10:01:04.946Z",
+  "note_path": "rounds/ongoing/2026-12-21/1000Z.md",
+  "status": "evidence",
+  "question": "What do public newsroom corrections preserve about the original data, claim, and distribution?",
+  "queries": [
+    "newsroom correction methodology investigation data analysis reader found error corrected revised published data example newsroom ProPublica NPR public dataset correction journalist",
+    "site:propublica.org corrections dataset methodology reader reporting change analysis corrected data story notebook revised",
+    "site:themarkup.org correction dates data methodology misstated revised reader data audited version",
+    "site:projects.propublica.org \"Correction\" opportunity gap data corrected high school methodology",
+    "site:propublica.org \"Correction\" \"Opportunity Gap\" data data methodology OCR school",
+    "site:themarkup.org \"Correction\" \"methodology\" \"data\" The Markup updated reanalyzed",
+    "site:projects.propublica.org private school demographics data methodology segregation academy data download 2025 update"
+  ],
+  "screened": [
+    {
+      "candidate": "ProPublica Miseducation state views",
+      "reason": "Different interactive mentions possible upstream updates but the viewed examples do not document a dated correction."
+    },
+    {
+      "candidate": "NPR broader policy and multiple republished public-editor notes",
+      "reason": "Selected the direct published case rather than counting syndicated copies, generic policy or unrelated allegations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1000Z-S01",
+      "key": "url:https://projects.propublica.org/private-school-demographics/",
+      "url": "https://projects.propublica.org/private-school-demographics/",
+      "title": "Private School Demographics",
+      "type": "data journalism interactive and correction",
+      "reporter_role": "Sergio Hernández, Nat Lash and Brandon Roberts, ProPublica",
+      "published": "2025-01-16",
+      "accessed": "2026-12-21",
+      "scope_read": "State summary table notes, 27 January 2025 correction and About This Data introduction.",
+      "access_limit": "Current public display and dated note, not a byte-for-byte snapshot of the earlier display or analysis database.",
+      "evidence_chain": "propublica-private-school-demographics-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1000Z-S02",
+      "key": "url:https://github.com/propublica/guides/blob/master/news-apps.md",
+      "url": "https://github.com/propublica/guides/blob/master/news-apps.md",
+      "title": "ProPublica News Apps Style Guide",
+      "type": "newsroom practice guide",
+      "reporter_role": "ProPublica news applications team",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Corrections, Methodology and stopping updates entries.",
+      "access_limit": "House guidance, not evidence that every product follows it or readers saw notices.",
+      "evidence_chain": "propublica-app-corrections-guidance",
+      "related_ids": [
+        "S20261221T1000Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T1000Z-S03",
+      "key": "url:https://source.opennews.org/articles/times-regrets-programmer-error/",
+      "url": "https://source.opennews.org/articles/times-regrets-programmer-error/",
+      "title": "The Times Regrets the Programmer Error",
+      "type": "practitioner retrospective",
+      "reporter_role": "Jacob Harris, then a newsroom software architect",
+      "published": "2013-09-19",
+      "accessed": "2026-12-21",
+      "scope_read": "A Carnival of Errors, New York City primary interactive examples and policy discussion.",
+      "access_limit": "Reports author's work practices and two historical examples; not a current newsroom audit. No attempt to reconstruct exact vote figures.",
+      "evidence_chain": "harris-nyc-election-results-corrections-2013",
+      "related_ids": [
+        "S20261221T1000Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1000Z-S04",
+      "key": "url:https://themarkup.org/google-the-giant/2020/07/28/how-we-analyzed-google-search-results-web-assay-parsing-tool",
+      "url": "https://themarkup.org/google-the-giant/2020/07/28/how-we-analyzed-google-search-results-web-assay-parsing-tool",
+      "title": "How We Analyzed Google’s Search Results",
+      "type": "data journalism methods report",
+      "reporter_role": "Leon Yin and Adrianne Jeffries, The Markup",
+      "published": "2020-07-28",
+      "accessed": "2026-12-21",
+      "scope_read": "Sample and rendering attrition, audit, and public correction note.",
+      "access_limit": "Single historical inventory, no external rerun. Does not publish the exact date of the correction in its correction block.",
+      "evidence_chain": "markup-google-search-results-audit-2020",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1000Z-S05",
+      "key": "url:https://www.nhpr.org/2022-12-16/corrections-rock",
+      "url": "https://www.nhpr.org/2022-12-16/corrections-rock",
+      "title": "Corrections rock!",
+      "type": "public editor case review",
+      "reporter_role": "NPR Public Editor team; interview with original science reporter, hosted by NHPR",
+      "published": "2022-12-16",
+      "accessed": "2026-12-21",
+      "scope_read": "From the Inbox; reader question, reporter's account and summarized original correction.",
+      "access_limit": "Retrospective attribution audit; original multitrack audio and audience reach were not tested or reconstructed.",
+      "evidence_chain": "npr-2022-off-mic-speaker-correction",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1000Z-O01",
+      "source_id": "S20261221T1000Z-S01",
+      "locator": "State table notes and 27 January correction",
+      "evidence_kind": "published editorial correction",
+      "observation": "ProPublica says the table note incorrectly characterized a 2021–22 private school enrollment count as a national agency estimate. It updated headers and notes to distinguish the database count, which does not account for nonresponse, from agency estimates.",
+      "interpretation": "A value may remain unchanged while its interpretation changes substantially; attach a correction to the measure definition as well as display text.",
+      "limits": "The note documents labelling changes but does not independently prove whether numeric data also changed, who first spotted the issue, or impact on downstream readings.",
+      "context": "US news interactive on schooling",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data journalism",
+        "editorial quality review"
+      ],
+      "activities": [
+        "correction"
+      ],
+      "methods": [
+        "dated note comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "interactive table"
+      ],
+      "signals": [
+        "coverage limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1000Z-O02",
+      "source_id": "S20261221T1000Z-S02",
+      "locator": "Corrections and Methodology",
+      "evidence_kind": "published practitioner guidance",
+      "observation": "The guide calls for putting a correction wherever the affected data appeared, and for removing obsolete correction labels when the corrected data are no longer part of a refreshed app. It separately asks news teams to link to the data sources, cleaning and analysis.",
+      "interpretation": "A notice can have its own validity period, different from the data version. A separate history may still be necessary for people reconstructing a past view.",
+      "limits": "This is a declared process, not proof it reached readers or that old revisions were otherwise retained.",
+      "context": "Data newsroom corrections standards",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data journalism",
+        "editorial quality review"
+      ],
+      "activities": [
+        "publication"
+      ],
+      "methods": [
+        "house guide"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "news app"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T1000Z-O03",
+      "source_id": "S20261221T1000Z-S03",
+      "locator": "2013 New York City primary interactive and policy discussion",
+      "evidence_kind": "first-person newsroom account",
+      "observation": "A provisional results map refreshed after a provider corrected a reporting error without a separate text notice. In a contrasting case, the results carried an appended correction for a candidate name published incorrectly by the same provider.",
+      "interpretation": "Same publisher and feed, different decision about whether an upstream update warranted a durable notice. Recency, provisional status and the affected artifact matter.",
+      "limits": "Author's historical recounting; did not audit original page states, reach, or all upstream correction procedures.",
+      "context": "NYC election results newsroom",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data journalism",
+        "editorial quality review"
+      ],
+      "activities": [
+        "maintenance"
+      ],
+      "methods": [
+        "retrospective process account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "automatically updated map"
+      ],
+      "signals": [
+        "trade-off"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1000Z-O04",
+      "source_id": "S20261221T1000Z-S04",
+      "locator": "Sample and rendering attrition",
+      "evidence_kind": "reported analysis exclusion",
+      "observation": "The reporters recorded 42,104 captured records and retained 15,269 HTML records after removing repeated searches and 1,539 records that failed later rendering checks. They say assets expired between the capture and rerun.",
+      "interpretation": "Stored source text and a retained screenshot can support different checks. A capture that cannot be re-rendered need not be silently treated as a null observation.",
+      "limits": "Dataset reduction includes duplicate removal, not just expired rendering; no assessment of whether missing records changed all conclusions.",
+      "context": "Newsroom web study",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data journalism",
+        "editorial quality review"
+      ],
+      "activities": [
+        "data cleaning"
+      ],
+      "methods": [
+        "reanalysis and exclusion log"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "saved HTML and screenshots"
+      ],
+      "signals": [
+        "loss"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1000Z-O05",
+      "source_id": "S20261221T1000Z-S04",
+      "locator": "Public correction",
+      "evidence_kind": "reported editorial correction",
+      "observation": "The newsroom says two percentages were attributed to the wrong comparison categories, including first screen versus first page and a subset versus the full sample.",
+      "interpretation": "Link each textual claim to both its measured unit and its reporting denominator. A prose transposition is distinct from losing inputs or redoing the analysis.",
+      "limits": "Correction does not say erroneous values originated in the dataset or that analysis had to be rerun.",
+      "context": "Newsroom reporting methods",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data journalism",
+        "editorial quality review"
+      ],
+      "activities": [
+        "correction"
+      ],
+      "methods": [
+        "claim-labelling audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "methodology page"
+      ],
+      "signals": [
+        "reported error"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1000Z-O06",
+      "source_id": "S20261221T1000Z-S05",
+      "locator": "From the Inbox: attribution case",
+      "evidence_kind": "reported source correction and public editor review",
+      "observation": "The original reporter told the public editor an off-mic comment was assigned to the wrong person even though identities for the people at the table had been captured. Another person at the table pointed out the error. A later listener asked what had happened, and the public editor published the reporter's explanation.",
+      "interpretation": "Evidence existed at the source, but the claim-to-evidence assignment failed during assembly. The witness who identified the error and the reader who asked about standards played different roles.",
+      "limits": "Account and published correction, not an independent analysis of voices or proof every listener saw or heard the correction.",
+      "context": "US public-radio editing and reader feedback",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "data journalism",
+        "editorial quality review"
+      ],
+      "activities": [
+        "verification"
+      ],
+      "methods": [
+        "source verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "audio cuts and correction log"
+      ],
+      "signals": [
+        "positive correction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a case with both a correction at the original venue and a dated recipient acknowledgement identifying how a downstream guide or tool changed."
+}
