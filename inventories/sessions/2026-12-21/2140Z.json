@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2140Z",
+  "scheduled_for": "2026-12-21T21:40:00Z",
+  "recorded_at": "2026-12-21T21:42:29.604Z",
+  "note_path": "rounds/ongoing/2026-12-21/2140Z.md",
+  "status": "evidence",
+  "question": "Which checks distinguish wrong labels, unregistered objects, multiple components, and a real identity collision during catalog transfer?",
+  "queries": [
+    "ship museum object accession catalog registrar numbering labels condition preservation field case data museum study collections management offline paper barcode accession reconciliation drawers",
+    "museum collection inventory barcode error missed misplaced accession register inventory museum rfid reconciliation conservation case study documented",
+    "museu inventário acervo número etiqueta divergência ficha inventário museológico estudo caso Brasil identificação reserva técnica",
+    "museu acervo inventário redescoberta divergências número duplicado catalogação etiqueta estudo caso Brasil fichas reserva técnica museológico experiência",
+    "\"Os desafios do processo de inventariação\" \"CASA DAS ONZE JANELAS\" artigo revista doi"
+  ],
+  "screened": [
+    {
+      "candidate": "Collections Trust Spectrum numbering and inventory guides",
+      "reason": "Useful normative comparison, but not another implementation record.",
+      "url": "https://collectionstrust.org.uk/resource/numbering/"
+    },
+    {
+      "candidate": "Brazilian Ibram inventory specification",
+      "reason": "Standard cited in the Belém case; saved the actual local adaptations rather than claiming compliance.",
+      "url": "https://www.gov.br/museus/pt-br/assuntos/legislacao-e-normas/outros-instrumentos-normativos/resolucao-normativa-ibram-no-6-de-31-de-agosto-de-2021"
+    },
+    {
+      "candidate": "RFID, chip and GPS search results",
+      "reason": "Not counted as installed or evaluated based on suggestions in the Catalonia account."
+    },
+    {
+      "candidate": "Fundo Z subsequent proceedings and mirrors",
+      "reason": "Same underlying project; focus on the document directly supporting temporary-label and control-number observations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2140Z-S01",
+      "key": "url:https://blog.museunacional.cat/en/let-the-storage-rooms-speak/",
+      "url": "https://blog.museunacional.cat/en/let-the-storage-rooms-speak/",
+      "title": "Let the storage rooms speak!",
+      "type": "museum practitioner account",
+      "reporter_role": "Mónica Baró, Neus Conte and Marta Masafret, registration and collection-documentation staff",
+      "published": "2022-05-12",
+      "accessed": "2026-12-21",
+      "scope_read": "Project narrative, exceptional mismatch and follow-up plans",
+      "access_limit": "Staff account of inspection in progress and an exceptional case; no project-wide closure totals.",
+      "evidence_chain": "mnac-storage-room-reconciliation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2140Z-S02",
+      "key": "doi:10.1002/bult.156",
+      "url": "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/bult.156",
+      "title": "Museum Informatics: Sociotechnical Information Infrastructures in Museums",
+      "type": "field account",
+      "reporter_role": "Paul F. Marty, information science researcher",
+      "published": "2000",
+      "accessed": "2026-12-21",
+      "scope_read": "Artifact packing and reconciliation case, and its workflow context",
+      "access_limit": "One error traced during a move; final resolution not reported.",
+      "evidence_chain": "marty-museum-packing-duplicate-id",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2140Z-S03",
+      "key": "url:https://ao.parliament.nz/2006/heritage/part5.htm",
+      "url": "https://ao.parliament.nz/2006/heritage/part5.htm",
+      "title": "Managing collection information",
+      "type": "public audit report",
+      "reporter_role": "New Zealand Controller and Auditor-General, external auditors",
+      "published": "2006",
+      "accessed": "2026-12-21",
+      "scope_read": "§§5.112–5.125 and inventory worksheet example",
+      "access_limit": "Historical selected museums; illustrative worksheet rows cannot establish the fraction of cases closed.",
+      "evidence_chain": "nz-heritage-collection-information-audit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2140Z-S04",
+      "key": "doi:10.29327/32anpap2023.664960",
+      "url": "https://doi.org/10.29327/32ANPAP2023.664960",
+      "title": "Os desafios do processo de inventariação do acervo do Espaço Cultural Casa das Onze Janelas, em Belém do Pará",
+      "type": "conference proceedings",
+      "reporter_role": "Rosangela Marques de Britto, Anna Paula da Silva and Silvia Raquel de Souza Pantoja, research and inventory team",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Proceedings sections on metadata, inventory gaps and footnotes 12–13",
+      "access_limit": "Interim project report; later definitive label attachment not established here.",
+      "evidence_chain": "cojan-fundo-z-art-inventory",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2140Z-S05",
+      "key": "url:https://hdl.handle.net/1884/35256",
+      "url": "https://acervodigital.ufpr.br/handle/1884/35256",
+      "title": "Fragmentos de história: passados possíveis no discurso da arqueologia histórica",
+      "type": "doctoral dissertation",
+      "reporter_role": "Martha Helena Loeblein Becker Morales, historical archaeology researcher",
+      "published": "2014",
+      "accessed": "2026-12-21",
+      "scope_read": "Collection mapping pp. 137–138 and Caminho do Itupava case pp. 155–156",
+      "access_limit": "Historical fragments from one museum; label-level assurance did not test accidental mixture.",
+      "evidence_chain": "morales-museu-paranaense-pottery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2140Z-S06",
+      "key": "doi:10.26512/museologia.v12i24.49489",
+      "url": "https://periodicos.unb.br/index.php/museologia/article/view/49489",
+      "title": "Um acervo arqueológico no museu de arte: o Museu Victor Meirelles e a coleção da Casa Natal",
+      "type": "journal article",
+      "reporter_role": "Mara Lúcia Carrett de Vasconcelos, museology researcher",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Institutional case and incorporation issues pp. 201–203",
+      "access_limit": "Prospective incorporation case; no documented collision in the receiving database.",
+      "evidence_chain": "mvm-casa-natal-incorporation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2140Z-O01",
+      "source_id": "S20261221T2140Z-S01",
+      "locator": "Paragraphs on old filing cabinets and registration books",
+      "evidence_kind": "reported case",
+      "observation": "A mark on a work disagreed with the MuseumPlus listing. Old files and the register supported the database number, and the mark belonged to another work. Staff entered the observed number as historical data and recorded the marking correction as an incident to follow up.",
+      "interpretation": "The physical marking alone was not authoritative; retaining its observed value separately preserves the route to verification.",
+      "limits": "The suggested history of a duplicated number is conjecture. The post does not confirm the physical remarking happened.",
+      "context": "Art museum storeroom project",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "en",
+        "ca",
+        "es"
+      ],
+      "research_types": [
+        "practitioner case study"
+      ],
+      "activities": [
+        "stocktake",
+        "identity reconciliation"
+      ],
+      "methods": [
+        "artifact inspection",
+        "register comparison"
+      ],
+      "frameworks_or_combinations": [
+        "RE-ORG",
+        "incident tracking"
+      ],
+      "tools": [
+        "MuseumPlus",
+        "register"
+      ],
+      "signals": [
+        "existing solution",
+        "unverified closure"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2140Z-O02",
+      "source_id": "S20261221T2140Z-S02",
+      "locator": "Packing Nightmares: Cooperative Problem-solving in Artifact Tracking",
+      "evidence_kind": "observed case",
+      "observation": "Staff retrieved and inspected two packages after the register assigned one accession number to both. The single database record contained an image of one carving and a description of the other. The team deferred full resolution during the move and retained both paper and electronic exception records.",
+      "interpretation": "A duplicate physical mark differs from a digital duplicate: one digital record can combine evidence from two objects.",
+      "limits": "No evidence that the repair was closed, or that dual recording was universally beneficial.",
+      "context": "Packing and inventory running concurrently",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "sociotechnical observation"
+      ],
+      "activities": [
+        "packing",
+        "inventory",
+        "handoff"
+      ],
+      "methods": [
+        "physical cross-check",
+        "record reconciliation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "packing sheets",
+        "register"
+      ],
+      "signals": [
+        "workaround",
+        "deferred correction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2140Z-O03",
+      "source_id": "S20261221T2140Z-S03",
+      "locator": "§§5.116–5.125 and Figure 9",
+      "evidence_kind": "documented audit finding",
+      "observation": "At one gallery the inventory worksheet separated problem, proposed action, action taken and completion date, using issue codes. Auditors observed that documentation accuracy problems predominated in that inventory. At another museum they were told an earlier full inventory left little usable record, requiring partial re-inventory.",
+      "interpretation": "A working survey can be unusable at handoff even if someone reports doing it; findings and closure benefit from distinct fields.",
+      "limits": "Re-inventory account is reported to auditors, not independently reconstructed; worksheet is illustrative, not a population-wide rate.",
+      "context": "Museum collections-management audit",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "external audit"
+      ],
+      "activities": [
+        "inventory design",
+        "follow-up"
+      ],
+      "methods": [
+        "record review",
+        "site audit"
+      ],
+      "frameworks_or_combinations": [
+        "coded exception worksheet"
+      ],
+      "tools": [
+        "inventory worksheets"
+      ],
+      "signals": [
+        "existing solution",
+        "poor documentation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T2140Z-O04",
+      "source_id": "S20261221T2140Z-S04",
+      "locator": "A (re)adequação do inventário; preceding discussion and notes 12–13",
+      "evidence_kind": "reported practice",
+      "observation": "The survey team found donated works without formal registration numbers, made temporary labels when information was missing or incorrect, used the spreadsheet's running number to track entries, and added a separate number-of-parts field.",
+      "interpretation": "A temporary observation key, a formal accession and the number of components serve different purposes.",
+      "limits": "New labels were to be printed after spreadsheet corrections; no downstream confirmation reported in this text.",
+      "context": "Contemporary art, Belém, Fundo Z inventory",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied curatorial documentation"
+      ],
+      "activities": [
+        "cataloguing",
+        "inspection"
+      ],
+      "methods": [
+        "donor list comparison",
+        "metadata redesign"
+      ],
+      "frameworks_or_combinations": [
+        "temporary identifiers",
+        "component inventory"
+      ],
+      "tools": [
+        "spreadsheet",
+        "temporary labels"
+      ],
+      "signals": [
+        "workaround",
+        "missing metadata"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2140Z-O05",
+      "source_id": "S20261221T2140Z-S05",
+      "locator": "pp. 137–138 and 155–156",
+      "evidence_kind": "observed examples",
+      "observation": "For one collection with distorted marks, a legible box label preserved group identification. For another, archival records were updated to a current collection number, while older physical marks were retained and supplemented to distinguish individual pieces.",
+      "interpretation": "Physical marks are sometimes evidence to preserve, not errors to erase. Container-level assurance is narrower than object-level assurance.",
+      "limits": "Does not establish unique piece identity from the container label alone.",
+      "context": "Archaeological pottery stores in Paraná",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "doctoral collection study"
+      ],
+      "activities": [
+        "inventory",
+        "record crosswalk"
+      ],
+      "methods": [
+        "object inspection",
+        "archive mapping"
+      ],
+      "frameworks_or_combinations": [
+        "hierarchical identification"
+      ],
+      "tools": [
+        "box label",
+        "collection numbers"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2140Z-O06",
+      "source_id": "S20261221T2140Z-S06",
+      "locator": "Pages 202–203, documentation and conclusions",
+      "evidence_kind": "documented potential failure",
+      "observation": "The source collection used the same general alphanumeric format as the art museum and the receiving inventory form might omit archaeological fields. The author describes a possible collision if the museum continues numbering in that format and notes that one transfer was still under discussion.",
+      "interpretation": "A catalogue transfer can fail on meaning as well as file format. An equivalent-looking ID can belong to a different namespace.",
+      "limits": "Anticipated collision and need for new fields, not observed ingestion failure or final decision.",
+      "context": "Potential incorporation of archaeological holdings into an art museum",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "institutional case study"
+      ],
+      "activities": [
+        "collection transfer",
+        "documentation planning"
+      ],
+      "methods": [
+        "institutional document analysis"
+      ],
+      "frameworks_or_combinations": [
+        "cross-collection metadata mapping"
+      ],
+      "tools": [
+        "catalog forms"
+      ],
+      "signals": [
+        "concern",
+        "compatibility gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find an independently audited system migration that intentionally kept old identifiers and measured incorrect merges, deferred records, and successful batch retrieval after release."
+}
