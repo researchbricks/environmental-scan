@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0300Z",
+  "scheduled_for": "2026-12-21T03:00:00Z",
+  "recorded_at": "2026-12-21T03:01:52.235Z",
+  "note_path": "rounds/ongoing/2026-12-21/0300Z.md",
+  "status": "evidence",
+  "question": "Which Brazilian school-meal acceptability tests actually lead to a menu change or retest, and how do teams distinguish liking, consumption and program participation?",
+  "queries": [
+    "school meals student taste test procurement actual awarded changed menu evaluation district rejected recipe feedback funding school food report",
+    "cantine scolaire test dégustation élèves marché public critères menu retours évaluation collectivité restauration scolaire décision rapport gaspillage",
+    "merenda escolar teste aceitabilidade cardápio não adotado alimentação escolar relatório município FNDE licitação teste alunos",
+    "\"teste de aceitabilidade\" \"não atingiu\" \"cardápio\" merenda escolar site:gov.br OR site:edu.br",
+    "\"teste de aceitabilidade\" \"retirado\" \"merenda\" \"aceitação\" alimentação escolar",
+    "\"teste de aceitabilidade\" \"será incluído\" \"foi incluído\" tilápia Aracaju Paraná alimentação escolar",
+    "\"virado de banana\" \"teste de aceitabilidade\" \"São Bento do Sapucaí\" relatório segundo teste",
+    "Itapira \"flocos de milho\" \"aceitabilidade\" site:itapira.sp.gov.br",
+    "Aracaju tilápia cardápio escolas \"aceitabilidade\" peixe servido prefeitura cardápio"
+  ],
+  "screened": [
+    {
+      "candidate": "Itapira local press copy",
+      "reason": "Municipal original read and registered instead; the copy is not corroboration."
+    },
+    {
+      "candidate": "Sergipe shrimp scale-up, Aracaju purchase and UFS field observation",
+      "reason": "The full pages or PDF were inaccessible or returned no readable body; deployment claims not recorded."
+    },
+    {
+      "candidate": "Federal audit decision 141/2017",
+      "reason": "Public reader returned a JavaScript shell; no evidence taken from snippets."
+    },
+    {
+      "candidate": "São Bento later retest",
+      "reason": "No verified follow-up outcome in this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0300Z-S01",
+      "key": "url:https://www.gov.br/fnde/pt-br/acesso-a-informacao/auditorias/relatorios-de-auditoria-1/relatorios/relatorios-de-fiscalizacao/2018/rel0017_2018_ma_pacodolumiar.pdf/%40%40display-file/file",
+      "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/auditorias/relatorios-de-auditoria-1/relatorios/relatorios-de-fiscalizacao/2018/rel0017_2018_ma_pacodolumiar.pdf/%40%40display-file/file",
+      "title": "Paço do Lumiar: Relatório de Fiscalização 17/2018",
+      "type": "federal audit",
+      "reporter_role": "FNDE auditors documenting the local authority's reply and inspection",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Item 1.2, printed pp. 5–6, finding/evidence/reply/analysis",
+      "access_limit": "Auditors did not see documentation of conversations. Actual continued service or removal wasn't independently checked here.",
+      "evidence_chain": "pnae-paco-lumiar-2018-audit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0300Z-S02",
+      "key": "url:https://saobentodosapucai.sp.gov.br/wp-content/uploads/2025/04/Teste-de-aceitabilidade-01-de-2023.pdf",
+      "url": "https://saobentodosapucai.sp.gov.br/wp-content/uploads/2025/04/Teste-de-aceitabilidade-01-de-2023.pdf",
+      "title": "São Bento do Sapucaí: Teste de Aceitabilidade 01/2023",
+      "type": "practitioner test report",
+      "reporter_role": "Municipal school nutrition team recording weights, volumes and context",
+      "published": "2023",
+      "accessed": "2026-12-21",
+      "scope_read": "Test formula, both periods and conclusion; extracted lines 105–235",
+      "access_limit": "One reported test, aggregate by period; later outcome unverified. Report date implied by its test label, not the upload path.",
+      "evidence_chain": "pnae-sao-bento-sapucai-012023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0300Z-S03",
+      "key": "url:https://itapira.sp.gov.br/noticia/educacao-realiza-teste-de-aceitabilidade-da-alimentacao-escolar-para-melhorar-consumo-pelos-alunos/11868",
+      "url": "https://itapira.sp.gov.br/noticia/educacao-realiza-teste-de-aceitabilidade-da-alimentacao-escolar-para-melhorar-consumo-pelos-alunos/11868",
+      "title": "Itapira: Educação realiza teste de aceitabilidade da alimentação escolar",
+      "type": "government practitioner account",
+      "reporter_role": "Municipal education communications relaying nutrition team and its actual retest",
+      "published": "2026-09-22",
+      "accessed": "2026-12-21",
+      "scope_read": "Article body, hedonic method and flake/yogurt example",
+      "access_limit": "No sample size, meal quantities, counterbalancing, numeric score or later menu record provided.",
+      "evidence_chain": "pnae-itapira-2026-flocos",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0300Z-S04",
+      "key": "url:https://www.agenciabrasilia.df.gov.br/w/salada-de-frutas-e-frango-campeoes-da-merenda",
+      "url": "https://www.agenciabrasilia.df.gov.br/w/salada-de-frutas-e-frango-campeoes-da-merenda",
+      "title": "Salada de frutas e frango: campeões da merenda",
+      "type": "government programme account",
+      "reporter_role": "District communications using education directorate findings and quoting its director",
+      "published": "2021-12-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Full article: 4 schools, tested dishes, percentages, interpretation and proposed retest",
+      "access_limit": "Displayed update in October 2026 does not establish a new test. Exact per-dish denominators, actual 2022 retest and menu not shown.",
+      "evidence_chain": "pnae-df-2021-cardapio",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0300Z-S05",
+      "key": "url:https://www.fnde.gov.br/phocadownload/programas/alimentacao_escolar/consultas/Teste%20de%20Aceitabilidade%20_%202a%20edicao%202017.pdf",
+      "url": "https://www.fnde.gov.br/phocadownload/programas/alimentacao_escolar/consultas/Teste%20de%20Aceitabilidade%20_%202a%20edicao%202017.pdf",
+      "title": "Manual para aplicação dos testes de aceitabilidade no PNAE, 2ª edição",
+      "type": "historic methods guide",
+      "reporter_role": "FNDE programme working group describing accepted testing workflows",
+      "published": "2017",
+      "accessed": "2026-12-21",
+      "scope_read": "Role, testing occasions, flowcharts 2–3, routine-menu and council sample sections",
+      "access_limit": "Read as historical method guidance, not current legal advice or observed compliance.",
+      "evidence_chain": "pnae-fnde-2017-manual",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0300Z-S06",
+      "key": "url:https://mafra.sc.gov.br/uploads/sites/372/2022/05/1277481_Edital_PG_0092018_PR_XXX2018_Servicos_Tercerizados_Merenda_Educacao.pdf",
+      "url": "https://mafra.sc.gov.br/uploads/sites/372/2022/05/1277481_Edital_PG_0092018_PR_XXX2018_Servicos_Tercerizados_Merenda_Educacao.pdf",
+      "title": "Mafra PG 009/2018, Anexo XII: Projeto Básico",
+      "type": "procurement specification",
+      "reporter_role": "Municipal procurer assigning authority, data collection and response to tests",
+      "published": "2018",
+      "accessed": "2026-12-21",
+      "scope_read": "Anexo XII, §§01.01, .06, .08–.09 and .14; indexed document-text view",
+      "access_limit": "Tender conditions only, no signed implementation record, contract performance or award verified.",
+      "evidence_chain": "pnae-mafra-pg009-2018",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0300Z-O01",
+      "source_id": "S20261221T0300Z-S01",
+      "locator": "Item 1.2, municipal reply",
+      "evidence_kind": "reported practice",
+      "observation": "The municipal division acknowledged not doing the formal 2017 test. It reported talking systematically to pupils and school managers and then removing the strawberry dairy drink while retaining the chocolate flavour.",
+      "interpretation": "An identified menu authority reported actually making a specific substitution without the prescribed metric.",
+      "limits": "No preserved conversation record, counts, or independently observed post-change service.",
+      "context": "Brazilian school meal programme audit in Maranhão",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "decision-making"
+      ],
+      "methods": [
+        "informal consultation"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "reported removal"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0300Z-O02",
+      "source_id": "S20261221T0300Z-S01",
+      "locator": "Item 1.2, auditor analysis and inspector interviews",
+      "evidence_kind": "audit finding",
+      "observation": "The auditors kept the finding because the informal process was undocumented. School cooks described poor acceptance for some other easy-to-prepare menu items; the audit suggested submitting actual test results as evidence of remediation.",
+      "interpretation": "Kitchen staff evidence revealed a broader question than the single product removal; proof of formal remediation and proof of appeal to pupils differ.",
+      "limits": "No quantified comparison or verified subsequent compliance.",
+      "context": "Brazilian school meal programme audit in Maranhão",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "quality assurance"
+      ],
+      "methods": [
+        "audit and cook interviews"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [],
+      "signals": [
+        "missing documentation",
+        "reported frustration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0300Z-O03",
+      "source_id": "S20261221T0300Z-S02",
+      "locator": "Method and morning/afternoon results",
+      "evidence_kind": "field measurement",
+      "observation": "For the two periods labelled 37 and 206 pupils, banana preparation scored 78.79% and 81.20% as reported; coffee with milk scored 90.00% and 90.05%. They divided plate leftovers by amount served, subtracting unserved leftovers from prepared totals, and scored dishes separately.",
+      "interpretation": "Percentage refers to mass or volume served, not the percentage of pupils who liked or ate the dish.",
+      "limits": "These are the report's rounded figures. No per-pupil distribution or complete eligibility and participation denominators observed.",
+      "context": "Municipal school meal test in São Paulo",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "measurement"
+      ],
+      "methods": [
+        "aggregate plate waste"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [
+        "kitchen scale",
+        "liquid measures"
+      ],
+      "signals": [
+        "metric boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0300Z-O04",
+      "source_id": "S20261221T0300Z-S02",
+      "locator": "Conclusion, reported field circumstances",
+      "evidence_kind": "practitioner observations and plans",
+      "observation": "The report calls for repeating the failed banana test after at least a two-month interval rather than immediately deciding retention. Staff noted some children collected it just before going back to class and often ate breakfast at home in the morning.",
+      "interpretation": "Timing and collection conditions can change what leftovers indicate; the team separated testing from the final menu decision.",
+      "limits": "Timing and prior meals are possibilities noted by staff, not isolated effects. Retest was proposed, not verified.",
+      "context": "Municipal school meal test in São Paulo",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "evaluation"
+      ],
+      "methods": [
+        "context notes around measured test"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [
+        "kitchen scale",
+        "liquid measures"
+      ],
+      "signals": [
+        "planned retest",
+        "confounding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0300Z-O05",
+      "source_id": "S20261221T0300Z-S03",
+      "locator": "Article body, reported first offer and changed preparation",
+      "evidence_kind": "reported iterative test",
+      "observation": "Itapira tested unsweetened corn flakes served alone, then paired them with strawberry yogurt after low acceptance. The team reports more positive reception and no leftovers seen on that later offer; children used papers placed with facial expressions to report liking.",
+      "interpretation": "An ordinary test supported changing the preparation rather than dropping the ingredient; reported liking and observed leftovers are separate claims.",
+      "limits": "No counts, comparator conditions or follow-through. The combination is a different preparation and no causal or durable effect is established.",
+      "context": "Municipal school nutrition in Itapira",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "iteration"
+      ],
+      "methods": [
+        "facial hedonic and reported leftover observation"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [
+        "paper response slips"
+      ],
+      "signals": [
+        "reported positive experience",
+        "adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0300Z-O06",
+      "source_id": "S20261221T0300Z-S04",
+      "locator": "Body, 22–24 November tests and classification",
+      "evidence_kind": "field test and proposed follow-up",
+      "observation": "Across 240 students at four schools, two preparations, fish bobó and chicken stroganoff, were reported at 78.8% and 76.2% on top-two liking. Ground-meat bread is listed among favourable dishes but has a reported 81.6%, below the stated 85% threshold. For failed dishes the director announced tests at other schools to confirm exclusion.",
+      "interpretation": "Store raw score, declared cutoff, narrative classification and downstream action separately; the source itself does not reconcile the bread count.",
+      "limits": "Per-dish counts absent; not proof a threshold was waived or that the published final menu removed anything.",
+      "context": "Public school menu evaluation in the Federal District",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "quality assurance"
+      ],
+      "methods": [
+        "post-meal preference cards"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [
+        "paper response slips"
+      ],
+      "signals": [
+        "internal discrepancy",
+        "proposed retest"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0300Z-O07",
+      "source_id": "S20261221T0300Z-S05",
+      "locator": "Figures 2–3 and frequent-menu procedure",
+      "evidence_kind": "methods guidance",
+      "observation": "The 2017 manual uses thresholds of 85% for hedonic ratings and 90% for plate leftovers. Separate flowcharts for new recipes allow up to three tests separated by at least a bimonthly interval; for a frequently served dish that falls below threshold, it allows removal or modifying and retesting it. It calls for council minutes on the selection of frequent dishes, schools and numbers.",
+      "interpretation": "Identical labels can operationalize different evidence and gates; menu maturity matters in deciding whether to retest.",
+      "limits": "Historical guidance, not uptake or present-day legal interpretation.",
+      "context": "Brazilian federal school-meal methodology",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "research design"
+      ],
+      "methods": [
+        "method selection and sampling documentation"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [],
+      "signals": [
+        "existing method",
+        "threshold"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0300Z-O08",
+      "source_id": "S20261221T0300Z-S06",
+      "locator": "§01.14; §01.08–09 municipal records",
+      "evidence_kind": "procurement requirement",
+      "observation": "The tender allows the school food department to select the contractor's taste-test method and requires retesting after nutritional education when a well-prepared food fails. If requested, participation is separately calculated as pupils consuming the tested meal divided by those present; at ≤50% the contractor is to investigate reasons with a questionnaire. Municipal staff, not the contractor, are to make the daily counts for weekly reporting.",
+      "interpretation": "A formal split between provider testing, municipal counting and optional follow-up protects against treating participation and liking as interchangeable.",
+      "limits": "Specifications not an actual awarded contract or observed process; whether the division worked is unknown.",
+      "context": "Municipal school-meal outsourcing in Santa Catarina",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "applied",
+        "evaluative"
+      ],
+      "activities": [
+        "assessment and handoff"
+      ],
+      "methods": [
+        "procurement document review"
+      ],
+      "frameworks_or_combinations": [
+        "PNAE"
+      ],
+      "tools": [],
+      "signals": [
+        "role distinction",
+        "metric boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Trace one published tasting or waste result to a dated post-test menu and then direct observation or delivery logs, ideally with a different school's independently retained record."
+}
