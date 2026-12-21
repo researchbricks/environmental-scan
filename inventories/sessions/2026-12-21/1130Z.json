@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1130Z",
+  "scheduled_for": "2026-12-21T11:30:00Z",
+  "recorded_at": "2026-12-21T11:31:17.757Z",
+  "note_path": "rounds/ongoing/2026-12-21/1130Z.md",
+  "status": "evidence",
+  "question": "When is a suggested translation helpful to a project, accepted into a reusable glossary, or actually used, and which disagreements are invisible to the client?",
+  "queries": [
+    "ProZ terminology KudoZ translator disagreement client glossary override context preferred terms",
+    "translation terminology database translators workplace observational study client glossary rejected terms translator empirical",
+    "professional translators terminology resources client glossary errors translator survey empirical terminology workflow",
+    "traduction professionnelle glossaire client désaccord terminologie traducteurs enquête étude usage",
+    "Karamanis Luz Doherty \"Translation practice in the workplace\" Springer doi",
+    "Nedey Dugast \"Observing Glossary Usage in Translation Projects\" proceedings 102 112",
+    "\"Karamanis\" \"Doherty\" \"35–52\" \"10.1007/s10590\""
+  ],
+  "screened": [
+    {
+      "candidate": "EAMT Karamanis, Luz & Doherty 2010 conference version",
+      "url": "https://aclanthology.org/2010.eamt-1.22/",
+      "reason": "Same line of reporting and authors; did not count independently from journal article."
+    },
+    {
+      "candidate": "Observing Glossary Usage ResearchGate record",
+      "url": "https://www.researchgate.net/publication/383774666_Observing_Glossary_Usage_in_Translation_Projects",
+      "reason": "Same NeTTT paper; author names and pages match."
+    },
+    {
+      "candidate": "Version internationale French agency FAQ",
+      "url": "https://www.versioninternationale.com/vos-questions/",
+      "reason": "Agency practice statement, no dated exception or paired client implementation record in available material."
+    },
+    {
+      "candidate": "Simões 2011 KudoZ commentary",
+      "reason": "Index visible; direct page did not open. Kept first-hand thread and platform documentation instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1130Z-S01",
+      "key": "doi:10.1007/s10590-011-9093-x",
+      "url": "https://www.scss.tcd.ie/gavin.doherty/papers/KaramanisLuzDoherty11.pdf",
+      "title": "Translation practice in the workplace: contextual analysis and implications for machine translation",
+      "type": "journal article",
+      "reporter_role": "Karamanis, Luz and Doherty, contextual inquiry researchers",
+      "published": "2011",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods and sections 4.1–4.6 in author manuscript; DOI/metadata via Edinburgh",
+      "access_limit": "A small historical study; does not establish current practices, rates or translator quality.",
+      "evidence_chain": "karamanis-luz-doherty-localisation-workplace",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1130Z-S02",
+      "key": "url:https://acl-bg.org/proceedings/2022/NeTTT%202022/NeTTT-2022-Final-Proceedings.pdf#page=114",
+      "url": "https://acl-bg.org/proceedings/2022/NeTTT%202022/NeTTT-2022-Final-Proceedings.pdf#page=114",
+      "title": "Observing Glossary Usage in Translation Projects",
+      "type": "conference paper",
+      "reporter_role": "Nédèy, Dugast, Afara and Scansani, Acolad industry researchers",
+      "published": "2022-07",
+      "accessed": "2026-12-21",
+      "scope_read": "NeTTT pp.102–109: categories and selected results, Figs. 3, 6, 10–12, limitations and conclusion",
+      "access_limit": "Archive matching with model/format sensitivity; not a record of translator decisions or uptake of corrections.",
+      "evidence_chain": "accolad-nettt-2022-glossary-use",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1130Z-S03",
+      "key": "url:https://www.ciol.org.uk/sites/default/files/Translators-Tech-Survey-Report-FNL-web.pdf",
+      "url": "https://www.ciol.org.uk/sites/default/files/Translators-Tech-Survey-Report-FNL-web.pdf",
+      "title": "CIOL Insights: Translators and Technology",
+      "type": "professional association survey",
+      "reporter_role": "Chartered Institute of Linguists, survey organizer",
+      "published": "2021-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Methodology, Q10, Q12, Q18 and Q23 prose and graphics",
+      "access_limit": "Voluntary recruitment; 246 respondents and just over 81% members; reports, not logs.",
+      "evidence_chain": "ciol-translators-technology-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1130Z-S04",
+      "key": "url:https://www.proz.com/forum/kudoz/138175-answer_with_clear_mistake_selected_in_kudoz_what_now.html",
+      "url": "https://www.proz.com/forum/kudoz/138175-answer_with_clear_mistake_selected_in_kudoz_what_now.html",
+      "title": "Answer with clear mistake selected in Kudoz, what now?",
+      "type": "professional forum thread",
+      "reporter_role": "Translators posting and responding as ProZ participants",
+      "published": "2009-06-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Opening post and replies on pages 1 and 3",
+      "access_limit": "Self-reported cases; disputed source item, target delivery and correction history not available.",
+      "evidence_chain": "proz-kudoz-2009-grading-disagreement",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1130Z-S05",
+      "key": "url:https://www.proz.com/faq/terminology_term_help.html",
+      "url": "https://www.proz.com/faq/terminology_term_help.html",
+      "title": "Terminology/term help FAQ",
+      "type": "platform documentation",
+      "reporter_role": "ProZ.com operator",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "Purpose; FAQ 1.30, 1.33 and 2.18–2.20",
+      "access_limit": "Current documentation is not evidence that the specified behavior occurred or that these rules governed the 2009 examples.",
+      "evidence_chain": "proz-kudoz-operator-documentation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1130Z-O01",
+      "source_id": "S20261221T1130Z-S01",
+      "locator": "Sections 3.1, 4.1–4.3",
+      "evidence_kind": "field observation and participant report",
+      "observation": "The fieldwork comprised over 55 hours at three sites, including 13 contextual interviews with translators in two providers. One translator used reviewed memory entries from teammates and described a shared list made when memory entries conflicted; teammates resolved differences by speaking or messaging.",
+      "interpretation": "A reference list did not replace coordination. Trust in familiar reviewers sometimes made detailed reasoning unnecessary for the immediate reuse.",
+      "limits": "Small historical field study; the trust statement is not a measured error rate or proof that handoff to an unfamiliar team would work.",
+      "context": "Software localisation across language-service providers",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English",
+        "French",
+        "Italian",
+        "German",
+        "Spanish",
+        "Greek",
+        "Hungarian"
+      ],
+      "research_types": [
+        "workplace research"
+      ],
+      "activities": [
+        "terminology selection",
+        "collaborative review"
+      ],
+      "methods": [
+        "contextual inquiry",
+        "observation",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [
+        "observation plus interview"
+      ],
+      "tools": [
+        "translation memory",
+        "concordance",
+        "instant messaging"
+      ],
+      "signals": [
+        "positive experience",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1130Z-O02",
+      "source_id": "S20261221T1130Z-S01",
+      "locator": "Sections 4.4–4.6",
+      "evidence_kind": "field observation and participant report",
+      "observation": "One participant scrutinized a dictionary-forum lead with linked sources and another search. She reported using different trust cues for colleagues and for imported freelance records, whose authors had not necessarily seen the same brief. Researchers also observed translators sometimes choosing not to route queries to the client through a project manager.",
+      "interpretation": "The client query log could omit problems resolved informally or not escalated; a record's author role and access to source material affect how it is read.",
+      "limits": "The observed search does not establish semantic accuracy; no matched client-side log was checked.",
+      "context": "Localisation contractor and client boundary",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "workplace research"
+      ],
+      "activities": [
+        "verification",
+        "escalation"
+      ],
+      "methods": [
+        "contextual inquiry",
+        "follow-up search"
+      ],
+      "frameworks_or_combinations": [
+        "resource triangulation"
+      ],
+      "tools": [
+        "dictionary forum",
+        "translation memory",
+        "search engine"
+      ],
+      "signals": [
+        "concern",
+        "workaround",
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1130Z-O03",
+      "source_id": "S20261221T1130Z-S02",
+      "locator": "Sections 4.2–4.3; Figs. 3 and 6",
+      "evidence_kind": "archival measurement",
+      "observation": "The provider reported glossary-matching consistency of 81.5% for one English–Portuguese case and 29.6% for one German–French public-domain case. The team manually sampled an anomalous frequency bin and found two do-not-translate entries. In a separate corpus 57% of glossary entries had no source match, and that glossary had not been made for the projects in the corpus.",
+      "interpretation": "Mismatch can surface material for inspection but is not itself a count of wrong translations or unused guidance.",
+      "limits": "Different archives, formatting and matched-unit definitions limit comparability; no translator intent or delivery quality measured.",
+      "context": "Provider case analysis of historical termbases and memories",
+      "regions": [],
+      "languages": [
+        "English",
+        "German",
+        "French",
+        "Portuguese"
+      ],
+      "research_types": [
+        "business analytics",
+        "archival research"
+      ],
+      "activities": [
+        "term audit",
+        "anomaly review"
+      ],
+      "methods": [
+        "record matching",
+        "manual inspection"
+      ],
+      "frameworks_or_combinations": [
+        "automated screening plus review"
+      ],
+      "tools": [
+        "termbase",
+        "translation memory"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1130Z-O04",
+      "source_id": "S20261221T1130Z-S02",
+      "locator": "Sections 4.5–6; Figs. 10–12",
+      "evidence_kind": "archival measurement",
+      "observation": "The authors filtered to glossary entries with at least 100 matches, binned them in six-month intervals and examined recent, persistent and declining discrepancies. The public-domain German–French case showed lower agreement after 2012 while source-term frequencies stayed stable.",
+      "interpretation": "A time series can prioritize investigation; it cannot tell whether the older glossary or newer work should be authoritative.",
+      "limits": "Threshold excludes rare terms; glossary and memory may not be contemporaneous. Remediation and uptake were not studied.",
+      "context": "Diachronic selected-client document audit",
+      "regions": [],
+      "languages": [
+        "English",
+        "German",
+        "French"
+      ],
+      "research_types": [
+        "archival research"
+      ],
+      "activities": [
+        "time-window comparison"
+      ],
+      "methods": [
+        "longitudinal record analysis"
+      ],
+      "frameworks_or_combinations": [
+        "frequency and consistency thresholds"
+      ],
+      "tools": [
+        "termbase",
+        "translation memory"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1130Z-O05",
+      "source_id": "S20261221T1130Z-S03",
+      "locator": "Methodology; Q10, Q12 and Q18",
+      "evidence_kind": "survey report",
+      "observation": "About four fifths of respondents reported using a glossary or termbase; origin of the resource was not measured. About 82% reported maintaining a translation memory themselves, a different resource, and 80% endorsed memory as useful on Q18.",
+      "interpretation": "Positive use is real as a self-report, but glossary use cannot establish adoption of client guidance or reuse of any specific entry.",
+      "limits": "Online nonprobability survey: 246 total, just over 81% members; no passive observation or item-level uptake.",
+      "context": "Professional association member-heavy translator survey",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional practice survey"
+      ],
+      "activities": [
+        "resource adoption"
+      ],
+      "methods": [
+        "survey"
+      ],
+      "frameworks_or_combinations": [
+        "closed and open questions"
+      ],
+      "tools": [
+        "termbase",
+        "translation memory"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1130Z-O06",
+      "source_id": "S20261221T1130Z-S04",
+      "locator": "June 20 replies on p. 1; June 22 replies on p. 3",
+      "evidence_kind": "practitioner disagreement",
+      "observation": "One respondent reported a translation being used while another reply received points. Another reported reading discussions rather than trusting the award alone. Later replies argued that an apparently wrong answer might be appropriate only to the initial context, or objected that points could distort professional participation.",
+      "interpretation": "Separate the reported output, award and reusable entry; keep a place for scope and disagreements rather than declaring the dispute resolved.",
+      "limits": "The underlying file and decision rationale are absent; contemporaneous claims and counterclaims, not a population survey or accuracy adjudication.",
+      "context": "Public professional help forum",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "peer discussion",
+        "terminology selection"
+      ],
+      "methods": [
+        "public Q&A",
+        "source checking"
+      ],
+      "frameworks_or_combinations": [
+        "peer advice plus comments"
+      ],
+      "tools": [
+        "KudoZ"
+      ],
+      "signals": [
+        "concern",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1130Z-O07",
+      "source_id": "S20261221T1130Z-S05",
+      "locator": "FAQ 1.30, 1.33 and 2.18–2.20",
+      "evidence_kind": "documented feature",
+      "observation": "The operator describes an asker being able to award the helpful-answer points and save a different glossary term. It documents both a no-points peer-validated mode and circumstances in which grading rules may automatically create an entry.",
+      "interpretation": "An archived term may be separable from the most helpful explanation but depends on how decision and publishing modes are recorded.",
+      "limits": "This is a documented mechanism, not independent outcome evidence or retrospective proof about the forum's 2009 examples.",
+      "context": "Platform design for professional term advice",
+      "regions": [],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "decision recording",
+        "publishing"
+      ],
+      "methods": [
+        "peer review"
+      ],
+      "frameworks_or_combinations": [
+        "separate decision modes"
+      ],
+      "tools": [
+        "KudoZ"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a paired client and translator case in a non-European setting with a dated terminology update, who approved it, and evidence of later use by another contributor."
+}
