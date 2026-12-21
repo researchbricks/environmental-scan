@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0700Z",
+  "scheduled_for": "2026-12-21T07:00:00Z",
+  "recorded_at": "2026-12-21T07:06:21.940Z",
+  "note_path": "rounds/ongoing/2026-12-21/0700Z.md",
+  "status": "evidence",
+  "question": "What do open reviewer comments and author replies reveal about decisions that a manuscript diff alone cannot identify?",
+  "queries": [
+    "open peer review author responses declined reviewer suggestion justified no change experiment paper public response exemplar journal research methods uncertainty",
+    "registered reports stage two author response reviewer suggestion declined deviated protocol accepted open review methods observational research article peer review revisions",
+    "open peer review empirical study author rebuttal suggestions incorporated ignored changes review reports cross version dataset observed accepted author revisions",
+    "studying author responses to peer review empirical study accepted rejected peer review suggestions revisions open review PLOS methods corpus evidence",
+    "journal peer review changes adopted rejected reviewer suggestions versioned manuscripts empirical qualitative author response corpus",
+    "site:journals.plos.org peer review history \"we decided not\" author revision manuscript study reading learning museum preferences",
+    "site:journals.plos.org/plosone/article/peerReview \"we decided not\" \"reviewer\" educational text reading language visual preference",
+    "site:elifesciences.org/articles \"author response\" \"decided not\" visual perception auditory task study recorded study uncertainty",
+    "site:peerj.com/articles peer review history author response \"we decided not\" observer comparison citizen science species annotation",
+    "\"Confidence predicts speed-accuracy tradeoff\" \"we decided not\" additional quality checks author response",
+    "\"The impact of peer review on the contribution potential of scientific papers\" DOI PeerJ methods word semantic contributions",
+    "peer review author rebuttals openreview change author comments matching study gap response no change joint revision empirical paper",
+    "site:elifesciences.org/articles/43499/peer-reviews \"we decided not\" additional quality checks author response"
+  ],
+  "screened": [
+    {
+      "candidate": "Generic registered-report author guidance",
+      "reason": "Useful distinction between review stages, but not a recipient account of a particular rejected request."
+    },
+    {
+      "candidate": "PLOS attachments and mirrors",
+      "reason": "Only reviewed relevant narrative history and final text; not counted as independent papers or a comprehensive disclosure of internal drafts."
+    },
+    {
+      "candidate": "Additional scientific articles surfaced by reversal-related keywords",
+      "reason": "Not useful to this question without both versions and named release or response record."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0700Z-S01",
+      "key": "doi:10.1007/s11192-022-04357-y",
+      "url": "https://link.springer.com/article/10.1007/s11192-022-04357-y",
+      "title": "Peer reviewers equally critique theory, method, and writing, with limited effect on the final content of accepted manuscripts",
+      "type": "metaresearch article",
+      "reporter_role": "Dimity Stephen, researcher linking manuscripts and peer-review documents",
+      "published": "2022-04-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, data preparation and coding, changes after review, limitations and discussion of rebutted analysis requests",
+      "access_limit": "Forty ultimately accepted open-review manuscripts across three social-science journals; one coder, and a preprint may differ from the actual submission.",
+      "evidence_chain": "stephen-social-science-open-peer-review",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0700Z-S02",
+      "key": "doi:10.7717/peerj.11999",
+      "url": "https://wang-yunwen.github.io/paperPDF/PeerReviewImpact_Matsui-et-al_2021.pdf",
+      "title": "The impact of peer review on the contribution potential of scientific papers",
+      "type": "metaresearch article",
+      "reporter_role": "Akira Matsui, Emily Chen, Yunwen Wang and Emilio Ferrara, science-of-science researchers",
+      "published": "2021-09-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Primary paper copy, abstract, setting, text-comparison methods and topic-model inputs; publication DOI checked",
+      "access_limit": "Accepted PeerJ corpus; particular analysis considers added vocabulary in first revision, not the motivation or quality of each revision.",
+      "evidence_chain": "matsui-peerj-manuscript-change-method",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0700Z-S03",
+      "key": "url:https://journals.plos.org/plosone/article/peerReview?id=10.1371%2Fjournal.pone.0264873",
+      "url": "https://journals.plos.org/plosone/article/peerReview?id=10.1371%2Fjournal.pone.0264873",
+      "title": "Peer Review History for How can instructions and feedback with external focus be shaped to enhance motor learning in children?",
+      "type": "open editorial record",
+      "reporter_role": "PLOS ONE editors and reviewers with responses by Ingrid van der Veer and co-authors",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "June 6 decision and July 21 response about analytical scope, tracked line numbers, revised rationale and changed wording",
+      "access_limit": "Selected public history. Tracked draft and clean draft exact alignment not independently reconstructed; use only published methodology, not guidance about children.",
+      "evidence_chain": "plos-0264873-revision-and-scope",
+      "related_ids": [
+        "S20261221T0700Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T0700Z-S04",
+      "key": "doi:10.1371/journal.pone.0264873",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0264873",
+      "title": "How can instructions and feedback with external focus be shaped to enhance motor learning in children? A systematic review",
+      "type": "published research article",
+      "reporter_role": "Ingrid van der Veer and co-authors, systematic review researchers",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Published Methods analysis section and scope wording; cross-checked against the July author response",
+      "access_limit": "Verifies what was published, not which arguments persuaded an editor or how anyone later used the review.",
+      "evidence_chain": "plos-0264873-revision-and-scope",
+      "related_ids": [
+        "S20261221T0700Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T0700Z-S05",
+      "key": "url:https://elifesciences.org/articles/43499/peer-reviews",
+      "url": "https://elifesciences.org/articles/43499/peer-reviews",
+      "title": "Confidence predicts speed-accuracy tradeoff for subsequent decisions: peer review",
+      "type": "open editorial record",
+      "reporter_role": "eLife reviewing editor and response by Kobe Desender, Annika Boldt, Tom Verguts and Tobias H Donner",
+      "published": "2019-08",
+      "accessed": "2026-12-21",
+      "scope_read": "Indexed public decision letter, dated version history and author response on selected checks versus new analyses",
+      "access_limit": "Publisher explicitly states the letter is lightly edited and omits minor comments. Reply establishes choices described, not comprehensive verification of every published analysis.",
+      "evidence_chain": "elife-43499-review-response-psychology",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0700Z-O01",
+      "source_id": "S20261221T0700Z-S01",
+      "locator": "Methods, qualitative data preparation and coding",
+      "evidence_kind": "documented comparative method",
+      "observation": "Stephen constructed per-round records by aligning reviewer/editor comments and author replies, adding omitted prompts back from the review documents. The coder distinguished a manuscript change, a reply without a manuscript change and a concern not addressed.",
+      "interpretation": "A clean final diff cannot show either an omitted prompt or a reasoned rejection. Consolidation should preserve original role, round and reference.",
+      "limits": "Study employed one coder, defensible but not inter-coder reliability; some administrative requests excluded on purpose.",
+      "context": "Social science open peer review, multiple journals",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "metaresearch"
+      ],
+      "activities": [
+        "linking review turns",
+        "coding responses",
+        "reconstructing missing prompts"
+      ],
+      "methods": [
+        "directed coding",
+        "version comparison"
+      ],
+      "frameworks_or_combinations": [
+        "qualitative plus document metrics"
+      ],
+      "tools": [
+        "MAXQDA"
+      ],
+      "signals": [
+        "existing solution",
+        "provenance gap"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0700Z-O02",
+      "source_id": "S20261221T0700Z-S01",
+      "locator": "Results and discussion, manuscript changes versus methodological rebuttals",
+      "evidence_kind": "observed corpus outcomes",
+      "observation": "Among 40 accepted pairs and 1,430 comments, methodology, theory and writing were similarly common. After excluding positive feedback not needing a response, the study reports 81.8% led to changes overall; narrower classes of methodological problem or analysis-change requests were more often rebutted without change. Some reference changes were not directly prompted.",
+      "interpretation": "Denominators and analysis classes change the claim: frequent reviewer comments need not imply implemented design changes. The authors' own revisions are a competing cause.",
+      "limits": "All documents ultimately accepted; preprints may contain changes independent of reviews, and quantitative similarity does not measure validity.",
+      "context": "Social science reviewer and author correspondence",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "metaresearch"
+      ],
+      "activities": [
+        "classifying requested changes",
+        "measuring uptake"
+      ],
+      "methods": [
+        "comment coding",
+        "citation comparison",
+        "document similarity"
+      ],
+      "frameworks_or_combinations": [
+        "qualitative plus document metrics"
+      ],
+      "tools": [
+        "MAXQDA",
+        "version comparison"
+      ],
+      "signals": [
+        "non-adoption with reasons",
+        "measurement limit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0700Z-O03",
+      "source_id": "S20261221T0700Z-S02",
+      "locator": "Methods, comparing contiguous versions and topic-model inputs",
+      "evidence_kind": "documented corpus method",
+      "observation": "Matsui et al. used nearly 5,000 ultimately accepted PeerJ articles. They aligned consecutive submitted versions, but for the topic-model analysis focused on words added in the first revision. Bag-of-words processing intentionally dropped order.",
+      "interpretation": "Exact submitted versions improve alignment over an external preprint, yet an additions-first word summary does not recover negations, deletions, reasons, later iterations or accepted non-changes.",
+      "limits": "Not a validation of data quality or a census of revisions to rejected work; word-level scope is intentional for the reported analysis.",
+      "context": "PeerJ open-review corpus",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "metaresearch"
+      ],
+      "activities": [
+        "extracting changes",
+        "document version alignment"
+      ],
+      "methods": [
+        "adjacent-version comparison",
+        "topic modeling"
+      ],
+      "frameworks_or_combinations": [
+        "Latent Dirichlet Allocation"
+      ],
+      "tools": [
+        "submission versions",
+        "word counts"
+      ],
+      "signals": [
+        "existing solution",
+        "measurement limit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0700Z-O04",
+      "source_id": "S20261221T0700Z-S03",
+      "locator": "June decision, July response on subgrouping and line references",
+      "evidence_kind": "observed reviewer request and explicit non-adoption",
+      "observation": "In the response, reviewers' concern about grouping populations was acknowledged but authors declined separate effect analyses. They cite inadequate information to define relevant subgroup characteristics and too few methodologically sound studies; they committed to adding the reason and qualifying their interpretation.",
+      "interpretation": "Not accepted as an analysis request does not mean ignored: the concern can be accepted as a boundary on conclusions. Keep the two decisions linked but distinct.",
+      "limits": "Public selection from review history; verbatim original tracked draft not inspected. No judgment about clinical implications.",
+      "context": "Open journal systematic-review revision",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "research communication process"
+      ],
+      "activities": [
+        "replying to critique",
+        "defining analytic scope",
+        "adding limitations"
+      ],
+      "methods": [
+        "comment-to-response comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "peer-review history"
+      ],
+      "signals": [
+        "reasoned non-adoption",
+        "partial revision"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0700Z-O05",
+      "source_id": "S20261221T0700Z-S03",
+      "locator": "July author response cover letter",
+      "evidence_kind": "reported indexing friction",
+      "observation": "The authors tell the editor that pagination or line references in their reply refer to the tracked-change copy, and that line numbers in the clean and tracked versions did not align. They describe color for new text and change tracking for deletions.",
+      "interpretation": "Line-level links without a specific version can become misleading even when all text remains visible. This is a mundane workflow failure not solved by adding a report index alone.",
+      "limits": "Writer description of correspondence mechanics, no test of exact alignment or editor cost.",
+      "context": "Point-by-point author response and document versioning",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "research communication process"
+      ],
+      "activities": [
+        "marking revisions",
+        "resolving references"
+      ],
+      "methods": [
+        "document review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "track changes",
+        "line numbers"
+      ],
+      "signals": [
+        "version mismatch",
+        "workaround"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0700Z-O06",
+      "source_id": "S20261221T0700Z-S04",
+      "locator": "Published Methods, Data analysis",
+      "evidence_kind": "direct verification of published disposition",
+      "observation": "The final article describes grouping available studies by task and population to test whether pooling was possible, declining pooling because of heterogeneity and incomplete reporting, and not undertaking subsequent subgroup analyses. It includes the limiting reasons, as described in the response.",
+      "interpretation": "Grouping for comparability, subgroup inference and meta-analysis are separate acts. Here the published wording can be checked against one dated response rather than inferred from a longer paper alone.",
+      "limits": "Does not show all manuscript edits or what exactly determined acceptance; no subsequent adoption or outcome assessed.",
+      "context": "Published systematic review methods",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "document verification"
+      ],
+      "activities": [
+        "validating response against final article",
+        "disambiguating analytic stages"
+      ],
+      "methods": [
+        "published text comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "version of record"
+      ],
+      "signals": [
+        "verified methodological boundary",
+        "change trace"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0700Z-O07",
+      "source_id": "S20261221T0700Z-S05",
+      "locator": "Decision summary, author response and version history",
+      "evidence_kind": "documented negotiation and disclosure scope",
+      "observation": "Desender and colleagues describe making clarifications, corrections and some requested checks but declining new analyses they judged outside scope, difficult to implement or unlikely to alter the message. The page labels separate acceptance, accepted-manuscript and version-of-record dates, and says minor review concerns are usually not included.",
+      "interpretation": "A dated public reply can evidence explicit selection among recommendations without being a complete record of the exchange. Editorial acceptance after a reply is not proof every request was accepted.",
+      "limits": "Open record includes an edited decision letter; not all requested tests or final textual differences independently checked.",
+      "context": "Historical eLife psychology article review",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English reporting"
+      ],
+      "research_types": [
+        "research communication process"
+      ],
+      "activities": [
+        "review negotiation",
+        "distinguishing release states",
+        "clarifying checks"
+      ],
+      "methods": [
+        "public review record inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "edited decision letter",
+        "author response"
+      ],
+      "signals": [
+        "partial adoption",
+        "visibility limitation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek an ethical public sample including withdrawn or rejected papers, preserving reviewers' permission boundaries, with mapped examples of a requested change, explicit refusal, and independent verification of a later reported revision."
+}
