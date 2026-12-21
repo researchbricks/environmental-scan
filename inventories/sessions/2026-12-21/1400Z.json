@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1400Z",
+  "scheduled_for": "2026-12-21T14:00:00Z",
+  "recorded_at": "2026-12-21T14:01:03.169Z",
+  "note_path": "rounds/ongoing/2026-12-21/1400Z.md",
+  "status": "evidence",
+  "question": "Do calculated repairability, repair sought, feasibility at an event and functional repair describe the same outcome?",
+  "queries": [
+    "repairability score actual repair success repair café open repair alliance survey spare parts repairability index empirical study repair",
+    "repair cafe consumer repair outcome observed barriers abandoned spare parts repair log empirical study repairability France Netherlands",
+    "indice réparabilité taux réparation observé étude utilisateurs bilan indice réparation repair café données enquête réparation",
+    "Repair Cafés Netherlands kapitalist abstinence 10.1590 DOI Vol 2023 Sander ethnography authors",
+    "Bunodiere 234 42% repair hub 2026 devices attempts"
+  ],
+  "screened": [
+    {
+      "candidate": "Bunodiere and Duflou, Leuven repair formats",
+      "url": "https://doi.org/10.1016/j.procir.2026.05.201",
+      "reason": "Already registered as S20261218T2310Z-S02. Do not treat its summary's count of devices alongside a fix percentage as a new independent observation."
+    },
+    {
+      "candidate": "VITO Repairability Database",
+      "url": "https://repair-data.vito.be/",
+      "reason": "Its community outcome data is derived from Open Repair Alliance, not independent evidence here."
+    },
+    {
+      "candidate": "Recent repair systematic review",
+      "reason": "Use direct records rather than count a review summary as independent confirmation."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1400Z-S01",
+      "key": "doi:10.1016/j.spc.2025.05.024",
+      "url": "https://files.core.ac.uk/download/pdf/658915443.pdf",
+      "title": "The need for incorporating user perception into the repairability indices: Insights from an observational study on small electrical devices",
+      "type": "journal article",
+      "reporter_role": "Torca-Adell, Ceschin and Bovea, workshop evaluators",
+      "published": "2025-05-30",
+      "accessed": "2026-12-21",
+      "scope_read": "Full study PDF, methods, results and limitations.",
+      "access_limit": "26 participants and two repeatedly used devices; opening is not a functional repair.",
+      "evidence_chain": "torca-adell-diy-repairability-workshop",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1400Z-S02",
+      "key": "url:https://openrepair.org/open-data/insights/2024-report/supporting-data/",
+      "url": "https://openrepair.org/open-data/insights/2024-report/supporting-data/",
+      "title": "Supporting data for facts and figures: 2024 report",
+      "type": "supporting data report",
+      "reporter_role": "Open Repair Alliance, dataset maintainers",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Coverage, repair-success and barrier methodology and denominators.",
+      "access_limit": "Participating event logs are selective; same-day outcomes do not show later completion. No extrapolation reused.",
+      "evidence_chain": "open-repair-alliance-2024-supporting-data",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1400Z-S03",
+      "key": "url:https://www.modernisation.gouv.fr/publications/indice-de-reparabilite-quel-impact-sur-lachat-de-produits-plus-reparables",
+      "url": "https://www.modernisation.gouv.fr/publications/indice-de-reparabilite-quel-impact-sur-lachat-de-produits-plus-reparables",
+      "title": "Indice de réparabilité : quel impact sur l’achat de produits plus réparables ?",
+      "type": "government study summary",
+      "reporter_role": "French DITP, commissioned evaluation team",
+      "published": "2023-12-07",
+      "accessed": "2026-12-21",
+      "scope_read": "French evaluation landing page sections on results and unable-to-measure outcomes.",
+      "access_limit": "Two major retailers, 2020–22. This is a historical evaluation, not a statement of current rules or causal lifespan effects.",
+      "evidence_chain": "ditp-reparability-sales-four-categories",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1400Z-S04",
+      "key": "doi:10.1590/1809-43412023v20d911",
+      "url": "https://www.scielo.br/j/vb/a/96SnN5fW3FWdCMPPDG8kh8h/?format=pdf",
+      "title": "Repair cafés in the Netherlands: Capitalist abstinence as a challenge to a linear capitalist economy",
+      "type": "journal ethnography",
+      "reporter_role": "Colombijn and Egboko, field researchers",
+      "published": "2023-12-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher PDF methods and indexed case discussion; VU metadata.",
+      "access_limit": "Ethnographic account; no linked follow-up rate on repairs deferred for parts.",
+      "evidence_chain": "colombijn-egboko-dutch-repair-cafes",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1400Z-S05",
+      "key": "doi:10.1016/j.jclepro.2020.125349",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0959652620353944",
+      "title": "Increasing repair of household appliances, mobile phones and clothing: Experiences from consumers and the repair industry",
+      "type": "journal article",
+      "reporter_role": "Laitala, Klepp, Haugrønning, Throne-Holst and Strandbakken, sector researchers",
+      "published": "2021-02-01",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher author abstract and metadata.",
+      "access_limit": "Abstract reports consumer survey and industry interviews, not matched outcomes for individual objects.",
+      "evidence_chain": "laitala-repair-consumers-and-industry-norway",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1400Z-O01",
+      "source_id": "S20261221T1400Z-S01",
+      "locator": "Abstract, Methods and conclusions",
+      "evidence_kind": "direct task observation and scoring",
+      "observation": "The workshop tracked initial encounter, attempted opening and evaluation of internal components. Only two participants managed the opening task in the reported sequence; the paper identifies the outer casing and fault identification as barriers that technical scoring may understate.",
+      "interpretation": "A device's score can refer to a repair pathway not reached by ordinary users. Preserve which stage and actor the score or success describes.",
+      "limits": "26 participants and two repeatedly used devices; opening is not a functional repair.",
+      "context": "The need for incorporating user perception into the repairability indices: Insights from an observational study on small electrical devices",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "consumer and community repair research"
+      ],
+      "activities": [
+        "disassembly task and score comparison"
+      ],
+      "methods": [
+        "structured workshop",
+        "observation rubric"
+      ],
+      "frameworks_or_combinations": [
+        "staged feasibility and perception"
+      ],
+      "tools": [
+        "repairability index",
+        "workshop protocol"
+      ],
+      "signals": [
+        "access barrier",
+        "contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1400Z-O02",
+      "source_id": "S20261221T1400Z-S02",
+      "locator": "Coverage, repair-success and Barriers sections",
+      "evidence_kind": "volunteer repair records",
+      "observation": "The report gives roughly 53% successful event fixes and 18% repairable-but-not-fixed. A barrier was recorded for 18,921 cases, reported as 36% of items marked end-of-life; unavailable parts accounted for 4,676 of those reported barrier cases. Missing at the session and missing on the market are combined.",
+      "interpretation": "A coded reason is conditional on a volunteer recording it, and one stockout label masks two different steps to resolution.",
+      "limits": "Participating event logs are selective; same-day outcomes do not show later completion. No extrapolation reused.",
+      "context": "Supporting data for facts and figures: 2024 report",
+      "regions": [
+        "Multiple countries"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "consumer and community repair research"
+      ],
+      "activities": [
+        "repair outcome coding and coverage checks"
+      ],
+      "methods": [
+        "volunteer event logging",
+        "denominator reconstruction"
+      ],
+      "frameworks_or_combinations": [
+        "classification plus coverage audit"
+      ],
+      "tools": [
+        "Repair Monitor",
+        "Restarters"
+      ],
+      "signals": [
+        "unresolved event outcome",
+        "missing metadata"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1400Z-O03",
+      "source_id": "S20261221T1400Z-S03",
+      "locator": "Sales and effective repair sections",
+      "evidence_kind": "retail sales data, channel comparison",
+      "observation": "The study reports a detectable positive online sales result for higher-score products, while the combined introduction result and store result were positive but not statistically significant. The evaluation explicitly did not measure the effect on actual repair.",
+      "interpretation": "Sales mix is a different endpoint from attempting repair after failure, and it can reflect a changing assortment rather than label use by each consumer.",
+      "limits": "Two major retailers, 2020–22. This is a historical evaluation, not a statement of current rules or causal lifespan effects.",
+      "context": "Indice de réparabilité : quel impact sur l’achat de produits plus réparables ?",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "French"
+      ],
+      "research_types": [
+        "consumer and community repair research"
+      ],
+      "activities": [
+        "retail evaluation"
+      ],
+      "methods": [
+        "administrative sales analysis"
+      ],
+      "frameworks_or_combinations": [
+        "channel-specific sales and actor interviews"
+      ],
+      "tools": [
+        "repairability label"
+      ],
+      "signals": [
+        "downstream measurement gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1400Z-O04",
+      "source_id": "S20261221T1400Z-S04",
+      "locator": "Methods and practical barriers",
+      "evidence_kind": "participant observation and interviews",
+      "observation": "The researchers describe ordering parts if a visitor accepts the cost, with work waiting until the next event. They also report salvaging parts from other devices as an available approach.",
+      "interpretation": "A deferred job is not failed unless the definition says so. Parts price, donation availability and the time until a return are separate dependencies.",
+      "limits": "Ethnographic account; no linked follow-up rate on repairs deferred for parts.",
+      "context": "Repair cafés in the Netherlands: Capitalist abstinence as a challenge to a linear capitalist economy",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "consumer and community repair research"
+      ],
+      "activities": [
+        "documenting workarounds and follow-up"
+      ],
+      "methods": [
+        "participant observation",
+        "open interviews",
+        "document reading"
+      ],
+      "frameworks_or_combinations": [
+        "ethnographic practice study"
+      ],
+      "tools": [
+        "local spare-part stocks and online ordering"
+      ],
+      "signals": [
+        "workaround",
+        "deferred work"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1400Z-O05",
+      "source_id": "S20261221T1400Z-S05",
+      "locator": "Abstract",
+      "evidence_kind": "consumer survey and commercial repair interviews",
+      "observation": "The study combined a Norwegian survey of 1,196 respondents with 15 repair-sector interviews. The authors report substantial self-repair and cite inexpensive replacement and difficulty finding trained personnel as barriers on different sides of the market.",
+      "interpretation": "Shop and event records omit a portion of repairs performed at home; they also cannot represent objects abandoned before any attempt.",
+      "limits": "Abstract reports consumer survey and industry interviews, not matched outcomes for individual objects.",
+      "context": "Increasing repair of household appliances, mobile phones and clothing: Experiences from consumers and the repair industry",
+      "regions": [
+        "Norway"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "consumer and community repair research"
+      ],
+      "activities": [
+        "sampling home and commercial repairs"
+      ],
+      "methods": [
+        "consumer survey",
+        "qualitative industry interviews"
+      ],
+      "frameworks_or_combinations": [
+        "mixed perspective comparison"
+      ],
+      "tools": [
+        "consumer survey"
+      ],
+      "signals": [
+        "unrecorded practice",
+        "resource barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Find a paired item or household record following an unattempted or deferred repair to a later attempt, replacement or verified return to use. Rotate away from repair venues first."
+}
