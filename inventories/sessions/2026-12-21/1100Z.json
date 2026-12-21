@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1100Z",
+  "scheduled_for": "2026-12-21T11:00:00Z",
+  "recorded_at": "2026-12-21T11:01:36.216Z",
+  "note_path": "rounds/ongoing/2026-12-21/1100Z.md",
+  "status": "evidence",
+  "question": "What changed when screen-reader feedback moved from a chart usability test to a product decision?",
+  "queries": [
+    "data visualization accessibility user research screen readers chart tool usability findings Datawrapper feedback changes implemented qualitative blind users charts",
+    "screenreader users accessible charts user research handoff implementation chart table guidelines product wrote updated case study accessible data visualization",
+    "site:datawrapper.de screen reader feedback usability accessibility data tables update screenreader user research",
+    "site:datawrapper.de/blog keyboard-navigation-dynamic-font-scaling chart explorer Datawrapper"
+  ],
+  "screened": [
+    {
+      "candidate": "Datawrapper help pages and proxy mirror",
+      "reason": "Same product chain; used direct release and contemporaneous earlier records rather than treating mirrors as corroboration."
+    },
+    {
+      "candidate": "Chart Reader and AutoVizuA11y",
+      "reason": "Promising comparison designs but not read to sufficient depth or linked to an observed deployment in this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1100Z-S01",
+      "key": "url:https://anniealvarado.com/accessible-charts",
+      "url": "https://anniealvarado.com/accessible-charts",
+      "title": "Designing accessible, interactive learning experiences: charts and data",
+      "type": "first-person design research case",
+      "reporter_role": "Annie Alvarado, designer on the EVERFI chart component",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Background, usability findings, added table, and alternatives tested including the slicer.",
+      "access_limit": "Portfolio case with examples and selected participant feedback. Sample size, dated production release and real-world adoption not established.",
+      "evidence_chain": "everfi-accessible-chart-component",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1100Z-S02",
+      "key": "url:https://www.datawrapper.de/blog/better-accessibility-for-datawrapper-visualizations",
+      "url": "https://www.datawrapper.de/blog/better-accessibility-for-datawrapper-visualizations",
+      "title": "We’re improving the accessibility for Datawrapper charts and maps",
+      "type": "product release and test account",
+      "reporter_role": "Gregor Aisch and Lisa Charlotte Muth, Datawrapper",
+      "published": "2021-03-31",
+      "accessed": "2026-12-21",
+      "scope_read": "Alternative descriptions, staged fallback rollout, and cross-reader test note.",
+      "access_limit": "Vendor's own reports on two readers and one example. Does not verify site-wide support or user task completion.",
+      "evidence_chain": "datawrapper-chart-accessibility-timeline",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1100Z-S03",
+      "key": "url:https://www.datawrapper.de/blog/elana-levin-schtulberg-how-we-decide-which-features-to-add",
+      "url": "https://www.datawrapper.de/blog/elana-levin-schtulberg-how-we-decide-which-features-to-add",
+      "title": "Elana Levin Schtulberg, Datawrapper, on how we decide what features to add",
+      "type": "product-team talk transcript",
+      "reporter_role": "Elana Levin Schtulberg and colleagues, Datawrapper",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Unwrapped 2024 transcript, product trade-offs and chart keyboard Q&A.",
+      "access_limit": "Site-hosted transcript; some text appears machine-like, no independent audio verification. Used for product status and reasoning, not user outcomes.",
+      "evidence_chain": "datawrapper-chart-accessibility-timeline",
+      "related_ids": [
+        "S20261221T1100Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1100Z-S04",
+      "key": "url:https://www.datawrapper.de/blog/keyboard-navigation-dynamic-font-scaling",
+      "url": "https://www.datawrapper.de/blog/keyboard-navigation-dynamic-font-scaling",
+      "title": "New: Full keyboard navigation and dynamic font scaling",
+      "type": "product release",
+      "reporter_role": "Elana Levin Schtulberg and Lisa Charlotte Muth, Datawrapper",
+      "published": "2026-10-14",
+      "accessed": "2026-12-21",
+      "scope_read": "Keyboard navigation and screen reader support; distinctions across chart types. Read release text rather than deriving findings from embedded video.",
+      "access_limit": "Release announcement with demonstrations. No independent live test or evidence confirming that particular prior research led to this rollout.",
+      "evidence_chain": "datawrapper-chart-accessibility-timeline",
+      "related_ids": [
+        "S20261221T1100Z-S02",
+        "S20261221T1100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261221T1100Z-S05",
+      "key": "doi:10.1111/cgf.14519",
+      "url": "https://data-and-design.org/publications/rich-screen-reader-vis-experiences/",
+      "title": "Rich Screen Reader Experiences for Accessible Data Visualization",
+      "type": "author publication summary",
+      "reporter_role": "Jonathan Zong and colleagues, academic visualization researchers",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Author-hosted abstract, publication details and design dimensions; evaluation sample and claims from abstract.",
+      "access_limit": "Prototype research with 13 readers in the evaluation; not a current product adoption study or participant task logs.",
+      "evidence_chain": "zong-et-al-rich-screen-reader-visualization-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1100Z-O01",
+      "source_id": "S20261221T1100Z-S01",
+      "locator": "Interactive controls and adding a table view",
+      "evidence_kind": "first-person research-to-design decision",
+      "observation": "The designer reports that screen-reader users found the first richer announcements repetitive and difficult to use. The team added an alternate table view to the chart component and held more usability sessions; participants reported finding it useful.",
+      "interpretation": "A feature that exposes more information can make a task harder. The table was a concrete iteration; the participants' reports are not objective comprehension scores.",
+      "limits": "No complete sample, task-level results or external deployment audit.",
+      "context": "EVERFI chart component testing",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "usability research"
+      ],
+      "activities": [
+        "user testing"
+      ],
+      "methods": [
+        "moderated session"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader and table view"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1100Z-O02",
+      "source_id": "S20261221T1100Z-S01",
+      "locator": "Reducing cognitive load and alternate views",
+      "evidence_kind": "reported qualification and next design decision",
+      "observation": "Another participant noted that ordinary navigation commands do not reliably convey table headers at each cell for newcomers. The team compared a table, lists, description and monthly slice; table and slice were preferred in this account. The author describes preparing specifications for the sliced view.",
+      "interpretation": "A working option for users fluent in a tool is not a universal solution. A preferred prototype and a specification are distinct from a released capability.",
+      "limits": "Selected feedback; the source does not establish that the sliced view shipped or that every reader should prefer it.",
+      "context": "EVERFI follow-up alternate views",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "iterative design research"
+      ],
+      "activities": [
+        "design selection"
+      ],
+      "methods": [
+        "low-fidelity concept comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader and data slicer"
+      ],
+      "signals": [
+        "reported friction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1100Z-O03",
+      "source_id": "S20261221T1100Z-S02",
+      "locator": "Fallback release and cross-reader footnote",
+      "evidence_kind": "vendor test and shipped scope",
+      "observation": "Datawrapper introduced authored descriptions and automatic fallback summaries for line charts and scatter plots only in this initial rollout. The team reports that its axis summary was announced by NVDA but not by VoiceOver in its test.",
+      "interpretation": "The same markup can function differently in two reading tools. Record the reader and release scope rather than a blanket accessibility status.",
+      "limits": "Historical test on one sample; not proof of current behaviour, assistive-technology populations or all browser versions.",
+      "context": "Datawrapper 2021 release",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "implementation report"
+      ],
+      "activities": [
+        "compatibility check"
+      ],
+      "methods": [
+        "assistive technology test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "VoiceOver, NVDA"
+      ],
+      "signals": [
+        "compatibility limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1100Z-O04",
+      "source_id": "S20261221T1100Z-S03",
+      "locator": "Unwrapped 2024 keyboard Q&A",
+      "evidence_kind": "first-person product-team status and trade-off",
+      "observation": "The speaker says some interface controls were keyboard-usable but individual embedded chart marks were not generally navigable. A CSV download let people work in their preferred tool, while more keyboard operability remained a potential future change.",
+      "interpretation": "An export offers a real alternative for some people but changes the task and tool; it does not establish parity inside the original chart.",
+      "limits": "A talk answer, not a feature-by-feature audit; no evidence of exact user behaviour or roadmap commitment.",
+      "context": "Datawrapper 2024 product Q&A",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "practitioner account"
+      ],
+      "activities": [
+        "triage"
+      ],
+      "methods": [
+        "product Q&A"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CSV export"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1100Z-O05",
+      "source_id": "S20261221T1100Z-S04",
+      "locator": "14 October release, navigation sections",
+      "evidence_kind": "published functionality and scope",
+      "observation": "Datawrapper announced an embedded chart explorer that makes chart data operable from the keyboard. Different geometries use different movement behaviours, such as moving along an axis or among nearby points.",
+      "interpretation": "The 2024 gap and 2026 release form a first-party trail from documented limitation to stated shipping, but do not establish which user finding drove the decision.",
+      "limits": "No independent assistive-technology test, interaction logs, or evidence that users finished a specific analytical task.",
+      "context": "Datawrapper 2026 embedded charts",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "product release"
+      ],
+      "activities": [
+        "implementation"
+      ],
+      "methods": [
+        "release documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "keyboard chart explorer"
+      ],
+      "signals": [
+        "documented release"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1100Z-O06",
+      "source_id": "S20261221T1100Z-S05",
+      "locator": "Author abstract and evaluation scope",
+      "evidence_kind": "reported prototype study",
+      "observation": "The authors describe co-design around structure, navigation and description and a mixed-methods evaluation of a subset of prototypes with 13 blind and visually impaired readers. They report the prototypes supported navigation at several granularities and a sense of agency.",
+      "interpretation": "Non-visual access includes being able to ask a different question of the data, not just hearing a prewritten summary.",
+      "limits": "Limited to the authors' reported results and sample; no causal link to Datawrapper or EVERFI and no general population estimate.",
+      "context": "Academic chart accessibility prototypes",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "mixed methods research"
+      ],
+      "activities": [
+        "prototype evaluation"
+      ],
+      "methods": [
+        "co-design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "screen reader prototypes"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a dated user-side account of the released tool on a task different from the demo, including whether the older table or export remained sufficient."
+}
