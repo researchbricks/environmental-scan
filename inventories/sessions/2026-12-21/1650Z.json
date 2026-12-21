@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1650Z",
+  "scheduled_for": "2026-12-21T16:50:00Z",
+  "recorded_at": "2026-12-21T16:51:32.323Z",
+  "note_path": "rounds/ongoing/2026-12-21/1650Z.md",
+  "status": "evidence",
+  "question": "What counts as a price in produce-market field research, how is it checked, and when does published price information demonstrably change outcomes?",
+  "queries": [
+    "produce wholesale market price research enumerators actual transaction negotiated prices market information India Uganda research observed disagreement",
+    "agricultural wholesale market information price reporters transactions asking prices data collection traders qualitative Ghana India FAO enumerators",
+    "wholesale agricultural markets transaction observation grade quality price survey field researchers bargaining Ethiopia vegetables",
+    "market information prices dissemination randomized experiment no use price traders farmers India Reuters Market Light Ghana Esoko Fafchamps Minten"
+  ],
+  "screened": [
+    {
+      "candidate": "PMC copy of Hirvonen et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8206862/",
+      "reason": "Same work as the Wiley version; public reader also returned a CAPTCHA, so sections and tables were read at Wiley."
+    },
+    {
+      "candidate": "J-PAL summary of the Reuters Market Light study",
+      "url": "https://www.povertyactionlab.org/evaluation/improving-price-negotiations-and-profits-through-sms-based-agricultural-information",
+      "reason": "Same evaluation as the publication and author manuscript, not another evidence chain."
+    },
+    {
+      "candidate": "Older Ghana bargaining-spillovers working paper",
+      "url": "https://novafrica.org/wp-content/uploads/2018/06/esoko_network_communication.pdf",
+      "reason": "Same Ghana trial; prefer the published public sections without independently counting the working-paper version."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1650Z-S01",
+      "key": "url:https://www.fao.org/4/x6993e/x6993e05.htm",
+      "url": "https://www.fao.org/4/x6993e/x6993e05.htm",
+      "title": "Experiences with Market Information Services",
+      "type": "FAO survey and implementation report",
+      "reporter_role": "Andrew W. Shepherd, FAO agricultural marketing specialist",
+      "published": "1997",
+      "accessed": "2026-12-21",
+      "scope_read": "Country survey overview, collection problems and the Indonesia service box.",
+      "access_limit": "The named country examples are historical and not matched experimental comparisons. The Sierra Leone purchasing arrangement is introduced as a plan; the passage does not establish sustained use.",
+      "evidence_chain": "fao-shepherd-mis-survey-bulletin125",
+      "related_ids": [
+        "S20261221T1650Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1650Z-S02",
+      "key": "url:https://www.fao.org/4/x6993e/x6993e06.htm",
+      "url": "https://www.fao.org/4/x6993e/x6993e06.htm",
+      "title": "Setting Up a Market Information Service",
+      "type": "FAO methodological guidance",
+      "reporter_role": "Andrew W. Shepherd, FAO agricultural marketing specialist",
+      "published": "1997",
+      "accessed": "2026-12-21",
+      "scope_read": "Sections on information needs, collection timing, product variety, quality and data accuracy.",
+      "access_limit": "This is a recommendation from the same bulletin, not independent outcome evidence. Whether a peak quote is useful depends on the recipient’s transaction window.",
+      "evidence_chain": "fao-shepherd-mis-survey-bulletin125",
+      "related_ids": [
+        "S20261221T1650Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T1650Z-S03",
+      "key": "doi:10.1111/agec.12626",
+      "url": "https://doi.org/10.1111/agec.12626",
+      "title": "Food prices and marketing margins during the COVID-19 pandemic: Evidence from vegetable value chains in Ethiopia",
+      "type": "peer-reviewed article",
+      "reporter_role": "Kalle Hirvonen and co-authors, agricultural economics researchers",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "Survey methods, price formation §4.2, footnotes and Appendix Tables A1–A2.",
+      "access_limit": "The buyer cross-check covers the February round, not May. Difference-of-means tests do not establish matched-transaction agreement, individual accuracy or formal equivalence.",
+      "evidence_chain": "hirvonen-ethiopia-vegetable-2020",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1650Z-S04",
+      "key": "doi:10.1016/j.jdeveco.2024.103336",
+      "url": "https://doi.org/10.1016/j.jdeveco.2024.103336",
+      "title": "Returns to quality in rural agricultural markets: Evidence from wheat markets in Ethiopia",
+      "type": "peer-reviewed article",
+      "reporter_role": "Jérémy Do Nascimento Miguel, development economics researcher",
+      "published": "2024-10",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher highlights and abstract; body not available through reader.",
+      "access_limit": "Methods and effect sizes were not inspected, and the sample covers rural wheat markets rather than urban vegetable wholesale. Reported heterogeneity is not a universal grading rule.",
+      "evidence_chain": "donascimentomiguel-ethiopia-wheat-quality",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1650Z-S05",
+      "key": "doi:10.1093/wber/lhr056",
+      "url": "https://doi.org/10.1093/wber/lhr056",
+      "title": "Impact of SMS-Based Agricultural Information on Indian Farmers",
+      "type": "peer-reviewed article with author manuscript",
+      "reporter_role": "Marcel Fafchamps and Bart Minten, trial investigators",
+      "published": "2012-02-27",
+      "accessed": "2026-12-21",
+      "scope_read": "Published abstract; author manuscript service description, randomized design, follow-up checks and results on prices and non-compliance.",
+      "access_limit": "No average price effect detected for the offer in this context; not proof of no benefits everywhere. Vendor price-collection procedure was undisclosed to the authors; alerts bundled price, weather and advice.",
+      "evidence_chain": "fafchamps-minten-maharashtra-rml",
+      "related_ids": [
+        "S20261221T1650Z-S06"
+      ]
+    },
+    {
+      "id": "S20261221T1650Z-S06",
+      "key": "doi:10.1016/j.jdeveco.2023.103100",
+      "url": "https://doi.org/10.1016/j.jdeveco.2023.103100",
+      "title": "Price information, inter-village networks, and bargaining spillovers: Experimental evidence from Ghana",
+      "type": "peer-reviewed article",
+      "reporter_role": "Emilia Soldani, Nicole Hildebrandt, Yaw Nyarko and Giorgia Romagnoli, trial investigators",
+      "published": "2023-09",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher introduction, abstract and section excerpts including experiment, data and limitations; final tables not available through reader.",
+      "access_limit": "The publicly visible sections use roughly 8–9% for yam, so report an approximate range rather than choosing an unverified specification. Drivers of crop heterogeneity are not causally isolated; network spillovers are suggestive and profits were not measured.",
+      "evidence_chain": "soldani-ghana-esoko-alerts",
+      "related_ids": [
+        "S20261221T1650Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1650Z-O01",
+      "source_id": "S20261221T1650Z-S01",
+      "locator": "Data Collection and Box 3",
+      "evidence_kind": "institutional field report",
+      "observation": "Kenyan collectors were reported to record traders’ first quotes rather than bargain. FAO describes Indonesian traders objecting to one daily published price because assembly-market prices changed hourly. In the Indonesian case narrative, producers reportedly used radio prices to review or prepare negotiations, while traders generally had fresher phone and terminal-market information.",
+      "interpretation": "Collector recognition, the timing of the statistic and audience-specific information routes can all change what a published price means. A proposed purchase-and-weigh workaround is not evidence that the program adopted it.",
+      "limits": "The named country examples are historical and not matched experimental comparisons. The Sierra Leone purchasing arrangement is introduced as a plan; the passage does not establish sustained use.",
+      "context": "Historical public market information systems",
+      "regions": [
+        "Kenya",
+        "Indonesia",
+        "Sierra Leone",
+        "Ghana"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "market information evaluation"
+      ],
+      "activities": [
+        "price collection",
+        "information dissemination"
+      ],
+      "methods": [
+        "country survey",
+        "operational case comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "radio",
+        "telephone",
+        "scales"
+      ],
+      "signals": [
+        "workaround",
+        "reported frustration",
+        "informal alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1650Z-O02",
+      "source_id": "S20261221T1650Z-S02",
+      "locator": "How Often and When to Collect Market Information; Product Varieties; Product Quality",
+      "evidence_kind": "methodological proposal",
+      "observation": "The author recommends collecting at a consistent daily time and telling recipients that a peak-period figure is not a full-day average. The guidance separately calls for naming the selected varieties and grades rather than reporting a broad commodity label without context.",
+      "interpretation": "A reproducible series may still mislead if recipients mistake its sampling window or grade for their own conditions. Consider making the label travel with a reused number.",
+      "limits": "This is a recommendation from the same bulletin, not independent outcome evidence. Whether a peak quote is useful depends on the recipient’s transaction window.",
+      "context": "Design of public price reporting",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied methodology"
+      ],
+      "activities": [
+        "sampling protocol design",
+        "reporting"
+      ],
+      "methods": [
+        "fixed-time sampling",
+        "grade stratification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "proposed solution",
+        "comparability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1650Z-O03",
+      "source_id": "S20261221T1650Z-S03",
+      "locator": "§4.2 and Table A2",
+      "evidence_kind": "empirical comparison",
+      "observation": "Across four vegetables and three stages the authors recorded 11,665 prices. Farmers estimated prices by quality; traders quoted prices for grades sold on the interview day. February buyers visiting the same outlets provided comparison quotes: e.g., wholesale tomatoes averaged 5.98 versus 5.94 birr per kg (table N=24), with no significant mean gap in any of the four wholesale comparisons.",
+      "interpretation": "The field report about first quotes should not be extrapolated to all seller quotes. Here the buyer check offers a limited independent view of the same outlets, not proof that each quote equalled a completed bargain.",
+      "limits": "The buyer cross-check covers the February round, not May. Difference-of-means tests do not establish matched-transaction agreement, individual accuracy or formal equivalence.",
+      "context": "Farm-gate and Addis Ababa wholesale/retail vegetable price surveys",
+      "regions": [
+        "Ethiopia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "value-chain measurement"
+      ],
+      "activities": [
+        "field interviewing",
+        "data validation"
+      ],
+      "methods": [
+        "same-outlet buyer cross-check",
+        "difference of means"
+      ],
+      "frameworks_or_combinations": [
+        "multi-stage value-chain survey"
+      ],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "calibration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1650Z-O04",
+      "source_id": "S20261221T1650Z-S04",
+      "locator": "Abstract (study scope, attributes and market heterogeneity)",
+      "evidence_kind": "reported empirical result",
+      "observation": "The study linked measured wheat attributes to transaction prices in 60 Ethiopian markets. Easily observable attributes did not stand in for less observable ones. The author reports that readily observable quality was rewarded on average, while less visible attributes were rewarded in markets with actors such as millers and cooperatives.",
+      "interpretation": "A characteristic can exist in the research record without being seen or valued by the actors whose choices generate the outcome.",
+      "limits": "Methods and effect sizes were not inspected, and the sample covers rural wheat markets rather than urban vegetable wholesale. Reported heterogeneity is not a universal grading rule.",
+      "context": "Rural wheat transaction study",
+      "regions": [
+        "Ethiopia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "market measurement"
+      ],
+      "activities": [
+        "quality assessment",
+        "transaction linkage"
+      ],
+      "methods": [
+        "attribute measurement",
+        "cross-market comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "missing proxy",
+        "actor heterogeneity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1650Z-O05",
+      "source_id": "S20261221T1650Z-S05",
+      "locator": "Service description, design, Table 2 and §7.2",
+      "evidence_kind": "randomized field evaluation",
+      "observation": "In 100 Maharashtra villages, some target farmers refused the service, some enrolled numbers changed users and some controls obtained it. Researchers added a phone follow-up to check who actually held the enrolled number. Treated respondents associated information with decisions, but average price received did not significantly improve; the reported instrumental-variable check did not establish a price gain either.",
+      "interpretation": "Distinguish assigned access, actual recipient, self-attributed use and observed outcome. A recipient or phone can change while the administrative delivery record appears unchanged.",
+      "limits": "No average price effect detected for the offer in this context; not proof of no benefits everywhere. Vendor price-collection procedure was undisclosed to the authors; alerts bundled price, weather and advice.",
+      "context": "Reuters Market Light bundled informational service trial",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "causal impact evaluation"
+      ],
+      "activities": [
+        "recipient verification",
+        "outcome analysis"
+      ],
+      "methods": [
+        "cluster randomized assignment",
+        "phone follow-up",
+        "intent-to-treat"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus randomized intervention"
+      ],
+      "tools": [
+        "SMS"
+      ],
+      "signals": [
+        "null outcome",
+        "delivery mismatch",
+        "reported usefulness"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1650Z-O06",
+      "source_id": "S20261221T1650Z-S06",
+      "locator": "Introduction; Data; Mechanisms; Conclusion",
+      "evidence_kind": "randomized field evaluation",
+      "observation": "In a separate two-year experiment with roughly 1,000 Volta-region farmers and monthly sales records, Esoko price alerts raised first-year yam prices by roughly 8–9%, with no detectable effect for other crops. Later, prices for control farmers were associated with connections to treated places without clear evidence that controls learned the prices; altered trader bargaining is the researchers’ proposed explanation.",
+      "interpretation": "An effect on an actual outcome is possible but conditional. Recipients can be indirectly affected even if they did not receive or learn the information, so a distribution log alone does not capture all exposure pathways.",
+      "limits": "The publicly visible sections use roughly 8–9% for yam, so report an approximate range rather than choosing an unverified specification. Drivers of crop heterogeneity are not causally isolated; network spillovers are suggestive and profits were not measured.",
+      "context": "Commodity-specific price alerts and inter-village market networks",
+      "regions": [
+        "Ghana"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "causal impact evaluation"
+      ],
+      "activities": [
+        "transaction documentation",
+        "mechanism testing"
+      ],
+      "methods": [
+        "cluster randomized assignment",
+        "monthly transaction data",
+        "network comparison"
+      ],
+      "frameworks_or_combinations": [
+        "field trial plus bargaining model"
+      ],
+      "tools": [
+        "SMS"
+      ],
+      "signals": [
+        "positive outcome",
+        "spillover hypothesis",
+        "context dependence"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a paired quote-to-completed-sale comparison in the same product grade and time window, ideally with discrepancies explaining how sampling or negotiation changed the result. Rotate to another occupation or method before extending this branch."
+}
