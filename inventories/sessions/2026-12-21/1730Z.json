@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1730Z",
+  "scheduled_for": "2026-12-21T17:30:00Z",
+  "recorded_at": "2026-12-21T17:31:43.442Z",
+  "note_path": "rounds/ongoing/2026-12-21/1730Z.md",
+  "status": "evidence",
+  "question": "How do assessment teams diagnose and document comparability problems across language and delivery versions, and how can reuse distinguish corrected from still-uncertain items?",
+  "queries": [
+    "international assessment PISA TIMSS translation adaptation item rejected field trial translation reviewers students difference mathematics item country example cognitive interview",
+    "cross-cultural translated math achievement test item cognitive interviews translators students changed item international assessment Brazil school math Portuguese",
+    "adaptation translation example PISA mathematics field trial country item deleted test translation student DIF documented report IEA",
+    "TIMSS PIRLS 2011 country adaptations item scoring deleted examples country item code translation scoring",
+    "student cognitive labs bilingual math test translation interview assessment Spanish English differential item functioning study paraphrase"
+  ],
+  "screened": [
+    {
+      "candidate": "Are translated mathematics items a valid accommodation? Evidence from ECLS-K",
+      "url": "https://doi.org/10.1016/j.ecresq.2021.06.001",
+      "reason": "Useful contrary example flagged by publisher abstract, but full methods were not accessible this pass; kept for deeper verification rather than counting a seventh source."
+    },
+    {
+      "candidate": "PISA 2015 verification chapter",
+      "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/pisa/publications/technical-report/PISA2015_TechRep_Final.pdf",
+      "reason": "Related later workflow screened; kept the 2012 deletion evidence as the bounded case for this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1730Z-S01",
+      "key": "url:https://timssandpirls.bc.edu/methods/pdf/TP11_Reviewing_Achievement.pdf",
+      "url": "https://timssandpirls.bc.edu/methods/pdf/TP11_Reviewing_Achievement.pdf",
+      "title": "Reviewing the TIMSS and PIRLS 2011 Achievement Item Statistics",
+      "type": "technical methods chapter",
+      "reporter_role": "Pierre Foy, Michael O. Martin, Ina V. S. Mullis and Gabrielle Stanco, assessment program team",
+      "published": "2012",
+      "accessed": "2026-12-21",
+      "scope_read": "Diagnostic statistics and checking procedures, including country coordinators and examples of review tables.",
+      "access_limit": "Methods pertain to achievement items, not the associated teacher questionnaire. Statistical signals did not identify a unique cause.",
+      "evidence_chain": "timss-pirls-2011-achievement-item-review",
+      "related_ids": [
+        "S20261221T1730Z-S02"
+      ]
+    },
+    {
+      "id": "S20261221T1730Z-S02",
+      "key": "url:https://timssandpirls.bc.edu/methods/pdf/Country_Adaptations.pdf",
+      "url": "https://timssandpirls.bc.edu/methods/pdf/Country_Adaptations.pdf",
+      "title": "TIMSS and PIRLS 2011: Country Adaptations to Items and Item Scoring",
+      "type": "program decision appendix",
+      "reporter_role": "TIMSS & PIRLS International Study Center, program publisher",
+      "published": "2012",
+      "accessed": "2026-12-21",
+      "scope_read": "Deletion and recoding lists for fourth- and eighth-grade TIMSS and PIRLS.",
+      "access_limit": "The appendix records scope and a short reason, not the original/translated passages or individual reviewer disagreement. Same workflow as the technical chapter.",
+      "evidence_chain": "timss-pirls-2011-achievement-item-review",
+      "related_ids": [
+        "S20261221T1730Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T1730Z-S03",
+      "key": "doi:10.1186/s40536-021-00097-2",
+      "url": "https://doi.org/10.1186/s40536-021-00097-2",
+      "title": "Comparability of teachers’ educational background items in TIMSS: a case from Turkey",
+      "type": "peer-reviewed article",
+      "reporter_role": "Elif Oz, secondary analyst and Turkish-language researcher",
+      "published": "2021-03-12",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods and context, figures 2–3, Table 1, discussion and footnote about obtaining Turkish questionnaires.",
+      "access_limit": "Teacher intent is inferred from response patterns and language/context checks, not from respondent interviews. No documented correction by the assessment operator is established.",
+      "evidence_chain": "oz-turkey-timss-teacher-major",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1730Z-S04",
+      "key": "url:https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/pisa/publications/technical-report/PISA-2012-technical-report-final.pdf",
+      "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/pisa/publications/technical-report/PISA-2012-technical-report-final.pdf",
+      "title": "PISA 2012 Technical Report",
+      "type": "assessment program technical report",
+      "reporter_role": "OECD and PISA consortium, program operators",
+      "published": "2014",
+      "accessed": "2026-12-21",
+      "scope_read": "Chapter on translation and verification, particularly the section on national-level deletions and confidential verification reports.",
+      "access_limit": "Counts are reported instances across several domains, not the prevalence of flawed items or a participant count. Program operators note that full verification reports are confidential.",
+      "evidence_chain": "pisa-2012-national-item-verification",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1730Z-S05",
+      "key": "doi:10.1075/ttmc.00029.lop",
+      "url": "https://doi.org/10.1075/ttmc.00029.lop",
+      "title": "Exploring the use of translanguaging to measure the mathematics knowledge of emergent bilingual students",
+      "type": "peer-reviewed article",
+      "reporter_role": "Alexis A. Lopez, Danielle Guzman-Orth and Sultan Turkan, ETS assessment researchers",
+      "published": "2019-04-24",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher abstract and results outline; full text required access.",
+      "access_limit": "Ten participants and usability/perceived usefulness endpoints. No basis here for score equivalence, validity across language groups or long-term outcomes.",
+      "evidence_chain": "lopez-ets-flexible-bilingual-math",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1730Z-S06",
+      "key": "url:https://etd.uum.edu.my/11888/",
+      "url": "https://etd.uum.edu.my/11888/2/s829367_01.pdf",
+      "title": "Examining recorded oral test as a test accommodation in measuring Orang Asli pupils’ mathematics performance",
+      "type": "master’s thesis",
+      "reporter_role": "Suheysen Revindran, University Utara Malaysia education researcher",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "University-hosted PDF methods §3.5.1 and results Table 4.7 plus synthesis by item length.",
+      "access_limit": "Compared separate groups and had no written Temiar arm. The non-significant difference between the two oral conditions is not a formal equivalence finding. Do not generalize to other local languages or settings.",
+      "evidence_chain": "revindran-orang-asli-oral-maths",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1730Z-O01",
+      "source_id": "S20261221T1730Z-S01",
+      "locator": "Statistics for item review; procedures for checking items",
+      "evidence_kind": "assessment program methods report",
+      "observation": "The reviewers checked more than 1,000 achievement items using diagnostics for difficulty, discrimination and scoring reliability. They inspected translation verification documents and printed booklets for unusual results and consulted the national coordinator where language or cultural questions remained.",
+      "interpretation": "The diagnostic signal initiates inspection of the original artifact, not immediate attribution to translation or an automatic exclusion.",
+      "limits": "Methods pertain to achievement items, not the associated teacher questionnaire. Statistical signals did not identify a unique cause.",
+      "context": "International TIMSS and PIRLS achievement review",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "psychometric quality assurance"
+      ],
+      "activities": [
+        "instrument validation",
+        "evidence traceability"
+      ],
+      "methods": [
+        "item statistics",
+        "instrument comparison",
+        "investigator consultation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "booklets",
+        "verified translations"
+      ],
+      "signals": [
+        "linked diagnostics",
+        "traceable review"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1730Z-O02",
+      "source_id": "S20261221T1730Z-S02",
+      "locator": "Fourth-grade mathematics and eighth-grade mathematics deletion lists",
+      "evidence_kind": "published decision record",
+      "observation": "The fourth-grade list marks item M051064A for deletion for Valencian and Catalan only because of translation, but M041177 for printing problems in Flemish Belgium and Denmark. A Chilean eighth-grade math exclusion is identified separately as translation-related. Global removal for faulty answer options and global recodes are different actions in the same appendix.",
+      "interpretation": "A recorded correction needs the item identifier, affected language/version and exact action, not merely a generic label such as broken item.",
+      "limits": "The appendix records scope and a short reason, not the original/translated passages or individual reviewer disagreement. Same workflow as the technical chapter.",
+      "context": "Country and language-specific assessment decisions",
+      "regions": [
+        "Belgium",
+        "Denmark",
+        "Spain",
+        "Chile"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparability review"
+      ],
+      "activities": [
+        "instrument validation",
+        "evidence traceability"
+      ],
+      "methods": [
+        "exception documentation",
+        "scoring recodes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "published decision register"
+      ],
+      "signals": [
+        "language-specific exclusion",
+        "audit trail"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1730Z-O03",
+      "source_id": "S20261221T1730Z-S03",
+      "locator": "Figures 2–3, Table 1 and footnote 2",
+      "evidence_kind": "secondary analysis plus instrument audit",
+      "observation": "For Turkish eighth-grade science teachers, 17%, 45% and 33% selected more than three major areas in 2007, 2011 and 2015. The researcher also found combinations that did not fit the teacher preparation policy context and a wording shift from singular field to plural fields. The national wording was not readily obtainable online; the researcher found it via authors of Turkish studies.",
+      "interpretation": "Variables can retain a common label across waves while the working instrument changes. Finding the actual administered question matters for reuse of apparently well-documented datasets.",
+      "limits": "Teacher intent is inferred from response patterns and language/context checks, not from respondent interviews. No documented correction by the assessment operator is established.",
+      "context": "Teacher background measures, not pupil test items",
+      "regions": [
+        "Türkiye"
+      ],
+      "languages": [
+        "English",
+        "Turkish"
+      ],
+      "research_types": [
+        "education secondary research"
+      ],
+      "activities": [
+        "instrument validation",
+        "evidence traceability"
+      ],
+      "methods": [
+        "response anomaly analysis",
+        "bilingual back-translation",
+        "contextual policy comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "national questionnaire versions"
+      ],
+      "signals": [
+        "difficult instrument retrieval",
+        "construct ambiguity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1730Z-O04",
+      "source_id": "S20261221T1730Z-S04",
+      "locator": "Translation and Verification of the Survey Material, printed pp. 103–104",
+      "evidence_kind": "institutional decision report",
+      "observation": "The consortium asked national managers to review potential explanations for serious local item problems. It reports roughly 47 instances of excluded item data across administrations: 38 related to translation, three printing and six layout. A few instances covered several countries using the same language.",
+      "interpretation": "The public evidence can establish categories and extent of decisions without giving access to the full diagnosis. Note the access boundary instead of treating absent detailed records as no review.",
+      "limits": "Counts are reported instances across several domains, not the prevalence of flawed items or a participant count. Program operators note that full verification reports are confidential.",
+      "context": "International multilingual educational assessment",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "assessment operations research"
+      ],
+      "activities": [
+        "instrument validation",
+        "evidence traceability"
+      ],
+      "methods": [
+        "translation verification",
+        "national follow-up",
+        "exclusion tracking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "verification reports"
+      ],
+      "signals": [
+        "declared access limit",
+        "scoped exclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1730Z-O05",
+      "source_id": "S20261221T1730Z-S05",
+      "locator": "Publisher abstract; results outline",
+      "evidence_kind": "cognitive interview feasibility study",
+      "observation": "Ten bilingual learners completed cognitive interviews using ten math items with optional reading, listening and response in Spanish, English or combinations, as well as vocabulary support. Students reportedly selected supports as needed and regarded them positively.",
+      "interpretation": "Letting participants switch modality and language can reveal an actual strategy that a fixed-language comparison misses; the evidence is about use and perceived value, not psychometric interchangeability.",
+      "limits": "Ten participants and usability/perceived usefulness endpoints. No basis here for score equivalence, validity across language groups or long-term outcomes.",
+      "context": "Flexible bilingual mathematics assessment pilot",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "research_types": [
+        "assessment design research"
+      ],
+      "activities": [
+        "adaptation",
+        "assessment testing"
+      ],
+      "methods": [
+        "cognitive interviews",
+        "observed support choice"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "bilingual item interface"
+      ],
+      "signals": [
+        "observed behavior",
+        "reported usefulness"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1730Z-O06",
+      "source_id": "S20261221T1730Z-S06",
+      "locator": "§3.5.1, Table 4.7, and §§4.5–4.6",
+      "evidence_kind": "mixed-methods assessment comparison",
+      "observation": "A bilingual Temiar teacher recorded 40 math items in Malay and in an adapted Temiar version, using the written Malay test as a reference. Both recordings outscored the written version in the reported post hoc comparisons; the two audio conditions did not significantly differ. The benefit in the study was concentrated in moderate and long items.",
+      "interpretation": "A separate same-language audio condition can distinguish the evidence for changing delivery from evidence for changing language. Similar word counts are a design choice, not proof of semantic equivalence.",
+      "limits": "Compared separate groups and had no written Temiar arm. The non-significant difference between the two oral conditions is not a formal equivalence finding. Do not generalize to other local languages or settings.",
+      "context": "Primary school Orang Asli mathematics assessment in Malaysia",
+      "regions": [
+        "Malaysia"
+      ],
+      "languages": [
+        "English",
+        "Malay",
+        "Temiar"
+      ],
+      "research_types": [
+        "educational measurement"
+      ],
+      "activities": [
+        "adaptation",
+        "assessment testing"
+      ],
+      "methods": [
+        "audio versus written condition comparison",
+        "curriculum and vocabulary review",
+        "teacher interviews"
+      ],
+      "frameworks_or_combinations": [
+        "matched item content across three mode-language conditions"
+      ],
+      "tools": [
+        "item-level recordings"
+      ],
+      "signals": [
+        "positive outcome",
+        "boundary condition"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a publicly released item ID with both the actual misinterpreted language version and its revised replacement, plus results after retesting. Rotate to a new setting before extending this branch."
+}
