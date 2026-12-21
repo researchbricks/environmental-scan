@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1120Z",
+  "scheduled_for": "2026-12-21T11:20:00Z",
+  "recorded_at": "2026-12-21T11:21:44.995Z",
+  "note_path": "rounds/ongoing/2026-12-21/1120Z.md",
+  "status": "evidence",
+  "question": "What do maintenance teams actually do when a work record cannot show the live queue or carry enough context?",
+  "queries": [
+    "small plumbing electrical contractor work order information field notes office technicians repeat data entry qualitative observational dispatch service work study",
+    "field service technicians workarounds paperwork notes request details dispatcher qualitative study repair maintenance small firm CSCW",
+    "interventions techniciens maintenance fiche papier retour information gestion interventions artisans étude usages observation travail",
+    "\"Information Technologies in Complex Socio-Technical Systems\" work orders HVAC full author repository 1049 PDF functional variability maintenance",
+    "Bobrow Whalen 2002 Eureka Xerox field service communities of practice experiment read study use tips ignored attribution doi author pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Contractor software vendor articles",
+      "reason": "Common claims about faster invoicing and less writing lack independently read field evidence for a named team."
+    },
+    {
+      "candidate": "Eureka later chapter and review articles",
+      "reason": "Same designers' account or dependent summaries, not independent evidence. The AAAI paper adds a distinct corpus review on the same chain."
+    },
+    {
+      "candidate": "Maintenance studies with unclear sector or restricted full text",
+      "reason": "Not inventoried; analysis is confined to the civilian shop-floor, building work order and copier-service evidence above."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1120Z-S01",
+      "key": "doi:10.1007/s10606-022-09444-5",
+      "url": "https://link.springer.com/article/10.1007/s10606-022-09444-5",
+      "title": "Negotiating Priorities on the Shopfloor: A Design Case Study of Maintainers’ Practices",
+      "type": "field design study",
+      "reporter_role": "CSCW study authors reporting fieldwork with German production and maintenance teams",
+      "published": "2022",
+      "accessed": "2026-12-21",
+      "scope_read": "Existing reporting practices, design decisions, field evaluation and discussion of rollout and priority use.",
+      "access_limit": "One company. Study authors entered the initial board items and intervention period overlapped pandemic disruption; logs not an independent productivity study.",
+      "evidence_chain": "cscw-german-shopfloor-maintenance-priorities",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1120Z-S02",
+      "key": "doi:10.3390/app11031049",
+      "url": "https://www.mdpi.com/2076-3417/11/3/1049",
+      "title": "Information Technologies in Complex Socio-Technical Systems Based on Functional Variability: A Case Study on HVAC Maintenance Work Orders",
+      "type": "requirements case study",
+      "reporter_role": "Applied Sciences study authors interviewing maintenance office staff and requestors",
+      "published": "2021",
+      "accessed": "2026-12-21",
+      "scope_read": "Published PDF methods, work order issuance and task variability table, and discussion of scope.",
+      "access_limit": "Requirements and case accounts only; no verified redesigned-system rollout or reduction in rework.",
+      "evidence_chain": "hvac-work-order-functional-variability-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1120Z-S03",
+      "key": "doi:10.1162/152417302762251336",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=d6756d62e82b5a4077527f4968f95d298b571644&repid=rep1&type=pdf",
+      "title": "Community Knowledge Sharing in Practice: The Eureka Story",
+      "type": "practitioner research and deployment account",
+      "reporter_role": "Daniel G. Bobrow and Jack Whalen, Xerox PARC researchers",
+      "published": "2002",
+      "accessed": "2026-12-21",
+      "scope_read": "Author paper mirrored at CiteSeerX: French matched pilot, distribution response and management objections.",
+      "access_limit": "System designers' account, one short matched pilot and possible spillover; the results are not an independent trial or proof of general service savings.",
+      "evidence_chain": "xerox-eureka-field-knowledge",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1120Z-S04",
+      "key": "url:https://cdn.aaai.org/Workshops/2000/WS-00-03/WS00-03-004.pdf",
+      "url": "https://cdn.aaai.org/Workshops/2000/WS-00-03/WS00-03-004.pdf",
+      "title": "Resolving Redundancy: A Recurring Problem in a Lessons Learned System",
+      "type": "practitioner research and corpus review",
+      "reporter_role": "John O. Everett and Daniel G. Bobrow, Xerox PARC",
+      "published": "2000",
+      "accessed": "2026-12-21",
+      "scope_read": "AAAI workshop paper, problem description, manual review and proposed approach.",
+      "access_limit": "Authors from the same programme; corpus selection and inter-coder checks not established in the inspected sections.",
+      "evidence_chain": "xerox-eureka-field-knowledge",
+      "related_ids": [
+        "S20261221T1120Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1120Z-O01",
+      "source_id": "S20261221T1120Z-S01",
+      "locator": "§5: workflow, boards and earlier reporting attempts",
+      "evidence_kind": "reported observation and failure",
+      "observation": "A shared whiteboard recorded items important enough for a short cross-role meeting, not the full maintenance backlog; maintainers separately wrote down issues from the meeting. Structured paper lists installed at some machines fell out of use after weeks.",
+      "interpretation": "An artifact can be good at awareness and poor at queue management. Low-tech options can be helpful or abandoned for different tasks.",
+      "limits": "The authors describe practices at one factory; no measured reason or incidence for every abandoned list.",
+      "context": "German shop-floor meetings and work orders",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "workplace ethnography"
+      ],
+      "activities": [
+        "information routing"
+      ],
+      "methods": [
+        "observation and interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper sheets and whiteboard"
+      ],
+      "signals": [
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1120Z-O02",
+      "source_id": "S20261221T1120Z-S01",
+      "locator": "Evaluation discussion: unexpected rollout",
+      "evidence_kind": "reported implementation and on-the-job peer handoff",
+      "observation": "The team observed 34 additional workplaces in the digital tool, then learned that foremen had extended and explained it to other production lines without the researchers' involvement. Workers often discussed tickets with foremen, who had devices and entered them.",
+      "interpretation": "Software adoption does not prove direct worker reporting. Peer training can carry a practice to a new setting while changing its access pattern.",
+      "limits": "New workplace IDs are not individual adopters or completed repair tasks. The researchers learnt the explanation later and did not observe every introduction.",
+      "context": "German foreman-to-foreman rollout",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field design evaluation"
+      ],
+      "activities": [
+        "peer rollout"
+      ],
+      "methods": [
+        "logs and retrospective follow-up"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "shared ticket board"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1120Z-O03",
+      "source_id": "S20261221T1120Z-S01",
+      "locator": "Evaluation discussion: priority handling",
+      "evidence_kind": "reported role-specific non-implementation",
+      "observation": "The planned movement of priority decisions to higher managers did not materialize as expected. The initial setting was mostly left as entered by frontline managers and the authors say recorded priority could be one of several inputs to maintainers' decisions.",
+      "interpretation": "A work order's priority field does not prove that the declared holder of authority made the decision or that the field determined the next task.",
+      "limits": "The study cannot distinguish every unchanged priority from unrecorded agreement or disregard. No cause assumed for each ticket.",
+      "context": "German maintenance work ordering",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "field design evaluation"
+      ],
+      "activities": [
+        "prioritization"
+      ],
+      "methods": [
+        "log comparison and follow-up"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "priority field"
+      ],
+      "signals": [
+        "non-adoption of planned practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1120Z-O04",
+      "source_id": "S20261221T1120Z-S02",
+      "locator": "Work order issuance and task variability table",
+      "evidence_kind": "reported workaround and proposed requirement",
+      "observation": "The supervisor sometimes used a phone call to clarify a description when the written request was ambiguous; the design recommendation proposed better intake and an internal communication channel. Supervisory duties also competed with watching for new orders.",
+      "interpretation": "An off-system conversation can supply needed context. A proposed integrated channel should be tagged as a suggestion, not a result or confirmed reduction in callbacks.",
+      "limits": "Focus was issuance and selected roles, not technician outcomes or delivered tugs of work. Proposed delays and rework risks not quantified here.",
+      "context": "Building maintenance office",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "requirements study"
+      ],
+      "activities": [
+        "clarification"
+      ],
+      "methods": [
+        "functional variability analysis"
+      ],
+      "frameworks_or_combinations": [
+        "functional variability analysis"
+      ],
+      "tools": [
+        "work order and telephone"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1120Z-O05",
+      "source_id": "S20261221T1120Z-S03",
+      "locator": "Colombus pilot and French distribution sections",
+      "evidence_kind": "reported matched comparison and partial refusal",
+      "observation": "The authors describe 40 field technicians equipped and trained and 40 matched controls; at two months they reported about 10% lower mean service time and parts cost, but central service management was not convinced by the short trial. Some comparison technicians borrowed laptops. France continued and chose a familiar service channel; a static booklet was rejected as hard to keep expanding.",
+      "interpretation": "A short favorable test can receive different decisions in different parts of one organisation. Negotiating ongoing upkeep changes a dissemination decision, not just tool preference.",
+      "limits": "Not presented as randomized. Lending across groups complicates independence. Treat reported short-run figures and worldwide uptake separately.",
+      "context": "Xerox French trials and dissemination",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "matched field trial"
+      ],
+      "activities": [
+        "adoption decision"
+      ],
+      "methods": [
+        "matched comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "laptop and Minitel"
+      ],
+      "signals": [
+        "documented refusal"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1120Z-O06",
+      "source_id": "S20261221T1120Z-S04",
+      "locator": "Nature of the problem and Our Approach",
+      "evidence_kind": "field feedback and manual corpus review",
+      "observation": "The authors report a manual scan of 650 tips that found 15 small clusters of conceptually similar items, and feedback from technicians and validators about stale or redundant tips. Similar items included contradictions, elaborations and different hypotheses rather than only copies.",
+      "interpretation": "Peer validation did not eliminate future curation work. Preserve relationships such as contradicts or extends rather than folding all near-duplicates together.",
+      "limits": "One programme and manual review sample, not collection-wide prevalence. Automated assistance was proposed rather than shown to solve the problem.",
+      "context": "Xerox technician knowledge base",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "knowledge base review"
+      ],
+      "activities": [
+        "curation"
+      ],
+      "methods": [
+        "manual corpus review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "peer-validated tip collection"
+      ],
+      "signals": [
+        "maintenance burden"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a smaller service business where dispatch and field staff describe the same resolved request and specify what was transferred informally versus entered later."
+}
