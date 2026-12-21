@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1710Z",
+  "scheduled_for": "2026-12-21T17:10:00Z",
+  "recorded_at": "2026-12-21T17:11:11.903Z",
+  "note_path": "rounds/ongoing/2026-12-21/1710Z.md",
+  "status": "evidence",
+  "question": "What changes when independent assessors judge sports officials from different views, and how do assessment workflows handle inconclusive evidence?",
+  "queries": [
+    "football referee assessment observer video disagreement study same incident academy referee decision official peer assessor evaluation",
+    "futsal árbitros análise vídeo discordância árbitros avaliadores pesquisa formação arbitragem estudo português",
+    "refereeing evaluation observers video field decision discrepancies referee handball basketball research interrater disagreement feedback video paper",
+    "\"Observe and make a call\" referees \"agreement\" 34 live video pdf Mascarenhas Aragao",
+    "\"Comportamentos de Fair Play e Antiesportivos\" 145 futsal resultados jogos árbitros autoavaliação",
+    "\"Teamwork and Decision Making among Basketball Referees\" 3PO main coverage 283 four matches full article",
+    "\"The role of perspective in refereeing\" Schrodter full text PDF false alarms counterbalanced"
+  ],
+  "screened": [
+    {
+      "candidate": "Perception4Perfection recap of Carvalho et al.",
+      "url": "https://www.perception4perfection.eu/blogs/to-what-extent-is-a-football-referees-assessment-context-sensitive",
+      "reason": "Recaps the same study and frames hybrid assessment more strongly; not independent replication or training outcome evidence."
+    },
+    {
+      "candidate": "Kittel et al., systematic review of video-based testing",
+      "url": "https://doi.org/10.1016/j.psychsport.2019.03.013",
+      "reason": "Relevant to transfer gaps but abstract-only in public preview; did not count it as a new primary evaluation."
+    },
+    {
+      "candidate": "PMC copy of Sabag et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10694708/",
+      "reason": "Reader showed a CAPTCHA; same article read in publisher HTML rather than counted as another source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1710Z-S01",
+      "key": "doi:10.1080/24748668.2020.1820194",
+      "url": "https://doi.org/10.1080/24748668.2020.1820194",
+      "title": "Observe and make a call: football referee’s assessment is context sensitive",
+      "type": "peer-reviewed article",
+      "reporter_role": "V. Carvalho and colleagues, sports performance researchers",
+      "published": "2020-11",
+      "accessed": "2026-12-21",
+      "scope_read": "Author abstract via university and journal bibliographic records.",
+      "access_limit": "Full results and agreement coefficients were not accessible. Different agreement is not a measure of correctness or proof of policy adoption.",
+      "evidence_chain": "carvalho-portuguese-match-observers",
+      "related_ids": [
+        "S20261221T1710Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T1710Z-S02",
+      "key": "doi:10.1080/02640414.2024.2356439",
+      "url": "https://doi.org/10.1080/02640414.2024.2356439",
+      "title": "The role of perspective in refereeing: Insights from a video-based decision-making experiment",
+      "type": "peer-reviewed article",
+      "reporter_role": "Robin Schrödter and colleagues, German sport science researchers",
+      "published": "2024-05-19",
+      "accessed": "2026-12-21",
+      "scope_read": "Published abstract and dissertation’s introductory discussion and limitations; no reconstruction of final statistical tables.",
+      "access_limit": "Off-field recorded scenes, not a training effectiveness study. The abstract reports a 9% increase for correct no-calls without establishing a field performance effect.",
+      "evidence_chain": "schroedter-germany-basketball-perspectives",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1710Z-S03",
+      "key": "doi:10.5114/jhk/169439",
+      "url": "https://doi.org/10.5114/jhk/169439",
+      "title": "Teamwork and Decision Making among Basketball Referees: The 3PO Principle, Refereeing Level, and Experience",
+      "type": "peer-reviewed article",
+      "reporter_role": "Eran Sabag and colleagues, basketball performance researchers",
+      "published": "2023-07-25",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher Methods including selection, editing and adjudication, results and Table 2.",
+      "access_limit": "Purposefully ambiguous cases from one league/season, initial selection by a coach, and reference labels from observers watching edited footage. Not a league-wide error rate or causal effect of position.",
+      "evidence_chain": "sabag-israel-3po-case-adjudication",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1710Z-S04",
+      "key": "doi:10.18761/pac.2015.6.1.a05",
+      "url": "https://doi.org/10.18761/pac.2015.6.1.a05",
+      "title": "Comportamentos de Fair Play e Antiesportivos: Avaliação dos Árbitros",
+      "type": "peer-reviewed article",
+      "reporter_role": "Marcella Andressa Bosquetti and colleagues, Universidade Estadual de Londrina researchers",
+      "published": "2015",
+      "accessed": "2026-12-21",
+      "scope_read": "Portuguese full-text methods, results and discussion; match-record aggregates and form description.",
+      "access_limit": "Single tournament and 17 referees. Type of foul not analysed, and no independent observer rating of fair play was used as a gold standard.",
+      "evidence_chain": "bosquetti-parana-futsal-fair-play",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1710Z-S05",
+      "key": "url:https://www.fpf.pt/Portals/0/Balanco_Arbitragem_.pdf",
+      "url": "https://www.fpf.pt/Portals/0/Balanco_Arbitragem_.pdf",
+      "title": "Balanço de Mandato 2016–2024: Conselho de Arbitragem",
+      "type": "federation implementation report",
+      "reporter_role": "Portuguese Football Federation Refereeing Council, program operator",
+      "published": "2024–2025 reporting cycle",
+      "accessed": "2026-12-21",
+      "scope_read": "Portuguese sections on futsal reforms and performance assessment, pp. 55–58 and 72–79, including the report pathway diagram.",
+      "access_limit": "Institutional self-report. No paired case reports, response denominator or independent confidence measure inspected. The rule and practice may have changed since that mandate.",
+      "evidence_chain": "fpf-2016-24-observer-report-reform",
+      "related_ids": [
+        "S20261221T1710Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T1710Z-S06",
+      "key": "url:https://www.rules.bafra.info/docs/talk/talking2officials20240323.htm",
+      "url": "https://www.rules.bafra.info/docs/talk/talking2officials20240323.htm",
+      "title": "Talking to officials: guidance for teams",
+      "type": "joint professional association guidance",
+      "reporter_role": "BAFA Rules Committee, British American Football Coaches Association and British American Football Referees’ Association",
+      "published": "2024-03-23",
+      "accessed": "2026-12-21",
+      "scope_read": "Sections on rule application, video judge and post-game follow-up.",
+      "access_limit": "Guidance rather than a sampled outcome report. No claim about present-day rules or universal availability is made.",
+      "evidence_chain": "bafa-bafra-team-evidence-review-guidance",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1710Z-O01",
+      "source_id": "S20261221T1710Z-S01",
+      "locator": "Abstract, three assessment modes",
+      "evidence_kind": "reported empirical comparison",
+      "observation": "34 first-category Portuguese referee match observers assessed officials under live, live with video and video-only modes, against federation criteria. Agreement differed across modes; the authors interpret live plus video as providing access to relevant cues.",
+      "interpretation": "An observation report depends on its capture and review process even when assessors share a form. Hybrid recommendation is not evidence that reviewers became more accurate.",
+      "limits": "Full results and agreement coefficients were not accessible. Different agreement is not a measure of correctness or proof of policy adoption.",
+      "context": "Portuguese association football observer comparison",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "performance assessment"
+      ],
+      "activities": [
+        "evidence review"
+      ],
+      "methods": [
+        "mode comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "live and video observation"
+      ],
+      "signals": [
+        "reported disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1710Z-O02",
+      "source_id": "S20261221T1710Z-S02",
+      "locator": "Published abstract and dissertation background",
+      "evidence_kind": "controlled perspective comparison",
+      "observation": "24 professional German basketball officials assessed 50 situations using first- and third-person perspectives. First person produced a reported 9% increase in correct no-calls but not superior foul-call accuracy; certainty and comfort were higher.",
+      "interpretation": "A recording mode can improve confidence and only one class of decision. Separate usability, class-specific judgment and actual transfer.",
+      "limits": "Off-field recorded scenes, not a training effectiveness study. The abstract reports a 9% increase for correct no-calls without establishing a field performance effect.",
+      "context": "German professional basketball off-field experiment",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "performance assessment"
+      ],
+      "activities": [
+        "evidence review"
+      ],
+      "methods": [
+        "signal detection experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "first- and third-person recordings"
+      ],
+      "signals": [
+        "confidence versus correctness"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1710Z-O03",
+      "source_id": "S20261221T1710Z-S03",
+      "locator": "Database; Procedures; Table 2",
+      "evidence_kind": "blinded comparative coding",
+      "observation": "From 100 filmed games, researchers selected 321 ambiguous cases, edited out the original officials’ calls and sent events to two experts, with a third for disagreements. They discarded 38 cases without consensus on the call or responsible official. Of 283 retained, 60 calls were outside recommended position and 49 of those were classified incorrect.",
+      "interpretation": "Exclusions and adjudication are part of reference-label provenance. A clean label set can conceal precisely the disputes encountered by people using the method.",
+      "limits": "Purposefully ambiguous cases from one league/season, initial selection by a coach, and reference labels from observers watching edited footage. Not a league-wide error rate or causal effect of position.",
+      "context": "Israeli Super League 2016–17 archival footage",
+      "regions": [
+        "Israel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "performance assessment"
+      ],
+      "activities": [
+        "evidence review"
+      ],
+      "methods": [
+        "blinded video coding and adjudication"
+      ],
+      "frameworks_or_combinations": [
+        "three-person officiating"
+      ],
+      "tools": [
+        "edited original decisions; replay"
+      ],
+      "signals": [
+        "excluded ambiguous evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1710Z-O04",
+      "source_id": "S20261221T1710Z-S04",
+      "locator": "Método; resultados; discussão",
+      "evidence_kind": "field measurement comparison",
+      "observation": "Seventeen referees completed a six-question fair-play form after youth futsal matches. The authors report no correlation of ratings with match-sheet foul or card totals. U9 games had more fouls per hour than U15 but fewer cards per hour; referees rated U9 more sporting on several questions.",
+      "interpretation": "An event count can disagree with experienced overall quality because it encodes a different judgment. Neither indicator independently settles how to define fair play.",
+      "limits": "Single tournament and 17 referees. Type of foul not analysed, and no independent observer rating of fair play was used as a gold standard.",
+      "context": "2013 metropolitan youth futsal in Paraná",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "performance assessment",
+        "behavioral research"
+      ],
+      "activities": [
+        "evidence review"
+      ],
+      "methods": [
+        "post-match ratings compared to operational records"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "rating forms and match sheets"
+      ],
+      "signals": [
+        "proxy mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1710Z-O05",
+      "source_id": "S20261221T1710Z-S05",
+      "locator": "Evolução na avaliação de desempenho; futsal, pp. 76–78",
+      "evidence_kind": "institutional implementation account",
+      "observation": "The council describes a futsal workflow for C1 and C2 Elite assigning one live report to an observer and one footage-based report to a specialist. A classifications section prepares a third report from them and gives that report to the referee. The process also feeds individual observer training. In football, the account says clip access delayed reports in one tier despite earlier general release targets.",
+      "interpretation": "Two independent perspectives at input need not remain visible to the recipient. Separate what was observed, what the section concluded, who gets the original views, and when they receive them.",
+      "limits": "Institutional self-report. No paired case reports, response denominator or independent confidence measure inspected. The rule and practice may have changed since that mandate.",
+      "context": "Portuguese football and futsal assessment administration",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "research_types": [
+        "performance assessment"
+      ],
+      "activities": [
+        "evidence review",
+        "report handoff"
+      ],
+      "methods": [
+        "operational workflow evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "live and replay reports with committee synthesis"
+      ],
+      "tools": [
+        "video clips and three-report process"
+      ],
+      "signals": [
+        "role separation and evidence delay"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1710Z-O06",
+      "source_id": "S20261221T1710Z-S06",
+      "locator": "Misapplied rule and post-game follow-up sections",
+      "evidence_kind": "policy and experiential guidance",
+      "observation": "The document distinguishes a rule-application query from disagreement with a judgment call. For post-game follow-up it treats video as useful but potentially inconclusive and explicitly says the volunteer association cannot guarantee response to all submissions. It describes self-review as a learning use distinct from responding to teams.",
+      "interpretation": "A source can support training without being admissible or acted on in a correction route. Retain the receiving workflow’s decision and capacity limits alongside the submission.",
+      "limits": "Guidance rather than a sampled outcome report. No claim about present-day rules or universal availability is made.",
+      "context": "British American football coaches and officials",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "performance assessment"
+      ],
+      "activities": [
+        "evidence review"
+      ],
+      "methods": [
+        "case routing protocol"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "incident video"
+      ],
+      "signals": [
+        "resource constraint and inconclusive evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek one published paired case in which live and footage-based reports differ and the assessment recipient replies, especially if original dissent is retained. Rotate to a different occupation or non-video research method next."
+}
