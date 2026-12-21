@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0950Z",
+  "scheduled_for": "2026-12-21T09:50:00Z",
+  "recorded_at": "2026-12-21T09:51:37.697Z",
+  "note_path": "rounds/ongoing/2026-12-21/0950Z.md",
+  "status": "evidence",
+  "question": "What do garden trial records show about who contributes, who uses the result, and what work is not repeated?",
+  "queries": [
+    "site:gardenorganic.org.uk member experiments results gardening volunteers citizen science research results practices",
+    "site:seedalliance.org OR site:seedlinked.com participatory variety trials grower voices experiences learning research",
+    "Garden Organic citizen science Coventry 60 years member experiments no results returns response incomplete qualitative research report",
+    "Blooms for Bees citizen science data paper dahlia 192 surveys app Coventry results 2017 data paper app identification validation"
+  ],
+  "screened": [
+    {
+      "candidate": "SeedLinked participation and app pages",
+      "reason": "Feature and participation descriptions only, not verified trial adoption or learning."
+    },
+    {
+      "candidate": "CANOVI proceedings",
+      "reason": "Related exploratory lead; separate collaboration question and self-selected survey to revisit if needed. Not counted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0950Z-S01",
+      "key": "url:https://www.gardenorganic.org.uk/blooms-for-bees-bedding-plants",
+      "url": "https://www.gardenorganic.org.uk/blooms-for-bees-bedding-plants",
+      "title": "Blooms for bees bedding plants",
+      "type": "member-trial report",
+      "reporter_role": "Garden Organic project organisers",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Participation, result definitions and reporting channels for the 2017 trial.",
+      "access_limit": "Paper-only findings on this page. Electronic submission pool does not identify which 106 registered Garden Organic members contributed through that channel.",
+      "evidence_chain": "uk-blooms-for-bees",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0950Z-S02",
+      "key": "url:https://www.gardenorganic.org.uk/improving-germination-in-round-peas",
+      "url": "https://www.gardenorganic.org.uk/improving-germination-in-round-peas",
+      "title": "Improving germination in round peas",
+      "type": "member-trial report",
+      "reporter_role": "Garden Organic research staff",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "2019 trial response rate, Tables 1–3 and Conclusions.",
+      "access_limit": "Local growing conditions and self-selection. Results not a later log of actual behaviour.",
+      "evidence_chain": "garden-organic-2019-pea-member-trial",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0950Z-S03",
+      "key": "url:https://orfc.org.uk/wp-content/uploads/2020/12/Citizen-Science-Brochure_-The-Garden-Organic-Members-Experiments-Programme.pdf",
+      "url": "https://orfc.org.uk/wp-content/uploads/2020/12/Citizen-Science-Brochure_-The-Garden-Organic-Members-Experiments-Programme.pdf",
+      "title": "The Garden Organic Members’ Experiments Programme: Celebrating 60 Years",
+      "type": "organisational retrospective",
+      "reporter_role": "Garden Organic with Coventry University's Centre for Agroecology, Water and Resilience",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Title/publication provenance and printed p.19, Early Ryton Era.",
+      "access_limit": "Retrospective programme account, not independently timed or counted administrative work. Exact publication date not assigned here.",
+      "evidence_chain": "garden-organic-programme-history",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0950Z-S04",
+      "key": "doi:10.1371/journal.pone.0218614",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0218614",
+      "title": "Evaluating the ability of citizen scientists to identify bumblebee species",
+      "type": "research paper",
+      "reporter_role": "Falk et al., Blooms for Bees and BeeWatch analysts",
+      "published": "2019-06-24",
+      "accessed": "2026-12-21",
+      "scope_read": "Abstract, survey method and within-project recorder accuracy results, and discussion.",
+      "access_limit": "Different recruitment, survey designs and verifier procedures; repeat participants not randomly assigned to repeat. Not a comparison of paper with app.",
+      "evidence_chain": "uk-blooms-for-bees",
+      "related_ids": [
+        "S20261221T0950Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0950Z-S05",
+      "key": "url:https://www.coventry.ac.uk/research/research-directories/completed-projects/2017/blooms-for-bees/",
+      "url": "https://www.coventry.ac.uk/research/research-directories/completed-projects/2017/blooms-for-bees/",
+      "title": "Blooms for Bees",
+      "type": "university project report",
+      "reporter_role": "Coventry University project team",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Completed-project outcomes on users, evaluation survey and reported reuse.",
+      "access_limit": "Producer report about its own partners; no recipient-authored change log for the named tools verified in this slot.",
+      "evidence_chain": "uk-blooms-for-bees",
+      "related_ids": [
+        "S20261221T0950Z-S01",
+        "S20261221T0950Z-S04"
+      ]
+    },
+    {
+      "id": "S20261221T0950Z-S06",
+      "key": "url:https://seedalliance.org/2026/small-clips-big-knowledge-re-activating-osa-resources-in-support-of-organic-seed-growers/",
+      "url": "https://seedalliance.org/2026/small-clips-big-knowledge-re-activating-osa-resources-in-support-of-organic-seed-growers/",
+      "title": "Small Clips, Big Knowledge",
+      "type": "edited practitioner interview excerpts",
+      "reporter_role": "Organic Seed Alliance publishing a grower's first-person account",
+      "published": "2026",
+      "accessed": "2026-12-21",
+      "scope_read": "Section on collaborative variety trials, including account of a first trial and decision to continue the selected variety.",
+      "access_limit": "Edited text from a conference presentation; full recording and data not read. Date of historical trial estimated by speaker.",
+      "evidence_chain": "novic-grower-trial-osa-2026-account",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0950Z-O01",
+      "source_id": "S20261221T0950Z-S01",
+      "locator": "Participation in the trial",
+      "evidence_kind": "reported recruitment and results pipeline",
+      "observation": "Of 106 Garden Organic registrants, 23 returned paper forms; many were encouraged to use a phone app instead. The university pooled electronic surveys from 192 submitters. Paper provided a route for people without a smartphone.",
+      "interpretation": "A paper return ratio does not measure overall participation when the app pool mixes people from different routes; preserving channel and sampling frame matters.",
+      "limits": "No participant linkage or overlap between paper and app reported. Do not add these counts or infer nonresponse for all participants.",
+      "context": "UK membership gardening and citizen-science research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "citizen science"
+      ],
+      "activities": [
+        "data capture"
+      ],
+      "methods": [
+        "parallel submission channels"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper form",
+        "smartphone app"
+      ],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0950Z-O02",
+      "source_id": "S20261221T0950Z-S02",
+      "locator": "Response rate, Tables 1–3, conclusions",
+      "evidence_kind": "reported measurements and participant intentions",
+      "observation": "75 of 143 registrants returned results. Two preparatory variants both reduced the reported average time to a fixed germination threshold by roughly a day. Most respondents did not rule out repeating one variant; 53% said they would not repeat the other, which many found time-consuming and fiddly.",
+      "interpretation": "Measured performance and willingness to repeat can diverge because effort matters. A variant with a modest measured benefit is not necessarily adopted.",
+      "limits": "Time-to-threshold and volunteered intentions, not observed next-season practice or outcomes among nonresponders.",
+      "context": "UK membership gardening and citizen-science research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "participatory trial"
+      ],
+      "activities": [
+        "follow-up"
+      ],
+      "methods": [
+        "member trial and survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported friction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0950Z-O03",
+      "source_id": "S20261221T0950Z-S03",
+      "locator": "Printed p.19, The Early Ryton Era",
+      "evidence_kind": "retrospective programme account",
+      "observation": "The report describes an analysis and publication backlog as other research expanded, and a request that members and trustees help analyse and report the experiments. Magazine reports usually summarised the results rather than publishing raw records.",
+      "interpretation": "Collection capacity can exceed analysis and reporting capacity. The reported workaround redistributed labour rather than introducing a new platform.",
+      "limits": "No backlog size, completion percentage or evidence that the invitation itself cleared the backlog.",
+      "context": "UK membership gardening and citizen-science research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "programme history"
+      ],
+      "activities": [
+        "analysis and dissemination"
+      ],
+      "methods": [
+        "archival review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "member magazine"
+      ],
+      "signals": [
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0950Z-O04",
+      "source_id": "S20261221T0950Z-S04",
+      "locator": "Results: recorder accuracy; Methods comparing projects",
+      "evidence_kind": "measured agreement",
+      "observation": "For Blooms for Bees the paper reports agreement with verified identifications at 24.17% for first identifications and 44.27% for records from the tenth onward; BeeWatch used a different, ad hoc contribution method and had a higher starting figure. The published later figure combines tenth and subsequent records, not only tenth submissions.",
+      "interpretation": "Later retained contributions may look better with experience, selection or case mix. Use the same denominators and adjudication in comparisons.",
+      "limits": "The figures are not a randomized training effect or proof that app submission is more valid than paper; populations and collection protocols differ.",
+      "context": "UK membership gardening and citizen-science research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "measurement study"
+      ],
+      "activities": [
+        "data validation"
+      ],
+      "methods": [
+        "expert verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "quality limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0950Z-O05",
+      "source_id": "S20261221T0950Z-S05",
+      "locator": "Completed-project outcomes and evaluation",
+      "evidence_kind": "producer report of use and reported behaviour",
+      "observation": "Coventry reports that the Royal Horticultural Society used findings in a 2019 list review and the Bumblebee Conservation Trust in an online advice tool. Separately, 71% of 141 evaluation survey respondents reported taking action.",
+      "interpretation": "The reported partner integration is closer to an operational outcome than a download or a stated plan; the survey reports user action, not an observed visit or decision log.",
+      "limits": "No dated partner decision trail or component-level integration checked. The percentage is for survey respondents, not all downloaders or contributors.",
+      "context": "UK membership gardening and citizen-science research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evaluation"
+      ],
+      "activities": [
+        "recipient use"
+      ],
+      "methods": [
+        "survey and project reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0950Z-O06",
+      "source_id": "S20261221T0950Z-S06",
+      "locator": "Section on collaborative trials",
+      "evidence_kind": "first-person reported use and discontinuation",
+      "observation": "A grower described carrying out a detailed trial, collecting multiple measures and involving a group in a blinded taste assessment. They said they still used the variety that ranked first, but had not repeated that intensive trial because of the work involved.",
+      "interpretation": "An informant can adopt a finding but abandon the evaluation method that generated it. Keep method continuation and outcome adoption as different decisions.",
+      "limits": "Edited retrospective excerpt; no independent record of commercial planting, original trial tables, or scale. No named child or location recorded.",
+      "context": "Organic farm trial practitioner account",
+      "regions": [],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "on-farm trial"
+      ],
+      "activities": [
+        "method selection"
+      ],
+      "methods": [
+        "first-person account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Rotate outside environmental fieldwork: find a named recipient who put a finding into a dated guide or tool and retained a decision log of what they excluded."
+}
