@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T2010Z",
+  "scheduled_for": "2026-12-21T20:10:00Z",
+  "recorded_at": "2026-12-21T20:11:20.753Z",
+  "note_path": "rounds/ongoing/2026-12-21/2010Z.md",
+  "status": "evidence",
+  "question": "Which stages fail between consenting, inspecting, actively releasing and a researcher successfully using a file donation?",
+  "queries": [
+    "data donation research field pilot actually donated consent reviewed data donation method failure digital traces incomplete requests participant field study export dropout",
+    "Datenspende Forschung tatsächlich Daten hochgeladen Auswahl Teilnehmende Einwilligung Test Studie Schweiz Deutschland Datenspende",
+    "\"Meaningful informed consent\" \"How participants experience and understand data donation\" author open university pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Springer and PMC versions of the methods study",
+      "reason": "Same work, retained one DOI."
+    },
+    {
+      "candidate": "PORT software and training summaries",
+      "reason": "Architecture/procedure material is not a second participant observation. Used studies with actual participant-facing work instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T2010Z-S01",
+      "key": "doi:10.1007/s11135-024-01983-x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971172/",
+      "title": "Best practices for studies using digital data donation",
+      "type": "journal article",
+      "reporter_role": "Data donation methods researchers",
+      "published": "2025 issue",
+      "accessed": "2026-12-21",
+      "scope_read": "Measurement error and workflow sections with examples",
+      "access_limit": "No raw participant documents requested or inspected",
+      "evidence_chain": "data-donation-methods-2025-boeschoten",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2010Z-S02",
+      "key": "doi:10.1080/1369118x.2025.2540915",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2025.2540915?needAccess=true",
+      "title": "Meaningful informed consent? How participants experience and understand data donation",
+      "type": "journal article",
+      "reporter_role": "Tim Groot Kormelink and colleagues",
+      "published": "2025 online",
+      "accessed": "2026-12-21",
+      "scope_read": "Publisher PDF methods and initial interaction results",
+      "access_limit": "No frequency inference beyond the small purposively feasible sample",
+      "evidence_chain": "data-donation-kormelink-thinkaloud-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2010Z-S03",
+      "key": "doi:10.1177/1525822x231225907",
+      "url": "https://journals.sagepub.com/doi/10.1177/1525822X231225907",
+      "title": "Do You Have Two Minutes to Talk about Your Data?",
+      "type": "journal article",
+      "reporter_role": "Florian Keusch, Paulina K. Pankowska, Alexandru Cernat and Ruben L. Bach",
+      "published": "2024",
+      "accessed": "2026-12-21",
+      "scope_read": "Results on eligible, willing, received and linked cases",
+      "access_limit": "No raw exports or matching identifiers reviewed",
+      "evidence_chain": "keusch-facebook-donation-linkage-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2010Z-S04",
+      "key": "doi:10.2196/69799",
+      "url": "https://www.jmir.org/2025/1/e69799/",
+      "title": "Data Donation as a Method to Measure Physical Activity in Older Adults",
+      "type": "journal article",
+      "reporter_role": "LISS panel data-donation research team",
+      "published": "2025",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, Table 1 and stage-specific results",
+      "access_limit": "Aggregate workflow only; no donor health profiles or substantive health inference",
+      "evidence_chain": "liss-pa-older-adult-donation-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T2010Z-S05",
+      "key": "url:https://www.gesis.org/info/sm-datenspende/installation",
+      "url": "https://www.gesis.org/info/sm-datenspende/installation",
+      "title": "GESIS Datenspende study: setup and selection instructions",
+      "type": "participant workflow artifact",
+      "reporter_role": "GESIS Leibniz Institute project team",
+      "published": "undated documentation",
+      "accessed": "2026-12-21",
+      "scope_read": "German instructions for later return and category confirmation",
+      "access_limit": "No sign-in, export, study participation or delivery tested",
+      "evidence_chain": "gesis-sm-datenspende-workflow",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T2010Z-O01",
+      "source_id": "S20261221T2010Z-S01",
+      "locator": "Measurement error and workflow sections with examples",
+      "evidence_kind": "reported finding",
+      "observation": "The methods paper reports incomplete extraction in a messaging pilot when dates were formatted differently from what the script anticipated, and distinguishes extraction from platform measurement and linking error.",
+      "interpretation": "A successfully transferred or previewed archive may still omit a systematically different subset.",
+      "limits": "Pilot illustration, not a population-wide format or error estimate.",
+      "context": "Participant-mediated digital research data donation",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods and pilot reports"
+      ],
+      "activities": [
+        "classifying evidence loss"
+      ],
+      "methods": [
+        "workflow and error analysis"
+      ],
+      "frameworks_or_combinations": [
+        "total-error model plus pilot"
+      ],
+      "tools": [
+        "local extraction software"
+      ],
+      "signals": [
+        "format-dependent incompleteness"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2010Z-O02",
+      "source_id": "S20261221T2010Z-S02",
+      "locator": "Publisher PDF methods and initial interaction results",
+      "evidence_kind": "reported finding",
+      "observation": "Twenty volunteers verbalized what they did and later reflected on it. Some charts and labels were unclear, and most initially missed search or granular deletion despite the controls being present.",
+      "interpretation": "Make noticing, understanding and choosing what to release distinct from checking that an interface contains privacy controls.",
+      "limits": "First-come sample recruited through social media and a researcher-present session; not comparable to unsupported routine donation.",
+      "context": "Participant-mediated digital research data donation",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative user study"
+      ],
+      "activities": [
+        "observing preview and consent"
+      ],
+      "methods": [
+        "think-aloud and interview"
+      ],
+      "frameworks_or_combinations": [
+        "participant-side process observation plus reflection"
+      ],
+      "tools": [
+        "Port"
+      ],
+      "signals": [
+        "control present but overlooked"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2010Z-O03",
+      "source_id": "S20261221T2010Z-S03",
+      "locator": "Results on eligible, willing, received and linked cases",
+      "evidence_kind": "reported finding",
+      "observation": "Of 913 eligible respondents, 725 said willing. Researchers received 722 packages; 684 linked to 345 respondents, with 38 packages not linked. Participants could supply more than one package. The small open-ended responder subset mainly reported technical issues.",
+      "interpretation": "Specify the unit and linkage requirement. A package that arrived is not necessarily a contributor that can enter coupled analysis.",
+      "limits": "Linking assumptions and incomplete explanations matter; those answering about failure are not representative of all non-donors.",
+      "context": "Participant-mediated digital research data donation",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methods experiment"
+      ],
+      "activities": [
+        "linking submissions to respondent records"
+      ],
+      "methods": [
+        "participation funnel and linkage"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus optional donation and matching"
+      ],
+      "tools": [
+        "survey and donation platforms"
+      ],
+      "signals": [
+        "submitted but not linked"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T2010Z-O04",
+      "source_id": "S20261221T2010Z-S04",
+      "locator": "Methods, Table 1 and stage-specific results",
+      "evidence_kind": "reported finding",
+      "observation": "Among 2,086 survey respondents, 606 were willing, 354 began in the portal and 256 packages were received. Participants could review a locally processed summary and remove entries before deciding. Some predictors differed by stage.",
+      "interpretation": "A small final subset can arise from several barriers, not just unwillingness. Record local preview separately from data release.",
+      "limits": "Specific apps, age range and incentives; reported nonparticipation reasons do not establish which UI intervention would fix attrition.",
+      "context": "Participant-mediated digital research data donation",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "panel survey"
+      ],
+      "activities": [
+        "measuring donation attrition"
+      ],
+      "methods": [
+        "conditional stage analysis"
+      ],
+      "frameworks_or_combinations": [
+        "survey plus local preview and transmission"
+      ],
+      "tools": [
+        "Port"
+      ],
+      "signals": [
+        "willingness versus arrival"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T2010Z-O05",
+      "source_id": "S20261221T2010Z-S05",
+      "locator": "German instructions for later return and category confirmation",
+      "evidence_kind": "observed artifact",
+      "observation": "The participant-facing workflow describes leaving and coming back after a platform notification, seeing personal feedback, and separately checking and confirming categories to share with GESIS.",
+      "interpretation": "A time gap can separate download, viewing and release. A status record can show which event is pending without assuming inactivity is refusal.",
+      "limits": "Instructions describe promised behavior, not observed comprehension, delivery or attrition.",
+      "context": "Participant-mediated digital research data donation",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "German"
+      ],
+      "research_types": [
+        "public study workflow documentation"
+      ],
+      "activities": [
+        "explaining participant controls"
+      ],
+      "methods": [
+        "document review"
+      ],
+      "frameworks_or_combinations": [
+        "stage-specific request and release"
+      ],
+      "tools": [
+        "GESIS donation portal"
+      ],
+      "signals": [
+        "separate participant-visible steps"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Seek a staged re-test of a donor's ability to recognize retained, excluded and never-collected categories after an interface change, with actual optional release separated from the usability task."
+}
