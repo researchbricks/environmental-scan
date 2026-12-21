@@ -5,6 +5,7 @@ Status: ACTIVE
 **Current mode:** continuous evidence collection, every 10 minutes including overnight, with a separate hourly coverage check. No end date, round limit or automatic completion. Sander decides when to stop or move into overarching analysis. Current mode began on 18 December 2026 at 10:00 Brussels time (09:00 UTC).
 
 - [Ongoing session notes](rounds/ongoing/) · [Machine-readable inventory](inventories/README.md) · [Hourly coverage ledgers](analyses/ongoing/coverage/)
+- [Thematic breadth checkpoints](analyses/ongoing/thematic-diversity/) assess research questions and phenomena across the full corpus once per UTC day, with a quick recurrence check in the hourly ledgers. The [first checkpoint](analyses/ongoing/thematic-diversity/2026-12-21.md) distinguishes existing evidence from questions to pursue next.
 - Session filenames record scheduled UTC slots; an absent file is not proof of a completed session. Hourly ledgers distinguish logged sessions, no-new-evidence searches and missing/unverified slots. Open the latest dated ledger for current coverage gaps and links.
 - Earlier [extension records](rounds/extended/), the original [pilot and numbered rounds](rounds/), [coverage](analyses/coverage.md), and [findings](analyses/findings.md) are preserved. Legacy sources are deduplication anchors even before they are backfilled into the new registry.
 
