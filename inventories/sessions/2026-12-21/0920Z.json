@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0920Z",
+  "scheduled_for": "2026-12-21T09:20:00Z",
+  "recorded_at": "2026-12-21T09:21:32.160Z",
+  "note_path": "rounds/ongoing/2026-12-21/0920Z.md",
+  "status": "evidence",
+  "question": "What distinguishes a participatory-budget win, an amended design, and a dated public opening in two Portuguese-language cases?",
+  "queries": [
+    "orçamento participativo obra demanda aprovada entregue não executada Porto Alegre plano investimentos relatório participantes prefeitura",
+    "orçamento participativo Lisboa proposta vencedora executada inaugurada ficha projeto participação proposta adiada contraste",
+    "site:lisboaparticipa.pt orçamento participativo proposta executado concluído parque drenagem intervenção",
+    "site:lisboaparticipa.pt \"Parque Infantil Inclusivo\" Baluarte proposta 1096 executado Santa Apolónia",
+    "Jardim Caracol Penha movimento proponentes inaugurado julho 2023 participação Lisboa jardim projecto 180 fonte promotores"
+  ],
+  "screened": [
+    {
+      "candidate": "Lisboa Para Pessoas 2023 story on Santa Apolónia",
+      "url": "https://lisboaparapessoas.pt/2023/04/21/forte-de-santa-apolonia-jardim-parque-infantil-inclusivo-orcamento-participativo/",
+      "reason": "Source is already S20261221T0250Z-S05, including the title-change testimony. Used to locate the petition, not counted or recoded."
+    },
+    {
+      "candidate": "City-hosted original Caracol proposal (#180)",
+      "reason": "Direct page could not be opened; used the resident team's own account and dated municipal opening record rather than a search snippet."
+    },
+    {
+      "candidate": "Porto Alegre programme",
+      "reason": "Search returned administration and rollout sources; not read to evidence depth this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0920Z-S01",
+      "key": "url:https://www.caracoldapenha.info/copy-of-o-processo-participativo",
+      "url": "https://www.caracoldapenha.info/copy-of-o-processo-participativo",
+      "title": "Projecto final de arquitectura paisagista: Jardim do Caracol",
+      "type": "first-person project account",
+      "reporter_role": "Movimento pelo Jardim do Caracol da Penha, resident proponent group",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Final project introductory text, selection of proposals and phase labels in the lower and central platforms.",
+      "access_limit": "A pre-opening account with a 2021 forecast, not an as-built register; participation and decisions described by organisers.",
+      "evidence_chain": "lisboa-pb-caracol-da-penha-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0920Z-S02",
+      "key": "url:https://www.lisboa.pt/cidade-informa/noticias/detalhe/lisboa-ganhou-mais-um-espaco-verde",
+      "url": "https://www.lisboa.pt/cidade-informa/noticias/detalhe/lisboa-ganhou-mais-um-espaco-verde",
+      "title": "Lisboa ganhou mais um espaço verde",
+      "type": "municipal opening record",
+      "reporter_role": "Câmara Municipal de Lisboa",
+      "published": "2023-07-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Opening date and list of general amenities.",
+      "access_limit": "Municipal self-report, not post-occupancy evaluation or proof of every planned feature; opening is dated.",
+      "evidence_chain": "lisboa-pb-caracol-da-penha-2016",
+      "related_ids": [
+        "S20261221T0920Z-S01"
+      ]
+    },
+    {
+      "id": "S20261221T0920Z-S03",
+      "key": "url:https://peticaopublica.com/?pi=PT112426",
+      "url": "https://peticaopublica.com/?pi=PT112426",
+      "title": "Em defesa do Jardim no Forte de Santa Apolónia",
+      "type": "public petition and reproduced alternatives",
+      "reporter_role": "First proponent and resident group, writing in their own capacity",
+      "published": "2022-05-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Original project aims, objections, dates on header and body, and technical annex text; no signer records used.",
+      "access_limit": "Advocacy account, February year inconsistent internally; no official ballot snapshot or independently verified consent.",
+      "evidence_chain": "lisboa-pb-forte-santa-apolonia",
+      "related_ids": [
+        "S20261221T0250Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0920Z-S04",
+      "key": "url:https://lisboaparticipa.pt/pt/op/vencedores/projetos-vencedores/recuperacao-do-interior-do-baluarte-de-santa-apolonia-para-jardim-urbano",
+      "url": "https://lisboaparticipa.pt/pt/op/vencedores/projetos-vencedores/recuperacao-do-interior-do-baluarte-de-santa-apolonia-para-jardim-urbano",
+      "title": "Recuperação do interior do Baluarte de Santa Apolónia para Jardim Urbano",
+      "type": "municipal project record",
+      "reporter_role": "Lisboa Participa municipal participation service",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "OP 2021 #35 headline, project description and status.",
+      "access_limit": "Page has no date for revised acceptance or copy of accepted draft. In-study status is not a site inspection.",
+      "evidence_chain": "lisboa-pb-forte-santa-apolonia",
+      "related_ids": [
+        "S20261221T0920Z-S03",
+        "S20261221T0250Z-S05"
+      ]
+    },
+    {
+      "id": "S20261221T0920Z-S05",
+      "key": "url:https://lisboaparticipa.pt/pt/op/vencedores/projetos-vencedores/parque-infantil-inclusivoadaptado",
+      "url": "https://lisboaparticipa.pt/pt/op/vencedores/projetos-vencedores/parque-infantil-inclusivoadaptado",
+      "title": "Parque Infantil Inclusivo/adaptado",
+      "type": "municipal project record",
+      "reporter_role": "Lisboa Participa municipal participation service",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "OP 2018/19 #30 headline and fourth quarter of 2024 status note.",
+      "access_limit": "Dated period in project text, not verified present-day status; development of construction design does not establish work underway.",
+      "evidence_chain": "lisboa-pb-forte-santa-apolonia",
+      "related_ids": [
+        "S20261221T0920Z-S03",
+        "S20261221T0250Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0920Z-O01",
+      "source_id": "S20261221T0920Z-S01",
+      "locator": "Final Project: description and participatory process",
+      "evidence_kind": "first-person design and selection account",
+      "observation": "The resident group reports that its 2016 win was followed by a separate design process from March 2017 to March 2018 with the municipality, then landscape design with the commissioned firm. It says hundreds of ideas were gathered; some were included and some set aside for space or practical reasons.",
+      "interpretation": "Winning the allocation and shaping the design were distinct participation stages, with different outputs and authority.",
+      "limits": "Organizer account, no idea-by-idea decision matrix, voter representativeness or independent count of ideas.",
+      "context": "Jardim do Caracol da Penha, Lisbon",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "participatory",
+        "evaluation"
+      ],
+      "activities": [
+        "co-design"
+      ],
+      "methods": [
+        "neighbourhood engagement"
+      ],
+      "frameworks_or_combinations": [
+        "participatory budgeting"
+      ],
+      "tools": [
+        "public project records"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0920Z-O02",
+      "source_id": "S20261221T0920Z-S01",
+      "locator": "Project text and lower platform plan",
+      "evidence_kind": "historical plan",
+      "observation": "The group's page forecasts a 2021 inauguration; it labels a small neighborhood garden and one lower-platform playground specifically as second-phase elements, and a different playground in the central area.",
+      "interpretation": "The same type of amenity can appear twice under different locations and phases. A generic later statement about one playground does not close either exact phase-specific commitment.",
+      "limits": "Forecast and labels are pre-opening. No dated as-built plan for each feature was established.",
+      "context": "Jardim do Caracol da Penha, Lisbon",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "participatory",
+        "evaluation"
+      ],
+      "activities": [
+        "phasing"
+      ],
+      "methods": [
+        "design document comparison"
+      ],
+      "frameworks_or_combinations": [
+        "participatory budgeting"
+      ],
+      "tools": [
+        "public project records"
+      ],
+      "signals": [
+        "scope limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0920Z-O03",
+      "source_id": "S20261221T0920Z-S02",
+      "locator": "Municipal announcement dated 15 July 2023",
+      "evidence_kind": "official implementation report",
+      "observation": "The city reported the park opened on 14 July 2023, with the original proponent present. Its facilities list includes a community garden, an amphitheatre and a playground.",
+      "interpretation": "There is dated proof of opening as distinct from the 2021 forecast. Overlap with the movement list does not identify which phase-specific playground the notice refers to.",
+      "limits": "This is a city opening report, not independent resident evaluation, accessibility testing or an audit of every design item.",
+      "context": "Jardim do Caracol da Penha, Lisbon",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "participatory",
+        "evaluation"
+      ],
+      "activities": [
+        "implementation verification"
+      ],
+      "methods": [
+        "dated public record"
+      ],
+      "frameworks_or_combinations": [
+        "participatory budgeting"
+      ],
+      "tools": [
+        "public project records"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0920Z-O04",
+      "source_id": "S20261221T0920Z-S03",
+      "locator": "Petition header, body and annex text",
+      "evidence_kind": "first-person objection",
+      "observation": "The proponent posted an explicit dispute between a shaded public garden and landscaping for an inclusive playground; she distinguishes the two project IDs and says she was not told about the changed scope. Petition platform dates creation 15 May 2022; body and annex mention February with conflicting years.",
+      "interpretation": "A direct objection preserves a prior position even if a later record reports assent. Preserve the disagreement about versions and separate petition creation from the disputed discovery date.",
+      "limits": "Chronology within the petition is inconsistent; it represents the proponent's stated position and not all voters' recollections or an independently verified original submission.",
+      "context": "Forte de Santa Apolónia, Lisbon",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "participatory",
+        "evaluation"
+      ],
+      "activities": [
+        "objection"
+      ],
+      "methods": [
+        "petition"
+      ],
+      "frameworks_or_combinations": [
+        "participatory budgeting"
+      ],
+      "tools": [
+        "public project records"
+      ],
+      "signals": [
+        "reported friction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T0920Z-O05",
+      "source_id": "S20261221T0920Z-S04",
+      "locator": "OP 2021 #35: description and Pontos de situação",
+      "evidence_kind": "official status record",
+      "observation": "The still-listed garden project title points to a description framed as landscaping for a future inclusive playground. The portal says a preliminary study based on an adjusted proposal accepted by the proponent is being developed; the card says Em estudo.",
+      "interpretation": "The authority's acceptance assertion concerns an unspecified adjusted proposal and cannot resolve an earlier publicly documented disagreement without the date, approver, and draft.",
+      "limits": "No signed acceptance, version history or delivered project was verified. Do not claim an active dispute now or that it was resolved.",
+      "context": "Forte de Santa Apolónia, Lisbon",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "participatory",
+        "evaluation"
+      ],
+      "activities": [
+        "status tracking"
+      ],
+      "methods": [
+        "register comparison"
+      ],
+      "frameworks_or_combinations": [
+        "participatory budgeting"
+      ],
+      "tools": [
+        "public project records"
+      ],
+      "signals": [
+        "version distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0920Z-O06",
+      "source_id": "S20261221T0920Z-S05",
+      "locator": "OP 2018/19 #30: headline and Q4 2024 note",
+      "evidence_kind": "official status record",
+      "observation": "The inclusive playground remained a separate winning register entry. It names work on the execution design in the fourth quarter of 2024 with the proponent and parish, and shows Em estudo.",
+      "interpretation": "A design called a Projeto de Execução is a design document; it should not be recorded as implementation. Separate ledger entries need not imply two physically separate works.",
+      "limits": "Status report belongs to a stated earlier period; no delivery or independent later site record found.",
+      "context": "Forte de Santa Apolónia, Lisbon",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "participatory",
+        "evaluation"
+      ],
+      "activities": [
+        "status tracking"
+      ],
+      "methods": [
+        "register comparison"
+      ],
+      "frameworks_or_combinations": [
+        "participatory budgeting"
+      ],
+      "tools": [
+        "public project records"
+      ],
+      "signals": [
+        "deferred work"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Rotate outside participatory budgeting: find a Portuguese or Spanish practitioner record comparing an accepted scope with a dated handoff and recipient use, not only an inauguration."
+}
