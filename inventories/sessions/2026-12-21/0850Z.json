@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T0850Z",
+  "scheduled_for": "2026-12-21T08:50:00Z",
+  "recorded_at": "2026-12-21T08:53:56.022Z",
+  "note_path": "rounds/ongoing/2026-12-21/0850Z.md",
+  "status": "evidence",
+  "question": "What do teacher-coaching evaluations count as changed practice, and can they distinguish that from independent transfer?",
+  "queries": [
+    "teacher coaching training transfer uncoached lessons lesson observations Uganda randomized feedback continued practice successful null",
+    "professores formação continuada observação de aula devolutiva professores Brasil coaching prática aula avaliação Ceará",
+    "teacher coaching implementation mentoring observed classroom practice fade out South Africa early grade reading coaching follow-up",
+    "World Bank Ceará teacher coaching classroom observation Bruns Costa Cunha video 2018 350 schools World Bank pdf results",
+    "South Africa Early Grade Reading Study coaching fade out Cilliers Taylor 2022 observed teachers virtual in person paper",
+    "\"Can virtual replace in-person coaching\" Cilliers pdf doi classroom observations South Africa 10.1016 2022"
+  ],
+  "screened": [
+    {
+      "candidate": "EGRS2 journal article and June 2022 government event announcement",
+      "reason": "The working paper links the journal version 10.1016/j.jdeveco.2021.102815; opening full text was restricted here. The government announcement restates findings from a research partner and public discussion rather than deciding national rollout. Neither is counted as a separate corroboration."
+    },
+    {
+      "candidate": "Ceará working paper and journal article",
+      "reason": "Same evaluation as the endline catalogue; did not extract a separate research result or count another chain."
+    },
+    {
+      "candidate": "Uganda and other coaching search results",
+      "reason": "Not read to a sufficient level; no Uganda observations entered."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T0850Z-S01",
+      "key": "doi:10.48529/68fz-d350",
+      "url": "https://microdata.worldbank.org/index.php/catalog/3932",
+      "title": "Ceara Teacher Feedback Program Impact Evaluation 2015: Endline Survey",
+      "type": "study catalogue",
+      "reporter_role": "Leandro Costa, Barbara Bruns and Nina Cunha, evaluation team",
+      "published": "2021-04-27",
+      "accessed": "2026-12-21",
+      "scope_read": "Identification, sampling and survey instrument; catalogue created 2021 and last modified 2023; records work performed in 2014–15.",
+      "access_limit": "Catalogue metadata, not respondent microdata or impact estimates.",
+      "evidence_chain": "ceara-2015-teacher-feedback-evaluation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0850Z-S02",
+      "key": "doi:10.35489/bsg-rise-wp_2020/050",
+      "url": "https://riseprogramme.org/publications/can-virtual-replace-person-coaching-experimental-evidence-teacher-professional.html",
+      "title": "Can Virtual Replace In-person Coaching?",
+      "type": "research working paper",
+      "reporter_role": "Cilliers et al., university and Department of Basic Education researchers",
+      "published": "2021-01-06",
+      "accessed": "2026-12-21",
+      "scope_read": "Updated RISE version, publisher summary and working paper sections on classroom observation sample, tablet data and results.",
+      "access_limit": "Working-paper version. 2022 journal version is linked on publisher page but its full text was inaccessible on open. The study compares packages, not isolated technology effects.",
+      "evidence_chain": "south-africa-egrs2-mpumalanga-coaching",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T0850Z-S03",
+      "key": "url:https://www.gov.br/mec/pt-br/assuntos/eb/guia_para_gestores_escolares_pp_formacao_continuada_escola.pdf",
+      "url": "https://www.gov.br/mec/pt-br/assuntos/eb/guia_para_gestores_escolares_pp_formacao_continuada_escola.pdf",
+      "title": "BNCC na Escola: guia para gestores escolares",
+      "type": "public practitioner guidance",
+      "reporter_role": "Brazilian education ministry-hosted guide for school leaders",
+      "published": null,
+      "accessed": "2026-12-21",
+      "scope_read": "Printed pp.26–28, especially A formação continuada por meio de acompanhamento individual and Observações de aula.",
+      "access_limit": "Portuguese guidance. Publication date not established here; it does not report whether a particular school adopted these steps.",
+      "evidence_chain": "bncc-na-escola-formacao-continuada-guide",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T0850Z-O01",
+      "source_id": "S20261221T0850Z-S01",
+      "locator": "Sampling and Survey instrument",
+      "evidence_kind": "reported study method",
+      "observation": "The catalogue documents 350 originally randomized schools and 292 observed in both waves. It reports 2,399 matched classroom observations and says about a quarter of 2015 observations came from grades and subjects not observed at baseline because of school-calendar and logistical variation.",
+      "interpretation": "A repeat school visit is not automatically a matched classroom or lesson; retain the matching unit before using a classroom record as a before/after pair.",
+      "limits": "The catalogue labels 2,399 as 75% of classrooms observed at baseline; it separately describes 25% of 2015 observations by grade and subject. Those labels use different reference populations and should not be combined.",
+      "context": "Secondary-school feedback trial, Ceará",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "randomized evaluation"
+      ],
+      "activities": [
+        "repeated measurement",
+        "quality assurance"
+      ],
+      "methods": [
+        "structured observation"
+      ],
+      "frameworks_or_combinations": [
+        "school-level assignment and classroom sampling"
+      ],
+      "tools": [
+        "Stallings Classroom Snapshot"
+      ],
+      "signals": [
+        "coverage limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T0850Z-O02",
+      "source_id": "S20261221T0850Z-S01",
+      "locator": "Scope and Survey instrument",
+      "evidence_kind": "reported study method",
+      "observation": "An evaluation snapshot records people, activities and materials at ten points in a class period. Intervention materials included a logbook and templates for teachers to observe one another; the separate principal questionnaire asked about training, participation and perceived value.",
+      "interpretation": "The uptake record, evaluation observation and manager judgment answer different questions and should not substitute for each other.",
+      "limits": "No individual teacher linked across all three artifacts here. Snapshots do not cover every moment or prove instructors coached themselves on a different task.",
+      "context": "Ceará endline instruments and intervention materials",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "evaluation"
+      ],
+      "activities": [
+        "data collection",
+        "peer feedback"
+      ],
+      "methods": [
+        "structured observation",
+        "questionnaire"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "logbook",
+        "observation template"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261221T0850Z-O03",
+      "source_id": "S20261221T0850Z-S02",
+      "locator": "Data collection: classroom observation study",
+      "evidence_kind": "reported study method",
+      "observation": "Researchers observed English additional language and home-language lessons at 53 schools in the third year; seven selected schools could not be observed owing to unrelated protests. Only 44 teachers taught both subjects and could be used for the within-teacher comparison. The protocol included snapshots at minutes 15 and 40, plus curriculum-practice records.",
+      "interpretation": "Separating a targeted subject from a second subject can expose displaced time, but the paired denominator shrinks again.",
+      "limits": "Observations were during the intervention, not after support ended; neither two snapshots nor a study with intact support establishes unaided skill transfer.",
+      "context": "Mpumalanga primary school evaluation observation subsample",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "randomized evaluation"
+      ],
+      "activities": [
+        "comparison",
+        "field observation"
+      ],
+      "methods": [
+        "structured observation",
+        "subsample analysis"
+      ],
+      "frameworks_or_combinations": [
+        "English additional language and home-language comparison"
+      ],
+      "tools": [
+        "observation instrument"
+      ],
+      "signals": [
+        "coverage limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0850Z-O04",
+      "source_id": "S20261221T0850Z-S02",
+      "locator": "Summary and Implementation; third-term tablet data coverage",
+      "evidence_kind": "measured outcomes and author interpretation",
+      "observation": "After three years the updated working paper reports on-site gains in English oral language and reading (0.31 and 0.13 SD); virtual coaching had a smaller oral-language gain (0.12 SD), no reported reading gain and adverse home-language literacy. Authors suggest in-person contact improved accountability and support. Tablet extraction was most complete for term three of 2019.",
+      "interpretation": "An improvement in one target should not hide altered practice or outcomes in an adjacent subject. Opening content on a tablet and implementing a lesson are separate evidence.",
+      "limits": "The treatments bundled medium, feedback opportunities and materials. The programme cannot isolate the cause, and extraction completeness varies; the accountability mechanism is not separately randomized.",
+      "context": "EGRS2 on-site paper-based bundle versus virtual tablet bundle",
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "en"
+      ],
+      "research_types": [
+        "randomized evaluation"
+      ],
+      "activities": [
+        "outcome tracking",
+        "implementation monitoring"
+      ],
+      "methods": [
+        "student assessment",
+        "observation",
+        "usage logs"
+      ],
+      "frameworks_or_combinations": [
+        "delivery package comparison"
+      ],
+      "tools": [
+        "paper lesson plans",
+        "tablet"
+      ],
+      "signals": [
+        "concern",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T0850Z-O05",
+      "source_id": "S20261221T0850Z-S03",
+      "locator": "Printed p.27: Observações de aula",
+      "evidence_kind": "official guidance",
+      "observation": "The guide proposes discussing and agreeing with each teacher beforehand what to observe and what the teacher wants to develop; options include peer visits, management observation and feedback on recorded examples. It calls for asking teachers how they experience the process and explicitly distinguishes development from surveillance.",
+      "interpretation": "A protocol and a feedback conversation are existing alternatives to automated diagnosis or mandatory capture; the observer's role matters to what the evidence means.",
+      "limits": "Guidance rather than observed practice, implementation or teacher testimony. No increase in autonomy or later uptake can be established here.",
+      "context": "Portuguese-language materials for Brazilian school leaders",
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "pt"
+      ],
+      "research_types": [
+        "guidance"
+      ],
+      "activities": [
+        "scoping",
+        "feedback",
+        "follow-up"
+      ],
+      "methods": [
+        "agreed observation",
+        "peer feedback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "lesson recording"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a non-school work setting that observes a second, unfamiliar task after support ends and records the recipient's reason when they keep, adapt or disregard the earlier feedback."
+}
