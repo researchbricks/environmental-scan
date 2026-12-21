@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261221T1300Z",
+  "scheduled_for": "2026-12-21T13:00:00Z",
+  "recorded_at": "2026-12-21T13:01:50.569Z",
+  "note_path": "rounds/ongoing/2026-12-21/1300Z.md",
+  "status": "evidence",
+  "question": "What differs between measured effort, observed package opening, reported usability, and adoption of a redesigned package?",
+  "queries": [
+    "accessible packaging openability household consumer products older adults observed opening questionnaire package testing user panel packaging study Japan ISO user testing",
+    "packaging ease of opening measured force older adults consumer products actual opening observational study accessible packaging non food household packaging",
+    "accessible packaging design case adapted after users testing open packaging arthritis consumer products packaging charity case report actually launched",
+    "accessible packaging openability Cambridge simulation gloves validation lived experience not same package study 10.1002 pts 2821 participants",
+    "site:kelloggs.com.au sachet fun pack cereal easy open Australia portion packaging",
+    "10.1002/pts.2237 Wenk ZHAW repository publication packaging"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier Japanese market conference abstract",
+      "url": "https://www.jstage.jst.go.jp/article/jje/53/Supplement2/53_S744/_article/-char/en",
+      "reason": "Also reports 50 products. Not assumed independent of the later study."
+    },
+    {
+      "candidate": "Accessible pharmaceutical-package simulation case",
+      "url": "https://doi.org/10.1002/pts.2821",
+      "reason": "Different package scope; authors state final prototype testing used only researchers in gloves rather than actual users with limited dexterity. Not treated as lived-use evidence."
+    },
+    {
+      "candidate": "SPC manufacturer and certification partner case reports",
+      "url": "https://www.spcprovital.com.au/consumer/about-us/case-study",
+      "reason": "Same development partnership for those two accounts, not independent outcome evidence. Focused on one concrete roll-out case in this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261221T1300Z-S01",
+      "key": "doi:10.1002/pts.2237",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/pts.2237",
+      "title": "Evaluation of the Accessibility of Selected Packaging",
+      "type": "journal article",
+      "reporter_role": "Wenk et al., food engineering and focus group researchers",
+      "published": "2016-09-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Detailed author abstract, metadata and scope of compared measures",
+      "access_limit": "Abstract read only; cannot verify recruitment details or effects outside studied products.",
+      "evidence_chain": "wenk-food-packaging-force-focus-groups-2016",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1300Z-S02",
+      "key": "doi:10.1080/21551197.2019.1651237",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31424333/",
+      "title": "Single Portion Packaging and the Use of User Test Protocols to Determine Patient Accessibility",
+      "type": "journal article",
+      "reporter_role": "Yoxall, Bell, Gee and Lecko, package-user assessment researchers",
+      "published": "2019-08-19",
+      "accessed": "2026-12-21",
+      "scope_read": "Author abstract and explicit outcome criteria and pack counts",
+      "access_limit": "Abstract only; not a current standards interpretation or clinical outcome study.",
+      "evidence_chain": "yoxall-uk-single-portion-iso-panel-2019",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1300Z-S03",
+      "key": "doi:10.5100/jje.60.1",
+      "url": "https://www.jstage.jst.go.jp/article/jje/60/1/60_1/_article/-char/en",
+      "title": "Packaging Design Implications for Senior Consumers’ Ease of Access with Respect to Container Closure Openability",
+      "type": "journal article",
+      "reporter_role": "Srisuro, Son and Muraki, design and ergonomics researchers",
+      "published": "2024-02-15",
+      "accessed": "2026-12-21",
+      "scope_read": "Journal abstract and sample/setting metadata; PDF unavailable",
+      "access_limit": "Abstract only, no product-level rank or real-world transfer checked.",
+      "evidence_chain": "srisuro-son-muraki-japan-packaging-48-users",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1300Z-S04",
+      "key": "doi:10.3390/app162010387",
+      "url": "https://www.mdpi.com/2076-3417/16/20/10387",
+      "title": "Packaging Accessibility for Blind and Low-Vision Consumers: A Human-Centred Investigation",
+      "type": "journal article",
+      "reporter_role": "Šinko et al., University of Maribor task-design researchers",
+      "published": "2026-10-20",
+      "accessed": "2026-12-21",
+      "scope_read": "Methods, evidence integration and formative tactile exploration; abstract results",
+      "access_limit": "Selected small samples, formative exploration only and no downstream repeated field evaluation.",
+      "evidence_chain": "sinko-slovenia-accessible-packaging-2026",
+      "related_ids": []
+    },
+    {
+      "id": "S20261221T1300Z-S05",
+      "key": "url:https://arthritisaustralia.org.au/case-study-kelloggs-portion-controlled-cereal-range/",
+      "url": "https://arthritisaustralia.org.au/case-study-kelloggs-portion-controlled-cereal-range/",
+      "title": "Case study – Kellogg’s portion-controlled cereal range",
+      "type": "practitioner case study",
+      "reporter_role": "Arthritis Australia Accessible Design Division, development partner and certifier",
+      "published": "undated",
+      "accessed": "2026-12-21",
+      "scope_read": "Development narrative, old and new format descriptions, certification and range expansion",
+      "access_limit": "Partner report; no independent demand, adoption, rating raw data or repeat opening assessment.",
+      "evidence_chain": "arthritis-australia-kelloggs-cereal-packaging",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261221T1300Z-O01",
+      "source_id": "S20261221T1300Z-S01",
+      "locator": "Author abstract: tray and pouch comparisons",
+      "evidence_kind": "instrumental measurement and participant reports",
+      "observation": "The larger-tab tray was perceived easier in focus groups despite needing about 22.5 N to initiate peeling versus 12.8 N for the standard tray. Some lower-torque pouch closures were still difficult according to the qualitative comparison.",
+      "interpretation": "Force measured by an instrument is not the effort experienced by a person who must find and grasp a tab.",
+      "limits": "Only selected packaging studied; no causal isolation of single features or independent home use.",
+      "context": "Food package evaluation",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "human factors"
+      ],
+      "activities": [
+        "force measurement",
+        "subjective assessment"
+      ],
+      "methods": [
+        "mechanical test",
+        "focus group"
+      ],
+      "frameworks_or_combinations": [
+        "mechanical and qualitative comparison"
+      ],
+      "tools": [
+        "test instrumentation"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1300Z-O02",
+      "source_id": "S20261221T1300Z-S02",
+      "locator": "Abstract: protocol and results",
+      "evidence_kind": "timed task test plus rating",
+      "observation": "Ten single-portion packs were evaluated with a panel of 20 older adults. Five failed the opening criterion and two further packs failed the satisfaction criterion. These are counts of products, not a 70% participant failure rate.",
+      "interpretation": "A pass/fail composite needs the reason it fired; a pack can be opened yet still produce poor reported usability.",
+      "limits": "No representativeness claim beyond the described pilot; no later change or clinical outcome checked.",
+      "context": "UK hospital food and drink packaging context",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "human factors"
+      ],
+      "activities": [
+        "task testing",
+        "product screening"
+      ],
+      "methods": [
+        "time-to-open",
+        "satisfaction rating"
+      ],
+      "frameworks_or_combinations": [
+        "published historical panel protocol"
+      ],
+      "tools": [
+        "rating scale"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1300Z-O03",
+      "source_id": "S20261221T1300Z-S03",
+      "locator": "J-STAGE abstract",
+      "evidence_kind": "comparative task study",
+      "observation": "The authors examined 50 products on the Japanese market using observation and objective and subjective assessments involving 48 younger and older adults. Familiar handling and intuitive closures were among properties older participants preferred.",
+      "interpretation": "Familiarity and discoverability are distinct variables from the ability to exert force.",
+      "limits": "Abstract-only reading and no matched production retest. Did not count an earlier 50-package conference result as a separate sample.",
+      "context": "Japanese market consumer packaging",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "human factors"
+      ],
+      "activities": [
+        "observation",
+        "design evaluation"
+      ],
+      "methods": [
+        "comparative task evaluation",
+        "subjective assessment"
+      ],
+      "frameworks_or_combinations": [
+        "observational plus objective and subjective assessments"
+      ],
+      "tools": [
+        "consumer packages"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261221T1300Z-O04",
+      "source_id": "S20261221T1300Z-S04",
+      "locator": "Abstract and methods 2.2–2.6",
+      "evidence_kind": "sequential mixed methods",
+      "observation": "A seven-person group helped inform the survey with 59 responses. Forty-five reported difficulty when the opening point was not detectable; 11 of the 30 receiving the QR follow-up reported trouble locating the code.",
+      "interpretation": "Adding linked content does not solve discoverability of the link itself. Keep routing and the survey denominator attached to each answer.",
+      "limits": "Sample not population-representative; QR subgroup figures not 11/59; not an observed repeated at-home trial.",
+      "context": "Slovenian consumer packaging research",
+      "regions": [
+        "Slovenia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "human factors"
+      ],
+      "activities": [
+        "barrier elicitation",
+        "survey routing"
+      ],
+      "methods": [
+        "focus group",
+        "survey",
+        "cross-phase synthesis"
+      ],
+      "frameworks_or_combinations": [
+        "sequential exploratory mixed methods"
+      ],
+      "tools": [
+        "survey",
+        "QR labels"
+      ],
+      "signals": [
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261221T1300Z-O05",
+      "source_id": "S20261221T1300Z-S04",
+      "locator": "Section 2.7 and disclosure of phase roles",
+      "evidence_kind": "formative prototyping",
+      "observation": "A separate ten-participant tactile-symbol exercise refined one possible identifier. Time and error were not systematically recorded, and the final revised symbols were not retested.",
+      "interpretation": "A formative exercise can justify iteration without validating the resulting version or the full framework.",
+      "limits": "Test plaques are not retail packs; no manufacturer rollout or field check.",
+      "context": "Candidate packaging symbols in Slovenia",
+      "regions": [
+        "Slovenia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "human factors"
+      ],
+      "activities": [
+        "prototype refinement",
+        "recording scope"
+      ],
+      "methods": [
+        "formative task exploration"
+      ],
+      "frameworks_or_combinations": [
+        "separate refinement after main evidence integration"
+      ],
+      "tools": [
+        "printed plaques"
+      ],
+      "signals": [
+        "proposed solution"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261221T1300Z-O06",
+      "source_id": "S20261221T1300Z-S05",
+      "locator": "Evolution and Range expansion sections",
+      "evidence_kind": "practitioner report",
+      "observation": "The development partner describes prototype testing and replacing a portion box with an easy-open sachet, followed by certification and extension from foodservice to more variants and retail. It shows examples of the packaging versions.",
+      "interpretation": "Here the partner reports a change beyond a concept or lab mockup. A launch, however, cannot by itself establish lived opening success or who benefited.",
+      "limits": "Certifying partner also participated in redesign; no common quantified before-and-after measure or independent long-term consumer follow-up was available.",
+      "context": "Portion-controlled cereal rollout in Australia",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "accessibility research",
+        "human factors"
+      ],
+      "activities": [
+        "co-design",
+        "commercial handoff"
+      ],
+      "methods": [
+        "iterative prototyping",
+        "certification"
+      ],
+      "frameworks_or_combinations": [
+        "product collaboration plus testing"
+      ],
+      "tools": [
+        "packaging prototype",
+        "certification"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Look for independently observed use of a named retail package version outside a lab, including people who changed product or delegated the task. Avoid inferring field adoption from certification."
+}
