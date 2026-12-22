@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0450Z",
+  "scheduled_for": "2026-12-22T04:50:00Z",
+  "recorded_at": "2026-12-22T04:51:15.571Z",
+  "note_path": "rounds/ongoing/2026-12-22/0450Z.md",
+  "status": "evidence",
+  "question": "When does an instrument let a team investigate the same phenomenon with previously unavailable combinations of evidence, and what still limits the new inquiry?",
+  "queries": [
+    "LIGO GW170817 multi messenger astronomy discovery first gravitational wave electromagnetic counterpart follow up observations Abbott 2017 primary no counterpart GW190425 localization",
+    "LIGO Virgo GW170817 multi-messenger observations early timing optical discovery collaboration paper GW150914 electromagnetic no counterpart upper limits",
+    "GW190425 search electromagnetic counterpart ZTF observations kilonova coverage primary paper",
+    "\"The Gravity Collective\" \"GW190425\" arxiv"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier binary black-hole optical follow-ups",
+      "url": "https://doi.org/10.3847/2041-8213/aa9059",
+      "reason": "Different expected emission; not the clean counter-case for the later possible neutron-star merger."
+    },
+    {
+      "candidate": "Disputed radio association for GW190425",
+      "url": "https://arxiv.org/abs/2309.11340",
+      "reason": "An explicitly conditional association; not counted as a confirmed counterpart."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0450Z-S01",
+      "key": "doi:10.3847/2041-8213/aa91c9",
+      "url": "https://doi.org/10.3847/2041-8213/aa91c9",
+      "title": "Multi-messenger Observations of a Binary Neutron Star Merger",
+      "type": "journal article",
+      "reporter_role": "Abbott et al.; gravitational-wave and follow-up collaborations",
+      "published": "2017",
+      "accessed": "2026-12-22",
+      "scope_read": "Collaborations' full text: event overview and §§3.3–3.4 on sequential observations.",
+      "access_limit": "Single coalescence; capabilities of the combined observations depend on location, timing and sensitivity. No detection of every possible counterpart channel is implied.",
+      "evidence_chain": "gw170817-counterpart",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0450Z-S02",
+      "key": "doi:10.1017/pasa.2017.65",
+      "url": "https://doi.org/10.1017/pasa.2017.65",
+      "title": "Follow Up of GW170817 and Its Electromagnetic Counterpart by Australian-Led Observing Programmes",
+      "type": "journal article",
+      "reporter_role": "Andreoni, Ackley, Cooke and collaborators; observing teams",
+      "published": "2017",
+      "accessed": "2026-12-22",
+      "scope_read": "Full text: intro, §2.1 SkyMapper and AST3-2 methods and figure 2.",
+      "access_limit": "Participating teams from the same event, not an independent replication; the larger survey was not identical in depth or opportunity to the targeted work.",
+      "evidence_chain": "gw170817-counterpart",
+      "related_ids": [
+        "S20261222T0450Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0450Z-S03",
+      "key": "doi:10.3847/1538-4357/ade0b3",
+      "url": "https://doi.org/10.3847/1538-4357/ade0b3",
+      "title": "The Gravity Collective: A Comprehensive Analysis of the Electromagnetic Search for the Binary Neutron Star Merger GW190425",
+      "type": "journal article",
+      "reporter_role": "Coulter et al.; follow-up data contributors and analysts",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher §§2–4 excerpt and author full text §§II, IV and VI.",
+      "access_limit": "Uses final localization and heterogeneous imagery. The result is not proof that there was no counterpart, and substantial probability was not covered.",
+      "evidence_chain": "gw190425-counterpart",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0450Z-S04",
+      "key": "doi:10.3847/1538-4357/adcba5",
+      "url": "https://doi.org/10.3847/1538-4357/adcba5",
+      "title": "The Potential of Coordinated Gravitational-Wave Follow-up for Improving Kilonova Detection Prospects: Lessons from GW190425",
+      "type": "journal article",
+      "reporter_role": "Keinan and Arcavi; retrospective search analysts",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "scope_read": "Author accepted-version full text, sections II–IV, including coverage and sensitivity assumptions.",
+      "access_limit": "Retrospective reallocation, not a deployed workflow experiment or proof of a missed discovery. One author also contributed to the Coulter report and underlying observations overlap.",
+      "evidence_chain": "gw190425-counterpart",
+      "related_ids": [
+        "S20261222T0450Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0450Z-O01",
+      "source_id": "S20261222T0450Z-S01",
+      "locator": "Collaborations' full text: event overview and §§3.3–3.4 on sequential observations.",
+      "evidence_kind": "observed result",
+      "observation": "The collaborations report a gravitational-wave event, a coincident gamma-ray burst and a fast optical discovery. Early pointed X-ray searches had no detection at stated limits; Chandra later detected a spatially coincident X-ray counterpart on day nine.",
+      "interpretation": "A gravitational-wave trigger made it feasible to relate a compact merger to subsequent emission at different wavelengths. The successive signals constrain different processes; the later result does not invalidate early limits.",
+      "limits": "Single coalescence; capabilities of the combined observations depend on location, timing and sensitivity. No detection of every possible counterpart channel is implied.",
+      "context": "Multi-observatory astronomical campaign",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational"
+      ],
+      "activities": [
+        "triggering complementary measurements"
+      ],
+      "methods": [
+        "gravitational-wave detection",
+        "optical and X-ray follow-up"
+      ],
+      "frameworks_or_combinations": [
+        "multi-messenger astronomy"
+      ],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0450Z-O02",
+      "source_id": "S20261222T0450Z-S02",
+      "locator": "Full text: intro, §2.1 SkyMapper and AST3-2 methods and figure 2.",
+      "evidence_kind": "observed result",
+      "observation": "The SkyMapper team received the trigger after the region had set in eastern Australia. At the next visibility window it both photographed the known candidate in multiple bands and searched the larger probability region for alternatives. Archival images gave a separate baseline. An Antarctic site had longer visibility but high airmass.",
+      "interpretation": "Independent observing facilities added comparisons and observing windows rather than just repeating identical tests. Combining the already operating facilities required visibility and the authority to change their observing targets.",
+      "limits": "Participating teams from the same event, not an independent replication; the larger survey was not identical in depth or opportunity to the targeted work.",
+      "context": "Australian-led observatory network",
+      "regions": [
+        "Australia",
+        "Antarctica"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational"
+      ],
+      "activities": [
+        "alternative-candidate search"
+      ],
+      "methods": [
+        "archival image comparison",
+        "targeted and blind imaging"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0450Z-O03",
+      "source_id": "S20261222T0450Z-S03",
+      "locator": "Publisher §§2–4 excerpt and author full text §§II, IV and VI.",
+      "evidence_kind": "observed result",
+      "observation": "The team combined its own and other reported observations covering 9,078.59 square degrees, corresponding to 48.13% of the original assigned localization probability. It found no convincing counterpart and retained 28 candidates it could not definitively rule out. Detection efficiencies varied by assumed emission model.",
+      "interpretation": "Even a measured merger and extensive optical search do not guarantee the new joint observation. The portion scanned on a probability map and the chance to see a source like the hypothesized one are not interchangeable.",
+      "limits": "Uses final localization and heterogeneous imagery. The result is not proof that there was no counterpart, and substantial probability was not covered.",
+      "context": "Follow-up of a different merger with a substantially broader distance and sky uncertainty",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational",
+        "secondary analysis"
+      ],
+      "activities": [
+        "constraining a missed observation"
+      ],
+      "methods": [
+        "image aggregation",
+        "sensitivity modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0450Z-O04",
+      "source_id": "S20261222T0450Z-S04",
+      "locator": "Author accepted-version full text, sections II–IV, including coverage and sensitivity assumptions.",
+      "evidence_kind": "modelled result",
+      "observation": "The authors found locations observed more than 100 times while others were unobserved, with about half the probability searched after more than five days. Reassigning the available effort in their reconstruction could in principle have covered much more of the accessible region within hours. Fainter emission models still had poor prospects.",
+      "interpretation": "Instrument capability made the research question possible in principle; how scarce observation time is allocated can decide whether it becomes answerable on one occasion. Higher area coverage is not a guarantee of counterpart identification.",
+      "limits": "Retrospective reallocation, not a deployed workflow experiment or proof of a missed discovery. One author also contributed to the Coulter report and underlying observations overlap.",
+      "context": "Same GW190425 follow-up with a counterfactual coordination analysis",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary analysis"
+      ],
+      "activities": [
+        "planning complementary observation"
+      ],
+      "methods": [
+        "retrospective scheduling comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for an unrelated small-team field or collections case in which combining existing methods made a distinct question newly tractable, without requiring major new equipment."
+}
