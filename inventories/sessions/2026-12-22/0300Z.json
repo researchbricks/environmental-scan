@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0300Z",
+  "scheduled_for": "2026-12-22T03:00:00Z",
+  "recorded_at": "2026-12-22T03:01:10.496Z",
+  "note_path": "rounds/ongoing/2026-12-22/0300Z.md",
+  "status": "evidence",
+  "question": "Which process changes actually give researchers more room to do research, and when does the effort simply reappear under a new rule?",
+  "queries": [
+    "researchers time to write research protected time interventions faculty research productivity time diary randomized writing groups academic research interruptions study primary",
+    "Measuring time spent preparing grants scientific researchers research grant opportunity costs tracked actual survey Herbert Barnett Australia's NHMRC BMJ Open",
+    "researchers small grants lottery high risk project conventional research choice survey self censorship grant application actual mixed methods experiment",
+    "research fund lottery New Zealand explorer grants applicant survey novelty fund later lottery BMJ primary Barnett",
+    "impact of research grant application process on time randomized shortened researcher survey non funded proposals carried out research anyway New Zealand funder",
+    "\"e006912\" estimated more time 2014 versus 2012 Barnett 4.5 days reduced length"
+  ],
+  "screened": [
+    {
+      "candidate": "Nature perspective on Australian grant time",
+      "reason": "Same funding round and estimates as the survey, not an independent time observation."
+    },
+    {
+      "candidate": "QUT release on post-streamlining time",
+      "reason": "Summary of the same Barnett study."
+    },
+    {
+      "candidate": "New Zealand funding announcement",
+      "reason": "Funder summary of the applicant survey, not an additional study."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0300Z-S01",
+      "key": "doi:10.1136/bmjopen-2013-002800",
+      "url": "https://doi.org/10.1136/bmjopen-2013-002800",
+      "title": "On the time spent preparing grant proposals: an observational study of Australian researchers",
+      "type": "journal article",
+      "reporter_role": "Danielle L. Herbert and coauthors, research-funding evaluators",
+      "published": "2013-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher article: respondent sample, extrapolation and limitations",
+      "access_limit": "Retrospective estimates in one grant round",
+      "evidence_chain": "australia-nhmrc-grant-effort",
+      "related_ids": [
+        "S20261222T0300Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0300Z-S02",
+      "key": "doi:10.1136/bmjopen-2014-006912",
+      "url": "https://doi.org/10.1136/bmjopen-2014-006912",
+      "title": "The impact of a streamlined funding application process on application time: two cross-sectional surveys of Australian researchers",
+      "type": "journal article",
+      "reporter_role": "Adrian G. Barnett, Nicholas Graves, Philip Clarke and Danielle Herbert, research-funding evaluators",
+      "published": "2015-01-16",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher PDF: estimate, bootstrapping comparison, fairness and time discussion",
+      "access_limit": "Repeated cross-sections, not linked within applicants",
+      "evidence_chain": "australia-nhmrc-grant-effort",
+      "related_ids": [
+        "S20261222T0300Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0300Z-S03",
+      "key": "doi:10.1186/s41073-019-0089-z",
+      "url": "https://doi.org/10.1186/s41073-019-0089-z",
+      "title": "The acceptability of using a lottery to allocate research funding: a survey of applicants",
+      "type": "journal article",
+      "reporter_role": "Mai Liu, Veronica Choy, Philip Clarke, Adrian Barnett, Tony Blakely and Lucy Pomeroy, researchers and funding-process evaluators",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher article: eligible pool, response, effort findings and preferences",
+      "access_limit": "Sample of applicants rather than non-applicants and no randomized test of proposal time",
+      "evidence_chain": "nz-hrc-explorer-applicant-survey",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0300Z-S04",
+      "key": "doi:10.1016/j.ijedro.2021.100100",
+      "url": "https://doi.org/10.1016/j.ijedro.2021.100100",
+      "title": "Faculty writing groups: The impact of protected writing time and group support",
+      "type": "journal article",
+      "reporter_role": "Patchareeya P. Kwan, Shannon Sharp, Sarah Mason and Carrie L. Saetermoe, evaluation researchers",
+      "published": "2021-11-26",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher article: writing group format, participant accounts, and limitations",
+      "access_limit": "Self-selected participants and no independent output tracking",
+      "evidence_chain": "kwan-2021-faculty-writing-group",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0300Z-S05",
+      "key": "url:https://www.bmartin.cc/pubs/20aur.html",
+      "url": "https://www.bmartin.cc/pubs/20aur.html",
+      "title": "A program for writing",
+      "type": "practitioner article",
+      "reporter_role": "Brian Martin, academic and writing-program coordinator reporting practice",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "scope_read": "Author copy of published essay: initial mentoring, writing practice and limited uptake",
+      "access_limit": "Participant and coordinator account, not a contemporaneous controlled evaluation",
+      "evidence_chain": "martin-2020-writing-program",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0300Z-O01",
+      "source_id": "S20261222T0300Z-S01",
+      "locator": "Abstract; Strengths and limitations",
+      "evidence_kind": "reported survey estimates",
+      "observation": "For 285 researchers contributing data on 632 proposals, the authors estimated an average of 34 researcher working days per application, counting contributing team members. More reported days were not associated with increased success in the reviewed sample.",
+      "interpretation": "Grant preparation can consume research capacity without evidence of higher chances of an award; effort is not a direct measure of quality.",
+      "limits": "Retrospective survey and nonrandom participation. It did not measure what research would have occurred instead.",
+      "context": "Health and medical grant applicants in one national competition",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey",
+        "observational"
+      ],
+      "activities": [
+        "applying for funding",
+        "estimating opportunity cost"
+      ],
+      "methods": [
+        "retrospective survey",
+        "model-based extrapolation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0300Z-O02",
+      "source_id": "S20261222T0300Z-S02",
+      "locator": "Results, Table 2 and Discussion",
+      "evidence_kind": "observational before-and-after comparison",
+      "observation": "After streamlining, estimated preparation rose from 34 to 38 researcher-days per application, and 75% of surveyed researchers still rated the streamlined system better. Lead resubmission effort and other contributors' effort did not move in the same direction in reported subgroups.",
+      "interpretation": "Researchers may value an improved process without spending less time on it. Work can move between team members rather than disappear.",
+      "limits": "Nonrandom samples and applications in two years; the increases do not isolate the effect of streamlining or prove the cause was competition.",
+      "context": "Repeat study using the same scheme and original comparison survey",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey",
+        "comparative"
+      ],
+      "activities": [
+        "applying for funding",
+        "tracking displaced effort"
+      ],
+      "methods": [
+        "repeat cross-section",
+        "bootstrap estimation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0300Z-O03",
+      "source_id": "S20261222T0300Z-S03",
+      "locator": "Methods and Results: attitudes and impact on preparation effort",
+      "evidence_kind": "survey evidence",
+      "observation": "Of 126 respondents, 79 supported random allocation after eligibility assessment for this exploratory scheme, versus 50 who supported lottery allocation for other grant types. Most reported the lottery did not change preparation time.",
+      "interpretation": "A procedural change can be acceptable for some goals without freeing applicant time. Whether a project could be proposed under the new scheme is separate from changing the effort applicants choose to expend.",
+      "limits": "39% overall response; prior winners more supportive; effort was self-reported, not directly logged.",
+      "context": "Applicant feedback on an actual partial lottery",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey",
+        "exploratory research funding"
+      ],
+      "activities": [
+        "allocating research opportunities",
+        "applying for funding"
+      ],
+      "methods": [
+        "applicant survey",
+        "partial lottery"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0300Z-O04",
+      "source_id": "S20261222T0300Z-S04",
+      "locator": "Conclusions and Limitations",
+      "evidence_kind": "reported mixed-method findings",
+      "observation": "Faculty reported that weekly protected writing time and peer exchange let them set boundaries and work on papers and grant applications. The comparison with a summer intensive also involved lower competing teaching and service obligations.",
+      "interpretation": "Social and scheduling commitments may enable activities that drafting tools alone do not. Summer production could reflect time available rather than superiority of a session format.",
+      "limits": "Self-reported productivity and some participation in both formats; no clean comparison with other groups.",
+      "context": "Scholarly writing at a teaching-focused institution",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed methods",
+        "program evaluation"
+      ],
+      "activities": [
+        "creating protected research time",
+        "writing",
+        "peer support"
+      ],
+      "methods": [
+        "interviews",
+        "self-report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0300Z-O05",
+      "source_id": "S20261222T0300Z-S05",
+      "locator": "The writing program; Strengths of the program",
+      "evidence_kind": "first-person practitioner report",
+      "observation": "The coordinator began short regular drafting with a time and word log and reports that drafts made missing arguments and evidence visible, directing later reading. Some people did not adopt the habit and one kept the log independently without meetings.",
+      "interpretation": "Protected work can also be brief and distributed. Drafting can generate a question or expose a gap rather than always happening at the end of research.",
+      "limits": "Anecdotal and self-selected; no objective comparison of long-term effects of short versus long sessions in this program.",
+      "context": "University writing program offered to academics and research students",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice report"
+      ],
+      "activities": [
+        "drafting to discover gaps",
+        "protecting inquiry time"
+      ],
+      "methods": [
+        "reflective log",
+        "peer exchange"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ordinary text and log"
+      ],
+      "signals": [
+        "positive experience",
+        "abandonment",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find a practitioner account that reports a concrete research activity canceled under non-academic delivery pressures, and an independent low-cost way it was later restored or deliberately left undone."
+}
