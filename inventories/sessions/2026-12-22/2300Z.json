@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T2300Z",
+  "scheduled_for": "2026-12-22T23:00:00Z",
+  "recorded_at": "2026-12-22T23:01:21.355Z",
+  "note_path": "rounds/ongoing/2026-12-22/2300Z.md",
+  "status": "evidence",
+  "question": "How did a historical calendar reconstruction turn into successive statistical and imaging questions, and why did converging analyses fail to close the inquiry?",
+  "queries": [
+    "British Horological Institute magazine horology research history articles clock research discovery",
+    "Railway and Canal Historical Society journal research historical discoveries records",
+    "International Association Study Popular Music conference research methods journal discussion",
+    "Antikythera mechanism Budiselic 2020 calendar ring criticism Jones 365 holes lunar calendar evidence"
+  ],
+  "screened": [
+    {
+      "candidate": "BHI article archive",
+      "url": "https://bhi.co.uk/hjaotm",
+      "reason": "Venue browse, links led to serial primary papers; archive not a separate observation."
+    },
+    {
+      "candidate": "RCHS and IASPM",
+      "reason": "Explored initial community results, not selected for this session."
+    },
+    {
+      "candidate": "Glasgow public news and arXiv",
+      "url": "https://www.gla.ac.uk/news/archiveofnews/2024/june/headline_1086643_en.html",
+      "reason": "University account and preprint describe the Woan/Bayley paper, not independent evidence."
+    },
+    {
+      "candidate": "Freeth et al. 2021 reconstruction",
+      "reason": "Cited counterposition, not read fully here; do not treat as new evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T2300Z-S01",
+      "key": "url:https://bhi.co.uk/wp-content/uploads/2020/12/BHI-Antikythera-Mechanism-Evidence-of-a-Lunar-Calendar.pdf",
+      "url": "https://bhi.co.uk/wp-content/uploads/2020/12/BHI-Antikythera-Mechanism-Evidence-of-a-Lunar-Calendar.pdf",
+      "title": "The Antikythera Mechanism: Evidence of a Lunar Calendar, Part 1",
+      "type": "journal-article",
+      "reporter_role": "Budiselic, Thoeni, Dubno, Ramsey; investigators of historical timekeeping and imaging",
+      "published": "2020-12",
+      "accessed": "2026-12-22",
+      "scope_read": "Prepress version: methodology, Tables 3–4, study limitations, conclusion and author contributions",
+      "access_limit": "Less than a quarter of the ring survives; there is no surviving direct proof of one-to-one registration between holes and engraved marks. Damaged features and costly image preparation limit certainty. Prepress December 2020, print 2021.",
+      "evidence_chain": "antikythera-calendar-fragment-budiselic-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T2300Z-S02",
+      "key": "url:https://bhi.co.uk/wp-content/uploads/2024/04/04-HJApril24-AOTM.pdf",
+      "url": "https://bhi.co.uk/wp-content/uploads/2024/04/04-HJApril24-AOTM.pdf",
+      "title": "How Many Days in an Egyptian Year? Evidence from the Antikythera Mechanism",
+      "type": "journal-article",
+      "reporter_role": "Malin and Dickens; researchers with astronomy and geophysics backgrounds",
+      "published": "2024-04",
+      "accessed": "2026-12-22",
+      "scope_read": "Analysis of segment combinations, Tables 3–4, summary and references",
+      "access_limit": "Reuses original measurements, not another ancient object or an independent data collection; model assumptions govern the precision; it does not establish historical use.",
+      "evidence_chain": "antikythera-calendar-fragment-budiselic-2021",
+      "related_ids": [
+        "S20261222T2300Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T2300Z-S03",
+      "key": "url:https://bhi.co.uk/wp-content/uploads/2024/06/07-HJJuly24-AOTM-2.pdf",
+      "url": "https://bhi.co.uk/wp-content/uploads/2024/06/07-HJJuly24-AOTM-2.pdf",
+      "title": "An Improved Calendar Ring Hole-Count for the Antikythera Mechanism: A Fresh Analysis",
+      "type": "journal-article",
+      "reporter_role": "Graham Woan and Joseph Bayley; physicists",
+      "published": "2024-07",
+      "accessed": "2026-12-22",
+      "scope_read": "Reduced-dataset comparison, Tables 2–3, conclusions and model limitations",
+      "access_limit": "Related coordinates and shared object; estimates are conditional on model and selection assumptions, not independent evidence of calendar use.",
+      "evidence_chain": "antikythera-calendar-fragment-budiselic-2021",
+      "related_ids": [
+        "S20261222T2300Z-S01",
+        "S20261222T2300Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T2300Z-S04",
+      "key": "url:https://bhi.co.uk/wp-content/uploads/2025/11/04-HJ-April25-AOTM.pdf",
+      "url": "https://bhi.co.uk/wp-content/uploads/2025/11/04-HJ-April25-AOTM.pdf",
+      "title": "Lunar, Solar, or Neither? Additional Considerations on the Antikythera Mechanism’s Egyptian Calendar Fragment",
+      "type": "journal-article",
+      "reporter_role": "Matěj Bělín; statistical reanalyst",
+      "published": "2025-04",
+      "accessed": "2026-12-22",
+      "scope_read": "Introduction/questions, Tables 1–2, conclusion",
+      "access_limit": "Same 81 measurements, subset selection and statistical assumptions; no new observation of physical use.",
+      "evidence_chain": "antikythera-calendar-fragment-budiselic-2021",
+      "related_ids": [
+        "S20261222T2300Z-S01",
+        "S20261222T2300Z-S02",
+        "S20261222T2300Z-S03"
+      ]
+    },
+    {
+      "id": "S20261222T2300Z-S05",
+      "key": "url:https://bhi.co.uk/wp-content/uploads/2025/12/10-HJ-October25-AOTM.pdf",
+      "url": "https://bhi.co.uk/wp-content/uploads/2025/12/10-HJ-October25-AOTM.pdf",
+      "title": "Calendar and Zodiac Graduations on the Antikythera Mechanism: A New Assessment",
+      "type": "journal-article",
+      "reporter_role": "Malin and Dickens; investigators remeasuring source imagery",
+      "published": "2025-10",
+      "accessed": "2026-12-22",
+      "scope_read": "Data, measurement, Table 2, discussion and conclusion",
+      "access_limit": "Same artefact and some original images; possible distortion, damage or viewing angle were proposed but not established. No independent proof of which image is correct, nor verification of data-hosting outcome.",
+      "evidence_chain": "antikythera-calendar-fragment-budiselic-2021",
+      "related_ids": [
+        "S20261222T2300Z-S01",
+        "S20261222T2300Z-S02",
+        "S20261222T2300Z-S03",
+        "S20261222T2300Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T2300Z-O01",
+      "source_id": "S20261222T2300Z-S01",
+      "locator": "Prepress version: methodology, Tables 3–4, study limitations, conclusion and author contributions",
+      "evidence_kind": "research-report",
+      "observation": "The authors describe testing multiple physical markers before using 81 surviving holes, with exploratory measurement prompting a corrected image stack. Their analysis favored a shorter calendar than the conventionally assumed 365 days; they shared measurements and noted the work needed to derive usable images from raw scans.",
+      "interpretation": "A practical reconstruction problem can expose an inherited assumption and lead to an independently testable question. Public coordinate data permit new statistical inquiries without a new scan.",
+      "limits": "Less than a quarter of the ring survives; there is no surviving direct proof of one-to-one registration between holes and engraved marks. Damaged features and costly image preparation limit certainty. Prepress December 2020, print 2021.",
+      "context": "Historical horology, artefact reconstruction and imaging",
+      "regions": [
+        "Greece",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "quantitative"
+      ],
+      "activities": [
+        "question formation",
+        "measurement",
+        "data sharing"
+      ],
+      "methods": [
+        "exploratory measurement",
+        "equivalence testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CT imaging",
+        "Fiji",
+        "Dataverse"
+      ],
+      "signals": [
+        "positive experience",
+        "constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2300Z-O02",
+      "source_id": "S20261222T2300Z-S02",
+      "locator": "Analysis of segment combinations, Tables 3–4, summary and references",
+      "evidence_kind": "reanalysis",
+      "observation": "Reusing the published coordinates, the authors reported several estimates under different segment grouping assumptions; the two-section model gave 352.3 ± 1.5. They stopped merging once they detected a difference between the remaining sets.",
+      "interpretation": "Cross-disciplinary methodological critique narrows some uncertainty while making the treatment of damage a substantive choice.",
+      "limits": "Reuses original measurements, not another ancient object or an independent data collection; model assumptions govern the precision; it does not establish historical use.",
+      "context": "Historical horology and astronomy",
+      "regions": [
+        "United Kingdom",
+        "Greece"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "quantitative"
+      ],
+      "activities": [
+        "secondary analysis",
+        "model comparison"
+      ],
+      "methods": [
+        "statistical fitting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2300Z-O03",
+      "source_id": "S20261222T2300Z-S03",
+      "locator": "Reduced-dataset comparison, Tables 2–3, conclusions and model limitations",
+      "evidence_kind": "reanalysis",
+      "observation": "Using the original dataset in a probabilistic analysis, the full sample favored 355 over other single counts, whereas a trimmed version favored 354. Both disfavored 365 under the stated assumptions; the authors explicitly could not establish one exact integer.",
+      "interpretation": "More advanced statistical treatment and alternative inclusion rules can improve evidentiary resolution without uniquely identifying an answer.",
+      "limits": "Related coordinates and shared object; estimates are conditional on model and selection assumptions, not independent evidence of calendar use.",
+      "context": "Historical horology, transfer of statistical expertise",
+      "regions": [
+        "United Kingdom",
+        "Greece"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "quantitative"
+      ],
+      "activities": [
+        "secondary analysis",
+        "sensitivity check"
+      ],
+      "methods": [
+        "Bayesian inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2300Z-O04",
+      "source_id": "S20261222T2300Z-S04",
+      "locator": "Introduction/questions, Tables 1–2, conclusion",
+      "evidence_kind": "reanalysis",
+      "observation": "The analysis explicitly investigated sensitivity to fitting orientation, analyst-supplied starting assumptions, dependent observations and sample size. Several models continued to favor a shorter year, but some uncertainty intervals included 365; the most cautious single-piece large-sample interval was 351–366.",
+      "interpretation": "A productive methodological challenge can reduce the strength of rejection even while broadly agreeing with the earlier conclusion.",
+      "limits": "Same 81 measurements, subset selection and statistical assumptions; no new observation of physical use.",
+      "context": "Statistical critique of horological research",
+      "regions": [
+        "Greece"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "quantitative"
+      ],
+      "activities": [
+        "secondary analysis",
+        "uncertainty appraisal"
+      ],
+      "methods": [
+        "sensitivity analysis",
+        "resampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2300Z-O05",
+      "source_id": "S20261222T2300Z-S05",
+      "locator": "Data, measurement, Table 2, discussion and conclusion",
+      "evidence_kind": "research-report",
+      "observation": "The authors returned to original tomographic and photographic imagery, manually measured marks with Paint, and found unexpectedly divergent estimates of the same markings: calendar counts 354.4 ± 1.0 versus 364.2 ± 4.7. They abandoned combining these modalities and reported the discrepancy unresolved; they said BHI agreed to host measurement files.",
+      "interpretation": "A remeasurement may open an entirely new research question, even when the previous series of analyses seemed to converge. Ordinary software supported the investigation; combining heterogeneous observations can conceal disagreement.",
+      "limits": "Same artefact and some original images; possible distortion, damage or viewing angle were proposed but not established. No independent proof of which image is correct, nor verification of data-hosting outcome.",
+      "context": "Historical horology, original-image measurement",
+      "regions": [
+        "United Kingdom",
+        "Greece"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "quantitative"
+      ],
+      "activities": [
+        "remeasurement",
+        "question reformulation"
+      ],
+      "methods": [
+        "cross-modality comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Microsoft Paint"
+      ],
+      "signals": [
+        "positive experience",
+        "unresolved question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Change the phenomenon as well as the venue: investigate cases where people develop questions through collective agenda-setting or dispute which question is worth asking, beyond prior method-comparison and artefact cases; consult the hourly thematic note before selecting."
+}
