@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0340Z",
+  "scheduled_for": "2026-12-22T03:40:00Z",
+  "recorded_at": "2026-12-22T03:40:31.723Z",
+  "note_path": "rounds/ongoing/2026-12-22/0340Z.md",
+  "status": "evidence",
+  "question": "How do research software workers turn activities hidden under several titles into a recognized career, and what remains unsupported after naming it?",
+  "queries": [
+    "research software engineer role informal researcher recognition university RSE original survey career path 2016 2022 case promotion research questions research software engineers",
+    "research software engineering career paths interviews dual role choosing methods 2024 survey contributors hidden labor research software engineering research primary",
+    "academic research software engineers study working with researchers co design problem framing RSE qualitative interview",
+    "RSE International survey 2022 formal unofficial title career progression Zenodo 42 27 Alexander Hettrick",
+    "Research Software Engineers Career Entry Points Training Gaps DOI interviews training gaps 2022"
+  ],
+  "screened": [
+    {
+      "candidate": "International RSE Survey results",
+      "reason": "Selected employment section not accessible in the reader; use the independently available US practice survey without importing figures from a newsletter."
+    },
+    {
+      "candidate": "Cosden et al. arXiv record",
+      "reason": "Accessible author version of the same publication, not a second source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0340Z-S01",
+      "key": "url:https://www.software.ac.uk/blog/not-so-brief-history-research-software-engineers",
+      "url": "https://www.software.ac.uk/blog/not-so-brief-history-research-software-engineers",
+      "title": "A not-so-brief history of Research Software Engineers",
+      "type": "practitioner blog",
+      "reporter_role": "Simon Hettrick, participant in the UK RSE organizing effort",
+      "published": "2016-08-17",
+      "accessed": "2026-12-22",
+      "scope_read": "Campaign account: 2012 workshop discussion and subsequent role naming",
+      "access_limit": "Founder perspective; not a controlled comparison of employment conditions or a complete universal history.",
+      "evidence_chain": "hettrick-2016-rse-history",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0340Z-S02",
+      "key": "doi:10.1109/mcse.2023.3258630",
+      "url": "https://doi.org/10.1109/mcse.2023.3258630",
+      "title": "Research Software Engineers: Career Entry Points and Training Gaps",
+      "type": "journal article",
+      "reporter_role": "Ian A. Cosden, Kenton McHenry and Daniel S. Katz, research software group leaders",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Author manuscript Career Entry Points and Proposed Activities; publication citation",
+      "access_limit": "Classification and proposals draw on group leaders' experience, not a population survey or an evaluation of courses.",
+      "evidence_chain": "cosden-mchenry-katz-rse-entry",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0340Z-S03",
+      "key": "doi:10.7717/peerj-cs.963",
+      "url": "https://doi.org/10.7717/peerj-cs.963",
+      "title": "A survey of the state of the practice for research software in the United States",
+      "type": "journal article",
+      "reporter_role": "Jeffrey C. Carver and coauthors, research software practice researchers",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Author paper: lifecycle funding, career paths, and stated perceptions",
+      "access_limit": "Perceptions, not actual promotion; self-selected respondents, differently sized groups and multiple titles permitted.",
+      "evidence_chain": "carver-2022-us-research-software",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0340Z-S04",
+      "key": "url:https://www.software.ac.uk/blog/role-r-community-research-software-engineering-movement",
+      "url": "https://www.software.ac.uk/blog/role-r-community-research-software-engineering-movement",
+      "title": "The role of the R community in the Research Software Engineering movement",
+      "type": "conference practitioner report",
+      "reporter_role": "Mario Antonioletti, Matt Bannert, Emma Rand, Heidi Seibold, Nicholas Tierney and Heather Turner, workshop organizers and contributors",
+      "published": "2021-09-07",
+      "accessed": "2026-12-22",
+      "scope_read": "Primary breakout summary: staffing, daily activities and career discussions",
+      "access_limit": "Self-selected conference group of around 30; the career ideas were proposals, not measured outcomes.",
+      "evidence_chain": "user-rse-2021-incubator",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0340Z-O01",
+      "source_id": "S20261222T0340Z-S01",
+      "locator": "Campaign account: 2012 workshop discussion and subsequent role naming",
+      "evidence_kind": "organizer account",
+      "observation": "The organizer recounts that people already doing software development for research lacked a common job identity and recognizable progression. Naming the role brought a dispersed group together and made it possible to press for dedicated positions.",
+      "interpretation": "The novelty of a job title and the novelty of the work it represents should be documented separately.",
+      "limits": "Founder perspective; not a controlled comparison of employment conditions or a complete universal history.",
+      "context": "Early UK professional organizing",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner history"
+      ],
+      "activities": [
+        "defining research roles",
+        "organizing support"
+      ],
+      "methods": [
+        "first-person account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0340Z-O02",
+      "source_id": "S20261222T0340Z-S02",
+      "locator": "Author manuscript Career Entry Points and Proposed Activities; publication citation",
+      "evidence_kind": "practice-based classification",
+      "observation": "The authors describe pathways from domain research, computer science and professional software work. They associate different training needs with these routes rather than treating one route as the requisite preparation, and illustrate growth of groups they helped lead.",
+      "interpretation": "Two researchers with the same nominal role may need different forms of apprenticeship and context; a formal job label cannot substitute for assessing how people learned to work in research.",
+      "limits": "Classification and proposals draw on group leaders' experience, not a population survey or an evaluation of courses.",
+      "context": "Research software career formation and support",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based analysis"
+      ],
+      "activities": [
+        "training",
+        "staffing",
+        "defining research roles"
+      ],
+      "methods": [
+        "comparative reasoning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0340Z-O03",
+      "source_id": "S20261222T0340Z-S03",
+      "locator": "Author paper: lifecycle funding, career paths, and stated perceptions",
+      "evidence_kind": "survey evidence",
+      "observation": "The survey reports many job titles for people who develop research software. Among respondents primarily calling themselves researchers or a combination of researcher and developer, 153 of 724 perceived opportunity for advancement for full-time software developers, versus 24 of 57 respondents describing themselves primarily as developers. Maintenance funding was also rated less adequate than funding for development or reuse.",
+      "interpretation": "A distinct professional identity may bring a clearer path for some, but the productivity and staffing problem extends beyond people whose job title names the work.",
+      "limits": "Perceptions, not actual promotion; self-selected respondents, differently sized groups and multiple titles permitted.",
+      "context": "Research software practice and staffing in US institutions",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey",
+        "observational"
+      ],
+      "activities": [
+        "staffing",
+        "maintaining research methods"
+      ],
+      "methods": [
+        "survey comparisons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0340Z-O04",
+      "source_id": "S20261222T0340Z-S04",
+      "locator": "Primary breakout summary: staffing, daily activities and career discussions",
+      "evidence_kind": "first-person conference report",
+      "observation": "Participants with and without a formal RSE title described work such as designing analytical templates, building packages or checks and writing documentation for others. A career breakout sought recognition for maintenance as well as for new software.",
+      "interpretation": "Domain-sensitive method support is not always visible in institution-provided role labels. The account documents a concern about recognizing maintenance rather than proof of a hiring solution.",
+      "limits": "Self-selected conference group of around 30; the career ideas were proposals, not measured outcomes.",
+      "context": "International community of R users and research software workers",
+      "regions": [
+        "multiple countries"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional community inquiry"
+      ],
+      "activities": [
+        "maintaining analysis",
+        "co-designing research tools",
+        "career recognition"
+      ],
+      "methods": [
+        "conference breakouts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "templates"
+      ],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a firsthand non-software example of professionalizing an invisible research activity, such as a study coordinator or field technician, and look for actual advancement records rather than just satisfaction."
+}
