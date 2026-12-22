@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0520Z",
+  "scheduled_for": "2026-12-22T05:20:00Z",
+  "recorded_at": "2026-12-22T05:20:48.245Z",
+  "note_path": "rounds/ongoing/2026-12-22/0520Z.md",
+  "status": "evidence",
+  "question": "After a simulated interaction, what makes learners reflect on something they might otherwise miss, and what later evidence would show that they learned from it?",
+  "queries": [
+    "negotiation journal Harvard mediation practice field reports articles public browse special issue",
+    "site:direct.mit.edu/ngtn negotiation journal negotiation learning training simulation classroom reflection study observers student bargaining surprise",
+    "site:direct.mit.edu/ngtn negotiation journal \"debrief\" students study exercises conflict pedagogy observer",
+    "Dinnar 2025 negotiation AI coach debrief negotiation journal private qualitative findings reflection simulation evaluation",
+    "negotiation learning analogical encoding Gentner Loewenstein Thompson comparing cases negotiation experiment transfer full text",
+    "negotiation debrief private reflection peer discussion experiment written reflection no improvement negotiation students training",
+    "\"Dinnar\" \"debrief\" \"coach\" 2025 negotiation AI pilot follow up paper Harborco"
+  ],
+  "screened": [
+    {
+      "candidate": "Susskind’s overview of instruction choices",
+      "url": "https://doi.org/10.1162/ngtn.a.70",
+      "reason": "Starting lead from the journal; it cites the pilot and should not be counted as independent confirmation of it."
+    },
+    {
+      "candidate": "Earlier individual analogical training",
+      "url": "https://doi.org/10.3758/bf03212967",
+      "reason": "The team-study table reuses some data from earlier reports; not treated as a second confirmation in this slot."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0520Z-S01",
+      "key": "doi:10.21428/e4baedd9.9070dfe7",
+      "url": "https://doi.org/10.21428/e4baedd9.9070dfe7",
+      "title": "Negotiation Coaching Bots: Using GenAI to Improve Human-to-Human Interactions in Multiparty Negotiation Instruction",
+      "type": "institutional research report",
+      "reporter_role": "Lawrence Susskind and Samuel Dinnar; course instructors and study authors",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Public release 3, §§2–3: exercise sequence, summaries, surveys and limitations.",
+      "access_limit": "Two graduate classes and no control group. Student perceptions and instructor impressions do not isolate the effect of the tool on subsequent performance, or perceptions of confidentiality.",
+      "evidence_chain": "mit-negotiation-coaching-debrief",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0520Z-S02",
+      "key": "url:https://cte.ku.edu/harrison/2019",
+      "url": "https://cte.ku.edu/harrison/2019",
+      "title": "Learning through Cycles of Preparation, Simulation, and Reflection",
+      "type": "practitioner account",
+      "reporter_role": "Jennifer Harrison; instructor documenting a course redesign",
+      "published": "2019",
+      "accessed": "2026-12-22",
+      "scope_read": "Teaching portfolio: implementation, assessment, selected reflections and feedback.",
+      "access_limit": "Course grades and instructor-selected vignettes are not independently evaluated later workplace behavior. The account does not test the effect of changing one component alone.",
+      "evidence_chain": "kansas-negotiation-reflection-cycles",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0520Z-S03",
+      "key": "url:https://essay.utwente.nl/essays/104884",
+      "url": "https://essay.utwente.nl/essays/104884",
+      "title": "Scaffolded Video Reflection: The Effectiveness of Video Recordings as a Reflection Tool for Integrative and Distributive Negotiation Skills Development",
+      "type": "master's thesis",
+      "reporter_role": "N. S. Arends; study author",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Institutional abstract and linked full text, research design and discussion of limitations.",
+      "access_limit": "Four students in the control group and both rounds in one session. No significant effect in a small test does not show no effect or establish long-term transfer.",
+      "evidence_chain": "twente-negotiation-video-reflection",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0520Z-S04",
+      "key": "doi:10.5465/amle.2003.9901663",
+      "url": "https://doi.org/10.5465/amle.2003.9901663",
+      "title": "Analogical Learning in Negotiation Teams: Comparing Cases Promotes Learning and Transfer",
+      "type": "journal article",
+      "reporter_role": "Jeffrey Loewenstein, Leigh Thompson and Dedre Gentner; study researchers",
+      "published": "2003",
+      "accessed": "2026-12-22",
+      "scope_read": "Author-hosted full text, method, table 1 and discussion.",
+      "access_limit": "Controlled training task built around one opportunity to use a specific agreement form; not a field trial or a comparison of debrief formats. Some tabulated solo-training data derive from earlier studies and are not independent replications.",
+      "evidence_chain": "loewenstein-analogical-team-negotiation-2003",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0520Z-O01",
+      "source_id": "S20261222T0520Z-S01",
+      "locator": "Public release 3, §§2–3: exercise sequence, summaries, surveys and limitations.",
+      "evidence_kind": "reported experience",
+      "observation": "After simulated negotiations, students held individual conversations before an instructor-led group debrief. The teaching platform made summaries of individual debriefs available to instructors, and some respondents wanted more critical feedback even while describing the structured reflection as useful.",
+      "interpretation": "An individually conducted debrief does not necessarily mean a confidential one. Whether the learner is examining an error or writing for a second audience is a separate design choice from the choice of tool.",
+      "limits": "Two graduate classes and no control group. Student perceptions and instructor impressions do not isolate the effect of the tool on subsequent performance, or perceptions of confidentiality.",
+      "context": "Classroom reflection after a role-play",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory"
+      ],
+      "activities": [
+        "reflection",
+        "documenting mistakes"
+      ],
+      "methods": [
+        "individual debrief before group discussion",
+        "self-assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0520Z-O02",
+      "source_id": "S20261222T0520Z-S02",
+      "locator": "Teaching portfolio: implementation, assessment, selected reflections and feedback.",
+      "evidence_kind": "reported experience",
+      "observation": "Each week students used brief written preparation and reflection, then contributed to a classroom discussion. The instructor shifted from supplying all prompts to inviting students to generate their own, and the final task was an annotated preparation template built from earlier reflections. Selected examples ranged from describing events to reasoning through what to change.",
+      "interpretation": "A simple writing routine can help learners treat their own recent performance as a case to investigate, and the gradual transfer of question ownership may matter independently of any technology.",
+      "limits": "Course grades and instructor-selected vignettes are not independently evaluated later workplace behavior. The account does not test the effect of changing one component alone.",
+      "context": "Elective business-law negotiation course",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "educational case study"
+      ],
+      "activities": [
+        "formulating self-directed questions"
+      ],
+      "methods": [
+        "iterative simulation",
+        "short written reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0520Z-O03",
+      "source_id": "S20261222T0520Z-S03",
+      "locator": "Institutional abstract and linked full text, research design and discussion of limitations.",
+      "evidence_kind": "observed result",
+      "observation": "Sixteen students in two rounds reflected with or without video. The author reports differences in perceived strategy and examples of increased awareness of verbal and non-verbal behavior, but no statistically significant effect on the joint outcome measure.",
+      "interpretation": "Being able to notice and describe a behavior afterward does not demonstrate a better joint negotiation. Each may be a valid purpose requiring its own check.",
+      "limits": "Four students in the control group and both rounds in one session. No significant effect in a small test does not show no effect or establish long-term transfer.",
+      "context": "University negotiation exercise",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative experiment"
+      ],
+      "activities": [
+        "examining own practice"
+      ],
+      "methods": [
+        "video reflection",
+        "reflection prompts",
+        "joint outcome comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0520Z-O04",
+      "source_id": "S20261222T0520Z-S04",
+      "locator": "Author-hosted full text, method, table 1 and discussion.",
+      "evidence_kind": "observed result",
+      "observation": "The researchers asked trainees to compare two cases or analyze the same cases separately. In a subsequent face-to-face simulation, 24 of 60 negotiations under comparison training versus 8 of 37 under separate-case training produced contingent agreements; the head-to-head association was marginal (p=.06). The paper reports a reliable across-group comparison including a no-training baseline.",
+      "interpretation": "A deliberately paired contrast can surface a structure two examples do not independently reveal. This tests one form of carrying insight into a novel simulated problem, rather than asking whether learners felt more prepared.",
+      "limits": "Controlled training task built around one opportunity to use a specific agreement form; not a field trial or a comparison of debrief formats. Some tabulated solo-training data derive from earlier studies and are not independent replications.",
+      "context": "Business and management training",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative experiment"
+      ],
+      "activities": [
+        "abstracting a principle from multiple cases"
+      ],
+      "methods": [
+        "case comparison",
+        "transfer task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find a practitioner follow-up where someone uses a self-written reflection question months later in actual work, or an account of choosing not to write a failure down because of an audience."
+}
