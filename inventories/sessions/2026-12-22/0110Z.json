@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0110Z",
+  "scheduled_for": "2026-12-22T01:10:00Z",
+  "recorded_at": "2026-12-22T01:12:18.333Z",
+  "note_path": "rounds/ongoing/2026-12-22/0110Z.md",
+  "status": "evidence",
+  "question": "When does an instrument's unwanted noise become a worthwhile research signal, and what lets researchers tell a real new question from a misleading coincidence?",
+  "queries": [
+    "citizen seismology unexpected observations first questions parking noise covid seismic school raspberry shake study failed deployment crowdsourced ground motion original",
+    "earthquake citizen science did you feel it internet intensity false positive unexpected offshore no responses research original seismology",
+    "global quieting high-frequency seismic noise covid Lecocq primary Science 50 percent reductions 2020 DOI",
+    "seismic noise research football crowds celebration seismic low cost unplanned observation study Barcelona football seismic crowd recurring original paper Diaz",
+    "Jordi Diaz Barcelona football goals seismic 2017 urban seismology paper football 10.1038"
+  ],
+  "screened": [
+    {
+      "candidate": "USGS Did You Feel It survey papers and FAQ",
+      "reason": "Useful contrast on reporting behavior, but different from the physical-noise source and not counted in this session."
+    },
+    {
+      "candidate": "USGS, Bristol and TU Delft records for the global quieting paper",
+      "reason": "Same work, count once."
+    },
+    {
+      "candidate": "EGU conference and news accounts of Barcelona football signals",
+      "reason": "Related accounts of the same team's observations; journal paper counted instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0110Z-S01",
+      "key": "doi:10.5194/se-12-725-2021",
+      "url": "https://doi.org/10.5194/se-12-725-2021",
+      "title": "Seismic monitoring of urban activity in Barcelona during the COVID-19 lockdown",
+      "type": "paper",
+      "reporter_role": "Jordi Díaz, Mario Ruiz and José Antonio Jara, urban seismology researchers",
+      "published": "2021-03-26",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher full text: deployment purpose, site comparisons and discussion",
+      "access_limit": null,
+      "evidence_chain": "diaz-barcelona-sanims-urban-quiet-2021",
+      "related_ids": [
+        "S20261222T0110Z-S02",
+        "S20261222T0110Z-S04"
+      ]
+    },
+    {
+      "id": "S20261222T0110Z-S02",
+      "key": "doi:10.1126/science.abd2438",
+      "url": "https://doi.org/10.1126/science.abd2438",
+      "title": "Global quieting of high-frequency seismic noise due to COVID-19 pandemic lockdown measures",
+      "type": "paper",
+      "reporter_role": "Thomas Lecocq and international seismology contributors",
+      "published": "2020-07-23",
+      "accessed": "2026-12-22",
+      "scope_read": "USGS participant-affiliated record and author abstract, with repository metadata cross-check",
+      "access_limit": "Full text download not available from TU Delft in this pass",
+      "evidence_chain": "lecocq-global-seismic-quiet-2020",
+      "related_ids": [
+        "S20261222T0110Z-S03",
+        "S20261222T0110Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0110Z-S03",
+      "key": "url:https://raspberryshake.org/news/lessons-from-covid-19-lockdown-with-raspberry-shakes/",
+      "url": "https://raspberryshake.org/news/lessons-from-covid-19-lockdown-with-raspberry-shakes/",
+      "title": "Lessons from COVID-19 Lockdowns with Raspberry Shakes",
+      "type": "practitioner account",
+      "reporter_role": "Alan Kafka, Weston Observatory scientist and teacher",
+      "published": "2021-01-18",
+      "accessed": "2026-12-22",
+      "scope_read": "Full practitioner article: during-course use of live measurements, station-siting discussion and figures",
+      "access_limit": "Hosted by instrument vendor; author participated in wider research",
+      "evidence_chain": "lecocq-global-seismic-quiet-2020",
+      "related_ids": [
+        "S20261222T0110Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0110Z-S04",
+      "key": "doi:10.1038/s41598-017-15499-y",
+      "url": "https://doi.org/10.1038/s41598-017-15499-y",
+      "title": "Urban Seismology: on the origin of earth vibrations within a city",
+      "type": "paper",
+      "reporter_role": "Jordi Díaz and colleagues, seismology researchers",
+      "published": "2017-11-10",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher bibliographic record and accessible PMC article excerpts on multiple source examples",
+      "access_limit": "Full publisher article unavailable in current reader; bounded to indexed primary full-text sections",
+      "evidence_chain": "diaz-barcelona-urban-vibration-sources-2017",
+      "related_ids": [
+        "S20261222T0110Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0110Z-O01",
+      "source_id": "S20261222T0110Z-S01",
+      "locator": "Introduction and site-level results",
+      "evidence_kind": "measured opportunistic study",
+      "observation": "A pre-existing network, deployed for imaging research and student engagement, supplied records for a new city activity question when restrictions changed activity. Up to 19 stations included many at schools. Sites with strong nearby construction or industrial sources did not clearly follow the same patterns as the broader activity indicators.",
+      "interpretation": "The opportunity depended on recording before a rare perturbation; repurposing the instruments worked only for particular locations and questions.",
+      "limits": "No attempt to measure individuals or directly equate signal amplitude and headcount. A local anomaly can represent a proximate source rather than city-wide change.",
+      "context": "Urban geophysics network and school participation",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field measurement",
+        "opportunistic research"
+      ],
+      "activities": [
+        "network design",
+        "repurposing measurements",
+        "case comparison"
+      ],
+      "methods": [
+        "seismic recording",
+        "indicator comparison"
+      ],
+      "frameworks_or_combinations": [
+        "school network plus external mobility indicators"
+      ],
+      "tools": [
+        "Raspberry Shake",
+        "research seismographs"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0110Z-O02",
+      "source_id": "S20261222T0110Z-S02",
+      "locator": "Abstract: duration, maximum change and mobility comparison",
+      "evidence_kind": "measured opportunistic study",
+      "observation": "The authors reported a months-long reduction in measured seismic noise of up to 50% in the pandemic period and correlation with independent indicators of activity. They propose quieter backgrounds as a chance to observe geophysical signals that human activity normally masks.",
+      "interpretation": "The same unusual quiet interval can make human activity a question in its own right and open a different question about smaller geophysical signals. The latter is not automatically established at each site.",
+      "limits": "Up to 50% is not a station average; correlation does not establish uniform attribution or accuracy for estimating movement. This record does not verify every proposed new detection.",
+      "context": "International coordination of existing seismic measurements",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field measurement",
+        "opportunistic research"
+      ],
+      "activities": [
+        "cross-network pooling",
+        "changing research question"
+      ],
+      "methods": [
+        "seismic recording",
+        "mobility correlation"
+      ],
+      "frameworks_or_combinations": [
+        "distributed professional and citizen networks"
+      ],
+      "tools": [
+        "seismographs"
+      ],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0110Z-O03",
+      "source_id": "S20261222T0110Z-S03",
+      "locator": "Noisy citizen sites and Figure 5",
+      "evidence_kind": "reported practice",
+      "observation": "Kafka contrasts the norm of siting earthquake research instruments away from human vibration with citizen instruments installed where people are. A middle school instrument showed different daily patterns before and after the school's closure; the research observation also became material for a remote class.",
+      "interpretation": "Less-than-ideal placement for one inquiry can make another feasible. A locally observable surprise can motivate learning and wider reporting without indicating instrument failure.",
+      "limits": "First-person account on a vendor site; four school recording days illustrate one context, not a causal estimate or a formal study of student learning.",
+      "context": "Citizen seismology near everyday activity and teaching",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field measurement",
+        "practice account"
+      ],
+      "activities": [
+        "siting",
+        "noticing",
+        "teaching"
+      ],
+      "methods": [
+        "before-after observation",
+        "seismograms"
+      ],
+      "frameworks_or_combinations": [
+        "citizen instruments plus research and teaching community"
+      ],
+      "tools": [
+        "Raspberry Shake"
+      ],
+      "signals": [
+        "positive experience",
+        "workaround"
+      ],
+      "technology_maturity": "in use",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0110Z-O04",
+      "source_id": "S20261222T0110Z-S04",
+      "locator": "Football and music source cases, Figure 7",
+      "evidence_kind": "measured comparison",
+      "observation": "Barcelona researchers compared records from crowd reactions at a match with other urban signals. Several peaks coincided with goals, and the band overlapped signals they had already observed during music events.",
+      "interpretation": "Unexpected local signatures can become identifiable by aligning recordings with event context, but their frequency band alone need not uniquely identify the source.",
+      "limits": "Examples from one area and chosen events; no general classifier performance or census of uncatalogued signals. Predates, and is not validation of, the later Barcelona lockdown analysis.",
+      "context": "Urban vibration source research",
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field measurement",
+        "exploratory research"
+      ],
+      "activities": [
+        "anomaly attribution",
+        "source comparison"
+      ],
+      "methods": [
+        "seismograms",
+        "event alignment"
+      ],
+      "frameworks_or_combinations": [
+        "signal patterns plus local context"
+      ],
+      "tools": [
+        "research seismograph"
+      ],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a case where background variation later still could not be separated from an unexpected phenomenon, and the researchers kept the observation as an unresolved lead or abandoned the proposed inference rather than publishing an attributed effect."
+}
