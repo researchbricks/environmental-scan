@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0120Z",
+  "scheduled_for": "2026-12-22T01:20:00Z",
+  "recorded_at": "2026-12-22T01:20:37.700Z",
+  "note_path": "rounds/ongoing/2026-12-22/0120Z.md",
+  "status": "evidence",
+  "question": "When does an unexciting or inconclusive result become an abandoned write-up, and what arrangements make it worth sharing anyway?",
+  "queries": [
+    "site:journal.trialanderror.org research failure articles case qualitative replication research data",
+    "site:cos.io blog research methods early career reflections",
+    "site:researchpracticelibrary.org articles community research",
+    "site:journal.trialanderror.org null results article social psychology data collection lessons failed experiment reflection",
+    "unpublished null results social science field experiments time publication Franco Malhotra Simonovits registered reports null results Scheel empirical",
+    "Scheel 2021 excess positive results comparing registered reports standard psychology 96 44 DOI author full paper"
+  ],
+  "screened": [
+    {
+      "candidate": "BITSS instructional overview and Stanford write-up of the Franco study",
+      "reason": "Useful routes to the source, not independent observations of the cohort."
+    },
+    {
+      "candidate": "Center for Open Science self-paced courses",
+      "reason": "A training offer is not an observed study-reporting outcome."
+    },
+    {
+      "candidate": "Early or alternate Scheel manuscripts",
+      "reason": "Same empirical comparison as the published report."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0120Z-S01",
+      "key": "doi:10.36850/ed1",
+      "url": "https://doi.org/10.36850/ed1",
+      "title": "Science Fails. Let’s Publish",
+      "type": "editorial",
+      "reporter_role": "Sean Devine and colleagues, founding editors of the Journal of Trial & Error",
+      "published": "2020-12-02",
+      "accessed": "2026-12-22",
+      "scope_read": "First-issue editorial, including empirical article/reflection workflow and funding account",
+      "access_limit": null,
+      "evidence_chain": "jote-founding-publication-process-2020",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0120Z-S02",
+      "key": "doi:10.1126/science.1255484",
+      "url": "https://doi.org/10.1126/science.1255484",
+      "title": "Publication bias in the social sciences: Unlocking the file drawer",
+      "type": "paper",
+      "reporter_role": "Annie Franco, Neil Malhotra and Gabor Simonovits, metascience researchers",
+      "published": "2014-08-28",
+      "accessed": "2026-12-22",
+      "scope_read": "Original indexed abstract, full manuscript methods and co-author institutional account",
+      "access_limit": null,
+      "evidence_chain": "tess-survey-experiment-file-drawer",
+      "related_ids": [
+        "S20261222T0120Z-S03"
+      ]
+    },
+    {
+      "id": "S20261222T0120Z-S03",
+      "key": "doi:10.1073/pnas.2426937122",
+      "url": "https://doi.org/10.1073/pnas.2426937122",
+      "title": "The file drawer problem in social science survey experiments",
+      "type": "paper",
+      "reporter_role": "Philip Moniz, James Druckman and Jeremy Freese, metascience researchers",
+      "published": "2025-03-19",
+      "accessed": "2026-12-22",
+      "scope_read": "Full author paper in PMC: application cohort, Table 1 and limitations",
+      "access_limit": null,
+      "evidence_chain": "tess-survey-experiment-file-drawer",
+      "related_ids": [
+        "S20261222T0120Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0120Z-S04",
+      "key": "doi:10.1177/25152459211007467",
+      "url": "https://doi.org/10.1177/25152459211007467",
+      "title": "An Excess of Positive Results: Comparing the Standard Psychology Literature With Registered Reports",
+      "type": "paper",
+      "reporter_role": "Anne M. Scheel, Mitchell R. M. J. Schijen and Daniël Lakens, metascience researchers",
+      "published": "2021-04-16",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher and university-hosted full paper: sampling, coding and caveats",
+      "access_limit": null,
+      "evidence_chain": "scheel-registered-reports-positive-findings-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0120Z-S05",
+      "key": "doi:10.1017/pan.2021.51",
+      "url": "https://doi.org/10.1017/pan.2021.51",
+      "title": "Learning from Null Effects: A Bottom-Up Approach",
+      "type": "paper",
+      "reporter_role": "Ala’ Alrababa’h and colleagues, experimental research team",
+      "published": "2022-04-21",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher full text: registry follow-up, evidence limits and demonstration on two of their own studies",
+      "access_limit": null,
+      "evidence_chain": "alrababah-bottom-up-null-effects-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0120Z-O01",
+      "source_id": "S20261222T0120Z-S01",
+      "locator": "How do we publish? and Fees and Funding",
+      "evidence_kind": "documented practice design",
+      "observation": "The first issue invited null, unexpected and mixed empirical results, and described pairing empirical articles with expert reflections and publishing review dialogue as citable outputs. The editors identify institutional backing and sustained student labor as enablers of free publication.",
+      "interpretation": "An outlet can change what counts as a publishable contribution, not merely make standard papers cheaper to host. Recognition and editing still cost effort.",
+      "limits": "Editorial from its founders and historical release, not evidence of present-day acceptance practice, bias reduction or researcher uptake.",
+      "context": "Experimental publishing and research culture",
+      "regions": [
+        "Netherlands",
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "publishing practice"
+      ],
+      "activities": [
+        "reporting failure",
+        "editorial design"
+      ],
+      "methods": [
+        "published reflection",
+        "editorial process"
+      ],
+      "frameworks_or_combinations": [
+        "peer-review dialogue plus empirical report"
+      ],
+      "tools": [
+        "PubPub",
+        "DOIs"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0120Z-O02",
+      "source_id": "S20261222T0120Z-S02",
+      "locator": "Abstract and classification of write-up vs publication",
+      "evidence_kind": "measured association",
+      "observation": "Among 221 conducted studies in an established survey experiment programme, strong results were about 40 percentage points more likely to be published and 60 points more likely to be written up than null results. The authors locate much of the loss before submission.",
+      "interpretation": "Availability is selected partly by a researcher's decision to finish or submit, not just by a journal's willingness to accept the result.",
+      "limits": "Selected, vetted TESS frame and outcome labels partly based on investigators' assessments; does not establish all motives or generalize to every design. Do not equate null results with proof of no effect.",
+      "context": "Social-science survey experiment pipeline",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "survey experiments"
+      ],
+      "activities": [
+        "write-up",
+        "submission",
+        "outcome tracking"
+      ],
+      "methods": [
+        "cohort tracing",
+        "researcher follow-up"
+      ],
+      "frameworks_or_combinations": [
+        "known study denominator plus publication search"
+      ],
+      "tools": [],
+      "signals": [
+        "abandonment",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0120Z-O03",
+      "source_id": "S20261222T0120Z-S03",
+      "locator": "Methods and Table 1",
+      "evidence_kind": "measured comparison",
+      "observation": "In a later TESS applicant cohort the authors also surveyed rejected applicants who collected data elsewhere. The published-result gap persisted (30 percentage points in TESS and about 21 among the latter). Lower write-up was evident in both; papers submitted but not yet published had unknown eventual outcomes.",
+      "interpretation": "A new cohort and additional recruitment frame make it possible to distinguish attenuation from disappearance, and add cases absent from the accepted-study frame.",
+      "limits": "The authors report a smaller gap than earlier, but time-period differences cannot identify open-science norms as the cause. The rejected-and-persevering sample does not describe rejected applicants who never collected data.",
+      "context": "Later cohort of TESS applicant survey experiments",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "survey experiments"
+      ],
+      "activities": [
+        "write-up",
+        "submission",
+        "cohort comparison"
+      ],
+      "methods": [
+        "follow-up survey",
+        "stage-specific comparison"
+      ],
+      "frameworks_or_combinations": [
+        "parallel application cohorts"
+      ],
+      "tools": [],
+      "signals": [
+        "concern",
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0120Z-O04",
+      "source_id": "S20261222T0120Z-S04",
+      "locator": "Methods and Results: first hypothesis",
+      "evidence_kind": "measured association",
+      "observation": "In a comparison of 152 standard psychology reports and 71 published registered reports, the first hypothesis was classified positive in about 96% and 44% respectively. The standard sample used a phrase search, and the coding focused on authors' stated conclusions.",
+      "interpretation": "A process that reviews research design before results can coexist with more published unsupported hypotheses; the comparison does not isolate a causal journal-format effect.",
+      "limits": "Nonrandomized article samples and selection criteria; endpoint is the first stated hypothesis and author conclusion, not an audit of every analysis or a count of suppressed reports.",
+      "context": "Psychology publications across two peer-review formats",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "publication research"
+      ],
+      "activities": [
+        "format comparison",
+        "coding"
+      ],
+      "methods": [
+        "article sampling",
+        "content coding"
+      ],
+      "frameworks_or_combinations": [
+        "registered versus standard report"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0120Z-O05",
+      "source_id": "S20261222T0120Z-S05",
+      "locator": "Section 1, Figure 1 and template examples",
+      "evidence_kind": "documented study and tested workflow",
+      "observation": "Of 75 selected registered studies, the authors found no visible paper for 40 at their cutoff. The authors distinguish unfinished from potentially unpublished work. They demonstrated a short reporting template with results from two of their own studies rather than waiting for full standalone papers.",
+      "interpretation": "A concise, attributable non-result can support cumulative inquiry without requiring a new branded journal or treating a missing report as a failed test.",
+      "limits": "Registry sample targeted one literature; unfinished and unreported were not separated for all 40. Two demonstrations do not establish adoption by other labs or later reader use.",
+      "context": "Experimental social-science reporting norms",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "method development"
+      ],
+      "activities": [
+        "registry follow-up",
+        "documenting unsupported results"
+      ],
+      "methods": [
+        "registry matching",
+        "template demonstration"
+      ],
+      "frameworks_or_combinations": [
+        "registration plus concise result reporting"
+      ],
+      "tools": [
+        "AEA Registry"
+      ],
+      "signals": [
+        "existing solution",
+        "unmet need"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find labs that actually changed what they measure or fund next after discovering a compact record of another team's null or inconclusive work, and cases where an underpowered null was deliberately treated as insufficient to change plans."
+}
