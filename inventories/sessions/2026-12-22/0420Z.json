@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0420Z",
+  "scheduled_for": "2026-12-22T04:20:00Z",
+  "recorded_at": "2026-12-22T04:20:20.302Z",
+  "note_path": "rounds/ongoing/2026-12-22/0420Z.md",
+  "status": "evidence",
+  "question": "How do survey researchers choose among legitimate but different definitions of disability, and what is lost if the resulting groups are treated as interchangeable?",
+  "queries": [
+    "disability measurement functional limitations self-identification Washington Group disability survey compared different identification primary study prevalence overlap",
+    "research participatory disability data survey question wording disability identity versus functional limitations cognitive interview primary multiple countries Washington Group",
+    "Washington Group short set functional difficulty impairment comparison Cameroon India self report clinical survey data 10.1371 missing measure disability primary",
+    "Disability measurement national survey question census Canada New Zealand indigenous cultural cognitive interviews Washington Group qualitative primary",
+    "Measuring disability an agreement study between two disability measures Canterbury 32972900 DOI author",
+    "A comparative analysis of self-identification and functional measures of disability 41238502 DOI author"
+  ],
+  "screened": [
+    {
+      "candidate": "Later WASH studies using the Cameroon/India sample",
+      "reason": "Overlapping field studies with different substantive outcomes; reserved rather than counted as independent evidence here."
+    },
+    {
+      "candidate": "PMC and publisher copies of the same disability articles",
+      "reason": "Retain one identifier per paper."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0420Z-S01",
+      "key": "doi:10.1016/j.dhjo.2025.101980",
+      "url": "https://doi.org/10.1016/j.dhjo.2025.101980",
+      "title": "A comparative analysis of self-identification and functional measures of disability",
+      "type": "journal article",
+      "reporter_role": "Stephanie Rennane and Zachary A. Morris, survey researchers",
+      "published": "2025-11-06",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher and author abstract: 2023 survey, three measures and overlap",
+      "access_limit": "Cross-sectional self-report; does not establish a definitive benchmark, policy eligibility or the same overlap outside the US.",
+      "evidence_chain": "rennane-morris-disability-2023",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0420Z-S02",
+      "key": "doi:10.1016/j.dhjo.2020.100995",
+      "url": "https://doi.org/10.1016/j.dhjo.2020.100995",
+      "title": "Measuring disability: An agreement study between two disability measures",
+      "type": "journal article",
+      "reporter_role": "John A. Bourke and coauthors, population survey researchers",
+      "published": "2020-09-12",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher and author abstract: Canterbury sampling, two functional thresholds and agreement",
+      "access_limit": "One adult regional survey and chosen question wordings. No conclusion that the largest or smallest percentage is most accurate.",
+      "evidence_chain": "bourke-canterbury-disability-agreement",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0420Z-S03",
+      "key": "doi:10.1371/journal.pone.0164470",
+      "url": "https://doi.org/10.1371/journal.pone.0164470",
+      "title": "Measuring Disability in Population Based Surveys: The Interrelationship between Clinical Impairments and Reported Functional Limitations in Cameroon and India",
+      "type": "journal article",
+      "reporter_role": "Islay Mactaggart and coauthors, field-survey researchers",
+      "published": "2016-10-14",
+      "accessed": "2026-12-22",
+      "scope_read": "Full publisher article: sample, extended questionnaire, clinical screening and cross-tool overlap",
+      "access_limit": "One district per country, measure domains and threshold restricted, some proxy responses; not an estimate of national prevalence or a claim that clinical screening is definitive.",
+      "evidence_chain": "mactaggart-2016-cameroon-india-disability",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0420Z-S04",
+      "key": "url:https://www.washingtongroup-disability.com/resources/frequently-asked-questions/",
+      "url": "https://www.washingtongroup-disability.com/resources/frequently-asked-questions/",
+      "title": "Frequently Asked Questions: Washington Group on Disability Statistics",
+      "type": "instrument developer documentation",
+      "reporter_role": "Washington Group on Disability Statistics, developers of the question sets",
+      "published": null,
+      "accessed": "2026-12-22",
+      "scope_read": "Official FAQ: purpose, proxy report, and analyses of shortened question sets",
+      "access_limit": "Guidance and examples from the instrument's developers; no independent comparison with identity or eligibility measures in this source.",
+      "evidence_chain": "washington-group-disability-faq",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0420Z-O01",
+      "source_id": "S20261222T0420Z-S01",
+      "locator": "Publisher and author abstract: 2023 survey, three measures and overlap",
+      "evidence_kind": "same-sample survey comparison",
+      "observation": "Adding self-identification to the Washington Group Short Set roughly doubled coverage compared with that measure alone, while adding it to the American Community Survey questions increased coverage by about 30%. The groups flagged by both types and by only one differed.",
+      "interpretation": "Identity and function can answer legitimate but different questions. Their overlap, not just their separate totals, matters when designing a survey.",
+      "limits": "Cross-sectional self-report; does not establish a definitive benchmark, policy eligibility or the same overlap outside the US.",
+      "context": "US nationally representative 2023 survey analysis",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey",
+        "measurement comparison"
+      ],
+      "activities": [
+        "choosing a construct",
+        "assessing survey coverage"
+      ],
+      "methods": [
+        "bivariate comparisons",
+        "overlap analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0420Z-O02",
+      "source_id": "S20261222T0420Z-S02",
+      "locator": "Publisher and author abstract: Canterbury sampling, two functional thresholds and agreement",
+      "evidence_kind": "same-sample agreement comparison",
+      "observation": "In 2,807 valid Canterbury survey responses, the binary measure flagged 17.6%, the standard functional threshold flagged 9.1% and the lower threshold 28.7%. Overall agreement between the binary and standard functional threshold was 85.3%, but chance-adjusted kappa was 0.37 and mismatches were asymmetric.",
+      "interpretation": "A high headline agreement percentage can conceal important differences in who is classified; a change in threshold does not merely relabel the same group.",
+      "limits": "One adult regional survey and chosen question wordings. No conclusion that the largest or smallest percentage is most accurate.",
+      "context": "Concurrent measures in Greater Christchurch",
+      "regions": [
+        "New Zealand"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey",
+        "agreement study"
+      ],
+      "activities": [
+        "defining survey categories",
+        "choosing a threshold"
+      ],
+      "methods": [
+        "agreement analysis",
+        "sensitivity comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0420Z-O03",
+      "source_id": "S20261222T0420Z-S03",
+      "locator": "Full publisher article: sample, extended questionnaire, clinical screening and cross-tool overlap",
+      "evidence_kind": "community field-survey comparison",
+      "observation": "In two districts, participants were assessed with functional limitation questions and a distinct impairment or condition screening process. Of those counted by either approach, 33% in Cameroon and 45% in India were counted by both under the study definitions.",
+      "interpretation": "Selecting a tool changes which dimension of lived experience a field survey records. Complementary measures can broaden coverage without being interchangeable.",
+      "limits": "One district per country, measure domains and threshold restricted, some proxy responses; not an estimate of national prevalence or a claim that clinical screening is definitive.",
+      "context": "Concurrent field study using distinct assessment approaches",
+      "regions": [
+        "Cameroon",
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field survey",
+        "measurement comparison"
+      ],
+      "activities": [
+        "combining designs",
+        "checking who is measured"
+      ],
+      "methods": [
+        "community sampling",
+        "overlap analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0420Z-O04",
+      "source_id": "S20261222T0420Z-S04",
+      "locator": "Official FAQ: purpose, proxy report, and analyses of shortened question sets",
+      "evidence_kind": "primary instrument documentation",
+      "observation": "The developer says the Short Set describes functional difficulties for population statistics. It reports high overlap of some omitted domains with remaining domains in one analysis but explains that omitting them makes domain-specific estimates impossible.",
+      "interpretation": "A narrow standard may be suitable for cross-population comparisons while still being unsuitable for the facet a study wishes to understand. Technical harmonization is a trade-off, not a way to resolve competing concepts.",
+      "limits": "Guidance and examples from the instrument's developers; no independent comparison with identity or eligibility measures in this source.",
+      "context": "Official description of function-based survey design",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "instrument documentation"
+      ],
+      "activities": [
+        "selecting measurement domains",
+        "comparing standards"
+      ],
+      "methods": [
+        "analysis of coverage trade-offs"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for an applied inquiry whose team retained two different definitions after speaking with affected people and changed the research aim, not just its reporting threshold."
+}
