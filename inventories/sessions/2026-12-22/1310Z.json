@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1310Z",
+  "scheduled_for": "2026-12-22T13:10:00Z",
+  "recorded_at": "2026-12-22T13:10:50.190Z",
+  "note_path": "rounds/ongoing/2026-12-22/1310Z.md",
+  "status": "evidence",
+  "question": "How do researchers and amateur observers establish that an unfamiliar observation is a distinct phenomenon, and distinguish that achievement from explaining its origin?",
+  "queries": [
+    "STEVE aurora citizen science discovery unusual optical phenomenon researchers classification amateur photographers evidence initial uncertainty study",
+    "STEVE aurora not aurora citizen scientist data competing explanations observation evidence study 2018 2019",
+    "auroral dunes citizen science discovery hobbyists Finnish research classification independent observations later 2020 2021",
+    "STEVE earlier observations historical literature Hunnekuhl MacDonald 2020 citizen science historical report",
+    "Hunnekuhl MacDonald 2020 historical observations STEVE skyglow century ago citizen scientists paper"
+  ],
+  "screened": [
+    {
+      "candidate": "Early Ground-Based Work by Auroral Pioneer Carl Størmer",
+      "reason": "Indexed detail found but full reader inaccessible; the direct first-author account records the discovery process and limitations."
+    },
+    {
+      "candidate": "The Mysterious Green Streaks Below STEVE",
+      "reason": "Full reader inaccessible; not counted separately from the contributor's account."
+    },
+    {
+      "candidate": "NASA and ESA discovery news",
+      "reason": "Public project descriptions are not independent replications of papers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1310Z-S01",
+      "key": "doi:10.1126/sciadv.aaq0030",
+      "url": "https://doi.org/10.1126/sciadv.aaq0030",
+      "title": "New science in plain sight: Citizen scientists lead to the discovery of optical structure in the upper atmosphere",
+      "type": "journal-article",
+      "reporter_role": "MacDonald et al., collaborating professional researchers and amateur aurora observers",
+      "published": "2018",
+      "accessed": "2026-12-22",
+      "scope_read": "NASA technical reports bibliographic record and abstract; indexed article text; full publisher reader unavailable",
+      "access_limit": "Abstract and indexed text only; initial association did not establish the emission mechanism. Public NASA bibliographic record is not a second independent source.",
+      "evidence_chain": "STEVE-discovery-and-characterization",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1310Z-S02",
+      "key": "doi:10.1029/2018gl078509",
+      "url": "https://doi.org/10.1029/2018gl078509",
+      "title": "On the Origin of STEVE: Particle Precipitation or Ionospheric Skyglow?",
+      "type": "journal-article",
+      "reporter_role": "Gallardo-Lacourt and collaborators, space physics researchers",
+      "published": "2018",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article introduction, plain-language summary and event analysis",
+      "access_limit": "One event, bounded measurement range and accompanying green feature absent. The exact mechanism was not established and an absent measured signal does not rule out all variants.",
+      "evidence_chain": "STEVE-discovery-and-characterization",
+      "related_ids": [
+        "S20261222T1310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1310Z-S03",
+      "key": "url:https://science.nasa.gov/people/michael-hunnekuhl/",
+      "url": "https://science.nasa.gov/people/michael-hunnekuhl/",
+      "title": "Michael Hunnekuhl",
+      "type": "practitioner-interview",
+      "reporter_role": "Michael Hunnekuhl, citizen scientist and scientific professional in another area",
+      "published": "2024 page last updated",
+      "accessed": "2026-12-22",
+      "scope_read": "NASA first-person profile, discovery and contributions sections",
+      "access_limit": "Retrospective selected success account; earlier descriptions are interpretations, not modern corroborating instruments; linked historical paper indexed but full text not accessible. Do not equate professional background with universal ease of citizen participation.",
+      "evidence_chain": "STEVE-discovery-and-characterization",
+      "related_ids": [
+        "S20261222T1310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1310Z-S04",
+      "key": "doi:10.1029/2019av000133",
+      "url": "https://doi.org/10.1029/2019av000133",
+      "title": "Citizen Scientists Discover a New Auroral Form: Dunes Provide Insight Into the Upper Atmosphere",
+      "type": "journal-article",
+      "reporter_role": "Palmroth et al., professional and citizen scientists",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "scope_read": "Full text abstract, introduction, methods and interpretation",
+      "access_limit": "One principal event plus supporting cases, visual uncertainty and coverage limitations; proposed underlying wave mechanism was not directly verified. No precise observation locations copied.",
+      "evidence_chain": "Finnish-dune-aurora-investigations",
+      "related_ids": [
+        "S20261222T1310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1310Z-S05",
+      "key": "doi:10.1029/2020av000338",
+      "url": "https://doi.org/10.1029/2020av000338",
+      "title": "Large-Scale Dune Aurora Event Investigation Combining Citizen Scientists' Photographs and Spacecraft Observations",
+      "type": "journal-article",
+      "reporter_role": "Grandin et al., citizen-science collaborators and atmospheric researchers",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article abstract, conclusions and uncertainty appendix",
+      "access_limit": "Shared authors and method lineage with the earlier study, distinct event; conditions consistent with explanation are not direct observation of the proposed wave. Uncertain reference point estimates and assumptions remain.",
+      "evidence_chain": "Finnish-dune-aurora-investigations",
+      "related_ids": [
+        "S20261222T1310Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1310Z-O01",
+      "source_id": "S20261222T1310Z-S01",
+      "locator": "NASA technical reports bibliographic record and abstract; indexed article text; full publisher reader unavailable",
+      "evidence_kind": "reported-empirical-result",
+      "observation": "Photographic sequences from amateur skywatchers documented an unusual purple structure, and a simultaneous professional satellite observation linked it to a known class of atmospheric motion. The authors retained the community's informal name as the scientific acronym STEVE.",
+      "interpretation": "A community may be well placed to recognize an anomaly in familiar observations before specialists assign a classification. A new named category provides a way to ask new questions.",
+      "limits": "Abstract and indexed text only; initial association did not establish the emission mechanism. Public NASA bibliographic record is not a second independent source.",
+      "context": "Citizen-led atmospheric discovery",
+      "regions": [
+        "Canada",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Exploratory natural science"
+      ],
+      "activities": [
+        "Anomaly recognition",
+        "Observation",
+        "Classification"
+      ],
+      "methods": [
+        "Photographic evidence",
+        "Coincident observations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Unexpected discovery",
+        "New research opportunity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1310Z-O02",
+      "source_id": "S20261222T1310Z-S02",
+      "locator": "Full article introduction, plain-language summary and event analysis",
+      "evidence_kind": "reported-empirical-result",
+      "observation": "The initial report had no simultaneous particle measurements addressing one proposed explanation. The follow-up identified an older recorded event in 2008 for which complementary records existed and found no evidence of particle precipitation within the instruments' measured range. The authors argued this instance might be physically distinct from ordinary aurora.",
+      "interpretation": "The discovery of a visually distinct category enabled researchers to find relevant earlier records; selecting a measurement suitable to distinguish explanations is a different research accomplishment.",
+      "limits": "One event, bounded measurement range and accompanying green feature absent. The exact mechanism was not established and an absent measured signal does not rule out all variants.",
+      "context": "Atmospheric observational research",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Observational natural science"
+      ],
+      "activities": [
+        "Archive reuse",
+        "Hypothesis comparison"
+      ],
+      "methods": [
+        "Concurrent optical and scientific observations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Contradictory evidence",
+        "Reclassification"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1310Z-O03",
+      "source_id": "S20261222T1310Z-S03",
+      "locator": "NASA first-person profile, discovery and contributions sections",
+      "evidence_kind": "reported-experience",
+      "observation": "The volunteer recalled encountering a historical publication by chance shortly after reading the 2018 STEVE study. He recognized descriptions he may previously have read without appreciating their importance, searched more historical material and became first author on a paper interpreting earlier observations. He also noted terminology differences and limited unpaid research time.",
+      "interpretation": "A rediscovery can depend less on acquiring more data than on learning a new concept and recognizing its relevance to overlooked records. Legitimate research roles extend beyond institutional assignments.",
+      "limits": "Retrospective selected success account; earlier descriptions are interpretations, not modern corroborating instruments; linked historical paper indexed but full text not accessible. Do not equate professional background with universal ease of citizen participation.",
+      "context": "Independent contributor and history of science",
+      "regions": [
+        "Germany",
+        "Norway (historical literature)"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Historical inquiry",
+        "Citizen science"
+      ],
+      "activities": [
+        "Literature exploration",
+        "Anomaly recognition",
+        "Collaboration"
+      ],
+      "methods": [
+        "Historical source comparison",
+        "Reflective account"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Serendipity",
+        "Language barrier",
+        "Unpaid time"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1310Z-O04",
+      "source_id": "S20261222T1310Z-S04",
+      "locator": "Full text abstract, introduction, methods and interpretation",
+      "evidence_kind": "reported-empirical-result",
+      "observation": "An aurora guidebook collaboration revealed an observation that did not fit existing categories. When the structure appeared again, observers and researchers coordinated and collected simultaneous photos from different places; the authors developed a method using shared reference points to characterize the phenomenon in a difficult-to-observe region. Atmospheric waves were a possible explanation.",
+      "interpretation": "Building a classification can uncover exceptions that lead to new methods and questions, and citizen imagery can fill genuine observational gaps.",
+      "limits": "One principal event plus supporting cases, visual uncertainty and coverage limitations; proposed underlying wave mechanism was not directly verified. No precise observation locations copied.",
+      "context": "Auroral observational research",
+      "regions": [
+        "Finland",
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Exploratory natural science"
+      ],
+      "activities": [
+        "Classification",
+        "Method invention",
+        "Collaborative observations"
+      ],
+      "methods": [
+        "Comparative imagery",
+        "Complementary observations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Stellarium"
+      ],
+      "signals": [
+        "Anomaly",
+        "New capability"
+      ],
+      "technology_maturity": "evaluated",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1310Z-O05",
+      "source_id": "S20261222T1310Z-S05",
+      "locator": "Full article abstract, conclusions and uncertainty appendix",
+      "evidence_kind": "reported-empirical-result",
+      "observation": "A later study examined a different, earlier event, with photographs from six citizen scientists and complementary scientific records. The team estimated movement from a recorded sequence and found evidence consistent with conditions for the previously proposed waves. It explicitly did not claim a definitive explanation of the dunes.",
+      "interpretation": "Additional records can extend what is observable and strengthen one interpretation while leaving the underlying mechanism unsettled.",
+      "limits": "Shared authors and method lineage with the earlier study, distinct event; conditions consistent with explanation are not direct observation of the proposed wave. Uncertain reference point estimates and assumptions remain.",
+      "context": "Retrospective collaborative observational study",
+      "regions": [
+        "Northern Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Observational natural science"
+      ],
+      "activities": [
+        "Archive reuse",
+        "Hypothesis follow-up"
+      ],
+      "methods": [
+        "Time-sequence analysis",
+        "Multi-source corroboration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Stellarium"
+      ],
+      "signals": [
+        "Conditional evidence",
+        "Unresolved explanation"
+      ],
+      "technology_maturity": "evaluated",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Examine a distinct kind of contested knowledge, e.g. provenance of objects or linguistic classifications disputed by knowledgeable communities, looking for cases where categories trigger different research questions rather than merely identify a scientific mechanism."
+}

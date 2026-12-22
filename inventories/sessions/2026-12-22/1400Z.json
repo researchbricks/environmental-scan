@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1400Z",
+  "scheduled_for": "2026-12-22T14:00:00Z",
+  "recorded_at": "2026-12-22T14:01:10.539Z",
+  "note_path": "rounds/ongoing/2026-12-22/1400Z.md",
+  "status": "evidence",
+  "question": "When does an alternative sensory representation enable a different inquiry rather than a faster or more accessible version of one already possible?",
+  "queries": [
+    "scientific data sonification discovery researcher unexpected pattern auditory display analysis case study astronomers sonification evaluation visualization",
+    "research data sonification discovery scientific research scientist identified patterns using listening qualitative evaluation auditory display",
+    "scientific sonification actual discovery research practice comparison auditory visual data analysis study accessibility"
+  ],
+  "screened": [
+    {
+      "candidate": "Sound, Touch, or the Full Monty?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227614/",
+      "reason": "CAPTCHA blocked reader; no bypass or reliance on unseen findings."
+    },
+    {
+      "candidate": "A Universe of Sound participant response",
+      "url": "https://doi.org/10.3389/fcomm.2024.1288896",
+      "reason": "Education and response survey; not direct evidence of researchers' discovery or comparison."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1400Z-S01",
+      "key": "doi:10.1093/mnras/stac2590",
+      "url": "https://doi.org/10.1093/mnras/stac2590",
+      "title": "Evaluating the efficacy of sonification for signal detection in univariate, evenly sampled light curves using astronify",
+      "type": "journal_article",
+      "reporter_role": "J. Tucker Brown et al., astronomy and data analysis researchers",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Abstract, introduction, experimental results and discussion",
+      "access_limit": "Synthetic simple tasks, self-selected remote respondents and unoptimized prototype; training benefit a hypothesis, not a measured result.",
+      "evidence_chain": "tucker-brown-astronify",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1400Z-S02",
+      "key": "doi:10.3847/1538-3881/ad2943",
+      "url": "https://doi.org/10.3847/1538-3881/ad2943",
+      "title": "Evaluation of the Effectiveness of Sonification for Time-series Data Exploration",
+      "type": "journal_article",
+      "reporter_role": "L. Guiotto Nai Fovino, A. Zanella and M. Grassi, research team",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Published PDF, abstract and results/discussion pp. 6–7",
+      "access_limit": "Related prior research shares Zanella but this is a new experiment, not an independent replication team; synthetic stimuli, uncontrolled equipment and no training intervention.",
+      "evidence_chain": "fovino-sonification-bias",
+      "related_ids": [
+        "S20261222T1400Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1400Z-S03",
+      "key": "doi:10.21785/icad2021.021",
+      "url": "https://doi.org/10.21785/icad2021.021",
+      "title": "Sonification of Exosolar System Accretion Discs",
+      "type": "conference_paper",
+      "reporter_role": "Michael Quinton, Iain McGregor and David Benyon, sonification designers",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Requirements, evaluation and conclusion pp. 143–149",
+      "access_limit": "Single participant, co-designed tool, no controlled comparison or independent validation of classification.",
+      "evidence_chain": "quinton-accretion-disc",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1400Z-S04",
+      "key": "doi:10.1093/rasti/rzag017",
+      "url": "https://doi.org/10.1093/rasti/rzag017",
+      "title": "Exploring blazars through sonification. Visual and auditory insights into multifrequency variability",
+      "type": "journal_article",
+      "reporter_role": "Gustavo Magallanes-Guijón and Sergio Mendoza, astronomers",
+      "published": "2026",
+      "accessed": "2026-12-22",
+      "scope_read": "Abstract and section 5 conclusions",
+      "access_limit": "No comparative observer trial, no established new periodicity, independent accessibility benefits not assessed in reported work.",
+      "evidence_chain": "magallanes-mendoza-blazars",
+      "related_ids": [
+        "S20261222T1400Z-S01",
+        "S20261222T1400Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T1400Z-S05",
+      "key": "doi:10.1017/s1743921312000440",
+      "url": "https://doi.org/10.1017/s1743921312000440",
+      "title": "Sonification of Astronomical Data",
+      "type": "conference_paper",
+      "reporter_role": "Wanda L. Diaz-Merced et al., astronomy researchers",
+      "published": "2012",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract only; full article not available through reader",
+      "access_limit": "Abstract-only; cannot establish whether the same features were already known or independently validated, or how accessibility worked in daily use.",
+      "evidence_chain": "diaz-merced-xsonify",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1400Z-O01",
+      "source_id": "S20261222T1400Z-S01",
+      "locator": "Abstract, introduction, experimental results and discussion",
+      "evidence_kind": "observed_problem",
+      "observation": "192 remote participants, including 118 self-identified experts, counted features in synthetic astronomical curves. In the clearest examples 85–100% answered correctly using sound; under weak conditions performance was consistent with guessing. At intermediate levels experts had substantially better results than nonexperts using plots, but not using audio.",
+      "interpretation": "Expertise acquired for one representation does not automatically transfer to another.",
+      "limits": "Synthetic simple tasks, self-selected remote respondents and unoptimized prototype; training benefit a hypothesis, not a measured result.",
+      "context": "Astronomical data analysis",
+      "regions": [
+        "United Kingdom",
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "astronomy",
+        "human factors"
+      ],
+      "activities": [
+        "data interpretation",
+        "method evaluation"
+      ],
+      "methods": [
+        "comparative experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Astronify"
+      ],
+      "signals": [
+        "expertise transfer"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1400Z-O02",
+      "source_id": "S20261222T1400Z-S02",
+      "locator": "Published PDF, abstract and results/discussion pp. 6–7",
+      "evidence_kind": "observed_problem",
+      "observation": "58 astronomers and nonastronomers examined 160 synthetic curves in several visual and auditory conditions. Plots generally gave better detection accuracy; auditory conditions typically led to more affirmative judgments, whereas weak visual evidence often prompted conservative judgments. Combining two sound mappings did not improve performance in the tested task.",
+      "interpretation": "Representations alter the criterion by which people regard a potential observation as present; more sensory channels do not necessarily increase information.",
+      "limits": "Related prior research shares Zanella but this is a new experiment, not an independent replication team; synthetic stimuli, uncontrolled equipment and no training intervention.",
+      "context": "Astronomical data and perception",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "astronomy",
+        "psychology"
+      ],
+      "activities": [
+        "interpretation",
+        "method evaluation"
+      ],
+      "methods": [
+        "experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "auditory display"
+      ],
+      "signals": [
+        "response bias"
+      ],
+      "technology_maturity": "experimental",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1400Z-O03",
+      "source_id": "S20261222T1400Z-S03",
+      "locator": "Requirements, evaluation and conclusion pp. 143–149",
+      "evidence_kind": "reported_experience",
+      "observation": "The team co-designed a sonification with one astronomer and tested 20 datasets. The astronomer articulated useful preliminary classification and comparison, but explicitly reported no new insight during the evaluation and wanted more time to review the sounds. Authors suggested further testing with other researchers.",
+      "interpretation": "A new representational capability may be genuinely useful without immediately generating a new scientific discovery.",
+      "limits": "Single participant, co-designed tool, no controlled comparison or independent validation of classification.",
+      "context": "Astronomy and interaction design",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "astronomy",
+        "design research"
+      ],
+      "activities": [
+        "tool co-design",
+        "classification"
+      ],
+      "methods": [
+        "interview",
+        "prototype evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sonification prototype"
+      ],
+      "signals": [
+        "successful partial solution"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1400Z-O04",
+      "source_id": "S20261222T1400Z-S04",
+      "locator": "Abstract and section 5 conclusions",
+      "evidence_kind": "reported_experience",
+      "observation": "The team used public astronomical data for nine objects and paired auditory and visual representations, reporting that some subtle fluctuations became more salient by ear. They explicitly describe the work as exploratory rather than establishing periodicity, with systematic tests proposed for later.",
+      "interpretation": "Audible candidate patterns can suggest a different subsequent analysis; a candidate is not yet a finding.",
+      "limits": "No comparative observer trial, no established new periodicity, independent accessibility benefits not assessed in reported work.",
+      "context": "Astrophysical investigation",
+      "regions": [
+        "Mexico"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "astronomy"
+      ],
+      "activities": [
+        "exploration",
+        "hypothesis formulation"
+      ],
+      "methods": [
+        "multimodal analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sonification",
+        "visualization"
+      ],
+      "signals": [
+        "emerging research capability"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1400Z-O05",
+      "source_id": "S20261222T1400Z-S05",
+      "locator": "Publisher abstract only; full article not available through reader",
+      "evidence_kind": "reported_experience",
+      "observation": "Authors report a prototype, xSonify, used to identify frequency features in X-ray observations of a variable star and to explore another astronomical event.",
+      "interpretation": "An auditory representation can serve as a route to scientific inquiry rather than solely communication.",
+      "limits": "Abstract-only; cannot establish whether the same features were already known or independently validated, or how accessibility worked in daily use.",
+      "context": "Astronomical data exploration",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "astronomy"
+      ],
+      "activities": [
+        "exploratory analysis"
+      ],
+      "methods": [
+        "sonification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "xSonify"
+      ],
+      "signals": [
+        "alternative access"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "supports"
+    }
+  ],
+  "next_gap": "Move to an open-ended professional venue outside scientific visualization, and let the next phenomenon emerge rather than extending this method comparison immediately."
+}
