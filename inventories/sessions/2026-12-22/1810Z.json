@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1810Z",
+  "scheduled_for": "2026-12-22T18:10:00Z",
+  "recorded_at": "2026-12-22T18:12:01.098Z",
+  "note_path": "rounds/ongoing/2026-12-22/1810Z.md",
+  "status": "evidence",
+  "question": "After venue-first browsing: when is recreating something already discovered still valuable inquiry, and how do practitioners distinguish rediscovery from a genuinely distinct contribution?",
+  "queries": [
+    "site:britishorigami.org British Origami Society magazine research projects articles",
+    "site:origamiusa.org the fold magazine research discovery origami articles",
+    "site:origamiusa.org/thefold synchronistic discovery origami Nolan",
+    "site:origamiusa.org/thefold origami independent discovery same model designers inspiration",
+    "origami designers independent invention discovery attribution same model origami artist interview design process",
+    "origami independent discovery site:origami.kosmulski.org models independently designed",
+    "origami independently discovered model designer site:langorigami.com",
+    "origami multiple discovery design independently discovered origami designer blog attribution folding art",
+    "origami tessellations Pythagorean Madonna Yoder gathering folds independently discovered designer blog",
+    "multiple independent discovery scientific research Merton multiples empirical analysis simultaneous discoveries sociology science authors"
+  ],
+  "screened": [
+    {
+      "candidate": "British Origami Society website",
+      "url": "https://britishorigami.org",
+      "reason": "Site excluded by robots policy; used accessible venues instead."
+    },
+    {
+      "candidate": "Howling at the Moon: On Origami and Synchronistic Discovery",
+      "url": "https://origamiusa.org/thefold/article/howling-moon-origami-and-synchronistic-discovery",
+      "reason": "Indexed text led to theme, direct reader inaccessible; not counted as evidence."
+    },
+    {
+      "candidate": "The Fold designer interviews",
+      "url": "https://www.origamiusa.org/thefold/article/origami-designers-secrets-riccardo-foschi",
+      "reason": "Indexed text suggested discovery metaphor, full direct access failed; omitted rather than assume complete account."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1810Z-S01",
+      "key": "url:https://origami.kosmulski.org/models/pythagorean-tiling",
+      "url": "https://origami.kosmulski.org/models/pythagorean-tiling",
+      "title": "Pythagorean Tiling",
+      "type": "practitioner portfolio entry",
+      "reporter_role": "Michał Kosmulski; origami designer",
+      "published": "2020 (site updated subsequently)",
+      "accessed": "2026-12-22",
+      "scope_read": "Public model page, attribution and description",
+      "access_limit": "Single maker's retrospective account, dates and independence of other contributors not verified from underlying records; no probability of independent discovery inferred.",
+      "evidence_chain": "Pythagorean tiling rediscovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1810Z-S02",
+      "key": "url:https://sites.google.com/view/tama-neko-origami/tessellations/tessellations-2026",
+      "url": "https://sites.google.com/view/tama-neko-origami/tessellations/tessellations-2026",
+      "title": "Tama-Neko Origami: Tessellations (2026)",
+      "type": "practitioner portfolio",
+      "reporter_role": "Tama-Neko Origami; public artist portfolio author",
+      "published": "2026",
+      "accessed": "2026-12-22",
+      "scope_read": "Public portfolio, Pythagorean Tiling entry dated 3 February and surrounding entries",
+      "access_limit": "Self-reported process, portfolio photographs and dated entry but no independent inference about prior exposure; cites the first source, so not an entirely independent historical attribution.",
+      "evidence_chain": "Pythagorean tiling rediscovery",
+      "related_ids": [
+        "S20261222T1810Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1810Z-S03",
+      "key": "url:https://www.origami.kosmulski.org/models/simple-edge-unit-seu",
+      "url": "https://www.origami.kosmulski.org/models/simple-edge-unit-seu",
+      "title": "Simple Edge Unit (SEU)",
+      "type": "practitioner portfolio entry",
+      "reporter_role": "Michał Kosmulski; origami designer",
+      "published": "2015; updated 2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Public model page and attribution section",
+      "access_limit": "Memory of early dated work is retrospective; earlier references and independence were not individually verified. Same portfolio and reporter as first source but separate design history.",
+      "evidence_chain": "Simple edge unit rediscovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1810Z-S04",
+      "key": "doi:10.1177/030631277800800405",
+      "url": "https://doi.org/10.1177/030631277800800405",
+      "title": "Independent Discovery in Science and Technology: A Closer Look at the Poisson Distribution",
+      "type": "journal article",
+      "reporter_role": "Dean Keith Simonton; researcher reanalyzing earlier lists of discoveries",
+      "published": "1978",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract and methodological footnote excerpts; full paper restricted",
+      "access_limit": "Abstract and notes only; historical lists were not inspected and model estimates not independently reproduced. Not a study of modern research software.",
+      "evidence_chain": "Scientific multiples theory",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1810Z-S05",
+      "key": "doi:10.1016/j.shpsa.2021.09.001",
+      "url": "https://doi.org/10.1016/j.shpsa.2021.09.001",
+      "title": "Multiple discoveries, inevitability, and scientific realism",
+      "type": "journal article",
+      "reporter_role": "Luca Tambolo and Gustavo Cevolani; philosophy of science researchers",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract and article metadata",
+      "access_limit": "Abstract-level philosophical argument, not independently measured causal relationships or practitioner survey; related to the preceding theoretical debate.",
+      "evidence_chain": "Scientific multiples theory",
+      "related_ids": [
+        "S20261222T1810Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1810Z-O01",
+      "source_id": "S20261222T1810Z-S01",
+      "locator": "Public model page, attribution and description",
+      "evidence_kind": "reported practitioner discovery and attribution",
+      "observation": "The designer reports reaching a tessellation independently, later finding a prior example dated at least 2003. The portfolio recognizes multiple contributors and links to earlier works and accounts supplied through social media instead of claiming sole authorship.",
+      "interpretation": "Discovering a known solution still produces practical insight; attribution is a separate investigation that can remain revisable.",
+      "limits": "Single maker's retrospective account, dates and independence of other contributors not verified from underlying records; no probability of independent discovery inferred.",
+      "context": "Amateur and professional origami design",
+      "regions": [
+        "Poland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "creative inquiry",
+        "historical attribution"
+      ],
+      "activities": [
+        "exploration",
+        "prior-art investigation",
+        "documentation"
+      ],
+      "methods": [
+        "material experimentation",
+        "reference comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "personal portfolio"
+      ],
+      "signals": [
+        "rediscovery",
+        "shared attribution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "qualifies"
+    },
+    {
+      "id": "S20261222T1810Z-O02",
+      "source_id": "S20261222T1810Z-S02",
+      "locator": "Public portfolio, Pythagorean Tiling entry dated 3 February and surrounding entries",
+      "evidence_kind": "reported practitioner exploration",
+      "observation": "The author reports arriving at the same known pattern while experimenting, explicitly attributes the earlier model to multiple designers, links to Kosmulski and documents the emergence of a subsequent distinct variation.",
+      "interpretation": "A rediscovered result may serve as a stepping stone to a further creative question rather than being wasted effort.",
+      "limits": "Self-reported process, portfolio photographs and dated entry but no independent inference about prior exposure; cites the first source, so not an entirely independent historical attribution.",
+      "context": "Hobby origami experimentation",
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "creative inquiry"
+      ],
+      "activities": [
+        "exploratory making",
+        "documentation"
+      ],
+      "methods": [
+        "material exploration",
+        "comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public portfolio"
+      ],
+      "signals": [
+        "new questions from rediscovery",
+        "acknowledged sources"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1810Z-O03",
+      "source_id": "S20261222T1810Z-S03",
+      "locator": "Public model page and attribution section",
+      "evidence_kind": "reported retrospective practitioner experience",
+      "observation": "The maker recalls first finding a design around 2000, overlooking its potential, forgetting it and returning to it in 2014 with new ideas. A colleague supplied references to earlier independently attributed designs, and the maker reports learning about several similar but nonidentical works.",
+      "interpretation": "The same creator may come to recognize a new question in their previous artifact as expertise develops. Similarity and identity are substantive claims rather than just duplicate titles.",
+      "limits": "Memory of early dated work is retrospective; earlier references and independence were not individually verified. Same portfolio and reporter as first source but separate design history.",
+      "context": "Origami exploratory design",
+      "regions": [
+        "Poland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "creative inquiry",
+        "informal historical research"
+      ],
+      "activities": [
+        "revisiting abandoned work",
+        "attribution"
+      ],
+      "methods": [
+        "retrospective account",
+        "reference search"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "personal archive"
+      ],
+      "signals": [
+        "forgotten result",
+        "expertise-dependent discovery"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "qualifies"
+    },
+    {
+      "id": "S20261222T1810Z-O04",
+      "source_id": "S20261222T1810Z-S04",
+      "locator": "Publisher abstract and methodological footnote excerpts; full paper restricted",
+      "evidence_kind": "reported secondary analysis and methodological critique",
+      "observation": "The author reports that a probabilistic count model accounts for most observed frequency variation in earlier compilations of multiple discoveries. The analysis proposes both unobserved discoveries and a substantial proportion of failures; a methodological note acknowledges that grouping distinct inventions or sequential development may also overcount alleged multiples.",
+      "interpretation": "Visible repeated successes are selected evidence; they do not establish inevitability or show how much duplication could actually be prevented.",
+      "limits": "Abstract and notes only; historical lists were not inspected and model estimates not independently reproduced. Not a study of modern research software.",
+      "context": "History and sociology of science",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary quantitative research",
+        "methodological research"
+      ],
+      "activities": [
+        "comparison",
+        "model evaluation"
+      ],
+      "methods": [
+        "historical data analysis",
+        "probabilistic model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "selection bias",
+        "contrary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1810Z-O05",
+      "source_id": "S20261222T1810Z-S05",
+      "locator": "Publisher abstract and article metadata",
+      "evidence_kind": "reported philosophical argument",
+      "observation": "The authors reject the inference that recurring independent discoveries demonstrate historical inevitability, emphasizing the role of shared background knowledge when interpreting why similar results emerge.",
+      "interpretation": "Many teams reaching related results can signify shared conditions of inquiry rather than direct evidence for a fixed path or an identical discovery.",
+      "limits": "Abstract-level philosophical argument, not independently measured causal relationships or practitioner survey; related to the preceding theoretical debate.",
+      "context": "Philosophy of science",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual research",
+        "philosophy of science"
+      ],
+      "activities": [
+        "conceptual distinction",
+        "argument evaluation"
+      ],
+      "methods": [
+        "philosophical analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterargument",
+        "shared background knowledge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Investigate how research teams coordinate deliberately parallel independent inquiry, including occasions when they choose to duplicate a task rather than share partial results. Distinguish creative convergence from a replication study or mandatory reliability check; review existing plural analysis, many-analyst exercises and other duplicate work before selecting a specific contrast."
+}
