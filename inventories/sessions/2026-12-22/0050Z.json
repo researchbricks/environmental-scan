@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0050Z",
+  "scheduled_for": "2026-12-22T00:50:00Z",
+  "recorded_at": "2026-12-22T00:51:24.702Z",
+  "note_path": "rounds/ongoing/2026-12-22/0050Z.md",
+  "status": "evidence",
+  "question": "When research work is distributed to many people, who can propose the question, and who instead chooses a design, measure or analysis for an already chosen question?",
+  "queries": [
+    "many analysts same dataset research questions teams choose hypotheses crowdsourcing analysis distinct question generation empirical study dataset data exploration",
+    "crowdsourcing hypothesis generation independent teams same dataset data driven research questions outcomes blind analysis study social science",
+    "research question generation same dataset crowdsourcing hypothesis generation exploratory finalists comparison public Beck question expertise selection scientific hypotheses blind generate contrast",
+    "crowdsourcing hypothesis generation scientists non scientists setting research questions citizen science empirical comparison Beck Sauermann research questions ideas platform follow up",
+    "Landy Crowdsourcing hypothesis tests 10.1037 bul 2020 DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Crowdsourcing research questions: pilot conference abstract, CBS copy and ESMT release",
+      "reason": "Same line of research as the later full Beck article, not counted independently."
+    },
+    {
+      "candidate": "Many Analysts, One Dataset project page",
+      "reason": "Design lead, not direct evidence of who generated the question; kept as a comparator reference rather than a new source."
+    },
+    {
+      "candidate": "Landy PubMed reader",
+      "reason": "Access challenge on direct load; used openly available author and university copies without interacting with the challenge."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0050Z-S01",
+      "key": "doi:10.1016/j.respol.2022.104491",
+      "url": "https://doi.org/10.1016/j.respol.2022.104491",
+      "title": "Crowdsourcing research questions in science",
+      "type": "paper",
+      "reporter_role": "Susanne Beck, Tiare-Maria Brasseur, Marion Poetz and Henry Sauermann, innovation researchers",
+      "published": "2022-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Published article: abstract, authors' full PDF and Table 4 selection analysis",
+      "access_limit": null,
+      "evidence_chain": "beck-crowdsourcing-question-generation-2022",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0050Z-S02",
+      "key": "doi:10.1016/j.obhdp.2021.02.003",
+      "url": "https://doi.org/10.1016/j.obhdp.2021.02.003",
+      "title": "Same data, different conclusions: Radical dispersion in empirical results when independent analysts operationalize and test the same hypothesis",
+      "type": "paper",
+      "reporter_role": "Martin Schweinsberg and colleagues, many-analyst project team",
+      "published": "2021-07",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract and methods highlights; authors' manuscript overview",
+      "access_limit": "Publisher public reader exposed a limited extract rather than full text",
+      "evidence_chain": "schweinsberg-verbosity-many-analysts-2021",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0050Z-S03",
+      "key": "doi:10.1057/s41267-025-00808-9",
+      "url": "https://doi.org/10.1057/s41267-025-00808-9",
+      "title": "The insights from the crowd: Drawing inferences from many approaches to key empirical questions in international business",
+      "type": "paper",
+      "reporter_role": "Andrew Delios and colleagues, research-team organizers and analysts",
+      "published": "2025-11-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract, project background and account of interpretation across analysts",
+      "access_limit": null,
+      "evidence_chain": "delios-international-business-many-analysts-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0050Z-S04",
+      "key": "doi:10.1037/bul0000220",
+      "url": "https://doi.org/10.1037/bul0000220",
+      "title": "Crowdsourcing hypothesis tests: Making transparent how design choices shape research results",
+      "type": "paper",
+      "reporter_role": "Justin F. Landy and the Crowdsourcing Hypothesis Tests Collaboration",
+      "published": "2020-01-16",
+      "accessed": "2026-12-22",
+      "scope_read": "Author-affiliated abstract and author manuscript sections on blinding, design and random assignment",
+      "access_limit": null,
+      "evidence_chain": "landy-crowdsourcing-hypothesis-tests-2020",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0050Z-O01",
+      "source_id": "S20261222T0050Z-S01",
+      "locator": "Project 1: random-pick vs best-pick; Table 4",
+      "evidence_kind": "measured comparison",
+      "observation": "In two open calls many contributions restated a problem instead of suggesting a cause or solution. In the professional comparison, an average submission had lower rated novelty and scientific impact but comparable practical impact. Choosing the highest-scored contributions on each dimension reversed the comparison.",
+      "interpretation": "Who supplies questions and how a panel filters them are separate design choices. A high score after filtering is not evidence that the whole pool, or one winner on all dimensions, outperformed.",
+      "limits": "Best-pick was selected separately for each quality dimension using expert ratings; neither prospective triage performance nor actual scientific or practical impact was measured.",
+      "context": "Open calls for formulating research questions",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "innovation research"
+      ],
+      "activities": [
+        "idea generation",
+        "triage",
+        "comparison"
+      ],
+      "methods": [
+        "open calls",
+        "expert ratings",
+        "selection analysis"
+      ],
+      "frameworks_or_combinations": [
+        "crowd framing versus professionally generated questions"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0050Z-O02",
+      "source_id": "S20261222T0050Z-S02",
+      "locator": "Abstract and description of DataExplained",
+      "evidence_kind": "measured comparison",
+      "observation": "Independent teams received two fixed hypotheses and a common dataset, but could define key variables, including professional status, in different ways. Twenty-nine analyses passed the inclusion checks. Estimated directions could differ; the authors attribute part of the dispersion to choice of variables, not just statistical technique.",
+      "interpretation": "Even with nominal agreement on the question, an operational definition can change which version is actually tested. Giving teams analytical freedom does not give them authority over the agenda.",
+      "limits": "One dataset and two hypotheses; observational comparison across specifications, and no benchmark of the logging platform against simpler records.",
+      "context": "Many-analyst inquiry on meeting participation",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "quantitative research"
+      ],
+      "activities": [
+        "operationalization",
+        "analysis",
+        "review"
+      ],
+      "methods": [
+        "parallel analyses",
+        "multiverse comparison"
+      ],
+      "frameworks_or_combinations": [
+        "fixed hypotheses plus analyst-defined measures"
+      ],
+      "tools": [
+        "DataExplained",
+        "BOBA"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "evaluated",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0050Z-O03",
+      "source_id": "S20261222T0050Z-S03",
+      "locator": "Abstract and research background: aggregation and updating",
+      "evidence_kind": "measured comparison",
+      "observation": "Fifty-seven independent analysts used the same longitudinal dataset to answer four given questions. Analysts obtained substantial effects in opposite directions, yet pooled results supported directional inferences on two questions, one only suggestively. The authors report evidence consistent with analysts revising beliefs rather than simply confirming them.",
+      "interpretation": "Different implementations need not make synthesis impossible. Variation may be informative if how it arose remains visible and the synthesis preserves uncertainty.",
+      "limits": "One study with four specified questions; neither a test of unrestricted question generation nor a general verdict on analysts' motives.",
+      "context": "Cross-national business research using shared data",
+      "regions": [
+        "Japan",
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "quantitative research"
+      ],
+      "activities": [
+        "parallel analysis",
+        "belief revision",
+        "synthesis"
+      ],
+      "methods": [
+        "many-analyst comparison",
+        "aggregation"
+      ],
+      "frameworks_or_combinations": [
+        "fixed questions plus many analytical implementations"
+      ],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0050Z-O04",
+      "source_id": "S20261222T0050Z-S04",
+      "locator": "Abstract and study design overview",
+      "evidence_kind": "measured comparison",
+      "observation": "Fifteen teams developed versions of five given hypothesis tests without seeing one another's approaches or the original results. More than 15,000 respondents were assigned to versions; on four hypotheses the authors report significant estimates pointing in opposite directions for different versions.",
+      "interpretation": "What gets delegated can be experimental design, not just model fitting. Holding the words of a hypothesis constant does not make different experimental versions interchangeable.",
+      "limits": "Five selected hypotheses in a particular research program; changed designs include multiple stimulus features, so the comparison does not isolate a single change.",
+      "context": "Parallel study design for social-psychology questions",
+      "regions": [
+        "multinational"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "experimental research"
+      ],
+      "activities": [
+        "study design",
+        "stimulus development",
+        "comparison"
+      ],
+      "methods": [
+        "independent design",
+        "random assignment",
+        "meta-analysis"
+      ],
+      "frameworks_or_combinations": [
+        "fixed hypotheses plus distributed study design"
+      ],
+      "tools": [],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Look for an open call that shares an initial dataset without a predefined question, then compare how different participant groups find problems and how question selection affects what is ultimately funded or studied."
+}
