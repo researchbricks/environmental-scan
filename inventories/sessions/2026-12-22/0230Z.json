@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0230Z",
+  "scheduled_for": "2026-12-22T02:30:00Z",
+  "recorded_at": "2026-12-22T02:30:43.977Z",
+  "note_path": "rounds/ongoing/2026-12-22/0230Z.md",
+  "status": "evidence",
+  "question": "When does waiting change which explanation or question is available, rather than only improving the estimate of something already visible?",
+  "queries": [
+    "long term ecological experiments research unexpected questions short term opposite long term grassland biodiversity Cedar Creek 2018 2020 primary study",
+    "long term experiment Rothamsted Park Grass archive research new questions soil archived samples unexpected outcomes primary long term experiment",
+    "long term experiment ecology early result sign changes ecosystem response long-term experiments primary meta analysis results",
+    "duration ecological experiments effects level off no time-dependent grassland long term counterexample short-term diversity productivity Jena experiment measured temporal reversal",
+    "\"Convergent high diversity in naturally colonized experimental grasslands\" DOI authors Roscher",
+    "\"Biodiversity–stability relationships strengthen over time\" Wagg authors",
+    "Rothamsted managing long term experiments Johnston Poulton Park Grass looked seed mixtures Agdell acidity historical"
+  ],
+  "screened": [
+    {
+      "candidate": "Rothamsted anniversary announcement",
+      "reason": "Same platform; the field stewards' article and curator metadata provide more concrete evidence."
+    },
+    {
+      "candidate": "Nutrient Network paper mirror",
+      "reason": "Same authors and DOI, not an independent source."
+    },
+    {
+      "candidate": "Jena project publication list",
+      "reason": "Navigation; retain study outputs under related chains."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0230Z-S01",
+      "key": "doi:10.1111/ejss.12521",
+      "url": "https://doi.org/10.1111/ejss.12521",
+      "title": "The importance of long-term experiments in agriculture: their management to ensure continued crop production and soil fertility; the Rothamsted experience",
+      "type": "journal article",
+      "reporter_role": "A. E. Johnston and P. R. Poulton, Rothamsted researchers and stewards",
+      "published": "2018-01",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article: Park Grass and failed or modified trials",
+      "access_limit": "Retrospective institutional history drawing on earlier records",
+      "evidence_chain": "rothamsted-park-grass-program",
+      "related_ids": [
+        "S20261222T0230Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0230Z-S02",
+      "key": "doi:10.23637/rpg5-pgsoilph-1876-2023-01",
+      "url": "https://doi.org/10.23637/rpg5-PGsoilpH-1876-2023-01",
+      "title": "Park Grass Soil pH 1876–2023",
+      "type": "dataset documentation",
+      "reporter_role": "Paul Poulton, Sarah Perryman and Margaret Glendining, researchers and data curators",
+      "published": "2025-10-27",
+      "accessed": "2026-12-22",
+      "scope_read": "Archive metadata: year coverage, reanalysis, plot conventions, provenance and quality",
+      "access_limit": "Workbook contents not downloaded or independently analyzed",
+      "evidence_chain": "rothamsted-park-grass-program",
+      "related_ids": [
+        "S20261222T0230Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0230Z-S03",
+      "key": "doi:10.1038/s41467-022-35189-2",
+      "url": "https://doi.org/10.1038/s41467-022-35189-2",
+      "title": "Biodiversity–stability relationships strengthen over time in a long-term grassland experiment",
+      "type": "journal article",
+      "reporter_role": "Cameron Wagg and Jena Experiment collaborators",
+      "published": "2022-12-14",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher PDF and university archive: temporal results and discussion",
+      "access_limit": "Single experimental platform rather than independent replication everywhere",
+      "evidence_chain": "jena-grassland-platform",
+      "related_ids": [
+        "S20261222T0230Z-S04"
+      ]
+    },
+    {
+      "id": "S20261222T0230Z-S04",
+      "key": "doi:10.1016/j.ppees.2016.03.003",
+      "url": "https://doi.org/10.1016/j.ppees.2016.03.003",
+      "title": "Convergent high diversity in naturally colonized experimental grasslands is not related to increased productivity",
+      "type": "journal article",
+      "reporter_role": "Christiane Roscher, Jens Schumacher and Jena Experiment collaborators",
+      "published": "2016",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher author text and institute record: differential treatments and the eight-year result",
+      "access_limit": "Selected accessible sections; do not compare numerical effect sizes directly with the other Jena report",
+      "evidence_chain": "jena-grassland-platform",
+      "related_ids": [
+        "S20261222T0230Z-S03"
+      ]
+    },
+    {
+      "id": "S20261222T0230Z-S05",
+      "key": "doi:10.1002/ecy.3218",
+      "url": "https://doi.org/10.1002/ecy.3218",
+      "title": "Increasing effects of chronic nutrient enrichment on plant diversity loss and ecosystem productivity over time",
+      "type": "journal article",
+      "reporter_role": "Eric W. Seabloom and Nutrient Network research collaborators",
+      "published": "2021-02",
+      "accessed": "2026-12-22",
+      "scope_read": "Institutional author abstract: site coverage, years and findings for competing explanations",
+      "access_limit": "No audit of site-level effects or pooled model sensitivity",
+      "evidence_chain": "nutrient-network-47-sites",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0230Z-O01",
+      "source_id": "S20261222T0230Z-S01",
+      "locator": "Ecological research and long-term experiments; stopped experiments",
+      "evidence_kind": "practitioner history with experimental records",
+      "observation": "Park Grass began with hay yield as a main outcome. Noticing marked changes in the mix of plants led the stewards to add botanical surveys while continuing yield measurements. They also report other trials closed when interest or funding lapsed and the Agdell experiment later repurposed after the original rotation failed.",
+      "interpretation": "A long study can retain its original series while adding an aim. Relevance and the ability to keep collecting are separate conditions for survival.",
+      "limits": "Authors' recollection and cited historical records, not an audit of every discontinued study or of their replacement costs.",
+      "context": "Long-running agricultural field research",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiments",
+        "practitioner history"
+      ],
+      "activities": [
+        "changing research aim",
+        "maintaining long-term evidence",
+        "stopping a trial"
+      ],
+      "methods": [
+        "longitudinal field experiment",
+        "historical records"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "abandonment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0230Z-O02",
+      "source_id": "S20261222T0230Z-S02",
+      "locator": "Methods and Additional Information",
+      "evidence_kind": "primary dataset documentation",
+      "observation": "Sampling was irregular for much of the series. Selected historic soils were reanalyzed in 2000–04, and curators later assigned supplemental plot identifiers that preserve fertilizer splits and liming changes alongside the old identifiers.",
+      "interpretation": "A deep time series does not imply continuous observations. Keeping dated treatment changes and physical samples visible makes retrospective questions easier to define without pretending continuity.",
+      "limits": "Metadata documents intended provenance; no independent check of spreadsheet entries or comparability of all remeasured samples.",
+      "context": "Historical soil and treatment record related to the same Park Grass platform",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data curation",
+        "longitudinal observation"
+      ],
+      "activities": [
+        "making evidence comparable",
+        "retaining physical samples"
+      ],
+      "methods": [
+        "metadata review",
+        "reanalysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "spreadsheet",
+        "sample archive"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0230Z-O03",
+      "source_id": "S20261222T0230Z-S03",
+      "locator": "Abstract; temporal Results and Discussion",
+      "evidence_kind": "long-term experiment",
+      "observation": "Using 17 years of Jena data, the study reports productivity falling faster in less diverse plots, with stronger positive associations of richness with productivity and stability over time. Some stabilizing relationships emerged strongly only after much of the series had elapsed.",
+      "interpretation": "A longer series can change the size and practical meaning of a relationship, not merely shrink standard errors around the early result.",
+      "limits": "Design and measured outcomes specific to these experimental grassland plots; inferred mechanisms are not universal.",
+      "context": "Maintained compositional contrasts and repeated grassland measurements",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment",
+        "longitudinal"
+      ],
+      "activities": [
+        "learning from slow change"
+      ],
+      "methods": [
+        "repeated measurement",
+        "longitudinal comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0230Z-O04",
+      "source_id": "S20261222T0230Z-S04",
+      "locator": "Abstract and experimental subplot description",
+      "evidence_kind": "long-term comparison",
+      "observation": "In eight-year comparisons of Jena subplots not weeded after initial sowing and naturally colonizing controls, species composition changed, but community biomass did not increase over time. The reported mature naturally assembled communities did not show a significant richness–productivity relationship.",
+      "interpretation": "Longer observation does not always strengthen the relationship suggested by deliberately maintained experimental contrasts. Whether plots can change their composition matters to the question.",
+      "limits": "Same broad research platform but distinct plots or regimes, outcomes and analytical period; not proof of no richness effect anywhere.",
+      "context": "Naturally colonizing and differently maintained subplots",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment",
+        "longitudinal"
+      ],
+      "activities": [
+        "testing alternative regimes",
+        "comparing timescales"
+      ],
+      "methods": [
+        "experimental comparison",
+        "repeated biomass measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0230Z-O05",
+      "source_id": "S20261222T0230Z-S05",
+      "locator": "Abstract: live biomass, litter and diversity loss",
+      "evidence_kind": "reported multi-site experiment",
+      "observation": "In comparisons over 5–11 years at 47 grasslands in 12 countries, the authors report more biomass and less diversity in enriched plots, with stronger effects over time. They found no support for the proposed feedback that diversity loss would erase the biomass gains, while sites with accumulating litter showed a slower increase.",
+      "interpretation": "A longer window can adjudicate a proposed feedback rather than only extending the original estimate, and does not guarantee every anticipated mechanism appears.",
+      "limits": "The result concerns this network, variables and time window; litter association is not a randomized mechanism test in this report.",
+      "context": "Distributed common-protocol grassland experiments",
+      "regions": [
+        "multiple countries"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment",
+        "multi-site",
+        "longitudinal"
+      ],
+      "activities": [
+        "evaluating competing explanations",
+        "coordinating repeated observation"
+      ],
+      "methods": [
+        "common field protocol",
+        "longitudinal analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Find a practitioner case in a non-ecological setting where a research team could measure an early result but deliberately left a consequential slower question unanswered, and document who funded or rejected a longer follow-up."
+}
