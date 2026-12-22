@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0930Z",
+  "scheduled_for": "2026-12-22T09:30:00Z",
+  "recorded_at": "2026-12-22T09:31:26.183Z",
+  "note_path": "rounds/ongoing/2026-12-22/0930Z.md",
+  "status": "evidence",
+  "question": "How do researchers adapt cultural probes across disciplines, and what happens when the original point of deliberate uncertainty changes into a standard technique?",
+  "queries": [
+    "cultural probes research methods Gaver ambiguity interpretation design researcher participants critique empirical studies cultural probes method adaptation",
+    "cultural probes study participant experience returned probes ambiguity adapting research method qualitative research case study",
+    "Gaver Boucher Pennington Walker Cultural probes and value of uncertainty 2004 pdf authors",
+    "Cultural probes environmental research Hong Kong speculative creative method participants waste practices full text DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "How HCI interprets the probes",
+      "url": "https://doi.org/10.1145/1240624.1240789",
+      "reason": "Important historiographic lead, overlapping critical argument; empirical interviews and differing applications prioritized."
+    },
+    {
+      "candidate": "Cultural Probes in Transmigrant Research",
+      "url": "https://escholarship.org/uc/item/1f68p0f8",
+      "reason": "Potential earlier adaptation; selected studies supply direct contrast and avoid unnecessary detail about vulnerable participants."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0930Z-S01",
+      "key": "doi:10.1145/1015530.1015555",
+      "url": "https://doi.org/10.1145/1015530.1015555",
+      "title": "Cultural probes and the value of uncertainty",
+      "type": "professional journal article",
+      "reporter_role": "William Gaver, Andrew Boucher, Sarah Pennington and Brendan Walker, originating design team",
+      "published": "2004",
+      "accessed": "2026-12-22",
+      "scope_read": "Full author text hosted by TU Delft, domestic probes case and concluding discussion",
+      "access_limit": "Originators' reflective position and illustrative examples, not controlled comparator or proof of superior product outcomes. No household information retained.",
+      "evidence_chain": "gaver-domestic-probes",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0930Z-S02",
+      "key": "doi:10.1145/3411764.3445328",
+      "url": "https://doi.org/10.1145/3411764.3445328",
+      "title": "How Design Researchers Interpret Probes: Understanding the Critical Intentions of a Designerly Approach to Research",
+      "type": "conference paper",
+      "reporter_role": "Sena Çerçi, Marta Cecchinato and John Vines, HCI researchers",
+      "published": "2021-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Full author PDF, interview study and discussion",
+      "access_limit": "Purposeful interview sample of design researchers, not a population survey or comparative outcome assessment.",
+      "evidence_chain": "cerci-probe-interpretation",
+      "related_ids": [
+        "S20261222T0930Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0930Z-S03",
+      "key": "doi:10.23991/ef.146098",
+      "url": "https://doi.org/10.23991/ef.146098",
+      "title": "Seriously Playful or Playfully Serious? Critical Reflections on the Interdisciplinary Use of the Cultural Probes Method",
+      "type": "journal article",
+      "reporter_role": "Anne Häkkinen, Avanti Chajed, Johanna Ylipulli, Dani Raju and Aale Luusua, interdisciplinary researchers",
+      "published": "2025-06-30",
+      "accessed": "2026-12-22",
+      "scope_read": "Full institutional PDF, cross-case analysis and first-person account pp. 98–99",
+      "access_limit": "Retrospective practitioner cases; one case described here, not a controlled comparison. No sensitive participant identities, migration details, or locations retained.",
+      "evidence_chain": "hakkinen-interdisciplinary-probes",
+      "related_ids": [
+        "S20261222T0930Z-S01",
+        "S20261222T0930Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0930Z-S04",
+      "key": "doi:10.1080/13549839.2024.2310658",
+      "url": "https://doi.org/10.1080/13549839.2024.2310658",
+      "title": "Cultural probes: A speculative and creative method for environmental research",
+      "type": "journal article",
+      "reporter_role": "Justin Lau and Michelle Cheng, environmental researchers",
+      "published": "2024-02",
+      "accessed": "2026-12-22",
+      "scope_read": "Author institutional abstract; publisher full text unavailable",
+      "access_limit": "Abstract only; individual responses, analytic procedure and outcome not independently examined. No claim of demonstrated superiority.",
+      "evidence_chain": "lau-cheng-environmental-probes",
+      "related_ids": [
+        "S20261222T0930Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0930Z-S05",
+      "key": "doi:10.1371/journal.pone.0262853",
+      "url": "https://doi.org/10.1371/journal.pone.0262853",
+      "title": "Cultural probes for environmental education: Designing learning materials to engage children and teenagers with local biodiversity",
+      "type": "journal article",
+      "reporter_role": "Sónia Matos et al., design and environmental education researchers",
+      "published": "2022-02-10",
+      "accessed": "2026-12-22",
+      "scope_read": "Full PLOS article, study design, question analysis and discussion",
+      "access_limit": "Small context-specific study and author interpretation; no controlled demonstration of long-term learning or biodiversity behavior. No participant-level details retained.",
+      "evidence_chain": "matos-environmental-education-probes",
+      "related_ids": [
+        "S20261222T0930Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0930Z-O01",
+      "source_id": "S20261222T0930Z-S01",
+      "locator": "Full author text hosted by TU Delft, domestic probes case and concluding discussion",
+      "evidence_kind": "practitioner-reflection",
+      "observation": "The team distributed assignments to 20 volunteer households to unsettle assumptions about domestic life. The authors describe the responses as partial and deliberately open to interpretation, and regard them as one influence on design rather than a straightforward list of user requirements. They object to later rationalization that removes the original uncertainty.",
+      "interpretation": "The method may be a research stance and invitation to imaginative design, not just a sequence for comprehensively extracting data.",
+      "limits": "Originators' reflective position and illustrative examples, not controlled comparator or proof of superior product outcomes. No household information retained.",
+      "context": "Research through design and HCI",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design research",
+        "exploratory research"
+      ],
+      "activities": [
+        "eliciting inspiration",
+        "interpreting",
+        "challenging assumptions"
+      ],
+      "methods": [
+        "cultural probes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method invention",
+        "professional disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0930Z-O02",
+      "source_id": "S20261222T0930Z-S02",
+      "locator": "Full author PDF, interview study and discussion",
+      "evidence_kind": "qualitative-study",
+      "observation": "The investigators interviewed 12 design researchers who had used probes across research-through-design projects. Their analysis identifies different critical motivations, relationships to participants and ways of naming probes; they advocate more explicit reflection about why and how an approach was adapted rather than an absolute definition.",
+      "interpretation": "A method label can conceal variation in the intended knowledge and researcher-participant relationship. Explicit rationale may be more important than forcing uniform execution.",
+      "limits": "Purposeful interview sample of design researchers, not a population survey or comparative outcome assessment.",
+      "context": "HCI and design methods",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research through design",
+        "methods research"
+      ],
+      "activities": [
+        "reflecting on methods",
+        "adapting inquiry"
+      ],
+      "methods": [
+        "semistructured interview",
+        "qualitative analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method plurality",
+        "unarticulated rationale"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0930Z-O03",
+      "source_id": "S20261222T0930Z-S03",
+      "locator": "Full institutional PDF, cross-case analysis and first-person account pp. 98–99",
+      "evidence_kind": "case-study",
+      "observation": "The article reflects on three cases. In one classroom setting a researcher concluded that expected playfulness and visual tasks did not fit participants' circumstances. After adjusting the task, response improved, a planned letter activity was omitted, and the pilot became participant observation rather than continued probe collection. The authors emphasize understanding epistemology and motivation before selecting playful approaches.",
+      "interpretation": "Abandoning or changing an instrument can be a legitimate methodological response to participants' circumstances; playfulness can be experienced as an obligation rather than freedom.",
+      "limits": "Retrospective practitioner cases; one case described here, not a controlled comparison. No sensitive participant identities, migration details, or locations retained.",
+      "context": "Interdisciplinary ethnography",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ethnographic research",
+        "participatory inquiry"
+      ],
+      "activities": [
+        "adapting method",
+        "abandoning tasks",
+        "negotiating participation"
+      ],
+      "methods": [
+        "cultural probes",
+        "participant observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unwelcome burden",
+        "activity abandoned",
+        "method change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0930Z-O04",
+      "source_id": "S20261222T0930Z-S04",
+      "locator": "Author institutional abstract; publisher full text unavailable",
+      "evidence_kind": "methodological-case",
+      "observation": "The authors describe an empirical study of everyday waste practices among ten Hong Kong university students and argue in the abstract that probes can be both inspirational and analytically useful, disputing the distinction between discounted ethnography and inspiration-only design methods.",
+      "interpretation": "A method may be adapted to a new epistemic purpose rather than copied or condemned as misuse by definition.",
+      "limits": "Abstract only; individual responses, analytic procedure and outcome not independently examined. No claim of demonstrated superiority.",
+      "context": "Environmental qualitative research",
+      "regions": [
+        "Hong Kong"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental research",
+        "qualitative inquiry"
+      ],
+      "activities": [
+        "eliciting experiences",
+        "method adaptation"
+      ],
+      "methods": [
+        "cultural probes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "methodological disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0930Z-O05",
+      "source_id": "S20261222T0930Z-S05",
+      "locator": "Full PLOS article, study design, question analysis and discussion",
+      "evidence_kind": "case-study",
+      "observation": "The research team combined cultural probes with inquiry-based learning and sensory and aesthetic experiences to investigate local biodiversity interest. In the results, some activities prompted more strategic questions than productive questions, and responses differed between age groups. The authors discuss how these differences affected content and material design.",
+      "interpretation": "A probe can serve an inquiry-learning purpose as well as a designer's inspiration, but different prompts have different effects and should not be judged against the same target.",
+      "limits": "Small context-specific study and author interpretation; no controlled demonstration of long-term learning or biodiversity behavior. No participant-level details retained.",
+      "context": "Biodiversity learning and design research",
+      "regions": [
+        "Portugal"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental education",
+        "design research"
+      ],
+      "activities": [
+        "designing probes",
+        "eliciting inquiry",
+        "interpreting activities"
+      ],
+      "methods": [
+        "cultural probes",
+        "inquiry-based learning"
+      ],
+      "frameworks_or_combinations": [
+        "combined methods"
+      ],
+      "tools": [],
+      "signals": [
+        "mixed results",
+        "method adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Begin next session with an open venue unrelated to HCI, design, or the recent arts and environmental cases. Follow discoveries that challenge the assumed purpose of inquiry rather than simply revisiting ambiguous evidence."
+}

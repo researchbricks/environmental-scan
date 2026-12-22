@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1020Z",
+  "scheduled_for": "2026-12-22T10:20:00Z",
+  "recorded_at": "2026-12-22T10:20:41.698Z",
+  "note_path": "rounds/ongoing/2026-12-22/1020Z.md",
+  "status": "evidence",
+  "question": "After browsing SABR's research committees and guide: how can a dispute about measuring an everyday belief generate decades of new questions, methods and evidence?",
+  "queries": [
+    "site:sabr.org research committee research notes baseball researchers SABR research collection articles",
+    "site:sabr.org \"research\" \"researcher\" SABR research journal committee finding historical projects",
+    "site:sabr.org research presentation research committee volunteers",
+    "site:sabr.org baseball research journal creating statistic metric sabermetric researchers new statistic disagreement exploratory research",
+    "site:sabr.org sabermetric research research question metric invention amateur baseball analyst Bill James research article",
+    "site:fangraphs.com sabermetrics new statistic research methodology limitations metric researchers development",
+    "site:sabr.org Dick Cramer clutch hitting 1977 baseball research journal clutch hitter Bill James underestimating fog",
+    "site:sabr.org Underestimating the Fog Bill James"
+  ],
+  "screened": [
+    {
+      "candidate": "Another Look at Runs Created",
+      "url": "https://sabr.org/journal/article/another-look-at-runs-created/",
+      "reason": "Different metric and hybrid adjustment algorithm; interesting branching lead, but separate from the directly connected dispute followed today."
+    },
+    {
+      "candidate": "On Research and Writing: The Growing Niches of the Saber-Sphere",
+      "url": "https://blogs.fangraphs.com/on-research-and-writing-the-growing-niches-of-the-saber-sphere/",
+      "reason": "Writer's reflection and diverse replies about accessibility and research roles; retained for a future investigation about community roles rather than the current methodological chain."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1020Z-S01",
+      "key": "url:https://sabr.org/sabermetrics/what-to-research",
+      "url": "https://sabr.org/sabermetrics/what-to-research",
+      "title": "A Guide to Sabermetric Research: What To Research",
+      "type": "professional community guide",
+      "reporter_role": "Phil Birnbaum, baseball statistical researcher and SABR guide author",
+      "published": "undated; update references 2012 annual",
+      "accessed": "2026-12-22",
+      "scope_read": "Full public guide section and update footnote",
+      "access_limit": "Practitioner's guide, not a population survey; historical example described by author and footnote, not independent review of the later attendance study.",
+      "evidence_chain": "birnbaum-research-guide",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1020Z-S02",
+      "key": "url:https://sabr.org/journal/article/do-clutch-hitters-exist/",
+      "url": "https://sabr.org/journal/article/do-clutch-hitters-exist/",
+      "title": "Do Clutch Hitters Exist?",
+      "type": "professional research journal article",
+      "reporter_role": "Dick Cramer, sabermetric researcher",
+      "published": "1977",
+      "accessed": "2026-12-22",
+      "scope_read": "Full original journal article, two-season dataset and interpretation",
+      "access_limit": "Two seasons, small effective opportunities per batter and noisy residuals; author acknowledges difficulty of rigorously establishing a limit on chance variation. Later directly contested; not a current definitive sports finding.",
+      "evidence_chain": "sabr-clutch-hitting-debate",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1020Z-S03",
+      "key": "url:https://sabr.org/journal/article/underestimating-the-fog/",
+      "url": "https://sabr.org/journal/article/underestimating-the-fog/",
+      "title": "Underestimating the Fog",
+      "type": "professional research journal article",
+      "reporter_role": "Bill James, baseball researcher and former user of the criticized method",
+      "published": "2004",
+      "accessed": "2026-12-22",
+      "scope_read": "Original Baseball Research Journal 33 PDF pp. 29–33 and canonical SABR article listing",
+      "access_limit": "Argument and worked illustrations; not proof that any particular ability exists, and the blanket interpretation of apparent randomness is disputed by subsequent sources.",
+      "evidence_chain": "sabr-clutch-hitting-debate",
+      "related_ids": [
+        "S20261222T1020Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T1020Z-S04",
+      "key": "url:https://sabr.org/journal/article/clutch-hitting-and-the-cramer-test/",
+      "url": "https://sabr.org/journal/article/clutch-hitting-and-the-cramer-test/",
+      "title": "Clutch Hitting and the Cramer Test",
+      "type": "professional research journal article",
+      "reporter_role": "Phil Birnbaum, sabermetric researcher",
+      "published": "2008",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, simulation, power checks, multiyear results",
+      "access_limit": "Simulation conditions and effect definitions are chosen by investigator, not independent verification of actual players' ability. The variant and inference are themselves contested by James.",
+      "evidence_chain": "sabr-clutch-hitting-debate",
+      "related_ids": [
+        "S20261222T1020Z-S02",
+        "S20261222T1020Z-S03"
+      ]
+    },
+    {
+      "id": "S20261222T1020Z-S05",
+      "key": "url:https://sabr.org/journal/article/mapping-the-fog-a-response-to-clutch-hitting-and-the-cramer-test/",
+      "url": "https://sabr.org/journal/article/mapping-the-fog-a-response-to-clutch-hitting-and-the-cramer-test/",
+      "title": "Mapping the Fog: A Response to Clutch Hitting and the Cramer Test",
+      "type": "professional research journal article",
+      "reporter_role": "Bill James, responding directly to Birnbaum",
+      "published": "2008",
+      "accessed": "2026-12-22",
+      "scope_read": "Full response, points 1–5 concerning scope and evidential claim",
+      "access_limit": "Author's interpretation of the prior response; Birnbaum has explicitly posed a method-sensitivity question, so the claimed mismatch is itself disputed, not a neutral judgment.",
+      "evidence_chain": "sabr-clutch-hitting-debate",
+      "related_ids": [
+        "S20261222T1020Z-S03",
+        "S20261222T1020Z-S04"
+      ]
+    },
+    {
+      "id": "S20261222T1020Z-S06",
+      "key": "url:https://sabr.org/journal/article/clutch-hitting-revisited/",
+      "url": "https://sabr.org/journal/article/clutch-hitting-revisited/",
+      "title": "Clutch Hitting Revisited",
+      "type": "professional research journal article",
+      "reporter_role": "Dick Cramer and Pete Palmer, revisiting earlier analysis",
+      "published": "2008",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, expanded data and results, caveats and update note",
+      "access_limit": "Same investigators and related debate, not fully independent replication. Results apply to defined metrics, periods and selected careers, not all forms of psychological pressure or individual ability.",
+      "evidence_chain": "sabr-clutch-hitting-debate",
+      "related_ids": [
+        "S20261222T1020Z-S02",
+        "S20261222T1020Z-S03",
+        "S20261222T1020Z-S04",
+        "S20261222T1020Z-S05"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1020Z-O01",
+      "source_id": "S20261222T1020Z-S01",
+      "locator": "Full public guide section and update footnote",
+      "evidence_kind": "reported practice",
+      "observation": "Birnbaum describes questions emerging from fan conversations, unsupported claims by broadcasters, comments on articles and reading past studies. His example about whether a starting pitcher affects attendance gained a follow-up note when a later analysis was identified. He advocates knowing existing work before attempting a new study, while treating informal techniques as approachable starting points.",
+      "interpretation": "Research can emerge from ordinary cultural participation and challenges to common claims, rather than a commissioned question or formal academic program.",
+      "limits": "Practitioner's guide, not a population survey; historical example described by author and footnote, not independent review of the later attendance study.",
+      "context": "SABR community of practice",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "independent sports research"
+      ],
+      "activities": [
+        "question discovery",
+        "literature search"
+      ],
+      "methods": [
+        "exploratory quantitative inquiry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "amateur inquiry",
+        "existing learning resource"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1020Z-O02",
+      "source_id": "S20261222T1020Z-S02",
+      "locator": "Full original journal article, two-season dataset and interpretation",
+      "evidence_kind": "reported analysis",
+      "observation": "Cramer compared measures of batting quantity and timing for 1969 and 1970, using play-by-play results available only for those seasons at the time. For 60 National League and 62 American League batters, year-to-year residual comparisons had very low squared correlations (.038 and .055). He inferred that any distinctive ability was negligible.",
+      "interpretation": "The ability to investigate an everyday claim depended on a newly available record and an operational definition. The strength of the conclusion depends on the capacity of the measure to detect plausible effects.",
+      "limits": "Two seasons, small effective opportunities per batter and noisy residuals; author acknowledges difficulty of rigorously establishing a limit on chance variation. Later directly contested; not a current definitive sports finding.",
+      "context": "Historical baseball statistical research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative sports research"
+      ],
+      "activities": [
+        "construct operationalization",
+        "comparative analysis"
+      ],
+      "methods": [
+        "historical data analysis",
+        "correlation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "restricted evidence",
+        "contested inference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T1020Z-O03",
+      "source_id": "S20261222T1020Z-S03",
+      "locator": "Original Baseball Research Journal 33 PDF pp. 29–33 and canonical SABR article listing",
+      "evidence_kind": "methodological critique",
+      "observation": "James describes having applied reasoning similar to Cramer's to reject purported abilities, then becoming concerned that differences between noisy component measurements were too unstable across years. He argues that failing to find persistence may show inadequacy of the test rather than absence of the phenomenon, explicitly separating this concern from a claim that the abilities must exist.",
+      "interpretation": "Methodological self-critique may reopen many old questions, including those the critic himself had previously treated as answered.",
+      "limits": "Argument and worked illustrations; not proof that any particular ability exists, and the blanket interpretation of apparent randomness is disputed by subsequent sources.",
+      "context": "Sabermetric methodological debate",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "method critique",
+        "reconsideration"
+      ],
+      "methods": [
+        "measurement reasoning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory interpretation",
+        "self-correction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1020Z-O04",
+      "source_id": "S20261222T1020Z-S04",
+      "locator": "Full article, simulation, power checks, multiyear results",
+      "evidence_kind": "reported analysis",
+      "observation": "Birnbaum tested a variation of the historical study against additional real seasons and simulated known effects. With a simulated standard deviation of .030, 11 of 14 runs detected a difference at the stated level; at .015, 11 of 56 did. He uses these comparisons to argue that the test could identify sufficiently large effects, while smaller effects are difficult to resolve.",
+      "interpretation": "Testing whether a research method can detect a hypothetical phenomenon changes the debate from absence versus existence to sensitivity under assumptions.",
+      "limits": "Simulation conditions and effect definitions are chosen by investigator, not independent verification of actual players' ability. The variant and inference are themselves contested by James.",
+      "context": "Sabermetric replication and method evaluation",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative research",
+        "methodological research"
+      ],
+      "activities": [
+        "method evaluation",
+        "sensitivity assessment"
+      ],
+      "methods": [
+        "simulation",
+        "statistical power"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GPOWER"
+      ],
+      "signals": [
+        "contradictory evidence",
+        "detection limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1020Z-O05",
+      "source_id": "S20261222T1020Z-S05",
+      "locator": "Full response, points 1–5 concerning scope and evidential claim",
+      "evidence_kind": "methodological disagreement",
+      "observation": "James says his criticism addressed whether a method reliably works, while he views Birnbaum's response as addressing whether the proposed ability exists or is substantively large. He contests the characterization of the specific method being tested and reiterates that his methodological criticism does not require him to endorse the ability's existence.",
+      "interpretation": "Disputants may seem to disagree about a finding while investigating different questions or applying different standards of inference; preserving those distinctions matters more than a vote.",
+      "limits": "Author's interpretation of the prior response; Birnbaum has explicitly posed a method-sensitivity question, so the claimed mismatch is itself disputed, not a neutral judgment.",
+      "context": "Public scholarly debate within an independent research community",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "clarifying research question",
+        "critique and response"
+      ],
+      "methods": [
+        "argument analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contested question",
+        "competing explanations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1020Z-O06",
+      "source_id": "S20261222T1020Z-S06",
+      "locator": "Full article, expanded data and results, caveats and update note",
+      "evidence_kind": "reported analysis",
+      "observation": "Cramer and Palmer reexamined the question using much longer play-by-play coverage from Retrosheet, including 897 sufficiently long careers. They reported that the distribution of their career-level metric was consistent with chance variations around an approximately unchanged average; they accepted that individual-level effects can be hard to identify. An addendum notes that earlier newly supplied data changed which career was at the high extreme.",
+      "interpretation": "Access to a longer record permits different questions, not just repetition of the original two-season study. Expanded evidence can preserve qualified disagreement over detection limits even while supporting a previous conclusion.",
+      "limits": "Same investigators and related debate, not fully independent replication. Results apply to defined metrics, periods and selected careers, not all forms of psychological pressure or individual ability.",
+      "context": "Expanded historical sports records",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative research"
+      ],
+      "activities": [
+        "reanalysis",
+        "method revision"
+      ],
+      "methods": [
+        "historical cohort analysis",
+        "distribution comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Retrosheet"
+      ],
+      "signals": [
+        "new access",
+        "qualified agreement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Explore other cases in which an amateur research community develops or abandons a measure after a disagreement, including examples without large quantitative records. Check whether revised methods spread beyond their originating community."
+}

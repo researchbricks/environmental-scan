@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1000Z",
+  "scheduled_for": "2026-12-22T10:00:00Z",
+  "recorded_at": "2026-12-22T10:00:38.699Z",
+  "note_path": "rounds/ongoing/2026-12-22/1000Z.md",
+  "status": "evidence",
+  "question": "Can simulated interviews open up a genuinely new space for methodological rehearsal, and what can human roleplay accomplish that such simulations do not?",
+  "queries": [
+    "LLM simulated participants research exploratory hypothesis generation human participants validation qualitative user research empirical study synthetic users limitations",
+    "synthetic participants qualitative research research design question generation pilot simulation human comparison study HCI",
+    "researchers synthetic respondents pilot studies generating hypotheses before human data empirical survey simulation human limitations",
+    "LLM simulated participant interview training rehearsal qualitative researchers interview practice empirical study human roleplay research interview 2025 2026",
+    "Simulated Interviews Real Results Arteaga standardized research participants 2026 published training sample",
+    "Using generative AI for interview simulations to enhance student research skills author pilot nursing students number"
+  ],
+  "screened": [
+    {
+      "candidate": "This human study did not involve human subjects",
+      "url": "https://arxiv.org/abs/2602.15785",
+      "reason": "Useful methodological validation preprint, but concentrates on causal estimation rather than observed training and protocol changes; retained as lead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1000Z-S01",
+      "key": "url:https://arxiv.org/abs/2610.27333",
+      "url": "https://arxiv.org/abs/2610.27333",
+      "title": "Inspectable LLM-Simulated Participants for Qualitative Interview Rehearsal",
+      "type": "preprint",
+      "reporter_role": "Hangyue Zhang, Qiran Hu, Ziyi Zhang, Hyanghee Park and Yun Huang, Rehearsim research team",
+      "published": "2026-10-19",
+      "accessed": "2026-12-22",
+      "scope_read": "Full preprint v1, sections 4–5.3 and limitations https://arxiv.org/html/2610.27333v1",
+      "access_limit": "Preprint; short probe study, no observed fieldwork transfer or evidence that revisions improved real interviews; synthetic statements are not human testimony.",
+      "evidence_chain": "zhang-rehearsim",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1000Z-S02",
+      "key": "doi:10.21203/rs.3.rs-6573498/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-6573498/v1",
+      "title": "Simulated Interviews, Real Results: A feasibility Study Implementing Standardized Research Participants cases in Qualitative Research Training with Older Adults",
+      "type": "preprint",
+      "reporter_role": "Ignacia Arteaga, Alma Hernandez de Jesus, Brandi Ginn, Corey Abramson and Daniel Dohan, qualitative research trainers",
+      "published": "2025-07-07",
+      "accessed": "2026-12-22",
+      "scope_read": "Author preprint PDF mirrored on Semantic Scholar, methods and results pp. 3–10; PubMed preprint metadata",
+      "access_limit": "Feasibility pilot, no control or independent follow-up test, non-peer-reviewed. No personal health information or actor profiles retained.",
+      "evidence_chain": "arteaga-standardized-research-participants",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1000Z-S03",
+      "key": "doi:10.1128/jmbe.00122-25",
+      "url": "https://doi.org/10.1128/jmbe.00122-25",
+      "title": "Using generative AI for interview simulations to enhance student research skills in biology education",
+      "type": "journal article",
+      "reporter_role": "Jonathan I. Millen, university instructor and tool designer",
+      "published": "2025-08",
+      "accessed": "2026-12-22",
+      "scope_read": "Full paper, procedure and pilot outcomes at lines 61–85",
+      "access_limit": "Small uncontrolled before/after survey; actual research-class use and transfer into field interviewing unverified. No clinical advice or private data recorded.",
+      "evidence_chain": "millen-longevity-interview-simulator",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1000Z-S04",
+      "key": "doi:10.1017/pds.2026.10618",
+      "url": "https://doi.org/10.1017/pds.2026.10618",
+      "title": "Can LLM-driven synthetic participants help user research? A case study in designing augmented reality for education",
+      "type": "conference paper",
+      "reporter_role": "Suyi Xu, Rafael Roberto, Manoela Silva, Ziwei Gao and Qi Liu, design research team",
+      "published": "2026-08",
+      "accessed": "2026-12-22",
+      "scope_read": "Full open paper, results and discussion sections 3–4",
+      "access_limit": "One design case with a prior human comparator; no validation of novel hypotheses or later deployment outcomes. Costs and simulated speed omit the value of independent human evidence.",
+      "evidence_chain": "xu-ar-education-synthetic-participants",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1000Z-S05",
+      "key": "doi:10.1177/25152459261461505",
+      "url": "https://doi.org/10.1177/25152459261461505",
+      "title": "The Threat of Analytic Flexibility in Using Large Language Models to Simulate Human Data",
+      "type": "journal article",
+      "reporter_role": "Jamie Cummins, social science methods researcher",
+      "published": "2026",
+      "accessed": "2026-12-22",
+      "scope_read": "Full text abstract and discussion, two empirical case studies",
+      "access_limit": "Two case studies, not a universal bound on models; no fieldwork transfer or comparison of AI rehearsal with human coaching. No individual or political profiling details included.",
+      "evidence_chain": "cummins-silicon-sample-analytic-flexibility",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1000Z-O01",
+      "source_id": "S20261222T1000Z-S01",
+      "locator": "Full preprint v1, sections 4–5.3 and limitations https://arxiv.org/html/2610.27333v1",
+      "evidence_kind": "reported evaluation",
+      "observation": "In a study of 21 qualitative researchers, 17 revised at least one of research context, target population or interview questions after using Rehearsim; 11 revised questions. Nine raised concerns about interviews being too easy. One researcher withheld a revision because the unexpected answer was synthetic; others saw their protocol as already adequate or lacking contextual detail. The authors distinguish observed edits from self-assessed improvement.",
+      "interpretation": "Simulation may expose assumptions or support rehearsal, while simultaneously concealing weak questions and suppressing genuine curiosity. It can prompt revisions without proving their quality.",
+      "limits": "Preprint; short probe study, no observed fieldwork transfer or evidence that revisions improved real interviews; synthetic statements are not human testimony.",
+      "context": "Qualitative research protocol preparation",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "HCI research"
+      ],
+      "activities": [
+        "protocol rehearsal",
+        "research framing",
+        "interview preparation"
+      ],
+      "methods": [
+        "think-aloud",
+        "protocol comparison",
+        "user study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Rehearsim"
+      ],
+      "signals": [
+        "emerging practice",
+        "overcooperative simulation"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1000Z-O02",
+      "source_id": "S20261222T1000Z-S02",
+      "locator": "Author preprint PDF mirrored on Semantic Scholar, methods and results pp. 3–10; PubMed preprint metadata",
+      "evidence_kind": "reported experience",
+      "observation": "Four novice staff received training with experienced human actors and faculty debriefs. The actors objected to pure improvisation because it left unclear what to portray and how to assess trainees; the team negotiated standardized situations with latitude for spontaneous responses. Trainees reviewed recordings; actors reported improvements but remaining question clarity and transitions needed work.",
+      "interpretation": "Human collaborators can help define what successful rehearsal means and reveal interactional and ethical challenges; this existing approach predates AI replacement claims.",
+      "limits": "Feasibility pilot, no control or independent follow-up test, non-peer-reviewed. No personal health information or actor profiles retained.",
+      "context": "Qualitative social science training, simulation lab",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "research education"
+      ],
+      "activities": [
+        "interview rehearsal",
+        "feedback",
+        "research training"
+      ],
+      "methods": [
+        "standardized roleplay",
+        "debrief",
+        "video reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "collaborative scenario design"
+      ],
+      "technology_maturity": "pilot",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1000Z-O03",
+      "source_id": "S20261222T1000Z-S03",
+      "locator": "Full paper, procedure and pilot outcomes at lines 61–85",
+      "evidence_kind": "reported evaluation",
+      "observation": "Six senior nursing students used a repeatable simulated interview with worksheet, quiz and reflection. Median self-reported interview comfort changed from 3 to 4 (p=.030); confidence and ethical understanding changes were not statistically significant. Some found the responses overly polished. The intended biology research class was not offered that year, so the pilot used another group.",
+      "interpretation": "Convenient practice may increase reported comfort independently of measured competence and may miss difficult interpersonal dynamics.",
+      "limits": "Small uncontrolled before/after survey; actual research-class use and transfer into field interviewing unverified. No clinical advice or private data recorded.",
+      "context": "Research skills education and pilot deployment",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research education"
+      ],
+      "activities": [
+        "practice",
+        "question preparation",
+        "reflection"
+      ],
+      "methods": [
+        "pre/post survey",
+        "AI rehearsal"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Longevity Games Interview Simulator"
+      ],
+      "signals": [
+        "confidence",
+        "limitations"
+      ],
+      "technology_maturity": "pilot",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1000Z-O04",
+      "source_id": "S20261222T1000Z-S04",
+      "locator": "Full open paper, results and discussion sections 3–4",
+      "evidence_kind": "reported comparison",
+      "observation": "Comparison of human teacher responses and synthetic responses found overlap on open-ended topics but missed a specific teacher-reported benefit and differences on priorities. On institutional support, humans used all five ratings and 16 reported no support; synthetic responses clustered around moderate ratings. The authors report a significant distribution difference. Repeated synthetic output also increases analysis workload.",
+      "interpretation": "Exploring candidate questions with simulation is not equivalent to learning the circumstances or priorities of actual teachers.",
+      "limits": "One design case with a prior human comparator; no validation of novel hypotheses or later deployment outcomes. Costs and simulated speed omit the value of independent human evidence.",
+      "context": "Augmented reality education discovery research",
+      "regions": [
+        "Brazil",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design research"
+      ],
+      "activities": [
+        "early discovery",
+        "comparison"
+      ],
+      "methods": [
+        "open-ended response comparison",
+        "Likert distribution comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "generic responses",
+        "missed context",
+        "new analysis workload"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1000Z-O05",
+      "source_id": "S20261222T1000Z-S05",
+      "locator": "Full text abstract and discussion, two empirical case studies",
+      "evidence_kind": "experimental result",
+      "observation": "Across 252 alternative configurations in a controlled case study, the degree to which simulated samples recovered human rankings, distributions and scale relationships varied. Configurations that matched one aspect often did poorly on another. A second analysis of 66 configurations found correspondence varied materially with plausible researcher choices.",
+      "interpretation": "Rehearsal material itself has methodological degrees of freedom; plausible output should not be treated as evidence independent of the choices used to produce it.",
+      "limits": "Two case studies, not a universal bound on models; no fieldwork transfer or comparison of AI rehearsal with human coaching. No individual or political profiling details included.",
+      "context": "Methods research on synthetic datasets",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "method validation",
+        "sensitivity assessment"
+      ],
+      "methods": [
+        "configuration sensitivity study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "analytic flexibility",
+        "validity threat"
+      ],
+      "technology_maturity": "experimental",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Seek evidence of transfer into subsequent real interviews, ideally comparisons of independent human feedback, peer roleplay, simulation-only rehearsal and ordinary piloting."
+}
