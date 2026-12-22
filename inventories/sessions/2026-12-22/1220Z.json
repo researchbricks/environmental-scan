@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1220Z",
+  "scheduled_for": "2026-12-22T12:20:00Z",
+  "recorded_at": "2026-12-22T12:20:52.091Z",
+  "note_path": "rounds/ongoing/2026-12-22/1220Z.md",
+  "status": "evidence",
+  "question": "When does collecting a reusable continuous record make new inquiry possible, and when is a question-specific design indispensable?",
+  "queries": [
+    "long term ecological acoustic monitoring archive retrospective research new questions historical recordings researchers marine sound archive case study",
+    "long term passive acoustic monitoring archived recordings retrospective analysis new species questions challenges ecological data reuse",
+    "historical sound recording archive phenology research repeated recordings archive bias scientific study birds",
+    "Australia acoustic observatory data first retrospective research recorded sounds new questions study archive Roe",
+    "acoustic observatory archival recordings retrospective Australian birds acoustic phenology study open data A2O",
+    "historical bird recordings archive change song decades retrospective acoustic research archive bias ancient recordings study",
+    "\"Australian Acoustic Observatory\" recordings \"we\" study birds retrospective acoustic phenology analysis data reused",
+    "\"Australian Acoustic Observatory\" soundscape study wildfires acoustic monitoring 2024 2025 used archived",
+    "\"Australian Acoustic Observatory\" research results use data ecology publication acoustic rainfall drought phenology"
+  ],
+  "screened": [
+    {
+      "candidate": "Annotated Avian Acoustics from the Australian Acoustic Observatory",
+      "reason": "Structured dataset search preview was promising but full record not accessible, omitted."
+    },
+    {
+      "candidate": "Persistence of song types over four decades",
+      "reason": "Full reader requires a challenge; omitted rather than bypassing."
+    },
+    {
+      "candidate": "Marine acoustic observatory literature",
+      "reason": "Not pursued; terrestrial ecological evidence sufficient for this session."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1220Z-S01",
+      "key": "doi:10.1111/2041-210x.13660",
+      "url": "https://doi.org/10.1111/2041-210x.13660",
+      "title": "The Australian Acoustic Observatory",
+      "type": "journal-article",
+      "reporter_role": "Roe and collaborators, observatory builders",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, aims, data management and discussion",
+      "access_limit": "Infrastructure report, expected long-term volume rather than verified complete dataset; the recording design excludes some sounds, and deployment was disrupted. No generic claim of representativeness.",
+      "evidence_chain": "A2O-continuous-record",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1220Z-S02",
+      "key": "doi:10.1016/j.ecolind.2023.109937",
+      "url": "https://doi.org/10.1016/j.ecolind.2023.109937",
+      "title": "Effectiveness of acoustic indices as indicators of vertebrate biodiversity",
+      "type": "journal-article",
+      "reporter_role": "Allen-Ankins and colleagues, ecological researchers",
+      "published": "2023",
+      "accessed": "2026-12-22",
+      "scope_read": "Open published PDF abstract, introduction, table 1",
+      "access_limit": "Six sites; matched observations, not proof that acoustic counts replace manual surveys, and site-specific factors and non-avian taxa still need work.",
+      "evidence_chain": "A2O-continuous-record",
+      "related_ids": [
+        "S20261222T1220Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1220Z-S03",
+      "key": "doi:10.3389/fevo.2021.809576",
+      "url": "https://doi.org/10.3389/fevo.2021.809576",
+      "title": "Key Issues for Realizing Open Ecoacoustic Monitoring in Australia",
+      "type": "journal-article",
+      "reporter_role": "Vella et al., ecoacoustic researchers and platform developers",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, abstract, recommendations and limitations",
+      "access_limit": "Australian conservation/land management sample, no commercial consultants, tool review not exhaustive, remedies proposed rather than evaluated. Some authors overlap with the observatory project.",
+      "evidence_chain": "Australian-ecoacoustic-practice-workshops",
+      "related_ids": [
+        "S20261222T1220Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1220Z-S04",
+      "key": "doi:10.1093/ornithology/ukae004",
+      "url": "https://doi.org/10.1093/ornithology/ukae004",
+      "title": "Proper archiving of bird sound recordings",
+      "type": "journal-article",
+      "reporter_role": "R. D. Lima, ornithological researcher",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "PDF literature survey and discussion, pp. 2–4",
+      "access_limit": "170 selected taxonomic studies from 17 journals, 2000–2022, not all bioacoustic research. Recommendations for journals and embargoes not tested.",
+      "evidence_chain": "ornithology-sound-archiving-audit",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1220Z-S05",
+      "key": "doi:10.1111/csp2.13132",
+      "url": "https://doi.org/10.1111/csp2.13132",
+      "title": "Effective ecological monitoring using passive acoustic sensors: Recommendations for conservation practitioners",
+      "type": "journal-article",
+      "reporter_role": "Teixeira et al., conservation practitioners and ecological researchers (including observatory investigators)",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Full text, introduction, objectives, storage and conclusion",
+      "access_limit": "Recommendations synthesize literature and experience, not a head-to-head trial of approaches. They assume acoustic monitoring already selected as appropriate.",
+      "evidence_chain": "targeted-acoustic-monitoring-guidance",
+      "related_ids": [
+        "S20261222T1220Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1220Z-O01",
+      "source_id": "S20261222T1220Z-S01",
+      "locator": "Full article, aims, data management and discussion",
+      "evidence_kind": "documentary-evidence",
+      "observation": "The team set out to create a continuous terrestrial sound archive without choosing individual target species in advance. By June 2020 it reported more than 300 planned devices deployed, with web browsing, listening and annotation integrated. Local maintenance partners and reliable recording remained critical.",
+      "interpretation": "A record designed to outlive individual questions can enable later questions about events no observer anticipated.",
+      "limits": "Infrastructure report, expected long-term volume rather than verified complete dataset; the recording design excludes some sounds, and deployment was disrupted. No generic claim of representativeness.",
+      "context": "Continental ecology infrastructure",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Longitudinal ecological monitoring"
+      ],
+      "activities": [
+        "Data collection",
+        "Data stewardship",
+        "Exploratory analysis"
+      ],
+      "methods": [
+        "Passive acoustic monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "Infrastructure-first inquiry"
+      ],
+      "tools": [
+        "Acoustic archive"
+      ],
+      "signals": [
+        "New capability",
+        "Maintenance burden"
+      ],
+      "technology_maturity": "in-use",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1220Z-O02",
+      "source_id": "S20261222T1220Z-S02",
+      "locator": "Open published PDF abstract, introduction, table 1",
+      "evidence_kind": "reported-empirical-result",
+      "observation": "Researchers compared acoustic summaries with manual vertebrate surveys across six locations. Some indices correlated with surveyed richness and counts; combinations improved predictive results over single indices. Associations varied by group and diversity measure; two planned repeat survey locations were inaccessible after rain.",
+      "interpretation": "A shared continuous data stream can support a separate methodological question, but auxiliary ground observations constrain what it can establish.",
+      "limits": "Six sites; matched observations, not proof that acoustic counts replace manual surveys, and site-specific factors and non-avian taxa still need work.",
+      "context": "Testing biodiversity summaries with existing observatory data",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Comparative ecological research"
+      ],
+      "activities": [
+        "Method evaluation",
+        "Data reuse"
+      ],
+      "methods": [
+        "Matched surveys",
+        "Acoustic indices"
+      ],
+      "frameworks_or_combinations": [
+        "Mixed measurement channels"
+      ],
+      "tools": [],
+      "signals": [
+        "Conditional utility"
+      ],
+      "technology_maturity": "evaluated",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1220Z-O03",
+      "source_id": "S20261222T1220Z-S03",
+      "locator": "Full article, abstract, recommendations and limitations",
+      "evidence_kind": "reported-experience",
+      "observation": "Workshops with 23 practitioners from 10 organizations plus a standards and tools review identified inadequate metadata coverage, nonstandard annotations, need for affordable storage and training, and tensions around intellectual property. The authors distinguish access to descriptive metadata from sensitive detail.",
+      "interpretation": "The possible question space of a shared record depends on institutions, data rights, and learning access as well as software.",
+      "limits": "Australian conservation/land management sample, no commercial consultants, tool review not exhaustive, remedies proposed rather than evaluated. Some authors overlap with the observatory project.",
+      "context": "Ecoacoustic practice and interoperability",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Practice research"
+      ],
+      "activities": [
+        "Workshops",
+        "Data management",
+        "Training"
+      ],
+      "methods": [
+        "Practitioner workshop",
+        "Tools review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Cost",
+        "Intellectual property",
+        "Standards gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1220Z-O04",
+      "source_id": "S20261222T1220Z-S04",
+      "locator": "PDF literature survey and discussion, pp. 2–4",
+      "evidence_kind": "documentary-evidence",
+      "observation": "Of 131 taxonomic studies with adequate information, 42 used only archived sounds. Across 166 fully checkable studies, only 24 supplied unique identifiers for every recording analyzed. Archiving improved with publication year but many recordings remained inaccessible or untraceable.",
+      "interpretation": "A sound file becomes a reusable research specimen only if preserved and unambiguously identifiable; even an established repository ecosystem is insufficient alone.",
+      "limits": "170 selected taxonomic studies from 17 journals, 2000–2022, not all bioacoustic research. Recommendations for journals and embargoes not tested.",
+      "context": "Literature audit",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Meta-research"
+      ],
+      "activities": [
+        "Archive assessment",
+        "Evidence referencing"
+      ],
+      "methods": [
+        "Publication audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Macaulay Library",
+        "Xeno-canto"
+      ],
+      "signals": [
+        "Untraceable evidence",
+        "Improving practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1220Z-O05",
+      "source_id": "S20261222T1220Z-S05",
+      "locator": "Full text, introduction, objectives, storage and conclusion",
+      "evidence_kind": "proposed-explanation",
+      "observation": "The authors argue for setting the management question before collection in targeted programs because recorded data may not suit later questions. They explicitly endorse broad general-purpose monitoring alongside targeted programs and recognize delayed discovery as analytic capabilities improve.",
+      "interpretation": "The apparent conflict between resource-first and question-first research is partly about purpose: a public observatory versus a decision-specific monitoring program.",
+      "limits": "Recommendations synthesize literature and experience, not a head-to-head trial of approaches. They assume acoustic monitoring already selected as appropriate.",
+      "context": "Conservation practice guidance",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Methodological guidance"
+      ],
+      "activities": [
+        "Research planning",
+        "Method selection"
+      ],
+      "methods": [
+        "Question-driven monitoring"
+      ],
+      "frameworks_or_combinations": [
+        "Targeted plus general-purpose monitoring"
+      ],
+      "tools": [],
+      "signals": [
+        "Counterargument",
+        "Decision relevance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Examine a documented attempt to decline or redirect otherwise interesting inquiry because the relevant resources existed but the question or decision was judged unimportant; contrast with genuinely emergent inquiry."
+}
