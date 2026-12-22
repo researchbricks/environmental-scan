@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1050Z",
+  "scheduled_for": "2026-12-22T10:50:00Z",
+  "recorded_at": "2026-12-22T10:53:38.262Z",
+  "note_path": "rounds/ongoing/2026-12-22/1050Z.md",
+  "status": "evidence",
+  "question": "When does an image made for a different purpose open a past time horizon for ecological inquiry, and when is that horizon inaccessible despite surviving images?",
+  "queries": [
+    "historical aerial photography declassified satellite imagery environmental change previously impossible reconstruction research accuracy study historical imagery wetlands",
+    "historical photographs repeat photography ecology glacier vegetation archives research limitations historical sampling primary study",
+    "using historical ship logbooks climate reconstruction new observations historical climate researchers digitized archives comparison primary study",
+    "Hendrick Copenheaver 2009 repeat photography 237 55 10.1659/mrd.1028 full text",
+    "Estimates of Little Ice Age Climate Munroe DOI",
+    "Detecting Vegetation to Open Water Transitions 3976 authors"
+  ],
+  "screened": [
+    {
+      "candidate": "Historical ship logs",
+      "reason": "not selected here since earlier inventory includes historical weather and volunteer capture; maintain focus on the photographic mechanism"
+    },
+    {
+      "candidate": "Norwegian monoplotting paper",
+      "url": "https://doi.org/10.1080/13658816.2021.1871910",
+      "reason": "publisher body inaccessible; not promoted into evidence"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1050Z-S01",
+      "key": "doi:10.1002/ece3.7001",
+      "url": "https://doi.org/10.1002/ece3.7001",
+      "title": "Picture worth a thousand words: Updating repeat photography for 21st century ecologists",
+      "type": "scientific-publication",
+      "reporter_role": "William Hammond and ecological research collaborators",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "scope_read": "PMC full text, sections 2.2–2.6, results and Table 1",
+      "access_limit": "Similarity reflects alignment, not identical vegetation or measurement accuracy; old images spanned at most sixteen years in the study, not a century.",
+      "evidence_chain": "hammond-repeat-photo-2020",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1050Z-S02",
+      "key": "doi:10.1659/mrd.1028",
+      "url": "https://doi.org/10.1659/mrd.1028",
+      "title": "Using repeat landscape photography to assess vegetation changes in rural communities of the southern Appalachian Mountains in Virginia, USA",
+      "type": "scientific-publication",
+      "reporter_role": "Laura Hendrick and Carolyn Copenheaver, forestry researchers",
+      "published": "2009",
+      "accessed": "2026-12-22",
+      "scope_read": "Author article reproduced in openly licensed full text, methods, results and discussion; institutional bibliographic record",
+      "access_limit": "Roadside sampling and distinctive landmarks bias the sample; paired photos are not a representative area sample.",
+      "evidence_chain": "hendrick-rephoto-2009",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1050Z-S03",
+      "key": "doi:10.1657/1523-0430(2003)035[0489:eoliac]2.0.co;2",
+      "url": "https://doi.org/10.1657/1523-0430(2003)035[0489:eoliac]2.0.co;2",
+      "title": "Estimates of Little Ice Age Climate Inferred through Historical Rephotography, Northern Uinta Mountains, U.S.A.",
+      "type": "scientific-publication",
+      "reporter_role": "Jeffrey Munroe, geologist",
+      "published": "2003",
+      "accessed": "2026-12-22",
+      "scope_read": "Author-hosted full article, methods, results and discussion",
+      "access_limit": "An inferred temperature change assumes a vegetation response to climate; alternative disturbances are discussed. Relative meadow area in angled images is not true ground area.",
+      "evidence_chain": "munroe-uinta-2003",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1050Z-S04",
+      "key": "doi:10.3390/land2020194",
+      "url": "https://doi.org/10.3390/land2020194",
+      "title": "Historical and Contemporary Geographic Data Reveal Complex Spatial and Temporal Responses of Vegetation to Climate and Land Stewardship",
+      "type": "scientific-publication",
+      "reporter_role": "Miguel Villarreal and USGS collaborators",
+      "published": "2013",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher full text, sections 1.4, 2.5–2.6",
+      "access_limit": "Repeat locations are selected, not random. Ownership is a proxy for land use; local causal attribution remains uncertain.",
+      "evidence_chain": "villarreal-santa-cruz-2013",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1050Z-S05",
+      "key": "doi:10.3390/rs14163976",
+      "url": "https://doi.org/10.3390/rs14163976",
+      "title": "Detecting Vegetation to Open Water Transitions in a Subtropical Wetland Landscape from Historical Panchromatic Aerial Photography and Multispectral Satellite Imagery",
+      "type": "scientific-publication",
+      "reporter_role": "Lukas Lamb and FIU ecology collaborators",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher PDF and indexed methods, conclusions, abstract",
+      "access_limit": "One local study; overall accuracy can hide change-specific errors. No universal suitability or exclusive benefit of AI demonstrated.",
+      "evidence_chain": "lamb-wetland-2022",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1050Z-O01",
+      "source_id": "S20261222T1050Z-S01",
+      "locator": "PMC full text, sections 2.2–2.6, results and Table 1",
+      "evidence_kind": "observed-result",
+      "observation": "The team recovered 86 of 100 repeat points during its three-year study, including 15 based on earlier images. Mean similarity was reported as 92%; an intervening wildfire did not significantly reduce relocation similarity.",
+      "interpretation": "A modern photographic record can be designed for future revisits without having an installed permanent marker. It creates a later comparison capability, not just faster editing.",
+      "limits": "Similarity reflects alignment, not identical vegetation or measurement accuracy; old images spanned at most sixteen years in the study, not a century.",
+      "context": "Field ecology in New Mexico",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research",
+        "historical ecology"
+      ],
+      "activities": [
+        "repeat observation",
+        "establish baseline"
+      ],
+      "methods": [
+        "repeat photography"
+      ],
+      "frameworks_or_combinations": [
+        "historical and contemporary photographs"
+      ],
+      "tools": [
+        "digital camera",
+        "GIMP"
+      ],
+      "signals": [
+        "new observation capability"
+      ],
+      "technology_maturity": "field-tested",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1050Z-O02",
+      "source_id": "S20261222T1050Z-S02",
+      "locator": "Author article reproduced in openly licensed full text, methods, results and discussion; institutional bibliographic record",
+      "evidence_kind": "observed-result",
+      "observation": "Only 55 of 237 archived images yielded usable pairs. Local residents were the most effective source for finding viewpoints. Weather could be addressed by repeat visits, but buildings or vegetation blocking former views could not.",
+      "interpretation": "The recoverable past is partly determined by local knowledge and physical access, rather than image-processing quality alone.",
+      "limits": "Roadside sampling and distinctive landmarks bias the sample; paired photos are not a representative area sample.",
+      "context": "Historical ecology and community knowledge in Virginia",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical ecology"
+      ],
+      "activities": [
+        "archival search",
+        "relocation"
+      ],
+      "methods": [
+        "repeat photography",
+        "local interviews"
+      ],
+      "frameworks_or_combinations": [
+        "photos and land-use history"
+      ],
+      "tools": [],
+      "signals": [
+        "inaccessible observations",
+        "local expertise"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1050Z-O03",
+      "source_id": "S20261222T1050Z-S03",
+      "locator": "Author-hosted full article, methods, results and discussion",
+      "evidence_kind": "observed-result",
+      "observation": "Six 1870 images were replicated. One original perspective was blocked by vegetation, requiring a changed viewpoint; photo and topographical comparisons provided an estimated average rise of around 100 m in treeline. A climatic interpretation was proposed.",
+      "interpretation": "A historical image can support measurements that nobody intended to make when it was taken, but the subsequent causal model must be kept separate.",
+      "limits": "An inferred temperature change assumes a vegetation response to climate; alternative disturbances are discussed. Relative meadow area in angled images is not true ground area.",
+      "context": "Mountain landscape historical reconstruction",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical ecology",
+        "paleoclimatology"
+      ],
+      "activities": [
+        "recover historical observation",
+        "infer long-term change"
+      ],
+      "methods": [
+        "repeat photography",
+        "map comparison"
+      ],
+      "frameworks_or_combinations": [
+        "archival images and maps"
+      ],
+      "tools": [
+        "Corel Draw",
+        "ArcView"
+      ],
+      "signals": [
+        "unexpected use of existing evidence"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1050Z-O04",
+      "source_id": "S20261222T1050Z-S04",
+      "locator": "Publisher full text, sections 1.4, 2.5–2.6",
+      "evidence_kind": "observed-result",
+      "observation": "Twenty-four ground-view repeats were combined with four decadal satellite maps. In the recent period photos agreed with mapped changes except one case; some previously increasing woody vegetation subsequently declined, changing the interpretation of the long-run trajectory.",
+      "interpretation": "Methods with different time spans and spatial coverage can reveal reversals concealed by a shorter series.",
+      "limits": "Repeat locations are selected, not random. Ownership is a proxy for land use; local causal attribution remains uncertain.",
+      "context": "Southwestern US and northern Mexico watershed ecology",
+      "regions": [
+        "United States",
+        "Mexico"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical ecology"
+      ],
+      "activities": [
+        "compare time horizons",
+        "classify land cover"
+      ],
+      "methods": [
+        "repeat photography",
+        "remote sensing"
+      ],
+      "frameworks_or_combinations": [
+        "multiple temporal scales"
+      ],
+      "tools": [
+        "satellite imagery",
+        "Photoshop"
+      ],
+      "signals": [
+        "method combination"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1050Z-O05",
+      "source_id": "S20261222T1050Z-S05",
+      "locator": "Publisher PDF and indexed methods, conclusions, abstract",
+      "evidence_kind": "observed-result",
+      "observation": "For a 1940 aerial photo and 2012 imagery, manual and automated classification both exceeded 95% overall accuracy; estimated open-water increase ranged 2.3–2.7 hectares across maps. Authors emphasize measuring map-change errors separately.",
+      "interpretation": "Older imagery and modern data can extend comparisons before contemporary observational infrastructure; for this binary separation automation did not uniquely enable the task.",
+      "limits": "One local study; overall accuracy can hide change-specific errors. No universal suitability or exclusive benefit of AI demonstrated.",
+      "context": "Wetland loss reconstruction",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical ecology"
+      ],
+      "activities": [
+        "compare classification",
+        "recover historical baseline"
+      ],
+      "methods": [
+        "image classification",
+        "change detection"
+      ],
+      "frameworks_or_combinations": [
+        "old and new imagery"
+      ],
+      "tools": [
+        "manual thresholding",
+        "random forest"
+      ],
+      "signals": [
+        "successful existing solution",
+        "novel use of historical record"
+      ],
+      "technology_maturity": "field-tested",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Explore a venue not centered on historical ecology or interpreting records, to maintain thematic variation."
+}

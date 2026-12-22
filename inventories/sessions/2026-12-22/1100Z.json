@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1100Z",
+  "scheduled_for": "2026-12-22T11:00:00Z",
+  "recorded_at": "2026-12-22T11:01:40.138Z",
+  "note_path": "rounds/ongoing/2026-12-22/1100Z.md",
+  "status": "evidence",
+  "question": "Discovered after browsing: how does the professional illustrator's contribution change when visual reconstruction requires independent inference, challenges an existing description, or proposes a technique the commissioning scientist does not want?",
+  "queries": [
+    "site:gnsi.org blog scientific illustration research field notes scientific illustrators discovery",
+    "site:scientificillustration.org scientific illustrators blog research observations",
+    "site:gnsi.org scientific illustration journal blog projects",
+    "scientific illustrator Alice Tangerini discovered new species disagreement botanist scientific illustration Smithsonian interview",
+    "paleoartist scientific research reconstruction uncertainty collaboration authorship scientific illustrators study artist scientist interview",
+    "scientific illustrator work research botanist illustrator authorship collaboration illustration discovered errors first person",
+    "\"In the brain of a sabertooth\" \"Zoccante\" author contributions 10.1002/ar.70213",
+    "\"Navia aliciae\" Tangerini Lyman Smith diagnosis original publication"
+  ],
+  "screened": [
+    {
+      "candidate": "Guild general careers and client advice",
+      "url": "https://www.gnsi.org/client-best-practices",
+      "reason": "prescriptive and not a case; focus shifted from generic role descriptions to specific changes in research authority"
+    },
+    {
+      "candidate": "EXARC interview with Ettore Mazza",
+      "reason": "full body failed to load; not counted"
+    },
+    {
+      "candidate": "Mary Parrish NEA interview",
+      "url": "https://www.arts.gov/stories/blog/2019/art-talk-paleo-artist-mary-parrish",
+      "reason": "already registered in S20261221T0520Z-S01; reread as a contrast, not counted again"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1100Z-S01",
+      "key": "url:https://www.gnsi.org/zoccante-paleoart",
+      "url": "https://www.gnsi.org/zoccante-paleoart",
+      "title": "Paleoart (and the paleoartist) in the Service of Scientific Research",
+      "type": "professional-publication",
+      "reporter_role": "Simone Zoccante, commissioned freelance paleoartist and independent researcher",
+      "published": "2026-12-20",
+      "accessed": "2026-12-22",
+      "scope_read": "GNSI open-access article, case study, knowledge levels, reconstruction and linked paper",
+      "access_limit": "First-person account of one commission, not independent evaluation or proof of the reconstructed organism's appearance.",
+      "evidence_chain": "zoccante-meli-2026",
+      "related_ids": [
+        "S20261222T1100Z-S02",
+        "S20261221T0520Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1100Z-S02",
+      "key": "doi:10.1002/ar.70213",
+      "url": "https://doi.org/10.1002/ar.70213",
+      "title": "In the brain of a sabertooth: First neuroanatomical description and ethological insights on Megantereon cultridens",
+      "type": "scientific-publication",
+      "reporter_role": "Ilaria Meli and co-authors including Simone Zoccante",
+      "published": "2026-04-29",
+      "accessed": "2026-12-22",
+      "scope_read": "PubMed title and authors, abstract; indexed publisher contribution statement, direct full text inaccessible",
+      "access_limit": "Same collaboration as S01; not independent confirmation of the investigator's inferences; full contribution negotiation unavailable.",
+      "evidence_chain": "zoccante-meli-2026",
+      "related_ids": [
+        "S20261222T1100Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1100Z-S03",
+      "key": "url:https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2023/04/11/the-smithsonians-only-botanical-illustrator-transforms-science-into-stunning-works-of-art/",
+      "url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2023/04/11/the-smithsonians-only-botanical-illustrator-transforms-science-into-stunning-works-of-art/",
+      "title": "The Smithsonian’s Only Botanical Illustrator Transforms Science Into Stunning Works of Art",
+      "type": "institutional-interview",
+      "reporter_role": "Alice Tangerini, Smithsonian botanical illustrator, interviewed by Emma Saaty",
+      "published": "2023-04-11",
+      "accessed": "2026-12-22",
+      "scope_read": "Full Smithsonian Voices interview and institutional account",
+      "access_limit": "Retrospective interview celebrating a career; frequency and generalizability are unmeasured.",
+      "evidence_chain": "tangerini-navia-1982",
+      "related_ids": [
+        "S20261222T1100Z-S04"
+      ]
+    },
+    {
+      "id": "S20261222T1100Z-S04",
+      "key": "url:https://naturalhistory.si.edu/sites/default/files/media/file/vol6no3.pdf#page=12",
+      "url": "https://naturalhistory.si.edu/sites/default/files/media/file/vol6no3.pdf#page=12",
+      "title": "The Plant Press, vol. 6 no. 3 — Art by Alice Tangerini: Navia aliciae",
+      "type": "institutional-newsletter",
+      "reporter_role": "Smithsonian botany department, reproducing an excerpt of Lyman Smith's letter",
+      "published": "2003",
+      "accessed": "2026-12-22",
+      "scope_read": "Institutional PDF page 12, illustration and accompanying letter excerpt",
+      "access_limit": "Letter reproduced only in part two decades later; not the original paper or independent repeat of the comparison. Same case as S03.",
+      "evidence_chain": "tangerini-navia-1982",
+      "related_ids": [
+        "S20261222T1100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261222T1100Z-S05",
+      "key": "url:https://www.gnsi.org/lluminations-of-a-3d-alphabet",
+      "url": "https://www.gnsi.org/lluminations-of-a-3d-alphabet",
+      "title": "Illuminations of a 3D Alphabet",
+      "type": "professional-publication",
+      "reporter_role": "Carolyn Bartlett Gast, Smithsonian former illustrator, introduced by Trudy Nicholson",
+      "published": "2018",
+      "accessed": "2026-12-22",
+      "scope_read": "GNSI republished 1991 first-person account and editorial introduction",
+      "access_limit": "Historical first-person recollection, no evidence of improved scientific performance or reasons beyond the reported reaction; reprint date differs from original.",
+      "evidence_chain": "gast-stereo-art-1991",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1100Z-O01",
+      "source_id": "S20261222T1100Z-S01",
+      "locator": "GNSI open-access article, case study, knowledge levels, reconstruction and linked paper",
+      "evidence_kind": "reported-experience",
+      "observation": "The illustrator distinguishes direct observation, deduction and speculation. For a commissioned 2026 case, the university team reconstructed the internal anatomy and he mainly rendered it; for the whole-animal reconstruction he used years of his own prior research.",
+      "interpretation": "The same collaborator can take a predominantly communicative role on one deliverable and a much more independent investigative role on another.",
+      "limits": "First-person account of one commission, not independent evaluation or proof of the reconstructed organism's appearance.",
+      "context": "Freelance paleoart collaboration with University of Florence",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "paleontology",
+        "visual science communication"
+      ],
+      "activities": [
+        "reconstruction",
+        "consult sources",
+        "assess uncertainty"
+      ],
+      "methods": [
+        "comparative reasoning",
+        "scientific illustration"
+      ],
+      "frameworks_or_combinations": [
+        "observation, deduction and speculation"
+      ],
+      "tools": [
+        "CT-derived model"
+      ],
+      "signals": [
+        "role variation"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1100Z-O02",
+      "source_id": "S20261222T1100Z-S02",
+      "locator": "PubMed title and authors, abstract; indexed publisher contribution statement, direct full text inaccessible",
+      "evidence_kind": "documentary-evidence",
+      "observation": "The paper lists the freelance illustrator as a co-author; indexed publisher contributions identify review and editing for him. The article's abstract describes comparative research on fossil material.",
+      "interpretation": "Formal credit is visible, but the public contribution statement does not by itself reveal the differing reconstruction work described in the illustrator's later narrative.",
+      "limits": "Same collaboration as S01; not independent confirmation of the investigator's inferences; full contribution negotiation unavailable.",
+      "context": "Multinational paleontological publication",
+      "regions": [
+        "Italy",
+        "Spain",
+        "France",
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "paleontology"
+      ],
+      "activities": [
+        "publish",
+        "assign contributor credit"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "formal authorship"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T1100Z-O03",
+      "source_id": "S20261222T1100Z-S03",
+      "locator": "Full Smithsonian Voices interview and institutional account",
+      "evidence_kind": "reported-experience",
+      "observation": "Tangerini recalls comparing other specimens when the draft species description did not match what she could see; the description and proposed name changed. She also describes iterative review of ordinary sketches and maintaining visual conventions through the change to digital media.",
+      "interpretation": "Sometimes an illustration commission creates a new research question, and the illustrator undertakes comparative inquiry rather than simply accepting the description.",
+      "limits": "Retrospective interview celebrating a career; frequency and generalizability are unmeasured.",
+      "context": "Smithsonian herbarium",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "taxonomy",
+        "scientific illustration"
+      ],
+      "activities": [
+        "compare specimens",
+        "challenge description",
+        "review drafts"
+      ],
+      "methods": [
+        "scientific illustration",
+        "comparative observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "pencil",
+        "digital drawing monitor"
+      ],
+      "signals": [
+        "unexpected discovery",
+        "successful collaboration"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1100Z-O04",
+      "source_id": "S20261222T1100Z-S04",
+      "locator": "Institutional PDF page 12, illustration and accompanying letter excerpt",
+      "evidence_kind": "documentary-evidence",
+      "observation": "The 2003 newsletter documents a 1982 illustration commission and cites a letter from the botanist acknowledging the illustrator's discovery of distinctions that changed the team's understanding. The plant's published name recognizes her.",
+      "interpretation": "A collaborator's diagnostic intervention can have a trace in contemporary correspondence and taxonomic naming, distinct from authorship.",
+      "limits": "Letter reproduced only in part two decades later; not the original paper or independent repeat of the comparison. Same case as S03.",
+      "context": "Smithsonian botanical publication",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "taxonomy"
+      ],
+      "activities": [
+        "document contributions",
+        "acknowledge discovery"
+      ],
+      "methods": [
+        "archival evidence"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "credit for discovery"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1100Z-O05",
+      "source_id": "S20261222T1100Z-S05",
+      "locator": "GNSI republished 1991 first-person account and editorial introduction",
+      "evidence_kind": "reported-experience",
+      "observation": "Gast wanted to use stereoscopic illustration in her staff work, but reports scientists were not persuaded by the unfamiliar method. She pursued it on her own time in illuminated letters, later exhibiting the artwork; unexpected visual effects became further experiments.",
+      "interpretation": "An interesting proposed research representation need not fit the employer's current objective; creative inquiry can continue outside a formal remit.",
+      "limits": "Historical first-person recollection, no evidence of improved scientific performance or reasons beyond the reported reaction; reprint date differs from original.",
+      "context": "Scientific illustration and independent artistic inquiry",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "scientific illustration",
+        "artistic research"
+      ],
+      "activities": [
+        "propose method",
+        "self-directed experiment"
+      ],
+      "methods": [
+        "stereoscopic illustration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "non-adoption",
+        "independent exploration"
+      ],
+      "technology_maturity": "historical",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to a structured question in a substantively different phenomenon, e.g. collective decisions about which research programs to abandon or new methods of asking questions, checking existing evidence first."
+}

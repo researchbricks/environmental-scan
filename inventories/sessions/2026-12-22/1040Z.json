@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1040Z",
+  "scheduled_for": "2026-12-22T10:40:00Z",
+  "recorded_at": "2026-12-22T10:40:44.766Z",
+  "note_path": "rounds/ongoing/2026-12-22/1040Z.md",
+  "status": "evidence",
+  "question": "In research where deductive reasoning is central, how do examples, experiments, alternative proofs and review produce new knowledge rather than simply process previously gathered data?",
+  "queries": [
+    "mathematicians research practices empirical interviews proof discovery conjecture experimentation mathematicians research process study",
+    "mathematical proof construction practicing mathematicians research methods empirical interviews informal proof collaboration experiment mathematicians",
+    "mathematician proof discovery empirical study research practice diagrams example conjecture interviews professional mathematicians",
+    "A comparison between mathematicians and students use of examples authors Lockwood Ellis",
+    "Checking correctness in mathematical peer review interview mathematicians authors DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Characterising how research mathematicians conjecture: A case study",
+      "url": "https://doi.org/10.35763/aiem24.4223",
+      "reason": "English abstract available but Spanish PDF reader returned no content; detailed sources prioritized."
+    },
+    {
+      "candidate": "The incubation effect: How mathematicians recover from proving impasses",
+      "url": "https://doi.org/10.1016/j.jmathb.2015.06.001",
+      "reason": "Potential follow-up to earlier incubation research; not necessary to repeat that lens in this round."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1040Z-S01",
+      "key": "doi:10.1007/s11229-023-04475-x",
+      "url": "https://doi.org/10.1007/s11229-023-04475-x",
+      "title": "What is an experiment in mathematical practice? New evidence from mining the Mathematical Reviews",
+      "type": "journal article",
+      "reporter_role": "Henrik Kragh Sørensen, Sophie Kjeldbjerg Mathiasen and Mikkel Willum Johansen, investigators of mathematical practice",
+      "published": "2024-01-30",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, sampling sections 2–5 and conclusions",
+      "access_limit": "Keyword-conditioned and targeted fields; review descriptions cannot establish exact prevalence or prove mathematical results. Do not equate reported epistemic support with deductive proof.",
+      "evidence_chain": "sorensen-mathematical-reviews-experiments",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1040Z-S02",
+      "key": "url:https://blogs.ams.org/matheducation/2014/06/10/striking-the-balance-between-examples-and-proof/",
+      "url": "https://blogs.ams.org/matheducation/2014/06/10/striking-the-balance-between-examples-and-proof/",
+      "title": "Striking the Balance Between Examples and Proof",
+      "type": "professional blog article",
+      "reporter_role": "Elise Lockwood, mathematics education researcher",
+      "published": "2014-06-10",
+      "accessed": "2026-12-22",
+      "scope_read": "Full AMS blog by researcher, survey/interview summaries and personal reflection",
+      "access_limit": "Author account and selected quotes from multiple related studies; response sampling and full coding not reproduced on blog. No individual examples involving cryptographic or technical applications retained.",
+      "evidence_chain": "lockwood-examples-proof-research",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1040Z-S03",
+      "key": "doi:10.1016/j.jmathb.2017.07.004",
+      "url": "https://doi.org/10.1016/j.jmathb.2017.07.004",
+      "title": "A comparison between mathematicians’ and students’ use of examples for conjecturing and proving",
+      "type": "journal article",
+      "reporter_role": "A. G. Lynch and Elise Lockwood, mathematics education investigators",
+      "published": "2017 online; 2019 issue",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract, highlights and section previews; full text not retrieved",
+      "access_limit": "Task interviews rather than observed long-term research; sample groups differ in education and tasks. Shared author and research lineage with previous blog, sample overlap not established; not independent replication.",
+      "evidence_chain": "lockwood-examples-proof-research",
+      "related_ids": [
+        "S20261222T1040Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T1040Z-S04",
+      "key": "doi:10.4102/pythagoras.v33i3.193",
+      "url": "https://doi.org/10.4102/pythagoras.v33i3.193",
+      "title": "An illustration of the explanatory and discovery functions of proof",
+      "type": "journal article",
+      "reporter_role": "Michael de Villiers, mathematics educator and investigator",
+      "published": "2012-11-30",
+      "accessed": "2026-12-22",
+      "scope_read": "Full open article, origin of student's conjecture, geometric and alternative proof, conclusion",
+      "access_limit": "Worked example for pedagogy, not controlled evidence that students subsequently gain research ability. No student personal identifiers included.",
+      "evidence_chain": "devilliers-discovery-functions-proof",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1040Z-S05",
+      "key": "doi:10.1177/03063127231200274",
+      "url": "https://doi.org/10.1177/03063127231200274",
+      "title": "Checking correctness in mathematical peer review",
+      "type": "journal article",
+      "reporter_role": "Christian Greiffenhagen, sociologist studying mathematical practice",
+      "published": "2023-09-30 online; 2024 issue",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, abstract, empirical design and role of community checking",
+      "access_limit": "Interviews and selected editorial records, not independent checking of mathematical correctness or estimate of error frequency; behavior during review differs from exploratory reading.",
+      "evidence_chain": "greiffenhagen-proof-peer-review",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1040Z-O01",
+      "source_id": "S20261222T1040Z-S01",
+      "locator": "Full article, sampling sections 2–5 and conclusions",
+      "evidence_kind": "reported corpus analysis",
+      "observation": "The team mined post-publication reviews and first sampled 250 reviews from six selected fields; finding few experiments being used to support theorem claims, it then sampled 150 reviews from three more fields chosen for such practices. Experiments appeared in multiple epistemic roles, and the authors also collected 417 sentences about experiments, including expressions of missing evidence. The authors report reviewers using experiments to motivate, qualify or support claims and methods.",
+      "interpretation": "A mathematical experiment can have meaning beyond empirical data collection, with different roles in different branches. Revising a search corpus when a predicted phenomenon is rare is legitimate if disclosed.",
+      "limits": "Keyword-conditioned and targeted fields; review descriptions cannot establish exact prevalence or prove mathematical results. Do not equate reported epistemic support with deductive proof.",
+      "context": "History and philosophy of mathematical practice",
+      "regions": [
+        "Denmark",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "metaresearch"
+      ],
+      "activities": [
+        "concept formation",
+        "method evaluation",
+        "research communication"
+      ],
+      "methods": [
+        "corpus mining",
+        "qualitative analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MathSciNet",
+        "Mathematical Reviews"
+      ],
+      "signals": [
+        "epistemic variation",
+        "experimental practices"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1040Z-O02",
+      "source_id": "S20261222T1040Z-S02",
+      "locator": "Full AMS blog by researcher, survey/interview summaries and personal reflection",
+      "evidence_kind": "reported experience",
+      "observation": "Lockwood recalls having assumed experts did not need examples until a professor worked through examples in front of students. Across her team's 250 survey responses and 19 interviews, she reports no mathematician claiming not to use examples. Respondents described using examples to understand statements, probe counterexamples and revise attempted proofs.",
+      "interpretation": "Examples may be exploratory material used in theoretical inquiry, not substitute evidence for a theorem. Showing the actual work can correct a student's misconception of how researchers think.",
+      "limits": "Author account and selected quotes from multiple related studies; response sampling and full coding not reproduced on blog. No individual examples involving cryptographic or technical applications retained.",
+      "context": "Mathematics education and professional practice",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "research education"
+      ],
+      "activities": [
+        "conjecturing",
+        "proof construction",
+        "learning"
+      ],
+      "methods": [
+        "example exploration",
+        "counterexamples"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "hidden practice",
+        "expert modeling"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1040Z-O03",
+      "source_id": "S20261222T1040Z-S03",
+      "locator": "Publisher abstract, highlights and section previews; full text not retrieved",
+      "evidence_kind": "reported comparison",
+      "observation": "Six mathematicians and 38 students completed conjecture-related tasks in interviews. The investigators found similarities in purposes and strategies for using examples, but differences in how those examples were coordinated with their intended purpose and the logical structure of a conjecture.",
+      "interpretation": "Expert research skill may involve the selection and strategic use of examples, not merely having more examples or following a memorized sequence.",
+      "limits": "Task interviews rather than observed long-term research; sample groups differ in education and tasks. Shared author and research lineage with previous blog, sample overlap not established; not independent replication.",
+      "context": "Mathematical proving activities across expertise levels",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematics education"
+      ],
+      "activities": [
+        "conjecturing",
+        "comparison",
+        "research expertise"
+      ],
+      "methods": [
+        "task-based interview",
+        "qualitative comparative analysis"
+      ],
+      "frameworks_or_combinations": [
+        "criteria-affordances-purposes-strategies"
+      ],
+      "tools": [],
+      "signals": [
+        "expertise",
+        "strategic example use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T1040Z-O04",
+      "source_id": "S20261222T1040Z-S04",
+      "locator": "Full open article, origin of student's conjecture, geometric and alternative proof, conclusion",
+      "evidence_kind": "worked methodological example",
+      "observation": "The author starts with a secondary-school student's geometric conjecture and develops geometric and algebraic proofs, then reflects on the proofs to produce generalizations to other polygons. The paper distinguishes inductive generalization from observing cases and deductive generalization through modifying or extending the idea that makes an argument work.",
+      "interpretation": "An explanation can be a discovery instrument: changing the proof representation can make a new conjecture possible rather than merely verifying an existing answer.",
+      "limits": "Worked example for pedagogy, not controlled evidence that students subsequently gain research ability. No student personal identifiers included.",
+      "context": "Mathematical inquiry and education",
+      "regions": [
+        "South Africa",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "research education"
+      ],
+      "activities": [
+        "proof exploration",
+        "generalization"
+      ],
+      "methods": [
+        "alternative representations",
+        "deductive reasoning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "dynamic geometry"
+      ],
+      "signals": [
+        "creative research practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1040Z-O05",
+      "source_id": "S20261222T1040Z-S05",
+      "locator": "Full article, abstract, empirical design and role of community checking",
+      "evidence_kind": "reported experience and document analysis",
+      "observation": "From 95 editor interviews and more than 100 referee reports and correspondence, the investigator describes disagreement about whether arguments contain substantial gaps, and editors' view that checking mathematical correctness is demanding. They value peer review while recognizing its limits; acceptance of a result can develop as other mathematicians use it over time.",
+      "interpretation": "Formal validity, a reviewer's confidence and a community's reliance on a proof are different phenomena. A proof document is not automatically straightforward to verify.",
+      "limits": "Interviews and selected editorial records, not independent checking of mathematical correctness or estimate of error frequency; behavior during review differs from exploratory reading.",
+      "context": "Mathematical peer review and research communities",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "science studies"
+      ],
+      "activities": [
+        "proof review",
+        "methodological judgment"
+      ],
+      "methods": [
+        "qualitative interviews",
+        "document analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "peer review limitations",
+        "social acceptance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Explore other theoretical inquiry that relies on creating concepts or formal arguments rather than observing people, including philosophical counterexamples and work where multiple internally valid proofs have different explanatory value."
+}
