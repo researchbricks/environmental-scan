@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0510Z",
+  "scheduled_for": "2026-12-22T05:10:00Z",
+  "recorded_at": "2026-12-22T05:11:00.525Z",
+  "note_path": "rounds/ongoing/2026-12-22/0510Z.md",
+  "status": "evidence",
+  "question": "In a decision-led inquiry, what makes a team stop investigating a proposed build, redirect its research or continue into another stage?",
+  "queries": [
+    "site:gov.uk service discovery stop at end discovery did not go to alpha case study user research stop decision team",
+    "site:gov.uk OR site:gov.uk/service-manual discovery chose not to build end of discovery user research example",
+    "site:blog.gov.uk service discovery decided not to build research team service design business as usual public sector case study"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier newsroom prioritization in the inventory",
+      "url": "https://github.com/researchbricks/environmental-scan/blob/main/rounds/ongoing/2026-12-20/0130Z.md",
+      "reason": "Useful nearby evidence about which questions get asked, not re-counted here."
+    },
+    {
+      "candidate": "Defra discovery manual",
+      "url": "https://digital.defra.gov.uk/content/working-in-discovery",
+      "reason": "Additional guidance with similar emphasis; not independent evidence of a particular stopping decision."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0510Z-S01",
+      "key": "url:https://hodigital.blog.gov.uk/2025/08/20/deciding-not-to-build-a-new-service-why-stopping-can-be-the-right-outcome/",
+      "url": "https://hodigital.blog.gov.uk/2025/08/20/deciding-not-to-build-a-new-service-why-stopping-can-be-the-right-outcome/",
+      "title": "Deciding not to build a new service",
+      "type": "practitioner account",
+      "reporter_role": "Anne Wicks; Home Office content designer",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "scope_read": "Full public post: actual asylum operations alpha and advice sections.",
+      "access_limit": "The account gives no primary decision minutes, full research sample, savings estimate or measured service outcomes; the advice on reasons to stop is broader than the one described case.",
+      "evidence_chain": "home-office-asylum-alpha-stop",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0510Z-S02",
+      "key": "url:https://sfadigital.blog.gov.uk/2021/03/30/design-trust-why-its-important-to-influence-stakeholders-in-the-right-direction/",
+      "url": "https://sfadigital.blog.gov.uk/2021/03/30/design-trust-why-its-important-to-influence-stakeholders-in-the-right-direction/",
+      "title": "Design trust: influencing stakeholders in the right direction",
+      "type": "practitioner account",
+      "reporter_role": "Education and Skills Funding Agency digital team; public account of project and interaction designer",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Full project case: assumptions, team slides and outcome.",
+      "access_limit": "Project authors' retrospective account. Stakeholder agreement and continued research do not establish adoption, measured savings or effects for employers.",
+      "evidence_chain": "esfa-apprenticeship-service-split",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0510Z-S03",
+      "key": "url:https://digitalhealth.blog.gov.uk/2015/02/06/digital-consultations-what-we-discovered-in-discovery/",
+      "url": "https://digitalhealth.blog.gov.uk/2015/02/06/digital-consultations-what-we-discovered-in-discovery/",
+      "title": "Digital consultations: what we discovered in Discovery",
+      "type": "practitioner account",
+      "reporter_role": "Kylie Mulholland; product manager on government consultations",
+      "published": "2015",
+      "accessed": "2026-12-22",
+      "scope_read": "Full public account and four comments/replies.",
+      "access_limit": "The post describes team judgment, not a budget record or outcomes of later changes. Comments are context, not independent outcome evidence.",
+      "evidence_chain": "dh-digital-consultations-discovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0510Z-S04",
+      "key": "url:https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+      "url": "https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works",
+      "title": "How the discovery phase works",
+      "type": "official guidance",
+      "reporter_role": "Government Digital Service agile delivery community; service manual authors",
+      "published": "2016; updated 2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Manual sections on purpose, constraints, and criteria to finish discovery.",
+      "access_limit": "Guidance rather than observational evidence. It does not show teams actually follow it or that stopping decisions were correct.",
+      "evidence_chain": "gds-service-manual-discovery",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0510Z-S05",
+      "key": "url:https://mojdigital.blog.gov.uk/2018/03/13/how-to-build-and-release-a-digital-by-default-service-in-12-weeks/",
+      "url": "https://mojdigital.blog.gov.uk/2018/03/13/how-to-build-and-release-a-digital-by-default-service-in-12-weeks/",
+      "title": "How to build and release a digital by default service in 12 weeks",
+      "type": "practitioner account",
+      "reporter_role": "Kaz Hufton; Ministry of Justice product manager",
+      "published": "2018",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article: case trigger, constraints, staged research and first five weeks.",
+      "access_limit": "First-party case study. The short-term uptake described in the post does not isolate the effect of this phase structure or establish broader comparative value.",
+      "evidence_chain": "moj-power-of-attorney-refunds",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0510Z-O01",
+      "source_id": "S20261222T0510Z-S01",
+      "locator": "Full public post: actual asylum operations alpha and advice sections.",
+      "evidence_kind": "reported experience",
+      "observation": "The designer reports that the team chose not to progress its asylum operations work beyond alpha. It identified existing tools or processes that could meet some needs and produced a playbook for designers and operations teams from the discovery and alpha evidence.",
+      "interpretation": "The team could stop the proposed build while recognizing real needs and assigning some work elsewhere. The approach assumes stakeholders have the authority to accept that outcome.",
+      "limits": "The account gives no primary decision minutes, full research sample, savings estimate or measured service outcomes; the advice on reasons to stop is broader than the one described case.",
+      "context": "UK public-service design",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "ending a line of development",
+        "considering alternatives"
+      ],
+      "methods": [
+        "alpha inquiry",
+        "internal evidence review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0510Z-O02",
+      "source_id": "S20261222T0510Z-S02",
+      "locator": "Full project case: assumptions, team slides and outcome.",
+      "evidence_kind": "reported experience",
+      "observation": "The team initially expected employers to choose a training provider and assessment organization together. Discovery suggested employers faced the assessment decision too early. The team reports stakeholder agreement on a split, and continuing research into two separate services.",
+      "interpretation": "An inquiry can close one proposal and open two smaller research tracks; the original requirement cannot be treated as the question that was answered.",
+      "limits": "Project authors' retrospective account. Stakeholder agreement and continued research do not establish adoption, measured savings or effects for employers.",
+      "context": "Apprenticeship service redesign",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory"
+      ],
+      "activities": [
+        "splitting a research question",
+        "stakeholder agreement"
+      ],
+      "methods": [
+        "discovery",
+        "prototype comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0510Z-O03",
+      "source_id": "S20261222T0510Z-S03",
+      "locator": "Full public account and four comments/replies.",
+      "evidence_kind": "reported experience",
+      "observation": "The manager reports six weeks studying individual respondents, organizational response curators and internal policy makers, followed by card sorting and designing options. She concluded that existing tools, clearer writing and more regular communication were preferable to launching a service. A commenter raised the need to keep consultation obligations in view.",
+      "interpretation": "The preferred next action followed a fresh comparison of types of intervention rather than exhaustion of every user question. The reply suggests a constraint still worth investigating even if the build was not recommended.",
+      "limits": "The post describes team judgment, not a budget record or outcomes of later changes. Comments are context, not independent outcome evidence.",
+      "context": "Department of Health consultation process",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory"
+      ],
+      "activities": [
+        "narrowing intervention choices"
+      ],
+      "methods": [
+        "stakeholder segmentation",
+        "card sorting",
+        "collaborative sketching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0510Z-O04",
+      "source_id": "S20261222T0510Z-S04",
+      "locator": "Manual sections on purpose, constraints, and criteria to finish discovery.",
+      "evidence_kind": "stated rule",
+      "observation": "The manual defines the end of discovery as a decision about moving to alpha, asking whether a viable option could help and whether further pursuit is cost-effective. It explicitly allows alternatives to building and says time spent should depend on the purpose.",
+      "interpretation": "The normative stopping criterion is decision usefulness, not universal saturation or a prescribed count; the other sources show distinct case-level applications or departures.",
+      "limits": "Guidance rather than observational evidence. It does not show teams actually follow it or that stopping decisions were correct.",
+      "context": "UK government public service manual",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [],
+      "activities": [
+        "setting phase decision criteria"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0510Z-O05",
+      "source_id": "S20261222T0510Z-S05",
+      "locator": "Full article: case trigger, constraints, staged research and first five weeks.",
+      "evidence_kind": "reported experience",
+      "observation": "The manager reports launching a new refund service where direct refunds were impeded by outdated applicant details. The team studied applicants first and did caseworker inquiry when application work existed, alternating application receipt and processing within two-week private-beta cycles.",
+      "interpretation": "Counterexample to a blanket no-build rule: continuing the project made a later research context available, and concentrating first on one user group did not mean others were permanently out of scope.",
+      "limits": "First-party case study. The short-term uptake described in the post does not isolate the effect of this phase structure or establish broader comparative value.",
+      "context": "Public refund service",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "sequencing research as a service takes shape"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Look for a concrete commissioning decision outside UK public services in which teams could agree what would change a decision before commissioning further exploratory research, including a case that stayed open."
+}
