@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T2330Z",
+  "scheduled_for": "2026-12-22T23:30:00Z",
+  "recorded_at": "2026-12-22T23:32:00.681Z",
+  "note_path": "rounds/ongoing/2026-12-22/2330Z.md",
+  "status": "evidence",
+  "question": "How do scholarly typeface designers and researchers decide which visual distinctions become searchable evidence and which remain presentation choices?",
+  "queries": [
+    "Society of Typographic Aficionados conference talk research typeface typography practitioner",
+    "American Dialect Society newsletter research fieldnotes dictionary word of year",
+    "International Association of Venue Managers research resources conference journal case study",
+    "Dumbarton Oaks Athena Ruby typeface Kalvesmaki scholarly inscriptions design challenges font scholarly encoding",
+    "John Hudson Brill typeface scholarly publication design glyphs scholars typographic needs",
+    "Aspasia Papadima Greek Cypriot dialect typographic characters research findings",
+    "typeface scholarly palaeography encoding glyph variation type design scholarly fonts distinction typography research practice",
+    "Junicode font Peter Baker medievalists scholarly typeface development encoding characters font documentation design problems historical texts",
+    "\"The Digital Enhancement of a Discipline\" Sopracasa Filosa Stoyanova pdf Athena Ruby SigiDoc example",
+    "\"Typographic Rendering of the Local Dialect in Cyprus\" Papadima pdf typoday survey"
+  ],
+  "screened": [
+    {
+      "candidate": "Face Forward and TypeCon programmes",
+      "url": "https://faceforward.typography.ie/",
+      "reason": "Venue browse, not treated as actual research findings."
+    },
+    {
+      "candidate": "ADS and IAVM",
+      "reason": "Alternate venues browsed briefly, not selected."
+    },
+    {
+      "candidate": "Athena Ruby user manual and design specimen",
+      "reason": "Same development as Kalvesmaki's chapter; not counted separately."
+    },
+    {
+      "candidate": "Papadima and Zantides 2017",
+      "reason": "Draws on earlier dialect work; not counted as independent evidence."
+    },
+    {
+      "candidate": "Later chapter on Byzantine open data",
+      "reason": "Full reader did not expose chapter text reliably; not used."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T2330Z-S01",
+      "key": "url:https://www.alphabettes.org/bettes-live-recap/",
+      "url": "https://www.alphabettes.org/bettes-live-recap/",
+      "title": "’bettes Live, Recap",
+      "type": "practitioner-blog",
+      "reporter_role": "Alice Savoie, attendee and type designer; contribution to Luisa Baeta’s multi-author conference recap",
+      "published": "2015-12-19",
+      "accessed": "2026-12-22",
+      "scope_read": "Encounters of the Third Type / Paris section (Dec 4–5)",
+      "access_limit": "Attendee’s account of one meeting, not a transcript or evaluation. No claims about other presentations or later adoption.",
+      "evidence_chain": "alphabettes-2015-encounters",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T2330Z-S02",
+      "key": "url:https://austriaca.at/0xc1aa5572%200x003ace2e.pdf#page=122",
+      "url": "https://austriaca.at/0xc1aa5572%200x003ace2e.pdf#page=122",
+      "title": "Introducing Athena Ruby, Dumbarton Oaks’ New Font for Byzantine Inscriptions",
+      "type": "book-chapter",
+      "reporter_role": "Joel Kalvesmaki; scholarly publication editor and project organiser",
+      "published": "2015",
+      "accessed": "2026-12-22",
+      "scope_read": "Inscription publication chapter pp121–126 in collected volume, Table 1 and demonstration",
+      "access_limit": "The illustrated historical examples and developer account do not establish adoption; the software constraints refer to the publication period. No replication of historical markings or forgery details recorded.",
+      "evidence_chain": "athena-ruby-kalvesmaki-2015",
+      "related_ids": [
+        "S20261222T2330Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T2330Z-S03",
+      "key": "doi:10.30687/mag//2020/01/006",
+      "url": "https://doi.org/10.30687/mag//2020/01/006",
+      "title": "The Digital Enhancement of a Discipline: Byzantine Sigillography and Digital Humanities",
+      "type": "journal-article",
+      "reporter_role": "Alessio Sopracasa, Martina Filosa, Simona Stoyanova; research edition and encoding developers",
+      "published": "2020-12",
+      "accessed": "2026-12-22",
+      "scope_read": "PDF pp101–128, particularly pp115–120, examples and conclusions",
+      "access_limit": "Authors’ field observations, no adoption denominator or measured effect. Related to Athena Ruby but separate downstream project; versioning and wider deployment described partly as future work.",
+      "evidence_chain": "sigidoc-2020-sopracasa",
+      "related_ids": [
+        "S20261222T2330Z-S02",
+        "S20261222T2330Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T2330Z-S04",
+      "key": "url:https://ktisis.cut.ac.cy/entities/publication/1170438d-cb37-49a8-9568-a3f2ec368a88",
+      "url": "https://ktisis.cut.ac.cy/entities/publication/1170438d-cb37-49a8-9568-a3f2ec368a88",
+      "title": "The Greek-Cypriot Dialect in Writing: Orthographic Conventions and Typographic Practices",
+      "type": "conference-paper",
+      "reporter_role": "Aspasia Papadima, Ioli Ayiamamitou and Stelios Kyriacou; language and graphic communication researchers",
+      "published": "2011-11",
+      "accessed": "2026-12-22",
+      "scope_read": "University repository full text, research purpose, methodology, results and orthography discussion",
+      "access_limit": "Targeted sample and elicited writing, not representative of the population or everyday messages; no personal message content retained, no universal orthographic preference inferred.",
+      "evidence_chain": "papadima-2011-cypriot-dialect",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T2330Z-S05",
+      "key": "url:https://psb1558.github.io/Junicode-font/Searchability.html",
+      "url": "https://psb1558.github.io/Junicode-font/Searchability.html",
+      "title": "Searchability (Junicode 2)",
+      "type": "developer-documentation",
+      "reporter_role": "Peter S. Baker; medievalist and font developer",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Full developer demonstration comparing diplomatic text from MENOTA with searchable alternative representation",
+      "access_limit": "Developer's single example; behavior not independently reproduced here, screen-reader accessibility not tested, broader transfer or uptake not established. Date from copyright range ending 2022, exact publication unknown.",
+      "evidence_chain": "baker-2022-junicode-searchability",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T2330Z-O01",
+      "source_id": "S20261222T2330Z-S01",
+      "locator": "Encounters of the Third Type / Paris section (Dec 4–5)",
+      "evidence_kind": "firsthand-account",
+      "observation": "The attendee reports a specialist meeting bringing type designers and scholars of inscriptions and handwriting together. During roundtables, a repeatedly raised question concerned how to separate structural meaning from visual variation while retaining enough detail for scholarly classification.",
+      "interpretation": "Specialist type design is not just communication styling; it can become a research infrastructure for what can be recorded or compared.",
+      "limits": "Attendee’s account of one meeting, not a transcript or evaluation. No claims about other presentations or later adoption.",
+      "context": "Professional typographic community",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory",
+        "historical"
+      ],
+      "activities": [
+        "professional discussion",
+        "tool development"
+      ],
+      "methods": [
+        "conference roundtable"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concern",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T2330Z-O02",
+      "source_id": "S20261222T2330Z-S02",
+      "locator": "Inscription publication chapter pp121–126 in collected volume, Table 1 and demonstration",
+      "evidence_kind": "firsthand-project-account",
+      "observation": "Editors developed a font to represent meaningful variations in historical inscriptions alongside normalized search text. The author describes three routes: structured markup, specialized layout software or a font-dependent workaround for ordinary editors, and notes that the article itself used that last, less-preferred route. It preserved visible forms but did not support reliable exchange or search without conversion.",
+      "interpretation": "The research object is not always adequately described by ordinary text; new kinds of distinctions can require negotiation between fonts, encoding and visual evidence. Usability and interoperability can conflict.",
+      "limits": "The illustrated historical examples and developer account do not establish adoption; the software constraints refer to the publication period. No replication of historical markings or forgery details recorded.",
+      "context": "Historical inscription editing and type design",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "method development"
+      ],
+      "activities": [
+        "transcription",
+        "representation",
+        "publication"
+      ],
+      "methods": [
+        "typographic variation",
+        "structured annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Athena Ruby",
+        "word processor"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2330Z-O03",
+      "source_id": "S20261222T2330Z-S03",
+      "locator": "PDF pp101–128, particularly pp115–120, examples and conclusions",
+      "evidence_kind": "firsthand-project-account",
+      "observation": "The authors describe an edition standard that uses Athena Ruby to preserve selected variants while allowing searches at a broader letter level. They report the font was little used in their discipline and that its wide selection sometimes discouraged use because each choice required more editorial judgment. They explicitly reject replacing images, and show separate diplomatic and interpretive editions.",
+      "interpretation": "A tool made to increase fidelity may create genuine extra analytical work, not just reduce friction. A search at the normalized level and preservation of the meaningful difference remain distinct tasks.",
+      "limits": "Authors’ field observations, no adoption denominator or measured effect. Related to Athena Ruby but separate downstream project; versioning and wider deployment described partly as future work.",
+      "context": "Digital humanities and inscription research",
+      "regions": [
+        "France",
+        "Germany",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "method development"
+      ],
+      "activities": [
+        "transcription",
+        "search",
+        "interpretation"
+      ],
+      "methods": [
+        "digital edition",
+        "semantic encoding"
+      ],
+      "frameworks_or_combinations": [
+        "SigiDoc",
+        "EpiDoc"
+      ],
+      "tools": [
+        "Athena Ruby"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2330Z-O04",
+      "source_id": "S20261222T2330Z-S04",
+      "locator": "University repository full text, research purpose, methodology, results and orthography discussion",
+      "evidence_kind": "research-report",
+      "observation": "The researchers collected examples of written dialect and classified four families of writing conventions. In a separate elicitation task with university students, they used five dictated texts and asked for messages for different audiences and in different media. They reported variation in script and abbreviation by intended audience; historically some writers and publishers adapted existing type systems to reflect sounds not readily written with standard characters.",
+      "interpretation": "Writing systems and practical constraints shape which linguistic distinctions become visible in an archive. A new font alone cannot settle diverse writing conventions or social preferences.",
+      "limits": "Targeted sample and elicited writing, not representative of the population or everyday messages; no personal message content retained, no universal orthographic preference inferred.",
+      "context": "Dialect and visual language research",
+      "regions": [
+        "Cyprus"
+      ],
+      "languages": [
+        "English",
+        "Greek"
+      ],
+      "research_types": [
+        "linguistic",
+        "exploratory"
+      ],
+      "activities": [
+        "text collection",
+        "classification",
+        "question formation"
+      ],
+      "methods": [
+        "elicited writing",
+        "comparative text analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MonoConc"
+      ],
+      "signals": [
+        "workaround",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T2330Z-O05",
+      "source_id": "S20261222T2330Z-S05",
+      "locator": "Full developer demonstration comparing diplomatic text from MENOTA with searchable alternative representation",
+      "evidence_kind": "documented-demonstration",
+      "observation": "Baker demonstrates an Old Norse diplomatic text from a scholarly archive in which browser searches for an ordinary spelling do not find some differently encoded letterforms. The archive has its own search tools. He demonstrates a different underlying representation that preserves visual variations through styling while making ordinary searches possible; editorial marks can also be displayed separately.",
+      "interpretation": "Searchability depends on representation and which task matters, not on visual similarity. Existing archive functionality may already solve the search problem; the alternative is a demonstration of another trade-off.",
+      "limits": "Developer's single example; behavior not independently reproduced here, screen-reader accessibility not tested, broader transfer or uptake not established. Date from copyright range ending 2022, exact publication unknown.",
+      "context": "Medieval text editing and typographic software",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development",
+        "historical"
+      ],
+      "activities": [
+        "text representation",
+        "search",
+        "method design"
+      ],
+      "methods": [
+        "demonstration",
+        "comparative representation"
+      ],
+      "frameworks_or_combinations": [
+        "MUFI"
+      ],
+      "tools": [
+        "Junicode 2",
+        "MENOTA"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": "demonstrated",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Next structured slot: pivot away from historical representation and methods of reading. Consider how investigators notice a recurring phenomenon in the absence of a shared disciplinary vocabulary, or how ordinary professional communities nominate a new topic for sustained study, checking previous research-question formation records first. Daily full thematic review due 00:05 UTC."
+}
