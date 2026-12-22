@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0600Z",
+  "scheduled_for": "2026-12-22T06:00:00Z",
+  "recorded_at": "2026-12-22T06:01:17.075Z",
+  "note_path": "rounds/ongoing/2026-12-22/0600Z.md",
+  "status": "evidence",
+  "question": "When researchers change the way a question is asked to reduce social pressure, how do they tell whether they measured the intended phenomenon better or traded one kind of error for another?",
+  "queries": [
+    "list experiment direct question nonsensitive flawed floor ceiling respondents sensitive attitudes empirical validation known truth list experiment no benefit methods paper",
+    "list experiment known truth validation design effects lottery list experiment social desirability Blair Imai Rosenfeld empirical paper counter evidence",
+    "list experiment fictitious item no sensitive prevalence list experiment negative estimates empirical survey research methods privacy direct questioning comparison",
+    "\"Riambau\" \"Ostwald\" list experiments ceiling placebo known truth doi survey Myanmar"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier disability measurement comparison",
+      "url": "https://github.com/researchbricks/environmental-scan/blob/main/rounds/ongoing/2026-12-22/0420Z.md",
+      "reason": "The earlier session concerns differing constructs; not re-counted in this comparison of formats."
+    },
+    {
+      "candidate": "Meta-analysis of item count surveys",
+      "url": "https://academic.oup.com/poq/article-abstract/85/1/6/6310353",
+      "reason": "Authors describe a directional better-measurement assumption; prioritized direct validity checks rather than assuming direction implies accuracy."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0600Z-S01",
+      "key": "doi:10.1017/pan.2021.10",
+      "url": "https://doi.org/10.1017/pan.2021.10",
+      "title": "The Misreporting Trade-Off Between List Experiments and Direct Questions in Practice",
+      "type": "journal article",
+      "reporter_role": "Patrick Kuhn and Nick Vivyan; survey methodology researchers",
+      "published": "2021 online; 2022 issue",
+      "accessed": "2026-12-22",
+      "scope_read": "Open full text: data, comparison with turnout measures, and conclusion.",
+      "access_limit": "Two turnout cases; benchmark quality, respondent selection and strength of the norm matter. It does not evaluate these formats for every topic or type of survey.",
+      "evidence_chain": "kuhn-vivyan-turnout-validation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0600Z-S02",
+      "key": "doi:10.1111/ajps.12205",
+      "url": "https://doi.org/10.1111/ajps.12205",
+      "title": "An Empirical Validation Study of Popular Survey Methodologies for Sensitive Questions",
+      "type": "journal article",
+      "reporter_role": "Bryn Rosenfeld, Kosuke Imai and Jacob Shapiro; survey researchers",
+      "published": "2016",
+      "accessed": "2026-12-22",
+      "scope_read": "Author-hosted full text: sampling, four question formats and county comparison.",
+      "access_limit": "One election and set of counties and survey designs; matching aggregate totals does not establish which individual survey responses were correct or that all respondents felt protected.",
+      "evidence_chain": "mississippi-2011-question-format-validation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0600Z-S03",
+      "key": "doi:10.1017/psrm.2020.18",
+      "url": "https://doi.org/10.1017/psrm.2020.18",
+      "title": "Placebo statements in list experiments: Evidence from a face-to-face survey in Singapore",
+      "type": "journal article",
+      "reporter_role": "Guillem Riambau and Kai Ostwald; survey researchers",
+      "published": "2020 online",
+      "accessed": "2026-12-22",
+      "scope_read": "Author manuscript in university repository: design, empirical results and discussion.",
+      "access_limit": "One face-to-face survey and particular wording; subgroup pattern does not establish what every respondent understood or that the proposed remedy is generally sufficient.",
+      "evidence_chain": "singapore-riambau-ostwald-placebo-list",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0600Z-S04",
+      "key": "doi:10.1177/20531680211013154",
+      "url": "https://doi.org/10.1177/20531680211013154",
+      "title": "Dealing with measurement error in list experiments: Choosing the right control list design",
+      "type": "journal article",
+      "reporter_role": "Mattias Agerberg and Marcus Tannenberg; measurement researchers",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Open full text: empirical illustration around figure 2, limitations and publisher correction note.",
+      "access_limit": "One empirical illustration; the closest estimate may partly reflect sampling variability. Does not verify which responses were inattentive or a best design for a different question.",
+      "evidence_chain": "agerberg-tannenberg-control-list-design",
+      "related_ids": [
+        "S20261222T0600Z-S03"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0600Z-O01",
+      "source_id": "S20261222T0600Z-S01",
+      "locator": "Open full text: data, comparison with turnout measures, and conclusion.",
+      "evidence_kind": "observed result",
+      "observation": "Using turnout validation in New Zealand and London, the authors found overall reporting accuracy was lower for list formats than for direct questions in both cases. Standard aggregate diagnostics had suggested the list format was acceptable. The study distinguishes errors among people who did and did not vote.",
+      "interpretation": "A response format can reduce pressure to give the approved answer yet add errors for other reasons. Two error processes can compensate in averages, so a plausible overall value is not proof of accurate measurement.",
+      "limits": "Two turnout cases; benchmark quality, respondent selection and strength of the norm matter. It does not evaluate these formats for every topic or type of survey.",
+      "context": "Survey-format validation against turnout evidence",
+      "regions": [
+        "New Zealand",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological validation"
+      ],
+      "activities": [
+        "comparing measurement formats"
+      ],
+      "methods": [
+        "list experiment",
+        "direct question",
+        "external benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0600Z-O02",
+      "source_id": "S20261222T0600Z-S02",
+      "locator": "Author-hosted full text: sampling, four question formats and county comparison.",
+      "evidence_kind": "observed result",
+      "observation": "For a Mississippi referendum, three indirect formats gave estimates closer to certified county totals than direct questions. The list format was not the least biased of the indirect approaches. The researchers did not learn any individual's recorded vote choice.",
+      "interpretation": "A credible benchmark at the level of the intended inference lets researchers check an approach without treating disclosure as evidence of truth. This case contrasts with the turnout study rather than overturning it.",
+      "limits": "One election and set of counties and survey designs; matching aggregate totals does not establish which individual survey responses were correct or that all respondents felt protected.",
+      "context": "Referendum survey validation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological validation"
+      ],
+      "activities": [
+        "checking aggregate inference"
+      ],
+      "methods": [
+        "list experiment",
+        "endorsement experiment",
+        "direct question",
+        "external benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0600Z-O03",
+      "source_id": "S20261222T0600Z-S03",
+      "locator": "Author manuscript in university repository: design, empirical results and discussion.",
+      "evidence_kind": "observed result",
+      "observation": "The authors added a statement that should not be true for any sampled respondent. Its addition nonetheless moved estimated counts for a lower-education subgroup. Their design checked the possibility of a format-related difference without assuming that more reporting of a sensitive topic is closer to truth.",
+      "interpretation": "A known-zero check can expose an error mechanism that a polished questionnaire or test of balance cannot by itself establish.",
+      "limits": "One face-to-face survey and particular wording; subgroup pattern does not establish what every respondent understood or that the proposed remedy is generally sufficient.",
+      "context": "Survey-method experiment",
+      "regions": [
+        "Singapore"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative experiment"
+      ],
+      "activities": [
+        "testing a method's own assumptions"
+      ],
+      "methods": [
+        "negative control",
+        "list experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0600Z-O04",
+      "source_id": "S20261222T0600Z-S04",
+      "locator": "Open full text: empirical illustration around figure 2, limitations and publisher correction note.",
+      "evidence_kind": "observed result",
+      "observation": "In one study with a known benchmark, the conventional control overestimated it by 7.6 percentage points and the equal-length placebo control underestimated it by 7.9 points. A mixed design came closer in this study. The journal's 2025 correction concerns a data link.",
+      "interpretation": "This challenges treating an apparently fairer comparison as a general fix; a design choice can change the direction of error. A setting-specific validation can be more informative than defaulting to a fashionable method.",
+      "limits": "One empirical illustration; the closest estimate may partly reflect sampling variability. Does not verify which responses were inattentive or a best design for a different question.",
+      "context": "Study of list experiment designs",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative experiment"
+      ],
+      "activities": [
+        "checking a proposed fix"
+      ],
+      "methods": [
+        "known benchmark",
+        "alternative comparison conditions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "In a later distinct pass, seek practical methods for learning an activity is missing from existing questions without presuming that it is rare, embarrassing or best measured by a survey."
+}
