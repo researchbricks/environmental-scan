@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0430Z",
+  "scheduled_for": "2026-12-22T04:30:00Z",
+  "recorded_at": "2026-12-22T04:30:57.369Z",
+  "note_path": "rounds/ongoing/2026-12-22/0430Z.md",
+  "status": "evidence",
+  "question": "How do practitioners decide that routine evidence was not convincing enough, and what lets them try again on their own terms?",
+  "queries": [
+    "farmer led experiments farmer designed on farm researcher trial practical result changed assumptions primary participatory on-farm research farmer-led failures",
+    "companion farmer managed on farm trials farmer research groups experimental design null finding farmer preferred research question primary observational study",
+    "site:practicalfarmers.org research trial farmers surprised results no difference changed practice cover crop farmer research report practical farmers Iowa"
+  ],
+  "screened": [
+    {
+      "candidate": "Later PFI comparison with different cooperators",
+      "reason": "Useful future independent deepening, omitted in favor of directly linked repeated decisions here."
+    },
+    {
+      "candidate": "Review of on-farm research typologies",
+      "reason": "Used for discovery only; retained field reports and firsthand project accounts."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0430Z-S01",
+      "key": "url:https://practicalfarmers.org/resources/research-reports/strip-till-vs-no-till-soybeans-and-corn-following-a-cover-crop/",
+      "url": "https://practicalfarmers.org/resources/research-reports/strip-till-vs-no-till-soybeans-and-corn-following-a-cover-crop/",
+      "title": "Strip-Till vs. No-Till Soybeans and Corn Following a Cover Crop",
+      "type": "farmer research report",
+      "reporter_role": "Keaton Krueger, Tim Sieren and Emma Link, farmer cooperators and research coordinator",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Report methods and Conclusions and Next Steps for the 2023 trials",
+      "access_limit": "Different crops, fields and management conditions; not equivalence or observed adoption.",
+      "evidence_chain": "pfi-krueger-strip-no-till",
+      "related_ids": [
+        "S20261222T0430Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0430Z-S02",
+      "key": "url:https://practicalfarmers.org/resources/research-reports/strip-till-vs-no-till-following-cover-crop/",
+      "url": "https://practicalfarmers.org/resources/research-reports/strip-till-vs-no-till-following-cover-crop/",
+      "title": "Strip-Till vs. No-Till Following Cover Crop",
+      "type": "farmer research report",
+      "reporter_role": "Practical Farmers of Iowa coordinator and farmer cooperators, including Keaton Krueger",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "scope_read": "Report reflections and conclusions for the 2024 trial",
+      "access_limit": "Overlaps the earlier report through researcher and question, not the same season; stated plans are not verified farm practice.",
+      "evidence_chain": "pfi-krueger-strip-no-till",
+      "related_ids": [
+        "S20261222T0430Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0430Z-S03",
+      "key": "doi:10.1017/s1742170522000102",
+      "url": "https://doi.org/10.1017/s1742170522000102",
+      "title": "On-farm experiments on cultivation of grain legumes for food – outcomes from a farmer–researcher collaboration",
+      "type": "journal article",
+      "reporter_role": "Nicolas Carton, Weronika Swiergiel, Pernilla Tidåker, Elin Röös and Georg Carlsson, farmer-collaboration researchers",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Full Cambridge article: design, management and evaluation",
+      "access_limit": "Most trials lacked within-field replication, farms and questions varied, and weather limited inference.",
+      "evidence_chain": "carton-2022-swedish-farmer-experiments",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0430Z-S04",
+      "key": "url:https://agsci.oregonstate.edu/ospud-participatory-organic-potato-project/participatory-approach-ospud-project",
+      "url": "https://agsci.oregonstate.edu/ospud-participatory-organic-potato-project/participatory-approach-ospud-project",
+      "title": "Participatory Approach in the Ospud Project",
+      "type": "institutional project account",
+      "reporter_role": "Oregon State University Ospud project team",
+      "published": null,
+      "accessed": "2026-12-22",
+      "scope_read": "Public project account: On-farm Research and Ospud Evaluation",
+      "access_limit": "Organizers' account of one collaboration. No verified external estimate of the staffing change's effect or comparison against another budget model.",
+      "evidence_chain": "osu-ospud-participatory-approach",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0430Z-O01",
+      "source_id": "S20261222T0430Z-S01",
+      "locator": "Report methods and Conclusions and Next Steps for the 2023 trials",
+      "evidence_kind": "field comparison and researcher reflections",
+      "observation": "Neither cooperator found a detectable yield difference in these trials. One was ready to adopt a change while the other wanted to repeat the comparison on a different field before treating it as convincing.",
+      "interpretation": "Similar result labels do not imply that different practitioners have answered their decision question. A farmer can explicitly request a second test with a different context.",
+      "limits": "Different crops, fields and management conditions; not equivalence or observed adoption.",
+      "context": "Farmer-led field comparisons in Iowa",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "testing a local assumption",
+        "deciding whether to repeat"
+      ],
+      "methods": [
+        "farm strip comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0430Z-O02",
+      "source_id": "S20261222T0430Z-S02",
+      "locator": "Report reflections and conclusions for the 2024 trial",
+      "evidence_kind": "follow-up comparison and farmer account",
+      "observation": "The returning farmer said the first trial's yield results did not match what he saw in the field. After the second trial he expressed more confidence in a different choice for his soybeans, whereas another cooperator's corn results favored keeping the previous practice on that farm.",
+      "interpretation": "Keeping a puzzling local result and its next comparison allows a researcher to see what made a test worth repeating, without declaring one procedure universally superior.",
+      "limits": "Overlaps the earlier report through researcher and question, not the same season; stated plans are not verified farm practice.",
+      "context": "Follow-up under a different farming year and local conditions",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "replicating for practical decisions",
+        "contrasting observations with yields"
+      ],
+      "methods": [
+        "farm strip comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0430Z-O03",
+      "source_id": "S20261222T0430Z-S03",
+      "locator": "Full Cambridge article: design, management and evaluation",
+      "evidence_kind": "qualitative analysis of working trials",
+      "observation": "In the Swedish collaboration, farmers considered measurements more useful when alternatives could be compared on the same farm. Teams documented planned treatments not implemented and comparisons judged unsuitable; in one case drought prevented a planned operation, leaving otherwise similar strips usable as replicates.",
+      "interpretation": "Departures from a plan can close one comparison and open another. The decision to compare or to abandon is part of research practice rather than a missing file.",
+      "limits": "Most trials lacked within-field replication, farms and questions varied, and weather limited inference.",
+      "context": "Farmer-managed collaboration under real working constraints",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory",
+        "field research"
+      ],
+      "activities": [
+        "redesigning comparisons",
+        "stopping biased tests"
+      ],
+      "methods": [
+        "farm trials",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0430Z-O04",
+      "source_id": "S20261222T0430Z-S04",
+      "locator": "Public project account: On-farm Research and Ospud Evaluation",
+      "evidence_kind": "first-person project account",
+      "observation": "The project team initially expected farmers or employees to help implement and collect data. Farmers said in the first project meeting that they did not have this capacity. The team reports reallocating funds to staff who managed trials while farmers continued to join plot discussions.",
+      "interpretation": "A practitioner can want a study conducted and want to shape its direction while declining the operational burden. Redistribution of labor can be a better fit than expecting a new tool to remove the work.",
+      "limits": "Organizers' account of one collaboration. No verified external estimate of the staffing change's effect or comparison against another budget model.",
+      "context": "Farm research participation and negotiated staffing",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "participatory",
+        "project account"
+      ],
+      "activities": [
+        "negotiating who collects evidence",
+        "reallocating research work"
+      ],
+      "methods": [
+        "project process review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Find an independent setting outside farming where a routine practitioner accepted one null result as enough to stop while a peer needed to repeat a comparable finding."
+}
