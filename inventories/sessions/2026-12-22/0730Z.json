@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0730Z",
+  "scheduled_for": "2026-12-22T07:30:00Z",
+  "recorded_at": "2026-12-22T07:30:35.061Z",
+  "note_path": "rounds/ongoing/2026-12-22/0730Z.md",
+  "status": "evidence",
+  "question": "How do domain researchers and methods specialists jointly decide a method when the initial representation or question is not yet a usable statement of the problem?",
+  "queries": [
+    "academic research methods consulting statisticians qualitative method consultants researchers choosing research question mismatched expectations interview study statistical consulting collaboration",
+    "research methodology consulting qualitative research design statistical consulting early career researchers consultations questions outcomes empirical academic consulting centre",
+    "\"Learning to use statistics in research\" McGinn doi 2010 statistical consulting centre"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier team ethnography",
+      "url": "https://github.com/researchbricks/environmental-scan/blob/main/rounds/ongoing/2026-12-22/0530Z.md",
+      "reason": "Different issue: productive interpretive divergence within an existing team, not a method specialist eliciting the research target."
+    },
+    {
+      "candidate": "Sydney statistical consulting resource",
+      "url": "https://sydney-informatics-hub.github.io/stats-resources/what_to_expect.html",
+      "reason": "Preparation guidance, not evidence that a specific consultation changed a question."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0730Z-S01",
+      "key": "doi:10.52041/serj.v9i2.374",
+      "url": "https://doi.org/10.52041/serj.v9i2.374",
+      "title": "Learning to use statistics in research: A case study of learning in a university-based statistical consulting centre",
+      "type": "journal article",
+      "reporter_role": "Michelle McGinn; researcher observing consulting practice",
+      "published": "2010",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article: centre's teaching role, fieldwork methods and examples of joint reasoning with visual representations.",
+      "access_limit": "One centre and examples, no long-term comparison of skill gains. The study distinguishes university sessions aimed at helping clients do analysis from contracted service work for external clients.",
+      "evidence_chain": "mcginn-university-statistical-consulting",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0730Z-S02",
+      "key": "doi:10.46743/2160-3715/2019.3802",
+      "url": "https://doi.org/10.46743/2160-3715/2019.3802",
+      "title": "What Makes a Good Research Consultant?",
+      "type": "journal article",
+      "reporter_role": "Justin Harding, Samantha Estrada and Michael Floren; researchers with methods-consulting experience",
+      "published": "2019",
+      "accessed": "2026-12-22",
+      "scope_read": "Open journal abstract and full author article rendering: sample, methods and reported themes.",
+      "access_limit": "Small qualitative sample and consultant perceptions, not a measured equivalence of qualitative and quantitative skill or verified impact of proposed coursework.",
+      "evidence_chain": "harding-estrada-floren-consultant-interviews",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0730Z-S03",
+      "key": "doi:10.1016/j.evalprogplan.2021.102001",
+      "url": "https://doi.org/10.1016/j.evalprogplan.2021.102001",
+      "title": "What is your research question? A mixed methods evaluation of an academic statistical consulting center",
+      "type": "journal article",
+      "reporter_role": "Samantha Estrada, Michael Floren, Justin Harding and Matthew Wroblewski; consulting-center evaluators",
+      "published": "2021",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher method preview and NLM author abstract: survey, exploratory factor analysis and follow-up interviews.",
+      "access_limit": "Single-center study and limited access to full results. Consultant-interview authors overlap and this is not assumed to be independent evidence about the same center's effectiveness.",
+      "evidence_chain": "estrada-floren-harding-client-evaluation",
+      "related_ids": [
+        "S20261222T0730Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T0730Z-S04",
+      "key": "url:https://statconsulting.uci.edu/consulting-with-us/",
+      "url": "https://statconsulting.uci.edu/consulting-with-us/",
+      "title": "Consulting With Us",
+      "type": "official service description",
+      "reporter_role": "UC Irvine Center for Statistical Consulting",
+      "published": "undated",
+      "accessed": "2026-12-22",
+      "scope_read": "Full service page: intake, joint plan, limitations and prerequisites for analysis.",
+      "access_limit": "Published service protocol, not an observed compliance rate or outcome. No evidence that this is preferable to a less formal clinic for all researchers.",
+      "evidence_chain": "uci-statistical-consulting-process",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0730Z-O01",
+      "source_id": "S20261222T0730Z-S01",
+      "locator": "Full article: centre's teaching role, fieldwork methods and examples of joint reasoning with visual representations.",
+      "evidence_kind": "observed result",
+      "observation": "The case study observed consultations over an academic term. In one recorded discussion, a client’s drawing prompted the consultant initially to seek a different kind of mathematical advice. Later conversation clarified that the original diagram’s shape was not the actual measurement target, and the client identified a different analysis.",
+      "interpretation": "An attractive representation can constrain both researcher and expert. Clarifying what the marks stand for can change the method choice, and the client can participate substantively rather than hand over a calculation.",
+      "limits": "One centre and examples, no long-term comparison of skill gains. The study distinguishes university sessions aimed at helping clients do analysis from contracted service work for external clients.",
+      "context": "University statistical consulting centre",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative case study"
+      ],
+      "activities": [
+        "choosing method with a specialist"
+      ],
+      "methods": [
+        "observation",
+        "shared sketches"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0730Z-O02",
+      "source_id": "S20261222T0730Z-S02",
+      "locator": "Open journal abstract and full author article rendering: sample, methods and reported themes.",
+      "evidence_kind": "reported experience",
+      "observation": "Six experienced consultants, including four faculty members and two graduate students, described skill at communicating, resourcefulness and adapting to clients' different statistical backgrounds as important. They reported no major difference in their interpersonal approach to quantitative and qualitative consultations.",
+      "interpretation": "The ability to find out what another person needs to learn is an expertise in its own right; a catalogue of techniques does not specify how to explain their relevance or uncover a mistaken premise.",
+      "limits": "Small qualitative sample and consultant perceptions, not a measured equivalence of qualitative and quantitative skill or verified impact of proposed coursework.",
+      "context": "Methods consultants' reported practice",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative"
+      ],
+      "activities": [
+        "eliciting a client's research question"
+      ],
+      "methods": [
+        "in-depth interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0730Z-O03",
+      "source_id": "S20261222T0730Z-S03",
+      "locator": "Publisher method preview and NLM author abstract: survey, exploratory factor analysis and follow-up interviews.",
+      "evidence_kind": "observed result",
+      "observation": "The client evaluation developed a survey with 129 respondents. Its exploratory factor analysis grouped ratings into experience and facilities; interviews distinguished expertise and consultation skills. The survey captures participant experience rather than whether a subsequent analysis was appropriate or completed.",
+      "interpretation": "What a client values can be examined separately from how consultants describe themselves or their technical proficiency. A helpful session and a valid research design need different evaluation criteria.",
+      "limits": "Single-center study and limited access to full results. Consultant-interview authors overlap and this is not assumed to be independent evidence about the same center's effectiveness.",
+      "context": "Client evaluation of a university research consulting service",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed methods"
+      ],
+      "activities": [
+        "evaluating specialist support"
+      ],
+      "methods": [
+        "survey",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0730Z-O04",
+      "source_id": "S20261222T0730Z-S04",
+      "locator": "Full service page: intake, joint plan, limitations and prerequisites for analysis.",
+      "evidence_kind": "stated rule",
+      "observation": "The center specifies that a client explains premise and methods in an initial meeting, that a supervisor joins a student's first meeting, and that data analysis is deferred until both sides agree on a written analysis plan that includes limits. It explicitly accepts inquiries whose objectives are not yet well defined.",
+      "interpretation": "A consultation can begin before the question is formalized while placing the calculation after a deliberate agreement. The supervisor requirement is an organizational constraint, not simply a software issue.",
+      "limits": "Published service protocol, not an observed compliance rate or outcome. No evidence that this is preferable to a less formal clinic for all researchers.",
+      "context": "University consulting service",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [],
+      "activities": [
+        "jointly defining research goals"
+      ],
+      "methods": [
+        "intake consultation",
+        "analysis plan"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Investigate non-consulting research actions next, perhaps how teams discover which standard method is inappropriate before they collect a study's data."
+}

@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0700Z",
+  "scheduled_for": "2026-12-22T07:00:00Z",
+  "recorded_at": "2026-12-22T07:00:44.793Z",
+  "note_path": "rounds/ongoing/2026-12-22/0700Z.md",
+  "status": "evidence",
+  "question": "Which forms of encounter enable people to find a research collaborator, and when does more carefully matching their backgrounds make little apparent difference?",
+  "queries": [
+    "research collaboration matchmaking experiment researchers interdisciplinary seed funding speed dating random assignment team formation study new questions collaborators academic",
+    "interdisciplinary research team formation randomized field experiment conference researcher meetings collaboration grants matchmaking results",
+    "research collaboration matchmaking researchers outcomes speed networking programme evaluation unsuccessful match interdisciplinary research",
+    "academic conferences scientific collaboration random assignment participants conference new coauthorship research economics math geographic proximity conference interruptions paper",
+    "interdisciplinary researcher speed networking collaboration follow up Indiana University faculty similarity diversity science collaboration PNAS conference team formation",
+    "research collaborators meeting face-to-face scientific conferences coauthorship economics field experiment canceled conference",
+    "Indiana University speed networking scientific collaborations complementary similar research faculty experimental speed networking research collaboration study authors research matching two sessions",
+    "speed networking faculty scientific collaborations research team formation Indiana University expected complementary research skills experiment paper",
+    "\"I held three academic speed-networking events\" Indiana dissertation authors academic collaboration"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier research roles and resourcing",
+      "url": "https://github.com/researchbricks/environmental-scan/blob/main/rounds/ongoing/2026-12-22/0610Z.md",
+      "reason": "The prior study of resource access considers who can initiate a question, not how researchers locate a potential joint investigator."
+    },
+    {
+      "candidate": "Matched Gordon Research Conference working paper",
+      "url": "https://www.nber.org/papers/w25993",
+      "reason": "Same work as published Chai and Freeman article, not counted independently."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0700Z-S01",
+      "key": "doi:10.1111/ecoj.12566",
+      "url": "https://doi.org/10.1111/ecoj.12566",
+      "title": "Lost in the Storm: The Academic Collaborations That Went Missing in Hurricane Issac",
+      "type": "journal article",
+      "reporter_role": "Raquel Campos, Fernanda Leon and Ben McQuillin; economics researchers",
+      "published": "2018",
+      "accessed": "2026-12-22",
+      "scope_read": "Open publisher article: cancellation design, data, comparisons and reported effects.",
+      "access_limit": "Quasi-experimental comparison, not direct observations of the conversations that would have occurred. Coauthorship omits informal support and abandoned collaborations.",
+      "evidence_chain": "campos-leon-mcquillin-apsa-cancellation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0700Z-S02",
+      "key": "doi:10.1002/smj.3062",
+      "url": "https://doi.org/10.1002/smj.3062",
+      "title": "Temporary colocation and collaborative discovery: Who confers at conferences",
+      "type": "journal article",
+      "reporter_role": "Sen Chai and Richard Freeman; economics and innovation researchers",
+      "published": "2019",
+      "accessed": "2026-12-22",
+      "scope_read": "Full publisher article: matched non-attendee design and concluding limitations.",
+      "access_limit": "Authors explicitly note selection into attendance and residual ambiguity between catalysis and causation. Publication links do not reveal all new questions or invisible contributions.",
+      "evidence_chain": "chai-freeman-conference-colocation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0700Z-S03",
+      "key": "url:https://hdl.handle.net/2022/25336",
+      "url": "https://hdl.handle.net/2022/25336",
+      "title": "Mate Choice Patterns in Social and Non-Social Decision-Making Domains",
+      "type": "doctoral dissertation",
+      "reporter_role": "Samantha E. Cohen; investigator of academic collaborator choice",
+      "published": "2019",
+      "accessed": "2026-12-22",
+      "scope_read": "University repository and thesis chapter 3, experimental sessions, follow-up and discussion §3.6.1.",
+      "access_limit": "Three sessions at one institution; the result does not establish equivalence of all matching systems or that incentives never help attendance. Longer-term collaboration relied in part on follow-up reports.",
+      "evidence_chain": "cohen-iu-academic-speed-networking",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0700Z-S04",
+      "key": "doi:10.3390/su151511680",
+      "url": "https://doi.org/10.3390/su151511680",
+      "title": "Technology Transfer Assessment in Regional Business Contexts",
+      "type": "journal article",
+      "reporter_role": "Study authors and participating organizers of an industry–university matchmaking pilot",
+      "published": "2023",
+      "accessed": "2026-12-22",
+      "scope_read": "Open full paper: recruitment, three-month interviews and results.",
+      "access_limit": "Participant selection, small follow-up and primarily research-group reports. Actual transfers and sustained work were not established by the reported follow-up.",
+      "evidence_chain": "regional-business-speed-dating-pilot",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0700Z-O01",
+      "source_id": "S20261222T0700Z-S01",
+      "locator": "Open publisher article: cancellation design, data, comparisons and reported effects.",
+      "evidence_kind": "observed result",
+      "observation": "Using a scheduled political science conference cancelled shortly before it was to take place, the authors compared later coauthorship with earlier editions and another conference. Across their data on 17,467 academics, they estimate a 16% reduction in the probability of coauthoring with another participant after the cancellation, particularly across institutions.",
+      "interpretation": "An encounter can alter who becomes available to initiate an inquiry, not just how quickly existing collaborators exchange material.",
+      "limits": "Quasi-experimental comparison, not direct observations of the conversations that would have occurred. Coauthorship omits informal support and abandoned collaborations.",
+      "context": "Political science academic conference",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quasi-experimental"
+      ],
+      "activities": [
+        "finding collaborators"
+      ],
+      "methods": [
+        "publication linkage",
+        "difference-in-differences"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0700Z-O02",
+      "source_id": "S20261222T0700Z-S02",
+      "locator": "Full publisher article: matched non-attendee design and concluding limitations.",
+      "evidence_kind": "observed result",
+      "observation": "The authors compared participants in research conferences with matched nonparticipants and examined later publications. They report new collaborative ties for attendees without prior within-conference coauthorship and continued ones among attendees with existing ties. Junior scientists appeared to gain more but attended less often.",
+      "interpretation": "Meetings can support both discovery of strangers and continuation of existing relationships. If attendance itself is uneven, access to the matching opportunity may be more consequential than the design of the match.",
+      "limits": "Authors explicitly note selection into attendance and residual ambiguity between catalysis and causation. Publication links do not reveal all new questions or invisible contributions.",
+      "context": "Scientific research conferences",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quasi-experimental"
+      ],
+      "activities": [
+        "forming and sustaining relationships"
+      ],
+      "methods": [
+        "matched comparison",
+        "publication linkage"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0700Z-O03",
+      "source_id": "S20261222T0700Z-S03",
+      "locator": "University repository and thesis chapter 3, experimental sessions, follow-up and discussion §3.6.1.",
+      "evidence_kind": "observed result",
+      "observation": "Across three academic speed-networking events, partners were assigned according to research similarity and complementarity. The author reports no statistically significant change in collaboration rates for the specific matching manipulations compared with simpler events; perceived similarity of potential partners predicted subsequent collaboration.",
+      "interpretation": "The investigator's matching criterion may not be the same as the participant's judgment after talking. A simple meeting can be useful without a sophisticated matching system.",
+      "limits": "Three sessions at one institution; the result does not establish equivalence of all matching systems or that incentives never help attendance. Longer-term collaboration relied in part on follow-up reports.",
+      "context": "Cross-disciplinary networking experiments",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "testing collaborator selection"
+      ],
+      "methods": [
+        "structured short meetings",
+        "follow-up questionnaire"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0700Z-O04",
+      "source_id": "S20261222T0700Z-S04",
+      "locator": "Open full paper: recruitment, three-month interviews and results.",
+      "evidence_kind": "observed result",
+      "observation": "The event brought 12 research teams and 55 companies together. The authors report 73 initial expressions of interest, about 29 estimated continuing contacts three months later, and four teams reporting expectations of a transfer activity. Only nine companies submitted valid initial questionnaires.",
+      "interpretation": "Finding someone who wants to talk is not the same as gaining resources to investigate a shared question. The stages that a matchmaking tool facilitates need separate measures.",
+      "limits": "Participant selection, small follow-up and primarily research-group reports. Actual transfers and sustained work were not established by the reported follow-up.",
+      "context": "Regional university–industry meeting",
+      "regions": [
+        "Unknown"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "action research"
+      ],
+      "activities": [
+        "initiating potential partnerships"
+      ],
+      "methods": [
+        "short meetings",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Explore how a proposed research partnership breaks down before it begins, including mismatch of available time, decision authority or methodological expectations, but rotate away from conferences."
+}
