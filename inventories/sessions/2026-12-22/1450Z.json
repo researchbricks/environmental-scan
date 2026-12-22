@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1450Z",
+  "scheduled_for": "2026-12-22T14:50:00Z",
+  "recorded_at": "2026-12-22T14:51:27.383Z",
+  "note_path": "rounds/ongoing/2026-12-22/1450Z.md",
+  "status": "evidence",
+  "question": "After browsing lighting design associations, what happens when competing industry actors need to construct a shared research baseline before they can ask better design questions?",
+  "queries": [
+    "site:iald.org lighting designers research resources articles case studies lighting design practice",
+    "site:ies.org lighting research practitioner magazine research projects lighting design",
+    "GreenLight Alliance LCA incubator roundtables lighting designer manufacturer pilot data challenges case study report industry averages 2026",
+    "lighting designers GreenLight Alliance LCA incubator designer project studies reflections data sharing case study",
+    "PNNL lighting life cycle assessment luminaire industry data manufacturer disclosure report missing data environmental assessment lighting"
+  ],
+  "screened": [
+    {
+      "candidate": "IES research resources",
+      "url": "https://ies.org/research/about-ies-research/",
+      "reason": "Initial venue, several technical and health topics set aside to concentrate on research practice."
+    },
+    {
+      "candidate": "IALD LCA tab",
+      "url": "https://iald.org/IALD/Industry-Resources/Tabs/2-LCA.aspx?WebsiteKey=47a1e919-1d58-4e03-a125-923840c36c36",
+      "reason": "Additional methodology view of same IALD page; not an independent source."
+    },
+    {
+      "candidate": "Trade conference coverage",
+      "url": "https://www.energy.gov/cmei/ssl/2024-ies-doe-research-symposium",
+      "reason": "Confirms symposium discussion, same project, not additional outcome evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1450Z-S01",
+      "key": "url:https://iald.org/IALD/IALD/Industry-Resources/Industry-Resources.aspx",
+      "url": "https://iald.org/IALD/IALD/Industry-Resources/Industry-Resources.aspx",
+      "title": "Industry Resources: Life Cycle Assessment Incubator",
+      "type": "project_documentation",
+      "reporter_role": "International Association of Lighting Designers and GreenLight Alliance, project convenors",
+      "published": "2026",
+      "accessed": "2026-12-22",
+      "scope_read": "Industry resources and LCA tab: methodology, timeline, participant counts and published-report listing",
+      "access_limit": "Association report, voluntary participation; organizations participating are not necessarily all data suppliers. The report package itself was not downloaded; actual downstream specification use not verified.",
+      "evidence_chain": "iald-gla-incubator",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1450Z-S02",
+      "key": "doi:10.1177/01436244241305759",
+      "url": "https://doi.org/10.1177/01436244241305759",
+      "title": "Streamlining life cycle assessment for complex Mechanical Electrical and Plumbing products – Lessons from lighting",
+      "type": "journal_article",
+      "reporter_role": "Leela Shanker, Irene Mazzei and Tim Bowes, project contributors",
+      "published": "2025",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract and practical application section",
+      "access_limit": "Abstract only, overlapping project chain; 2025 forecast is not an observed publication date or proof of delays' causes.",
+      "evidence_chain": "iald-gla-incubator",
+      "related_ids": [
+        "S20261222T1450Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1450Z-S03",
+      "key": "url:https://www.atelierten.com/articles/illuminating-embodied-carbon-the-need-for-new-metrics-in-lighting-design/",
+      "url": "https://www.atelierten.com/articles/illuminating-embodied-carbon-the-need-for-new-metrics-in-lighting-design/",
+      "title": "Illuminating Embodied Carbon: The Need for New Metrics in Lighting Design",
+      "type": "practitioner_article",
+      "reporter_role": "Chelsea Kreielsheimer, senior lighting designer at Atelier Ten",
+      "published": "2023",
+      "accessed": "2026-12-22",
+      "scope_read": "Public company article, barriers and project example",
+      "access_limit": "Company self-report, no quantified or independently verified accuracy improvement, no evidence of use of the later industry-average report.",
+      "evidence_chain": "iald-gla-incubator",
+      "related_ids": [
+        "S20261222T1450Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1450Z-S04",
+      "key": "url:https://www.aceee.org/wp-content/uploads/ssb2024/Data%20Driven%20Sustainability%20for%20Mechanical%20and%20Electrical%20Products%20in%20Buildings.pdf",
+      "url": "https://www.aceee.org/wp-content/uploads/ssb2024/Data%20Driven%20Sustainability%20for%20Mechanical%20and%20Electrical%20Products%20in%20Buildings.pdf",
+      "title": "Data Driven Sustainability for Mechanical and Electrical Products in Buildings",
+      "type": "conference_paper",
+      "reporter_role": "Scott Unger et al., Pacific Northwest National Laboratory",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Conference paper, workbook case and feedback survey",
+      "access_limit": "Small developer-administered feedback survey, no logged time or independent accuracy comparison; connected to the Incubator, separate deliverable. No implementation or component specifications reproduced.",
+      "evidence_chain": "pnnl-lighting-inventory-workbook",
+      "related_ids": [
+        "S20261222T1450Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T1450Z-S05",
+      "key": "doi:10.18777/ieashc-task70-2025-0001",
+      "url": "https://doi.org/10.18777/ieashc-task70-2025-0001",
+      "title": "Life Cycle Assessment in Lighting – International Survey and Status quo of Scientific Literature",
+      "type": "technical_report",
+      "reporter_role": "Tao Luo, Martin Hauer, Jan de Boer, Sascha Hammes, Marina Fusco and Endrit Hoxha, IEA collaborative research task",
+      "published": "2025-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Report executive summary and literature limitations pp. 7, 36–37",
+      "access_limit": "Participating-country survey and literature review, nonrepresentative of all firms, reflects 2023–24 survey period; not an evaluation of the 2026 Incubator publication.",
+      "evidence_chain": "iea-task70-lca-survey",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1450Z-S06",
+      "key": "url:https://www.dial.de/en-GB/news/how-will-sustainability-performance-affect-lighting-design-practice",
+      "url": "https://www.dial.de/en-GB/news/how-will-sustainability-performance-affect-lighting-design-practice",
+      "title": "How will sustainability performance affect lighting design practice?",
+      "type": "practitioner_blog",
+      "reporter_role": "Peter Roth, DIAL, writing from lighting software context",
+      "published": "2026-10-07",
+      "accessed": "2026-12-22",
+      "scope_read": "Public article including explicit unresolved questions",
+      "access_limit": "Practitioner reflection from tool vendor, refers to same Incubator and not an independent verification of its figures or adoption; questions are not evidence of unmet need.",
+      "evidence_chain": "iald-gla-incubator",
+      "related_ids": [
+        "S20261222T1450Z-S01"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1450Z-O01",
+      "source_id": "S20261222T1450Z-S01",
+      "locator": "Industry resources and LCA tab: methodology, timeline, participant counts and published-report listing",
+      "evidence_kind": "reported_experience",
+      "observation": "The initiative reports 45 submitted primary product datasets, 20 roundtables (nine manufacturer, seven designer, four joint), and aggregate participation by 30 manufacturers and 68 design firms. An expert institute was appointed to collect and analyze data. The 2026 page lists a report package with industry-average declarations.",
+      "interpretation": "Practitioners and firms can collectively create a research baseline not obtainable by a single professional; expertise and trust are distributed across roles.",
+      "limits": "Association report, voluntary participation; organizations participating are not necessarily all data suppliers. The report package itself was not downloaded; actual downstream specification use not verified.",
+      "context": "Lighting industry research",
+      "regions": [
+        "Europe",
+        "North America",
+        "Australasia",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industry research"
+      ],
+      "activities": [
+        "collaborative inquiry",
+        "data collection"
+      ],
+      "methods": [
+        "roundtables",
+        "life cycle assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "collective baseline"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1450Z-O02",
+      "source_id": "S20261222T1450Z-S02",
+      "locator": "Publisher abstract and practical application section",
+      "evidence_kind": "proposed_explanation",
+      "observation": "Authors from the industry initiative describe data gaps, inconsistent interpretations and the need for manufacturer/designer collaboration. They identify averaged declarations as a starting point for more specific investigation; publication was still projected for 2025 in this article, while the later IALD page lists a 2026 package.",
+      "interpretation": "The baseline was conceived as a starting point for asking better questions, not a substitute for precise data.",
+      "limits": "Abstract only, overlapping project chain; 2025 forecast is not an observed publication date or proof of delays' causes.",
+      "context": "Industry-led LCA",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industry research"
+      ],
+      "activities": [
+        "research coordination",
+        "method harmonisation"
+      ],
+      "methods": [
+        "life cycle assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "role coordination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1450Z-O03",
+      "source_id": "S20261222T1450Z-S03",
+      "locator": "Public company article, barriers and project example",
+      "evidence_kind": "reported_experience",
+      "observation": "A participating firm's designer describes supplier complexity and cost concerns. For a real project its environmental and lighting teams jointly included data for the most numerous fixture type, which they reported improved analysis and led to internal discussion of additional investigation.",
+      "interpretation": "The practitioner's data needs can shift from product-level compliance toward choosing which part of a real project warrants research.",
+      "limits": "Company self-report, no quantified or independently verified accuracy improvement, no evidence of use of the later industry-average report.",
+      "context": "Design consultancy",
+      "regions": [
+        "Greece",
+        "United States",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied design research"
+      ],
+      "activities": [
+        "scope selection",
+        "cross-team research"
+      ],
+      "methods": [
+        "project-based analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported partial solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T1450Z-O04",
+      "source_id": "S20261222T1450Z-S04",
+      "locator": "Conference paper, workbook case and feedback survey",
+      "evidence_kind": "reported_experience",
+      "observation": "The team made an Excel-based workbook publicly available after working with two manufacturers and the Incubator; 14 users were surveyed. Most reported saving compilation time, while some requested clearer labeling/instructions and flexibility. Two doubted its capacity to identify environmental improvement areas; authors clarify that impact analysis occurs outside the workbook.",
+      "interpretation": "Users may expect an inventory tool to answer a different research question than it actually supports. A successful spreadsheet-based solution may coexist with a boundary problem.",
+      "limits": "Small developer-administered feedback survey, no logged time or independent accuracy comparison; connected to the Incubator, separate deliverable. No implementation or component specifications reproduced.",
+      "context": "Applied industrial research",
+      "regions": [
+        "United States",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "industry research"
+      ],
+      "activities": [
+        "method operationalization",
+        "tool evaluation"
+      ],
+      "methods": [
+        "case study",
+        "user survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Excel",
+        "openLCA"
+      ],
+      "signals": [
+        "successful existing solution",
+        "task boundary"
+      ],
+      "technology_maturity": "published tool",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1450Z-O05",
+      "source_id": "S20261222T1450Z-S05",
+      "locator": "Report executive summary and literature limitations pp. 7, 36–37",
+      "evidence_kind": "observed_problem",
+      "observation": "The authors surveyed 15 participating countries and reviewed 59 relevant articles. They identify training and complexity, transparency, accessible databases and tools, missing supplier records, competition and rapidly changing products as barriers to broad application.",
+      "interpretation": "Sharing a baseline is one way of addressing a research capability gap but cannot substitute for supplier evidence, institutional skills or continued updates.",
+      "limits": "Participating-country survey and literature review, nonrepresentative of all firms, reflects 2023–24 survey period; not an evaluation of the 2026 Incubator publication.",
+      "context": "International energy and building research",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "industry research"
+      ],
+      "activities": [
+        "coverage assessment",
+        "literature review"
+      ],
+      "methods": [
+        "survey",
+        "literature review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "resource constraints",
+        "commercial incentives"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1450Z-O06",
+      "source_id": "S20261222T1450Z-S06",
+      "locator": "Public article including explicit unresolved questions",
+      "evidence_kind": "reported_experience",
+      "observation": "Roth reports the release readiness of the five industry declarations and explicitly asks when new data changes product specification, whether trade-offs with quality occur, and how design workflows and tools would need to change. He identifies his limited specialist expertise and describes seeking practitioner perspectives.",
+      "interpretation": "A new data source can open research questions for software and design practitioners while leaving its influence on actual selection unknown.",
+      "limits": "Practitioner reflection from tool vendor, refers to same Incubator and not an independent verification of its figures or adoption; questions are not evidence of unmet need.",
+      "context": "Lighting software and design",
+      "regions": [
+        "Germany",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research"
+      ],
+      "activities": [
+        "question formulation",
+        "professional learning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "open question",
+        "changing scope"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Investigate how firms or practitioners decide on questions collectively when some may not contribute data but can benefit, or pivot to a different kind of private-sector informal inquiry; do not assume common infrastructure is always the bottleneck."
+}
