@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0240Z",
+  "scheduled_for": "2026-12-22T02:40:00Z",
+  "recorded_at": "2026-12-22T02:41:04.986Z",
+  "note_path": "rounds/ongoing/2026-12-22/0240Z.md",
+  "status": "evidence",
+  "question": "When does an unfamiliar spatial representation bring a different research question into view, and when does it instead manufacture a pattern or offer no advantage?",
+  "queries": [
+    "site:cartographicperspectives.org NACIS recent issue practical cartographer methods",
+    "cartographic uncertainty exploratory maps same data comparison visualization tasks empirical cartography projection design distort affects interpretation user study area"
+  ],
+  "screened": [
+    {
+      "candidate": "Cartographic Perspectives issue index",
+      "url": "https://cartographicperspectives.org/index.php/journal/issue/archive",
+      "reason": "Starting venue, not observation."
+    },
+    {
+      "candidate": "Kashida Justification",
+      "reason": "Language-specific typography practice is a candidate for another inquiry; not needed in this comparison."
+    },
+    {
+      "candidate": "CP108.1869 HTML masthead DOI",
+      "reason": "Article HTML header displays the DOI of a different paper, CP107.1913. Canonical citation verified on publisher landing page, not copied from the body."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0240Z-S01",
+      "key": "doi:10.14714/cp108.1869",
+      "url": "https://doi.org/10.14714/CP108.1869",
+      "title": "Counter-GIS Experiments in Distance Interpolation with the Relational Reprojection Platform",
+      "type": "journal article",
+      "reporter_role": "Evangeline McGlynn and Will B. Payne, geography researchers and tool authors",
+      "published": "2026-06-09",
+      "accessed": "2026-12-22",
+      "scope_read": "Full venue article and landing-page citation: workflow and three applications",
+      "access_limit": "Landing-page citation distinguishes another DOI printed at the head of HTML; no independent user validation",
+      "evidence_chain": "mcglynn-payne-rrp",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0240Z-S02",
+      "key": "doi:10.14714/cp108.2109",
+      "url": "https://doi.org/10.14714/CP108.2109",
+      "title": "Using MapWeaver to Make Tiled and Woven Maps of Multivariate Thematic Data",
+      "type": "practitioner article",
+      "reporter_role": "David O’Sullivan and Luke Bergmann, researchers and tool authors",
+      "published": "2026-06-09",
+      "accessed": "2026-12-22",
+      "scope_read": "Venue article: worked examples, boundary assignment, export limitations",
+      "access_limit": "No comparative reader study",
+      "evidence_chain": "osullivan-bergmann-mapweaver",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0240Z-S03",
+      "key": "doi:10.14714/cp108.2101",
+      "url": "https://doi.org/10.14714/CP108.2101",
+      "title": "Maker Maps",
+      "type": "practitioner article",
+      "reporter_role": "Theresa Quill and Leanne Nay, university library and makerspace practitioners",
+      "published": "2026-06-09",
+      "accessed": "2026-12-22",
+      "scope_read": "Full venue article: wearable globe, collaborative maps and assessment limits",
+      "access_limit": "Author report; formal assessment planned but not reported",
+      "evidence_chain": "quill-nay-2026-maker-maps",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0240Z-S04",
+      "key": "doi:10.14714/cp107.1913",
+      "url": "https://doi.org/10.14714/CP107.1913",
+      "title": "Using Interactive Maps to Reveal the Content of Second-Order Climate Change Beliefs",
+      "type": "journal article",
+      "reporter_role": "Eliza Merritt, David Retchless, Bhuwan Thapa and Johnathan Sugg, cartography researchers",
+      "published": "2025-12-18",
+      "accessed": "2026-12-22",
+      "scope_read": "Full venue article: design, discussion, limitations and conclusion",
+      "access_limit": "Small convenience sample; no control group",
+      "evidence_chain": "merritt-2025-second-order-beliefs",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0240Z-S05",
+      "key": "doi:10.1007/s42489-026-00229-0",
+      "url": "https://doi.org/10.1007/s42489-026-00229-0",
+      "title": "Visualizing Change in Thematic Maps: Influence of Spatial Discretization and Interactive Comparison Modes on Usability",
+      "type": "journal article",
+      "reporter_role": "Ivonne Giske, Florian Hruby and coauthors, cartography researchers",
+      "published": "2026-11-03",
+      "accessed": "2026-12-22",
+      "scope_read": "Full publisher article: task design, trial results, limitations and conclusion",
+      "access_limit": "Controlled single-polygon anomaly task, not field analysis",
+      "evidence_chain": "giske-2026-thematic-map-comparison",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0240Z-O01",
+      "source_id": "S20261222T0240Z-S01",
+      "locator": "Case Study 2 and Discussion",
+      "evidence_kind": "author demonstration",
+      "observation": "Authors initially compared pre- and post-pandemic arrivals to Italy. After inspecting slices in the reprojection, they report the sharp change in the selected records occurred earlier, prompting focus on preceding policy changes rather than starting with the pandemic as the main explanation.",
+      "interpretation": "A new view can redirect an investigation even before it supplies an explanation. The additional value here is shifting the candidate question, not proving causality.",
+      "limits": "Selected recorded arrivals, author-implemented tool and no causal design separating multiple policy changes. Earlier custom approaches were possible.",
+      "context": "Spatial comparisons with selectable non-linear distance transformations",
+      "regions": [
+        "Italy",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory",
+        "case comparison"
+      ],
+      "activities": [
+        "reframing a question",
+        "exploring time slices"
+      ],
+      "methods": [
+        "relational reprojection",
+        "visual comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Relational Reprojection Platform"
+      ],
+      "signals": [
+        "positive experience",
+        "existing solution"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0240Z-O02",
+      "source_id": "S20261222T0240Z-S02",
+      "locator": "Further Options; Fig. 11",
+      "evidence_kind": "author tool demonstration",
+      "observation": "The demonstration shows that tiles straddling a boundary can default to attributes from different neighboring areas and thus show a combination absent from the source units. Assigning a grouped tile unit together avoids this mixing but changes how boundaries are depicted.",
+      "interpretation": "The representation may create an apparent multi-variable finding rather than merely alter its legibility. The grouping rule is part of the evidence trail.",
+      "limits": "Worked example only; risks depend on chosen scale and assignment. The author tool does not handle every output classification or data type.",
+      "context": "Tiled representations of multivariate geographic data",
+      "regions": [
+        "New Zealand",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design research",
+        "method demonstration"
+      ],
+      "activities": [
+        "checking representational assumptions",
+        "exploring joint attributes"
+      ],
+      "methods": [
+        "tiled visualization",
+        "sensitivity demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MapWeaver"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": "available implementation",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261222T0240Z-O03",
+      "source_id": "S20261222T0240Z-S03",
+      "locator": "Globe dress and collaborative maps",
+      "evidence_kind": "first-person design investigation",
+      "observation": "A maker trying to create a wearable globe found that manual projection distorted the fabric near the equator. Rather than discard the prototype, they report using it to ask how projecting a body would involve choices about what to enlarge, shrink or omit.",
+      "interpretation": "Making can produce a new question from a failed original objective without new analytical software. This is a material and conceptual discovery, not a usability benchmark.",
+      "limits": "One author's reflection. The proposed pedagogical study was not completed in this report and reader outcomes are anecdotal.",
+      "context": "Craft-based inquiry using material maps",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-led inquiry",
+        "education"
+      ],
+      "activities": [
+        "generating research questions",
+        "making prototypes"
+      ],
+      "methods": [
+        "material exploration",
+        "reflective inquiry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "fabric",
+        "paint",
+        "projector"
+      ],
+      "signals": [
+        "positive experience",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0240Z-O04",
+      "source_id": "S20261222T0240Z-S04",
+      "locator": "Discussion and Limitations and Recommendations",
+      "evidence_kind": "exploratory participant study",
+      "observation": "Students in an exploratory map study tended to revise judgments of what other people believed. Eye-tracking and retrospective accounts indicated attention to counties personally relevant to participants and to extreme values.",
+      "interpretation": "A mapped belief estimate can be used to investigate expectations about other people as a separate phenomenon from one's own belief; what participants attend to affects what this method elicits.",
+      "limits": "No causal inference about the map, statistical inference about change, or demonstrated long-term effect. Benchmark results themselves are estimates.",
+      "context": "Mapping estimated public opinion and studying its interpretation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory",
+        "qualitative"
+      ],
+      "activities": [
+        "eliciting second-order beliefs",
+        "studying map reading"
+      ],
+      "methods": [
+        "pre/post survey",
+        "eye tracking",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "interactive web map"
+      ],
+      "signals": [
+        "concern",
+        "positive experience"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0240Z-O05",
+      "source_id": "S20261222T0240Z-S05",
+      "locator": "Abstract; Sections 5.2 and 6",
+      "evidence_kind": "controlled comparison",
+      "observation": "Across 39 geoinformation undergraduates and 344 trials, slider transitions improved efficiency on complex search tasks, while side-by-side maps gave higher accuracy on simpler tasks. In tested comparisons, hexagonal units outperformed irregular administrative shapes on visual search.",
+      "interpretation": "An interactive representation is not categorically better; the choice of visual comparison and underlying units can each affect the result.",
+      "limits": "Tested single changes on desktop in one trained cohort. Geographic familiarity and realistic multi-region changes could change outcomes.",
+      "context": "Comparing graphical tools for detecting change",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "research_types": [
+        "controlled user study"
+      ],
+      "activities": [
+        "detecting change",
+        "evaluating representation"
+      ],
+      "methods": [
+        "response-time and accuracy comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "interactive slider",
+        "side-by-side maps"
+      ],
+      "signals": [
+        "existing solution",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Find an independent inquiry in a non-cartographic field where alternative representations materially changed the question and where the team checked that the apparent pattern was present in the input."
+}
