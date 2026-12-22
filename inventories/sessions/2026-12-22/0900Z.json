@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0900Z",
+  "scheduled_for": "2026-12-22T09:00:00Z",
+  "recorded_at": "2026-12-22T09:00:56.505Z",
+  "note_path": "rounds/ongoing/2026-12-22/0900Z.md",
+  "status": "evidence",
+  "question": "After browsing animal-keeper professional organizations: how is inquiry made possible alongside daily responsibilities for living beings, and what arrangements let nonacademic practitioners initiate it?",
+  "queries": [
+    "site:aazk.org animal keeper journal research professional zookeeper enrichment project",
+    "site:abwak.org research zoo keeper workshop member journal",
+    "zookeeper keeper led research animal welfare zoo research staff time barriers survey animal keepers research participation keeper science",
+    "zoo keepers research animal welfare data keeper observations study keeper researchers daily work monitoring practitioner research barriers",
+    "\"Possibilities and Difficulties for Zoos to Conduct Research\" keeper J-STAGE",
+    "\"From data to decisions\" \"behavioural monitoring\" zoo jzar 806 DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "AAZK Animal Keepers' Forum",
+      "url": "https://aazk.org/akf/",
+      "reason": "Venue entry. Full journal is a membership benefit; not accessed."
+    },
+    {
+      "candidate": "AAZK archived conference proceedings",
+      "url": "https://www.aazk.org/wp-content/uploads/2022-AAZK-National-Conference-Proceedings-Papers.pdf",
+      "reason": "Keeper-contributed cases are promising leads; focused on institutional research conditions rather than describing animal-care techniques."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0900Z-S01",
+      "key": "url:https://aazk.org/grants/",
+      "url": "https://aazk.org/grants/",
+      "title": "AAZK Available Grants",
+      "type": "professional association program page",
+      "reporter_role": "American Association of Zoo Keepers",
+      "published": "undated (accessed 2026-12-22)",
+      "accessed": "2026-12-22",
+      "scope_read": "Public eligibility and restrictions for research grants",
+      "access_limit": "Program terms, not verified grant outcomes or participation counts. No application made.",
+      "evidence_chain": "aazk-keeper-grant",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0900Z-S02",
+      "key": "doi:10.5686/jjzwm.28.13",
+      "url": "https://doi.org/10.5686/jjzwm.28.13",
+      "title": "Possibilities and Difficulties for Zoos to Conduct Research – From a Keeper's Perspective",
+      "type": "journal article",
+      "reporter_role": "Yuki Ishida and Yu Nakayama, Chiba Zoological Park",
+      "published": "2023-04-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Corrected Japanese PDF, pp. 13–18, sections on time and Chiba initiatives; English abstract",
+      "access_limit": "Local retrospective account, counts of projects not validated welfare improvements; multiple changes occurred together. No animal manipulation, physical facility or technical setup details retained.",
+      "evidence_chain": "chiba-keeper-research",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0900Z-S03",
+      "key": "doi:10.1093/icb/icac096",
+      "url": "https://doi.org/10.1093/icb/icac096",
+      "title": "A Guide for Successful Research Collaborations between Zoos and Universities",
+      "type": "journal article",
+      "reporter_role": "Andrew Schulz et al., zoo and university researchers",
+      "published": "2022",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article PDF, survey methods, pre/alongside/post phases and staff accounts",
+      "access_limit": "Survey and author-produced recommended process, not a causal evaluation of the guide. No experimental animal procedures or sensitive facility information retained.",
+      "evidence_chain": "schulz-zoo-university-collaboration",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0900Z-S04",
+      "key": "doi:10.3390/ani14152223",
+      "url": "https://doi.org/10.3390/ani14152223",
+      "title": "The Royal Zoological Society of Scotland's Approach to Assessing and Promoting Animal Welfare in Collaboration with Universities",
+      "type": "journal article",
+      "reporter_role": "Kristine Gandia et al., university and zoo collaborators",
+      "published": "2024-07-31",
+      "accessed": "2026-12-22",
+      "scope_read": "Full article, section 4.3 on proof-of-concept and discussion",
+      "access_limit": "Proof-of-concept and author-reported workload; no controlled staffing comparison, independent adoption measure, or demonstrated long-term effect. General-public participation not yet tested.",
+      "evidence_chain": "rzss-stirling-observational-pilot",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0900Z-S05",
+      "key": "doi:10.19227/jzar.v12i4.806",
+      "url": "https://doi.org/10.19227/jzar.v12i4.806",
+      "title": "From data to decisions: Exploring common challenges faced in behavioural monitoring programmes",
+      "type": "journal article",
+      "reporter_role": "J. D. Wark, zoo welfare researcher and ZooMonitor product manager",
+      "published": "2024",
+      "accessed": "2026-12-22",
+      "scope_read": "Full-text article PDF, methods, results and limitations",
+      "access_limit": "Voluntary self-report, varied samples and rankings not absolute difficulty scales; author discloses role as tool product manager; reported decisions not independently audited.",
+      "evidence_chain": "wark-behaviour-monitoring-surveys",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0900Z-O01",
+      "source_id": "S20261222T0900Z-S01",
+      "locator": "Public eligibility and restrictions for research grants",
+      "evidence_kind": "institutional-policy",
+      "observation": "The association states that a full-time eligible keeper or aquarist must be principal investigator for its individual research grants, while other researchers may collaborate. It excludes harmful or invasive research and specifies reimbursable expenses.",
+      "interpretation": "A professional who is not a university researcher can be formally recognized as the lead investigator; ethical boundaries are a condition of the support.",
+      "limits": "Program terms, not verified grant outcomes or participation counts. No application made.",
+      "context": "Animal care professionals and non-invasive research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research",
+        "professional development"
+      ],
+      "activities": [
+        "leading research",
+        "funding inquiry"
+      ],
+      "methods": [
+        "grant-funded research"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "formal research role",
+        "ethical constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0900Z-O02",
+      "source_id": "S20261222T0900Z-S02",
+      "locator": "Corrected Japanese PDF, pp. 13–18, sections on time and Chiba initiatives; English abstract",
+      "evidence_kind": "practitioner-report",
+      "observation": "The authors describe daily care duties making sustained observation and writing difficult. The lead author's study had been presented but not yet published. Chiba hired a dedicated research and education staff member in 2021 and instituted an annual individual research project practice. The authors report joint and internal project counts growing from 24 in fiscal 2020 to 50 in fiscal 2021, alongside newly requested municipal research funds.",
+      "interpretation": "The institutional role combines practical assistance, research training and publication support; small observations over longer periods may accommodate competing care duties.",
+      "limits": "Local retrospective account, counts of projects not validated welfare improvements; multiple changes occurred together. No animal manipulation, physical facility or technical setup details retained.",
+      "context": "Zoo research and professional practice",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "Japanese",
+        "English"
+      ],
+      "research_types": [
+        "applied research",
+        "practitioner research"
+      ],
+      "activities": [
+        "planning",
+        "observing",
+        "writing",
+        "seeking support"
+      ],
+      "methods": [
+        "longitudinal observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unmet time",
+        "research support",
+        "reported uptake"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T0900Z-O03",
+      "source_id": "S20261222T0900Z-S03",
+      "locator": "Full article PDF, survey methods, pre/alongside/post phases and staff accounts",
+      "evidence_kind": "survey-study",
+      "observation": "Zoo professionals surveyed about university collaborations report that staff time, welfare obligations and institutional priorities shape the willingness and timing of research approval. Staff accounts favor earlier discussion so that plans can adapt to animals and care routines rather than presupposing unlimited access.",
+      "interpretation": "A researcher visiting an institution cannot treat its ongoing care practices as a resource available on demand; collaboration must respect prior responsibilities.",
+      "limits": "Survey and author-produced recommended process, not a causal evaluation of the guide. No experimental animal procedures or sensitive facility information retained.",
+      "context": "University–zoo collaborations",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "animal welfare research",
+        "collaborative applied research"
+      ],
+      "activities": [
+        "negotiating scope",
+        "planning",
+        "ethics review"
+      ],
+      "methods": [
+        "survey-informed collaboration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "time constraints",
+        "ethical barrier",
+        "professional disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0900Z-O04",
+      "source_id": "S20261222T0900Z-S04",
+      "locator": "Full article, section 4.3 on proof-of-concept and discussion",
+      "evidence_kind": "case-study",
+      "observation": "The pilot engaged six observers through university dissertations or placements, trained them in observation categories, and allowed qualified observers to gather data. Zoo keepers supplied contextual information while students undertook much of the collection and analysis. The authors report this was feasible without substantial extra keeper workload; extending hours and testing whether more data improves agreement remained future work.",
+      "interpretation": "Complementary division of the inquiry work can preserve practitioners' contextual role without making them solely responsible for additional systematic recording.",
+      "limits": "Proof-of-concept and author-reported workload; no controlled staffing comparison, independent adoption measure, or demonstrated long-term effect. General-public participation not yet tested.",
+      "context": "Collaborative zoo welfare assessment",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "animal welfare research",
+        "programme development"
+      ],
+      "activities": [
+        "training",
+        "behaviour observation",
+        "collaborating"
+      ],
+      "methods": [
+        "observational study",
+        "inter-observer reliability test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ZooMonitor"
+      ],
+      "signals": [
+        "reported feasibility",
+        "pending validation"
+      ],
+      "technology_maturity": "pilot",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0900Z-O05",
+      "source_id": "S20261222T0900Z-S05",
+      "locator": "Full-text article PDF, methods, results and limitations",
+      "evidence_kind": "survey-study",
+      "observation": "The three survey groups described later analysis, use and evaluation of decisions as more challenging than early design, training and data collection. Around half of surveyed accredited organizations did not conduct formal observations. Among app power users, the estimated proportion of projects informing husbandry decisions averaged 58%, ranging from 4% to 100%.",
+      "interpretation": "Ongoing monitoring and hypothesis-driven investigation serve different purposes; setting up a data collection routine is not sufficient to sustain a care-oriented inquiry cycle.",
+      "limits": "Voluntary self-report, varied samples and rankings not absolute difficulty scales; author discloses role as tool product manager; reported decisions not independently audited.",
+      "context": "Zoo and aquarium monitoring",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research",
+        "monitoring"
+      ],
+      "activities": [
+        "continuously observing",
+        "analysing",
+        "decision evaluation"
+      ],
+      "methods": [
+        "survey",
+        "ranked barriers"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ZooMonitor"
+      ],
+      "signals": [
+        "organizational constraint",
+        "mixed use"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Next move to a phenomenon unlike practitioner resourcing, monitoring or the research-to-decision pathway; investigate an unexpected epistemic or methodological practice in an unrelated venue."
+}

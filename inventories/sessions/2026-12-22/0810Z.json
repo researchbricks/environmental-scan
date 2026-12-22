@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0810Z",
+  "scheduled_for": "2026-12-22T08:10:00Z",
+  "recorded_at": "2026-12-22T08:11:12.077Z",
+  "note_path": "rounds/ongoing/2026-12-22/0810Z.md",
+  "status": "evidence",
+  "question": "How can instrumentation create new objects of inquiry from museum specimens that could not previously be handled or internally examined?",
+  "queries": [
+    "museum fossils CT scanning virtual fossils reveal anatomy previously inaccessible research discovery specimen preservation study synchrotron paleontology",
+    "virtual paleontology CT fossil discovery museum specimen unable to access previously techniques limitations fossil study virtual preparation case",
+    "\"Preservation of three-dimensional anatomy\" phosphatized fossil arthropods PMC",
+    "virtual fossil CT research limitations segmentation fossil actual comparison blind segmentation study museum fossil"
+  ],
+  "screened": [
+    {
+      "candidate": "Phosphatized fossil arthropods article",
+      "url": "https://elifesciences.org/articles/12129",
+      "reason": "Publisher unavailable and alternate PMC view presents verification challenge; not included as evidence."
+    },
+    {
+      "candidate": "AMNH digital fossil preparation page",
+      "url": "https://www.amnh.org/research/paleontology/collections/fossil-preparation/revealing/techniques/digital-preparation",
+      "reason": "Institutional method description; worked specimen cases preferred."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0810Z-S01",
+      "key": "url:https://palaeo-electronica.org/content/issue-2-2012-technical-articles/233-micro-ct-workflow",
+      "url": "https://palaeo-electronica.org/content/issue-2-2012-technical-articles/233-micro-ct-workflow",
+      "title": "A palaeobiologist's guide to 'virtual' micro-CT preparation",
+      "type": "technical article",
+      "reporter_role": "Richard Abel, Carolina Laurini and Martha Richter, palaeobiologists and imaging practitioners",
+      "published": "2012-05",
+      "accessed": "2026-12-22",
+      "scope_read": "Author article PDF, introduction, worked fossil example, discussion",
+      "access_limit": "Single worked example and indicative time estimates, not a standardized comparison across specimens. Article landing page blocked; publisher PDF accessible.",
+      "evidence_chain": "abel-virtual-fossil-worked-case",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0810Z-S02",
+      "key": "doi:10.1007/s12371-023-00808-x",
+      "url": "https://doi.org/10.1007/s12371-023-00808-x",
+      "title": "Nurturing Italian Geo-palaeontological Heritage with Virtual Palaeontology",
+      "type": "journal article",
+      "reporter_role": "Study team and museum collaborators in Florence and Faenza",
+      "published": "2023",
+      "accessed": "2026-12-22",
+      "scope_read": "Full paper, selected materials, results for Faenza, discussion",
+      "access_limit": "Selected specimens from two museums. Some identifications provisional, second block less readily separable, planned public facilities not verified.",
+      "evidence_chain": "italian-museums-virtual-fossils",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0810Z-S03",
+      "key": "doi:10.3389/feart.2020.600696",
+      "url": "https://doi.org/10.3389/feart.2020.600696",
+      "title": "Applications of 3D Paleontological Data at the Florida Museum of Natural History",
+      "type": "journal article",
+      "reporter_role": "Museum researchers and educators reporting their activities",
+      "published": "2020",
+      "accessed": "2026-12-22",
+      "scope_read": "Full text, informal education and figure 6",
+      "access_limit": "Educators' account, not an independent impact trial; educational exercise derived from an existing lesson, not evidence that the visitors first discovered the method's limitation.",
+      "evidence_chain": "flmnh-3d-paleontology-education",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0810Z-S04",
+      "key": "doi:10.3389/feart.2021.805271",
+      "url": "https://doi.org/10.3389/feart.2021.805271",
+      "title": "CT Segmentation of Dinosaur Fossils by Deep Learning",
+      "type": "journal article",
+      "reporter_role": "Congyu Yu et al., developers of fossil segmentation study",
+      "published": "2022-01-27",
+      "accessed": "2026-12-22",
+      "scope_read": "Full paper, methods, results and discussion",
+      "access_limit": "The training and test slices came from the same three specimens; external testing showed a material generalization failure. Manual delineation is a reference, not independent anatomical ground truth.",
+      "evidence_chain": "yu-fossil-segmentation",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0810Z-O01",
+      "source_id": "S20261222T0810Z-S01",
+      "locator": "Author article PDF, introduction, worked fossil example, discussion",
+      "evidence_kind": "worked-example",
+      "observation": "The authors describe digital sectioning and examination of a partly embedded fossil shark tooth without extracting it physically. They estimate beginner preparation at 16–40 hours versus about four hours for an expert, and note that scanning itself can take considerably less time. Some fine internal features still require traditional destructive preparation.",
+      "interpretation": "The opportunity is access to structures otherwise unavailable without altering the specimen; the resulting labor may shift from handling to digital expertise.",
+      "limits": "Single worked example and indicative time estimates, not a standardized comparison across specimens. Article landing page blocked; publisher PDF accessible.",
+      "context": "Museum palaeontology and virtual preparation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "palaeontology",
+        "methodological research"
+      ],
+      "activities": [
+        "virtual dissection",
+        "training",
+        "specimen preparation"
+      ],
+      "methods": [
+        "micro-CT",
+        "digital segmentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CT imaging",
+        "3D reconstruction"
+      ],
+      "signals": [
+        "new capability",
+        "expertise requirement"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T0810Z-O02",
+      "source_id": "S20261222T0810Z-S02",
+      "locator": "Full paper, selected materials, results for Faenza, discussion",
+      "evidence_kind": "case-study",
+      "observation": "The museum project examined fragile blocks never previously investigated internally. Imaging detected embedded bones in both; separation was difficult because material densities were similar. A smaller block yielded models of previously unsuspected bones. Detailed identifications remained under investigation. Staff archived both raw data and models.",
+      "interpretation": "A collection may become a new site for discovery rather than merely digitally documenting known contents; not every acquired scan produces a usable model.",
+      "limits": "Selected specimens from two museums. Some identifications provisional, second block less readily separable, planned public facilities not verified.",
+      "context": "Natural history museum collections",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "palaeontology",
+        "museum research"
+      ],
+      "activities": [
+        "examining specimens",
+        "virtual preparation",
+        "curating data"
+      ],
+      "methods": [
+        "surface scanning",
+        "tomographic imaging"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "CT",
+        "3D models"
+      ],
+      "signals": [
+        "unexpected discovery",
+        "technical limit"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "supports"
+    },
+    {
+      "id": "S20261222T0810Z-O03",
+      "source_id": "S20261222T0810Z-S03",
+      "locator": "Full text, informal education and figure 6",
+      "evidence_kind": "practitioner-report",
+      "observation": "Visitors measured 3D-printed teeth from a rare associated dentition otherwise inaccessible for hands-on public investigation. They tested the published body-length estimation approach across teeth, which the educators report produced inconsistent results. The activity later adapted to libraries, brief pop-up events and online measurement; the educational comparison between photos and prints emphasized that neither represents all specimen properties.",
+      "interpretation": "A replicable material object can let new people perform an inquiry rather than merely view its answer. The format depends on what properties the activity needs.",
+      "limits": "Educators' account, not an independent impact trial; educational exercise derived from an existing lesson, not evidence that the visitors first discovered the method's limitation.",
+      "context": "Museum and community education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "palaeontology",
+        "informal science education"
+      ],
+      "activities": [
+        "measurement",
+        "participating in inquiry",
+        "teaching"
+      ],
+      "methods": [
+        "3D-print replica",
+        "measurement activity"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "3D printing",
+        "MorphoSource"
+      ],
+      "signals": [
+        "new participation",
+        "format tradeoff"
+      ],
+      "technology_maturity": "established",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0810Z-O04",
+      "source_id": "S20261222T0810Z-S04",
+      "locator": "Full paper, methods, results and discussion",
+      "evidence_kind": "comparative-study",
+      "observation": "Three related fossil skulls supplied manually delineated images for model evaluation. The best modified DeepLab model reached mean Dice 0.894 on the studied dataset, but renderings were less detailed than the manual versions. When tested on other kinds of dinosaur fossils from similar sedimentary settings the results were very poor.",
+      "interpretation": "Once imaging enables new forms of examination, automated processing may reduce some labor but should not be assumed transferable across specimens.",
+      "limits": "The training and test slices came from the same three specimens; external testing showed a material generalization failure. Manual delineation is a reference, not independent anatomical ground truth.",
+      "context": "Palaeontology imaging and machine learning",
+      "regions": [
+        "Mongolia",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "palaeontology",
+        "computational research"
+      ],
+      "activities": [
+        "segmentation",
+        "evaluating automation"
+      ],
+      "methods": [
+        "comparative segmentation",
+        "out-of-domain test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "U-Net",
+        "DeepLab",
+        "Mimics"
+      ],
+      "signals": [
+        "automation limit",
+        "contradictory evidence"
+      ],
+      "technology_maturity": "experimental",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Investigate another genuinely different phenomenon rather than further non-destructive imaging, for example how people learn to recognize a worthwhile anomaly and which social arrangements help nonexperts contribute to inquiry."
+}

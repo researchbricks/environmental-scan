@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T0840Z",
+  "scheduled_for": "2026-12-22T08:40:00Z",
+  "recorded_at": "2026-12-22T08:40:38.996Z",
+  "note_path": "rounds/ongoing/2026-12-22/0840Z.md",
+  "status": "evidence",
+  "question": "How do historical researchers make an unobserved alternative into an object of inquiry, and when do counterfactuals remain rhetorical rather than analytical?",
+  "queries": [
+    "counterfactual history research method historical research worked example economic historians counterfactual evidence critique railway Fogel",
+    "counterfactual history historical research method case study archaeology counterfactual historical reasoning research examples primary",
+    "railroads economic growth counterfactual 19th century Fogel Donaldson Hornbeck railroads market access pdf 2016",
+    "economic history counterfactual canals railroads alternative rail network historical counterfactual economic historical actual analysis author pdf Fogel"
+  ],
+  "screened": [
+    {
+      "candidate": "Donaldson and Hornbeck NBER working paper",
+      "url": "https://www.nber.org/papers/w19213",
+      "reason": "Earlier version of final paper; not double counted; numerical estimates changed."
+    },
+    {
+      "candidate": "Motives and merits of counterfactual histories of science",
+      "url": "https://doi.org/10.1016/j.shpsc.2018.11.001",
+      "reason": "Relevant methodological argument; limited access and worked empirical cases preferred for this pass."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T0840Z-S01",
+      "key": "doi:10.1093/qje/qjw002",
+      "url": "https://doi.org/10.1093/qje/qjw002",
+      "title": "Railroads and American Economic Growth: A 'Market Access' Approach",
+      "type": "journal article",
+      "reporter_role": "Dave Donaldson and Richard Hornbeck, economic historians",
+      "published": "2016",
+      "accessed": "2026-12-22",
+      "scope_read": "Final author-hosted PDF, introduction, sections V and VI",
+      "access_limit": "Historical model estimates, not experimental counterfactual observations; assumptions about equilibrium and network placement matter; land value and annual GNP impacts are different quantities.",
+      "evidence_chain": "railroad-counterfactual-historiography",
+      "related_ids": [
+        "S20261222T0840Z-S02",
+        "S20261222T0840Z-S03"
+      ]
+    },
+    {
+      "id": "S20261222T0840Z-S02",
+      "key": "doi:10.17863/cam.39164",
+      "url": "https://doi.org/10.17863/cam.39164",
+      "title": "Reassessing Railroads and Growth: Accounting for Transport Network Endogeneity",
+      "type": "working paper",
+      "reporter_role": "S. N. Swisher IV, economic historian",
+      "published": "2017",
+      "accessed": "2026-12-22",
+      "scope_read": "Cambridge institutional repository abstract and metadata; PDF unavailable",
+      "access_limit": "Working paper abstract only. Different period and modeled output quantity from Donaldson/Hornbeck, not comparable as a direct replication. No underlying estimates independently re-run.",
+      "evidence_chain": "railroad-counterfactual-historiography",
+      "related_ids": [
+        "S20261222T0840Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0840Z-S03",
+      "key": "doi:10.1017/s0022050700076075",
+      "url": "https://doi.org/10.1017/s0022050700076075",
+      "title": "Railroads, American Growth, and the New Economic History: A Critique",
+      "type": "journal article",
+      "reporter_role": "Peter D. McClelland, economic history critic",
+      "published": "1968-03",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher abstract only, bibliographic record",
+      "access_limit": "Abstract only; not an empirical refutation or independently evaluated full argument. The article critiques earlier studies, not the later models in this session.",
+      "evidence_chain": "railroad-counterfactual-historiography",
+      "related_ids": [
+        "S20261222T0840Z-S01"
+      ]
+    },
+    {
+      "id": "S20261222T0840Z-S04",
+      "key": "doi:10.1007/s11577-026-01059-8",
+      "url": "https://doi.org/10.1007/s11577-026-01059-8",
+      "title": "Causal Explanation in History: An Analysis of Research Practices",
+      "type": "journal article",
+      "reporter_role": "Johannes Nagel, researcher analysing historical scholarship",
+      "published": "2026-03-12",
+      "accessed": "2026-12-22",
+      "scope_read": "Full paper, methodological framing and sections 5.5–5.6 and conclusion",
+      "access_limit": "Author's qualitative reading of two selected historical literatures; not a representative census of history practice. The author acknowledges a methodological preference. No descriptions of violence or strategic actions retained.",
+      "evidence_chain": "nagel-historical-causal-practice",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T0840Z-S05",
+      "key": "url:https://eera-ecer.de/ecer-programmes/conference/24/contribution/46794",
+      "url": "https://eera-ecer.de/ecer-programmes/conference/24/contribution/46794",
+      "title": "Qualifying Counterfactuals: Assessing Students' Use of Counterfactuals in Evaluating Historical Explanations",
+      "type": "conference paper abstract",
+      "reporter_role": "Joakim Wendell, Karlstad University",
+      "published": "2019",
+      "accessed": "2026-12-22",
+      "scope_read": "Full conference contribution, Method and Expected Outcomes",
+      "access_limit": "Conference contribution only; no independent comparison group or causal learning effect established.",
+      "evidence_chain": "wendell-history-education",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T0840Z-O01",
+      "source_id": "S20261222T0840Z-S01",
+      "locator": "Final author-hosted PDF, introduction, sections V and VI",
+      "evidence_kind": "quantitative-model",
+      "observation": "The researchers built historical transport and county data into a model to estimate direct and indirect economic changes associated with nineteenth-century rail expansion. Their modeled removal of railways in 1890 implied roughly 60% lower agricultural land value, with smaller modeled annual losses relative to total national output. They explored alternative population assumptions.",
+      "interpretation": "An alternative world can be constructed from records and a theoretical model, not from observed counterfactual data. Alternative outcomes must be identified precisely.",
+      "limits": "Historical model estimates, not experimental counterfactual observations; assumptions about equilibrium and network placement matter; land value and annual GNP impacts are different quantities.",
+      "context": "Historical economic research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "economic history",
+        "counterfactual modeling"
+      ],
+      "activities": [
+        "modeling",
+        "constructing historical datasets",
+        "sensitivity checking"
+      ],
+      "methods": [
+        "structural economic model",
+        "historical data analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method innovation",
+        "assumption sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0840Z-O02",
+      "source_id": "S20261222T0840Z-S02",
+      "locator": "Cambridge institutional repository abstract and metadata; PDF unavailable",
+      "evidence_kind": "quantitative-model",
+      "observation": "Swisher reformulates the historical question for 1830–1861: alternative transport investments themselves respond to the absence of railways. The working paper abstract reports unexpectedly strong complementary relationships between transport modes and substantial model-estimated losses if either is absent.",
+      "interpretation": "Deciding what can adjust in an imagined historical alternative changes the question itself. Results from alternative models need not be contradictory if the time period and target outcome differ.",
+      "limits": "Working paper abstract only. Different period and modeled output quantity from Donaldson/Hornbeck, not comparable as a direct replication. No underlying estimates independently re-run.",
+      "context": "Historical economic research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "economic history",
+        "counterfactual modeling"
+      ],
+      "activities": [
+        "reformulating models",
+        "considering alternatives"
+      ],
+      "methods": [
+        "structural modeling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative explanation",
+        "model dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261222T0840Z-O03",
+      "source_id": "S20261222T0840Z-S03",
+      "locator": "Publisher abstract only, bibliographic record",
+      "evidence_kind": "methodological-argument",
+      "observation": "The author's stated argument disputes the relationship between the benefits of railroad existence and the quantitative measures used in earlier Fogel and Fishlow studies. It also notes the difficulty more conventional historians had interpreting the new economic history approach.",
+      "interpretation": "Method disagreement may concern whether the chosen estimand answers the historical question, not only numerical precision.",
+      "limits": "Abstract only; not an empirical refutation or independently evaluated full argument. The article critiques earlier studies, not the later models in this session.",
+      "context": "Historiographical debate",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "economic history",
+        "methodological criticism"
+      ],
+      "activities": [
+        "critiquing methods",
+        "interpreting measures"
+      ],
+      "methods": [
+        "methodological argument"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "professional disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0840Z-O04",
+      "source_id": "S20261222T0840Z-S04",
+      "locator": "Full paper, methodological framing and sections 5.5–5.6 and conclusion",
+      "evidence_kind": "document-analysis",
+      "observation": "Across two bodies of historical scholarship, many authors use counterfactual propositions in passing. Nagel finds that these generally do not have systematic support for the alternative possibilities and rarely structure the central causal inquiry. Comparative reasoning is more central in one literature than the other.",
+      "interpretation": "A formal methodology and the actual ways researchers reason in text may diverge. Making an implied alternative explicit can be an inquiry activity rather than a mere formatting task.",
+      "limits": "Author's qualitative reading of two selected historical literatures; not a representative census of history practice. The author acknowledges a methodological preference. No descriptions of violence or strategic actions retained.",
+      "context": "History research methodology",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "research_types": [
+        "historiography",
+        "research methods study"
+      ],
+      "activities": [
+        "analysing research practices",
+        "comparing arguments"
+      ],
+      "methods": [
+        "qualitative document analysis",
+        "comparative case analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "methodological variation",
+        "contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T0840Z-O05",
+      "source_id": "S20261222T0840Z-S05",
+      "locator": "Full conference contribution, Method and Expected Outcomes",
+      "evidence_kind": "education-study",
+      "observation": "Of 139 students in the reported exercise, 113 used some counterfactual statement. Some made changes too broad to be informative or provided overly generic alternatives. A smaller subset supported alternatives through comparisons or generalizations.",
+      "interpretation": "The capacity to formulate an alternative is different from the capacity to constrain it with evidence, an issue relevant when learning research methods.",
+      "limits": "Conference contribution only; no independent comparison group or causal learning effect established.",
+      "context": "History education",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education research",
+        "historical reasoning"
+      ],
+      "activities": [
+        "constructing alternatives",
+        "evaluating explanations"
+      ],
+      "methods": [
+        "student response analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method learning",
+        "variation in expertise"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Choose a substantially different kind of inquiry next, rather than recapitulating model validity; explore how settings enable research for people whose work is not formally recognized as research."
+}
