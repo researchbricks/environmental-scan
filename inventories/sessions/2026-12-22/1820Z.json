@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261222T1820Z",
+  "scheduled_for": "2026-12-22T18:20:00Z",
+  "recorded_at": "2026-12-22T18:21:36.249Z",
+  "note_path": "rounds/ongoing/2026-12-22/1820Z.md",
+  "status": "evidence",
+  "question": "When does deliberate independent parallel exploration contribute different ideas rather than simply duplicate work, and what are the tradeoffs of sharing results during inquiry?",
+  "queries": [
+    "parallel independent research teams deliberate parallel exploration alternative approaches experiments research organization race avoid duplication empirical study",
+    "parallel design independent teams alternative concepts parallel prototyping design study Dow",
+    "parallel search innovation multiple independent teams exploratory research collaboration competition duplicate effort empirical science",
+    "Bernstein intermittent interaction exploration collective intelligence randomized experiment 2018 social influence problem solving",
+    "Boudreau Lacetera Lakhani incentives problem type innovation contests parallel search final 2011 doi"
+  ],
+  "screened": [
+    {
+      "candidate": "Boudreau et al. Incentives and Problem Uncertainty in Innovation Contests",
+      "url": "https://doi.org/10.1287/mnsc.1110.1322",
+      "reason": "Found earlier working manuscript and final bibliographic record; not added to avoid confusing versions and to favor the five directly read accounts."
+    },
+    {
+      "candidate": "PMC version of Bernstein et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6126746/",
+      "reason": "Direct access challenge; used publicly accessible institutional copy of the same article instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261222T1820Z-S01",
+      "key": "doi:10.1002/smj.70066",
+      "url": "https://doi.org/10.1002/smj.70066",
+      "title": "Searching together versus searching apart: Evidence from Kaggle",
+      "type": "journal article",
+      "reporter_role": "Marco Minervini, Tianyu He and Phanish Puranam; organizational research authors",
+      "published": "2026",
+      "accessed": "2026-12-22",
+      "scope_read": "Publisher full text, sections 3–6, table 2 and figure 2",
+      "access_limit": "Choice of working arrangement not randomized; independent groups constructed using matching and modeled final aggregation. Time and effort cost not measured directly; competition context not an open-ended research project.",
+      "evidence_chain": "Kaggle collective search study",
+      "related_ids": [
+        "S20261222T1820Z-S02"
+      ]
+    },
+    {
+      "id": "S20261222T1820Z-S02",
+      "key": "doi:10.1073/pnas.1802407115",
+      "url": "https://doi.org/10.1073/pnas.1802407115",
+      "title": "How intermittent breaks in interaction improve collective intelligence",
+      "type": "journal article",
+      "reporter_role": "Ethan Bernstein, Jesse Shore and David Lazer; organizational behavior researchers",
+      "published": "2018",
+      "accessed": "2026-12-22",
+      "scope_read": "Institutionally archived version of record, methods, results and discussion",
+      "access_limit": "Short artificial optimization task with score feedback, small group structures. Impact on field inquiry without objective scores remains untested.",
+      "evidence_chain": "Intermittent interaction experimental study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1820Z-S03",
+      "key": "doi:10.1287/mnsc.1100.1247",
+      "url": "https://doi.org/10.1287/mnsc.1100.1247",
+      "title": "Opportunity Spaces in Innovation: Empirical Analysis of Large Samples of Ideas",
+      "type": "journal article",
+      "reporter_role": "Laura Kornish and Karl Ulrich; innovation and design researchers",
+      "published": "2011",
+      "accessed": "2026-12-22",
+      "scope_read": "Author-hosted full text, abstract, comparative analysis and limitations",
+      "access_limit": "Classroom-derived ideas and evaluator judgments, not realized product outcomes. Idea equivalence and space estimates depend on operationalization and sampling assumptions.",
+      "evidence_chain": "Idea repetition and opportunity-space study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1820Z-S04",
+      "key": "doi:10.1145/1879831.1879836",
+      "url": "https://doi.org/10.1145/1879831.1879836",
+      "title": "Parallel Prototyping Leads to Better Design Results, More Divergence, and Increased Self-Efficacy",
+      "type": "journal article",
+      "reporter_role": "Steven Dow, Alana Glassco, Jonathan Kass, Melissa Schwarz, Daniel Schwartz and Scott Klemmer; HCI and learning researchers",
+      "published": "2010",
+      "accessed": "2026-12-22",
+      "scope_read": "Stanford author PDF, participant methods, results 4.3–4.4 and discussion",
+      "access_limit": "Single brief graphic-design task; confidence is self-report and future process intentions were not statistically conclusive. No evidence of durable research expertise or cross-domain transfer.",
+      "evidence_chain": "Parallel prototyping experiment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261222T1820Z-S05",
+      "key": "url:https://www.nngroup.com/articles/parallel-design/",
+      "url": "https://www.nngroup.com/articles/parallel-design/",
+      "title": "Improving System Usability Through Parallel Design",
+      "type": "practitioner research article",
+      "reporter_role": "Jakob Nielsen; reporting case of parallel interface design",
+      "published": "1996",
+      "accessed": "2026-12-22",
+      "scope_read": "Full NN/g article, case, merged designs, tables and limitations",
+      "access_limit": "One historical case, only four initial designers and two mergers; composite task-time/error index, unequal later resource costs and no broad causal conclusion.",
+      "evidence_chain": "Parallel usability design case",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261222T1820Z-O01",
+      "source_id": "S20261222T1820Z-S01",
+      "locator": "Publisher full text, sections 3–6, table 2 and figure 2",
+      "evidence_kind": "reported observational comparative analysis",
+      "observation": "Across 119 competitions and 20,468 observations, real groups working jointly made about 43% more attempts but had about 27% less exploration than matched constructed groups of independent participants. Independent groups had better final results under most imputed pooling rules; the difference narrowed for problems where incremental search mattered more.",
+      "interpretation": "Effort volume and diversity of alternatives are different outcomes. Sharing may support continued effort while restricting the diversity of ideas available for later comparison.",
+      "limits": "Choice of working arrangement not randomized; independent groups constructed using matching and modeled final aggregation. Time and effort cost not measured directly; competition context not an open-ended research project.",
+      "context": "Data-science competition search",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "organizational research",
+        "comparative quantitative research"
+      ],
+      "activities": [
+        "parallel exploration",
+        "collaboration",
+        "alternative generation"
+      ],
+      "methods": [
+        "matched observational analysis",
+        "sensitivity analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Kaggle"
+      ],
+      "signals": [
+        "tradeoff between volume and variety"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "qualifies"
+    },
+    {
+      "id": "S20261222T1820Z-O02",
+      "source_id": "S20261222T1820Z-S02",
+      "locator": "Institutionally archived version of record, methods, results and discussion",
+      "evidence_kind": "reported randomized experimental comparison",
+      "observation": "Three-person teams randomly assigned to intermittent visibility of each other's attempts found optimal solutions relatively frequently while maintaining higher average performance; continuous visibility favored average quality but reduced exploration. A separate condition storing one's own best result for reuse also reduced exploration.",
+      "interpretation": "Independent periods can preserve novel directions, and retaining a preferred prior solution can create a separate source of convergence; this need not require avoiding collaboration altogether.",
+      "limits": "Short artificial optimization task with score feedback, small group structures. Impact on field inquiry without objective scores remains untested.",
+      "context": "Experimental team problem-solving",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental research"
+      ],
+      "activities": [
+        "exploration",
+        "sharing",
+        "reflection"
+      ],
+      "methods": [
+        "randomized experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "timing of feedback",
+        "anchoring risk"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "qualifies"
+    },
+    {
+      "id": "S20261222T1820Z-O03",
+      "source_id": "S20261222T1820Z-S03",
+      "locator": "Author-hosted full text, abstract, comparative analysis and limitations",
+      "evidence_kind": "reported comparative analysis of idea samples",
+      "observation": "In five datasets containing 1,368 ideas, evaluators compared similarities and found relatively little exact redundancy. Ideas similar to others tended not to be judged less valuable; estimated opportunity-space size depended on assumptions about how likely different ideas were.",
+      "interpretation": "Repeated directions may contain information about needs, whereas uniqueness alone is not evidence of importance or quality.",
+      "limits": "Classroom-derived ideas and evaluator judgments, not realized product outcomes. Idea equivalence and space estimates depend on operationalization and sampling assumptions.",
+      "context": "Design and innovation education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "innovation research",
+        "comparative research"
+      ],
+      "activities": [
+        "parallel idea generation",
+        "evaluation"
+      ],
+      "methods": [
+        "similarity assessment",
+        "comparative modeling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "spreadsheet"
+      ],
+      "signals": [
+        "novelty versus value",
+        "limited observed redundancy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261222T1820Z-O04",
+      "source_id": "S20261222T1820Z-S04",
+      "locator": "Stanford author PDF, participant methods, results 4.3–4.4 and discussion",
+      "evidence_kind": "reported controlled design-task comparison",
+      "observation": "Thirty-three participants received equivalent critique either after each design or after generating multiple alternatives. Those receiving delayed grouped critique made more diverse designs, obtained better independent ratings, and gained confidence; 8 of 17 sequential participants reported negative reactions to feedback versus none in the parallel condition.",
+      "interpretation": "A single researcher can maintain parallel alternatives and learn from comparing feedback, not just from running projects simultaneously.",
+      "limits": "Single brief graphic-design task; confidence is self-report and future process intentions were not statistically conclusive. No evidence of durable research expertise or cross-domain transfer.",
+      "context": "Graphic design and design learning",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental design research",
+        "HCI research"
+      ],
+      "activities": [
+        "prototyping",
+        "feedback",
+        "idea generation"
+      ],
+      "methods": [
+        "controlled comparison",
+        "expert ratings",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "historic browser design tool"
+      ],
+      "signals": [
+        "fixation",
+        "feedback timing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "qualifies"
+    },
+    {
+      "id": "S20261222T1820Z-O05",
+      "source_id": "S20261222T1820Z-S05",
+      "locator": "Full NN/g article, case, merged designs, tables and limitations",
+      "evidence_kind": "reported practitioner comparative case",
+      "observation": "Four designers generated alternate interfaces; two additional designers independently combined initial proposals. The average usability index increased from 100 at first design to 118 after independent revisions versus 170 for the merged versions. The merger without earlier test results scored better than the one with them; the author explicitly cautioned that this did not prove testing unnecessary.",
+      "interpretation": "Combining alternatives can be a distinct analytical operation, and richer evidence inputs do not guarantee a better result in each individual case.",
+      "limits": "One historical case, only four initial designers and two mergers; composite task-time/error index, unequal later resource costs and no broad causal conclusion.",
+      "context": "Usability engineering",
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied UX research",
+        "design research"
+      ],
+      "activities": [
+        "independent design",
+        "merging",
+        "usability evaluation"
+      ],
+      "methods": [
+        "comparative prototype testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "practitioner solution",
+        "resource constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "qualifies"
+    }
+  ],
+  "next_gap": "Pivot away from collaboration and evaluation in the next structured round. Consider inquiry aimed at changing what can be imagined or experienced without a predefined outcome, for example cases of research using an imaginary object or counterfactual artifact as a research instrument. Check 04:00 speculative methods, 08:40 counterfactuals and 16:00 creative constraints before picking a nonredundant phenomenon."
+}
