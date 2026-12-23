@@ -1,0 +1,659 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T1710Z",
+  "scheduled_for": "2026-12-23T17:10:00Z",
+  "recorded_at": "2026-12-23T17:13:16.124Z",
+  "note_path": "rounds/ongoing/2026-12-23/1710Z.md",
+  "status": "evidence",
+  "question": "How do researchers decide what degree or kind of precision is worth obtaining, and when does a less precise answer serve the actual inquiry better than an exact one?",
+  "queries": [
+    "research epistemic precision appropriate degree of precision research question approximate answer exactness history scholarly research examples",
+    "research precision more than necessary measurement appropriate precision research question methodology researchers approximate estimates",
+    "historical demography false precision estimates historians exact date uncertain approximation research methodology",
+    "precision accuracy research appropriate level of precision qualitative research approximate numbers round numbers researchers history",
+    "Aristotle exactness subject matter appropriate precision inquiry ethics mathematics research methodology precision historian dates approximation",
+    "historians exact dates approximate chronology research question precision historical research dates uncertain chronology art history",
+    "researcher deliberately coarse categories precision sufficient research question field observations broad categories study qualitative research scholarly",
+    "museum catalog approximate date precision art history object dating researchers approximate date exact year uncertainty research",
+    "researchers coarse grained measurement enough resolution study scientific question coarse data adequate comparison study non biological social sciences observational",
+    "qualitative researchers levels of detail transcription adequacy research question selective transcription study comparison",
+    "researchers choose level of precision desired accuracy estimation sample size justification survey researchers empirical audit precision justification",
+    "research question measurement precision rough estimate fermi problems research scientists choose approximate calculation historical inquiry",
+    "transcription level of detail research question choice qualitative researchers audio transcription selective detailed transcription comparative analysis Bucholtz 2000",
+    "\"transcription\" \"level of detail\" research interviews empirical comparison different versions transcript qualitative research",
+    "\"precision\" \"sample size\" justification empirical study survey publications researchers accuracy confidence interval audit psychology",
+    "precision rounding study visual communication of data numbers cognitive comprehension research science communication experimental round numbers",
+    "user research how precise usability measurement need to be confidence interval estimate sample size research practice usability metrics precision researcher interviews survey",
+    "research practice approximate rather than exact researchers choosing appropriate precision study UX research measurements estimates meaningful precision Jeff Sauro",
+    "survey sample size justification audit psychology 100 articles precision accuracy sample size justification researchers empirical meta research",
+    "historian approximate dating research manuscript period enough precision dating question researchers manuscript dating relative chronology research paper",
+    "historical research dates manuscript dating exact date not necessary broad date range research question history of books historian",
+    "coarse versus fine temporal granularity historians research question precision dates time historical analysis case study"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier sessions",
+      "reason": "Two whole-inventory text screens: 760 records each, zero read failures; 22 broad matches, checked source titles and neighboring questions. No claim that the topic was wholly absent."
+    },
+    {
+      "candidate": "Linguistic approximation studies",
+      "reason": "Related everyday conversation experiments involve different purposes; not retained as research practice evidence here."
+    },
+    {
+      "candidate": "Ancient measurement and precision",
+      "reason": "Abstract or excerpt without sufficient relevant empirical context for the chosen question."
+    },
+    {
+      "candidate": "Additional UX sample-size guidance",
+      "reason": "Repeated advice and different research goals; retained first-hand empirical analyses and original method argument rather than more guidance."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T1710Z-S01",
+      "key": "doi:10.1525/collabra.33267",
+      "url": "https://doi.org/10.1525/collabra.33267",
+      "title": "Sample Size Justification",
+      "type": "methodological article",
+      "reporter_role": "Daniël Lakens, human-technology interaction researcher",
+      "published": "2022-03-22",
+      "accessed": "2026-12-23",
+      "scope_read": "Six approaches, desired accuracy section and discussion",
+      "access_limit": "Methodological overview and proposal rather than evidence of changed practice or validated universal thresholds.",
+      "evidence_chain": "lakens-sample-justification",
+      "related_ids": [
+        "S20261223T1710Z-S02"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S02",
+      "key": "doi:10.1177/10711813251376983",
+      "url": "https://doi.org/10.1177/10711813251376983",
+      "title": "Sample Size Justifications and Open Science Practices in Human Factors (2020–2024)",
+      "type": "conference proceedings paper",
+      "reporter_role": "Jannah R. Moussaoui and colleagues, human factors researchers",
+      "published": "2025",
+      "accessed": "2026-12-23",
+      "scope_read": "Method, results and conclusion",
+      "access_limit": "The text reports 89 justified studies but the percentages and denominators do not reconcile exactly; no integer counts inferred from these percentages. One journal, reporting rather than hidden decisions. Coding adapted from Lakens; underlying empirical data are distinct.",
+      "evidence_chain": "moussaoui-human-factors-sample-justifications",
+      "related_ids": [
+        "S20261223T1710Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S03",
+      "key": "url:https://measuringu.com/sample-sizes-for-sus-ci/",
+      "url": "https://measuringu.com/sample-sizes-for-sus-ci/",
+      "title": "Sample Sizes for a SUS Score",
+      "type": "practitioner methods article",
+      "reporter_role": "Jim Lewis and Jeff Sauro, UX measurement practitioners",
+      "published": "2022-01-18",
+      "accessed": "2026-12-23",
+      "scope_read": "Three goals, empirical variability sources, desired margin and discussion",
+      "access_limit": "Practitioner proposal, not a comparative study of actual design decisions. Their own surveys are not described fully here; scale and category labels are context-specific.",
+      "evidence_chain": "measuringu-sus-precision",
+      "related_ids": [
+        "S20261223T1710Z-S04"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S04",
+      "key": "url:https://measuringu.com/test-margin/",
+      "url": "https://measuringu.com/test-margin/",
+      "title": "Margins of Error in Usability Tests",
+      "type": "practitioner analysis",
+      "reporter_role": "Jeff Sauro, UX measurement practitioner",
+      "published": "2009-08-06",
+      "accessed": "2026-12-23",
+      "scope_read": "Dataset description, task time figure and table",
+      "access_limit": "Historical convenience compilation and conditional on successful completion for time; rounded intervals around average margins are not prediction intervals for each task. No observed decision threshold.",
+      "evidence_chain": "sauro-task-time-precision",
+      "related_ids": [
+        "S20261223T1710Z-S03",
+        "S20261223T1710Z-S05"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S05",
+      "key": "url:https://www.nngroup.com/articles/quantitative-studies-how-many-users/",
+      "url": "https://www.nngroup.com/articles/quantitative-studies-how-many-users/",
+      "title": "Quantitative Studies: How Many Users to Test?",
+      "type": "practitioner analysis and guidance",
+      "reporter_role": "Jakob Nielsen, usability researcher",
+      "published": "2006-06-25",
+      "accessed": "2026-12-23",
+      "scope_read": "Empirical basis, margin discussion and qualitative vs quantitative section",
+      "access_limit": "Historical consultant account using assumptions and exclusions that differ from Sauro's analysis; no direct test of the recommended sample allocation or all settings, and exclusions can materially change the target estimand.",
+      "evidence_chain": "nielsen-task-time-precision",
+      "related_ids": [
+        "S20261223T1710Z-S04"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S06",
+      "key": "doi:10.1177/17456916221144990",
+      "url": "https://doi.org/10.1177/17456916221144990",
+      "title": "Research-Problem Validity in Primary Research: Precision and Transparency in Characterizing Past Knowledge",
+      "type": "journal article",
+      "reporter_role": "Martin Schweinsberg, Stefan Thau and Madan Pillutla, metaresearchers",
+      "published": "2023-02-06",
+      "accessed": "2026-12-23",
+      "scope_read": "Conceptual distinctions, preregistered coding and results",
+      "access_limit": "The methods note two excluded items but results use the 100-selected denominator; retain reported denominators. Precision/transparency coding is not a direct validation of whether each claim is true, or proof that systematic counting always improves questions.",
+      "evidence_chain": "schweinsberg-thau-pillutla-problem-validity",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1710Z-S07",
+      "key": "url:https://lad-sapienza.it/en/blog/codifica-digitale-della-cronologia/",
+      "url": "https://lad-sapienza.it/en/blog/codifica-digitale-della-cronologia/",
+      "title": "Digital encoding of chronology",
+      "type": "research laboratory blog",
+      "reporter_role": "Laboratory for Digital Archaeology at Sapienza University, institutional author",
+      "published": "2021-07-30",
+      "accessed": "2026-12-23",
+      "scope_read": "Introduction and conceptual distinction before encoding examples",
+      "access_limit": "Institutional methodological account; statements about prevalence are not independently measured. No test of the proposed representation or technical methods retained.",
+      "evidence_chain": "lad-chronological-approximation",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1710Z-S08",
+      "key": "url:https://www.getty.edu/publications/vocabularies-editorial-guidelines/ulan-guidelines/4_appendices/4.2/",
+      "url": "https://www.getty.edu/publications/vocabularies-editorial-guidelines/ulan-guidelines/4_appendices/4.2/",
+      "title": "Appendix B: Dates and Date Authority",
+      "type": "institutional editorial guidance",
+      "reporter_role": "Getty Vocabulary Program editorial team",
+      "published": "Unknown",
+      "accessed": "2026-12-23",
+      "scope_read": "Sections 4.2.1.2.1–4.2.1.2.4, year vs day guidance",
+      "access_limit": "Guidance rather than audit of catalogers or user outcomes; precise limits are conventions for retrieval, not measured confidence intervals. Publication date not established.",
+      "evidence_chain": "getty-date-authority",
+      "related_ids": [
+        "S20261223T1710Z-S07"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S09",
+      "key": "doi:10.1145/3491102.3501852",
+      "url": "https://doi.org/10.1145/3491102.3501852",
+      "title": "Round Numbers Can Sharpen Cognition",
+      "type": "conference paper",
+      "reporter_role": "H. A. Nguyen, J. M. Hofman and D. G. Goldstein, HCI researchers",
+      "published": "2022",
+      "accessed": "2026-12-23",
+      "scope_read": "Experiment 1 sample and Fig. 5, survey designs, discussion §6.3",
+      "access_limit": "Short tasks, limited set of fixed stimuli, online sample, exclusions and a correctness criterion allowing approximation. Does not show that rounding is better for exact retrieval or all scientific communication.",
+      "evidence_chain": "nguyen-round-numbers-2022",
+      "related_ids": [
+        "S20261223T1710Z-S10"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S10",
+      "key": "url:https://schulte-mecklenbeck.com/posts/2026-06-01-roundnumbers/",
+      "url": "https://schulte-mecklenbeck.com/posts/2026-06-01-roundnumbers/",
+      "title": "Replication: Round numbers",
+      "type": "public study report",
+      "reporter_role": "Michael Schulte-Mecklenbeck and student study team",
+      "published": "2026-06-01",
+      "accessed": "2026-12-23",
+      "scope_read": "Replication description, overall result, task-set and individual variation",
+      "access_limit": "Not a peer-reviewed report established here, different stimuli/language and convenience sample. Responses were repeated within participant and the quoted analysis reports 2,538 observations; uncertainty should not be equated to an independent-participant analysis. Linked replication rather than another version of the original data.",
+      "evidence_chain": "nguyen-round-numbers-2022",
+      "related_ids": [
+        "S20261223T1710Z-S09"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S11",
+      "key": "doi:10.1484/m.lectio-eb.5.102577",
+      "url": "https://doi.org/10.1484/m.lectio-eb.5.102577",
+      "title": "Going Online is not Enough! Electronic Descriptions of Ancient Manuscripts, and the Needs of Manuscript Studies",
+      "type": "scholarly chapter",
+      "reporter_role": "Patrick Andrist, manuscript scholar and former curator",
+      "published": "2014",
+      "accessed": "2026-12-23",
+      "scope_read": "pp. 308–313, discussion and illustrative case",
+      "access_limit": "Author's retrospective case and illustrative alternatives; not a systematic count of errors or independent user comparison. Prior related descriptions by this author are not additional chains.",
+      "evidence_chain": "andrist-manuscript-dates",
+      "related_ids": [
+        "S20261223T1710Z-S07",
+        "S20261223T1710Z-S08"
+      ]
+    },
+    {
+      "id": "S20261223T1710Z-S12",
+      "key": "doi:10.1080/01639374.2023.2222120",
+      "url": "https://doi.org/10.1080/01639374.2023.2222120",
+      "title": "Musings on Faceted Search, Metadata, and Library Discovery Interfaces",
+      "type": "journal article",
+      "reporter_role": "Kelley McGrath, university library metadata specialist",
+      "published": "2023-06-21",
+      "accessed": "2026-12-23",
+      "scope_read": "pp. 455–458, date specificity and aggregate works",
+      "access_limit": "Professional analysis with illustrative cases, not a measured cost-benefit study or validation of a specific interface; adjacent to previous anthology and discography inquiries but here concerned with sufficient specificity.",
+      "evidence_chain": "mcgrath-faceted-date-precision",
+      "related_ids": [
+        "S20261223T1710Z-S07",
+        "S20261223T1710Z-S08",
+        "S20261223T1710Z-S11"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T1710Z-O01",
+      "source_id": "S20261223T1710Z-S01",
+      "locator": "Six approaches, desired accuracy section and discussion",
+      "evidence_kind": "methodological argument",
+      "observation": "The author distinguishes six justifications, including desired accuracy, power, population coverage, constraints, a heuristic and explicitly acknowledging no justification. He notes a lack of guidance on how to choose an interval width when the aim is estimation rather than excluding a specified alternative; a field-specific resolution below which interpretations do not differ is proposed as one possibility.",
+      "interpretation": "Deciding useful resolution is an intellectual choice about the inference, not just calculating a sample size.",
+      "limits": "Methodological overview and proposal rather than evidence of changed practice or validated universal thresholds.",
+      "context": "Quantitative study design",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O02",
+      "source_id": "S20261223T1710Z-S02",
+      "locator": "Method, results and conclusion",
+      "evidence_kind": "empirical publication audit",
+      "observation": "Thirteen coders double-coded 550 journal articles from 2020–24, including 428 primary empirical reports containing 479 studies. The authors report 81.65% without a stated justification; among the reported justifications accuracy was listed much less often than power or heuristic choices (5.95% vs 59.52% and 28.57%, as reported).",
+      "interpretation": "A published precision target is one possible decision rationale rather than the standard form of justification in this journal.",
+      "limits": "The text reports 89 justified studies but the percentages and denominators do not reconcile exactly; no integer counts inferred from these percentages. One journal, reporting rather than hidden decisions. Coding adapted from Lakens; underlying empirical data are distinct.",
+      "context": "Human factors research reporting",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O03",
+      "source_id": "S20261223T1710Z-S03",
+      "locator": "Three goals, empirical variability sources, desired margin and discussion",
+      "evidence_kind": "reported evidence and proposed guidance",
+      "observation": "Retrospective surveys conducted by the authors in 2017 and 2020 report four usability-score variability estimates between 16.9 and 18.1. The authors use broad letter-grade and descriptor ranges as one rationale for a target precision of about five scale points, while noting that estimates near category boundaries may remain inconclusive.",
+      "interpretation": "Practical interpretation categories can motivate a sufficient degree of precision rather than a uniform maximal target.",
+      "limits": "Practitioner proposal, not a comparative study of actual design decisions. Their own surveys are not described fully here; scale and category labels are context-specific.",
+      "context": "Quantitative UX benchmarking",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O04",
+      "source_id": "S20261223T1710Z-S04",
+      "locator": "Dataset description, task time figure and table",
+      "evidence_kind": "reported empirical analysis",
+      "observation": "In a historical compilation of 100 summative tests across around twelve companies, more than 2,000 users and 1,000 tasks, the author reports that 64% of task samples had 8–12 users and 80% had fewer than 20. For 707 task time entries, noncompleters were omitted from the time analysis; 79 ten-user tasks had average margin of error about 36% of the mean and 25 twenty-user tasks about 20%.",
+      "interpretation": "An observed distribution makes the consequence of accepting resource-limited precision visible. Suitability depends on the magnitude of the meaningful difference, not solely the number of users.",
+      "limits": "Historical convenience compilation and conditional on successful completion for time; rounded intervals around average margins are not prediction intervals for each task. No observed decision threshold.",
+      "context": "Summative usability testing",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O05",
+      "source_id": "S20261223T1710Z-S05",
+      "locator": "Empirical basis, margin discussion and qualitative vs quantitative section",
+      "evidence_kind": "reported analysis and recommendation",
+      "observation": "Nielsen reports analysing 1,520 task-time measures for 70 tasks, with standard deviation around 52% of mean after removal of extreme observations. He argues that approximate metrics can suffice for large practical differences and that observing why users struggle may eliminate the need to quantify delay for some design decisions.",
+      "interpretation": "One alternative to more exact estimates is a different question about what must change, rather than a lower-quality version of quantitative research.",
+      "limits": "Historical consultant account using assumptions and exclusions that differ from Sauro's analysis; no direct test of the recommended sample allocation or all settings, and exclusions can materially change the target estimand.",
+      "context": "Applied UX research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O06",
+      "source_id": "S20261223T1710Z-S06",
+      "locator": "Conceptual distinctions, preregistered coding and results",
+      "evidence_kind": "empirical publication audit and argument",
+      "observation": "The authors describe a random selection of 100 articles from six psychology journals in 2011–20, noting two excluded records. They report 78 of 100 with summary statements informing the problem and 133 such statements, of which about 15% were coded as precise. Their argument distinguishes an exact claim about previous research from showing how the underlying literature was selected; either may be misleading without the other.",
+      "interpretation": "A worthwhile question can be obscured by a vague estimate of what has been done. More precision may be necessary in the initial problem statement even if the eventual task does not require precise numeric results.",
+      "limits": "The methods note two excluded items but results use the 100-selected denominator; retain reported denominators. Precision/transparency coding is not a direct validation of whether each claim is true, or proof that systematic counting always improves questions.",
+      "context": "Psychological metaresearch",
+      "regions": [
+        "Germany",
+        "France",
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O07",
+      "source_id": "S20261223T1710Z-S07",
+      "locator": "Introduction and conceptual distinction before encoding examples",
+      "evidence_kind": "conceptual practice account",
+      "observation": "The author distinguishes approximate temporal scope from uncertainty about a date and argues that research can concern a period of use rather than the precise moment an object was created. Improvements in dating methods would not make that difference in the object of inquiry disappear.",
+      "interpretation": "The question itself can call for a duration or coarse period even when a more exact production date could be established.",
+      "limits": "Institutional methodological account; statements about prevalence are not independently measured. No test of the proposed representation or technical methods retained.",
+      "context": "Historical and material culture research",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O08",
+      "source_id": "S20261223T1710Z-S08",
+      "locator": "Sections 4.2.1.2.1–4.2.1.2.4, year vs day guidance",
+      "evidence_kind": "official guidance",
+      "observation": "The guidance distinguishes a human-readable date statement from estimated indexing bounds. It states that year-level specificity generally suffices, while day-level dates can be included in the display when needed. Approximate dates and spans are retained with qualifications, rather than necessarily creating a single exact date.",
+      "interpretation": "A long-established editorial practice can use multiple levels of specificity for different tasks; an index bound is not the measured or asserted date itself.",
+      "limits": "Guidance rather than audit of catalogers or user outcomes; precise limits are conventions for retrieval, not measured confidence intervals. Publication date not established.",
+      "context": "Cultural heritage description",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O09",
+      "source_id": "S20261223T1710Z-S09",
+      "locator": "Experiment 1 sample and Fig. 5, survey designs, discussion §6.3",
+      "evidence_kind": "randomized experiment and preference surveys",
+      "observation": "The authors randomized precise versus rounded numbers in news reading, retaining 1,047 of 1,300 participants after exclusions. Approximate recall within 10% of the original values was about 47% versus 69% across six tasks. Two subsequent surveys found preferences for retained precision varied with how large numbers were written. The second survey retained 215 of 234 participants.",
+      "interpretation": "Reducing presented precision can improve approximate comprehension in a particular task, even when original values exist. Reporting resolution and acquisition resolution are different choices.",
+      "limits": "Short tasks, limited set of fixed stimuli, online sample, exclusions and a correctness criterion allowing approximation. Does not show that rounding is better for exact retrieval or all scientific communication.",
+      "context": "Research communication, HCI",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O10",
+      "source_id": "S20261223T1710Z-S10",
+      "locator": "Replication description, overall result, task-set and individual variation",
+      "evidence_kind": "reported replication",
+      "observation": "A student project in 2023, published in this 2026 report, recruited 423 participants through convenience channels and used six German-language variants. The reported aggregate advantage for rounded numbers was about seven percentage points (reported interval three to eleven), smaller than the original. The report notes that task sets differed in magnitude, and individual item effects were uneven.",
+      "interpretation": "The advantage of losing some reported detail is conditional rather than universal; different material can alter effect size.",
+      "limits": "Not a peer-reviewed report established here, different stimuli/language and convenience sample. Responses were repeated within participant and the quoted analysis reports 2,538 observations; uncertainty should not be equated to an independent-participant analysis. Linked replication rather than another version of the original data.",
+      "context": "Research communication and student metaresearch",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O11",
+      "source_id": "S20261223T1710Z-S11",
+      "locator": "pp. 308–313, discussion and illustrative case",
+      "evidence_kind": "reported case and methodological argument",
+      "observation": "Andrist recalls speaking to manuscript scholars who consistently mentioned dating. In the case he examines, a bound volume had three production units, two with broad historical date ranges and one with a specified year. He reports that subsequent scholarship treated the year of the last part as the date of the entire volume following an older catalogue, despite earlier parts being substantially older.",
+      "interpretation": "An exact date for the wrong research object can be less useful than an approximate date that applies to the relevant component; this is a reason for more discriminating precision, not indiscriminate approximation.",
+      "limits": "Author's retrospective case and illustrative alternatives; not a systematic count of errors or independent user comparison. Prior related descriptions by this author are not additional chains.",
+      "context": "Manuscript scholarship",
+      "regions": [
+        "Switzerland",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1710Z-O12",
+      "source_id": "S20261223T1710Z-S12",
+      "locator": "pp. 455–458, date specificity and aggregate works",
+      "evidence_kind": "professional analysis and examples",
+      "observation": "McGrath explains that year-level dates commonly suffice for discovery facets. For works transmitted orally an exact creation date may not be meaningful; even where determinate dates could be established, dating every work in an anthology can consume substantial effort. Named time spans may express available knowledge but do not always map neatly onto numerical dates.",
+      "interpretation": "A precise database field cannot solve the question of what date a user wants or whether it is meaningful to assign one. The work of refinement may exceed its value for the inquiry.",
+      "limits": "Professional analysis with illustrative cases, not a measured cost-benefit study or validation of a specific interface; adjacent to previous anthology and discography inquiries but here concerned with sufficient specificity.",
+      "context": "Library discovery and cataloguing",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "applied"
+      ],
+      "activities": [
+        "choice of resolution",
+        "interpretation",
+        "research planning"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek actual documented decisions accepting or rejecting a specific precision level before acquiring additional data, and consequences for a later research question; present observations include editorial conventions and methodological proposals, not a population-wide account."
+}
