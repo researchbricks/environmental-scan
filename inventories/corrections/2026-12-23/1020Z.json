@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-23/1020Z.json",
+  "checkpoint": "2f86a2372930847a0ece3a7716def69f1c4be967",
+  "reason": "Restore the final row's displaced fields after detecting an omitted evidence_kind in the input. Preserve the original note and inventory, IDs, canonical registration, source attribution and all original text. The corrected observation and attribution fields below supersede the displaced labels in the original human-readable entry as well.",
+  "corrections": [
+    {
+      "source_id": "S20261223T1020Z-S11",
+      "replace": {
+        "access_limit": "Self-description and portfolio, no detailed investigation record or independent evidence of outcomes. No private information retained."
+      }
+    },
+    {
+      "observation_id": "S20261223T1020Z-O11",
+      "replace": {
+        "evidence_kind": "firsthand-practice-account",
+        "observation": "Sussman describes drawing on modeling and analysis skills from an earlier career, studying the history of the settings she depicts and continually finding new techniques. She reports that developing a class may take long enough that she teaches only every year or two, and that her writing includes successes and failures.",
+        "interpretation": "Research, making, and teaching can be intertwined without an academic role or fixed documentation workflow. Preparing others to repeat a practice is an additional activity, not automatic after mastering it.",
+        "limits": "Self-description and portfolio, no detailed investigation record or independent evidence of outcomes. No private information retained.",
+        "context": "Independent miniature arts practice",
+        "regions": [
+          "United States"
+        ],
+        "languages": [
+          "English"
+        ]
+      }
+    }
+  ]
+}
