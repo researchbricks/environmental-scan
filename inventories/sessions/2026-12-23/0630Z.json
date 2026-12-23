@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T0630Z",
+  "scheduled_for": "2026-12-23T06:30:00Z",
+  "recorded_at": "2026-12-23T06:31:49.117Z",
+  "note_path": "rounds/ongoing/2026-12-23/0630Z.md",
+  "status": "evidence",
+  "question": "How do people and reference professionals rediscover an item when its identity is remembered incompletely or inaccurately, and what distinguishes a possible match from a resolved inquiry?",
+  "queries": [
+    "American Booksellers Association bookseller community bookselling this week interviews booksellers experiences research discovery practices",
+    "Booksellers Association UK bookseller interviews blog independent bookshops experiences",
+    "bookseller interview finding book customer cannot remember title bookseller research forgotten book community",
+    "bookselling research network bookseller reader requests forgotten title book search information seeking",
+    "library readers advisory forgotten title book finding memory search study reader bookseller",
+    "tip of the tongue known item book search study library book stumper queries failed search user memory paper",
+    "book identification forgotten title bookstumpers librarian case success failure reader online forum research",
+    "site:bookweb.org booksellers book stumper find title reader bookseller",
+    "bookstumper Loganberry books stumper solved unsolved book titles bookseller archive",
+    "forgotten book identification natural language queries book search study known item book tip of tongue research book queries",
+    "site:nypl.org \"Title Quest\" librarians book titles solved",
+    "Behnert Lewandowski known item searches resulting in zero hits DOI 2017",
+    "site:loganberrybooks.com \"Book Stumper\" solved book illustrated color books",
+    "site:loganberrybooks.com book stumper solved book illustrations title thank you bookseller bookstumper",
+    "site:loganberrybooks.com \"solved\" \"thank you\" book stumper illustrations picture book",
+    "book tip of tongue retrieval book search natural language known item book community analysis queries book re-finding dataset books"
+  ],
+  "screened": [
+    {
+      "candidate": "ABA Bookselling This Week and Opt Indie Books interviews",
+      "reason": "Starting venue; role and community discussions inspected, then the bookshop placement account prompted the narrower inquiry."
+    },
+    {
+      "candidate": "Book Riot librarian account",
+      "url": "https://bookriot.com/how-to-find-a-book-youve-forgotten/",
+      "reason": "Direct page could not be accessed; not counted."
+    },
+    {
+      "candidate": "Library of Congress blog",
+      "url": "https://blogs.loc.gov/catbird/2020/03/looking-for-a-book-without-knowing-its-title-or-author-have-other-questions-ask-a-librarian/",
+      "reason": "Direct page inaccessible; an associated guide was available and counted only as guidance."
+    },
+    {
+      "candidate": "Jackson County Library District practitioner account",
+      "url": "https://jcls.org/2025/10/14/the-mystery-of-forgotten-titles/",
+      "reason": "Direct page could not be accessed."
+    },
+    {
+      "candidate": "Loganberry mirror pages",
+      "reason": "Same archives at another hostname, not counted again."
+    },
+    {
+      "candidate": "Lin et al. author preprint and dataset card",
+      "reason": "Same study and dataset as final publication, not additional chains. Used final published version, which reports absolute rather than relative recall gain."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T0630Z-S01",
+      "key": "url:https://manchesteruniversitypress.co.uk/blog/2024/10/11/bookshop-day-2024-a-bookseller-for-a-day/",
+      "url": "https://manchesteruniversitypress.co.uk/blog/2024/10/11/bookshop-day-2024-a-bookseller-for-a-day/",
+      "title": "Bookshop Day 2024: A bookseller for a day",
+      "type": "firsthand placement account",
+      "reporter_role": "Manchester University Press staff member temporarily working in a bookshop",
+      "published": "2024-10-11",
+      "accessed": "2026-12-23",
+      "scope_read": "Main account of phone queries, wholesaler checks, incoming orders and book selection",
+      "access_limit": "One day of participant experience reported in a celebratory article; no recipient outcomes. Direct reopen later failed; main account was accessible during first inspection.",
+      "evidence_chain": "mup-bookselling-placement-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0630Z-S02",
+      "key": "url:https://wp.loganberrybooks.com/solved-o.html",
+      "url": "https://wp.loganberrybooks.com/solved-o.html",
+      "title": "Stump the Bookseller: Solved Mysteries O",
+      "type": "public community conversation archive",
+      "reporter_role": "Anonymous reader, respondent, and bookseller-managed archive",
+      "published": null,
+      "accessed": "2026-12-23",
+      "scope_read": "Selected complete C238 thread under Open Your Eyes, lines 462–466",
+      "access_limit": "One selected success archived under solved titles; underlying book was not independently inspected. The requester reported verification; no prevalence or search accuracy estimate.",
+      "evidence_chain": "loganberry-book-stumper",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0630Z-S03",
+      "key": "url:https://wp.loganberrybooks.com/stump-op.html",
+      "url": "https://wp.loganberrybooks.com/stump-op.html",
+      "title": "Stump the Bookseller: O–P",
+      "type": "public community conversation archive",
+      "reporter_role": "Anonymous readers and responders in bookseller-managed archive",
+      "published": null,
+      "accessed": "2026-12-23",
+      "scope_read": "Selected O77 and O78 complete displayed threads, lines 465–475",
+      "access_limit": "Two selected historical entries. O77 resolution not verified, including the referenced inquiry; do not infer continued failure or use the archive as a representative denominator. Same archive as the solved example.",
+      "evidence_chain": "loganberry-book-stumper",
+      "related_ids": [
+        "S20261223T0630Z-S02"
+      ]
+    },
+    {
+      "id": "S20261223T0630Z-S04",
+      "key": "url:https://www.atlasobscura.com/articles/librarian-detectives-forgotten-books",
+      "url": "https://www.atlasobscura.com/articles/librarian-detectives-forgotten-books",
+      "title": "The Crack Squad of Librarians Who Track Down Half-Forgotten Books",
+      "type": "observed reportage",
+      "reporter_role": "Jessica Leigh Hester, reporter observing NYPL librarians",
+      "published": "2018-08-06",
+      "accessed": "2026-12-23",
+      "scope_read": "Entire main article, including direct observations, interviews and event totals",
+      "access_limit": "Journalistic visit to one event; 48 is reported candidate identification, no full set of requests or later requester confirmation. No comparison to an automated service.",
+      "evidence_chain": "nypl-title-quest-2018",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0630Z-S05",
+      "key": "url:https://guides.loc.gov/lost-titles-forgotten-rhymes/finding-novels",
+      "url": "https://guides.loc.gov/lost-titles-forgotten-rhymes/finding-novels",
+      "title": "Lost Titles, Forgotten Rhymes: Finding Novels",
+      "type": "institutional research guide",
+      "reporter_role": "Library of Congress reference librarians",
+      "published": null,
+      "accessed": "2026-12-23",
+      "scope_read": "Sections on web, databases, catalogues, information to include, and community resources",
+      "access_limit": "Guidance rather than adoption or measured success; associated blog post could not be opened; member counts and catalogue sizes not used as current evidence.",
+      "evidence_chain": "loc-lost-titles-guide",
+      "related_ids": [
+        "S20261223T0630Z-S02",
+        "S20261223T0630Z-S03"
+      ]
+    },
+    {
+      "id": "S20261223T0630Z-S06",
+      "key": "doi:10.1016/j.acalib.2016.12.002",
+      "url": "https://doi.org/10.1016/j.acalib.2016.12.002",
+      "title": "Known-item Searches Resulting in Zero Hits: Considerations for Discovery Systems",
+      "type": "research article",
+      "reporter_role": "Christiane Behnert and Dirk Lewandowski, information scientists",
+      "published": "2017-03",
+      "accessed": "2026-12-23",
+      "scope_read": "Accepted manuscript methods, sample construction pp. 5–7, result categories pp. 9–12 and conclusion; publisher citation",
+      "access_limit": "One economics portal and 2014 query logs. Researchers inferred intentions from query text without session/click records, assessed top 30 results and chose likely matches; not actual user confirmation.",
+      "evidence_chain": "behnert-lewandowski-zero-hits-2017",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0630Z-S07",
+      "key": "doi:10.18653/v1/2023.findings-emnlp.367",
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.367",
+      "title": "Decomposing Complex Queries for Tip-of-the-tongue Retrieval",
+      "type": "research conference paper",
+      "reporter_role": "Kevin Lin, Kyle Lo, Joseph Gonzalez and Dan Klein, information retrieval researchers",
+      "published": "2023-12",
+      "accessed": "2026-12-23",
+      "scope_read": "Published paper pp. 5521–5529, data collection, results, error analysis, limitations",
+      "access_limit": "Dataset selected already solved, uniquely linked cases, excludes unresolved discussions and simplifies dialogue. No live reader evaluation or proof of generalization to scholarship; larger collections reduced tested performance.",
+      "evidence_chain": "lin-et-al-whats-that-book-2023",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T0630Z-O01",
+      "source_id": "S20261223T0630Z-S01",
+      "locator": "Main account of phone queries, wholesaler checks, incoming orders and book selection",
+      "evidence_kind": "reported firsthand practice",
+      "observation": "The visiting staff member described taking requests for books, checking availability with a wholesaler and helping select books using previous reading preferences. The latter involved a colleague's knowledge of titles and the intended readers; the visitor did not know whether the recipients liked the selections.",
+      "interpretation": "The initial venue revealed that booksellers sometimes work from incomplete or indirect knowledge of what someone is looking for. Finding an available named item and selecting a likely suitable one are distinct activities.",
+      "limits": "One day of participant experience reported in a celebratory article; no recipient outcomes. Direct reopen later failed; main account was accessible during first inspection.",
+      "context": "Bookshop placement",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "information seeking",
+        "selection"
+      ],
+      "methods": [
+        "consulting specialist",
+        "checking availability"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "wholesaler catalogue"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261223T0630Z-O02",
+      "source_id": "S20261223T0630Z-S02",
+      "locator": "Selected complete C238 thread under Open Your Eyes, lines 462–466",
+      "evidence_kind": "reported requester and responder experience",
+      "observation": "A reader recalled a set of small color-themed books, including remembered names and rhymes, and said years of searching had failed. A respondent proposed a single book rather than a series. The original requester then checked the suggested title and explicitly confirmed it.",
+      "interpretation": "The object of inquiry can be recognizable even when the initial representation is wrong about the number of objects. A response that matches salient memories and is checked by the requester can resolve the question without reproducing all initial clues.",
+      "limits": "One selected success archived under solved titles; underlying book was not independently inspected. The requester reported verification; no prevalence or search accuracy estimate.",
+      "context": "Bookseller-supported community inquiry",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "informal inquiry"
+      ],
+      "activities": [
+        "re-finding",
+        "hypothesis revision",
+        "verification"
+      ],
+      "methods": [
+        "community question answering",
+        "recognition"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "public message archive"
+      ],
+      "signals": [
+        "positive experience",
+        "incorrect premise"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0630Z-O03",
+      "source_id": "S20261223T0630Z-S03",
+      "locator": "Selected O77 and O78 complete displayed threads, lines 465–475",
+      "evidence_kind": "reported requester and responder experience",
+      "observation": "In O77 the poster described an illustrated book and reported having exhausted many search terms; the visible reply pointed to another similar inquiry without confirming an answer. In O78 a librarian suggested a title and the requester reported a separate family member finding the book, including that its later edition bore a different title.",
+      "interpretation": "Community inquiry can connect unfinished questions or recover title variants. A plausible cross-reference is not closure, and a standard catalogue may represent a different edition than the one the reader remembers.",
+      "limits": "Two selected historical entries. O77 resolution not verified, including the referenced inquiry; do not infer continued failure or use the archive as a representative denominator. Same archive as the solved example.",
+      "context": "Bookseller-supported community inquiry",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "informal inquiry"
+      ],
+      "activities": [
+        "re-finding",
+        "comparison",
+        "record linking"
+      ],
+      "methods": [
+        "community question answering",
+        "parallel search"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "search engine",
+        "public message archive"
+      ],
+      "signals": [
+        "unresolved question",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0630Z-O04",
+      "source_id": "S20261223T0630Z-S04",
+      "locator": "Entire main article, including direct observations, interviews and event totals",
+      "evidence_kind": "direct reportage and reported practitioner judgments",
+      "observation": "The reporter observed about 20 librarians working together with additional remote participants. One candidate was recognized by a colleague almost immediately. For another, a specialist catalogue search stalled and a more general search led to a plausible answer on Reddit. They marked 48 identified titles during the afternoon, though staff were not always certain of the match.",
+      "interpretation": "Distributed reading histories, different information resources and a modest collective working arrangement can complement formal retrieval. A count of candidate matches should not be equated with requester-verified resolutions.",
+      "limits": "Journalistic visit to one event; 48 is reported candidate identification, no full set of requests or later requester confirmation. No comparison to an automated service.",
+      "context": "Public library reference services",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner inquiry"
+      ],
+      "activities": [
+        "collaborative information seeking",
+        "candidate identification"
+      ],
+      "methods": [
+        "peer recognition",
+        "source switching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "NoveList",
+        "web search",
+        "whiteboard"
+      ],
+      "signals": [
+        "existing solution",
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0630Z-O05",
+      "source_id": "S20261223T0630Z-S05",
+      "locator": "Sections on web, databases, catalogues, information to include, and community resources",
+      "evidence_kind": "published guidance",
+      "observation": "The guide separates remembered content, physical edition details and circumstances of previous reading, and describes using catalogues, digitized texts and reader communities. It notes older fiction records may lack subject terms. It lists the Loganberry community archive among existing resources.",
+      "interpretation": "A clue taxonomy can help a person express an uncertain target without forcing a remembered title. Coverage differences make resource choice matter.",
+      "limits": "Guidance rather than adoption or measured success; associated blog post could not be opened; member counts and catalogue sizes not used as current evidence.",
+      "context": "Public reference support",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "information seeking"
+      ],
+      "activities": [
+        "eliciting partial knowledge",
+        "resource selection"
+      ],
+      "methods": [
+        "reference interview",
+        "catalogue search"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "library catalogues",
+        "digitized texts",
+        "public reading communities"
+      ],
+      "signals": [
+        "existing solution",
+        "coverage limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261223T0630Z-O06",
+      "source_id": "S20261223T0630Z-S06",
+      "locator": "Accepted manuscript methods, sample construction pp. 5–7, result categories pp. 9–12 and conclusion; publisher citation",
+      "evidence_kind": "empirical analysis",
+      "observation": "From 708 inferred known-item searches in EconBiz, reviewers found 314 (44%) that yielded no result or no matching result among the inspected candidates. Acquisition problems accounted for 125 and erroneous queries for 95. Re-entering the corrected latter queries reduced failures to 219 (31%). Other cases involved missing metadata or unclear requests.",
+      "interpretation": "A search can fail because the object is absent from the source, not because the searcher's memory or technique is poor. Better expression of existing clues cannot recover every missing record.",
+      "limits": "One economics portal and 2014 query logs. Researchers inferred intentions from query text without session/click records, assessed top 30 results and chose likely matches; not actual user confirmation.",
+      "context": "Academic discovery research",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "information retrieval"
+      ],
+      "activities": [
+        "failure analysis",
+        "re-finding"
+      ],
+      "methods": [
+        "query sample analysis",
+        "manual reformulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "EconBiz",
+        "Excel"
+      ],
+      "signals": [
+        "coverage limit",
+        "alternative explanation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0630Z-O07",
+      "source_id": "S20261223T0630Z-S07",
+      "locator": "Published paper pp. 5521–5529, data collection, results, error analysis, limitations",
+      "evidence_kind": "computational evaluation",
+      "observation": "The authors assembled 14,441 previously solved query-book pairs from a reader forum and added other books for a candidate collection of 186,863 titles. Their approach improved retrieval of the accepted answer among five candidates by up to six percentage points over a comparison system. Generic rewritten queries were worse than retaining the original query. Analysis of 50 failures included insufficient book descriptions and erroneous recall.",
+      "interpretation": "Partial recollection is a legitimate research input, not simply bad query syntax. Modern retrieval can improve candidate identification, but retaining original expressions and adequate source coverage matter; human resolution is different from ranking.",
+      "limits": "Dataset selected already solved, uniquely linked cases, excludes unresolved discussions and simplifies dialogue. No live reader evaluation or proof of generalization to scholarship; larger collections reduced tested performance.",
+      "context": "Book information retrieval research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational information retrieval"
+      ],
+      "activities": [
+        "evaluation",
+        "re-finding",
+        "error analysis"
+      ],
+      "methods": [
+        "benchmark comparison",
+        "failure analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "book metadata",
+        "AI-assisted retrieval"
+      ],
+      "signals": [
+        "emerging technology",
+        "limitations"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to a distinct phenomenon rather than repeatedly studying retrieval. Later, examine a researcher's confirmed recovery of a previously encountered but unnamed observation, source or concept, including cases where recognition itself fails."
+}
