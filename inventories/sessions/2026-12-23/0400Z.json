@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T0400Z",
+  "scheduled_for": "2026-12-23T04:00:00Z",
+  "recorded_at": "2026-12-23T04:01:15.504Z",
+  "note_path": "rounds/ongoing/2026-12-23/0400Z.md",
+  "status": "evidence",
+  "question": "How does deliberately incompletely specified or rough research material affect the kind of evidence that a prototype-based investigation can obtain, including evidence of limitations rather than simply saving work?",
+  "queries": [
+    "user research deliberately rough prototype fidelity feedback perception unfinished prototypes empirical usability testing low high fidelity comparison",
+    "prototype fidelity user feedback design practitioners incomplete sketch idea critique empirical study prototype detail feedback",
+    "prototype fidelity feedback empirical study opposite high fidelity more useful user testing paper design",
+    "Haggman Tsai Elsen Honda Yang 2015 sketch prototype fidelity creativity evaluation paper full pdf",
+    "Kudrowitz sketch quality evaluation creativity product ideas sketch quality full pdf 2012",
+    "rough unfinished prototype feedback design research participants felt open changes low fidelity prototype case interview feedback HCI",
+    "Virzi Sokolov Karis Usability Problem Identification Using Both Low and High Fidelity Prototypes DOI 1996",
+    "Haggman Tsai Elsen Honda Yang Connections Between the Design Tool Design Attributes User Preferences in Early Stage Design DOI 071101"
+  ],
+  "screened": [
+    {
+      "candidate": "Understanding how prototypes are interpreted (2025)",
+      "url": "https://doi.org/10.1080/14606925.2025.2572084",
+      "reason": "Full publisher article unavailable during reading; not included."
+    },
+    {
+      "candidate": "Online User Feedback in Early Phases of the Design Process",
+      "url": "https://doi.org/10.1155/2010/956918",
+      "reason": "Related feedback channel study but not direct comparison of stimulus completeness; excluded to preserve question boundary."
+    },
+    {
+      "candidate": "Related prototype and stakeholder studies",
+      "reason": "Medical device and security-related product examples set aside, not included or investigated technically."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T0400Z-S01",
+      "key": "doi:10.1145/238386.238516",
+      "url": "https://doi.org/10.1145/238386.238516",
+      "title": "Usability Problem Identification Using Both Low- and High-Fidelity Prototypes",
+      "type": "conference paper",
+      "reporter_role": "Robert Virzi, Jeffrey Sokolov and Demetrios Karis, industrial usability researchers",
+      "published": "1996",
+      "accessed": "2026-12-23",
+      "scope_read": "ACM proceedings full text, both experiments' methods and results and discussion",
+      "access_limit": "Small convenience samples, short task-based think-aloud sessions on 1990s products and conditional simulations. Null tests do not establish equivalence for all measures or settings, and adoption is the authors' own report.",
+      "evidence_chain": "virzi-sokolov-karis-fidelity",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0400Z-S02",
+      "key": "doi:10.1177/154193120204600513",
+      "url": "https://doi.org/10.1177/154193120204600513",
+      "title": "High-Fidelity or Low-Fidelity, Paper or Computer? Choosing Attributes when Testing Web Prototypes",
+      "type": "conference paper",
+      "reporter_role": "Miriam Walker, Leila Takayama and James Landay, interaction research group",
+      "published": "2002",
+      "accessed": "2026-12-23",
+      "scope_read": "Accessible proceedings copy, methods, 28-participant experiment, results and discussion",
+      "access_limit": "Small controlled tests of two deliberately prepared websites with inserted problems; findings do not establish equivalence for natural tasks, nor a causal reduction in development costs. No details of domain-specific functionality recorded.",
+      "evidence_chain": "walker-takayama-landay-prototype-media",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0400Z-S03",
+      "key": "doi:10.1017/s0890060412000145",
+      "url": "https://doi.org/10.1017/s0890060412000145",
+      "title": "The influence of sketch quality on perception of product-idea creativity",
+      "type": "journal article",
+      "reporter_role": "Barry Kudrowitz, Paula Te and David Wallace, design researchers",
+      "published": "2012-08-14",
+      "accessed": "2026-12-23",
+      "scope_read": "Author-uploaded published paper, experimental procedure, results and conclusions",
+      "access_limit": "One product category, differences among illustrators and forced comparative judgments. Perceived creativity rather than an externally verified quality measure; the experiment did not vary stages of completeness.",
+      "evidence_chain": "kudrowitz-te-wallace-sketch-quality",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0400Z-S04",
+      "key": "doi:10.1115/1.4030181",
+      "url": "https://doi.org/10.1115/1.4030181",
+      "title": "Connections Between the Design Tool, Design Attributes, and User Preferences in Early Stage Design",
+      "type": "journal article",
+      "reporter_role": "Anders Häggman, Geoff Tsai, Catherine Elsen, Tomonori Honda and Maria C. Yang, design research team",
+      "published": "2015-05-19",
+      "accessed": "2026-12-23",
+      "scope_read": "Public author manuscript on MIT site, methods, concept processing, user preference survey, results and conclusions; published DOI verified",
+      "access_limit": "Designers grouped by expertise rather than random assignment, brief task, one artifact type, preferences for redrawn images rather than physical user tests; no downstream adoption or general performance assessed.",
+      "evidence_chain": "haggman-tsai-elsen-honda-yang-design-tool",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0400Z-S05",
+      "key": "doi:10.1017/dsj.2023.31",
+      "url": "https://doi.org/10.1017/dsj.2023.31",
+      "title": "Make it or draw it? Investigating the communicative trade-offs between sketches and prototypes",
+      "type": "journal article",
+      "reporter_role": "Sandeep Krishnakumar, Cynthia Letting, Erin Johnson, Nicolas Soria Zurita and Jessica Menold, engineering design researchers",
+      "published": "2023-12-01",
+      "accessed": "2026-12-23",
+      "scope_read": "Open publisher full text, §§3–4 methods/results and §§5–7 discussion/limitations/conclusions",
+      "access_limit": "Different task durations, student sample, subjective workload, missing data and one unusable interview. The authors explicitly do not establish causal mechanisms for dimensions of workload; objective comprehension was not demonstrated by the workload rating.",
+      "evidence_chain": "krishnakumar-et-al-sketches-prototypes",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0400Z-S06",
+      "key": "url:https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/",
+      "url": "https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/",
+      "title": "UX Prototypes: Low Fidelity vs. High Fidelity",
+      "type": "professional guidance",
+      "reporter_role": "Kara Pernice, usability researcher and consultant",
+      "published": "2016-12-18",
+      "accessed": "2026-12-23",
+      "scope_read": "Public NNGroup article, explanation of fidelity dimensions, benefits of higher/lower fidelity and interaction errors",
+      "access_limit": "Professional explanation and advice, no new sample or direct comparative test of psychological openness, attachment or outcome claims; the organization sells research training and consultancy.",
+      "evidence_chain": "pernice-prototype-fidelity-guidance",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T0400Z-O01",
+      "source_id": "S20261223T0400Z-S01",
+      "locator": "ACM proceedings full text, both experiments' methods and results and discussion",
+      "evidence_kind": "measurement",
+      "observation": "Across two experiments of 20 participants each, the authors compared simple simulated paper interfaces with working versions. Overall problem detection did not significantly differ: in experiment one, 32 of 38 distinct observed issues appeared in the low-fidelity condition vs 34 in the high-fidelity condition; in experiment two the counts were 20 and 19 of 21. Some issues differed because the simulations did not behave identically. The team reports later adopting simpler prototypes for relevant tests.",
+      "interpretation": "A less complete research stimulus can provide useful evidence of many of the same issues; some behaviors cannot occur when the stimulus omits relevant functionality.",
+      "limits": "Small convenience samples, short task-based think-aloud sessions on 1990s products and conditional simulations. Null tests do not establish equivalence for all measures or settings, and adoption is the authors' own report.",
+      "context": "Industrial usability studies",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "usability investigation",
+        "stimulus selection"
+      ],
+      "methods": [
+        "think-aloud",
+        "comparative experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper prototypes"
+      ],
+      "signals": [
+        "existing solution",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0400Z-O02",
+      "source_id": "S20261223T0400Z-S02",
+      "locator": "Accessible proceedings copy, methods, 28-participant experiment, results and discussion",
+      "evidence_kind": "measurement",
+      "observation": "The study separated presentation medium from fidelity: 28 participants produced 1,270 comments from which researchers categorized 169 distinct issues. Computer versions elicited about five additional comments per participant on average, but the number and severity of issues did not significantly differ by medium or fidelity. The issue-category distribution differed by fidelity.",
+      "interpretation": "A rougher representation can be sufficient for detecting many issues; eliciting more commentary is not necessarily the same as identifying more distinct problems. Media and finish are separable research decisions.",
+      "limits": "Small controlled tests of two deliberately prepared websites with inserted problems; findings do not establish equivalence for natural tasks, nor a causal reduction in development costs. No details of domain-specific functionality recorded.",
+      "context": "Web usability research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "research stimulus selection",
+        "analysis of user feedback"
+      ],
+      "methods": [
+        "comparative experiment",
+        "think-aloud"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper",
+        "computer prototypes"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0400Z-O03",
+      "source_id": "S20261223T0400Z-S03",
+      "locator": "Author-uploaded published paper, experimental procedure, results and conclusions",
+      "evidence_kind": "measurement",
+      "observation": "Four everyday product concepts were depicted by four people with different drawing experience. Among 360 reviewers, the most refined drawings were about 2.3 times as likely to receive the top creativity ranking as less refined depictions of the same concept. The authors distinguish rendering quality from the amount of detail, which was held relatively stable.",
+      "interpretation": "Rough representation may be useful for exploration but can introduce unequal judgments in a comparative evaluation of ideas, even where the ideas themselves are intended to be constant.",
+      "limits": "One product category, differences among illustrators and forced comparative judgments. Perceived creativity rather than an externally verified quality measure; the experiment did not vary stages of completeness.",
+      "context": "Early-stage product design and concept evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "presenting alternatives",
+        "idea evaluation"
+      ],
+      "methods": [
+        "comparative rating experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sketches"
+      ],
+      "signals": [
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0400Z-O04",
+      "source_id": "S20261223T0400Z-S04",
+      "locator": "Public author manuscript on MIT site, methods, concept processing, user preference survey, results and conclusions; published DOI verified",
+      "evidence_kind": "measurement",
+      "observation": "Eighteen experienced designers worked with sketching, simple physical modeling or CAD to create 83 concepts for an everyday household device. To reduce depiction effects on 406 accepted survey responses, a professional designer redrew all concepts in a standardized form. Simple physical modeling produced ideas more rapidly in this setting, and the resulting leading concepts were perceived as more novel. Unusual forms did not consistently score well on other qualities.",
+      "interpretation": "The tool used to generate a research stimulus can shape the underlying alternatives before presentation; standardizing presentation isolates some differences without guaranteeing that all original meanings survive.",
+      "limits": "Designers grouped by expertise rather than random assignment, brief task, one artifact type, preferences for redrawn images rather than physical user tests; no downstream adoption or general performance assessed.",
+      "context": "Industrial design concept development",
+      "regions": [
+        "United States",
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "exploratory",
+        "evaluative"
+      ],
+      "activities": [
+        "creating stimuli",
+        "evaluating alternatives"
+      ],
+      "methods": [
+        "comparative study",
+        "survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sketches",
+        "physical mockups",
+        "CAD"
+      ],
+      "signals": [
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0400Z-O05",
+      "source_id": "S20261223T0400Z-S05",
+      "locator": "Open publisher full text, §§3–4 methods/results and §§5–7 discussion/limitations/conclusions",
+      "evidence_kind": "measurement",
+      "observation": "In a study of 44 engineering students assigned in pairs to sketch or physical prototype tasks, listeners reported greater mental and physical demand when receiving rough three-dimensional concepts than sketches; communicators' ratings did not significantly differ. In follow-up interviews (30 attempted, 29 usable), some participants said the physical model helped demonstrate movement, while others filled in missing details from previous experience or found sketches allowed more detail.",
+      "interpretation": "An incomplete research stimulus can elicit the recipient's own ideas but also cause them to infer information the creator did not intend. A physical object can convey one aspect and obscure another, rather than being uniformly more faithful.",
+      "limits": "Different task durations, student sample, subjective workload, missing data and one unusable interview. The authors explicitly do not establish causal mechanisms for dimensions of workload; objective comprehension was not demonstrated by the workload rating.",
+      "context": "Engineering design communication",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed-methods",
+        "evaluative"
+      ],
+      "activities": [
+        "explaining a concept",
+        "design stimulus evaluation"
+      ],
+      "methods": [
+        "paired study",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "sketches",
+        "physical mockups"
+      ],
+      "signals": [
+        "concern",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0400Z-O06",
+      "source_id": "S20261223T0400Z-S06",
+      "locator": "Public NNGroup article, explanation of fidelity dimensions, benefits of higher/lower fidelity and interaction errors",
+      "evidence_kind": "proposed explanation",
+      "observation": "Pernice describes several practical reasons to choose rough prototypes: easier changes, ability to convey that decisions remain open, and less investment in one concept. Conversely, more complete interactivity allows participants to act more naturally and frees the researcher from operating the model. The article cautions that simulation mistakes can disrupt later interpretation.",
+      "interpretation": "Visible incompleteness can serve as an invitation to critique, rather than only a production shortcut. However, the article identifies a tradeoff between openness to revision and the natural behavior elicited by a working system.",
+      "limits": "Professional explanation and advice, no new sample or direct comparative test of psychological openness, attachment or outcome claims; the organization sells research training and consultancy.",
+      "context": "Usability research practice",
+      "regions": [
+        "North America"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluative"
+      ],
+      "activities": [
+        "research instrument design",
+        "user feedback"
+      ],
+      "methods": [
+        "prototype-based testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper",
+        "interactive mockups"
+      ],
+      "signals": [
+        "workaround",
+        "existing solution",
+        "concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "After the hourly check, sample a genuinely distinct phenomenon beyond another representation or technique comparison: for example, research where people are commissioned to preserve a repertoire of mutually incompatible future possibilities rather than choose a winning option. Check existing future and speculative studies first."
+}
