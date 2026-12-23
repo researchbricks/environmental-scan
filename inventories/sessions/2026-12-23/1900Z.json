@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T1900Z",
+  "scheduled_for": "2026-12-23T19:00:00Z",
+  "recorded_at": "2026-12-23T19:03:42.249Z",
+  "note_path": "rounds/ongoing/2026-12-23/1900Z.md",
+  "status": "evidence",
+  "question": "How do investigators and evaluators distinguish whether an idea is actually original, whether they think it is original, and whether it is worth pursuing?",
+  "queries": [
+    "academic researchers estimate novelty of their own research ideas self assessment originality study researchers novelty evaluation disagreement",
+    "scientists evaluate novelty research proposals disagreement experts novelty ratings idea selection empirical",
+    "research originality judgment authors novelty self assessment literature academic researchers empirical survey",
+    "scientists self assessment novelty originality research survey Dirk 1999 hypothesis methodological originality authors",
+    "scientific novelty authors perception novelty peer ratings self assessments Langfeldt originality research scientists",
+    "creative ideas self evaluation originality accuracy experts own ideas selection predicted creativity researcher",
+    "Zhu intrapersonal interpersonal selection creative ideas 2020 pdf own ideas experiment sample",
+    "Dirk 1999 measure originality elements science pdf author scientists 230",
+    "Grohman Wodniecka Klusak 2006 originality own others ideas pdf",
+    "doctoral students originality contribution to knowledge researchers own perception originality interview study doctorate originality creativity innovation",
+    "PhD original contribution to knowledge doctoral candidates examiners perceived originality study interview originality research",
+    "Guetzkow Lamont Mallard 2004 what is originality humanities social sciences peer review full pdf originality",
+    "Sidi Torgovitsky Soibelman 2020 you may be more original than you think pdf author",
+    "scientists research originality own research ideas self evaluation originality humanities peer review Langfeldt Guetzkow disciplines",
+    "Gillian Houston a study of PhD examination process attributes outcomes Oxford 2018 uuid 07291f0e",
+    "Chetcuti 2022 Achieving a PhD degree what examiner reports tell us DOI International Journal Higher Education Pedagogies",
+    "Shibayama Yin Matsumoto measuring novelty science word embedding 321 scientists survey PhD Japan 2021"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier Shibayama et al. 2021",
+      "url": "https://doi.org/10.1371/journal.pone.0254034",
+      "reason": "Already indexed as S20261222T2340Z-S04; different survey, not recounted."
+    },
+    {
+      "candidate": "Houston and colleagues' 2013/14 article and later UKCGE interview",
+      "url": "https://doi.org/10.1080/02602938.2013.870970",
+      "reason": "Related same doctoral examination program; thesis directly inspected, not counted as additional independent evidence."
+    },
+    {
+      "candidate": "Chetcuti et al. cross-faculty examination reports",
+      "url": "https://doi.org/10.1080/02602938.2022.2048293",
+      "reason": "Possible shared arts-faculty cohort, not counted separately."
+    },
+    {
+      "candidate": "Funding evaluation and journal peer-review novelty studies",
+      "reason": "Search results mainly concerned scores and panel/funding outcomes, not people's own novelty estimates and their actual research decision; did not retain abstract-only records."
+    },
+    {
+      "candidate": "Corpus screens",
+      "reason": "771 ongoing inventories, two textual passes, no read failures; prior related novelty measure not counted again. This is a bounded search rather than a claim of complete thematic absence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T1900Z-S01",
+      "key": "doi:10.1007/s11192-019-03263-0",
+      "url": "https://doi.org/10.1007/s11192-019-03263-0",
+      "title": "Measuring originality in science",
+      "type": "journal-article",
+      "reporter_role": "Shibayama and Wang, researchers evaluating originality measures",
+      "published": "2020 (online 2019)",
+      "accessed": "2026-12-23",
+      "scope_read": "Methods, self-assessed measures, results Fig. 2 and discussion",
+      "access_limit": "Retrospective project-level self-assessment of papers from one broad field and citation behavior are not independent ground truth; authors remaining in academia only. The measure depends on subsequent literature, so cannot establish prospectively whether an unpursued question is new. Unlike the previously indexed 2021 word-embedding study, this used a later dissertation-focused survey, not its 2009–10 article survey; the common author and conceptual relation remain relevant.",
+      "evidence_chain": "Shibayama-Wang originality survey",
+      "related_ids": [
+        "S20261222T2340Z-S04"
+      ]
+    },
+    {
+      "id": "S20261223T1900Z-S02",
+      "key": "doi:10.1177/030631299029005004",
+      "url": "https://doi.org/10.1177/030631299029005004",
+      "title": "A Measure of Originality: The Elements of Science",
+      "type": "journal-article",
+      "reporter_role": "Lynn Dirk, researcher developing and testing a typology",
+      "published": "1999",
+      "accessed": "2026-12-23",
+      "scope_read": "Methods, Table 2, discussion and questionnaire; accessible full article mirror",
+      "access_limit": "Selected highly cited publications, no independent matching of all author assessments to peer judgments, and no prospective abandonment data. Face validity only.",
+      "evidence_chain": "Dirk originality survey",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S03",
+      "key": "doi:10.1177/000312240406900203",
+      "url": "https://doi.org/10.1177/000312240406900203",
+      "title": "What Is Originality in the Humanities and the Social Sciences?",
+      "type": "journal-article",
+      "reporter_role": "Joshua Guetzkow, Michèle Lamont and Grégoire Mallard, sociologists studying fellowships",
+      "published": "2004",
+      "accessed": "2026-12-23",
+      "scope_read": "Author-hosted PDF, methods and coding, Table 1, discussion",
+      "access_limit": "Descriptions, not independent ratings of the same proposal or representative prevalence. Competition and disciplinary composition affect what was discussed; interview prompts and coding shape counts.",
+      "evidence_chain": "Guetzkow-Lamont-Mallard fellowship panel study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S04",
+      "key": "doi:10.1016/j.actpsy.2019.103002",
+      "url": "https://doi.org/10.1016/j.actpsy.2019.103002",
+      "title": "You may be more original than you think: Predictable biases in self-assessment of originality",
+      "type": "journal-article",
+      "reporter_role": "Yael Sidi and colleagues, experimental researchers",
+      "published": "2020",
+      "accessed": "2026-12-23",
+      "scope_read": "Author-posted accepted manuscript pp. 9–12, 14–20, experiments 1–3",
+      "access_limit": "Short divergent-thinking tasks; sample frequency is not scholarly novelty, usefulness or correctness; author manuscript not copy of record. No actual research decisions followed.",
+      "evidence_chain": "Sidi originality judgment experiments",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S05",
+      "key": "doi:10.1002/jocb.397",
+      "url": "https://doi.org/10.1002/jocb.397",
+      "title": "Creativity: Intrapersonal and Interpersonal Selection of Creative Ideas",
+      "type": "journal-article",
+      "reporter_role": "Yuxi Zhu and colleagues, experimental researchers",
+      "published": "2020 (online 2019)",
+      "accessed": "2026-12-23",
+      "scope_read": "Full article copy, methods and Tables 1–5, discussion",
+      "access_limit": "Two short problem scenarios, selection order counterbalanced but own versus peer task uses different problems; no equivalence claim or observed professional project outcomes.",
+      "evidence_chain": "Zhu own-versus-peer idea choice experiment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S06",
+      "key": "doi:10.1016/j.respol.2024.105139",
+      "url": "https://doi.org/10.1016/j.respol.2024.105139",
+      "title": "Do you see what I see? How expertise and a decision-maker role influence the recognition and selection of novel ideas",
+      "type": "journal-article",
+      "reporter_role": "Michela Beretta, Dirk Deichmann, Lars Frederiksen and Daan Stam, innovation researchers",
+      "published": "2025 (online 2024)",
+      "accessed": "2026-12-23",
+      "scope_read": "Institutional publisher PDF, Study 1 methods and Tables 2–3, Study 2 methods and results, limitations",
+      "access_limit": "First study used wording distance from one prior review as a novelty proxy; already published items, not open questions. Second study cannot assess recognition, implementation or randomly compare roles; expertise proxy only for final-stage employees.",
+      "evidence_chain": "Beretta expertise and decision-role studies",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S07",
+      "key": "doi:10.1111/jpr.12519",
+      "url": "https://doi.org/10.1111/jpr.12519",
+      "title": "Stability of Assessment Using Creativity-Related Indices",
+      "type": "journal-article",
+      "reporter_role": "Terai and colleagues, experimental researchers",
+      "published": "2026",
+      "accessed": "2026-12-23",
+      "scope_read": "Method, results Table 3 and discussion",
+      "access_limit": "Nonexpert raters, controlled everyday objects with typical and atypical alternatives, repeated ratings of the same items. Reliability is not the accuracy of novelty relative to a scholarly field.",
+      "evidence_chain": "Terai creativity rating stability study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S08",
+      "key": "url:https://ora.ox.ac.uk/objects/uuid:07291f0e-e80b-4b06-a6af-b3ac8b90a00e",
+      "url": "https://ora.ox.ac.uk/objects/uuid:07291f0e-e80b-4b06-a6af-b3ac8b90a00e",
+      "title": "A study of the PhD examination: process, attributes and outcomes",
+      "type": "doctoral-thesis",
+      "reporter_role": "Gillian Houston, doctoral researcher studying examination",
+      "published": "2018",
+      "accessed": "2026-12-23",
+      "scope_read": "Public thesis, Ch. 4 sample, Ch. 6 pp. 149–158 originality section",
+      "access_limit": "Small opportunistic case study; chapter includes participants' expectations rather than systematic matched predictions of novelty or effects on abandoned questions. No underlying candidate details retained.",
+      "evidence_chain": "Houston doctoral examination study",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1900Z-S09",
+      "key": "doi:10.33422/ijhep.v3i1.98",
+      "url": "https://doi.org/10.33422/ijhep.v3i1.98",
+      "title": "Achieving a PhD degree: What examiner reports tell us about the doctoral examination process",
+      "type": "journal-article",
+      "reporter_role": "Deborah Chetcuti, Joseph Cacciottolo and Nicholas Vella, higher-education researchers",
+      "published": "2022",
+      "accessed": "2026-12-23",
+      "scope_read": "University repository PDF, methods and section 4.2.1, Figure 1",
+      "access_limit": "Single faculty, related reports of the same theses and possible overlap with the authors' broader cross-faculty analysis; comments do not establish the tacit judgments or candidates' own prior estimates.",
+      "evidence_chain": "Chetcuti Malta doctoral examination reports study",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T1900Z-O01",
+      "source_id": "S20261223T1900Z-S01",
+      "locator": "Methods, self-assessed measures, results Fig. 2 and discussion",
+      "evidence_kind": "survey and bibliometric comparison",
+      "observation": "Of 573 selected former doctoral researchers in Japan, 268 responded and 246 with publications were retained, linked to 564 papers. A citation-based originality measure correlated weakly with remembered theoretical originality (base r=.130 in the first year), but not significantly with methodological originality.",
+      "interpretation": "Different definitions of novelty need not agree even when applied to the same body of work.",
+      "limits": "Retrospective project-level self-assessment of papers from one broad field and citation behavior are not independent ground truth; authors remaining in academia only. The measure depends on subsequent literature, so cannot establish prospectively whether an unpursued question is new. Unlike the previously indexed 2021 word-embedding study, this used a later dissertation-focused survey, not its 2009–10 article survey; the common author and conceptual relation remain relevant.",
+      "context": "Former doctoral researchers; bibliometric research assessment",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "meta-research"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "survey",
+        "bibliometrics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O02",
+      "source_id": "S20261223T1900Z-S02",
+      "locator": "Methods, Table 2, discussion and questionnaire; accessible full article mirror",
+      "evidence_kind": "survey and retrospective classification",
+      "observation": "206 of 301 invited authors of highly cited papers responded; of 230 papers, authors classified 209. 87 were characterized by a new hypothesis and results with established methods; 29 by previously reported elements. Some respondents could not apply the scheme to their reviews. A referee's categorization of Dirk's own paper differed from a plausible alternative assessment that she described.",
+      "interpretation": "Naming precisely which part is new may clarify discussion without guaranteeing that people classify it the same way.",
+      "limits": "Selected highly cited publications, no independent matching of all author assessments to peer judgments, and no prospective abandonment data. Face validity only.",
+      "context": "Experienced authors and reviewers of scientific publications",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "meta-research"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "survey",
+        "classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O03",
+      "source_id": "S20261223T1900Z-S03",
+      "locator": "Author-hosted PDF, methods and coding, Table 1, discussion",
+      "evidence_kind": "interview and qualitative coding",
+      "observation": "Five multidisciplinary fellowship competitions yielded 81 interviews, 66 with 49 panelists. The analyzed accounts of originality included 217 generic descriptions; approaches accounted for 67, new topics 32, new theory 40, and different data 29. Relevant contrasts also included studying a neglected area and the perceived originality of the scholar's intellectual approach.",
+      "interpretation": "The same claim of originality can concern different qualities, not just absence of precedent. Originality is not necessarily the most important criterion.",
+      "limits": "Descriptions, not independent ratings of the same proposal or representative prevalence. Competition and disciplinary composition affect what was discussed; interview prompts and coding shape counts.",
+      "context": "Humanities, history and social-science fellowship evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "meta-research"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "interviews",
+        "qualitative coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O04",
+      "source_id": "S20261223T1900Z-S04",
+      "locator": "Author-posted accepted manuscript pp. 9–12, 14–20, experiments 1–3",
+      "evidence_kind": "controlled experiments",
+      "observation": "61 laboratory participants and online groups of 101 and 96 after exclusions generated and estimated the relative frequency of their own ideas. The three experiments found a tendency to judge ideas as more common than they were in the sample. Changes in performance and changes in stated judgments did not consistently track one another.",
+      "interpretation": "A person can think an idea is ordinary without that being true in the reference population, and relative ordering can survive absolute miscalibration.",
+      "limits": "Short divergent-thinking tasks; sample frequency is not scholarly novelty, usefulness or correctness; author manuscript not copy of record. No actual research decisions followed.",
+      "context": "Adult ideation experiments; comparison to authors' novelty appraisal",
+      "regions": [
+        "Israel",
+        "online"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "experimental"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "comparative assessment",
+        "experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O05",
+      "source_id": "S20261223T1900Z-S05",
+      "locator": "Full article copy, methods and Tables 1–5, discussion",
+      "evidence_kind": "controlled task comparison",
+      "observation": "94 participants consented and 91 were retained; paired tests compared a person's choice among their own six ideas to a different participant's choice. Main tables report 87. Two trained raters assessed creativity, originality, effectiveness and feasibility. Selection source showed no significant main effect on these dimensions; chosen ideas did not generally exceed the pool's mean creativity, though some own-idea choices favored feasibility and originality for one task.",
+      "interpretation": "An independent chooser need not be better than the originator; knowing an idea's origin may matter less than what is being selected for.",
+      "limits": "Two short problem scenarios, selection order counterbalanced but own versus peer task uses different problems; no equivalence claim or observed professional project outcomes.",
+      "context": "Adult problem-solving participants; creative selection",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "experimental"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "comparative assessment",
+        "experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O06",
+      "source_id": "S20261223T1900Z-S06",
+      "locator": "Institutional publisher PDF, Study 1 methods and Tables 2–3, Study 2 methods and results, limitations",
+      "evidence_kind": "experiment and organizational data",
+      "observation": "139 innovation students, PhD students and professors evaluated six published abstracts and were randomized to preliminary or final selection roles. Expertise increased the relationship between perceived novelty and selection; the final-role condition weakened it. In a separate nonrandom corporate setting, 1,156 submitted ideas from 475 employees showed a negative novelty-selection association at the final decision stage, not the initial stage; the expertise interaction there was only marginal.",
+      "interpretation": "Recognizing that an idea is new and choosing to pursue it are different intellectual and organizational decisions.",
+      "limits": "First study used wording distance from one prior review as a novelty proxy; already published items, not open questions. Second study cannot assess recognition, implementation or randomly compare roles; expertise proxy only for final-stage employees.",
+      "context": "Academic abstract appraisal and employee ideation",
+      "regions": [
+        "Denmark",
+        "Netherlands",
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "meta-research"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "comparative assessment",
+        "experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O07",
+      "source_id": "S20261223T1900Z-S07",
+      "locator": "Method, results Table 3 and discussion",
+      "evidence_kind": "repeated ratings",
+      "observation": "Separate groups of undergraduates rated 72 everyday designs twice one week apart: 84 for overall creativity, 24 for originality and 23 for practicality. In resampled panels, three raters gave mean absolute test-retest ICC .904 for originality versus .670 for overall creativity; the authors also report strong negative association between average originality and practicality for these particular designs.",
+      "interpretation": "An external reference judgment can be made repeatable under constrained conditions yet differ from a broader concept of creativity.",
+      "limits": "Nonexpert raters, controlled everyday objects with typical and atypical alternatives, repeated ratings of the same items. Reliability is not the accuracy of novelty relative to a scholarly field.",
+      "context": "Design and rating experiment",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "experimental"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "comparative assessment",
+        "experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O08",
+      "source_id": "S20261223T1900Z-S08",
+      "locator": "Public thesis, Ch. 4 sample, Ch. 6 pp. 149–158 originality section",
+      "evidence_kind": "observations and interviews",
+      "observation": "Across six institutions, the researcher observed ten vivas and interviewed 43 people. Chapter 6 drew on 41 interviewees including eight candidates. Candidates commonly emphasized originality more exclusively than examiners did. The author reports opposing uses of novelty and originality among experienced examiners and one candidate who read prior theses to understand the standard.",
+      "interpretation": "Existing completed work can calibrate expectations when general criteria are too vague; the meaning of originality itself can be ambiguous.",
+      "limits": "Small opportunistic case study; chapter includes participants' expectations rather than systematic matched predictions of novelty or effects on abandoned questions. No underlying candidate details retained.",
+      "context": "UK doctoral examination, supervisors, candidates and examiners",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "meta-research"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "interviews",
+        "qualitative coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1900Z-O09",
+      "source_id": "S20261223T1900Z-S09",
+      "locator": "University repository PDF, methods and section 4.2.1, Figure 1",
+      "evidence_kind": "document analysis",
+      "observation": "Researchers analyzed 50 examiner reports concerning 12 arts-faculty theses from 2017–18. They found significance more prominent than originality, which was sometimes asserted without reasons; 23 of the 34 examiners who commented on significance valued the development or extension of theory. University criteria distinguished originality from significance.",
+      "interpretation": "An examiner's endorsement does not necessarily reveal what they regard as new; significance can be more informative than novelty alone.",
+      "limits": "Single faculty, related reports of the same theses and possible overlap with the authors' broader cross-faculty analysis; comments do not establish the tacit judgments or candidates' own prior estimates.",
+      "context": "Humanities doctoral examination reports",
+      "regions": [
+        "Malta"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "meta-research"
+      ],
+      "activities": [
+        "originality appraisal",
+        "research question selection"
+      ],
+      "methods": [
+        "document analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "remaining uncertainty",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to venue-first exploration. Later, consider prospective diaries or documented changes of question after the researcher finds a direct precedent; compare continuation, revision and abandonment rather than inferring them from a novelty judgment."
+}
