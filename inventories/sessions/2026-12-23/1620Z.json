@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T1620Z",
+  "scheduled_for": "2026-12-23T16:20:00Z",
+  "recorded_at": "2026-12-23T16:22:33.478Z",
+  "note_path": "rounds/ongoing/2026-12-23/1620Z.md",
+  "status": "evidence",
+  "question": "Under what circumstances do researchers’ independently pursued artistic or cultural activities generate new scholarly questions, and when are they valuable without a research outcome?",
+  "queries": [
+    "scientists artistic avocations hobbies research scientific creativity Root Bernstein interview scientists arts no benefit",
+    "scientist artist outside research hobby scientific work intrinsic pleasure interview music painting researchers",
+    "scientists leisure activities research creativity study arts avocations critics Nobel correlation causation",
+    "Chia Jung Tsay pianist research question sight over sound musicians competition interview original research piano",
+    "scientist hobby unrelated to research no productivity justification academics hobby interview musician humanities researcher",
+    "researchers hobbies art science not all hobbies productivity scientist interview Nature art escape research",
+    "Tsay sight over sound judgment music performance 2013 replication Mehr Scannell Winner 2018 replication PNAS",
+    "Root Bernstein 1995 correlations avocations scientific style work habits professional impact discussion limitations interviews 40",
+    "scientist arts hobbies creative leisure researchers Isaac painting astronomy Fapesp interview"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory-wide check of 755 session question, title, observation and method texts",
+      "reason": "Two separate screens across all records returned zero matches for narrow avocation/cross-practice terms or specific author/study title variants; no read failures. Exact ten canonical keys absent at pinned head; reviewed related sessions above. This does not establish topical absence."
+    },
+    {
+      "candidate": "UCL report on Tsay",
+      "url": "https://msi.cs.ucl.ac.uk/news/how-arts-can-help-you-craft-successful-research-career",
+      "reason": "Direct page inaccessible; accessible firsthand interview and actual papers used instead."
+    },
+    {
+      "candidate": "Nature podcast about science/art career path",
+      "url": "https://www.nature.com/articles/d41586-023-03394-8",
+      "reason": "Not retained; distinct professional integration question, other examples outside current scope."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T1620Z-S01",
+      "key": "doi:10.1207/s15326934crj0802_2",
+      "url": "https://doi.org/10.1207/s15326934crj0802_2",
+      "title": "Correlations Between Avocations, Scientific Style, Work Habits, and Professional Impact of Scientists",
+      "type": "journal article",
+      "reporter_role": "Root-Bernstein, Bernstein and Garnier; reanalysts and follow-up survey authors",
+      "published": "1995",
+      "accessed": "2026-12-23",
+      "scope_read": "Methods pp.118–119; interview comparison pp.126–128; discussion pp.131–133 (public copy)",
+      "access_limit": "Small historical volunteer cohort; different-sized citation communities, many correlated variables, retrospective accounts and no assigned activity or causal test.",
+      "evidence_chain": "root-bernstein-avocations-program",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1620Z-S02",
+      "key": "doi:10.1891/1939-7054.1.2.51",
+      "url": "https://doi.org/10.1891/1939-7054.1.2.51",
+      "title": "Arts Foster Scientific Success: Avocations of Nobel, National Academy, Royal Society, and Sigma Xi Members",
+      "type": "journal article",
+      "reporter_role": "Root-Bernstein et al.; comparative biographical study authors",
+      "published": "2008",
+      "accessed": "2026-12-23",
+      "scope_read": "Methods, Figure 1 and Table 1, results and concluding discussion (public copy)",
+      "access_limit": "Only 10.3% of Sigma Xi members supplied hobby information; records differ in period, geography, genre and coverage; honors are not measures of question formation. Authors acknowledge lack of contemporaneous comparable control.",
+      "evidence_chain": "root-bernstein-avocations-program",
+      "related_ids": [
+        "S20261223T1620Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T1620Z-S03",
+      "key": "url:https://www.psychologicalscience.org/observer/talent-bias",
+      "url": "https://www.psychologicalscience.org/observer/talent-bias",
+      "title": "Back Page: The Talent Bias",
+      "type": "professional association interview",
+      "reporter_role": "Chia-Jung Tsay; psychologist and performing pianist",
+      "published": "2020-02-26",
+      "accessed": "2026-12-23",
+      "scope_read": "APS Observer interview questions on motivation, findings and performing; visible reader comment",
+      "access_limit": "Retrospective origin story; the interview does not establish that the general conclusions hold. One visible reader comment expresses agreement on a different finding and is not independent validation.",
+      "evidence_chain": "tsay-musical-judgment",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1620Z-S04",
+      "key": "doi:10.1073/pnas.1221454110",
+      "url": "https://doi.org/10.1073/pnas.1221454110",
+      "title": "Sight over sound in the judgment of music performance",
+      "type": "journal article",
+      "reporter_role": "Chia-Jung Tsay; investigator",
+      "published": "2013-09-03",
+      "accessed": "2026-12-23",
+      "scope_read": "PNAS author-hosted PDF methods, experiments 2–5, discussion",
+      "access_limit": "Selected brief excerpts from a bounded set of competitions; repeated stimulus sets; original judges' reasoning not directly measured. Public author copy consulted because PMC reader returned a challenge.",
+      "evidence_chain": "tsay-musical-judgment",
+      "related_ids": [
+        "S20261223T1620Z-S03"
+      ]
+    },
+    {
+      "id": "S20261223T1620Z-S05",
+      "key": "doi:10.1371/journal.pone.0202075",
+      "url": "https://doi.org/10.1371/journal.pone.0202075",
+      "title": "Sight-over-sound judgments of music performances are replicable effects with limited interpretability",
+      "type": "journal article",
+      "reporter_role": "Mehr, Scannell and Winner; independent replication team",
+      "published": "2018-09-05",
+      "accessed": "2026-12-23",
+      "scope_read": "PLOS ONE introduction, experiments 1–3, discussion",
+      "access_limit": "Short excerpt specificity, changing two factors simultaneously in experiment 2, and statistical distinction between superiority over chance and superiority over another condition. See later reanalysis.",
+      "evidence_chain": "mehr-scannell-winner-replication",
+      "related_ids": [
+        "S20261223T1620Z-S04"
+      ]
+    },
+    {
+      "id": "S20261223T1620Z-S06",
+      "key": "doi:10.1525/collabra.73641",
+      "url": "https://doi.org/10.1525/collabra.73641",
+      "title": "Sight vs. Sound Judgments of Music Performance Depend on Relative Performer Quality: Cross-cultural Evidence From Classical Piano and Tsugaru Shamisen Competitions",
+      "type": "registered report",
+      "reporter_role": "Chiba, Ozaki, Fujii, Savage; first author an experienced shamisen performer",
+      "published": "2023-05-22",
+      "accessed": "2026-12-23",
+      "scope_read": "Collabra introduction and reanalysis, methods, registered report planner, results Table 3",
+      "access_limit": "Reanalysis shares prior data and is not independent replication of that data; new data use chosen recordings, ranking as a proxy for quality, and only two traditions. Exploratory audiovisual sample differs from confirmatory sample due to a recording problem.",
+      "evidence_chain": "chiba-ozaki-shamisen-extension",
+      "related_ids": [
+        "S20261223T1620Z-S04",
+        "S20261223T1620Z-S05"
+      ]
+    },
+    {
+      "id": "S20261223T1620Z-S07",
+      "key": "url:https://artshumanities.berkeley.edu/node/816",
+      "url": "https://artshumanities.berkeley.edu/node/816",
+      "title": "Interview: From Biology to Medieval Musicology: Saagar Asnani on Embracing a Passion for the Humanities",
+      "type": "institutional interview",
+      "reporter_role": "Saagar Asnani; musicology graduate researcher",
+      "published": "2024-10-25",
+      "accessed": "2026-12-23",
+      "scope_read": "UC Berkeley Arts & Humanities interview on degree, interdisciplinary experience, hobbies and teaching",
+      "access_limit": "Single retrospective interview; teaching example is not evidence of a published research result or measured benefit.",
+      "evidence_chain": "asnani-musicology-interview",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1620Z-S08",
+      "key": "url:https://www.futureearthcoasts.org/fec-dialogue-with-academy-members-prof-shu-gao/",
+      "url": "https://www.futureearthcoasts.org/fec-dialogue-with-academy-members-prof-shu-gao/",
+      "title": "FEC Dialogue with Academy Members: Prof. Shu GAO",
+      "type": "professional community interview",
+      "reporter_role": "Shu Gao; marine geology professor and researcher",
+      "published": "unknown",
+      "accessed": "2026-12-23",
+      "scope_read": "Future Earth Coasts dialogue questions 6–7 on interests and available time",
+      "access_limit": "Single retrospective self-report; no measured time budget, comparative outcome, or verified publication date. Other subject-specific content not retained.",
+      "evidence_chain": "gao-leisure-interview",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1620Z-S09",
+      "key": "url:https://www.researchinformation.info/interview/passion-and-dedication/",
+      "url": "https://www.researchinformation.info/interview/passion-and-dedication/",
+      "title": "Passion and dedication",
+      "type": "professional interview",
+      "reporter_role": "Nature editor-in-chief Magdalena Skipper; former researcher, interview by Tim Gillett",
+      "published": "2019-11-15",
+      "accessed": "2026-12-23",
+      "scope_read": "Research Information interview background, role and final question on pastimes",
+      "access_limit": "Recollection and professional interview, not a population survey or evidence that pottery affected editorial decisions.",
+      "evidence_chain": "skipper-leisure-interview",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T1620Z-S10",
+      "key": "url:https://sciencemediahub.eu/article/2021/08/11/a-scientists-opinion-interview-with-henrik-junklewitz-about-art-and-ai/",
+      "url": "https://sciencemediahub.eu/article/2021/08/11/a-scientists-opinion-interview-with-henrik-junklewitz-about-art-and-ai/",
+      "title": "A scientist’s opinion: Interview with Henrik Junklewitz about Art and AI",
+      "type": "institutional interview",
+      "reporter_role": "Henrik Junklewitz; researcher and amateur musician",
+      "published": "2021-08-11",
+      "accessed": "2026-12-23",
+      "scope_read": "European Science-Media Hub interview opening question about art and scientific research",
+      "access_limit": "One conceptual and autobiographical answer; not a study of artistic practice or its impact. No subject-specific research details retained.",
+      "evidence_chain": "junklewitz-art-interview",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T1620Z-O01",
+      "source_id": "S20261223T1620Z-S01",
+      "locator": "Methods pp.118–119; interview comparison pp.126–128; discussion pp.131–133 (public copy)",
+      "evidence_kind": "measurement and reported experience",
+      "observation": "Reanalysis of four interview waves for a convenience cohort of 40 scientists between 1958 and 1978, supplemented by a questionnaire in 1988 to 38 surviving participants. Authors associate citation-based impact with some artistic pursuits and respondents' perceived connections among activities. Some lower-ranked researchers also pursued numerous activities and regarded them as separate from research.",
+      "interpretation": "Their integration hypothesis goes beyond number of hobbies. But a decision to maintain separateness can be valuable even without professional impact.",
+      "limits": "Small historical volunteer cohort; different-sized citation communities, many correlated variables, retrospective accounts and no assigned activity or causal test.",
+      "context": "Established scientific researchers; lifetime intellectual interests",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "longitudinal",
+        "mixed methods"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "longitudinal interviews",
+        "questionnaire",
+        "citation analysis"
+      ],
+      "frameworks_or_combinations": [
+        "networks of enterprise"
+      ],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O02",
+      "source_id": "S20261223T1620Z-S02",
+      "locator": "Methods, Figure 1 and Table 1, results and concluding discussion (public copy)",
+      "evidence_kind": "measurement",
+      "observation": "Authors coded evidence of active adult arts or crafts in biographies and obituaries: 510 laureates, 1,634 Royal Society biographies and 1,266 National Academy biographies, compared with 4,406 Sigma Xi respondents from 1936 and 4,250 US arts survey respondents from 1982. Mean recorded avocations were .94, .59, .56, .33 and .35 respectively. The earlier cohort paper is explicitly referenced.",
+      "interpretation": "A different data set from the same research program supports association, not proof that hobbies produced discovery.",
+      "limits": "Only 10.3% of Sigma Xi members supplied hobby information; records differ in period, geography, genre and coverage; honors are not measures of question formation. Authors acknowledge lack of contemporaneous comparable control.",
+      "context": "Historical scientific careers and leisure participation",
+      "regions": [
+        "International",
+        "United States",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "quantitative"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "biographical analysis",
+        "comparative secondary analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O03",
+      "source_id": "S20261223T1620Z-S03",
+      "locator": "APS Observer interview questions on motivation, findings and performing; visible reader comment",
+      "evidence_kind": "reported experience",
+      "observation": "Tsay recalls noticing evaluation differences as a competition pianist when the submitted recording format varied. She later tested the phenomenon in social-science research; another line concerned how evaluators perceive talent. She rehearsed scholarly talks as she would concerts and later discovered this was not routine among colleagues.",
+      "interpretation": "Practice generated questions because she was participating as a musician, not simply searching a distant literature for analogies.",
+      "limits": "Retrospective origin story; the interview does not establish that the general conclusions hold. One visible reader comment expresses agreement on a different finding and is not independent validation.",
+      "context": "Academic social science and professional music performance",
+      "regions": [
+        "United States",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "exploratory"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O04",
+      "source_id": "S20261223T1620Z-S04",
+      "locator": "PNAS author-hosted PDF methods, experiments 2–5, discussion",
+      "evidence_kind": "measurement",
+      "observation": "Seven experiments (1,164 participants in total) examined judgments of competition winners from recordings. In experiment 3, 46.4% of participants selecting from silent video identified the winner compared with 28.8% with sound and 35.4% with both, against a one-third chance level. The paper establishes actual research following the experience described in the later interview.",
+      "interpretation": "Experience prompted a testable question, but anticipating the judging panel's choice is not equivalent to establishing musical merit or how the original panel reasoned.",
+      "limits": "Selected brief excerpts from a bounded set of competitions; repeated stimulus sets; original judges' reasoning not directly measured. Public author copy consulted because PMC reader returned a challenge.",
+      "context": "Social psychology of musical performance judgments",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "evaluative"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "experiment",
+        "comparative evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O05",
+      "source_id": "S20261223T1620Z-S05",
+      "locator": "PLOS ONE introduction, experiments 1–3, discussion",
+      "evidence_kind": "measurement and contradictory evidence",
+      "observation": "Independent direct replication used nine of the ten initial recording sets (375 participants). Two conceptual extensions (300 and 150 participants) changed excerpts and comparisons. In the third experiment, with greater differences in ranking between performers, sound-only accuracy was 68.4%, compared with 45.2% for silent video. The second experiment simultaneously altered comparison and excerpts.",
+      "interpretation": "An investigation originating in meaningful experience can remain worth pursuing while its conclusion is narrowed or contradicted.",
+      "limits": "Short excerpt specificity, changing two factors simultaneously in experiment 2, and statistical distinction between superiority over chance and superiority over another condition. See later reanalysis.",
+      "context": "Experimental music judgment research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "evaluative"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "experiment",
+        "comparative evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O06",
+      "source_id": "S20261223T1620Z-S06",
+      "locator": "Collabra introduction and reanalysis, methods, registered report planner, results Table 3",
+      "evidence_kind": "measurement and contradictory evidence",
+      "observation": "Authors reanalysed the 2018 data, disagreeing with its second experiment's interpretation of relative performance versus chance. With 155 participants they then contrasted piano with shamisen competitions. Both showed an interaction with relative ranking; sight advantage was supported for closely ranked pianists, sound advantage for widely separated shamisen performers, and two corresponding contrasts were practically equivalent under their predeclared bounds.",
+      "interpretation": "A musician-investigator enabled a substantively different repertoire comparison. Existing findings can motivate new questions without being taken as invariant.",
+      "limits": "Reanalysis shares prior data and is not independent replication of that data; new data use chosen recordings, ranking as a proxy for quality, and only two traditions. Exploratory audiovisual sample differs from confirmatory sample due to a recording problem.",
+      "context": "Music cognition and expertise across performance traditions",
+      "regions": [
+        "Japan",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "evaluative"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "experiment",
+        "comparative evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O07",
+      "source_id": "S20261223T1620Z-S07",
+      "locator": "UC Berkeley Arts & Humanities interview on degree, interdisciplinary experience, hobbies and teaching",
+      "evidence_kind": "reported experience",
+      "observation": "Asnani describes combining interests in literature, languages and music into graduate research on medieval words and music. Playing viola remains a distinctly different activity from studying music and a way to disengage. Professional reading reduced pleasure reading; listening interests also motivated a comparative music course.",
+      "interpretation": "One person may connect some interests to scholarship and choose to keep another adjacent practice separate. The same subject is not the same intellectual activity.",
+      "limits": "Single retrospective interview; teaching example is not evidence of a published research result or measured benefit.",
+      "context": "Doctoral humanities research, music practice",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "exploratory"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O08",
+      "source_id": "S20261223T1620Z-S08",
+      "locator": "Future Earth Coasts dialogue questions 6–7 on interests and available time",
+      "evidence_kind": "reported experience",
+      "observation": "Gao recalls interests in literature, translation and music, and reports giving up many former hobbies under competing research, teaching, management and service responsibilities. Travel remains partly compatible with work trips, during which he can enjoy architecture and museums.",
+      "interpretation": "A research career can constrain an intellectual life rather than absorbing all independent interests. Integrated leisure is one compromise, not necessarily a route to new research.",
+      "limits": "Single retrospective self-report; no measured time budget, comparative outcome, or verified publication date. Other subject-specific content not retained.",
+      "context": "Established academic researcher, management and service roles",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "exploratory"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O09",
+      "source_id": "S20261223T1620Z-S09",
+      "locator": "Research Information interview background, role and final question on pastimes",
+      "evidence_kind": "reported experience",
+      "observation": "Skipper recalled that specialist research left little time to read about other scientific topics, which helped motivate a move into editing while remaining in the research community. She described deliberately switching off when travelling and gaining a different kind of satisfaction from pottery; no research application was asserted.",
+      "interpretation": "Breadth may matter enough to change a person's professional role, while a separate leisure activity remains valuable on its own.",
+      "limits": "Recollection and professional interview, not a population survey or evidence that pottery affected editorial decisions.",
+      "context": "Former researcher and research editor",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "exploratory"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T1620Z-O10",
+      "source_id": "S20261223T1620Z-S10",
+      "locator": "European Science-Media Hub interview opening question about art and scientific research",
+      "evidence_kind": "reported experience",
+      "observation": "Junklewitz distinguishes exploratory aspects of research from making art purely for enjoyment or craft. He describes making music in the latter spirit and would not apply that unconstrained approach to every part of research.",
+      "interpretation": "A researcher can recognize overlap between creativity in two practices without treating them as one activity or claiming work-related transfer.",
+      "limits": "One conceptual and autobiographical answer; not a study of artistic practice or its impact. No subject-specific research details retained.",
+      "context": "Researcher and amateur musician",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative",
+        "exploratory"
+      ],
+      "activities": [
+        "research question formation",
+        "intellectual leisure"
+      ],
+      "methods": [
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "remaining uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Investigate how researchers choose which independently interesting intellectual pursuits to keep private, transient, or nonprofessional even when recognized as potentially publishable; first check 23 Dec 01:00 and 11:10 and adjacent records. Continue venue-first discovery rather than making artistic pursuits a dominant thread."
+}
