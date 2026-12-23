@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T0230Z",
+  "scheduled_for": "2026-12-23T02:30:00Z",
+  "recorded_at": "2026-12-23T02:31:41.465Z",
+  "note_path": "rounds/ongoing/2026-12-23/0230Z.md",
+  "status": "evidence",
+  "question": "How do researchers turn unanswered or prospective questions into outputs that others can investigate, and how can we distinguish a published suggestion, a subsequent inquiry and a resolved question?",
+  "queries": [
+    "mapping scientific ignorance research questions unknowns research practice case scientific ignorance map nonknowledge research methods researchers",
+    "mapping ignorance research questions scientific research unknowns inventory unexplored uncertainty researchers methods case study nonmedical",
+    "research ignorance productive research unknowns taxonomy scientific ignorance Stuart Firestein practice evidence criticism",
+    "research gap statements future work extraction scientific papers empirical evaluation research gaps still open papers limitations nonmedical computer science scholarly knowledge",
+    "research gaps mapping future research directions extracting open research questions literature evaluation nonmedical scientific papers actual study",
+    "research gap identification from future work sections study authors statements research questions context limitations",
+    "\"future work\" statements scientific papers follow-up empirical study future research suggestions computer science actual follow up",
+    "research papers future work suggestions followed up bibliometric analysis open research questions future work statements",
+    "future research agenda papers follow-up empirical analysis research questions recommendations get addressed literature nonmedical",
+    "future work statements scientific articles Hu Wan future work statements future research directions empirical classification research papers",
+    "research future work sections research agenda statements empirical analysis rhetorical future work statements scientific papers open questions",
+    "future work statements research identification academic writing study authors future research recommendations empirical discourse analysis",
+    "\"Tracking the follow-up of work in progress papers\" full text Springer research",
+    "\"This study is not without its limitations\" acknowledging limitations recommending future research applied linguistics pdf author repository",
+    "\"Mining and Analyzing the Future Works in Scientific Articles\" pdf Hu Wan",
+    "\"Using a keyword extraction pipeline to understand concepts in future work sections\" pdf study author",
+    "\"Mapping the Afterlife of Future Work Statements\" future work paper follow up related research Hu Wan",
+    "\"Do future work sections have a purpose\" Teufel citation links entailment full paper",
+    "\"Do ‘future work’ sections have a purpose\" citation entailment scientometric questions"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory phrase screens",
+      "reason": "672 checked twice, zero relevant phrase matches and no failures; earlier inherited questions and priority-setting already present, so not an absence claim."
+    },
+    {
+      "candidate": "Montgomery 2023 limitations and future research discourse analysis",
+      "url": "https://doi.org/10.1016/j.jeap.2023.101291",
+      "reason": "Publisher preview and abstract available, full methods and results not accessible; retained as lead, not evidence."
+    },
+    {
+      "candidate": "Future work statements in usable security and privacy research",
+      "reason": "Not taken forward; selected general research-method studies outside that technical subject matter."
+    },
+    {
+      "candidate": "Ignorance-base examples",
+      "reason": "Not retained; present investigation concerns general scholarly questions and not specialized application domains."
+    },
+    {
+      "candidate": "2025 future research idea benchmark",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1704",
+      "reason": "Read methodological evaluation and limitations, not individual technical idea examples."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T0230Z-S01",
+      "key": "url:https://ceur-ws.org/Vol-1888/paper1.pdf",
+      "url": "https://ceur-ws.org/Vol-1888/paper1.pdf",
+      "title": "Do “Future Work” sections have a purpose? Citation links and entailment for global scientometric questions",
+      "type": "invited workshop paper",
+      "reporter_role": "Simone Teufel, computational linguistics and scholarly text researcher",
+      "published": "2017",
+      "accessed": "2026-12-23",
+      "scope_read": "Introduction, motivating question, example and proposed research directions",
+      "access_limit": "Invited conceptual paper explicitly does not answer its titular question empirically; examples illustrate possible matches, not a measured frequency or a validated system. It predates the later preprint S04.",
+      "evidence_chain": "teufel-future-work-purpose-2017",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0230Z-S02",
+      "key": "url:https://arxiv.org/abs/1507.02140",
+      "url": "https://arxiv.org/abs/1507.02140",
+      "title": "Mining and Analyzing the Future Works in Scientific Articles",
+      "type": "research preprint",
+      "reporter_role": "Yue Hu and Xiaojun Wan; computational linguistics researchers",
+      "published": "2015",
+      "accessed": "2026-12-23",
+      "scope_read": "Problem definition, corpus and evaluation pp. 6–13, system description and conclusion",
+      "access_limit": "Selected title-keyword corpus in one field, sentence unit and author-constructed evaluation, no independent researcher-use study. Public release and assessment of importance were stated plans, not checked as outcomes. Related literature cited in S04.",
+      "evidence_chain": "hu-wan-future-work-mining-2015",
+      "related_ids": [
+        "S20261223T0230Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T0230Z-S03",
+      "key": "doi:10.1007/s11192-017-2631-4",
+      "url": "https://doi.org/10.1007/s11192-017-2631-4",
+      "title": "Tracking the follow-up of work in progress papers",
+      "type": "journal article",
+      "reporter_role": "Omar Mubin, Mudassar Arsalan and Abdullah Al Mahmud; HCI and scientometrics researchers",
+      "published": "2018",
+      "accessed": "2026-12-23",
+      "scope_read": "Methods, results on self-citations and follow-up sub-sample, limitations",
+      "access_limit": "Four historical conference editions and manual Google Scholar data; sample of missing self-citations only, possible omissions. Author intent and reasons for not extending were not established. Unit is a preliminary paper rather than a particular future-work statement.",
+      "evidence_chain": "mubin-wip-followup-hci-2018",
+      "related_ids": []
+    },
+    {
+      "id": "S20261223T0230Z-S04",
+      "key": "url:https://arxiv.org/abs/2611.18847",
+      "url": "https://arxiv.org/abs/2611.18847",
+      "title": "Mapping the Afterlife of Future Work Statements in NLP Research",
+      "type": "research preprint",
+      "reporter_role": "Ioana-Roxana Boriceanu, Claudiu Creanga, Ana Sabina Uban and Liviu P. Dinu; computational linguistics researchers",
+      "published": "2026-11-13",
+      "accessed": "2026-12-23",
+      "scope_read": "Dataset construction, sections 5.1 and 5.6, discussion and limitations; no individual rankings or technical examples retained",
+      "access_limit": "Preprint, automatic extraction and judgment, selected validation sample not representative of the corpus, partial matches count as addressed; missing retrieved candidates treated as not addressed. Publication lags, text noise and possible author-name ambiguity; no proof of causal inspiration or final resolution.",
+      "evidence_chain": "boriceanu-nlp-future-work-afterlife-2026",
+      "related_ids": [
+        "S20261223T0230Z-S01",
+        "S20261223T0230Z-S02",
+        "S20261223T0230Z-S03"
+      ]
+    },
+    {
+      "id": "S20261223T0230Z-S05",
+      "key": "doi:10.18653/v1/2025.emnlp-main.1704",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-main.1704",
+      "title": "Can Large Language Models Unlock Novel Scientific Research Ideas?",
+      "type": "conference research paper",
+      "reporter_role": "Sandeep Kumar, Tirthankar Ghosal, Vinayak Goyal and Asif Ekbal; NLP researchers",
+      "published": "2025-11",
+      "accessed": "2026-12-23",
+      "scope_read": "Data construction, section 5.3 human evaluation, section 7 limitations and annotation appendix; generic methodology only",
+      "access_limit": "English papers from an accessible database that explicitly describe future directions, selected expert evaluation and model versions at time of study. No validation by actually performing suggested research, demonstrating novelty through a complete literature search or comparing adoption; no sensitive scientific examples or technical procedures included.",
+      "evidence_chain": "kumar-future-research-ideas-benchmark-2025",
+      "related_ids": [
+        "S20261223T0230Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T0230Z-O01",
+      "source_id": "S20261223T0230Z-S01",
+      "locator": "Introduction, motivating question, example and proposed research directions",
+      "evidence_kind": "reported experience and proposed explanation",
+      "observation": "The author reflects on writing and reading future-work sections, including occasionally suggesting work mechanically to satisfy convention. She contrasts that with concrete plans and a possible public exchange of ideas, and proposes matching earlier suggestions to later research claims to examine their actual fate.",
+      "interpretation": "A paper can communicate possible future inquiry without committing its authors to it. The communicative function of these statements is not identical to their eventual scientific use.",
+      "limits": "Invited conceptual paper explicitly does not answer its titular question empirically; examples illustrate possible matches, not a measured frequency or a validated system. It predates the later preprint S04.",
+      "context": "Scholarly communication and digital libraries",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological"
+      ],
+      "activities": [
+        "research communication",
+        "question formulation"
+      ],
+      "methods": [
+        "conceptual analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unresolved question",
+        "reported experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261223T0230Z-O02",
+      "source_id": "S20261223T0230Z-S02",
+      "locator": "Problem definition, corpus and evaluation pp. 6–13, system description and conclusion",
+      "evidence_kind": "empirical analysis and demonstrated prototype",
+      "observation": "The authors annotated future-work sentences from about 400 papers in four computational linguistics topic subsets, retaining 724 distinct annotated sentences. A rule-based extraction method achieved 85.6% precision and 94.7% recall on their evaluation; mixed conclusion and future-work wording caused misclassification. They built a searchable prototype and described public release and assessment of the importance of proposals as future work.",
+      "interpretation": "It is possible to make proposed questions more discoverable with ordinary text methods; however, extraction accuracy only supports finding a proposal, not determining its worth, feasibility or whether it remains unanswered.",
+      "limits": "Selected title-keyword corpus in one field, sentence unit and author-constructed evaluation, no independent researcher-use study. Public release and assessment of importance were stated plans, not checked as outcomes. Related literature cited in S04.",
+      "context": "Computational linguistics and research text retrieval",
+      "regions": [
+        "China",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "quantitative"
+      ],
+      "activities": [
+        "literature exploration",
+        "question extraction"
+      ],
+      "methods": [
+        "text annotation",
+        "retrieval evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "rule-based text extraction",
+        "search prototype"
+      ],
+      "signals": [
+        "existing prototype",
+        "methodological limitation"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0230Z-O03",
+      "source_id": "S20261223T0230Z-S03",
+      "locator": "Methods, results on self-citations and follow-up sub-sample, limitations",
+      "evidence_kind": "empirical analysis",
+      "observation": "The researchers manually tracked preliminary-work submissions from four 2010–11 HCI conference editions. Between about 43% and 49% across the editions had no self-citations. Roughly half of the self-citations were substantive extensions; examination of a selected no-self-citation sub-sample found some extensions despite no citation. They note that determining why a line did not continue would require author accounts.",
+      "interpretation": "An unfinished research contribution may have a continuation invisible to a citation-only search. Conversely, an apparent continuation can simply be a reference rather than a new investigation.",
+      "limits": "Four historical conference editions and manual Google Scholar data; sample of missing self-citations only, possible omissions. Author intent and reasons for not extending were not established. Unit is a preliminary paper rather than a particular future-work statement.",
+      "context": "Human-computer interaction conference research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metaresearch",
+        "quantitative"
+      ],
+      "activities": [
+        "tracking research continuation",
+        "literature analysis"
+      ],
+      "methods": [
+        "manual citation and content analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Google Scholar"
+      ],
+      "signals": [
+        "counterevidence",
+        "measurement limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0230Z-O04",
+      "source_id": "S20261223T0230Z-S04",
+      "locator": "Dataset construction, sections 5.1 and 5.6, discussion and limitations; no individual rankings or technical examples retained",
+      "evidence_kind": "empirical analysis and estimated association",
+      "observation": "The authors extracted 72,070 items from 23,113 papers spanning 1979–2025. Their citation and content-retrieval plus automated judgment procedure estimated 50% of items as pursued at least partly; a conservative sensitivity check was about 37%. On 200 deliberately balanced diagnostic items, two human annotators had only fair agreement (kappa 0.38). Most detected matches had no matched original author, although matching was based on names rather than full disambiguation.",
+      "interpretation": "Proposed directions can circulate beyond their originating teams, but matching a later paper to a question is a distinct, uncertain scholarly task. A later study may be an independent parallel investigation, not necessarily inspired by that statement.",
+      "limits": "Preprint, automatic extraction and judgment, selected validation sample not representative of the corpus, partial matches count as addressed; missing retrieved candidates treated as not addressed. Publication lags, text noise and possible author-name ambiguity; no proof of causal inspiration or final resolution.",
+      "context": "NLP scholarly communication and metaresearch",
+      "regions": [
+        "Romania",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metaresearch",
+        "quantitative"
+      ],
+      "activities": [
+        "identifying open questions",
+        "following up"
+      ],
+      "methods": [
+        "bibliographic and text analysis",
+        "human annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "automated retrieval and language-model judgment"
+      ],
+      "signals": [
+        "emerging research capability",
+        "uncertainty"
+      ],
+      "technology_maturity": "research preprint",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0230Z-O05",
+      "source_id": "S20261223T0230Z-S05",
+      "locator": "Data construction, section 5.3 human evaluation, section 7 limitations and annotation appendix; generic methodology only",
+      "evidence_kind": "empirical evaluation and proposed metric",
+      "observation": "The researchers constructed a five-domain benchmark from papers with explicit future-work text and separately evaluated 660 generated ideas from 66 computing papers using human assessments of relevance, novelty and feasibility. Their alignment measure rewards similarity to the authors' future-work statements; they explicitly acknowledge that new useful ideas absent from the source can score poorly and that the score does not measure practical feasibility or depth.",
+      "interpretation": "A published list of open questions provides a reference for evaluating idea generation but not a complete ground truth for what is worth pursuing. A new research capability must be distinguished from recovering an author's already stated suggestions.",
+      "limits": "English papers from an accessible database that explicitly describe future directions, selected expert evaluation and model versions at time of study. No validation by actually performing suggested research, demonstrating novelty through a complete literature search or comparing adoption; no sensitive scientific examples or technical procedures included.",
+      "context": "Evaluation of research-idea generation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "quantitative"
+      ],
+      "activities": [
+        "idea generation",
+        "research question evaluation"
+      ],
+      "methods": [
+        "benchmarking",
+        "expert evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "language models",
+        "author-proposed research ideas"
+      ],
+      "signals": [
+        "emerging research capability",
+        "counterevidence"
+      ],
+      "technology_maturity": "research benchmark",
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Explore other ways people communicate or formulate questions before there is a publication, while avoiding a prolonged focus on literature analysis. Next suitable venue-first session should start from a different domain."
+}
