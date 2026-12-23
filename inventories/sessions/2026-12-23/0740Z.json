@@ -1,0 +1,480 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261223T0740Z",
+  "scheduled_for": "2026-12-23T07:40:00Z",
+  "recorded_at": "2026-12-23T07:42:57.824Z",
+  "note_path": "rounds/ongoing/2026-12-23/0740Z.md",
+  "status": "evidence",
+  "question": "When can a summary across individual trajectories create a convincing research phenomenon that is absent from the individual processes it purports to explain, and what forms of averaging are still useful?",
+  "queries": [
+    "single case research design music education musical practice teaching single case experimental investigation student performance",
+    "single case experimental design classroom teaching individualized learning outcomes single subject educational research case studies music",
+    "personalized learning single case experimental design individual student different response educational practice counterexample limitations",
+    "individual learning curves group average artifact power law practice Rickard Heathcote Brown Mewhort individual trajectories",
+    "educational research average learning curve individual abrupt transitions aggregate data learning study power law",
+    "individual learning trajectories group average masks learning strategy Siegler microgenetic method individual variation counter evidence",
+    "Heathcote Brown Mewhort power law repealed 2000 pdf author learning curves 40 data sets",
+    "Haider Frensch 2002 why aggregated learning follows power law pdf individual learning",
+    "learning curves highly skilled chess players power law practice Gaschler PDF author",
+    "Blech Gaschler 2017 drawing task differentiate group average time course individual full text PDF",
+    "\"Averaging learning curves across and within participants\" Brown Heathcote pdf",
+    "Blech Gaschler Assessing Students Knowledge Learning Forgetting Curves Free Production Technique 2018 full text sample",
+    "\"Genuine power curves in forgetting\" individual subject forgetting functions pdf full text",
+    "single participant power law learning strategy specific Delaney Reder Staszewski Ritter 1998 pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "Howard, Learning curves in highly skilled chess players",
+      "url": "https://doi.org/10.1016/j.actpsy.2014.05.013",
+      "reason": "Primary abstract gives apparently contrasting results, but full article inaccessible; not counted. Gaschler et al. full text provides independent within-domain limits."
+    },
+    {
+      "candidate": "Delaney et al., strategy-specific improvement",
+      "url": "https://doi.org/10.1111/1467-9280.00001",
+      "reason": "University-hosted original inspected as background; previously published experiments and related reanalyses create overlap risk; not registered separately this slot."
+    },
+    {
+      "candidate": "How averaging individual curves transforms their shape (2023)",
+      "url": "https://doi.org/10.1016/j.jmp.2023.102816",
+      "reason": "Only abstract and highlights readable; earlier complete Murre and Chessa article read instead."
+    },
+    {
+      "candidate": "Single-case designs and classroom practice searches",
+      "reason": "Medical, disability-specific and member-only materials were not pursued; the question pivoted to general research methodology and ordinary learning activities."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261223T0740Z-S01",
+      "key": "doi:10.3758/bf03212979",
+      "url": "https://doi.org/10.3758/bf03212979",
+      "title": "The power law repealed: the case for an exponential law of practice",
+      "type": "journal article",
+      "reporter_role": "Andrew Heathcote, Scott Brown and D. J. K. Mewhort, experimental psychology researchers",
+      "published": "2000-06",
+      "accessed": "2026-12-23",
+      "scope_read": "University-hosted accepted paper, introduction, survey scope, individual significance tests, effects of aggregation and discussion",
+      "access_limit": "Reanalysis of selected speeded experimental tasks, not all forms of learning; model fit does not establish a causal mechanism or a universal learning function. Multiple series may belong to one person.",
+      "evidence_chain": "heathcote-learning-curve-reanalyses",
+      "related_ids": [
+        "S20261223T0740Z-S02"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S02",
+      "key": "doi:10.3758/bf03195493",
+      "url": "https://doi.org/10.3758/bf03195493",
+      "title": "Averaging learning curves across and within participants",
+      "type": "journal article",
+      "reporter_role": "Scott Brown and Andrew Heathcote, cognitive science researchers",
+      "published": "2003",
+      "accessed": "2026-12-23",
+      "scope_read": "Published PDF pp. 11–21 including reanalysis scope, figures 2 and 4, appendices and discussion",
+      "access_limit": "The 17 datasets are reused from the earlier study, not independent evidence. Findings concern specific model families and selected smoothing scales; brief real changes can still be obscured and no general guarantee applies.",
+      "evidence_chain": "heathcote-learning-curve-reanalyses",
+      "related_ids": [
+        "S20261223T0740Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S03",
+      "key": "doi:10.1037/0278-7393.28.2.392",
+      "url": "https://doi.org/10.1037/0278-7393.28.2.392",
+      "title": "Why Aggregated Learning Follows the Power Law of Practice When Individual Learning Does Not: Comment on Rickard (1997, 1999), Delaney et al. (1998), and Palmeri (1999)",
+      "type": "journal commentary with empirical analysis",
+      "reporter_role": "Hilde Haider and Peter A. Frensch, psychology researchers",
+      "published": "2002-03",
+      "accessed": "2026-12-23",
+      "scope_read": "University-hosted published PDF pp. 392–406; single-case evidence, reanalysis, additional studies and aggregation argument",
+      "access_limit": "Includes previously published experiments and new analyses; criterion for change can miss some cases and is not random assignment to strategy. Findings concern the studied simple tasks; no individual records retained.",
+      "evidence_chain": "haider-frensch-strategy-changes",
+      "related_ids": [
+        "S20261223T0740Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S04",
+      "key": "doi:10.3758/s13423-011-0076-y",
+      "url": "https://doi.org/10.3758/s13423-011-0076-y",
+      "title": "Power laws from individual differences in learning and forgetting: mathematical analyses",
+      "type": "journal article",
+      "reporter_role": "Jaap M. J. Murre and Antonio G. Chessa, mathematical psychology researchers",
+      "published": "2011-04-06",
+      "accessed": "2026-12-23",
+      "scope_read": "Publisher full article, assumptions, mathematical cases, small-sample simulations and discussion",
+      "access_limit": "Mathematical result under specified shapes, distributions and fixed other features; not empirical evidence about the prevalence of those shapes. Does not exclude genuine power functions or other mechanisms.",
+      "evidence_chain": "murre-chessa-aggregation-proof",
+      "related_ids": [
+        "S20261223T0740Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S05",
+      "key": "doi:10.3758/s13423-015-0811-x",
+      "url": "https://doi.org/10.3758/s13423-015-0811-x",
+      "title": "Piecewise power laws in individual learning curves",
+      "type": "journal article",
+      "reporter_role": "Yoni Donner and Joseph L. Hardy, cognitive-training researchers",
+      "published": "2015-02-25",
+      "accessed": "2026-12-23",
+      "scope_read": "Publisher full paper, data scope, model comparison, transition results and alternative explanations",
+      "access_limit": "Selected persistent users of a commercial platform and observational rather than assigned practice; noise removal and model assumptions matter. Authors discuss account sharing and forgetting; alternative segment models not exhaustively tested. No demographic or individual usage records retained, no claims about training efficacy.",
+      "evidence_chain": "donner-hardy-piecewise-learning-curves",
+      "related_ids": [
+        "S20261223T0740Z-S01",
+        "S20261223T0740Z-S03"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S06",
+      "key": "doi:10.3389/fpsyg.2014.00923",
+      "url": "https://doi.org/10.3389/fpsyg.2014.00923",
+      "title": "Playing off the curve – testing quantitative predictions of skill acquisition theories in development of chess performance",
+      "type": "journal article",
+      "reporter_role": "Robert Gaschler and colleagues, cognitive expertise researchers",
+      "published": "2014-08-22",
+      "accessed": "2026-12-23",
+      "scope_read": "Publisher article, archive selection, prediction methods, results and discussion",
+      "access_limit": "Selected people with long uninterrupted competitive participation, rating relative to opponents, not a direct measure of all practice or future capability. Retrospective grouping by early gains may induce regression effects. No individual player records or personal details retained.",
+      "evidence_chain": "gaschler-chess-development",
+      "related_ids": [
+        "S20261223T0740Z-S01"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S07",
+      "key": "doi:10.1177/1475725717700516",
+      "url": "https://doi.org/10.1177/1475725717700516",
+      "title": "Developing a Drawing Task to Differentiate Group Average Time Course vs. Dynamics in the Individual",
+      "type": "journal article",
+      "reporter_role": "Christine Blech and Robert Gaschler, psychology educators",
+      "published": "2017",
+      "accessed": "2026-12-23",
+      "scope_read": "Publisher article, methods/results of both experiments, discussion",
+      "access_limit": "Small selected student samples, task drawings are conceptual representations rather than subsequent analysis performance; some drawing differences exploratory and no durable learning established.",
+      "evidence_chain": "blech-gaschler-learning-curve-conceptions",
+      "related_ids": [
+        "S20261223T0740Z-S03",
+        "S20261223T0740Z-S06"
+      ]
+    },
+    {
+      "id": "S20261223T0740Z-S08",
+      "key": "doi:10.3758/bf03211316",
+      "url": "https://doi.org/10.3758/bf03211316",
+      "title": "Genuine power curves in forgetting: a quantitative analysis of individual subject forgetting functions",
+      "type": "journal article",
+      "reporter_role": "John T. Wixted and Ebbe B. Ebbesen, memory researchers",
+      "published": "1997-09",
+      "accessed": "2026-12-23",
+      "scope_read": "Publisher PDF pp. 731–735, individual recall analysis and discussion of competing fits",
+      "access_limit": "Small word-recall study and brief delays, comparison of limited curve families, no generalization to speeded practice or all memory, dataset already published in 1991. An observed shape does not establish a cognitive mechanism.",
+      "evidence_chain": "wixted-ebbesen-forgetting-reanalysis",
+      "related_ids": [
+        "S20261223T0740Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261223T0740Z-O01",
+      "source_id": "S20261223T0740Z-S01",
+      "locator": "University-hosted accepted paper, introduction, survey scope, individual significance tests, effects of aggregation and discussion",
+      "evidence_kind": "empirical analysis",
+      "observation": "The investigators fitted alternative descriptions to 7,910 learning series from 475 people across 40 datasets in 24 experiments. Exponential models had the better fit at dataset level for unaveraged data. Across individual series about 15–20% still favored power functions; the authors also report averaging biases and possible noise or mixed-strategy explanations for different fits.",
+      "interpretation": "The aggregated pattern became a benchmark that theories were expected to explain. Re-examining the underlying series changed the proposed explanation, not merely the precision of the average.",
+      "limits": "Reanalysis of selected speeded experimental tasks, not all forms of learning; model fit does not establish a causal mechanism or a universal learning function. Multiple series may belong to one person.",
+      "context": "skill-acquisition research; secondary analysis",
+      "regions": [
+        "Australia",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "explanatory"
+      ],
+      "activities": [
+        "reanalyse evidence",
+        "compare group and case trajectories"
+      ],
+      "methods": [
+        "model comparison",
+        "secondary data analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "aggregation artifact",
+        "theoretical challenge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0740Z-O02",
+      "source_id": "S20261223T0740Z-S02",
+      "locator": "Published PDF pp. 11–21 including reanalysis scope, figures 2 and 4, appendices and discussion",
+      "evidence_kind": "empirical and theoretical analysis",
+      "observation": "Reanalyzing 17 unaveraged datasets from the 2000 survey and conducting mathematical/simulation analyses, the authors found that arithmetic and geometric averaging across participants often distorted model comparisons. Smoothing within individual curves using short or long blocks produced much smaller distortions and did not reverse the preferred model in these datasets. They report cases where aggregation actually reduced noise and clarified fit.",
+      "interpretation": "The problem is not averaging per se: aggregation across changing individuals/items and smoothing within one trajectory answer different questions and have different assumptions.",
+      "limits": "The 17 datasets are reused from the earlier study, not independent evidence. Findings concern specific model families and selected smoothing scales; brief real changes can still be obscured and no general guarantee applies.",
+      "context": "research methods and quantitative psychology",
+      "regions": [
+        "Australia",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "methodological"
+      ],
+      "activities": [
+        "test aggregation choices",
+        "reduce noise"
+      ],
+      "methods": [
+        "secondary analysis",
+        "mathematical proof",
+        "simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "conditional safe aggregation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0740Z-O03",
+      "source_id": "S20261223T0740Z-S03",
+      "locator": "University-hosted published PDF pp. 392–406; single-case evidence, reanalysis, additional studies and aggregation argument",
+      "evidence_kind": "empirical analysis",
+      "observation": "The authors examined prior and new simple letter-task experiments. All six single-case series departed from a linear trend; in one reanalysis 18/45 did so and 17 of those 18 also showed errors consistent with a changed strategy in a modified task. In another experiment 14/30 showed a large improvement and transfer patterns differed. Mathematical and simulation work showed smooth aggregate curves can arise from discontinuous individual changes.",
+      "interpretation": "A discontinuity can prompt a follow-up that tests the mechanism rather than treating it as noise; the behavioral pattern alone is insufficient to identify the strategy.",
+      "limits": "Includes previously published experiments and new analyses; criterion for change can miss some cases and is not random assignment to strategy. Findings concern the studied simple tasks; no individual records retained.",
+      "context": "experimental psychology and cognitive skill acquisition",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "explanatory"
+      ],
+      "activities": [
+        "detect unusual change",
+        "test possible mechanism"
+      ],
+      "methods": [
+        "single-case analysis",
+        "transfer test",
+        "simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "strategy changes",
+        "alternative explanation",
+        "bounded inference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0740Z-O04",
+      "source_id": "S20261223T0740Z-S04",
+      "locator": "Publisher full article, assumptions, mathematical cases, small-sample simulations and discussion",
+      "evidence_kind": "mathematical analysis",
+      "observation": "Under explicitly assumed smooth exponential trajectories and differing learning-rate distributions, the authors show mathematically that average trajectories can approximate a different function. They simulated this with small numbers of hypothetical people and showed that different rate distributions can yield very similar curves. An identical-rate limiting case retains the original form.",
+      "interpretation": "Aggregation can introduce a convincing regularity even in noiseless data. A group curve cannot uniquely reveal a participant-level process without additional assumptions or evidence.",
+      "limits": "Mathematical result under specified shapes, distributions and fixed other features; not empirical evidence about the prevalence of those shapes. Does not exclude genuine power functions or other mechanisms.",
+      "context": "mathematical psychology; analysis of learning data",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "methodological"
+      ],
+      "activities": [
+        "derive conditions for plausible artifact",
+        "test competing explanations"
+      ],
+      "methods": [
+        "mathematical analysis",
+        "simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "nonidentifiability",
+        "conditional result"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0740Z-O05",
+      "source_id": "S20261223T0740Z-S05",
+      "locator": "Publisher full paper, data scope, model comparison, transition results and alternative explanations",
+      "evidence_kind": "empirical analysis",
+      "observation": "The authors analyzed 25,280 curves from 22,460 users who completed at least 500 exercises in one or more of four online tasks. A segmented description explained 90.74% of estimated non-noise variance versus 85.97% with a single power function. At 78% of fitted transitions performance initially decreased before later improvement; for more than 80% of transitions the fitted new segment surpassed the fitted old segment's extrapolation within 50 exercises.",
+      "interpretation": "A temporary decline may occur around a change in performance dynamics; research looking only for smooth improvement can miss such possibilities. A fitted transition is not direct observation of a changed strategy.",
+      "limits": "Selected persistent users of a commercial platform and observational rather than assigned practice; noise removal and model assumptions matter. Authors discuss account sharing and forgetting; alternative segment models not exhaustively tested. No demographic or individual usage records retained, no claims about training efficacy.",
+      "context": "commercial learning-data analysis",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "exploratory"
+      ],
+      "activities": [
+        "identify dynamics",
+        "test alternative fits"
+      ],
+      "methods": [
+        "longitudinal secondary analysis",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "existing training data"
+      ],
+      "signals": [
+        "algorithmic inference limits",
+        "different time scales"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0740Z-O06",
+      "source_id": "S20261223T0740Z-S06",
+      "locator": "Publisher article, archive selection, prediction methods, results and discussion",
+      "evidence_kind": "empirical analysis",
+      "observation": "Researchers examined 1,383 continuing tournament players with at least ten years of records; they compared early-years model fits to predictions of the later recorded performance. Exponential functions generally performed better than power functions on these comparisons, but the average trajectories of two of the three groups defined by early improvement did not show the predicted largest gains early in practice. Those with slower starts caught up partly in subsequent years.",
+      "interpretation": "Even the better-performing model is not necessarily a faithful account of all individual trajectories. A slow start need not imply no later learning.",
+      "limits": "Selected people with long uninterrupted competitive participation, rating relative to opponents, not a direct measure of all practice or future capability. Retrospective grouping by early gains may induce regression effects. No individual player records or personal details retained.",
+      "context": "expertise research; historical chess competition records",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "longitudinal"
+      ],
+      "activities": [
+        "test generality of learning models",
+        "compare prediction with fit"
+      ],
+      "methods": [
+        "archival secondary analysis",
+        "out-of-period prediction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "aggregate tournament records"
+      ],
+      "signals": [
+        "heterogeneous paths",
+        "sample selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261223T0740Z-O07",
+      "source_id": "S20261223T0740Z-S07",
+      "locator": "Publisher article, methods/results of both experiments, discussion",
+      "evidence_kind": "experimental result",
+      "observation": "Eighty of 83 psychology students completed counterbalanced drawing tasks for a hypothetical individual and a group average; merely drawing an individual curve first did not reliably improve the average curve. A second study of 36 different students compared a short analogy about falling leaves with no analogy. The analogy group drew less smooth individual curves (p=.047), but average-curve fit did not differ significantly (p=.221).",
+      "interpretation": "Research users may themselves mistake a textbook average for a typical individual path; an ordinary analogy offered tentative help while the first intuitive teaching intervention failed.",
+      "limits": "Small selected student samples, task drawings are conceptual representations rather than subsequent analysis performance; some drawing differences exploratory and no durable learning established.",
+      "context": "research methods education; statistical literacy",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "educational"
+      ],
+      "activities": [
+        "test understanding of analytic distinction",
+        "develop assessment task"
+      ],
+      "methods": [
+        "drawing task",
+        "controlled comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "paper and pencil",
+        "analogy"
+      ],
+      "signals": [
+        "methodological misconception",
+        "partial negative result"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261223T0740Z-O08",
+      "source_id": "S20261223T0740Z-S08",
+      "locator": "Publisher PDF pp. 731–735, individual recall analysis and discussion of competing fits",
+      "evidence_kind": "empirical analysis",
+      "observation": "In a reanalysis of an earlier eight-participant word-recall experiment, they compared 16 individual condition curves. Power functions fit 11 better than exponential functions; four of the remaining five were better described by a straight line. The one earlier recognition experiment used between-subject retention intervals, so individual curves could not be estimated there. Aggregate fit also remained favorable for power functions after geometric averaging.",
+      "interpretation": "A tempting methodological criticism must itself be tested: not all smooth aggregate curves are artifacts, and the original design can make the relevant individual question answerable or unanswerable.",
+      "limits": "Small word-recall study and brief delays, comparison of limited curve families, no generalization to speeded practice or all memory, dataset already published in 1991. An observed shape does not establish a cognitive mechanism.",
+      "context": "experimental memory research; secondary reanalysis",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "methodological"
+      ],
+      "activities": [
+        "test alternative averaging explanation"
+      ],
+      "methods": [
+        "within-person repeated measures",
+        "reanalysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "design constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Move away from learning, representation and curve-fitting. For a different phenomenon consider how researchers decide whom to ask for a different account of a problem when stakeholders are not commensurable, or a wholly unrelated ordinary practice in the next session."
+}
