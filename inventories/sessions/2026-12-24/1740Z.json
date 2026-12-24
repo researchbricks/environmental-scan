@@ -1,0 +1,1586 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261224T1740Z",
+  "scheduled_for": "2026-12-24T17:40:00Z",
+  "recorded_at": "2026-12-24T17:45:37.026Z",
+  "note_path": "rounds/ongoing/2026-12-24/1740Z.md",
+  "status": "evidence",
+  "question": "How do researchers, data stewards and contributors determine which precision or access a research question actually requires, and when do protected substitutes, withholding or analysis without transferring records preserve or change the inquiry?",
+  "queries": [
+    "research geographic spatial resolution data aggregation privacy scientific utility research health geographic masking census ecological inference data minimization",
+    "research data minimization privacy coarse demographic categories research equity statistical analysis measurement granularity research",
+    "differential privacy census redistricting scientific research data utility rural populations 2020 empirical evaluation",
+    "research statistical disclosure control geography aggregation data precision researchers privacy utility",
+    "iNaturalist geoprivacy obscured observations researchers scientific utility data quality conservation study",
+    "GBIF sensitive species data generalization research utility biodiversity occurrence scientific analysis spatial resolution",
+    "aggregated mobile phone data mobility research spatial resolution privacy utility empirical study",
+    "privacy preserving research data collection coarse demographic categories participant survey privacy research data minimization",
+    "site:forum.inaturalist.org obscured data research analysis coordinates research grade data geoprivacy researcher",
+    "site:github.com GBIF obscured coordinates dataGeneralizations scientific researchers issue",
+    "geospatial privacy data utility privacy preserving research aggregating mobile phone data spatial scale scientific paper comparison",
+    "2020 census post differential privacy final data accuracy study 2024 2025 rural counts comparison noise scientific",
+    "site:forum.inaturalist.org/t/ obscured data research species distribution geoprivacy researcher",
+    "site:forum.inaturalist.org/t/ obscured observations research data analysis researcher",
+    "site:github.com MRG Skøien multiresolution grids statistical confidentiality R package",
+    "site:forum.inaturalist.org/t/ geoprivacy obscured research project researchers",
+    "DataSHIELD researchers pooled federated analysis practical experience limitations use case statistical results comparison individual data meta analysis",
+    "federated research data analysis DataSHIELD user experiences researcher interviews limitations harmonization pooling",
+    "privacy protective research study collect only derived features sensor data raw audio not collected field research privacy scientific utility",
+    "research demographic data not collected assessment representation study absence subgroup analysis systematic review"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier deliberate non-collection",
+      "reason": "2026-12-24 05:30; direct overlap, did not repeat recording/refusal literature."
+    },
+    {
+      "candidate": "Earlier nonparticipation and contextual consent",
+      "reason": "2026-12-24 16:00; distinguished consent refusal from transformation/metadata."
+    },
+    {
+      "candidate": "Earlier list experiments",
+      "reason": "2026-12-22 06:00; excluded indirect questioning to distinguish disclosure-limited data access from survey response techniques."
+    },
+    {
+      "candidate": "Geoprivacy in Neighbourhoods and Health Research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9648061/",
+      "reason": "Direct open returned browser challenge; excluded."
+    },
+    {
+      "candidate": "Well-intentioned initiatives hinder understanding biodiversity conservation",
+      "url": "https://www.sciencedirect.com/science/article/pii/S000632072300143X",
+      "reason": "Publisher full article unavailable; not registered as separate evidence in this pass."
+    },
+    {
+      "candidate": "DataSHIELD classifier comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38348453/",
+      "reason": "Full access blocked, only search snippet; held for future verification."
+    },
+    {
+      "candidate": "Petti and Flaxman early disclosure analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7216402/",
+      "reason": "Earlier test version with reservations; prioritized final-method comparisons."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261224T1740Z-S01",
+      "key": "doi:10.1007/s40980-023-00121-9",
+      "url": "https://doi.org/10.1007/s40980-023-00121-9",
+      "title": "Linking Individuals to Areas: Protecting Confidentiality While Preserving Research Utility",
+      "type": "journal article",
+      "reporter_role": "spatial demography researchers",
+      "published": "2023",
+      "accessed": "2026-12-24",
+      "scope_read": "Abstract, introduction and study design",
+      "access_limit": "Synthetic records and particular area/outcome relationships; preservation of associations is not a universal privacy guarantee.",
+      "evidence_chain": "S20261224T1740Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T1740Z-S02",
+      "key": "doi:10.1007/s10109-025-00472-5",
+      "url": "https://doi.org/10.1007/s10109-025-00472-5",
+      "title": "A flexible approach for statistical disclosure control in geospatial data",
+      "type": "journal article",
+      "reporter_role": "Skøien and colleagues, geospatial statistics researchers",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "scope_read": "Abstract and introduction",
+      "access_limit": "Synthetic example; actual agricultural deployment, privacy audit and user outcomes not demonstrated in consulted sections.",
+      "evidence_chain": "S20261224T1740Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T1740Z-S03",
+      "key": "doi:10.1186/s12942-026-00460-y",
+      "url": "https://doi.org/10.1186/s12942-026-00460-y",
+      "title": "Ethical guidelines for geoprivacy: a framework for researchers and ethics committees",
+      "type": "journal article",
+      "reporter_role": "Malekzadeh, Kestens and Blanford, geographic health research researchers",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Full article indexed; framework and tiered sharing sections",
+      "access_limit": "Framework guidance, not evidence that a specific tier design improves participation or findings; not legal advice.",
+      "evidence_chain": "S20261224T1740Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T1740Z-S04",
+      "key": "url:https://uwaterloo.ca/research-ethics/research-human-participants/human-research-guidelines-policies-and-resources/guidelines-collecting-demographic-information-study",
+      "url": "https://uwaterloo.ca/research-ethics/research-human-participants/human-research-guidelines-policies-and-resources/guidelines-collecting-demographic-information-study",
+      "title": "Guidelines for collecting demographic information from study participants",
+      "type": "institutional guidance",
+      "reporter_role": "University of Waterloo research ethics office",
+      "published": "undated",
+      "accessed": "2026-12-24",
+      "scope_read": "Purpose, three principles and collection tips",
+      "access_limit": "Institutional guidance, no outcome comparison or general legal conclusion.",
+      "evidence_chain": "S20261224T1740Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T1740Z-S05",
+      "key": "url:https://www.fsd.tuni.fi/en/services/data-management-guidelines/anonymisation-and-identifiers/",
+      "url": "https://www.fsd.tuni.fi/en/services/data-management-guidelines/anonymisation-and-identifiers/",
+      "title": "Anonymisation and Personal Data",
+      "type": "archive guidance",
+      "reporter_role": "Finnish Social Science Data Archive",
+      "published": "undated",
+      "accessed": "2026-12-24",
+      "scope_read": "Data collection planning, anonymisation plans and sampling section",
+      "access_limit": "Guidance rather than observed anonymisation success; suitability depends on question and sample.",
+      "evidence_chain": "S20261224T1740Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T1740Z-S06",
+      "key": "url:https://uksa.statisticsauthority.gov.uk/publications/ethical-considerations-related-to-the-inclusivity-of-data-for-research-and-statistics/pages/3/",
+      "url": "https://uksa.statisticsauthority.gov.uk/publications/ethical-considerations-related-to-the-inclusivity-of-data-for-research-and-statistics/pages/3/",
+      "title": "Ethical considerations related to the inclusivity of data for research and statistics",
+      "type": "statistical agency guidance",
+      "reporter_role": "UK Statistics Authority",
+      "published": "2022",
+      "accessed": "2026-12-24",
+      "scope_read": "Analysis, publication and administrative data section",
+      "access_limit": "Recommendations, not a measured improvement for every dataset; pooling years may hide change.",
+      "evidence_chain": "S20261224T1740Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T1740Z-S07",
+      "key": "url:https://hdsr.mitpress.mit.edu/pub/dgg03vo6/release/6",
+      "url": "https://hdsr.mitpress.mit.edu/pub/dgg03vo6/release/6",
+      "title": "Implementing Differential Privacy: Seven Lessons From the 2020 United States Census",
+      "type": "journal article",
+      "reporter_role": "Michael Hawes, Census Bureau official",
+      "published": "2020",
+      "accessed": "2026-12-24",
+      "scope_read": "Lessons 2–4 and conclusion",
+      "access_limit": "Author is implementing agency; early test not final production results.",
+      "evidence_chain": "S20261224T1740Z-C07",
+      "related_ids": [
+        "S20261224T1740Z-S08",
+        "S20261224T1740Z-S09",
+        "S20261224T1740Z-S10",
+        "S20261224T1740Z-S11",
+        "S20261224T1740Z-S12",
+        "S20261224T1740Z-S13"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S08",
+      "key": "url:https://hdsr.mitpress.mit.edu/pub/7evz361i/release/1",
+      "url": "https://hdsr.mitpress.mit.edu/pub/7evz361i/release/1",
+      "title": "The 2020 Census Disclosure Avoidance System TopDown Algorithm",
+      "type": "journal article",
+      "reporter_role": "Census Bureau algorithm development team",
+      "published": "2022",
+      "accessed": "2026-12-24",
+      "scope_read": "Utility goals and experimental tuning section",
+      "access_limit": "The utility targets are design criteria, not evidence all downstream analyses remain accurate; same agency project as Hawes.",
+      "evidence_chain": "S20261224T1740Z-C07",
+      "related_ids": [
+        "S20261224T1740Z-S07",
+        "S20261224T1740Z-S12"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S09",
+      "key": "url:https://imai.fas.harvard.edu/research/das/",
+      "url": "https://imai.fas.harvard.edu/research/das/",
+      "title": "The use of differential privacy for census data and its impact on redistricting: The case of the 2020 U.S. Census",
+      "type": "journal article author page",
+      "reporter_role": "Kenny, Kuriwaki, McCartan, Rosenman, Simko and Imai, political science researchers",
+      "published": "2021",
+      "accessed": "2026-12-24",
+      "scope_read": "Author abstract and indexed journal methods; publisher full text blocked",
+      "access_limit": "Earlier demonstration release and method; not evaluation of final 2020 counts.",
+      "evidence_chain": "S20261224T1740Z-C08",
+      "related_ids": [
+        "S20261224T1740Z-S12",
+        "S20261224T1740Z-S10"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S10",
+      "key": "doi:10.1162/99608f92.22fd8a0e",
+      "url": "https://doi.org/10.1162/99608f92.22fd8a0e",
+      "title": "Private Numbers in Public Policy: Census, Differential Privacy, and Redistricting",
+      "type": "journal article",
+      "reporter_role": "Cohen, Duchin, Matthews and Suwal, mathematics and computer science researchers",
+      "published": "2022",
+      "accessed": "2026-12-24",
+      "scope_read": "Abstract, introduction and findings overview",
+      "access_limit": "Nine localities and selected tests; does not demonstrate all rural or subgroup statistics are accurate.",
+      "evidence_chain": "S20261224T1740Z-C09",
+      "related_ids": [
+        "S20261224T1740Z-S09",
+        "S20261224T1740Z-S12"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S11",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC11105149/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11105149/",
+      "title": "The 2020 US Census Differential Privacy Method Introduces Disproportionate Discrepancies for Rural and Non-White Populations",
+      "type": "journal article",
+      "reporter_role": "population researchers",
+      "published": "2022",
+      "accessed": "2026-12-24",
+      "scope_read": "Indexed abstract and introduction; direct full text blocked",
+      "access_limit": "Prior disclosure-protected data serve as comparison, not confidential enumerations; changes in 2020 inferred, not directly observed.",
+      "evidence_chain": "S20261224T1740Z-C10",
+      "related_ids": [
+        "S20261224T1740Z-S12"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S12",
+      "key": "url:https://imai.sites.fas.harvard.edu/research/daseval/",
+      "url": "https://imai.sites.fas.harvard.edu/research/daseval/",
+      "title": "Evaluating Bias and Noise Induced by the U.S. Census Bureau's Privacy Protection Methods",
+      "type": "journal article author page",
+      "reporter_role": "Kenny, McCartan, Kuriwaki, Simko and Imai",
+      "published": "2024",
+      "accessed": "2026-12-24",
+      "scope_read": "Author abstract and indexed journal results",
+      "access_limit": "Estimation design, not direct access to private census truth; related to 2021 research group, not independent confirmation.",
+      "evidence_chain": "S20261224T1740Z-C08",
+      "related_ids": [
+        "S20261224T1740Z-S09",
+        "S20261224T1740Z-S11"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S13",
+      "key": "url:https://www.nationalacademies.org/read/27150/chapter/18",
+      "url": "https://www.nationalacademies.org/read/27150/chapter/18",
+      "title": "Assessing the 2020 Census: Final Report",
+      "type": "expert committee report",
+      "reporter_role": "National Academies census assessment committee",
+      "published": "2023",
+      "accessed": "2026-12-24",
+      "scope_read": "Appendix A conclusions 11.2–11.5 and recommendations",
+      "access_limit": "Committee assessment and recommendations; not an independent experiment; some later evaluations postdate this report.",
+      "evidence_chain": "S20261224T1740Z-C11",
+      "related_ids": [
+        "S20261224T1740Z-S07",
+        "S20261224T1740Z-S09",
+        "S20261224T1740Z-S12"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S14",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/41191500/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41191500/",
+      "title": "The 2020 US Decennial Census is more private than you (might) think",
+      "type": "journal article",
+      "reporter_role": "differential privacy researchers",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "scope_read": "Indexed abstract and full-text results excerpts",
+      "access_limit": "Model-specific counterfactual, not a production release or guarantee for every joint query.",
+      "evidence_chain": "S20261224T1740Z-C12",
+      "related_ids": [
+        "S20261224T1740Z-S12"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S15",
+      "key": "doi:10.35035/doc-yr9g-nx02",
+      "url": "https://doi.org/10.35035/doc-yr9g-nx02",
+      "title": "Sensitive species data generalization: Exploring risks, benefits and best practices",
+      "type": "research report",
+      "reporter_role": "Astorga, Rodrigues and Waller, GBIF Secretariat",
+      "published": "2024",
+      "accessed": "2026-12-24",
+      "scope_read": "Executive summary and generalization analysis",
+      "access_limit": "Dataset-level analysis and selected examples; no covert locations accessed; not a recommendation to expose sensitive records.",
+      "evidence_chain": "S20261224T1740Z-C13",
+      "related_ids": [
+        "S20261224T1740Z-S16",
+        "S20261224T1740Z-S17",
+        "S20261224T1740Z-S18"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S16",
+      "key": "url:https://docs.gbif.org/guide-publishing-survey-data/en/",
+      "url": "https://docs.gbif.org/guide-publishing-survey-data/en/",
+      "title": "Guide for publishing biological survey and monitoring data to GBIF",
+      "type": "technical guidance",
+      "reporter_role": "GBIF guide authors",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Section 5.5.7",
+      "access_limit": "Standard and example, not measured compliance; same GBIF stewardship ecosystem as report.",
+      "evidence_chain": "S20261224T1740Z-C13",
+      "related_ids": [
+        "S20261224T1740Z-S15"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S17",
+      "key": "doi:10.1093/biosci/biag135",
+      "url": "https://doi.org/10.1093/biosci/biag135",
+      "title": "Guidelines and best practices for the scientific use of global iNaturalist data",
+      "type": "journal article",
+      "reporter_role": "Callaghan and colleagues, conservation and platform researchers",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Data privacy and uneven sampling sections",
+      "access_limit": "Guidance paper, no universal resolution threshold or proof of effect; includes platform-affiliated authors.",
+      "evidence_chain": "S20261224T1740Z-C14",
+      "related_ids": [
+        "S20261224T1740Z-S18",
+        "S20261224T1740Z-S19"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S18",
+      "key": "doi:10.1111/cobi.70050",
+      "url": "https://doi.org/10.1111/cobi.70050",
+      "title": "Impact of obscured data on species distribution models",
+      "type": "journal article",
+      "reporter_role": "conservation researchers",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "scope_read": "Indexed publisher and PubMed abstract; full article inaccessible",
+      "access_limit": "Only reported sample and models; no protected records viewed or retained, full methods not independently read.",
+      "evidence_chain": "S20261224T1740Z-C15",
+      "related_ids": [
+        "S20261224T1740Z-S17",
+        "S20261224T1740Z-S15"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S19",
+      "key": "url:https://forum.inaturalist.org/t/do-private-observations-impact-observations-utility-for-research/62733",
+      "url": "https://forum.inaturalist.org/t/do-private-observations-impact-observations-utility-for-research/62733",
+      "title": "Do Private observations impact observation's utility for research?",
+      "type": "community forum",
+      "reporter_role": "iNaturalist observers and researchers",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "scope_read": "Opening post and replies on page 1, indexed page 2",
+      "access_limit": "Self-reports and discussion, no verification of specific records or access; no user IDs retained.",
+      "evidence_chain": "S20261224T1740Z-C16",
+      "related_ids": [
+        "S20261224T1740Z-S15",
+        "S20261224T1740Z-S17"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S20",
+      "key": "url:https://forum.inaturalist.org/t/obscured-data-request/84646",
+      "url": "https://forum.inaturalist.org/t/obscured-data-request/84646",
+      "title": "Obscured Data Request",
+      "type": "community forum",
+      "reporter_role": "iNaturalist user seeking research data, community responders and staff account",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "August thread, replies through post 10",
+      "access_limit": "Reported thread only, no verification of subsequent approval, no requests sent or sensitive details retained.",
+      "evidence_chain": "S20261224T1740Z-C17",
+      "related_ids": [
+        "S20261224T1740Z-S19"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S21",
+      "key": "url:https://forum.inaturalist.org/t/bug-with-exporting-data-from-a-project/17001",
+      "url": "https://forum.inaturalist.org/t/bug-with-exporting-data-from-a-project/17001",
+      "title": "Bug with exporting data from a project",
+      "type": "community forum",
+      "reporter_role": "spatial research practitioner and forum respondent",
+      "published": "2020",
+      "accessed": "2026-12-24",
+      "scope_read": "Initial post and replies",
+      "access_limit": "Explanation not independently reproduced; no coordinates, project details or account names retained.",
+      "evidence_chain": "S20261224T1740Z-C18",
+      "related_ids": [
+        "S20261224T1740Z-S19",
+        "S20261224T1740Z-S20"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S22",
+      "key": "url:https://forum.inaturalist.org/t/confusion-on-taxon-geoprivacy-and-downloaded-lat-and-long/80981",
+      "url": "https://forum.inaturalist.org/t/confusion-on-taxon-geoprivacy-and-downloaded-lat-and-long/80981",
+      "title": "Confusion on taxon geoprivacy and downloaded lat and long",
+      "type": "community forum",
+      "reporter_role": "project coordinator/user and respondent",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Opening post and thread overview",
+      "access_limit": "No data export, identification or subsequent authorization verified; no details of species or locality retained.",
+      "evidence_chain": "S20261224T1740Z-C19",
+      "related_ids": [
+        "S20261224T1740Z-S19",
+        "S20261224T1740Z-S21"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S23",
+      "key": "url:https://forum.inaturalist.org/t/does-obscuring-your-location-affect-the-chances-of-getting-research-grade-ids/59899",
+      "url": "https://forum.inaturalist.org/t/does-obscuring-your-location-affect-the-chances-of-getting-research-grade-ids/59899",
+      "title": "Does obscuring your location affect the chances of getting research-grade IDs?",
+      "type": "community forum",
+      "reporter_role": "observers and volunteer identifiers",
+      "published": "2024–2025",
+      "accessed": "2026-12-24",
+      "scope_read": "Opening post and subsequent replies",
+      "access_limit": "Self-reports, no measured identification rate or underlying sensitive records retained.",
+      "evidence_chain": "S20261224T1740Z-C20",
+      "related_ids": [
+        "S20261224T1740Z-S19",
+        "S20261224T1740Z-S22"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S24",
+      "key": "url:https://forum.inaturalist.org/t/still-no-way-to-search-filter-our-own-observations-by-place-if-obscured/74553",
+      "url": "https://forum.inaturalist.org/t/still-no-way-to-search-filter-our-own-observations-by-place-if-obscured/74553",
+      "title": "Still no way to search/filter our own observations by place if obscured?",
+      "type": "community forum",
+      "reporter_role": "iNaturalist observer and community contributors",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Replies about personal collection organization",
+      "access_limit": "No independent application test; workaround adoption and success not established, no account identifiers or location details retained.",
+      "evidence_chain": "S20261224T1740Z-C21",
+      "related_ids": [
+        "S20261224T1740Z-S25",
+        "S20261224T1740Z-S26",
+        "S20261224T1740Z-S27",
+        "S20261224T1740Z-S28"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S25",
+      "key": "url:https://academic.oup.com/ije/article/43/6/1929/707730",
+      "url": "https://academic.oup.com/ije/article/43/6/1929/707730",
+      "title": "DataSHIELD: taking the analysis to the data, not the data to the analysis",
+      "type": "journal article",
+      "reporter_role": "Gaye and colleagues, DataSHIELD developers and epidemiology researchers",
+      "published": "2014",
+      "accessed": "2026-12-24",
+      "scope_read": "Implementation, application and introduction",
+      "access_limit": "Team-developed system; reported deployment, not proof of universal equivalence or privacy; no patient records used here.",
+      "evidence_chain": "S20261224T1740Z-C22",
+      "related_ids": [
+        "S20261224T1740Z-S24",
+        "S20261224T1740Z-S26"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S26",
+      "key": "doi:10.1371/journal.pone.0312697",
+      "url": "https://doi.org/10.1371/journal.pone.0312697",
+      "title": "Capability and accuracy of usual statistical analyses in a real-world setting using a federated approach",
+      "type": "journal article",
+      "reporter_role": "researchers evaluating DataSHIELD with retrospective study-derived data",
+      "published": "2024",
+      "accessed": "2026-12-24",
+      "scope_read": "Abstract, material, conclusions and limitations",
+      "access_limit": "Simulated site split with harmonized structure; not real governance deployment across three independent systems; no clinical advice.",
+      "evidence_chain": "S20261224T1740Z-C23",
+      "related_ids": [
+        "S20261224T1740Z-S24",
+        "S20261224T1740Z-S25"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S27",
+      "key": "url:https://pure.amsterdamumc.nl/ws/files/177577143/Implementing-federated-analysis-using-datashield-in-the-dream-to-treat-atopic-dermatitis-registries-collaboration.pdf",
+      "url": "https://pure.amsterdamumc.nl/ws/files/177577143/Implementing-federated-analysis-using-datashield-in-the-dream-to-treat-atopic-dermatitis-registries-collaboration.pdf",
+      "title": "Implementing Federated Analysis Using DataSHIELD in the DREAM TO TREAT Atopic Dermatitis Registries Collaboration",
+      "type": "journal article",
+      "reporter_role": "Krogh and colleagues, registry and IT collaboration",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Abstract and discussion, accepted online 2025",
+      "access_limit": "Dummy data validation in this publication, not evidence of actual clinical conclusions; industry affiliations disclosed in paper.",
+      "evidence_chain": "S20261224T1740Z-C24",
+      "related_ids": [
+        "S20261224T1740Z-S24",
+        "S20261224T1740Z-S26"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S28",
+      "key": "doi:10.1371/journal.pcbi.1008880",
+      "url": "https://doi.org/10.1371/journal.pcbi.1008880",
+      "title": "Orchestrating privacy-protected big data analyses of data from different resources with R and DataSHIELD",
+      "type": "journal article",
+      "reporter_role": "DataSHIELD and Opal developers",
+      "published": "2021",
+      "accessed": "2026-12-24",
+      "scope_read": "Introduction, architecture rationale and examples overview",
+      "access_limit": "Developer-authored examples rather than comparative user study; related DataSHIELD project.",
+      "evidence_chain": "S20261224T1740Z-C22",
+      "related_ids": [
+        "S20261224T1740Z-S24"
+      ]
+    },
+    {
+      "id": "S20261224T1740Z-S29",
+      "key": "url:https://f1000research.com/articles/14-606",
+      "url": "https://f1000research.com/articles/14-606",
+      "title": "‘dstidyverse’: An Implementation of Tidyverse Within the DataSHIELD Ecosystem",
+      "type": "journal article",
+      "reporter_role": "DataSHIELD package developers",
+      "published": "2025",
+      "accessed": "2026-12-24",
+      "scope_read": "Introduction and implementation",
+      "access_limit": "Developer account, no independent timing or adoption measurement; package not executed.",
+      "evidence_chain": "S20261224T1740Z-C25",
+      "related_ids": [
+        "S20261224T1740Z-S24",
+        "S20261224T1740Z-S27",
+        "S20261224T1740Z-S28"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261224T1740Z-O01",
+      "source_id": "S20261224T1740Z-S01",
+      "locator": "Abstract, introduction and study design",
+      "evidence_kind": "study finding",
+      "observation": "Using about 22,000 synthetic microdata observations in England and Wales, the authors repeated associations of individual outcomes with area deprivation as the geographic detail available to the analyst changed. Some coarser scenarios retained associations close to those from detailed locators.",
+      "interpretation": "A researcher can design collection at a chosen granularity based on planned inference rather than assume that exact locations are necessary.",
+      "limits": "Synthetic records and particular area/outcome relationships; preservation of associations is not a universal privacy guarantee.",
+      "context": "Spatial linkage and collection design",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative",
+        "spatial research"
+      ],
+      "activities": [
+        "choose data granularity",
+        "validate associations"
+      ],
+      "methods": [
+        "synthetic microdata",
+        "sensitivity analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O02",
+      "source_id": "S20261224T1740Z-S02",
+      "locator": "Abstract and introduction",
+      "evidence_kind": "proposed solution",
+      "observation": "The authors describe an agricultural survey with nine million records published only at a coarse administrative geography, and implement adaptive multiresolution grids with common structure across variables in R package MRG. A synthetic example demonstrates the method.",
+      "interpretation": "Rather than choose one granularity everywhere, availability of evidence may depend on local data density and variables.",
+      "limits": "Synthetic example; actual agricultural deployment, privacy audit and user outcomes not demonstrated in consulted sections.",
+      "context": "European agricultural statistics",
+      "regions": [
+        "European Union"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey research",
+        "spatial analysis"
+      ],
+      "activities": [
+        "publish statistical data",
+        "select granularity"
+      ],
+      "methods": [
+        "multiresolution aggregation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MRG",
+        "R"
+      ],
+      "signals": [
+        "existing solution",
+        "proposed method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O03",
+      "source_id": "S20261224T1740Z-S03",
+      "locator": "Full article indexed; framework and tiered sharing sections",
+      "evidence_kind": "proposed framework",
+      "observation": "The framework asks committees to assess scientifically necessary spatial and temporal precision at collection and sharing and consider different access tiers, withholding and coarser resolution when appropriate.",
+      "interpretation": "Precision and retention decisions can be reviewed as part of research design rather than only when publishing.",
+      "limits": "Framework guidance, not evidence that a specific tier design improves participation or findings; not legal advice.",
+      "context": "Geoprivacy review",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "geographic research",
+        "research ethics"
+      ],
+      "activities": [
+        "justify resolution",
+        "plan sharing"
+      ],
+      "methods": [
+        "ethics review",
+        "tiered access"
+      ],
+      "frameworks_or_combinations": [
+        "geoprivacy framework"
+      ],
+      "tools": [],
+      "signals": [
+        "proposed framework"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O04",
+      "source_id": "S20261224T1740Z-S04",
+      "locator": "Purpose, three principles and collection tips",
+      "evidence_kind": "reported guidance",
+      "observation": "The office recommends demographic questions with a clear analytic or representational purpose, while also emphasizing that demographic detail can reveal whether groups were accurately represented and whether findings apply to them.",
+      "interpretation": "A reasoned choice not to collect is different from automatic omission that prevents assessment of inclusion.",
+      "limits": "Institutional guidance, no outcome comparison or general legal conclusion.",
+      "context": "Human participants research",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research ethics",
+        "survey research"
+      ],
+      "activities": [
+        "design forms",
+        "assess inclusion"
+      ],
+      "methods": [
+        "data minimization",
+        "demographic characterization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff",
+        "existing guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O05",
+      "source_id": "S20261224T1740Z-S05",
+      "locator": "Data collection planning, anonymisation plans and sampling section",
+      "evidence_kind": "reported guidance",
+      "observation": "The archive suggests that interviewers can ask respondents in advance not to mention unnecessary identifiers and provides reusable anonymisation-plan templates including rationale for processing.",
+      "interpretation": "Not recording an identifier in the first place differs from redacting it after an interview; human instructions and ordinary templates may suffice.",
+      "limits": "Guidance rather than observed anonymisation success; suitability depends on question and sample.",
+      "context": "Qualitative and quantitative archives",
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "archival research",
+        "qualitative research"
+      ],
+      "activities": [
+        "plan collection",
+        "deposit data"
+      ],
+      "methods": [
+        "anonymisation planning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O06",
+      "source_id": "S20261224T1740Z-S06",
+      "locator": "Analysis, publication and administrative data section",
+      "evidence_kind": "reported guidance",
+      "observation": "The agency notes that small samples both limit subgroup inference and increase disclosure risk; it suggests considering pooled years or supplementary datasets and documenting representation limitations.",
+      "interpretation": "Gathering only large-group counts can protect privacy yet obscure differences; larger samples are a non-software alternative when feasible.",
+      "limits": "Recommendations, not a measured improvement for every dataset; pooling years may hide change.",
+      "context": "Official statistics",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics",
+        "administrative research"
+      ],
+      "activities": [
+        "assess representation",
+        "plan analyses"
+      ],
+      "methods": [
+        "disaggregation",
+        "pooling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O07",
+      "source_id": "S20261224T1740Z-S07",
+      "locator": "Lessons 2–4 and conclusion",
+      "evidence_kind": "reported experience",
+      "observation": "An early 2019 demonstration on 2010 data produced unexpectedly biased urban/rural counts after consistency postprocessing. The Bureau reported public feedback and iterative changes, while enumerating different users' needs for accuracy across uses.",
+      "interpretation": "A formally constrained release can change which questions downstream researchers can answer; policy prioritization is itself a research-governance activity.",
+      "limits": "Author is implementing agency; early test not final production results.",
+      "context": "Census disclosure design",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics"
+      ],
+      "activities": [
+        "prioritize data uses",
+        "test releases"
+      ],
+      "methods": [
+        "differential privacy",
+        "stakeholder consultation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "TopDown"
+      ],
+      "signals": [
+        "unexpected failure",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O08",
+      "source_id": "S20261224T1740Z-S08",
+      "locator": "Utility goals and experimental tuning section",
+      "evidence_kind": "reported method",
+      "observation": "Developers report using 2010 data to assess multiple error measures across populations and geographic levels, including stakeholder-developed targets for the proportion of the largest demographic group.",
+      "interpretation": "Analytic usefulness is multidimensional and can be evaluated against explicit downstream questions.",
+      "limits": "The utility targets are design criteria, not evidence all downstream analyses remain accurate; same agency project as Hawes.",
+      "context": "Census statistics",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "official statistics"
+      ],
+      "activities": [
+        "design data release",
+        "assess utility"
+      ],
+      "methods": [
+        "experimental tuning",
+        "differential privacy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "TopDown"
+      ],
+      "signals": [
+        "existing solution",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O09",
+      "source_id": "S20261224T1740Z-S09",
+      "locator": "Author abstract and indexed journal methods; publisher full text blocked",
+      "evidence_kind": "study finding",
+      "observation": "Using privacy-protected 2010 demonstration data and simulations, the team reported sizeable errors and biases for some redistricting-related analyses.",
+      "interpretation": "Downstream research questions are not interchangeable; broad aggregate accuracy cannot establish fine-grained validity.",
+      "limits": "Earlier demonstration release and method; not evaluation of final 2020 counts.",
+      "context": "Political science and official data",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation",
+        "political science"
+      ],
+      "activities": [
+        "evaluate downstream use"
+      ],
+      "methods": [
+        "redistricting simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "observed problem",
+        "contradiction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O10",
+      "source_id": "S20261224T1740Z-S10",
+      "locator": "Abstract, introduction and findings overview",
+      "evidence_kind": "study finding",
+      "observation": "Examining nine localities in Texas and Arizona, the collaborators found reassuring results for district balance, demographic composition and detectable polarization in the settings analyzed.",
+      "interpretation": "The negative earlier demonstration is not a universal verdict; tasks and cases matter.",
+      "limits": "Nine localities and selected tests; does not demonstrate all rural or subgroup statistics are accurate.",
+      "context": "Public policy and census use",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative policy research"
+      ],
+      "activities": [
+        "evaluate statistical suitability"
+      ],
+      "methods": [
+        "case comparison",
+        "simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O11",
+      "source_id": "S20261224T1740Z-S11",
+      "locator": "Indexed abstract and introduction; direct full text blocked",
+      "evidence_kind": "study finding",
+      "observation": "Applying the finalized algorithm to historical 2000–2010 population comparisons, researchers found discrepancies relative to prior release methods concentrated in smaller demographic groups and increasing with rurality.",
+      "interpretation": "Loss of statistical precision can affect some questions and populations much more than others.",
+      "limits": "Prior disclosure-protected data serve as comparison, not confidential enumerations; changes in 2020 inferred, not directly observed.",
+      "context": "Rural demography",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "demographic research"
+      ],
+      "activities": [
+        "evaluate research data"
+      ],
+      "methods": [
+        "population change comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "observed problem",
+        "uneven effect"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O12",
+      "source_id": "S20261224T1740Z-S12",
+      "locator": "Author abstract and indexed journal results",
+      "evidence_kind": "study finding",
+      "observation": "With two independent runs and released noisy measurements, the group estimates both swapping and final TopDown generally near-unbiased, with comparable variance after postprocessing but larger relative errors for small populations.",
+      "interpretation": "A newer evaluation by partially the same researchers changes the inference from the earlier demonstration; prior data protection also introduces uncertainty.",
+      "limits": "Estimation design, not direct access to private census truth; related to 2021 research group, not independent confirmation.",
+      "context": "Census method evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative methodology"
+      ],
+      "activities": [
+        "evaluate bias and variance"
+      ],
+      "methods": [
+        "comparison",
+        "measurement error"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O13",
+      "source_id": "S20261224T1740Z-S13",
+      "locator": "Appendix A conclusions 11.2–11.5 and recommendations",
+      "evidence_kind": "reported assessment",
+      "observation": "The committee called for earlier consultation and testing and a risk-utility approach, citing a mismatch between the late design change and some longstanding statistical uses.",
+      "interpretation": "Institutional research depends on prospective downstream use and meaningful user input; publication precision is a governance choice.",
+      "limits": "Committee assessment and recommendations; not an independent experiment; some later evaluations postdate this report.",
+      "context": "Official statistics evaluation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "evaluation"
+      ],
+      "activities": [
+        "review governance",
+        "scope data products"
+      ],
+      "methods": [
+        "expert review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "organizational barrier",
+        "proposed solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O14",
+      "source_id": "S20261224T1740Z-S14",
+      "locator": "Indexed abstract and full-text results excerpts",
+      "evidence_kind": "study finding",
+      "observation": "Authors estimate that a refined privacy accounting could permit noise variance reductions of around 15–25% for each geographic level while maintaining nearly the same protection; an earnings-education example illustrates potential analytic effects.",
+      "interpretation": "The utility/protection frontier may itself improve with a different methodological approach.",
+      "limits": "Model-specific counterfactual, not a production release or guarantee for every joint query.",
+      "context": "Census methodology",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "statistical methodology"
+      ],
+      "activities": [
+        "evaluate alternative designs"
+      ],
+      "methods": [
+        "privacy accounting",
+        "downstream analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging method",
+        "potential capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O15",
+      "source_id": "S20261224T1740Z-S15",
+      "locator": "Executive summary and generalization analysis",
+      "evidence_kind": "study finding",
+      "observation": "The report found that generalization and sensitivity flags varied between data publishers; global sensitivity lists can misrepresent local circumstances. A large sampled set of metadata showed that information-withheld fields were used for multiple distinct purposes.",
+      "interpretation": "A field marking that information was withheld needs semantics about why, not only a blank or imprecise value.",
+      "limits": "Dataset-level analysis and selected examples; no covert locations accessed; not a recommendation to expose sensitive records.",
+      "context": "Biodiversity data stewardship",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "biodiversity informatics"
+      ],
+      "activities": [
+        "audit metadata",
+        "design data publication"
+      ],
+      "methods": [
+        "comparative assessment",
+        "metadata review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "observed problem",
+        "training need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O16",
+      "source_id": "S20261224T1740Z-S16",
+      "locator": "Section 5.5.7",
+      "evidence_kind": "reported method",
+      "observation": "The guide separates fields for generalized data and withheld information and asks publishers to describe treatments at event level and state whether fuller data may be accessible under authorization.",
+      "interpretation": "Existing data standards can preserve the fact and reason of deliberate absence without revealing source values.",
+      "limits": "Standard and example, not measured compliance; same GBIF stewardship ecosystem as report.",
+      "context": "Survey data publishing",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "biodiversity monitoring"
+      ],
+      "activities": [
+        "document data transformations"
+      ],
+      "methods": [
+        "metadata documentation"
+      ],
+      "frameworks_or_combinations": [
+        "Darwin Core"
+      ],
+      "tools": [
+        "GBIF"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O17",
+      "source_id": "S20261224T1740Z-S17",
+      "locator": "Data privacy and uneven sampling sections",
+      "evidence_kind": "reported guidance",
+      "observation": "Authors suggest researchers evaluate whether protected coordinates match their study resolution and explicitly document exclusions or treatment; they separately describe heterogeneous observer effort and evidentiary biases.",
+      "interpretation": "Protection-related distortion must not be conflated with independently biased participant observation effort.",
+      "limits": "Guidance paper, no universal resolution threshold or proof of effect; includes platform-affiliated authors.",
+      "context": "Citizen science analysis",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecology",
+        "citizen science"
+      ],
+      "activities": [
+        "select data",
+        "evaluate measurement"
+      ],
+      "methods": [
+        "sensitivity assessment",
+        "bias diagnosis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "iNaturalist"
+      ],
+      "signals": [
+        "existing guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O18",
+      "source_id": "S20261224T1740Z-S18",
+      "locator": "Indexed publisher and PubMed abstract; full article inaccessible",
+      "evidence_kind": "study finding",
+      "observation": "Comparison of models using original and obscured location data found changes in geographic and environmental variables and resulting modeled distributions. Only four of 170 surveyed peer-reviewed articles acknowledged obscured data.",
+      "interpretation": "A privacy-preserving coordinate should not be interpreted as a literal measurement; downstream metadata visibility matters.",
+      "limits": "Only reported sample and models; no protected records viewed or retained, full methods not independently read.",
+      "context": "Species distribution modeling",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecological research"
+      ],
+      "activities": [
+        "model distributions",
+        "audit reporting"
+      ],
+      "methods": [
+        "model comparison",
+        "literature screening"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "observed problem",
+        "contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O19",
+      "source_id": "S20261224T1740Z-S19",
+      "locator": "Opening post and replies on page 1, indexed page 2",
+      "evidence_kind": "reported experience",
+      "observation": "An observer had assumed that public concealment still allowed partners access; replies distinguished discoverability and research-level use, and disagreed whether obscuration always reduces utility. One participant reported omitting imprecise records for a fine-scale population-counting task.",
+      "interpretation": "Contributors and downstream researchers can have different models of the same access state; some questions tolerate coarser evidence.",
+      "limits": "Self-reports and discussion, no verification of specific records or access; no user IDs retained.",
+      "context": "Volunteer records and data reuse",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science"
+      ],
+      "activities": [
+        "contribute",
+        "select research data"
+      ],
+      "methods": [
+        "community discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "confusion",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O20",
+      "source_id": "S20261224T1740Z-S20",
+      "locator": "August thread, replies through post 10",
+      "evidence_kind": "reported experience",
+      "observation": "A researcher requested an authorized means to access automatically obscured records for a conservation use; staff reported no automated route for their region. Replies emphasized burdens of individual requests and contrasted this with contributors’ consent and control.",
+      "interpretation": "A declared legitimate use does not entitle an analyst to records; regional institutional arrangements and consent can shape feasibility.",
+      "limits": "Reported thread only, no verification of subsequent approval, no requests sent or sensitive details retained.",
+      "context": "Research data access",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conservation research"
+      ],
+      "activities": [
+        "request data access",
+        "negotiate consent"
+      ],
+      "methods": [
+        "community discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unmet need",
+        "counterargument"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O21",
+      "source_id": "S20261224T1740Z-S21",
+      "locator": "Initial post and replies",
+      "evidence_kind": "reported experience",
+      "observation": "A spatial analyst found records apparently outside a chosen administrative region in their exported project data and suspected an export fault. A respondent explained that protected display positions could differ from original observations; the analyst thanked them.",
+      "interpretation": "An apparent software bug can instead be deliberate data transformation whose spatial semantics are not clear to the analyst.",
+      "limits": "Explanation not independently reproduced; no coordinates, project details or account names retained.",
+      "context": "GIS data export",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "spatial research"
+      ],
+      "activities": [
+        "export observations",
+        "diagnose unexpected records"
+      ],
+      "methods": [
+        "community support"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "iNaturalist",
+        "ArcMap"
+      ],
+      "signals": [
+        "confusion",
+        "existing workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O22",
+      "source_id": "S20261224T1740Z-S22",
+      "locator": "Opening post and thread overview",
+      "evidence_kind": "reported experience",
+      "observation": "A project coordinator hoping to prepare regional distribution data could not tell whether fields in an export represented true or transformed positions, and noted that contacting contributors individually would be difficult.",
+      "interpretation": "Clear distinctions between actual values, protected substitutes and inaccessible values affect data interpretability.",
+      "limits": "No data export, identification or subsequent authorization verified; no details of species or locality retained.",
+      "context": "Citizen science exports",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conservation research"
+      ],
+      "activities": [
+        "inspect data export"
+      ],
+      "methods": [
+        "metadata interpretation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "confusion",
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O23",
+      "source_id": "S20261224T1740Z-S23",
+      "locator": "Opening post and subsequent replies",
+      "evidence_kind": "reported experience",
+      "observation": "A privacy-conscious observer asked whether protected locations reduce identification chances. Respondents described situations where geographic information helps separate similar organisms and another reported skipping private observations, while others distinguished research-grade classification from fitness for a particular analysis.",
+      "interpretation": "A collection-time privacy choice can influence which observations receive expert attention, not only eventual analysis.",
+      "limits": "Self-reports, no measured identification rate or underlying sensitive records retained.",
+      "context": "Volunteer identification",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "taxonomy"
+      ],
+      "activities": [
+        "request identification",
+        "assess data quality"
+      ],
+      "methods": [
+        "community discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "frustration",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O24",
+      "source_id": "S20261224T1740Z-S24",
+      "locator": "Replies about personal collection organization",
+      "evidence_kind": "reported experience",
+      "observation": "An observer trying to maintain a private personal collection considered manual tags, noting roughly 12,000 prior observations would need bulk updates. Replies proposed export or alternative interface approaches; another corrected a claim about search functionality.",
+      "interpretation": "Privacy settings can affect the contributor's own organizing activities and create maintenance work, not only public analytical utility.",
+      "limits": "No independent application test; workaround adoption and success not established, no account identifiers or location details retained.",
+      "context": "Personal natural history collection",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "personal inquiry",
+        "citizen science"
+      ],
+      "activities": [
+        "retrieve own observations",
+        "organize collection"
+      ],
+      "methods": [
+        "tagging",
+        "community support"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "iNaturalist"
+      ],
+      "signals": [
+        "workaround",
+        "unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O25",
+      "source_id": "S20261224T1740Z-S25",
+      "locator": "Implementation, application and introduction",
+      "evidence_kind": "reported method",
+      "observation": "The paper describes federated analysis of 10 datasets across eight European countries, allowing participating institutions to retain individual-level records while analysts receive controlled results.",
+      "interpretation": "The inability to share raw evidence need not imply inability to analyze it; computation and collection can be separated from transfer.",
+      "limits": "Team-developed system; reported deployment, not proof of universal equivalence or privacy; no patient records used here.",
+      "context": "Cross-cohort research",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "epidemiology",
+        "federated research"
+      ],
+      "activities": [
+        "coordinate studies",
+        "analyze distributed data"
+      ],
+      "methods": [
+        "federated statistical analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSHIELD",
+        "Opal",
+        "R"
+      ],
+      "signals": [
+        "existing solution",
+        "new capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O26",
+      "source_id": "S20261224T1740Z-S26",
+      "locator": "Abstract, material, conclusions and limitations",
+      "evidence_kind": "study finding",
+      "observation": "A study of 315 records split into three simulated sites of 157, 94 and 64 used 11 derived variables and four analysis types. One descriptive variable was limited by disclosure control; descriptive and univariate results largely agreed but multivariate estimates lost accuracy.",
+      "interpretation": "Federated analysis can open access while restricting which exploratory operations and estimates are reproducible.",
+      "limits": "Simulated site split with harmonized structure; not real governance deployment across three independent systems; no clinical advice.",
+      "context": "Federated statistical method evaluation",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative methodology"
+      ],
+      "activities": [
+        "reproduce analyses",
+        "compare results"
+      ],
+      "methods": [
+        "comparative experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSHIELD"
+      ],
+      "signals": [
+        "positive experience",
+        "observed limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O27",
+      "source_id": "S20261224T1740Z-S27",
+      "locator": "Abstract and discussion, accepted online 2025",
+      "evidence_kind": "reported experience",
+      "observation": "The consortium established a five-country federated setup and validated workflows on dummy data. Authors report that harmonization took additional processing even with an agreed core dataset, and work shifted toward IT deployment skills. Some individual-focused checks, such as outlier detection, were unavailable.",
+      "interpretation": "A new research capability can change occupational responsibilities while limiting other methodological activities.",
+      "limits": "Dummy data validation in this publication, not evidence of actual clinical conclusions; industry affiliations disclosed in paper.",
+      "context": "Registry collaboration",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "federated observational research"
+      ],
+      "activities": [
+        "harmonize datasets",
+        "deploy research infrastructure"
+      ],
+      "methods": [
+        "synthetic validation",
+        "federated analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSHIELD"
+      ],
+      "signals": [
+        "organizational barrier",
+        "new capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O28",
+      "source_id": "S20261224T1740Z-S28",
+      "locator": "Introduction, architecture rationale and examples overview",
+      "evidence_kind": "reported method",
+      "observation": "Developers report earlier difficulties with formats, data volume and slow data exchange into analytical environments, and describe a revised architecture with support for distributed resources.",
+      "interpretation": "An architecture that moves analysis to data must account for file formats, remote compute and developer review, not simply access permissions.",
+      "limits": "Developer-authored examples rather than comparative user study; related DataSHIELD project.",
+      "context": "Distributed scientific computing",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research"
+      ],
+      "activities": [
+        "integrate data resources",
+        "run analyses"
+      ],
+      "methods": [
+        "distributed computing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSHIELD",
+        "Opal"
+      ],
+      "signals": [
+        "observed problem",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T1740Z-O29",
+      "source_id": "S20261224T1740Z-S29",
+      "locator": "Introduction and implementation",
+      "evidence_kind": "reported experience",
+      "observation": "Authors report researcher complaints that basic data manipulation such as recoding or selecting variables is cumbersome in DataSHIELD; their wrapper implements selected familiar functions with disclosure checks.",
+      "interpretation": "Privacy-protective research can require redesigned routine analytical operations instead of a different question; an existing ecosystem is adapting.",
+      "limits": "Developer account, no independent timing or adoption measurement; package not executed.",
+      "context": "Research software development",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research",
+        "federated research"
+      ],
+      "activities": [
+        "transform data",
+        "develop tools"
+      ],
+      "methods": [
+        "software implementation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DataSHIELD",
+        "dsTidyverse",
+        "R"
+      ],
+      "signals": [
+        "frustration",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Next look outside the repeated privacy/validity lens; schedule an open-ended venue-first session when rolling balance permits, focusing on a genuinely different phenomenon rather than simply a new discipline. Review the corpus before following any candidate."
+}
