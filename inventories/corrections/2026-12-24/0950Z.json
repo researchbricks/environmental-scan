@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-24/0950Z.json",
+  "checkpoint": "bf0266f8bcb7bd52b8114b0860a5aa6653646c09",
+  "reason": "Bibliographic metadata verified in hourly quality review. Use replacements with the original evidence, IDs, observations and chains unchanged.",
+  "corrections": [
+    {
+      "source_id": "S20261224T0950Z-S07",
+      "replace": {
+        "title": "Meet Ozoz Sokoh, the Culinary Historian Creating a Digital Archive of West African Food"
+      },
+      "verification": [
+        "Live Kitchn page heading and date, 2021-07-25; alternate HTML title shorter."
+      ]
+    },
+    {
+      "source_id": "S20261224T0950Z-S09",
+      "replace": {
+        "reporter_role": "Stephen Schmidt; culinary historian, Manuscript Cookbooks Survey contributor",
+        "published": "2015-05"
+      },
+      "verification": [
+        "Original essay heading explicitly displays byline and month."
+      ]
+    },
+    {
+      "source_id": "S20261224T0950Z-S19",
+      "replace": {
+        "reporter_role": "Gojko Barjamovic, Patricia Jurado Gonzalez, Chelsea A. Graham, Agnete W. Lassen, Nawal Nasrallah and Pia M. Sörensen; Yale-Harvard team"
+      },
+      "verification": [
+        "Lapham's Quarterly author byline specifies initials."
+      ]
+    },
+    {
+      "source_id": "S20261224T0950Z-S22",
+      "replace": {
+        "published": "unknown",
+        "scope_read": "FWF project page, abstract and final report for funding period 2018-03-01 to 2021-10-31 (publication date not specified)"
+      },
+      "verification": [
+        "FWF page identifies 2021 as project end rather than report publication date; grant DOI unchanged."
+      ]
+    }
+  ]
+}

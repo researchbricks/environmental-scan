@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-24/0920Z.json",
+  "checkpoint": "bf0266f8bcb7bd52b8114b0860a5aa6653646c09",
+  "reason": "Bibliographic metadata verified in hourly quality review. Use replacements with the original evidence, IDs, observations and chains unchanged.",
+  "corrections": [
+    {
+      "source_id": "S20261224T0920Z-S04",
+      "replace": {
+        "published": "2022-12-13"
+      },
+      "verification": [
+        "PubMed 36513956 and University of Galway institutional record: December 2022 publication, not 2023."
+      ]
+    },
+    {
+      "source_id": "S20261224T0920Z-S05",
+      "replace": {
+        "reporter_role": "D. Devane, M. Clarke, B. McCarthy and D. Casey; review researchers"
+      },
+      "verification": [
+        "Cochrane abstract lists author initials. Full given name of McCarthy was not supported by the source."
+      ]
+    }
+  ]
+}
