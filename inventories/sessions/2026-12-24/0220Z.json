@@ -1,0 +1,880 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261224T0220Z",
+  "scheduled_for": "2026-12-24T02:20:00Z",
+  "recorded_at": "2026-12-24T02:23:46.715Z",
+  "note_path": "rounds/ongoing/2026-12-24/0220Z.md",
+  "status": "evidence",
+  "question": "How do researchers decide which mathematical objects deserve to be collected or investigated, and when do catalogues of unusual examples enable new questions rather than merely answer existing ones?",
+  "queries": [
+    "mathematicians research generating examples counterexamples exploratory practice mathematicians interviews example generation research mathematics Lockwood",
+    "mathematics researchers examples counterexamples research practice interviews mathematicians examples conjecture proof",
+    "mathematical example generation research practice mathematicians counterexamples experiment examples interview counter evidence proof",
+    "mathematical research counterexample databases House of Graphs interesting graphs research discovery usage examples original paper",
+    "mathematics database counterexamples topology pi base researchers case study counterexample conjecture original project",
+    "OEIS mathematical research discovery sequences examples false conjecture researchers account limitations database",
+    "\"House of Graphs\" \"counterexample\" \"found\" conjecture authors graph theory arxiv database",
+    "\"pi-Base\" topology counterexample research paper Clontz database proof discovery",
+    "\"OEIS\" \"found\" conjecture sequence research discovery Sloane examples mathematician paper",
+    "site:mathoverflow.net \"pi-base\" counterexample topology database found space",
+    "site:github.com/pi-base/data/issues counterexample incorrect space theorem pi-base",
+    "site:arxiv.org \"House of Graphs\" \"counterexample\" search database conjecture graph found",
+    "Svatoš Jung Tóth Wang Kuželka On Discovering Interesting Combinatorial Integer Sequences DOI 2023 IJCAI",
+    "Ralf Stephan Prove or disprove 100 conjectures from the OEIS arxiv 2008 canonical",
+    "Goedgebeur A counterexample to the pseudo 2-factor isomorphic graph conjecture DOI 2015",
+    "A construction for a counterexample pseudo 2-factor isomorphic graph conjecture Gray graph arxiv Abreu 2023",
+    "\"The Gray graph is pseudo 2-factor isomorphic\" DOI 10.1016"
+  ],
+  "screened": [
+    {
+      "candidate": "Why was Wantzel overlooked for a century?",
+      "url": "https://doi.org/10.1016/j.hm.2009.03.001",
+      "reason": "Already registered S20261223T2340Z-S02; avoid repeating impossibility-result lens."
+    },
+    {
+      "candidate": "Striking the Balance Between Examples and Proof",
+      "url": "https://blogs.ams.org/matheducation/2014/06/10/striking-the-balance-between-examples-and-proof/",
+      "reason": "Already registered S20261222T1040Z-S02; the related Lynch/Lockwood study S20261222T1040Z-S03 indicates substantial overlap."
+    },
+    {
+      "candidate": "Comprehensive example generation",
+      "url": "https://doi.org/10.1080/14794802.2022.2156586",
+      "reason": "Related research programme; full new study could be investigated later, but excluded here to avoid repeating the same example-generation question."
+    },
+    {
+      "candidate": "Data and Data Quality in Mathematics",
+      "url": "https://www.intechopen.com/chapters/1232506",
+      "reason": "Potential overview; not counted because direct project and research records supply the evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261224T0220Z-S01",
+      "key": "doi:10.1016/j.dam.2012.07.018",
+      "url": "https://doi.org/10.1016/j.dam.2012.07.018",
+      "title": "House of Graphs: A database of interesting graphs",
+      "type": "journal article",
+      "reporter_role": "Brinkmann, Coolsaet, Goedgebeur and Mélot, mathematical researchers and database creators",
+      "published": "2013",
+      "accessed": "2026-12-24",
+      "scope_read": "Published paper via arXiv PDF 1204.3549, introduction and sections 2–3",
+      "access_limit": "Design and implementation account, not measured success rate of searches; selected examples can miss relevant graphs.",
+      "evidence_chain": "house-of-graphs-development",
+      "related_ids": [
+        "S20261224T0220Z-S02"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S02",
+      "key": "doi:10.1016/j.dam.2022.10.013",
+      "url": "https://doi.org/10.1016/j.dam.2022.10.013",
+      "title": "House of Graphs 2.0: A database of interesting graphs and more",
+      "type": "journal article",
+      "reporter_role": "Coolsaet, D’hondt and Goedgebeur, project maintainers and mathematicians",
+      "published": "2023",
+      "accessed": "2026-12-24",
+      "scope_read": "Author manuscript arXiv 2210.17253, introduction and overview of functionality",
+      "access_limit": "Same project as earlier article; counts at time of publication, not evidence that any particular new feature improved discovery.",
+      "evidence_chain": "house-of-graphs-development",
+      "related_ids": [
+        "S20261224T0220Z-S01"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S03",
+      "key": "doi:10.1016/0012-365x(94)00227-a",
+      "url": "https://doi.org/10.1016/0012-365x(94)00227-a",
+      "title": "A computational attack on the conjectures of Graffiti: New counterexamples and proofs",
+      "type": "journal article",
+      "reporter_role": "Brewster, Dinneen and Faber, computational mathematics researchers",
+      "published": "1995",
+      "accessed": "2026-12-24",
+      "scope_read": "Author-hosted full paper, introduction, sections 2–5",
+      "access_limit": "The rarity cutoff was a heuristic; results within ten vertices do not establish an unrestricted statement. No comparison with present-day services.",
+      "evidence_chain": "graffiti-computational-conjecture-tests",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0220Z-S04",
+      "key": "doi:10.1016/j.dam.2015.04.021",
+      "url": "https://doi.org/10.1016/j.dam.2015.04.021",
+      "title": "A counterexample to the pseudo 2-factor isomorphic graph conjecture",
+      "type": "journal article",
+      "reporter_role": "Jan Goedgebeur, mathematician and computational graph researcher",
+      "published": "2015",
+      "accessed": "2026-12-24",
+      "scope_read": "Author manuscript arXiv 1412.3350, testing and results, supplementary graph repository",
+      "access_limit": "The search was exhaustive only within the stated size/class bounds; the related conjecture wasn't proven. The catalogue did not itself find the graph.",
+      "evidence_chain": "pseudo-2-factor-graph-counterexamples",
+      "related_ids": [
+        "S20261224T0220Z-S05",
+        "S20261224T0220Z-S06"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S05",
+      "key": "doi:10.1016/j.dam.2022.12.016",
+      "url": "https://doi.org/10.1016/j.dam.2022.12.016",
+      "title": "A construction for a counterexample to the pseudo 2-factor isomorphic graph conjecture",
+      "type": "journal article",
+      "reporter_role": "Abreu, Funk, Labbate and Romaniello, theoretical graph researchers, including original conjecture authors",
+      "published": "2023",
+      "accessed": "2026-12-24",
+      "scope_read": "Author manuscript arXiv 2207.10961, introduction, construction, discussion",
+      "access_limit": "Linked research on the same example, not another independent confirmation that the original conjecture failed. The construction is not a family-classification theorem.",
+      "evidence_chain": "pseudo-2-factor-graph-counterexamples",
+      "related_ids": [
+        "S20261224T0220Z-S04",
+        "S20261224T0220Z-S06"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S06",
+      "key": "doi:10.1016/j.dam.2026.05.022",
+      "url": "https://doi.org/10.1016/j.dam.2026.05.022",
+      "title": "The Gray graph is pseudo 2-factor isomorphic",
+      "type": "journal article",
+      "reporter_role": "Abreu, Goedgebeur, Jooken, Romaniello and Van den Eede, graph researchers",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Institutional author manuscript via KU Leuven, sections 2–4 and publisher metadata",
+      "access_limit": "Same lineage of conjecture as the 2015 and 2023 work. Tested ranges and existing censuses are not proof that no larger examples exist; no independent rerun conducted.",
+      "evidence_chain": "pseudo-2-factor-graph-counterexamples",
+      "related_ids": [
+        "S20261224T0220Z-S04",
+        "S20261224T0220Z-S05"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S07",
+      "key": "url:https://mathoverflow.net/questions/459262/countable-chain-condition-in-topology",
+      "url": "https://mathoverflow.net/questions/459262/countable-chain-condition-in-topology",
+      "title": "Countable chain condition in topology",
+      "type": "professional forum thread",
+      "reporter_role": "Topology questioner, mathematician respondents and a π-Base maintainer",
+      "published": "2023-11-27",
+      "accessed": "2026-12-24",
+      "scope_read": "Question, visible answers and accessible comments, including June 2024 update",
+      "access_limit": "Public professional exchange, not representative; mathematical assertions not independently checked. The linked PR documents the actual update.",
+      "evidence_chain": "pi-base-ccc-example",
+      "related_ids": [
+        "S20261224T0220Z-S08"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S08",
+      "key": "url:https://github.com/pi-base/data/pull/483",
+      "url": "https://github.com/pi-base/data/pull/483",
+      "title": "add ccc to S1103 — pi-base/data pull request #483",
+      "type": "GitHub pull request",
+      "reporter_role": "π-Base maintainer and reviewer",
+      "published": "2023-12-08",
+      "accessed": "2026-12-24",
+      "scope_read": "Public conversation, review and merge events December 8–9",
+      "access_limit": "Same episode as linked MathOverflow thread; merge and review visible, no independent re-verification of theorem or downstream use.",
+      "evidence_chain": "pi-base-ccc-example",
+      "related_ids": [
+        "S20261224T0220Z-S07"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S09",
+      "key": "url:https://mathoverflow.net/questions/418619/is-there-an-infinite-topological-space-with-only-countably-many-continuous-funct",
+      "url": "https://mathoverflow.net/questions/418619/is-there-an-infinite-topological-space-with-only-countably-many-continuous-funct",
+      "title": "Is there an infinite topological space with only countably many continuous functions to itself?",
+      "type": "professional forum thread",
+      "reporter_role": "MathOverflow questioner and mathematician respondents",
+      "published": "2022-03-21",
+      "accessed": "2026-12-24",
+      "scope_read": "Question, both answers and accessible comments through Nov 2022",
+      "access_limit": "Self-report of search, no independent proof verification; some collapsed comments inaccessible. The preprint was mentioned in the thread but not separately counted.",
+      "evidence_chain": "pi-base-rigid-space-inquiry",
+      "related_ids": [
+        "S20261224T0220Z-S07"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S10",
+      "key": "url:https://github.com/pi-base/data/issues/1743",
+      "url": "https://github.com/pi-base/data/issues/1743",
+      "title": "Property Suggestion: Has a real TVS structure — pi-base/data issue #1743",
+      "type": "GitHub issue",
+      "reporter_role": "Volunteer mathematical contributors and maintainers",
+      "published": "2026-04-15",
+      "accessed": "2026-12-24",
+      "scope_read": "Issue body and 21 visible replies through April 19",
+      "access_limit": "Issue shows deliberation and proposed revisions, not adoption rate, successful discovery or completion; no contributor personal details retained.",
+      "evidence_chain": "pi-base-vector-space-property",
+      "related_ids": [
+        "S20261224T0220Z-S07",
+        "S20261224T0220Z-S09"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S11",
+      "key": "doi:10.1007/s00283-023-10266-6",
+      "url": "https://doi.org/10.1007/s00283-023-10266-6",
+      "title": "“A Handbook of Integer Sequences” Fifty Years Later",
+      "type": "journal article",
+      "reporter_role": "Neil J. A. Sloane, OEIS founder and mathematician",
+      "published": "2023-04-17",
+      "accessed": "2026-12-24",
+      "scope_read": "Full article, history, uses, examples and summary",
+      "access_limit": "Founder account and illustrative recollections; reported historical counts not live traffic or representative evidence. Matching a finite prefix does not prove equivalence.",
+      "evidence_chain": "oeis-founder-history",
+      "related_ids": [
+        "S20261224T0220Z-S12",
+        "S20261224T0220Z-S13",
+        "S20261224T0220Z-S14"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S12",
+      "key": "url:https://arxiv.org/abs/math/0409509",
+      "url": "https://arxiv.org/abs/math/0409509",
+      "title": "Prove or Disprove: 100 Conjectures from the OEIS",
+      "type": "preprint",
+      "reporter_role": "Ralf Stephan, OEIS associate editor and mathematical investigator",
+      "published": "2004",
+      "accessed": "2026-12-24",
+      "scope_read": "Revised paper dated Feb 2008 (DNB copy), section 1 and conjecture list",
+      "access_limit": "Author account and proposed propositions, not all proven or independently validated. The claimed representativeness of OEIS is not demonstrated, and the interactive-service constraint is historical.",
+      "evidence_chain": "stephan-oeis-conjecture-mining",
+      "related_ids": [
+        "S20261224T0220Z-S11"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S13",
+      "key": "doi:10.24963/ijcai.2023/372",
+      "url": "https://doi.org/10.24963/ijcai.2023/372",
+      "title": "On Discovering Interesting Combinatorial Integer Sequences",
+      "type": "conference paper",
+      "reporter_role": "Svatoš, Jung, Tóth, Wang and Kuželka, machine-learning and combinatorial researchers",
+      "published": "2023",
+      "accessed": "2026-12-24",
+      "scope_read": "IJCAI full proceedings paper, introduction and experiment sections",
+      "access_limit": "Limited logical language and computational budgets; matches against prefixes and catalogue presence not proof of identity or intrinsic interest. Authors describe possible relevance rather than demonstrated demand for all novel sequences.",
+      "evidence_chain": "svatos-combinatorial-sequence-generation",
+      "related_ids": [
+        "S20261224T0220Z-S11"
+      ]
+    },
+    {
+      "id": "S20261224T0220Z-S14",
+      "key": "doi:10.1007/s10994-026-07112-z",
+      "url": "https://doi.org/10.1007/s10994-026-07112-z",
+      "title": "Discovery of Exact Equations via Computing the Gröbner Basis",
+      "type": "journal article",
+      "reporter_role": "Gec, Džeroski and Todorovski, symbolic discovery researchers",
+      "published": "2026-07-21",
+      "accessed": "2026-12-24",
+      "scope_read": "Open full paper, empirical setup and sections 4.2–4.4",
+      "access_limit": "Benchmark selection and known data, not a longitudinal study of mathematics researchers; the two proof and acceptance claims are reported by authors and not independently rechecked here.",
+      "evidence_chain": "gec-exact-equation-discovery",
+      "related_ids": [
+        "S20261224T0220Z-S11"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261224T0220Z-O01",
+      "source_id": "S20261224T0220Z-S01",
+      "locator": "Published paper via arXiv PDF 1204.3549, introduction and sections 2–3",
+      "evidence_kind": "implemented practice",
+      "observation": "The authors describe why enumerating every graph becomes impractical even at small sizes. They seeded a searchable, curated collection with 1,570 objects, notably extremal graphs from GraPHedron and named examples; they chose representatives when many graphs shared the same extremal invariant values. They explicitly declined to define an intrinsically interesting graph, because relevance depends on the inquiry.",
+      "interpretation": "A corpus can be deliberately nonrepresentative because a small unusual object may settle a formal question. Deciding what to retain is part of mathematical inquiry.",
+      "limits": "Design and implementation account, not measured success rate of searches; selected examples can miss relevant graphs.",
+      "context": "Combinatorial mathematics; graphs as constructed research objects",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "example selection",
+        "conjecture formation",
+        "counterexample search"
+      ],
+      "methods": [
+        "curated collection",
+        "extremal examples"
+      ],
+      "frameworks_or_combinations": [
+        "complete restricted censuses plus selective catalogue"
+      ],
+      "tools": [
+        "House of Graphs",
+        "GraPHedron"
+      ],
+      "signals": [
+        "unusual examples",
+        "nonexhaustive search"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O02",
+      "source_id": "S20261224T0220Z-S02",
+      "locator": "Author manuscript arXiv 2210.17253, introduction and overview of functionality",
+      "evidence_kind": "implemented practice",
+      "observation": "The maintainers report almost 22,000 selected graphs a decade after launch and explicitly preserve a manageable search list, rather than populate it with every graph. Users extended the collection; a 2021–22 rebuild allowed language-independent invariant computations and added properties and drawings.",
+      "interpretation": "Keeping a corpus intentionally small can be a research design choice rather than a failure to collect. A longer-lived intellectual selection criterion survived replacement of the technological substrate.",
+      "limits": "Same project as earlier article; counts at time of publication, not evidence that any particular new feature improved discovery.",
+      "context": "Established curated mathematical object database",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "collection maintenance",
+        "example selection",
+        "property search"
+      ],
+      "methods": [
+        "curation",
+        "graph invariant computation"
+      ],
+      "frameworks_or_combinations": [
+        "selective catalogue plus separate complete graph classes"
+      ],
+      "tools": [
+        "House of Graphs"
+      ],
+      "signals": [
+        "successful existing solution",
+        "maintainability",
+        "user contribution"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261224T0220Z-O03",
+      "source_id": "S20261224T0220Z-S03",
+      "locator": "Author-hosted full paper, introduction, sections 2–5",
+      "evidence_kind": "reported research result",
+      "observation": "Using a pre-existing tape of over 12 million nonisomorphic graphs of at most ten vertices, the authors tested about 200 of Graffiti's conjectures and found counterexamples to over 40. They singled out 18 conjectures with fewer than ten counterexamples, noticing that one graph alone defeated several. Patterns in rare exceptions led to constructions of infinite counterexample families for four conjectures; they also proved results about four conjectures.",
+      "interpretation": "A small number of counterexamples may invite a new intellectual question about the structure of exceptions, rather than end the work. Complete bounded enumeration can outperform a preselected collection for finding previously unrepresented exceptions.",
+      "limits": "The rarity cutoff was a heuristic; results within ten vertices do not establish an unrestricted statement. No comparison with present-day services.",
+      "context": "Graph-theoretic exploration of machine-generated conjectures",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "hypothesis testing",
+        "exception analysis",
+        "proof construction"
+      ],
+      "methods": [
+        "bounded enumeration",
+        "pattern discovery"
+      ],
+      "frameworks_or_combinations": [
+        "conjecture generation plus exhaustive search and proof"
+      ],
+      "tools": [
+        "Graffiti",
+        "computer tape of graphs"
+      ],
+      "signals": [
+        "failed conjectures",
+        "new research questions",
+        "ordinary existing data"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O04",
+      "source_id": "S20261224T0220Z-S04",
+      "locator": "Author manuscript arXiv 1412.3350, testing and results, supplementary graph repository",
+      "evidence_kind": "reported research result",
+      "observation": "The author used minibaum to generate restricted classes of graphs, found a 30-vertex instance that refuted the conjecture, and established no other instance through the tested size of forty. He made the object available in House of Graphs and used two different algorithms to check properties. A related, more restrictive conjecture survived the bounded tests.",
+      "interpretation": "One mathematical object can refute a general claim while creating a new question about why it is exceptional. Publication in a catalogue is distinct from discovery in a newly generated set.",
+      "limits": "The search was exhaustive only within the stated size/class bounds; the related conjecture wasn't proven. The catalogue did not itself find the graph.",
+      "context": "Graph theory; actual search and publication of a counterexample",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "counterexample search",
+        "publish mathematical object",
+        "question refinement"
+      ],
+      "methods": [
+        "bounded enumeration",
+        "independent implementation"
+      ],
+      "frameworks_or_combinations": [
+        "generative search and theorem-based restriction"
+      ],
+      "tools": [
+        "minibaum",
+        "House of Graphs"
+      ],
+      "signals": [
+        "new research object",
+        "bounded results"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261224T0220Z-O05",
+      "source_id": "S20261224T0220Z-S05",
+      "locator": "Author manuscript arXiv 2207.10961, introduction, construction, discussion",
+      "evidence_kind": "reported research result",
+      "observation": "The investigators used the already-known counterexample to develop a construction from two familiar smaller graphs and explain its symmetry structure. They note that the construction did not naturally yield an infinite family with all the relevant properties.",
+      "interpretation": "After a conjecture is refuted, researchers may investigate the refuting object for its own sake. A proof that an example exists does not answer how it is structurally generated.",
+      "limits": "Linked research on the same example, not another independent confirmation that the original conjecture failed. The construction is not a family-classification theorem.",
+      "context": "Mathematical structural explanation following computational discovery",
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical"
+      ],
+      "activities": [
+        "explanation",
+        "construct example",
+        "investigate generalization"
+      ],
+      "methods": [
+        "geometric construction",
+        "graph-theoretic reasoning"
+      ],
+      "frameworks_or_combinations": [
+        "analysis of known example"
+      ],
+      "tools": [],
+      "signals": [
+        "new problem beyond original refutation",
+        "unsuccessful generalization"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261224T0220Z-O06",
+      "source_id": "S20261224T0220Z-S06",
+      "locator": "Institutional author manuscript via KU Leuven, sections 2–4 and publisher metadata",
+      "evidence_kind": "reported research result",
+      "observation": "The team found that a known 54-vertex graph is a further counterexample. They extended enumerations to size 42 or 52 in different classes and checked existing symmetry censuses without finding further examples. Attempts to generalize the two counterexamples did not succeed; the authors pose a new question about examples with larger girth. Some computations required university supercomputing.",
+      "interpretation": "The search object and the research question can evolve after refutation; established objects and new enumerations can complement each other. A search result not yielding further examples still constrains future questions.",
+      "limits": "Same lineage of conjecture as the 2015 and 2023 work. Tested ranges and existing censuses are not proof that no larger examples exist; no independent rerun conducted.",
+      "context": "Graph theory; follow-up investigations on known exceptional objects",
+      "regions": [
+        "Italy",
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "new research question",
+        "enumeration",
+        "attempt generalization"
+      ],
+      "methods": [
+        "restricted search",
+        "census analysis",
+        "formal reasoning"
+      ],
+      "frameworks_or_combinations": [
+        "existing collection plus new exhaustive computation"
+      ],
+      "tools": [
+        "minibaum",
+        "genreg",
+        "2FactorParityChecker"
+      ],
+      "signals": [
+        "blocked generalization",
+        "new research direction",
+        "computing infrastructure"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O07",
+      "source_id": "S20261224T0220Z-S07",
+      "locator": "Question, visible answers and accessible comments, including June 2024 update",
+      "evidence_kind": "reported experience",
+      "observation": "A questioner sought published references and a counterexample, noting that π-Base listed one candidate but their search of the written literature had been unsuccessful. Several respondents pointed to ordinary textbooks and other spaces. A maintainer supplied database theorem references and proposed adding a property to an existing space following a book example mentioned in replies.",
+      "interpretation": "A community knowledge resource may reveal candidate objects but leave a reference or property unspecified; experts can solve the problem through ordinary books and improve the collection thereafter.",
+      "limits": "Public professional exchange, not representative; mathematical assertions not independently checked. The linked PR documents the actual update.",
+      "context": "General topology, reference and counterexample search",
+      "regions": [
+        "unknown"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical"
+      ],
+      "activities": [
+        "find counterexample",
+        "literature search",
+        "professional discussion"
+      ],
+      "methods": [
+        "property-based search",
+        "book reference"
+      ],
+      "frameworks_or_combinations": [
+        "forum plus curated examples"
+      ],
+      "tools": [
+        "MathOverflow",
+        "π-Base"
+      ],
+      "signals": [
+        "missing reference",
+        "ordinary books sufficient",
+        "community correction"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O08",
+      "source_id": "S20261224T0220Z-S08",
+      "locator": "Public conversation, review and merge events December 8–9",
+      "evidence_kind": "observed project record",
+      "observation": "Following a missing-property report, the maintainer proposed adding the countable chain condition property to space S1103. A reviewer preferred a specific Engelking corollary as justification over the forum post that repeated the textbook; the maintainer valued links to related conversation and added the reference. The PR was merged on December 9.",
+      "interpretation": "Contributors distinguish the source that justifies a mathematical claim from the discussion that made the claim useful to record. Collection growth can be stimulated by questions without every discussion being a proof.",
+      "limits": "Same episode as linked MathOverflow thread; merge and review visible, no independent re-verification of theorem or downstream use.",
+      "context": "Volunteer mathematical knowledge curation",
+      "regions": [
+        "unknown"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical"
+      ],
+      "activities": [
+        "curate examples",
+        "reference selection",
+        "review"
+      ],
+      "methods": [
+        "community review",
+        "source comparison"
+      ],
+      "frameworks_or_combinations": [
+        "property assertions with literature justifications"
+      ],
+      "tools": [
+        "GitHub",
+        "π-Base"
+      ],
+      "signals": [
+        "community improvement",
+        "different roles of references"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261224T0220Z-O09",
+      "source_id": "S20261224T0220Z-S09",
+      "locator": "Question, both answers and accessible comments through Nov 2022",
+      "evidence_kind": "reported experience",
+      "observation": "The questioner reports using π-Base to identify candidate spaces, then eliminating almost all by reasoning and a further one using a published result. The remaining familiar candidate appeared unpromising. Respondents discussed different assumptions, reviewed a prior construction, and one reported a newly prepared preprint constructing such spaces; ensuing comments asked about the choice axioms required.",
+      "interpretation": "A catalogue can support systematic elimination without containing a solution to a novel problem. The unresolved search can be an invitation to construct a genuinely new object or revisit a known proof.",
+      "limits": "Self-report of search, no independent proof verification; some collapsed comments inaccessible. The preprint was mentioned in the thread but not separately counted.",
+      "context": "General topology; research problem posed publicly",
+      "regions": [
+        "unknown"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical"
+      ],
+      "activities": [
+        "explore candidates",
+        "eliminate examples",
+        "construct new object"
+      ],
+      "methods": [
+        "property search",
+        "deductive reasoning",
+        "professional discussion"
+      ],
+      "frameworks_or_combinations": [
+        "catalogue plus literature and novel construction"
+      ],
+      "tools": [
+        "π-Base",
+        "MathOverflow"
+      ],
+      "signals": [
+        "unanswered query",
+        "novel construction",
+        "assumption clarification"
+      ],
+      "technology_maturity": "demonstrated use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O10",
+      "source_id": "S20261224T0220Z-S10",
+      "locator": "Issue body and 21 visible replies through April 19",
+      "evidence_kind": "proposed explanation and observed discussion",
+      "observation": "A contributor proposed a property to identify spaces admitting a real topological vector space structure, despite few such examples in the collection, hoping it might encourage submissions. Contributors discussed naming, references, consequences and a related but distinct local convexity property. They considered a cited counterexample, a direct justification when no useful general implication was available, and deferred broader distinctions until needed.",
+      "interpretation": "Creating a searchable mathematical category can be an invitation to look for objects not yet known or catalogued. The category's usefulness and scope remain open questions rather than fixed metadata.",
+      "limits": "Issue shows deliberation and proposed revisions, not adoption rate, successful discovery or completion; no contributor personal details retained.",
+      "context": "Volunteer topology database; property design",
+      "regions": [
+        "unknown"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical"
+      ],
+      "activities": [
+        "create category",
+        "select examples",
+        "debate concepts"
+      ],
+      "methods": [
+        "property definition",
+        "counterexample reasoning"
+      ],
+      "frameworks_or_combinations": [
+        "community ontology and mathematical discussion"
+      ],
+      "tools": [
+        "GitHub",
+        "π-Base"
+      ],
+      "signals": [
+        "possible new exploration",
+        "proposed property",
+        "scope disagreement"
+      ],
+      "technology_maturity": "ongoing community project",
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261224T0220Z-O11",
+      "source_id": "S20261224T0220Z-S11",
+      "locator": "Full article, history, uses, examples and summary",
+      "evidence_kind": "reported experience",
+      "observation": "Sloane describes growth from 2,372 entries in the printed 1973 handbook to about 360,000 by 2023. He recalls that demonstrations of the Catalan numbers twice turned out to match the questioner's own previously unidentified sequence. He also describes sequences submitted by nonmathematicians as a source of research problems, and notes that the editors cannot keep every entry current.",
+      "interpretation": "An existing collection can turn an unrecognized pattern into a named intellectual object and itself prompt research, without requiring the user to know the vocabulary of a problem first.",
+      "limits": "Founder account and illustrative recollections; reported historical counts not live traffic or representative evidence. Matching a finite prefix does not prove equivalence.",
+      "context": "Mathematical research, amateurs and specialist database editors",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "recognize sequence",
+        "discover questions",
+        "contribute examples"
+      ],
+      "methods": [
+        "sequence lookup",
+        "editorial selection"
+      ],
+      "frameworks_or_combinations": [
+        "community curated numerical sequences"
+      ],
+      "tools": [
+        "OEIS",
+        "printed handbook"
+      ],
+      "signals": [
+        "established practice",
+        "unanticipated connections",
+        "editor workload"
+      ],
+      "technology_maturity": "deployed",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261224T0220Z-O12",
+      "source_id": "S20261224T0220Z-S12",
+      "locator": "Revised paper dated Feb 2008 (DNB copy), section 1 and conjecture list",
+      "evidence_kind": "reported research practice",
+      "observation": "The author reports that interactive OEIS searches could not perform the bulk scans he wanted. Over two years he transformed downloaded sequences, sorted them and inspected near matches using standard command-line tools. Simple transformations yielded many candidates, including trivial identities and duplicates. He selected over a hundred propositions he found surprising for investigation and notes false positives still needed checking.",
+      "interpretation": "A deliberately surprising selection emerges from both automated comparisons and human judgment; raw numeric examples can become a collection of questions rather than final answers. Ordinary tools can be enough for a novel research activity.",
+      "limits": "Author account and proposed propositions, not all proven or independently validated. The claimed representativeness of OEIS is not demonstrated, and the interactive-service constraint is historical.",
+      "context": "Mathematics; database associate editor conducting exploratory search",
+      "regions": [
+        "unknown"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational"
+      ],
+      "activities": [
+        "discover conjectures",
+        "select surprising patterns"
+      ],
+      "methods": [
+        "bulk transformations",
+        "manual inspection"
+      ],
+      "frameworks_or_combinations": [
+        "automated transformation plus qualitative selection"
+      ],
+      "tools": [
+        "C",
+        "Unix less",
+        "grep",
+        "Pari/GP",
+        "OEIS"
+      ],
+      "signals": [
+        "workaround",
+        "false positives",
+        "successful ordinary tools"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O13",
+      "source_id": "S20261224T0220Z-S13",
+      "locator": "IJCAI full proceedings paper, introduction and experiment sections",
+      "evidence_kind": "measured computational experiment",
+      "observation": "The authors note naturally defined sequences absent from OEIS. They generated first-order logical descriptions and computed corresponding counts, pruning redundant statements. A five-day experiment generated over 26,000 distinct sequences, of which 301 matched existing OEIS entries. They illustrate a new combinatorial characterization for a matched sequence and suggest others may be interesting.",
+      "interpretation": "Generation of a new collection is itself inquiry when human-curated coverage is incomplete. But a match or novelty criterion is an operational starting point, not the same as mathematical significance.",
+      "limits": "Limited logical language and computational budgets; matches against prefixes and catalogue presence not proof of identity or intrinsic interest. Authors describe possible relevance rather than demonstrated demand for all novel sequences.",
+      "context": "AI/combinatorial mathematics research",
+      "regions": [
+        "Czechia",
+        "China",
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical",
+        "computational",
+        "experimental"
+      ],
+      "activities": [
+        "generate research objects",
+        "explore gaps"
+      ],
+      "methods": [
+        "formal logic",
+        "model counting",
+        "benchmark"
+      ],
+      "frameworks_or_combinations": [
+        "automated generation plus reference collection"
+      ],
+      "tools": [
+        "OEIS",
+        "SentenceFinder"
+      ],
+      "signals": [
+        "new candidate objects",
+        "selective coverage limits"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0220Z-O14",
+      "source_id": "S20261224T0220Z-S14",
+      "locator": "Open full paper, empirical setup and sections 4.2–4.4",
+      "evidence_kind": "measured computational experiment",
+      "observation": "Across more than 30,000 OEIS sequences the authors compare approaches to exact relations. They give examples where a derived implicit relation merely re-encodes elementary known properties, not new insight. In a core-sequence benchmark they identify two previously undocumented recurrences, reported subsequently proved and accepted into the OEIS.",
+      "interpretation": "Correctness, novelty and intellectual usefulness are distinct. A tool can discover a mathematically correct pattern without advancing understanding; existing collection entries can facilitate a more substantive finding.",
+      "limits": "Benchmark selection and known data, not a longitudinal study of mathematics researchers; the two proof and acceptance claims are reported by authors and not independently rechecked here.",
+      "context": "Symbolic mathematical discovery and empirical benchmark",
+      "regions": [
+        "Slovenia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational",
+        "theoretical",
+        "experimental"
+      ],
+      "activities": [
+        "derive candidate relations",
+        "assess novelty"
+      ],
+      "methods": [
+        "equation discovery",
+        "benchmark",
+        "formal proof follow-up"
+      ],
+      "frameworks_or_combinations": [
+        "algorithmic discovery plus mathematical validation"
+      ],
+      "tools": [
+        "MoadeeB",
+        "OEIS"
+      ],
+      "signals": [
+        "new mathematical capability",
+        "trivial correct results"
+      ],
+      "technology_maturity": "research prototype",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to venue-first exploration in the next slot rather than continue within formal mathematics. Later investigate practices where researchers decide to keep an intentionally peculiar object without a present question, outside archival preservation and data transfer."
+}
