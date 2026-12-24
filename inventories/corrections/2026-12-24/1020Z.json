@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-24/1020Z.json",
+  "checkpoint": "11797c934bf457c47408aae16921e9fbbb12ef05",
+  "reason": "Bibliographic enrichment after checking original publisher and institutional research record. Source IDs, observations and chains unchanged.",
+  "corrections": [
+    {
+      "source_id": "S20261224T1020Z-S04",
+      "replace": {
+        "key": "doi:10.1080/15575330.2024.2448680",
+        "url": "https://doi.org/10.1080/15575330.2024.2448680"
+      },
+      "verification": [
+        "https://experts.azregents.edu/en/publications/opening-the-analytical-imagination-metaphors-and-the-qualitative-/",
+        "Author-provided version also gives same DOI. Original URL key is retained as alias."
+      ]
+    },
+    {
+      "source_id": "S20261224T1020Z-S18",
+      "replace": {
+        "reporter_role": "Suzanne W. Simard, T. S. L. Ryan and D. A. Perry; researchers responding to criticism",
+        "published": "2025-01-21"
+      },
+      "verification": [
+        "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2024.1512518/full"
+      ]
+    }
+  ]
+}
