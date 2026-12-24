@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261224T0200Z",
+  "scheduled_for": "2026-12-24T02:00:00Z",
+  "recorded_at": "2026-12-24T02:02:47.082Z",
+  "note_path": "rounds/ongoing/2026-12-24/0200Z.md",
+  "status": "evidence",
+  "question": "After browsing the AAVSO community's news and opportunities, what evidence indicates that automated large surveys displace certain amateur observing activities while opening different complementary research roles?",
+  "queries": [
+    "site:aavso.org observer stories articles research projects newsletter amateur astronomy",
+    "site:aavso.org observing stories newsletter observer experience blog campaign",
+    "site:aavso.org Journal of the AAVSO articles observer experience observing",
+    "amateur astronomy automated sky surveys complementary role targeted follow up research amateur observations survey era paper citizen astronomers",
+    "amateur astronomers supernova discovery decline automated surveys amateur contributions observing survey era paper",
+    "AAVSO Betelgeuse companion Montarges 2026 data amateur photometry paper",
+    "amateur astronomers automated surveys followup observations small telescopes exoplanet citizen science research results",
+    "The ASAS-SN Bright Supernova Catalog V 2018 2020 Neumann DOI published full",
+    "The Unistellar Exoplanet Campaign citizen science results inherent education opportunities arxiv full",
+    "Seeing the Bigger Picture Rosetta Mission Amateur Observing Campaign Lessons for the Future arxiv full",
+    "amateur astronomers sky survey era AAVSO small telescopes survey era paper Templeton 2012",
+    "Zwicky Transient Facility amateur astronomers follow up citizen science collaboration discovery Citizen ASAS SN paper variable stars",
+    "amateur astronomy survey automation decline amateur comet discovery SOHO citizen scientists data mining discovery paper",
+    "AAVSO sky survey era workshop amateur professional observational complementary Templeton light curves",
+    "astronomy alert broker follow up bottleneck ZTF Rubin 2026 first alerts Rubin observatory official follow up",
+    "BTSbot fully automated discovery classification supernova ZTF no humans research article 2024",
+    "Citizen ASAS-SN data release I DOI full 10420 variable stars",
+    "Citizen ASAS-SN Data Release II DOI classified volunteers 4432 full",
+    "Rubin first alerts February 2026 first night count alerts"
+  ],
+  "screened": [
+    {
+      "candidate": "AAVSO observer stories and archive blog",
+      "reason": "Archive reader unavailable; current blog listings and posts accessible."
+    },
+    {
+      "candidate": "Artificial Intelligence and the Future of VSX",
+      "url": "https://aavso.org/blog/ai-and-vsx/",
+      "reason": "Full post on submission and moderation pressure read; adjacent to quality and validation, not registered in this pass."
+    },
+    {
+      "candidate": "The Unistellar Exoplanet Campaign",
+      "url": "https://doi.org/10.1088/1538-3873/acaa58",
+      "reason": "Direct full reader failed; omitted rather than use summary only."
+    },
+    {
+      "candidate": "Ideas for Citizen Science in Astronomy",
+      "url": "https://doi.org/10.1146/annurev-astro-081913-035959",
+      "reason": "Review abstract consulted, not new independent empirical evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261224T0200Z-S01",
+      "key": "url:https://aavso.org/blog/a-universe-of-opportunity-the-future-of-small-telescope-science-in-the-lsst-era/",
+      "url": "https://aavso.org/blog/a-universe-of-opportunity-the-future-of-small-telescope-science-in-the-lsst-era/",
+      "title": "A Universe of Opportunity: The Future of Small Telescope Science in the LSST Era — Brian Kloppenborg",
+      "type": "association blog",
+      "reporter_role": "AAVSO director",
+      "published": "2025-07-10",
+      "accessed": "2026-12-24",
+      "scope_read": "Full post, survey limitations and proposed complementary roles",
+      "access_limit": "Advocacy by association leadership before full survey operations; not a measured forecast of participation or discovery outcomes.",
+      "evidence_chain": "AAVSO-Rubin-opportunity-2025",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0200Z-S02",
+      "key": "url:https://aavso.org/blog/aavso-observations-help-confirm-betelgeuses-long-suspected-companion/",
+      "url": "https://aavso.org/blog/aavso-observations-help-confirm-betelgeuses-long-suspected-companion/",
+      "title": "AAVSO Observations Help Confirm Betelgeuse’s Long-Suspected Companion — Tom Calderwood",
+      "type": "association blog",
+      "reporter_role": "Amateur observer and paper coauthor",
+      "published": "2026-07-28",
+      "accessed": "2026-12-24",
+      "scope_read": "Full post, role of the photometry and linked primary article",
+      "access_limit": "Author is a contributor and association promotes volunteer engagement; the linked scientific paper is the same study, not independent confirmation.",
+      "evidence_chain": "Betelgeuse-companion-2026",
+      "related_ids": [
+        "S20261224T0200Z-S03"
+      ]
+    },
+    {
+      "id": "S20261224T0200Z-S03",
+      "key": "doi:10.1051/0004-6361/202661023",
+      "url": "https://doi.org/10.1051/0004-6361/202661023",
+      "title": "VLT/SPHERE images of the candidate companion of Betelgeuse — Montargès et al.",
+      "type": "journal article",
+      "reporter_role": "Professional and amateur coauthors",
+      "published": "2026",
+      "accessed": "2026-12-24",
+      "scope_read": "Open full paper, sections 2–5 and conclusions",
+      "access_limit": "One system and observing epoch; the AAVSO blog reports this same case. Evidence of a secondary source does not establish binding or a general benefit of citizen observation.",
+      "evidence_chain": "Betelgeuse-companion-2026",
+      "related_ids": [
+        "S20261224T0200Z-S02"
+      ]
+    },
+    {
+      "id": "S20261224T0200Z-S04",
+      "key": "doi:10.1093/mnras/stad355",
+      "url": "https://doi.org/10.1093/mnras/stad355",
+      "title": "The ASAS-SN bright supernova catalogue – V. 2018–2020 — Neumann et al.",
+      "type": "journal article",
+      "reporter_role": "Survey researchers",
+      "published": "2023",
+      "accessed": "2026-12-24",
+      "scope_read": "Published full paper, catalogue method, results and discussion",
+      "access_limit": "Catalogue's magnitude range and survey completeness criteria changed across periods, and counts are not all contributions or a census of amateur participation.",
+      "evidence_chain": "ASAS-SN-supernova-catalogue-V",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0200Z-S05",
+      "key": "doi:10.1093/rasti/rzag072",
+      "url": "https://doi.org/10.1093/rasti/rzag072",
+      "title": "ExoClock Unlocked: a project to increase public participation in exoplanet research — Kokori et al.",
+      "type": "journal article",
+      "reporter_role": "Citizen science program organizers",
+      "published": "2026-09-28",
+      "accessed": "2026-12-24",
+      "scope_read": "Full open paper, program selection, workflow, results and discussion",
+      "access_limit": "Organizer evaluation, voluntary applications and survey, no controlled estimate of learning or role change; published counts not a general effect of remote access.",
+      "evidence_chain": "ExoClock-Unlocked-2022-25",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0200Z-S06",
+      "key": "doi:10.3847/psj/abca46",
+      "url": "https://doi.org/10.3847/psj/abca46",
+      "title": "Seeing the Bigger Picture: The Rosetta Mission Amateur Observing Campaign and Lessons for the Future — Usher et al.",
+      "type": "journal article",
+      "reporter_role": "Campaign scientists assessing volunteer observing",
+      "published": "2020",
+      "accessed": "2026-12-24",
+      "scope_read": "Public institutional full manuscript, campaign objectives, data submission, results and limitations",
+      "access_limit": "Known submitted files are not all usable or independent observations; survey responses did not reveal much about non-participation. No private data retained.",
+      "evidence_chain": "Rosetta-amateur-campaign",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0200Z-S07",
+      "key": "doi:10.3847/1538-4357/ad5666",
+      "url": "https://doi.org/10.3847/1538-4357/ad5666",
+      "title": "The Zwicky Transient Facility Bright Transient Survey. III. BTSbot: Automated Identification and Follow-up of Bright Transients with Deep Learning — Rehemtulla et al.",
+      "type": "journal article",
+      "reporter_role": "Survey software and astronomy researchers",
+      "published": "2024",
+      "accessed": "2026-12-24",
+      "scope_read": "Full author preprint, performance tests, implementation and limitations; published DOI verified",
+      "access_limit": "Performance measured on a particular bright survey sample and policy; not all candidate detections are genuine or all phenomena automated. Not evidence of replacement of researchers' general judgment.",
+      "evidence_chain": "ZTF-BTSbot-2024",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0200Z-S08",
+      "key": "doi:10.1088/1538-3873/ac44f0",
+      "url": "https://doi.org/10.1088/1538-3873/ac44f0",
+      "title": "Citizen ASAS-SN Data Release I: Variable Star Classification Using Citizen Science — Christy et al.",
+      "type": "journal article",
+      "reporter_role": "Survey researchers and citizen science organizers",
+      "published": "2022",
+      "accessed": "2026-12-24",
+      "scope_read": "Full author preprint, classification workflow, results, sections 5–6 and discussion; publication DOI checked",
+      "access_limit": "Project-based performance comparison partly overlaps with older machine training examples; volunteer labels are not universally correct and the resulting classifier is tested on this dataset.",
+      "evidence_chain": "Citizen-ASAS-SN-DR1",
+      "related_ids": []
+    },
+    {
+      "id": "S20261224T0200Z-S09",
+      "key": "url:https://rubinobs.org/news/first-alerts",
+      "url": "https://rubinobs.org/news/first-alerts",
+      "title": "NSF–DOE Vera C. Rubin Observatory Launches Real-Time Discovery Machine for Monitoring the Night Sky",
+      "type": "institutional announcement",
+      "reporter_role": "Observatory team and funders",
+      "published": "2026-02-25",
+      "accessed": "2026-12-24",
+      "scope_read": "Full launch announcement, measured first night and alert broker description",
+      "access_limit": "Institutional announcement, first-night count is not routine output or number of independent discoveries. Future scale and downstream results not yet established by this source.",
+      "evidence_chain": "Rubin-first-alerts-Feb2026",
+      "related_ids": [
+        "S20261224T0200Z-S10"
+      ]
+    },
+    {
+      "id": "S20261224T0200Z-S10",
+      "key": "url:https://www.rubin.community/t/first-alerts-have-arrived/11642",
+      "url": "https://www.rubin.community/t/first-alerts-have-arrived/11642",
+      "title": "First Alerts have arrived! — Rubin Observatory LSST Community forum",
+      "type": "professional forum",
+      "reporter_role": "Observatory team members and community participants",
+      "published": "2026-02-26",
+      "accessed": "2026-12-24",
+      "scope_read": "Full visible thread including staff replies through March 13",
+      "access_limit": "Same milestone as announcement, not independent replication. Preliminary accuracy comment has no quantified effect and user report does not verify cause of the missing alerts.",
+      "evidence_chain": "Rubin-first-alerts-Feb2026",
+      "related_ids": [
+        "S20261224T0200Z-S09"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261224T0200Z-O01",
+      "source_id": "S20261224T0200Z-S01",
+      "locator": "Full post, survey limitations and proposed complementary roles",
+      "evidence_kind": "professional argument and proposed activities",
+      "observation": "The director anticipates that Rubin's much larger survey will reveal previously unknown variables and argues that smaller instruments can pursue bright objects, fast-changing targets and targeted follow-up. He points out that the survey cannot measure every brightness range or revisit every object when needed.",
+      "interpretation": "A new capability may alter which observation is valuable rather than end the role of the smaller research community.",
+      "limits": "Advocacy by association leadership before full survey operations; not a measured forecast of participation or discovery outcomes.",
+      "context": "Amateur and professional time-domain astronomy",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "observational astronomy"
+      ],
+      "activities": [
+        "selecting new research targets",
+        "follow-up observation"
+      ],
+      "methods": [
+        "targeted monitoring",
+        "sky surveys"
+      ],
+      "frameworks_or_combinations": [
+        "complementary observation"
+      ],
+      "tools": [
+        "small telescopes",
+        "Rubin"
+      ],
+      "signals": [
+        "changing roles",
+        "proposed opportunity"
+      ],
+      "technology_maturity": "announced and existing capabilities",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O02",
+      "source_id": "S20261224T0200Z-S02",
+      "locator": "Full post, role of the photometry and linked primary article",
+      "evidence_kind": "reported contribution",
+      "observation": "Calderwood describes a group monitoring Betelgeuse since 2018. Two observers' near-contemporaneous measurements contributed to interpreting light from the large professional telescope's imaging, and both are authors of the scientific paper.",
+      "interpretation": "Long-running small-scale observation can become relevant to an unforeseen later question that a powerful new instrument alone cannot settle.",
+      "limits": "Author is a contributor and association promotes volunteer engagement; the linked scientific paper is the same study, not independent confirmation.",
+      "context": "Variable star observing",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "observational astronomy"
+      ],
+      "activities": [
+        "long-term monitoring",
+        "collaboration",
+        "measurement interpretation"
+      ],
+      "methods": [
+        "photometry",
+        "imaging"
+      ],
+      "frameworks_or_combinations": [
+        "complementary observation"
+      ],
+      "tools": [
+        "small telescopes",
+        "VLT"
+      ],
+      "signals": [
+        "positive experience",
+        "role complement"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O03",
+      "source_id": "S20261224T0200Z-S03",
+      "locator": "Open full paper, sections 2–5 and conclusions",
+      "evidence_kind": "empirical research report",
+      "observation": "The paper explicitly uses AAVSO photometry from two dates close to its December 2024 imaging to characterize the brightness of the primary star. Two image-analysis approaches support detection of a secondary source. The paper says confirmation that the object is gravitationally bound still requires a second observing epoch.",
+      "interpretation": "Complementarity extends beyond repeating a measurement: the volunteer measurements supply contemporaneous context for interpretation of a second type of observation.",
+      "limits": "One system and observing epoch; the AAVSO blog reports this same case. Evidence of a secondary source does not establish binding or a general benefit of citizen observation.",
+      "context": "Joint variable-star research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational astronomy"
+      ],
+      "activities": [
+        "combining measurements",
+        "interpreting images"
+      ],
+      "methods": [
+        "photometry",
+        "astronomical imaging"
+      ],
+      "frameworks_or_combinations": [
+        "multi-instrument observation"
+      ],
+      "tools": [
+        "AAVSO",
+        "VLT"
+      ],
+      "signals": [
+        "demonstrated complementarity",
+        "unresolved question"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O04",
+      "source_id": "S20261224T0200Z-S04",
+      "locator": "Published full paper, catalogue method, results and discussion",
+      "evidence_kind": "comparative observational findings",
+      "observation": "In the 2018–20 sample the survey found 443 supernovae; the authors attribute 952 additional discoveries to other professional surveys and 83 to amateurs. Amateurs moved from third in discovery counts in 2017 to fifth in 2018–20. They still contributed differently distributed discoveries, including very bright events; the authors discuss selection associated with the galaxies observers and surveys sampled.",
+      "interpretation": "A previously substantial discovery role can shrink as automated surveys expand while a remaining complementary observation niche persists.",
+      "limits": "Catalogue's magnitude range and survey completeness criteria changed across periods, and counts are not all contributions or a census of amateur participation.",
+      "context": "Automated transient survey",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational astronomy",
+        "survey research"
+      ],
+      "activities": [
+        "discovery",
+        "population study",
+        "cataloguing"
+      ],
+      "methods": [
+        "automated survey",
+        "comparative catalogue"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ASAS-SN",
+        "ATLAS",
+        "ZTF",
+        "Gaia"
+      ],
+      "signals": [
+        "declining traditional activity",
+        "complementary niche"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O05",
+      "source_id": "S20261224T0200Z-S05",
+      "locator": "Full open paper, program selection, workflow, results and discussion",
+      "evidence_kind": "program outcomes and reported experience",
+      "observation": "Among 104 participants in 2022–25, the team reports 30 validated light curves for 25 prioritized exoplanets. Remote observatories, small teams, learning about target selection, and analysis/presentation made participation possible for people without equipment. The authors estimate about half a full-time equivalent in coordination effort. Participant survey responses valued choosing and observing targets as well as analyzing data.",
+      "interpretation": "Robotic equipment can expand people's role beyond classification if an organization allocates time, teaching and participation in decisions; it does not remove work of coordination.",
+      "limits": "Organizer evaluation, voluntary applications and survey, no controlled estimate of learning or role change; published counts not a general effect of remote access.",
+      "context": "Exoplanet monitoring citizen science",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "observational astronomy"
+      ],
+      "activities": [
+        "planning",
+        "remote observation",
+        "analysis",
+        "learning"
+      ],
+      "methods": [
+        "photometry",
+        "team learning",
+        "survey"
+      ],
+      "frameworks_or_combinations": [
+        "guided full-cycle participation"
+      ],
+      "tools": [
+        "remote observatories",
+        "ExoClock"
+      ],
+      "signals": [
+        "previously unavailable participation",
+        "coordination cost"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O06",
+      "source_id": "S20261224T0200Z-S06",
+      "locator": "Public institutional full manuscript, campaign objectives, data submission, results and limitations",
+      "evidence_kind": "campaign report and evaluation",
+      "observation": "The organizers identified 10,432 submitted observation files from 26 individuals or groups spanning 284 dates. The volunteers provided temporal and spatial views complementary to close observations by the spacecraft. The authors also describe differing data quality and metadata and work on collation stopping when funding ended, with two partially overlapping repositories remaining.",
+      "interpretation": "A complementary observation channel can be valuable while creating ongoing work that is not covered by the capabilities of the main instrument or campaign duration.",
+      "limits": "Known submitted files are not all usable or independent observations; survey responses did not reveal much about non-participation. No private data retained.",
+      "context": "Professional and amateur comet research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "observational astronomy"
+      ],
+      "activities": [
+        "monitoring",
+        "complementary observation",
+        "campaign support"
+      ],
+      "methods": [
+        "imaging",
+        "survey",
+        "archive review"
+      ],
+      "frameworks_or_combinations": [
+        "ground and spacecraft observation"
+      ],
+      "tools": [
+        "Rosetta",
+        "FITS"
+      ],
+      "signals": [
+        "positive use",
+        "maintenance constraint"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O07",
+      "source_id": "S20261224T0200Z-S07",
+      "locator": "Full author preprint, performance tests, implementation and limitations; published DOI verified",
+      "evidence_kind": "evaluated implementation",
+      "observation": "The team reports all bright transients in its held-out test set identified, with 93% purity for one triggering policy. Comparison with human scanners showed comparable speed in the test set, although some more recent timing measures were slower. Integration with other tools enabled an end-to-end automatically identified and classified transient.",
+      "interpretation": "For a defined observation class, automated follow-up can genuinely replace daily manual scanning; the amateur-complement argument cannot be universal.",
+      "limits": "Performance measured on a particular bright survey sample and policy; not all candidate detections are genuine or all phenomena automated. Not evidence of replacement of researchers' general judgment.",
+      "context": "Professional time-domain astronomy",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational astronomy",
+        "observational astronomy"
+      ],
+      "activities": [
+        "identification",
+        "follow-up",
+        "classification"
+      ],
+      "methods": [
+        "machine learning",
+        "held-out testing",
+        "operational comparison"
+      ],
+      "frameworks_or_combinations": [
+        "automated survey pipeline"
+      ],
+      "tools": [
+        "BTSbot",
+        "ZTF"
+      ],
+      "signals": [
+        "automation replaces a specific activity",
+        "counterevidence"
+      ],
+      "technology_maturity": "evaluated implementation",
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261224T0200Z-O08",
+      "source_id": "S20261224T0200Z-S08",
+      "locator": "Full author preprint, classification workflow, results, sections 5–6 and discussion; publication DOI checked",
+      "evidence_kind": "empirical project results",
+      "observation": "Volunteers classified a set of 40,640 new variable candidates; the study reports 10,420 new variables. A previously trained machine classifier assigned some spurious signals to variable classes; the volunteers' separate junk labels supplied training examples for a new classifier. Volunteers also discussed unusual curves and marked some for further investigation.",
+      "interpretation": "A new high-volume observation capability can lead to different volunteer work, including noticing unusual cases and improving automation itself.",
+      "limits": "Project-based performance comparison partly overlaps with older machine training examples; volunteer labels are not universally correct and the resulting classifier is tested on this dataset.",
+      "context": "Citizen astronomy classification",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "computational astronomy"
+      ],
+      "activities": [
+        "classifying candidates",
+        "noticing anomalies",
+        "training classifiers"
+      ],
+      "methods": [
+        "visual classification",
+        "machine learning",
+        "forum discussion"
+      ],
+      "frameworks_or_combinations": [
+        "human and machine classification"
+      ],
+      "tools": [
+        "Zooniverse",
+        "ASAS-SN"
+      ],
+      "signals": [
+        "changing contribution",
+        "new capacity",
+        "classification limitations"
+      ],
+      "technology_maturity": "demonstrated research use",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O09",
+      "source_id": "S20261224T0200Z-S09",
+      "locator": "Full launch announcement, measured first night and alert broker description",
+      "evidence_kind": "reported implementation milestone",
+      "observation": "The observatory reports issuing 800,000 public alerts on 24 February 2026. A network of broker services receives and categorizes these events for interested researchers. The announcement describes eventual capacity of up to seven million alerts per night.",
+      "interpretation": "The capability changes the practical task from finding a change unaided to selecting a potentially important change while follow-up is still possible.",
+      "limits": "Institutional announcement, first-night count is not routine output or number of independent discoveries. Future scale and downstream results not yet established by this source.",
+      "context": "Astronomical observatory and collaborators",
+      "regions": [
+        "Chile",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational astronomy"
+      ],
+      "activities": [
+        "event detection",
+        "selecting follow-up",
+        "coordination"
+      ],
+      "methods": [
+        "automated sky survey",
+        "alert brokerage"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Rubin",
+        "community brokers"
+      ],
+      "signals": [
+        "new scale",
+        "new access",
+        "follow-up demands"
+      ],
+      "technology_maturity": "operational milestone",
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261224T0200Z-O10",
+      "source_id": "S20261224T0200Z-S10",
+      "locator": "Full visible thread including staff replies through March 13",
+      "evidence_kind": "reported implementation and unresolved questions",
+      "observation": "A staff announcement distinguishes the first public alerts from formal survey commencement. A question about volunteer training-data contributions receives an affirmative staff response; asked about accuracy, another staff member reports preliminary improvement but says analysis is not complete. A later commenter reports no alerts in two nights; staff link to operational status information.",
+      "interpretation": "Publicly accessible alerts still require interpretation of system status, and volunteers can contribute to the infrastructure itself.",
+      "limits": "Same milestone as announcement, not independent replication. Preliminary accuracy comment has no quantified effect and user report does not verify cause of the missing alerts.",
+      "context": "Astronomical research community",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "observational astronomy"
+      ],
+      "activities": [
+        "alert monitoring",
+        "training data",
+        "checking system availability"
+      ],
+      "methods": [
+        "forum discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Rubin",
+        "Zooniverse"
+      ],
+      "signals": [
+        "unresolved outcome",
+        "new role",
+        "operational uncertainty"
+      ],
+      "technology_maturity": "reported operational milestone",
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to a different domain in the next session. A later distinct inquiry could compare how institutions identify new roles that become possible after a capability changes, including cases where no complementary role survives."
+}
