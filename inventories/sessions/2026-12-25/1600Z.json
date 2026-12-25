@@ -1,0 +1,804 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1600Z",
+  "scheduled_for": "2026-12-25T16:00:00Z",
+  "recorded_at": "2026-12-25T16:04:18.835Z",
+  "note_path": "rounds/ongoing/2026-12-25/1600Z.md",
+  "status": "evidence",
+  "question": "When investigators or research support workers perform sustained observation, detection, interviewing or annotation, how does their changing capacity alter what can be investigated? What distinguishes fatigue, adaptation, learned efficiency, shifting target availability, task difficulty, workload and the observer's own choice of pace?",
+  "queries": [
+    "observer fatigue field ecology bird survey counting time of day observer fatigue detection study research",
+    "systematic review screening fatigue order effects eligibility abstract screening reviewers fatigue study",
+    "observer fatigue behavioural research video coding observer drift fatigue experimental study",
+    "histopathology radiology observer fatigue diagnostic performance time on task systematic studies counter evidence study",
+    "\"annotation fatigue\" human annotators data labeling annotation quality order empirical study cognitive fatigue time",
+    "\"observer fatigue\" ecological surveys observer performance aerial survey wildlife study fatigue detection",
+    "\"observer fatigue\" \"observer drift\" behavior coding empirical experiment interobserver reliability session",
+    "systematic review abstract screening reviewer fatigue errors sequential screening order study accuracy workload",
+    "archaeological field survey observer fatigue artefact detection fieldwalking experiment fatigue surveyor",
+    "human annotation fatigue repeated text labeling quality annotation order time on task crowdsourcing empirical study",
+    "observer fatigue time on task researchers annotation signal detection systematic review breaks radiology mammography randomized fatigue study CO-OPS",
+    "sensory panel tasting fatigue order effect panelist discrimination repeated evaluation sensory science empirical assessor fatigue",
+    "Effect of Using the Same vs Different Order for Second Readings of Screening Mammograms randomized clinical trial DOI JAMA Taylor Phillips 2016",
+    "observer drift observational research behavior coding systematic drift observers reliability empirical video coding study observer drift",
+    "fatigue crowdsourcing annotation time on task quality decisions microtasks fatigue task length data labeling paper",
+    "annotation fatigue task order quality human annotators research fatigue crowdsourcing data annotation empirical task length NLP",
+    "\"Fatigue and vigilance in medical experts detecting breast cancer\" DOI Taylor Phillips 2024",
+    "\"Retrospective Review of the Drop in Observer Detection Performance\" DOI Taylor Phillips",
+    "\"A Glimpse Far into the Future\" Hata DOI cscw",
+    "\"Counts of Migrant Raptors\" Sattler Bart observer efficiency actual title",
+    "survey interviewer fatigue time on task interviewer performance field survey data quality interviewer fatigue empirical survey interviews",
+    "interviewer fatigue number interviews sequence survey data quality interviewers learning fatigue survey research field study",
+    "\"observer drift\" behavior coding empirical study observer accuracy over time data collectors 1975 1980",
+    "researcher fatigue qualitative fieldwork interview fatigue quality researcher diaries interviewing multiple interviews day",
+    "\"Data Collection Challenges and Recommendations for Early Career Researchers\" Rimando DOI",
+    "\"Positive Learning or Deviant Interviewing\" DOI authors",
+    "\"Methods to Improve Reliability of Video Recorded Behavioral Data\" DOI Haidet",
+    "\"Bias in the Loop: How Humans Evaluate AI-Generated Suggestions\" DOI authors"
+  ],
+  "screened": [
+    {
+      "candidate": "The Augmented Social Scientist",
+      "reason": "Already indexed S20261224T0600Z-S05; fatigue was proposed rather than independently measured. No new count."
+    },
+    {
+      "candidate": "Respondent fatigue surveys and sleep studies",
+      "reason": "Research subjects' fatigue rather than the investigator's capacity; adjacent prior inventories."
+    },
+    {
+      "candidate": "Single-reviewer abstract screening and general error rates",
+      "reason": "Differences in accuracy by reviewer count do not establish within-reviewer fatigue; omitted."
+    },
+    {
+      "candidate": "Radiology systematic reviews and 2012 pilot",
+      "reason": "Selected original experiment and controlled field analysis; avoid multiplying counts from same research program."
+    },
+    {
+      "candidate": "Sensory panel ISO excerpts",
+      "reason": "No verified comparative outcome on repeated expert observation; not counted."
+    },
+    {
+      "candidate": "A Primer on Observational Measurement",
+      "reason": "Full access blocked by CAPTCHA, not needed given field and coding evidence."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1600Z-S01",
+      "key": "doi:10.1071/wr18016",
+      "url": "https://doi.org/10.1071/wr18016",
+      "title": "Do observer fatigue and taxon-bias compromise visual encounter surveys for small vertebrates?",
+      "type": "scientific publication",
+      "reporter_role": "primary field analysis",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "full paper",
+      "access_limit": "No direct measure of individual fatigue; one tropical field context, different visibility and taxa; no universal guarantee of reliable long-duration surveys.",
+      "evidence_chain": "S20261225T1600Z-C01",
+      "related_ids": [
+        "S20261225T1150Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S02",
+      "key": "doi:10.1002/jwmg.204",
+      "url": "https://doi.org/10.1002/jwmg.204",
+      "title": "Detection probability in aerial surveys of feral horses",
+      "type": "scientific publication",
+      "reporter_role": "primary field analysis",
+      "published": 2012,
+      "accessed": "2026-12-25",
+      "scope_read": "USGS abstract and publisher abstract (full inaccessible)",
+      "access_limit": "Observational proxy rather than independently measured fatigue; two platforms with different conditions; not a universal time limit.",
+      "evidence_chain": "S20261225T1600Z-C02",
+      "related_ids": [
+        "S20261225T1600Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S03",
+      "key": "url:https://sora.unm.edu/sites/default/files/journals/jfo/v055n04/p0415-p0423.pdf",
+      "url": "https://sora.unm.edu/sites/default/files/journals/jfo/v055n04/p0415-p0423.pdf",
+      "title": "Reliability of Counts of Migrating Raptors: An Experimental Analysis",
+      "type": "scientific publication",
+      "reporter_role": "primary field analysis",
+      "published": 1984,
+      "accessed": "2026-12-25",
+      "scope_read": "full journal paper",
+      "access_limit": "One main observer and site; comparison itself samples sky sectors, with model assumptions. Proposed sampling improvement not prospectively tested.",
+      "evidence_chain": "S20261225T1600Z-C03",
+      "related_ids": [
+        "S20261225T1600Z-S01",
+        "S20261225T1600Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S04",
+      "key": "doi:10.1038/s41598-024-68512-6",
+      "url": "https://doi.org/10.1038/s41598-024-68512-6",
+      "title": "A quantitative assessment of continuous versus structured methods for the detection of marine mammals and seabirds via opportunistic shipboard surveys",
+      "type": "scientific publication",
+      "reporter_role": "primary method comparison",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "full text",
+      "access_limit": "Fatigue was subjective, not quantitatively tested; insufficient observers to pair simultaneous protocols; ecological variation and effort still matter.",
+      "evidence_chain": "S20261225T1600Z-C04",
+      "related_ids": [
+        "S20261225T1600Z-S01",
+        "S20261225T1600Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S05",
+      "key": "doi:10.1007/s10278-014-9717-9",
+      "url": "https://doi.org/10.1007/s10278-014-9717-9",
+      "title": "Retrospective Review of the Drop in Observer Detection Performance Over Time in Lesion-enriched Experimental Studies",
+      "type": "scientific publication",
+      "reporter_role": "secondary experimental analysis",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "Selected available datasets, original designs not optimized for this question, exploratory tests without multiplicity adjustment, artificially enriched case sets.",
+      "evidence_chain": "S20261225T1600Z-C05",
+      "related_ids": [
+        "S20261225T1600Z-S03",
+        "S20261225T1600Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S06",
+      "key": "doi:10.1001/jama.2016.5257",
+      "url": "https://doi.org/10.1001/jama.2016.5257",
+      "title": "Effect of Using the Same vs Different Order for Second Readings of Screening Mammograms on Rates of Breast Cancer Detection: A Randomized Clinical Trial",
+      "type": "scientific publication",
+      "reporter_role": "pragmatic cluster randomized trial",
+      "published": 2016,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "Specific dual-reading workflow and usual batch sizes; the trial does not establish effects of prolonged mandatory shifts or other tasks. Methodological result, not clinical advice.",
+      "evidence_chain": "S20261225T1600Z-C06",
+      "related_ids": [
+        "S20261225T1600Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S07",
+      "key": "doi:10.1073/pnas.2309576121",
+      "url": "https://doi.org/10.1073/pnas.2309576121",
+      "title": "Fatigue and vigilance in medical experts detecting breast cancer",
+      "type": "scientific publication",
+      "reporter_role": "secondary controlled-field analysis",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "full article PDF",
+      "access_limit": "Same 360 readers as the 2016 trial, not independent evidence; observational break scheduling, particular expertise and context. Not a general rule about hours of work.",
+      "evidence_chain": "S20261225T1600Z-C06",
+      "related_ids": [
+        "S20261225T1600Z-S06",
+        "S20261225T1600Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S08",
+      "key": "doi:10.1145/2998181.2998248",
+      "url": "https://doi.org/10.1145/2998181.2998248",
+      "title": "A Glimpse Far into the Future: Understanding Long-term Crowd Worker Quality",
+      "type": "scientific publication",
+      "reporter_role": "longitudinal analysis and experiment",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "full conference paper",
+      "access_limit": "Workers could take breaks or leave; group and worker selection matter; task-specific accuracy, not all kinds of analytic interpretation or welfare.",
+      "evidence_chain": "S20261225T1600Z-C07",
+      "related_ids": [
+        "S20261225T1600Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S09",
+      "key": "doi:10.1002/jrsm.1354",
+      "url": "https://doi.org/10.1002/jrsm.1354",
+      "title": "Best practice guidelines for abstract screening large-evidence systematic reviews and meta-analyses",
+      "type": "scientific publication",
+      "reporter_role": "practitioner methods guidance",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "Guidelines grounded in experience and illustrative examples, not controlled evidence that fatigue caused errors or that burst length works universally; agreement is not necessarily accuracy.",
+      "evidence_chain": "S20261225T1600Z-C08",
+      "related_ids": [
+        "S20261225T1600Z-S08",
+        "S20261224T0600Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S10",
+      "key": "doi:10.1002/nur.20334",
+      "url": "https://doi.org/10.1002/nur.20334",
+      "title": "Methods to Improve Reliability of Video Recorded Behavioral Data",
+      "type": "scientific publication",
+      "reporter_role": "practitioner methods article",
+      "published": 2009,
+      "accessed": "2026-12-25",
+      "scope_read": "full text",
+      "access_limit": "Recommendations and team practices rather than a controlled comparison of fatigue mitigation; agreement threshold is study-specific, not proof of truth.",
+      "evidence_chain": "S20261225T1600Z-C09",
+      "related_ids": [
+        "S20261225T1600Z-S09",
+        "S20261225T1600Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S11",
+      "key": "doi:10.1162/99608f92.0e98898d",
+      "url": "https://doi.org/10.1162/99608f92.0e98898d",
+      "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+      "type": "scientific publication",
+      "reporter_role": "factorial experiment",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "One 10-instance simulated AI-assisted annotation domain; time association is observational and model results nuanced. Not evidence of absence of fatigue in longer tasks.",
+      "evidence_chain": "S20261225T1600Z-C10",
+      "related_ids": [
+        "S20261225T1600Z-S08",
+        "S20261224T0600Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S12",
+      "key": "doi:10.46743/2160-3715/2015.2428",
+      "url": "https://doi.org/10.46743/2160-3715/2015.2428",
+      "title": "Data Collection Challenges and Recommendations for Early Career Researchers",
+      "type": "scientific publication",
+      "reporter_role": "first-person researcher experiences",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "full author article",
+      "access_limit": "Retrospective practitioner accounts; no standardized fatigue measure, quantified loss of evidence or validated numerical scheduling limit. No private participant material retained.",
+      "evidence_chain": "S20261225T1600Z-C11",
+      "related_ids": [
+        "S20261225T1600Z-S10",
+        "S20261225T1600Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S13",
+      "key": "doi:10.1093/jssam/smab003",
+      "url": "https://doi.org/10.1093/jssam/smab003",
+      "title": "Positive Learning or Deviant Interviewing? Mechanisms of Experience on Interviewer Behavior",
+      "type": "scientific publication",
+      "reporter_role": "primary secondary survey analysis",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "Observational analysis and two proxy quality indicators, not a direct measure of fatigue or all interview behaviors; specific population and survey program.",
+      "evidence_chain": "S20261225T1600Z-C12",
+      "related_ids": [
+        "S20261225T1600Z-S12",
+        "S20261225T1600Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1600Z-S14",
+      "key": "doi:10.2478/jos-2020-0029",
+      "url": "https://doi.org/10.2478/jos-2020-0029",
+      "title": "Measurement of Interviewer Workload within the Survey and an Exploration of Workload Effects on Interviewers’ Field Efforts and Performance",
+      "type": "scientific publication",
+      "reporter_role": "primary secondary survey analysis",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "full journal PDF",
+      "access_limit": "Assigned cases are imperfect workload measures; observational association, not independent fatigue measurement, and study addresses recruitment rather than per-item accuracy.",
+      "evidence_chain": "S20261225T1600Z-C13",
+      "related_ids": [
+        "S20261225T1600Z-S13"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1600Z-O01",
+      "source_id": "S20261225T1600Z-S01",
+      "locator": "full paper",
+      "evidence_kind": "counterevidence",
+      "observation": "Lardner and colleagues analyzed over 23,000 sightings by 29 observers on nocturnal surveys lasting four hours, some over 31 nights. Contrasting two immobile lizard taxa revealed opposite within-evening trends; detections of mobile small mammals declined strongly. Counts did not decline over successive nights. Strong individual and taxon-related detection differences remained.",
+      "interpretation": "A decline over an observation shift may reflect the phenomenon's diurnal behavior rather than tired observers; relatively stable targets can help distinguish these explanations.",
+      "limits": "No direct measure of individual fatigue; one tropical field context, different visibility and taxa; no universal guarantee of reliable long-duration surveys.",
+      "context": "Field ecology",
+      "regions": [
+        "Saipan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecology",
+        "conservation"
+      ],
+      "activities": [
+        "field observation",
+        "counting"
+      ],
+      "methods": [
+        "mixed-effects models",
+        "comparative detection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "negative finding",
+        "observer variation",
+        "confounding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "contradictory"
+    },
+    {
+      "id": "S20261225T1600Z-O02",
+      "source_id": "S20261225T1600Z-S02",
+      "locator": "USGS abstract and publisher abstract (full inaccessible)",
+      "evidence_kind": "observed association",
+      "observation": "A researcher analyzed dual independent observers' sightings across 24 fixed-wing and 16 helicopter surveys. A time-on-survey proxy for fatigue was a predictor of lower detection in the helicopter model after prolonged observation (odds ratio 0.278); vegetation, group and viewing factors also mattered.",
+      "interpretation": "The effect of duration is context-specific and can be jointly investigated with viewing conditions, observer skill and independent observations.",
+      "limits": "Observational proxy rather than independently measured fatigue; two platforms with different conditions; not a universal time limit.",
+      "context": "Wildlife inventory",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "wildlife research"
+      ],
+      "activities": [
+        "aerial survey",
+        "detection analysis"
+      ],
+      "methods": [
+        "independent observers",
+        "mixed-effects regression"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "possible fatigue effect",
+        "confounding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O03",
+      "source_id": "S20261225T1600Z-S03",
+      "locator": "full journal paper",
+      "evidence_kind": "observed association",
+      "observation": "Gene Sattler and Jonathan Bart compared an official hawk count against a second observer systematically sampling portions of the sky at Derby Hill. Estimated detections differed between species, roughly 40–80%, and varied with effort and visibility. They attributed part of changing efficiency to fatigue and proposed a discontinuous sampling design instead of constant watching.",
+      "interpretation": "Continuous vigilance is not necessarily a better measurement design; known sampling effort and comparative observations can expose missed events.",
+      "limits": "One main observer and site; comparison itself samples sky sectors, with model assumptions. Proposed sampling improvement not prospectively tested.",
+      "context": "Field ornithology",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecology",
+        "ornithology"
+      ],
+      "activities": [
+        "counting",
+        "observer comparison"
+      ],
+      "methods": [
+        "systematic sampling",
+        "detection analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "observer effort",
+        "proposed method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O04",
+      "source_id": "S20261225T1600Z-S04",
+      "locator": "full text",
+      "evidence_kind": "reported experience and observed results",
+      "observation": "Viola and colleagues compared continuous and structured snapshot monitoring offshore Tasmania; continuous watch found more species, but snapshot observers could assist other operations and reported less fatigue. Observers felt that combined monitoring of birds and mammals was less tiring than watching exclusively for rare cetaceans.",
+      "interpretation": "A broadening of the observation activity might sustain engagement, whereas structured sampling can trade some discovery opportunities for different research or operational uses of time.",
+      "limits": "Fatigue was subjective, not quantitatively tested; insufficient observers to pair simultaneous protocols; ecological variation and effort still matter.",
+      "context": "Shipboard marine ecology",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "marine ecology"
+      ],
+      "activities": [
+        "continuous watch",
+        "sampling"
+      ],
+      "methods": [
+        "method comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported fatigue",
+        "task design",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O05",
+      "source_id": "S20261225T1600Z-S05",
+      "locator": "full article",
+      "evidence_kind": "mixed findings",
+      "observation": "Taylor-Phillips and colleagues reanalyzed six studies combined into five datasets. Case processing became 9–23% faster; longer experimental sessions showed lower sensitivity or increased specificity, while 27–50-case sessions did not show that pattern and one showed increased sensitivity.",
+      "interpretation": "Observer fatigue, adaptation to prevalence, altered decision criteria and early practice are competing explanations; a faster observer is neither necessarily better nor worse.",
+      "limits": "Selected available datasets, original designs not optimized for this question, exploratory tests without multiplicity adjustment, artificially enriched case sets.",
+      "context": "Diagnostic observer-performance research",
+      "regions": [
+        "UK and United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "medical imaging research",
+        "human factors"
+      ],
+      "activities": [
+        "image interpretation",
+        "secondary analysis"
+      ],
+      "methods": [
+        "mixed-effects models",
+        "signal detection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "time-on-task",
+        "alternative explanation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O06",
+      "source_id": "S20261225T1600Z-S06",
+      "locator": "full article",
+      "evidence_kind": "counterevidence",
+      "observation": "Taylor-Phillips and colleagues randomized reading order for 360 qualified readers in 46 English centers across 1,194,147 screening cases. Reversing the second reader's order did not significantly alter detection (difference 0.01 percentage points; confidence interval −0.02 to 0.04), recall or disagreement.",
+      "interpretation": "A laboratory-derived hypothesis about fatigue and the proposed corrective workflow can fail a pragmatic test; consistency of judgment over time should be investigated rather than assumed.",
+      "limits": "Specific dual-reading workflow and usual batch sizes; the trial does not establish effects of prolonged mandatory shifts or other tasks. Methodological result, not clinical advice.",
+      "context": "Diagnostic workflow experiment",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "medical imaging research",
+        "human factors"
+      ],
+      "activities": [
+        "dual reading",
+        "workflow trial"
+      ],
+      "methods": [
+        "cluster randomization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "null intervention result",
+        "laboratory-field contrast"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "contradictory"
+    },
+    {
+      "id": "S20261225T1600Z-O07",
+      "source_id": "S20261225T1600Z-S07",
+      "locator": "full article PDF",
+      "evidence_kind": "counterevidence",
+      "observation": "Taylor-Phillips and colleagues reanalyzed the >1 million-case CO-OPS data with randomized presentation order and self-paced expert work. False alarms declined and speed improved over sessions, without significant sensitivity loss. Patterns differed after breaks; analyses checked session length and case order.",
+      "interpretation": "The observer's state may evolve beneficially during real, self-paced expert work, despite laboratory assumptions of deterioration. Breaks, learning and adaptation need separate evidence.",
+      "limits": "Same 360 readers as the 2016 trial, not independent evidence; observational break scheduling, particular expertise and context. Not a general rule about hours of work.",
+      "context": "Diagnostic observer-performance research",
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "medical imaging research",
+        "human factors"
+      ],
+      "activities": [
+        "secondary analysis",
+        "case interpretation"
+      ],
+      "methods": [
+        "controlled field data",
+        "signal detection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "self-paced work"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "contradictory"
+    },
+    {
+      "id": "S20261225T1600Z-O08",
+      "source_id": "S20261225T1600Z-S08",
+      "locator": "full conference paper",
+      "evidence_kind": "counterevidence",
+      "observation": "Hata, Krishna, Li and Bernstein analyzed 8.89 million image-related annotations across three datasets, around 6,400 workers, and a separate experiment involving 1,134 workers and 676,628 annotations. Accuracy generally remained stable while workers became faster; changing acceptance thresholds did not induce consistent accuracy changes, though some workers stopped doing the task.",
+      "interpretation": "Repeated annotation is not automatically associated with decay; voluntary pacing, learned strategies and selective persistence differ from compulsory sustained monitoring.",
+      "limits": "Workers could take breaks or leave; group and worker selection matter; task-specific accuracy, not all kinds of analytic interpretation or welfare.",
+      "context": "Crowdsourced research data",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "HCI research",
+        "data annotation"
+      ],
+      "activities": [
+        "microtask labeling",
+        "longitudinal analysis"
+      ],
+      "methods": [
+        "observational analysis",
+        "randomized experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "stability",
+        "self-selection",
+        "negative finding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "contradictory"
+    },
+    {
+      "id": "S20261225T1600Z-O09",
+      "source_id": "S20261225T1600Z-S09",
+      "locator": "full article",
+      "evidence_kind": "reported practice and proposed guidance",
+      "observation": "Review-methods authors recommend structuring eligibility questions, screening in short focused bouts, periodic reconciliation and inspecting timestamped screening agreement over time. Their examples distinguish drift, clarification and improved agreement during actual projects.",
+      "interpretation": "Monitoring agreement longitudinally may help reveal evolving interpretations rather than assume screening quality is constant; alternative task design may reduce effort without replacing the reviewer.",
+      "limits": "Guidelines grounded in experience and illustrative examples, not controlled evidence that fatigue caused errors or that burst length works universally; agreement is not necessarily accuracy.",
+      "context": "Evidence synthesis",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "abstract screening",
+        "reconciliation"
+      ],
+      "methods": [
+        "workflow design",
+        "longitudinal agreement checks"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "proposed solution",
+        "researcher workload"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O10",
+      "source_id": "S20261225T1600Z-S10",
+      "locator": "full text",
+      "evidence_kind": "reported practice",
+      "observation": "Haidet, Tate, Divirgilio-Thomas, Kolanowski and Happ describe coding across three clinical research settings. Their teams train coders to pause when fatigued, divide behaviors between raters and check calibration on a continuing subset of recordings, retraining when agreement falls. Video replay provides flexibility but omits some context.",
+      "interpretation": "Research observation can be separated from real-time collection so people can pace themselves, and calibration can reveal drift; the record may lose contextual aspects live observation could capture.",
+      "limits": "Recommendations and team practices rather than a controlled comparison of fatigue mitigation; agreement threshold is study-specific, not proof of truth.",
+      "context": "Video behavioral research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "nursing research",
+        "behavioral research"
+      ],
+      "activities": [
+        "video coding",
+        "calibration"
+      ],
+      "methods": [
+        "observer training",
+        "repeated calibration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing practice",
+        "observer drift",
+        "recording tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O11",
+      "source_id": "S20261225T1600Z-S11",
+      "locator": "full article",
+      "evidence_kind": "counterevidence",
+      "observation": "Beck, Eckman, Kern and Kreuter randomized annotation conditions for 2,784 workers assessing extracted emissions-table values. Early correct versus incorrect AI suggestions did not change later accuracy, and bonus incentives did not improve it. Later tables were assessed faster, but two difficult conceptual items produced especially low accuracy; requiring corrections reduced correction activity.",
+      "interpretation": "Time on task and speed are not sufficient measures of attention or accuracy. Task conceptual difficulty and asymmetric correction effort may explain errors otherwise attributed to fatigue.",
+      "limits": "One 10-instance simulated AI-assisted annotation domain; time association is observational and model results nuanced. Not evidence of absence of fatigue in longer tasks.",
+      "context": "Human–AI data annotation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "HCI research",
+        "data annotation"
+      ],
+      "activities": [
+        "reviewing suggestions",
+        "error classification"
+      ],
+      "methods": [
+        "factorial experiment",
+        "paradata analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "task difficulty",
+        "effort asymmetry"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "contradictory"
+    },
+    {
+      "id": "S20261225T1600Z-O12",
+      "source_id": "S20261225T1600Z-S12",
+      "locator": "full author article",
+      "evidence_kind": "reported experience",
+      "observation": "Rimando and colleagues report two distinct doctoral-study experiences: after four focus groups in one day, a moderator's notes became less detailed but recordings and two note-takers preserved rich transcript material; another interviewer reported that five consecutive interviews made deeper probing harder, and used the interview guide to refocus.",
+      "interpretation": "Fatigue can alter what becomes askable in qualitative fieldwork, including improvisational probing versus what mere recording captures. Multiple roles and planned breaks are existing responses.",
+      "limits": "Retrospective practitioner accounts; no standardized fatigue measure, quantified loss of evidence or validated numerical scheduling limit. No private participant material retained.",
+      "context": "Early-career public health research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "health research"
+      ],
+      "activities": [
+        "interviewing",
+        "focus-group facilitation"
+      ],
+      "methods": [
+        "researcher reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reported limitation",
+        "backup roles",
+        "missed probing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1600Z-O13",
+      "source_id": "S20261225T1600Z-S13",
+      "locator": "full article",
+      "evidence_kind": "counterevidence",
+      "observation": "Researchers analyzed the German IAB-BAMF-SOEP survey with multilevel models. Interview durations decreased with experience during the field period, especially among initially inexperienced interviewers, but filter-question triggering and response differentiation did not decline, contrary to the shortcutting hypothesis.",
+      "interpretation": "Faster interviews can reflect genuine learning rather than fatigue or evasive practice; substantive quality indicators are needed alongside duration.",
+      "limits": "Observational analysis and two proxy quality indicators, not a direct measure of fatigue or all interview behaviors; specific population and survey program.",
+      "context": "Survey methodology",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey research"
+      ],
+      "activities": [
+        "interviewing",
+        "paradata interpretation"
+      ],
+      "methods": [
+        "multilevel models"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "learning",
+        "proxy validity",
+        "negative finding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "contradictory"
+    },
+    {
+      "id": "S20261225T1600Z-O14",
+      "source_id": "S20261225T1600Z-S14",
+      "locator": "full journal PDF",
+      "evidence_kind": "observed association",
+      "observation": "Céline Wuyts and Geert Loosveldt reconstructed each interviewer's outstanding assigned and active cases every day from contact-history data for two Belgian European Social Survey rounds. Time-varying workload measures better predicted field effort and contact/recruitment outcomes than a single total or typical workload number.",
+      "interpretation": "Researcher workload is a changing condition, not a fixed personal trait or merely total task volume. Recruitment and actual measurement quality are distinct effects.",
+      "limits": "Assigned cases are imperfect workload measures; observational association, not independent fatigue measurement, and study addresses recruitment rather than per-item accuracy.",
+      "context": "Survey fieldwork",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey research"
+      ],
+      "activities": [
+        "recruitment",
+        "contact history"
+      ],
+      "methods": [
+        "longitudinal paradata analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "time-varying workload",
+        "distinct quality dimension"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Reassess evidence on observation fatigue specifically in long-form qualitative analysis, historical reading and non-repetitive interpretive work; distinguish reported tiredness, observed missed questions and the possible value of uninterrupted deep engagement. No completion threshold."
+}
