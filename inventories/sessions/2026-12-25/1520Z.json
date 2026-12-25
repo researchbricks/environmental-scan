@@ -1,0 +1,1068 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1520Z",
+  "scheduled_for": "2026-12-25T15:20:00Z",
+  "recorded_at": "2026-12-25T15:24:48.669Z",
+  "note_path": "rounds/ongoing/2026-12-25/1520Z.md",
+  "status": "evidence",
+  "question": "When does an investigator deliberately choose a simpler analytical model or retain an ordinary baseline rather than adopt more sophisticated methods, and what happens when complexity is needed for discovering a new relation, making accurate predictions, supporting a decision, diagnosing error, or representing heterogeneous people? Distinguish structural simplicity, model flexibility, effort, interpretability, predictive accuracy and substantive research purpose.",
+  "queries": [
+    "simple models outperform complex models forecasting M4 competition statistical methods hybrid benchmark Makridakis primary study",
+    "simple complex statistical models empirical prediction clinical risk score point score logistic model machine learning study",
+    "fast and frugal heuristics models less is more empirical inference comparison research Gigerenzer",
+    "simple versus complex ecological models model choice explanatory forecast empirical study counterexample",
+    "forecasting practitioners simple benchmark models demand forecasting survey actual forecasting methods judgement Fildes research",
+    "simple models versus complex models empirical comparison benchmark machine learning ecology species distribution transferability complexity empirical results",
+    "why simple models often perform well in high-dimensional data empirical benchmark tabular data Grinsztajn neural networks trees",
+    "interpretable simple model versus complex model benchmark practitioner use prediction research direct comparison field study",
+    "Fildes Goodwin Lawrence Nikolopoulos effective forecasting judgmental adjustments demand four companies 2009 published paper full pdf",
+    "researchers statistical model selection interviews simplicity model choice qualitative interviews data scientists linear regression complexity practitioners study",
+    "data scientists choosing simple models interview model interpretability machine learning practitioners empirical study model choice model complexity",
+    "M4 competition 100000 time series 61 forecasting methods Makridakis Spiliotis Assimakopoulos pdf 2019 doi full text",
+    "M5 forecasting competition accuracy results findings conclusion machine learning benchmark simple M5 competition paper",
+    "When Do Neural Nets Outperform Boosted Trees on Tabular Data McElfresh DOI NeurIPS",
+    "Feldman Zhang Liu Zhang product display optimization large online market place multinomial logit field experiment",
+    "\"Customer Choice Models vs. Machine Learning\" Feldman Zhang pdf Alibaba 10,421,649",
+    "M5 competition robustness forecasting winner rankings different test periods Ma Fildes 2022 M5 robustness",
+    "manipulating and measuring model interpretability Poursabzi Sangdeh Goldstein study model size transparency 2021 prediction correction",
+    "M5 accuracy competition results findings conclusions 10.1016/j.ijforecast doi 2022 Makridakis",
+    "customer choice models vs machine learning finding optimal product displays Alibaba Feldman author PDF operations research DOI",
+    "Simplicity creates inequity implications fairness stereotypes interpretability Kleinberg Mullainathan full paper simple models",
+    "model complexity simplicity research methods applied data science practitioner interview Gamut design probe data scientists model understanding interpretability",
+    "Manipulating and Measuring Model Interpretability Poursabzi 2021 doi CHI",
+    "Hohman Head Caruana Gamut design probe 2019 PDF data scientists 10.1145 15 interview"
+  ],
+  "screened": [
+    {
+      "candidate": "Earlier M4 initial results",
+      "url": "https://doi.org/10.1016/j.ijforecast.2018.06.001",
+      "reason": "Read introduction and results summary; same contest as final long paper, not separately counted."
+    },
+    {
+      "candidate": "M5 preprint",
+      "url": "https://statmodeling.stat.columbia.edu/wp-content/uploads/2021/10/M5_accuracy_competition.pdf",
+      "reason": "Read overlapping earlier version; use published version for reported results, not a second source."
+    },
+    {
+      "candidate": "Clinical prediction score comparison",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33464759/",
+      "reason": "CAPTCHA on opening; excluded, no inferred findings."
+    },
+    {
+      "candidate": "Defining model complexity: An ecological perspective",
+      "url": "https://doi.org/10.1002/met.2202",
+      "reason": "Full page inaccessible; not counted."
+    },
+    {
+      "candidate": "Decision-based model selection",
+      "url": "https://doi.org/10.1016/j.ejor.2020.08.025",
+      "reason": "Full paper inaccessible; followed cited primary Alibaba experiment instead."
+    },
+    {
+      "candidate": "Public health researchers interpreting coefficients",
+      "url": "https://doi.org/10.1186/s12889-023-17541-3",
+      "reason": "Methods and part of findings visible but later access failed; distinct epistemic question about discovery/construction, not counted as evidence for choosing simpler models."
+    },
+    {
+      "candidate": "Simplicity in forecasting review",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S014829631500140X",
+      "reason": "Search candidate only, not counted."
+    },
+    {
+      "candidate": "Gamut and CHI presentation video",
+      "url": "https://www.youtube.com/watch?v=tiCFVgJSieE",
+      "reason": "Description overlaps conference paper, transcript not inspected; no separate source."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1520Z-S01",
+      "key": "doi:10.1177/2053951720926558",
+      "url": "https://doi.org/10.1177/2053951720926558",
+      "title": "The virtue of simplicity: On machine learning models in algorithmic trading",
+      "type": "scientific publication",
+      "reporter_role": "Kristian Bondo Hansen, sociology of finance researcher",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Data and methods; simplicity, overfitting and explainability sections; discussion",
+      "access_limit": "Purposeful interview subset, mostly hedge funds and algorithmic trading firms, limited access to proprietary code; no paired audit of production outcomes or causal comparison of their practices.",
+      "evidence_chain": "S20261225T1520Z-C01",
+      "related_ids": [
+        "S20261225T1250Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S02",
+      "key": "doi:10.1111/ecog.00845",
+      "url": "https://doi.org/10.1111/ecog.00845",
+      "title": "What do we gain from simplicity versus complexity in species distribution models?",
+      "type": "scientific publication",
+      "reporter_role": "Merow, Smith, Edwards, Guisan, McMahon, Normand, Thuiller, Wüest, Zimmermann and Elith, ecological modellers",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Overview, model complexity comparison, study goals and data attributes, conclusions",
+      "access_limit": "Review and illustrative model comparisons, not a randomized study of researchers' method choices; relationships from occurrence data are not causal mechanisms.",
+      "evidence_chain": "S20261225T1520Z-C02",
+      "related_ids": [
+        "S20261225T1520Z-S03",
+        "S20261225T1520Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S03",
+      "key": "doi:10.1016/j.ecolmodel.2023.110353",
+      "url": "https://doi.org/10.1016/j.ecolmodel.2023.110353",
+      "title": "A comparison of machine learning and statistical species distribution models: Quantifying overfitting supports model interpretation",
+      "type": "scientific publication",
+      "reporter_role": "Chollet Ramampiandra, Scheidegger, Wydler and Schuwirth, aquatic/ecological modelling researchers",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Abstract, design, cross-validation and extrapolation, response curves, discussion",
+      "access_limit": "One monitoring dataset, selected covariates and out-of-domain definition; plausibility judgment is not causal confirmation; some taxa performed differently from the average.",
+      "evidence_chain": "S20261225T1520Z-C03",
+      "related_ids": [
+        "S20261225T1520Z-S02",
+        "S20261225T1520Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S04",
+      "key": "doi:10.1111/geb.13639",
+      "url": "https://doi.org/10.1111/geb.13639",
+      "title": "Flexible species distribution modelling methods perform well on spatially separated testing data",
+      "type": "scientific publication",
+      "reporter_role": "Valavi, Elith, Lahoz-Monfort and Guillera-Arroita, ecological modellers",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Aim, methods, results, discussion of flexibility and tuning",
+      "access_limit": "The 75-km spatial separation is not the same as extrapolating to environmental conditions outside the training domain; predictive metrics are not a test of causal explanations.",
+      "evidence_chain": "S20261225T1520Z-C04",
+      "related_ids": [
+        "S20261225T1520Z-S02",
+        "S20261225T1520Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S05",
+      "key": "doi:10.52202/068431-0037",
+      "url": "https://doi.org/10.52202/068431-0037",
+      "title": "Why do tree-based models still outperform deep learning on typical tabular data?",
+      "type": "scientific publication",
+      "reporter_role": "Grinsztajn, Oyallon and Varoquaux, ML benchmark researchers",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "NeurIPS paper; benchmark design, data transformations, findings",
+      "access_limit": "Selected public datasets and then-available algorithms; tree ensembles themselves can be structurally complex, and no implication for every tabular dataset or future architecture.",
+      "evidence_chain": "S20261225T1520Z-C05",
+      "related_ids": [
+        "S20261225T1520Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S06",
+      "key": "doi:10.52202/075280-3337",
+      "url": "https://doi.org/10.52202/075280-3337",
+      "title": "When Do Neural Nets Outperform Boosted Trees on Tabular Data?",
+      "type": "scientific publication",
+      "reporter_role": "McElfresh and colleagues, ML researchers",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "NeurIPS paper; design, findings, benchmark datasheet",
+      "access_limit": "Benchmark overlaps with the public OpenML ecosystem used in other comparisons; different selection and optimization procedure, not wholly independent data. Does not measure researcher labor or subsequent adoption.",
+      "evidence_chain": "S20261225T1520Z-C06",
+      "related_ids": [
+        "S20261225T1520Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S07",
+      "key": "doi:10.1016/j.ijforecast.2019.04.014",
+      "url": "https://doi.org/10.1016/j.ijforecast.2019.04.014",
+      "title": "The M4 Competition: 100,000 time series and 61 forecasting methods",
+      "type": "scientific publication",
+      "reporter_role": "Makridakis, Spiliotis and Assimakopoulos, forecasting competition organizers",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper; competition design, major findings, computational time, conclusions",
+      "access_limit": "Historical competition, selection of time series and submitted approaches; excludes the time cost of competing model development; results concern specified forecasting metrics and not necessarily operating decisions.",
+      "evidence_chain": "S20261225T1520Z-C07",
+      "related_ids": [
+        "S20261225T1520Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S08",
+      "key": "doi:10.1016/j.ijforecast.2021.11.013",
+      "url": "https://doi.org/10.1016/j.ijforecast.2021.11.013",
+      "title": "M5 accuracy competition: Results, findings, and conclusions",
+      "type": "scientific publication",
+      "reporter_role": "Makridakis, Spiliotis and Assimakopoulos, forecasting competition organizers",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Published full paper, design, benchmarks, selection and conclusions",
+      "access_limit": "One retail dataset, one final competition evaluation period, particular scoring weights and available covariates; operational cost or profit was not measured by the accuracy contest, and adoption is not inferred.",
+      "evidence_chain": "S20261225T1520Z-C08",
+      "related_ids": [
+        "S20261225T1520Z-S07",
+        "S20261225T1520Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S09",
+      "key": "doi:10.1016/j.ijforecast.2021.09.002",
+      "url": "https://doi.org/10.1016/j.ijforecast.2021.09.002",
+      "title": "The performance of the global bottom-up approach in the M5 accuracy competition: A robustness check",
+      "type": "scientific publication",
+      "reporter_role": "Shaohui Ma and Robert Fildes, forecasting researchers",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and methods/discussion section previews",
+      "access_limit": "Same M5 data: reanalysis, not independent data evidence. Full text unavailable through the publisher view; quantitative details beyond accessible report not recorded, nor does the result establish simpler models are superior.",
+      "evidence_chain": "S20261225T1520Z-C08",
+      "related_ids": [
+        "S20261225T1520Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S10",
+      "key": "doi:10.1016/j.jom.2018.05.005",
+      "url": "https://doi.org/10.1016/j.jom.2018.05.005",
+      "title": "Judgmental selection of forecasting models",
+      "type": "scientific publication",
+      "reporter_role": "Petropoulos, Kourentzes, Nikolopoulos and Siemsen, operations researchers",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Experimental design, participant table, results and error measure comparisons",
+      "access_limit": "32 series intentionally selected for mixed algorithm success; volunteer task, incentives, attrition and predominance of students; only four exponential-smoothing models, several outcomes; no evidence of company deployment.",
+      "evidence_chain": "S20261225T1520Z-C09",
+      "related_ids": [
+        "S20261225T1520Z-S11",
+        "S20261225T1250Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S11",
+      "key": "doi:10.1016/j.ijforecast.2008.11.010",
+      "url": "https://doi.org/10.1016/j.ijforecast.2008.11.010",
+      "title": "Effective forecasting and judgmental adjustments: an empirical evaluation and strategies for improvement in supply-chain planning",
+      "type": "scientific publication",
+      "reporter_role": "Fildes, Goodwin, Lawrence and Nikolopoulos, forecasting researchers",
+      "published": 2009,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract, introduction, data/accuracy and limitations section previews",
+      "access_limit": "Observational one-step-ahead forecasts from four organizations with similar software and staff training; no independent prospective intervention; full paper unavailable, details limited to publisher sections.",
+      "evidence_chain": "S20261225T1520Z-C10",
+      "related_ids": [
+        "S20261225T1520Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S12",
+      "key": "doi:10.1287/opre.2021.2158",
+      "url": "https://doi.org/10.1287/opre.2021.2158",
+      "title": "Customer Choice Models vs. Machine Learning: Finding Optimal Product Displays on Alibaba",
+      "type": "scientific publication",
+      "reporter_role": "Feldman, Zhang, Liu and Zhang, operations researchers collaborating with Alibaba",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Author preprint, introduction, estimation/assortment comparison, experimental design and conclusions; final publication metadata",
+      "access_limit": "Comparison changes both estimation and downstream optimization, not an isolated test of complexity. Preprint differs from final reporting of sample denominators; raw data inaccessible. Revenue is one objective, not consumer welfare or universal retail effect.",
+      "evidence_chain": "S20261225T1520Z-C11",
+      "related_ids": [
+        "S20261225T1520Z-S07",
+        "S20261225T1520Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S13",
+      "key": "doi:10.1145/3411764.3445315",
+      "url": "https://doi.org/10.1145/3411764.3445315",
+      "title": "Manipulating and Measuring Model Interpretability",
+      "type": "scientific publication",
+      "reporter_role": "Poursabzi-Sangdeh, Goldstein, Hofman, Wortman Vaughan and Wallach, HCI researchers",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper; four preregistered experiments, limitations, conclusions",
+      "access_limit": "Short tasks with laypeople and one domain/model type; experimentally equivalent predictions isolate presentation rather than predictive sophistication; cognitive mechanism not directly measured, no long-term use.",
+      "evidence_chain": "S20261225T1520Z-C12",
+      "related_ids": [
+        "S20261225T1520Z-S14",
+        "S20261225T1520Z-S16"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S14",
+      "key": "doi:10.1007/s10994-019-05856-5",
+      "url": "https://doi.org/10.1007/s10994-019-05856-5",
+      "title": "On cognitive preferences and the plausibility of rule-based models",
+      "type": "scientific publication",
+      "reporter_role": "Fürnkranz, Kliegr and Paulheim, rule-learning researchers",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Abstract, position and prior evidence on model size; crowdsourcing study summary",
+      "access_limit": "Crowdsourced judgments and domain-specific rules; detailed sample and all results not accessible on revisit, no proof that preferred explanations are correct or useful in repeated real work.",
+      "evidence_chain": "S20261225T1520Z-C13",
+      "related_ids": [
+        "S20261225T1520Z-S13",
+        "S20261225T1520Z-S16"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S15",
+      "key": "doi:10.3386/w25854",
+      "url": "https://doi.org/10.3386/w25854",
+      "title": "Simplicity Creates Inequity: Implications for Fairness, Stereotypes, and Interpretability",
+      "type": "working paper",
+      "reporter_role": "Jon Kleinberg and Sendhil Mullainathan, computer science/economics researchers",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "NBER working paper; formal model definitions, main results and conclusion",
+      "access_limit": "Mathematical result conditional on assumed score, groups, distribution and equity measure, not an empirical claim about all actual models or a recommendation about any individual's treatment. Working paper version.",
+      "evidence_chain": "S20261225T1520Z-C14",
+      "related_ids": [
+        "S20261225T1520Z-S13",
+        "S20261225T1520Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S16",
+      "key": "doi:10.1145/3290605.3300809",
+      "url": "https://doi.org/10.1145/3290605.3300809",
+      "title": "Gamut: A Design Probe to Understand How Data Scientists Understand Machine Learning Models",
+      "type": "scientific publication",
+      "reporter_role": "Hohman, Head, Caruana, DeLine and Drucker, HCI and ML researchers",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper, design probe, participant study and results",
+      "access_limit": "Small in-lab study of one tool and generalized additive models; interest in using it does not demonstrate adoption or superiority over existing notebooks or methods.",
+      "evidence_chain": "S20261225T1520Z-C15",
+      "related_ids": [
+        "S20261225T1520Z-S13",
+        "S20261225T1520Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T1520Z-S17",
+      "key": "doi:10.1007/s11299-025-00354-9",
+      "url": "https://doi.org/10.1007/s11299-025-00354-9",
+      "title": "Heuristics: how simple models of the mind can serve as tools for transparent scientific justification",
+      "type": "scientific publication",
+      "reporter_role": "Julian N. Marewski and Ulrich Hoffrage, judgment and decision researchers",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Abstract and conceptual framing of heuristic toolbox, scientific justification",
+      "access_limit": "Conceptual historical and methodological proposal, not measured outcomes of practitioners using such heuristics in research; no empirical adoption established.",
+      "evidence_chain": "S20261225T1520Z-C16",
+      "related_ids": [
+        "S20261225T1520Z-S01",
+        "S20261225T1520Z-S10",
+        "S20261225T1250Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1520Z-O01",
+      "source_id": "S20261225T1520Z-S01",
+      "locator": "Data and methods; simplicity, overfitting and explainability sections; discussion",
+      "evidence_kind": "reported experience",
+      "observation": "Hansen selected 31 interviews with ML practitioners from a larger 182-interview 2017–19 project, supplemented by workplace observations. Several quants describe not defaulting to elaborate models: one starts with a minimally informative logistic regression benchmark and adds or removes features in experiments, choosing fewer parameters when predictive performance is indistinguishable. Others want to be able to diagnose unexpected model behavior, but accept that some tasks require more complexity.",
+      "interpretation": "Simplicity here is a professional rule for directing experiments and retaining intellectual control, not a dislike of technology or a universal statistical preference.",
+      "limits": "Purposeful interview subset, mostly hedge funds and algorithmic trading firms, limited access to proprietary code; no paired audit of production outcomes or causal comparison of their practices.",
+      "context": "Quantitative finance practice",
+      "regions": [
+        "United Kingdom",
+        "United States",
+        "Continental Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research",
+        "qualitative research"
+      ],
+      "activities": [
+        "choose analytical method",
+        "test incremental model changes",
+        "diagnose unexpected behavior"
+      ],
+      "methods": [
+        "semi-structured interviews",
+        "workplace observations",
+        "baseline comparison"
+      ],
+      "frameworks_or_combinations": [
+        "parsimony heuristic"
+      ],
+      "tools": [
+        "logistic regression"
+      ],
+      "signals": [
+        "working alternative",
+        "judgment",
+        "model risk",
+        "professional debate"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1520Z-O02",
+      "source_id": "S20261225T1520Z-S02",
+      "locator": "Overview, model complexity comparison, study goals and data attributes, conclusions",
+      "evidence_kind": "proposed explanation",
+      "observation": "The authors explicitly separate shared recommendations from positions favoring parsimonious and flexible models, illustrated with fitted occurrence curves. A hypothesis-driven restricted response can make coefficients and expected mechanisms tractable, while a more flexible function can reveal unexpected nonlinear associations without setting their form beforehand. They distinguish response-curve shape, predictors, sample data, extrapolation and study goals; correlative occurrence models have intrinsic limits.",
+      "interpretation": "A choice of analytic complexity affects which questions can be formulated, including exploratory emergence of unanticipated response shapes; it cannot be reduced to the number of settings in a tool.",
+      "limits": "Review and illustrative model comparisons, not a randomized study of researchers' method choices; relationships from occurrence data are not causal mechanisms.",
+      "context": "Species distribution ecology",
+      "regions": [
+        "International",
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research",
+        "ecological research"
+      ],
+      "activities": [
+        "choose model assumptions",
+        "generate hypotheses",
+        "extrapolate"
+      ],
+      "methods": [
+        "methodological review",
+        "response-curve comparison"
+      ],
+      "frameworks_or_combinations": [
+        "bias-variance trade-off"
+      ],
+      "tools": [],
+      "signals": [
+        "professional disagreement",
+        "method fit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O03",
+      "source_id": "S20261225T1520Z-S03",
+      "locator": "Abstract, design, cross-validation and extrapolation, response curves, discussion",
+      "evidence_kind": "reported finding",
+      "observation": "Eight models were compared on 2,729 Swiss stream monitoring samples spanning ten years. Cross-validation performance differed only modestly, while no method beat the null model on average across taxa when extrapolating beyond calibration conditions. More flexible models sometimes generated irregular interactions that the researchers judged ecologically implausible. Individual taxa differed, including stronger-than-expected out-of-domain performance for Gammaridae.",
+      "interpretation": "For learning about ecological relationships, the shape and domain plausibility of a model are separate from prediction accuracy; more sophisticated fitting did not supply a more credible inquiry in this dataset.",
+      "limits": "One monitoring dataset, selected covariates and out-of-domain definition; plausibility judgment is not causal confirmation; some taxa performed differently from the average.",
+      "context": "Aquatic biomonitoring",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative ecology",
+        "method evaluation"
+      ],
+      "activities": [
+        "compare analytical methods",
+        "investigate ecological response",
+        "test transferability"
+      ],
+      "methods": [
+        "three-fold cross-validation",
+        "out-of-domain prediction",
+        "model-agnostic response plots"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "generalized linear models",
+        "random forest",
+        "support vector machine"
+      ],
+      "signals": [
+        "negative result",
+        "working alternative",
+        "overfitting"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1520Z-O04",
+      "source_id": "S20261225T1520Z-S04",
+      "locator": "Aim, methods, results, discussion of flexibility and tuning",
+      "evidence_kind": "reported finding",
+      "observation": "For 171 species across six regional datasets, ten model types were trained using presence-background data and evaluated using presence-absence data, with random and 75-km-block spatial partitions. The relative ranking was stable across the partition methods; a five-model average led, followed by flexible MaxEnt and a random forest variant. The authors distinguish a model's capacity to fit complex relationships from the complexity actually fitted.",
+      "interpretation": "A carefully tuned flexible method can be the better choice even for geographically separated prediction, contradicting a blanket preference for simpler functions.",
+      "limits": "The 75-km spatial separation is not the same as extrapolating to environmental conditions outside the training domain; predictive metrics are not a test of causal explanations.",
+      "context": "Species distribution forecasting",
+      "regions": [
+        "Australia",
+        "Canada",
+        "New Zealand",
+        "South America",
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quantitative ecology",
+        "method evaluation"
+      ],
+      "activities": [
+        "compare models",
+        "tune flexibility",
+        "test spatial generalization"
+      ],
+      "methods": [
+        "spatial block validation",
+        "random partition",
+        "ensemble modeling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MaxEnt",
+        "random forest",
+        "boosted regression trees"
+      ],
+      "signals": [
+        "counterexample",
+        "effective existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O05",
+      "source_id": "S20261225T1520Z-S05",
+      "locator": "NeurIPS paper; benchmark design, data transformations, findings",
+      "evidence_kind": "reported finding",
+      "observation": "A standardized study of 45 tabular datasets compared tree ensembles and neural models while accounting for hyperparameter tuning effort. Tree models retained an advantage on medium-sized datasets near ten thousand records. The authors experimentally manipulated data representations to examine how uninformative features, feature orientation and irregular target functions alter relative performance.",
+      "interpretation": "A method family becoming dominant for images or language does not establish that it adds capability for heterogeneous tabular inquiries; testing data properties can lead to different method choices.",
+      "limits": "Selected public datasets and then-available algorithms; tree ensembles themselves can be structurally complex, and no implication for every tabular dataset or future architecture.",
+      "context": "Machine learning method research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research",
+        "benchmark research"
+      ],
+      "activities": [
+        "design benchmark",
+        "compare methods",
+        "investigate inductive bias"
+      ],
+      "methods": [
+        "algorithm benchmark",
+        "hyperparameter search",
+        "data transformations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenML",
+        "XGBoost",
+        "Random Forest"
+      ],
+      "signals": [
+        "effective standard method",
+        "method boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1520Z-O06",
+      "source_id": "S20261225T1520Z-S06",
+      "locator": "NeurIPS paper; design, findings, benchmark datasheet",
+      "evidence_kind": "reported finding",
+      "observation": "Across 176 tabular datasets, 19 algorithms, up to 30 hyperparameter configurations and ten folds per dataset, simple decision tree or nearest-neighbor baselines were competitive on a substantial subset. For about one third of datasets, modest tuning of CatBoost or ResNet had a bigger effect than switching between tree-boosting and neural families. Boosted trees led on average, but neural methods won for some datasets. The team released a deliberately harder 36-dataset benchmark excluding cases where simple baselines won.",
+      "interpretation": "A researcher can discover whether the method-selection problem is worth spending time on; a benchmark intentionally narrowed to hard cases should not be read as a representative inventory of ordinary analytical needs.",
+      "limits": "Benchmark overlaps with the public OpenML ecosystem used in other comparisons; different selection and optimization procedure, not wholly independent data. Does not measure researcher labor or subsequent adoption.",
+      "context": "Tabular ML benchmarking",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research",
+        "benchmark research"
+      ],
+      "activities": [
+        "select or tune model",
+        "compare data characteristics",
+        "construct benchmark"
+      ],
+      "methods": [
+        "cross-validation",
+        "hyperparameter tuning",
+        "meta-feature analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "TabZilla",
+        "OpenML",
+        "CatBoost",
+        "ResNet"
+      ],
+      "signals": [
+        "working alternative",
+        "counterexample",
+        "research agenda bias"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1520Z-O07",
+      "source_id": "S20261225T1520Z-S07",
+      "locator": "Full paper; competition design, major findings, computational time, conclusions",
+      "evidence_kind": "reported finding",
+      "observation": "The M4 organizers compared 49 contributed forecasting methods with 12 benchmarks or standards across 100,000 time series. A hybrid that integrated statistical and ML components led, while the pure ML submissions performed poorly relative to established benchmark combinations. The organizers also measured running time but did not make efficiency part of the competition score; implementation and parallelism affect timing.",
+      "interpretation": "A method's internal sophistication, accuracy and actual cost are different dimensions. A more sophisticated hybrid can exceed conventional baselines without establishing superiority of a fashionable model family.",
+      "limits": "Historical competition, selection of time series and submitted approaches; excludes the time cost of competing model development; results concern specified forecasting metrics and not necessarily operating decisions.",
+      "context": "Forecasting competition",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "benchmark research",
+        "forecasting"
+      ],
+      "activities": [
+        "compare forecasting approaches",
+        "test new method",
+        "evaluate uncertainty"
+      ],
+      "methods": [
+        "forecast holdout competition",
+        "time-series benchmarking"
+      ],
+      "frameworks_or_combinations": [
+        "hybrid forecasting"
+      ],
+      "tools": [
+        "exponential smoothing",
+        "ML models"
+      ],
+      "signals": [
+        "counterexample",
+        "working baseline"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O08",
+      "source_id": "S20261225T1520Z-S08",
+      "locator": "Published full paper, design, benchmarks, selection and conclusions",
+      "evidence_kind": "reported finding",
+      "observation": "A later contest used 42,840 hierarchically related US Walmart sales series (30,490 bottom-level forecasts), intermittent sales and available explanatory variables. All top 50 teams used LightGBM; top five scores improved over the strongest statistical benchmark by more than 20%. The authors also note that inexpensive smoothing remained competitive at certain levels and the winner combined models.",
+      "interpretation": "The later problem design changes what methods exploit: a rich related-series dataset plus price and event information is a substantive counterexample to treating prior simple-method successes as permanent guidance.",
+      "limits": "One retail dataset, one final competition evaluation period, particular scoring weights and available covariates; operational cost or profit was not measured by the accuracy contest, and adoption is not inferred.",
+      "context": "Retail forecasting competition",
+      "regions": [
+        "United States",
+        "International participants"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "benchmark research",
+        "applied forecasting"
+      ],
+      "activities": [
+        "compare models",
+        "predict hierarchical demand",
+        "combine forecasts"
+      ],
+      "methods": [
+        "held-out forecasts",
+        "weighted scaled error",
+        "cross-validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Kaggle",
+        "LightGBM",
+        "exponential smoothing"
+      ],
+      "signals": [
+        "counterexample",
+        "changing practice",
+        "effective method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O09",
+      "source_id": "S20261225T1520Z-S09",
+      "locator": "Publisher abstract and methods/discussion section previews",
+      "evidence_kind": "reported finding",
+      "observation": "Re-testing the dominant global bottom-up strategy across different periods of the M5 data, Ma and Fildes report unstable performance for top-ranked approaches. They propose multiple rolling evaluation periods rather than selecting a winner based on one final period.",
+      "interpretation": "Even strong competition performance is not automatically a durable reason to choose one approach. Changing evaluation design may change method selection.",
+      "limits": "Same M5 data: reanalysis, not independent data evidence. Full text unavailable through the publisher view; quantitative details beyond accessible report not recorded, nor does the result establish simpler models are superior.",
+      "context": "Retail forecasting robustness",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method evaluation",
+        "forecasting"
+      ],
+      "activities": [
+        "retest winning methods",
+        "assess stability"
+      ],
+      "methods": [
+        "rolling test periods",
+        "benchmark reanalysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "evaluation limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O10",
+      "source_id": "S20261225T1520Z-S10",
+      "locator": "Experimental design, participant table, results and error measure comparisons",
+      "evidence_kind": "reported finding",
+      "observation": "693 participants (90 practitioners, 44 researchers, 487 students and 72 others) completed a randomized task using 32 selected M3 monthly series. Rather than picking a model directly, one group identified structural trend and seasonal components. Their selections ranked about as well as an information-criterion algorithm and avoided worst models more often; some performance metrics favored human judgment and others did not. Combined judgments and statistical choices performed better.",
+      "interpretation": "Method selection can be decomposed into recognizable questions about the phenomenon rather than requiring users to know model names, but a human choice is not intrinsically superior.",
+      "limits": "32 series intentionally selected for mixed algorithm success; volunteer task, incentives, attrition and predominance of students; only four exponential-smoothing models, several outcomes; no evidence of company deployment.",
+      "context": "Forecasting education and professional practice",
+      "regions": [
+        "United Kingdom",
+        "Greece",
+        "Spain",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioral research",
+        "method evaluation"
+      ],
+      "activities": [
+        "choose model",
+        "recognize data structure",
+        "aggregate judgments"
+      ],
+      "methods": [
+        "randomized behavioral experiment",
+        "hold-out evaluation",
+        "mixed-effects model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "AIC",
+        "exponential smoothing"
+      ],
+      "signals": [
+        "working alternative",
+        "method discovery",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O11",
+      "source_id": "S20261225T1520Z-S11",
+      "locator": "Publisher abstract, introduction, data/accuracy and limitations section previews",
+      "evidence_kind": "reported finding",
+      "observation": "Four UK supply-chain companies provided over 60,000 forecast/outcome pairs. The process typically generated a simple computerized forecast and then let demand planners adjust it. Adjustments improved accuracy on average in three companies, but small changes often made forecasts worse, and upward changes were less likely to help than downward changes.",
+      "interpretation": "Adding human expertise to a simple baseline is not invariably an improvement. The task of judging exceptional circumstances and the magnitude and direction of adjustments needs its own evaluation.",
+      "limits": "Observational one-step-ahead forecasts from four organizations with similar software and staff training; no independent prospective intervention; full paper unavailable, details limited to publisher sections.",
+      "context": "Supply-chain practice",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research",
+        "observational evaluation"
+      ],
+      "activities": [
+        "adjust forecasts",
+        "combine model and judgment",
+        "investigate bias"
+      ],
+      "methods": [
+        "forecast/outcome comparison",
+        "organizational observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "forecasting support system"
+      ],
+      "signals": [
+        "existing workflow",
+        "unhelpful intervention",
+        "successful alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O12",
+      "source_id": "S20261225T1520Z-S12",
+      "locator": "Author preprint, introduction, estimation/assortment comparison, experimental design and conclusions; final publication metadata",
+      "evidence_kind": "reported finding",
+      "observation": "The research compared a relatively simple multinomial logit demand model plus assortment optimization with an existing ML estimation-and-selection system on Alibaba coupon pages. The preprint reports that the first week's randomized deployment compared systems using the same top 25 inputs: despite worse prediction of purchase probabilities, the logit-based system yielded roughly 28% higher revenue per visit. A later full-feature test showed a smaller benefit; visit-level data for that later test were withheld for security.",
+      "interpretation": "Predictive complexity and sophistication of the subsequent decision model are not equivalent. A less elaborate predictive model designed around the phenomenon of substitution can support better decisions in a particular context.",
+      "limits": "Comparison changes both estimation and downstream optimization, not an isolated test of complexity. Preprint differs from final reporting of sample denominators; raw data inaccessible. Revenue is one objective, not consumer welfare or universal retail effect.",
+      "context": "E-commerce applied experiments",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied operations research",
+        "field experimentation"
+      ],
+      "activities": [
+        "model choice",
+        "compare decision procedures",
+        "run field experiment"
+      ],
+      "methods": [
+        "randomized field experiment",
+        "assortment optimization",
+        "prediction–decision comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "multinomial logit",
+        "machine learning"
+      ],
+      "signals": [
+        "effective existing method",
+        "counterexample",
+        "objective mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1520Z-O13",
+      "source_id": "S20261225T1520Z-S13",
+      "locator": "Full paper; four preregistered experiments, limitations, conclusions",
+      "evidence_kind": "reported finding",
+      "observation": "Four experiments with 3,800 lay participants asked for apartment price predictions using functionally identical linear models with different feature counts and visible or hidden coefficients. A clear two-feature model was easier to simulate, but did not reliably improve reliance; in some experiments transparency reduced correction of large model mistakes. Highlighting unusual apartments removed that difference in the fourth experiment.",
+      "interpretation": "Being able to inspect or simulate a method is not the same as spotting its errors. The simpler interface or limited attention cue may serve a different goal from complete access to model internals.",
+      "limits": "Short tasks with laypeople and one domain/model type; experimentally equivalent predictions isolate presentation rather than predictive sophistication; cognitive mechanism not directly measured, no long-term use.",
+      "context": "Human–model interaction research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioral experiments",
+        "HCI research"
+      ],
+      "activities": [
+        "test interpretability",
+        "detect errors",
+        "design interfaces"
+      ],
+      "methods": [
+        "randomized preregistered experiments",
+        "outlier attention cue"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "linear regression"
+      ],
+      "signals": [
+        "contradictory evidence",
+        "successful small intervention"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O14",
+      "source_id": "S20261225T1520Z-S14",
+      "locator": "Abstract, position and prior evidence on model size; crowdsourcing study summary",
+      "evidence_kind": "reported finding",
+      "observation": "A position paper with around 3,000 crowdsourced judgments found no strong general preference for shorter rules as explanations, and slight preference for longer rules in some domains. The authors distinguish whether people accept an explanation as plausible from whether its syntax is easy to understand; earlier studies used differing measures.",
+      "interpretation": "A compact rule is not automatically the more convincing explanation. Researchers selecting an interpretable model must distinguish comprehensibility, plausibility and predictive quality.",
+      "limits": "Crowdsourced judgments and domain-specific rules; detailed sample and all results not accessible on revisit, no proof that preferred explanations are correct or useful in repeated real work.",
+      "context": "Interpretable rule learning",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational research",
+        "behavioral evaluation"
+      ],
+      "activities": [
+        "compare model explanations",
+        "measure plausibility"
+      ],
+      "methods": [
+        "crowdsourced judgments",
+        "rule comparisons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "conceptual distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O15",
+      "source_id": "S20261225T1520Z-S15",
+      "locator": "NBER working paper; formal model definitions, main results and conclusion",
+      "evidence_kind": "reported finding",
+      "observation": "In their formal ranking framework, simplification combines distinguishable people into cells represented by average scores. Under specified distributional disadvantage assumptions, they prove that a nontrivial simple function can be replaced by a more complex one that improves both defined efficiency and equity; omitting information can introduce incentives to use group membership adversely even when group membership is irrelevant to the underlying function.",
+      "interpretation": "Even when simpler is desirable for communication, suppressing distinctions can make certain phenomena or disadvantaged groups invisible. This is a theoretical boundary on using simplicity as a default.",
+      "limits": "Mathematical result conditional on assumed score, groups, distribution and equity measure, not an empirical claim about all actual models or a recommendation about any individual's treatment. Working paper version.",
+      "context": "Algorithmic fairness theory",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "theoretical research",
+        "formal modeling"
+      ],
+      "activities": [
+        "formalize simplification",
+        "compare equity and efficiency"
+      ],
+      "methods": [
+        "mathematical proof",
+        "stylized examples"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "organizational and ethical concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O16",
+      "source_id": "S20261225T1520Z-S16",
+      "locator": "Full paper, design probe, participant study and results",
+      "evidence_kind": "reported experience",
+      "observation": "The team iteratively designed a visualization probe with expert ML practitioners and conducted an in-lab study with 12 working data scientists. Participants described balancing comprehensiveness and simplicity for different audiences, using explanations both to understand data and to explain model predictions. Some asked for continued access to the probe.",
+      "interpretation": "Researchers may need a complex analytical representation for their own inquiry and a much simpler explanation for a separate purpose; one is not a substitute for the other.",
+      "limits": "Small in-lab study of one tool and generalized additive models; interest in using it does not demonstrate adoption or superiority over existing notebooks or methods.",
+      "context": "Industrial data science and model interpretation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "HCI research",
+        "applied ML"
+      ],
+      "activities": [
+        "interpret model",
+        "investigate data",
+        "adjust explanations"
+      ],
+      "methods": [
+        "design probe",
+        "in-lab task",
+        "exit interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Gamut",
+        "generalized additive models"
+      ],
+      "signals": [
+        "reported need",
+        "working prototype",
+        "audience differences"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1520Z-O17",
+      "source_id": "S20261225T1520Z-S17",
+      "locator": "Abstract and conceptual framing of heuristic toolbox, scientific justification",
+      "evidence_kind": "suggested solution",
+      "observation": "The authors extend Simon's heuristics research from scientific discovery to justification. They sketch examples of using fast-and-frugal strategies to compare model evidence, combine quantitative and qualitative considerations, and identify disconfirmation and agreement among alternative tools.",
+      "interpretation": "Choosing or justifying a method can itself be a research activity using explicit heuristics; the proposal is distinct from an empirical claim that a method chooser or automation works.",
+      "limits": "Conceptual historical and methodological proposal, not measured outcomes of practitioners using such heuristics in research; no empirical adoption established.",
+      "context": "Research methodology and cognitive science",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual research",
+        "methodology"
+      ],
+      "activities": [
+        "justify method choice",
+        "aggregate evidence",
+        "consider contrary results"
+      ],
+      "methods": [
+        "heuristics",
+        "conceptual historical analysis"
+      ],
+      "frameworks_or_combinations": [
+        "fast-and-frugal heuristics"
+      ],
+      "tools": [],
+      "signals": [
+        "proposed approach",
+        "unvalidated need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    }
+  ],
+  "next_gap": "Return to thematic breadth: examine a different way inquiry originates or is valued, for instance a research question generated by deliberately changing the purpose of an existing familiar object or a way of attending to it. Review prior material-led, reciprocal inquiry and conceptual invention sessions first; this is a lead, not a fixed agenda. A separate later line could look at researchers consciously deciding a straightforward qualitative method is enough, with paired cases of when it precludes inquiry."
+}
