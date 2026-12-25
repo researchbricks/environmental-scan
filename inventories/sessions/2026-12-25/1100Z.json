@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1100Z",
+  "scheduled_for": "2026-12-25T11:00:00Z",
+  "recorded_at": "2026-12-25T11:03:39.875Z",
+  "note_path": "rounds/ongoing/2026-12-25/1100Z.md",
+  "status": "evidence",
+  "question": "How can researchers empirically investigate the durability of claims, in contrast to assuming a finding is timeless or assigning it an arbitrary expiration date? What distinct changes occur in phenomena, measures, questions and the supply of evidence?",
+  "queries": [
+    "half life research findings obsolescence evidence systematic reviews updating studies Shojania survival empirical",
+    "experimental social science temporal generalizability time variation experiments historical replication changing effects research",
+    "forecasting model decay temporal dataset shift research retrospective validity empirical study",
+    "qualitative longitudinal restudy historical context revisiting ethnography research changing findings",
+    "temporal stability experimental findings psychology temporal generalizability many labs time historical shifts evidence experiment time periods",
+    "temporal generalizability research survey experiments across time Coppock Mummolo time stability",
+    "model decay temporal dataset shift WILDS benchmark temporal performance year distribution shift empirical",
+    "UX research shelf life usability findings outdated research research repository practitioners dates",
+    "site:nngroup.com usability findings old research usability guidelines age 2000 2020 Nielsen",
+    "UX research shelf life research findings aging research repository date practitioner research validity",
+    "living systematic review sustainability survey time effort resource updating living review experience authors",
+    "temporal validity of social science findings replicate experiment years later stability historical time empirical replication Munger",
+    "\"Temporal validity of software datasets for code metrics\" sampling strategies empirical",
+    "temporal validity research findings HCI replication long term guidelines design 2026 CHI findings temporal",
+    "systematic review updating needs empirical validation signals 2016 Garner updating systematic reviews surveillance",
+    "research evidence stays valid over time prediction durability political science Munger 1493 claims paper OSF"
+  ],
+  "screened": [
+    {
+      "candidate": "Change vs. Stability in Web Usability Guidelines",
+      "url": "https://www.nngroup.com/articles/usability-guidelines-change/",
+      "reason": "Already S20261223T0710Z-S04; compared current relevance and latent recurring problems. Retained separately the earlier application guideline assessment and e-commerce programme."
+    },
+    {
+      "candidate": "Qualitative Restudies: Research Designs for Retheorizing",
+      "url": "https://doi.org/10.1177/10944281231216323",
+      "reason": "Already S20261223T1200Z-S06, reread relevant full sections about changing sites and researchers; excluded duplicate."
+    },
+    {
+      "candidate": "Ethnographic Returning",
+      "url": "https://doi.org/10.1111/j.1467-954x.2012.02097.x",
+      "reason": "Already S20261223T1920Z-S02."
+    },
+    {
+      "candidate": "Many Labs 3",
+      "url": "https://doi.org/10.1016/j.jesp.2015.10.012",
+      "reason": "Already S20261224T0920Z-S16. Reread design (2,696 pool and 737 online participants; little evidence of semester moderation); counterexample to assuming all passage of time matters."
+    },
+    {
+      "candidate": "Estimating the Durability of Political Science Research preprint",
+      "url": "https://osf.io/preprints/socarxiv/73dz6_v1",
+      "reason": "Direct page could not open. An indexed abstract mirror gives 2,378 retests and 75% holding, unlike the author's newsletter (1,493/72%); version/count definitions not reconciled, neither treated as universal. Registered public author report and register, not the inaccessible preprint."
+    },
+    {
+      "candidate": "Wild-Time workshop",
+      "url": "https://mlanthology.org/icmlw/2022/yao2022icmlw-wildtime/",
+      "reason": "Earlier 7-dataset/9-method account differs from final proceedings. Do not separately count it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1100Z-S01",
+      "key": "doi:10.1177/2056305119859294",
+      "url": "https://doi.org/10.1177/2056305119859294",
+      "title": "The Limited Value of Non-Replicable Field Experiments in Contexts With Low Temporal Validity",
+      "type": "journal article",
+      "reporter_role": "Kevin Munger, political scientist reflecting on his own experiments",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "abstract and indexed article text",
+      "access_limit": "Reflective argument, no measured comparative advantage for the proposed alternatives.",
+      "evidence_chain": "S20261225T1100Z-C01",
+      "related_ids": [
+        "S20261225T1100Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S02",
+      "key": "doi:10.1177/20531680231187271",
+      "url": "https://doi.org/10.1177/20531680231187271",
+      "title": "Temporal validity as meta-science",
+      "type": "journal article",
+      "reporter_role": "Kevin Munger",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant sections",
+      "access_limit": "Conceptual critique, not an estimate of all findings' decay; hypothetical novel moderators are not empirical tests.",
+      "evidence_chain": "S20261225T1100Z-C01",
+      "related_ids": [
+        "S20261225T1100Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S03",
+      "key": "url:https://kevinmunger.substack.com/p/estimating-the-durability-of-political",
+      "url": "https://kevinmunger.substack.com/p/estimating-the-durability-of-political",
+      "title": "Estimating the Durability of Political Science Research",
+      "type": "author newsletter",
+      "reporter_role": "Kevin Munger, political scientist",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "full author account",
+      "access_limit": "Preliminary author report; an indexed preprint abstract reports different totals, so do not treat these as final study-wide estimates.",
+      "evidence_chain": "S20261225T1100Z-C02",
+      "related_ids": [
+        "S20261225T1100Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S04",
+      "key": "url:https://durability.kevinmunger.com/",
+      "url": "https://durability.kevinmunger.com/",
+      "title": "Durability of ANES findings",
+      "type": "research project website",
+      "reporter_role": "same study team as Munger newsletter",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "register and coding documentation",
+      "access_limit": "Not independent of newsletter; register was not independently audited and does not establish that unchanged significance equals unchanged magnitude or original validity.",
+      "evidence_chain": "S20261225T1100Z-C02",
+      "related_ids": [
+        "S20261225T1100Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S05",
+      "key": "url:https://www.nngroup.com/articles/durability-of-usability-guidelines/",
+      "url": "https://www.nngroup.com/articles/durability-of-usability-guidelines/",
+      "title": "Durability of Usability Guidelines",
+      "type": "practitioner article",
+      "reporter_role": "Jakob Nielsen, usability researcher",
+      "published": 2005,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "One author's stratified judgment, not a random representative sample of all guidelines or independent contemporary usability tests. Previous inventory contains his related web guideline reassessment.",
+      "evidence_chain": "S20261225T1100Z-C03",
+      "related_ids": [
+        "S20261223T0710Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S06",
+      "key": "url:https://www.nngroup.com/articles/ecommerce-improvements/",
+      "url": "https://www.nngroup.com/articles/ecommerce-improvements/",
+      "title": "Ecommerce Usability Improvements",
+      "type": "practitioner research report",
+      "reporter_role": "Jakob Nielsen and NN/g",
+      "published": 2011,
+      "accessed": "2026-12-25",
+      "scope_read": "full article",
+      "access_limit": "Company's own comparison with different sites, populations and a much expanded method mix; no independent causal attribution, no item-by-item testing retained here.",
+      "evidence_chain": "S20261225T1100Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S07",
+      "key": "url:https://medium.com/enjoyhq/researchops-spotlight-marieke-mccloskey-director-of-research-and-product-insights-at-usertesting-e2a07adacfa2",
+      "url": "https://medium.com/enjoyhq/researchops-spotlight-marieke-mccloskey-director-of-research-and-product-insights-at-usertesting-e2a07adacfa2",
+      "title": "ResearchOps Spotlight: Marieke McCloskey, Director of Research and Product Insights at UserTesting",
+      "type": "professional interview",
+      "reporter_role": "Sofia Quintero interviewing Marieke McCloskey",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "full interview",
+      "access_limit": "Single practitioner interviewed by a repository vendor; no quantified decision improvement or broad validation. No recordings or participant content retained.",
+      "evidence_chain": "S20261225T1100Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S08",
+      "key": "url:https://www.ncbi.nlm.nih.gov/books/NBK44099/",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK44099/",
+      "title": "Updating Systematic Reviews",
+      "type": "government technical report",
+      "reporter_role": "Kaveh Shojania and colleagues",
+      "published": 2007,
+      "accessed": "2026-12-25",
+      "scope_read": "executive summary and methodological discussion",
+      "access_limit": "Selected clinical meta-analyses, historically situated thresholds and sample; a signal is not proof of invalid original review or an actual changed conclusion.",
+      "evidence_chain": "S20261225T1100Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S09",
+      "key": "doi:10.1186/2046-4053-2-104",
+      "url": "https://doi.org/10.1186/2046-4053-2-104",
+      "title": "A surveillance system to assess the need for updating systematic reviews",
+      "type": "journal article",
+      "reporter_role": "Newberry and colleagues, evidence review researchers",
+      "published": 2013,
+      "accessed": "2026-12-25",
+      "scope_read": "full methods/results/discussion",
+      "access_limit": "34 assessments, judgments partly subjective, imperfect expert response; proposed yearly frequency is particular to their programme, not an instruction for this scan.",
+      "evidence_chain": "S20261225T1100Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S10",
+      "key": "doi:10.1186/s13643-019-1248-5",
+      "url": "https://doi.org/10.1186/s13643-019-1248-5",
+      "title": "Feasibility and acceptability of living systematic reviews: results from a mixed-methods evaluation",
+      "type": "journal article",
+      "reporter_role": "living review pilot participants and evaluation team",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "abstract and accessible background/selected discussion (PMC indexed)",
+      "access_limit": "Pilot teams selected and engaged; time varies by review; long-term feasibility not established.",
+      "evidence_chain": "S20261225T1100Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S11",
+      "key": "doi:10.1186/s13643-018-0856-9",
+      "url": "https://doi.org/10.1186/s13643-018-0856-9",
+      "title": "Time-to-update of systematic reviews relative to the availability of new evidence",
+      "type": "journal article",
+      "reporter_role": "systematic review methodology researchers",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "indexed abstract (publisher full-text request failed)",
+      "access_limit": "Historical cohort; no full-text verification of definitions or selection mechanism; reported p=0.05 and small signal group require caution.",
+      "evidence_chain": "S20261225T1100Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S12",
+      "key": "url:https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21",
+      "title": "Chapter 21: Living systematic reviews",
+      "type": "professional methodology handbook",
+      "reporter_role": "Cochrane methodological authors",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant sections",
+      "access_limit": "Normative handbook plus cited examples, not direct evidence of optimal frequency for this broad scan; no changes to current instructions or schedule.",
+      "evidence_chain": "S20261225T1100Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S13",
+      "key": "doi:10.52202/068431-0749",
+      "url": "https://doi.org/10.52202/068431-0749",
+      "title": "Wild-Time: A Benchmark of in-the-Wild Distribution Shift over Time",
+      "type": "conference proceedings",
+      "reporter_role": "Huaxiu Yao and colleagues",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "official abstract and indexed paper methods",
+      "access_limit": "Selected benchmark designed around temporal shifts; not a universal model decay rate, no production deployment checked; earlier workshop is not independent.",
+      "evidence_chain": "S20261225T1100Z-C11",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S14",
+      "key": "url:https://proceedings.mlr.press/v139/koh21a.html",
+      "url": "https://proceedings.mlr.press/v139/koh21a.html",
+      "title": "WILDS: A Benchmark of in-the-Wild Distribution Shifts",
+      "type": "conference proceedings",
+      "reporter_role": "Pang Wei Koh and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "official abstract",
+      "access_limit": "Selection and benchmark metrics define the comparison; abstract does not isolate a causal effect of time.",
+      "evidence_chain": "S20261225T1100Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S15",
+      "key": "url:https://proceedings.mlr.press/v235/han24b.html",
+      "url": "https://proceedings.mlr.press/v235/han24b.html",
+      "title": "Model Assessment and Selection under Temporal Distribution Shift",
+      "type": "conference proceedings",
+      "reporter_role": "Elise Han, Chengpiao Huang and Kaizheng Wang",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "official abstract",
+      "access_limit": "Abstract only; no quantitative advantage retained and no evidence that the method transfers to qualitative inquiry.",
+      "evidence_chain": "S20261225T1100Z-C13",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1100Z-S16",
+      "key": "doi:10.21203/rs.3.rs-7217702/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-7217702/v1",
+      "title": "Temporal validity of software datasets for code metrics: an empirical assessment of sampling strategies",
+      "type": "preprint",
+      "reporter_role": "Juan Andres Carruthers, Andrea Lezcano Airaldi, Jorge Andres Diaz Pace and Emanuel Irrazábal",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "author abstract on Sciety and indexed manuscript",
+      "access_limit": "Preprint version; three selected metrics and software samples do not establish analogous change everywhere. No reproduction executed.",
+      "evidence_chain": "carruthers-temporal-software-samples",
+      "related_ids": [
+        "S20261223T0710Z-S07",
+        "S20261225T1100Z-S17"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S17",
+      "key": "url:https://github.com/juancarruthers/thresholds_experiment",
+      "url": "https://github.com/juancarruthers/thresholds_experiment",
+      "title": "Temporal validity of software datasets for code metrics: an empirical assessment of sampling strategies — replication repository",
+      "type": "GitHub repository",
+      "reporter_role": "Carruthers and colleagues",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "repository README and file list",
+      "access_limit": "Companion to preprint, not independent; authors' procedure inspected, not run; current tokens or dependencies not used or disclosed.",
+      "evidence_chain": "carruthers-temporal-software-samples",
+      "related_ids": [
+        "S20261223T0710Z-S07",
+        "S20261225T1100Z-S16"
+      ]
+    },
+    {
+      "id": "S20261225T1100Z-S18",
+      "key": "doi:10.4256/mio.2006.0011",
+      "url": "https://doi.org/10.4256/mio.2006.0011",
+      "title": "Making the Long View: Perspectives on Context from a Qualitative Longitudinal (QL) Study",
+      "type": "journal article",
+      "reporter_role": "S. Henderson, J. Holland and R. Thomson",
+      "published": 2006,
+      "accessed": "2026-12-25",
+      "scope_read": "publisher abstract",
+      "access_limit": "Abstract only; researchers' reflexive account not a measured improvement over other archive structures.",
+      "evidence_chain": "S20261225T1100Z-C15",
+      "related_ids": [
+        "S20261223T1920Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1100Z-O01",
+      "source_id": "S20261225T1100Z-S01",
+      "locator": "abstract and indexed article text",
+      "evidence_kind": "reported experience",
+      "observation": "After successful publication of an online field experiment Munger reconsidered its usefulness because the platform rules had changed enough to prevent repeating the original design. He proposes rapid publication and descriptive or continuously repeated collaborative studies.",
+      "interpretation": "A historically credible claim can become difficult even to retest, independently of documentation quality.",
+      "limits": "Reflective argument, no measured comparative advantage for the proposed alternatives.",
+      "context": "Online social science",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiments",
+        "meta-research"
+      ],
+      "activities": [
+        "choosing design",
+        "revisiting research"
+      ],
+      "methods": [
+        "field experimentation",
+        "reflection"
+      ],
+      "frameworks_or_combinations": [
+        "temporal validity"
+      ],
+      "tools": [],
+      "signals": [
+        "changing research object",
+        "impossible activity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1100Z-O02",
+      "source_id": "S20261225T1100Z-S02",
+      "locator": "full relevant sections",
+      "evidence_kind": "proposed explanation",
+      "observation": "Munger distinguishes the known covariate space from novel future covariates and mechanisms. He discusses one cited multinational natural-experiment analysis with low extrapolation error given observed covariates, but emphasizes that future covariates must themselves be predicted. He acknowledges that temporal validity is not equally pressing in all fields.",
+      "interpretation": "A date or location tag alone cannot characterize the conditions that make inference transportable.",
+      "limits": "Conceptual critique, not an estimate of all findings' decay; hypothetical novel moderators are not empirical tests.",
+      "context": "Causal social science",
+      "regions": [
+        "Europe",
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research"
+      ],
+      "activities": [
+        "generalizing",
+        "forecasting"
+      ],
+      "methods": [
+        "conceptual analysis"
+      ],
+      "frameworks_or_combinations": [
+        "temporal validity",
+        "external validity"
+      ],
+      "tools": [],
+      "signals": [
+        "future conditions unknown",
+        "unequal rate of change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O03",
+      "source_id": "S20261225T1100Z-S03",
+      "locator": "full author account",
+      "evidence_kind": "reported finding",
+      "observation": "The author describes hand-coded validation and an agent pipeline retesting extendable election survey claims in subsequent waves. His post reports 1,493 retests across 148 papers and 72% holding; a worked example alternates between statistically detectable and undetectable results over successive waves.",
+      "interpretation": "Retesting across many time points may reveal intermittent rather than irreversible change; durable repeated measurement makes such research possible.",
+      "limits": "Preliminary author report; an indexed preprint abstract reports different totals, so do not treat these as final study-wide estimates.",
+      "context": "Political science and standing surveys",
+      "regions": [
+        "US",
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "longitudinal"
+      ],
+      "activities": [
+        "claim extraction",
+        "retesting"
+      ],
+      "methods": [
+        "repeated survey analysis",
+        "AI-assisted coding"
+      ],
+      "frameworks_or_combinations": [
+        "durability"
+      ],
+      "tools": [
+        "ANES"
+      ],
+      "signals": [
+        "changing findings",
+        "reusable repeated instruments"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O04",
+      "source_id": "S20261225T1100Z-S04",
+      "locator": "register and coding documentation",
+      "evidence_kind": "reported finding",
+      "observation": "The browsable register publishes per-paper claim extensions; the stated rules differ for a pooled, single-year, time trend or repeated-stability claim. Formal results are classified by directional agreement and statistical threshold; descriptive claims use a pattern judgment. The team reports hand-checking a subset of agent classifications.",
+      "interpretation": "Whether a finding persists is itself operationally defined, rather than a universal yes/no property.",
+      "limits": "Not independent of newsletter; register was not independently audited and does not establish that unchanged significance equals unchanged magnitude or original validity.",
+      "context": "Long-running US surveys",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research"
+      ],
+      "activities": [
+        "classification",
+        "publishing a register"
+      ],
+      "methods": [
+        "claim ontology",
+        "automated retesting"
+      ],
+      "frameworks_or_combinations": [
+        "durability"
+      ],
+      "tools": [
+        "Claude",
+        "ANES"
+      ],
+      "signals": [
+        "different claim types",
+        "available future waves"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O05",
+      "source_id": "S20261225T1100Z-S05",
+      "locator": "full article",
+      "evidence_kind": "reported finding",
+      "observation": "Nielsen reviewed 10 items from each of six sections in a 1986 compilation; he judged 54 of 60 still correct. Some remained correct but concerned uncommon interface elements, and a few implementation recommendations were no longer beneficial even though their underlying rationale remained useful.",
+      "interpretation": "Applicability, prevalence of an implementation and validity of a principle may age at different rates.",
+      "limits": "One author's stratified judgment, not a random representative sample of all guidelines or independent contemporary usability tests. Previous inventory contains his related web guideline reassessment.",
+      "context": "UX practice",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research guideline review"
+      ],
+      "activities": [
+        "reassessing recommendations"
+      ],
+      "methods": [
+        "stratified review",
+        "expert judgment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "stable principles",
+        "obsolete implementation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1100Z-O06",
+      "source_id": "S20261225T1100Z-S06",
+      "locator": "full article",
+      "evidence_kind": "reported finding",
+      "observation": "The later e-commerce programme observed 507 task attempts against 496 in the earlier work, with success rising from 56% to 72%. The company reports 206 of 207 earlier design guidelines surviving, while the initial body of guidance expanded to 874. The exception concerned an introductory page for new online shoppers.",
+      "interpretation": "Changes in actual task performance can coexist with durable research recommendations, while knowledge expands rather than simply replaces old findings.",
+      "limits": "Company's own comparison with different sites, populations and a much expanded method mix; no independent causal attribution, no item-by-item testing retained here.",
+      "context": "Commercial usability research",
+      "regions": [
+        "US",
+        "Denmark",
+        "China",
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied usability research"
+      ],
+      "activities": [
+        "revisiting prior studies",
+        "updating guidance"
+      ],
+      "methods": [
+        "task observation",
+        "diary study",
+        "eye tracking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "stable knowledge",
+        "changing user expectations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1100Z-O07",
+      "source_id": "S20261225T1100Z-S07",
+      "locator": "full interview",
+      "evidence_kind": "reported experience",
+      "observation": "McCloskey reports difficulty justifying storage of findings tightly tied to old prototypes, but values tracking each study's purpose and longer-lived findings about customers. New questions often differ slightly from the old analysis, making it more useful to locate the original recordings. She reports team-specific discussions as more useful than broad intranet dissemination.",
+      "interpretation": "Do not conflate temporal expiry with changed questions. A dated record may still enable important new inquiry.",
+      "limits": "Single practitioner interviewed by a repository vendor; no quantified decision improvement or broad validation. No recordings or participant content retained.",
+      "context": "In-house UX research and ResearchOps",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "UX research"
+      ],
+      "activities": [
+        "tracking projects",
+        "reanalysis",
+        "research dissemination"
+      ],
+      "methods": [
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Airtable",
+        "EnjoyHQ"
+      ],
+      "signals": [
+        "maintenance effort",
+        "prototype-specific differences",
+        "future question unknown"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O08",
+      "source_id": "S20261225T1100Z-S08",
+      "locator": "executive summary and methodological discussion",
+      "evidence_kind": "reported finding",
+      "observation": "Among 100 selected quantitative reviews, 57 met an updating signal. Median survival without a signal was 5.5 years; 23% before two years and seven already by publication. Predictors associated with decay did not usefully identify reviews requiring update within two years. The search-to-indexing lag was median 1.4 years.",
+      "interpretation": "Publishing a review and testing whether its conclusion is still adequate are distinct tasks. Age alone is an unreliable priority signal.",
+      "limits": "Selected clinical meta-analyses, historically situated thresholds and sample; a signal is not proof of invalid original review or an actual changed conclusion.",
+      "context": "Evidence synthesis",
+      "regions": [
+        "Canada",
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "systematic review"
+      ],
+      "activities": [
+        "surveillance",
+        "prioritizing updates"
+      ],
+      "methods": [
+        "survival analysis",
+        "survey",
+        "literature search"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "publication lag",
+        "unpredictable signals"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O09",
+      "source_id": "S20261225T1100Z-S09",
+      "locator": "full methods/results/discussion",
+      "evidence_kind": "reported finding",
+      "observation": "In 24 commissioned reviews, 17 were rated low priority for update, five medium and two high. At a second assessment of ten reviews, eight of 265 conclusions changed category, and one review moved from low to medium. Searches and expert opinions were integrated; some executive summaries supplied results but not usable conclusions, requiring full-report probing.",
+      "interpretation": "Assessment at the level of individual questions can be useful; finding many new studies is not necessarily grounds for updating a review.",
+      "limits": "34 assessments, judgments partly subjective, imperfect expert response; proposed yearly frequency is particular to their programme, not an instruction for this scan.",
+      "context": "Public-sector evidence surveillance",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research",
+        "systematic review"
+      ],
+      "activities": [
+        "prioritization",
+        "review maintenance"
+      ],
+      "methods": [
+        "surveillance",
+        "expert judgment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "low priority despite new evidence",
+        "ambiguous reporting"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O10",
+      "source_id": "S20261225T1100Z-S10",
+      "locator": "abstract and accessible background/selected discussion (PMC indexed)",
+      "evidence_kind": "reported finding",
+      "observation": "Pilot searches recurred monthly to quarterly; screening load ranged from 3 to 300 records per month, with author-team time from 5 minutes to 32 hours per month. Participants valued well-organized teams and tools, while editorial handling, sustained attention, funding and workload remained difficult.",
+      "interpretation": "Ongoing currency work has a variable organizational cost beyond automation.",
+      "limits": "Pilot teams selected and engaged; time varies by review; long-term feasibility not established.",
+      "context": "Living evidence synthesis",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed-methods evaluation"
+      ],
+      "activities": [
+        "screening",
+        "publishing updates",
+        "resource planning"
+      ],
+      "methods": [
+        "monthly surveys",
+        "interviews"
+      ],
+      "frameworks_or_combinations": [
+        "living systematic review"
+      ],
+      "tools": [
+        "Cochrane Crowd"
+      ],
+      "signals": [
+        "variable workload",
+        "editorial constraints"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O11",
+      "source_id": "S20261225T1100Z-S11",
+      "locator": "indexed abstract (publisher full-text request failed)",
+      "evidence_kind": "reported finding",
+      "observation": "Of 682 reviews, 293 had an update by the study cut-off; 204 provided an updated primary-outcome synthesis, of which 77 included new trials and eight reported changed conclusions. The comparison of update timing with and without a publication signal did not show a clear difference.",
+      "interpretation": "An update can confirm an earlier conclusion without changing it; the actual published update cycle may not track the emergence of evidence.",
+      "limits": "Historical cohort; no full-text verification of definitions or selection mechanism; reported p=0.05 and small signal group require caution.",
+      "context": "Evidence synthesis",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-research"
+      ],
+      "activities": [
+        "measuring update timing"
+      ],
+      "methods": [
+        "retrospective cohort"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new study vs changed conclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O12",
+      "source_id": "S20261225T1100Z-S12",
+      "locator": "full relevant sections",
+      "evidence_kind": "suggested solution",
+      "observation": "Guidance separates recurring surveillance, eligibility screening, incorporation and publication. It limits living-review suitability to questions of current importance, uncertainty, likely consequential new evidence and sustained team feasibility. It describes actual examples of reducing search frequency as evidence stabilized and makes reporting intermediate status an explicit requirement.",
+      "interpretation": "Ongoing collection need not entail frequent reinterpretation or publishing a replacement each time. Important distinctions apply also when preserving a cumulative evidence base.",
+      "limits": "Normative handbook plus cited examples, not direct evidence of optimal frequency for this broad scan; no changes to current instructions or schedule.",
+      "context": "Systematic review practice",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological guidance"
+      ],
+      "activities": [
+        "planning",
+        "monitoring evidence",
+        "publishing"
+      ],
+      "methods": [
+        "living review methods"
+      ],
+      "frameworks_or_combinations": [
+        "living review",
+        "PRISMA-LSR"
+      ],
+      "tools": [],
+      "signals": [
+        "capacity constraints",
+        "transparent status"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O13",
+      "source_id": "S20261225T1100Z-S13",
+      "locator": "official abstract and indexed paper methods",
+      "evidence_kind": "reported finding",
+      "observation": "The final NeurIPS benchmark uses five timestamped datasets and 13 approaches, with both a fixed historical/future split and simulated stream evaluation. Authors report an average 20% performance decline across evaluated settings. They selected examples with gradual temporal change; earlier workshop abstract used different counts.",
+      "interpretation": "Prediction performance can change even if the analysis code is unchanged; evaluation needs to say what time span and update regime it represents.",
+      "limits": "Selected benchmark designed around temporal shifts; not a universal model decay rate, no production deployment checked; earlier workshop is not independent.",
+      "context": "Machine learning research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "benchmark research"
+      ],
+      "activities": [
+        "constructing evaluation data",
+        "model testing"
+      ],
+      "methods": [
+        "temporal holdout",
+        "stream evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "dataset shift"
+      ],
+      "tools": [
+        "Wild-Time"
+      ],
+      "signals": [
+        "performance drift",
+        "historical evaluation misleading"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O14",
+      "source_id": "S20261225T1100Z-S14",
+      "locator": "official abstract",
+      "evidence_kind": "reported finding",
+      "observation": "The authors assembled 10 datasets reflecting shifts across locations, institutions and periods. For each dataset they report poorer out-of-distribution performance than within-distribution evaluation; tested robust training methods did not eliminate that gap.",
+      "interpretation": "Time is one possible axis of change, not the only one.",
+      "limits": "Selection and benchmark metrics define the comparison; abstract does not isolate a causal effect of time.",
+      "context": "Applied ML benchmarks",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "benchmark research"
+      ],
+      "activities": [
+        "dataset selection",
+        "model evaluation"
+      ],
+      "methods": [
+        "distribution-shift benchmark"
+      ],
+      "frameworks_or_combinations": [
+        "dataset shift"
+      ],
+      "tools": [
+        "WILDS"
+      ],
+      "signals": [
+        "changing population",
+        "generalization limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O15",
+      "source_id": "S20261225T1100Z-S15",
+      "locator": "official abstract",
+      "evidence_kind": "suggested solution",
+      "observation": "Researchers propose adaptively selecting historical observation windows for comparing prediction errors and then selecting between models via pairwise comparisons. They report theoretical and empirical support for adaptation to changing data.",
+      "interpretation": "Freshness need not mean discarding all older data; the useful historical window can be a question for research.",
+      "limits": "Abstract only; no quantitative advantage retained and no evidence that the method transfers to qualitative inquiry.",
+      "context": "Statistical machine learning",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "model selection"
+      ],
+      "methods": [
+        "adaptive rolling windows",
+        "pairwise comparison"
+      ],
+      "frameworks_or_combinations": [
+        "nonstationarity"
+      ],
+      "tools": [],
+      "signals": [
+        "historical data may remain useful"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O16",
+      "source_id": "S20261225T1100Z-S16",
+      "locator": "author abstract on Sciety and indexed manuscript",
+      "evidence_kind": "reported finding",
+      "observation": "Compared the older Qualitas corpus, a refreshed version and a new GitHub sample. The authors report higher thresholds for all three studied code metrics in the historical corpus compared with recent-development samples; their updated and new samples yielded more consistent thresholds.",
+      "interpretation": "A reused research dataset can be appropriate for historical comparisons but yield a different reference for a current population.",
+      "limits": "Preprint version; three selected metrics and software samples do not establish analogous change everywhere. No reproduction executed.",
+      "context": "Empirical software engineering",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "repository mining"
+      ],
+      "activities": [
+        "sampling",
+        "updating reference datasets"
+      ],
+      "methods": [
+        "comparison of samples"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "outdated thresholds",
+        "dataset maintenance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O17",
+      "source_id": "S20261225T1100Z-S17",
+      "locator": "repository README and file list",
+      "evidence_kind": "reported finding",
+      "observation": "The kit separates historic, fresh and updated datasets, each with class, method and repository metadata CSVs. Documentation identifies a notebook for plots and sample-replacement steps if analysis fails or outliers are manually flagged.",
+      "interpretation": "Maintaining an updated dataset may also require preserving historical snapshots and explicit replacement decisions.",
+      "limits": "Companion to preprint, not independent; authors' procedure inspected, not run; current tokens or dependencies not used or disclosed.",
+      "context": "Empirical software engineering",
+      "regions": [
+        "Argentina"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research software",
+        "replication"
+      ],
+      "activities": [
+        "dataset maintenance",
+        "sharing code"
+      ],
+      "methods": [
+        "repository sampling",
+        "manual review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GitHub",
+        "SourceMeter",
+        "Jupyter"
+      ],
+      "signals": [
+        "reproducibility vs recency",
+        "manual intervention"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1100Z-O18",
+      "source_id": "S20261225T1100Z-S18",
+      "locator": "publisher abstract",
+      "evidence_kind": "reported experience",
+      "observation": "Reflecting on a decade of biographical research, the authors report continual recontextualization and difficulty closing analysis. They distinguish participants' life histories, historical context and the time of research itself when creating an archive intended for reuse.",
+      "interpretation": "Later perspective may expand the meaning of historical data rather than make it obsolete.",
+      "limits": "Abstract only; researchers' reflexive account not a measured improvement over other archive structures.",
+      "context": "Qualitative longitudinal social research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative longitudinal research"
+      ],
+      "activities": [
+        "analysis",
+        "archiving",
+        "reflexivity"
+      ],
+      "methods": [
+        "biographical research",
+        "contextualization"
+      ],
+      "frameworks_or_combinations": [
+        "reflexivity"
+      ],
+      "tools": [],
+      "signals": [
+        "multiple temporal perspectives",
+        "analytical openness"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Explore actual cases where a research community deliberately preserves an obsolete classification or instrument to maintain long-run comparability, and where this creates disputes about present relevance; check existing inventories first."
+}
