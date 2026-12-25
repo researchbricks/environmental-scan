@@ -1,0 +1,745 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T0900Z",
+  "scheduled_for": "2026-12-25T09:00:00Z",
+  "recorded_at": "2026-12-25T09:02:47.536Z",
+  "note_path": "rounds/ongoing/2026-12-25/0900Z.md",
+  "status": "evidence",
+  "question": "When the measured value changes systematically with the scale of observation, how do researchers determine whether the scaling relationship is itself an object of research, measurement noise, evidence of characteristic processes, or an operational convention? When can a fixed resolution, different metric or existing method suffice?",
+  "queries": [
+    "Mandelbrot how long coastline Britain statistical self similarity fractional dimension Richardson scale measurement paper coastline",
+    "coastline length measurement resolution digital coastline empirical fractal dimension cartography scale shoreline data primary research",
+    "fractal dimension measurement resolution biomedical images bone retinal vessels reproducibility box counting methodological choice study",
+    "ecology measurement resolution grain scale species richness species area nested sampling Daru empirical scale dependence",
+    "NOAA shoreline mileage coastline measurement scale definitions coastline United States general coastline tidal shoreline official",
+    "coastline length measurement scale resolution GIS shoreline China fractal dimension different data source study coast length",
+    "fractal dimension box counting finite scales methodological error image resolution Karperien ImageJ fractal analysis research",
+    "scaling law power law empirical data Clauset Shalizi Newman test log log straight line primary research",
+    "Richardson problem contiguity 1961 coastline length paper DOI general systems yearbook",
+    "\"west coast of Britain\" \"characteristic scales\" author coastline 1996 open pdf",
+    "\"Can the fractal dimension of images be measured\" authors DOI 1994",
+    "ecology scale dependent effect sizes biodiversity why standardised sampling not enough author 2013 pdf"
+  ],
+  "screened": [
+    {
+      "candidate": "The problem of contiguity (Richardson, 1961)",
+      "reason": "Earlier measurement data reanalyzed by Mandelbrot; primary article not independently retrieved, therefore not counted separately."
+    },
+    {
+      "candidate": "Random prefractal dimension and length uncertainty of the continental coastline of China",
+      "reason": "Publisher blocked; other full empirical comparison already documents resolution effects."
+    },
+    {
+      "candidate": "Scale-dependent rarity and common species",
+      "url": "https://doi.org/10.1111/geb.13734",
+      "reason": "Full publisher article unavailable; not registered."
+    },
+    {
+      "candidate": "Earlier modifiable areal unit references",
+      "reason": "S20261224T1910Z-S34 and S37 already covered the changing areas problem; not counted again."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T0900Z-S01",
+      "key": "doi:10.1126/science.156.3775.636",
+      "url": "https://doi.org/10.1126/science.156.3775.636",
+      "title": "How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension",
+      "type": "journal article",
+      "reporter_role": "Benoît Mandelbrot, mathematician, analyzing Richardson's measurements",
+      "published": 1967,
+      "accessed": "2026-12-25",
+      "scope_read": "Original paper, pp. 636–638, measurement definition, Fig. 1 and examples",
+      "access_limit": "Historical interpretation of selected empirical curves; no proof of infinite length or scale invariance at all physical scales.",
+      "evidence_chain": "S20261225T0900Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0900Z-S02",
+      "key": "doi:10.1002/(sici)1096-9837(199610)21:10<955::aid-esp639>3.0.co;2-y",
+      "url": "https://doi.org/10.1002/(sici)1096-9837(199610)21:10%3C955::aid-esp639%3E3.0.co;2-y",
+      "title": "The West Coast of Britain: Statistical Self-Similarity vs. Characteristic Scales in the Landscape",
+      "type": "journal article",
+      "reporter_role": "Geomorphology researcher reassessing coastline scaling",
+      "published": 1996,
+      "accessed": "2026-12-25",
+      "scope_read": "Indexed publisher abstract; direct full text inaccessible",
+      "access_limit": "Abstract-level account, no independent re-analysis or full methods verified.",
+      "evidence_chain": "S20261225T0900Z-C02",
+      "related_ids": [
+        "S20261225T0900Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S03",
+      "key": "url:https://shoreline.noaa.gov/mileage.html",
+      "url": "https://shoreline.noaa.gov/mileage.html",
+      "title": "NOAA Shoreline: The 2021 Tabulation",
+      "type": "government documentation",
+      "reporter_role": "NOAA shoreline programme",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full methodology and tabulation",
+      "access_limit": "Agency's documented workflow, not independent validation or legal guidance; new value explicitly unofficial.",
+      "evidence_chain": "S20261225T0900Z-C03",
+      "related_ids": [
+        "S20261225T0900Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S04",
+      "key": "url:https://oceanservice.noaa.gov/facts/shorelength.html",
+      "url": "https://oceanservice.noaa.gov/facts/shorelength.html",
+      "title": "How long is the U.S. shoreline?",
+      "type": "government documentation",
+      "reporter_role": "NOAA National Ocean Service",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full public explanation, updated 23 September 2026",
+      "access_limit": "Same agency as the 2021 tabulation, not an independent replication; the totals cannot establish changes in actual shoreline over time.",
+      "evidence_chain": "S20261225T0900Z-C03",
+      "related_ids": [
+        "S20261225T0900Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S05",
+      "key": "doi:10.5194/essd-16-5311-2024",
+      "url": "https://doi.org/10.5194/essd-16-5311-2024",
+      "title": "Spatio-temporal changes in China's mainland shorelines over 30 years using Landsat time series data (1990–2019)",
+      "type": "journal article",
+      "reporter_role": "Yang and colleagues, remote sensing researchers",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article uncertainty and limitations, sections 5.2.3–5.3",
+      "access_limit": "Smoothing can remove actual short-term changes, and manual digitization is a reference rather than perfect ground truth. These steps do not eliminate the coastline paradox.",
+      "evidence_chain": "S20261225T0900Z-C04",
+      "related_ids": [
+        "S20261225T0900Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S06",
+      "key": "doi:10.13284/j.cnki.rddl.003351",
+      "url": "https://doi.org/10.13284/j.cnki.rddl.003351",
+      "title": "Assessment of Precision and Usability of a Global Multi-Scale Coastline Dataset Using the Pearl River Estuary as a Test Model",
+      "type": "journal article",
+      "reporter_role": "Hu, Wang and Jing, geographic researchers",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher English abstract and Chinese methods context",
+      "access_limit": "One region; scale, time and definition can co-vary; findings do not establish which dataset is universally superior.",
+      "evidence_chain": "S20261225T0900Z-C05",
+      "related_ids": [
+        "S20261225T0900Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S07",
+      "key": "doi:10.1111/ele.14084",
+      "url": "https://doi.org/10.1111/ele.14084",
+      "title": "Measuring habitat complexity and spatial heterogeneity in ecology",
+      "type": "journal article",
+      "reporter_role": "Loke and Chisholm, ecological methods researchers",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full text, simulated maps, estimator comparison and Box 2",
+      "access_limit": "Results depend on the simulation model, resolution and measured range; intermediate values are not universal settings.",
+      "evidence_chain": "S20261225T0900Z-C06",
+      "related_ids": [
+        "S20261225T0900Z-S08",
+        "S20261225T0900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S08",
+      "key": "doi:10.1046/j.1365-246x.1998.00461.x",
+      "url": "https://doi.org/10.1046/j.1365-246x.1998.00461.x",
+      "title": "Practical application of fractal analysis: problems and solutions",
+      "type": "journal article",
+      "reporter_role": "Gonzato, Mulargia and Marzocchi, geophysical methods researchers",
+      "published": 1998,
+      "accessed": "2026-12-25",
+      "scope_read": "Full text, summary, algorithm and regression discussion",
+      "access_limit": "Historical computational and regression recommendations; not a universal sample-size rule.",
+      "evidence_chain": "S20261225T0900Z-C07",
+      "related_ids": [
+        "S20261225T0900Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S09",
+      "key": "doi:10.1016/0031-3203(94)90112-0",
+      "url": "https://doi.org/10.1016/0031-3203(94)90112-0",
+      "title": "Can the fractal dimension of images be measured?",
+      "type": "journal article",
+      "reporter_role": "Huang, Lorch and Dubes, image-analysis researchers",
+      "published": 1994,
+      "accessed": "2026-12-25",
+      "scope_read": "Author-hosted abstract and publisher abstract",
+      "access_limit": "Abstract only; simulated profiles and selected estimators, not all image-processing methods.",
+      "evidence_chain": "S20261225T0900Z-C08",
+      "related_ids": [
+        "S20261225T0900Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S10",
+      "key": "doi:10.1126/science.291.5505.864",
+      "url": "https://doi.org/10.1126/science.291.5505.864",
+      "title": "Scale dependence in plant biodiversity",
+      "type": "journal article",
+      "reporter_role": "Crawley and Harral, plant ecology researchers",
+      "published": 2001,
+      "accessed": "2026-12-25",
+      "scope_read": "PubMed abstract",
+      "access_limit": "Abstract; the study does not independently identify every causal process, nor prove what holds in other ecosystems.",
+      "evidence_chain": "S20261225T0900Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0900Z-S11",
+      "key": "doi:10.1111/ele.12112",
+      "url": "https://doi.org/10.1111/ele.12112",
+      "title": "Scale-dependent effect sizes of ecological drivers on biodiversity: why standardised sampling is not enough",
+      "type": "journal article",
+      "reporter_role": "Chase and Knight, ecologists",
+      "published": 2013,
+      "accessed": "2026-12-25",
+      "scope_read": "Indexed publisher and PubMed abstract with figure discussion excerpts",
+      "access_limit": "Abstract and indexed sections; proposed measure has scope conditions, spatial aggregation can persist and scale-dependent processes remain meaningful.",
+      "evidence_chain": "S20261225T0900Z-C10",
+      "related_ids": [
+        "S20261225T0900Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S12",
+      "key": "url:https://imagej.net/ij/plugins/fraclac/FLHelp/BoxCounting.htm",
+      "url": "https://imagej.net/ij/plugins/fraclac/FLHelp/BoxCounting.htm",
+      "title": "Box Counting",
+      "type": "software documentation",
+      "reporter_role": "FracLac documentation authors",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public ImageJ plugin manual, binary and grayscale counting, grid location",
+      "access_limit": "Documentation and illustrative example, not a usability trial or a guarantee of valid fractal estimation.",
+      "evidence_chain": "S20261225T0900Z-C11",
+      "related_ids": [
+        "S20261225T0900Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0900Z-S13",
+      "key": "url:https://rspatial.org/cases/2-coastline.html",
+      "url": "https://rspatial.org/cases/2-coastline.html",
+      "title": "The length of a coastline",
+      "type": "course tutorial",
+      "reporter_role": "Spatial Data Science tutorial author",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Full worked R vignette, data selection, calculation and extrapolation",
+      "access_limit": "Tutorial not executed by this scan; finite input resolution and shape selection limit the estimate; later critique of statistical self-similarity challenges unqualified extrapolation.",
+      "evidence_chain": "S20261225T0900Z-C12",
+      "related_ids": [
+        "S20261225T0900Z-S01",
+        "S20261225T0900Z-S02"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T0900Z-O01",
+      "source_id": "S20261225T0900Z-S01",
+      "locator": "Original paper, pp. 636–638, measurement definition, Fig. 1 and examples",
+      "evidence_kind": "proposed explanation",
+      "observation": "Using Richardson's empirical divider measurements, the author describes coastlines whose measured length increases with finer measuring intervals and interprets the west coast of Britain as having statistical dimension approximately 1.25. Smooth circles provide a contrasting case in which measured length converges.",
+      "interpretation": "The measurement-scale relationship itself may become the research object rather than a nuisance to remove.",
+      "limits": "Historical interpretation of selected empirical curves; no proof of infinite length or scale invariance at all physical scales.",
+      "context": "Mathematics and geographic measurement",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical modeling",
+        "geographic analysis"
+      ],
+      "activities": [
+        "measurement",
+        "model formation"
+      ],
+      "methods": [
+        "divider measurement",
+        "scaling analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new research object",
+        "scale dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O02",
+      "source_id": "S20261225T0900Z-S02",
+      "locator": "Indexed publisher abstract; direct full text inaccessible",
+      "evidence_kind": "contradictory evidence",
+      "observation": "The study reports that apparently linear logarithmic divider measurements failed tests of linearity; an angle-based complexity measure showed two peaks at identifiable characteristic scales. The author argues that a high goodness-of-fit statistic alone does not establish self-similarity.",
+      "interpretation": "A process-specific characteristic scale may be more informative than a single exponent; later methodological work directly challenges the famous coastline interpretation.",
+      "limits": "Abstract-level account, no independent re-analysis or full methods verified.",
+      "context": "West Britain coastline geomorphology",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "geomorphology",
+        "methodological comparison"
+      ],
+      "activities": [
+        "test model",
+        "identify scales"
+      ],
+      "methods": [
+        "divider method",
+        "angle measure technique",
+        "linearity testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "characteristic scales"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T0900Z-O03",
+      "source_id": "S20261225T0900Z-S03",
+      "locator": "Full methodology and tabulation",
+      "evidence_kind": "observed practice",
+      "observation": "NOAA distinguishes a newly calculated, unofficial 221,923 miles of shoreline, derived by harmonizing a multi-scale vector product to a simulated 1:24,000 scale and comparing calculations in two GIS applications. A clipping approach was unreliable in Alaska, prompting an alternative stopping point for tidal waters.",
+      "interpretation": "Useful measurements can be defined for specific applications without claiming to measure an absolute coast length. Spatial definition, source age and inclusion rules matter alongside scale.",
+      "limits": "Agency's documented workflow, not independent validation or legal guidance; new value explicitly unofficial.",
+      "context": "National shoreline compilation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "cartography",
+        "government statistical production"
+      ],
+      "activities": [
+        "data harmonization",
+        "measurement",
+        "quality checks"
+      ],
+      "methods": [
+        "vector simplification",
+        "geodesic measurement",
+        "visual review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ArcGIS Pro",
+        "Global Mapper"
+      ],
+      "signals": [
+        "workaround",
+        "conditional comparability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O04",
+      "source_id": "S20261225T0900Z-S04",
+      "locator": "Full public explanation, updated 23 September 2026",
+      "evidence_kind": "observed practice",
+      "observation": "NOAA identifies its official total as 95,471 miles, based on measurements from 1930–1940 and 1970, and explains that alternative underlying shoreline definitions produce different numbers.",
+      "interpretation": "Two institutionally published totals can refer to distinct measurement conventions without one being a corrected version of the other.",
+      "limits": "Same agency as the 2021 tabulation, not an independent replication; the totals cannot establish changes in actual shoreline over time.",
+      "context": "Official shoreline statistics",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "government statistical production"
+      ],
+      "activities": [
+        "definition",
+        "measurement"
+      ],
+      "methods": [
+        "cartographic measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "different operational definitions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O05",
+      "source_id": "S20261225T0900Z-S05",
+      "locator": "Full article uncertainty and limitations, sections 5.2.3–5.3",
+      "evidence_kind": "reported evidence",
+      "observation": "The authors describe shoreline length as sensitive to sensor variation, image resolution and temporal noise. They smooth the time series, emphasize regional trends and compare coastlines produced from different imagery with manually digitized lines; they recommend position and area change as additional metrics.",
+      "interpretation": "Comparisons across time require evaluating measurement scale and changing instrumentation separately from physical change.",
+      "limits": "Smoothing can remove actual short-term changes, and manual digitization is a reference rather than perfect ground truth. These steps do not eliminate the coastline paradox.",
+      "context": "Longitudinal coastal geospatial research",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "remote sensing",
+        "environmental monitoring"
+      ],
+      "activities": [
+        "measurement",
+        "trend analysis",
+        "uncertainty analysis"
+      ],
+      "methods": [
+        "Landsat time series",
+        "smoothing",
+        "cross-sensor comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Landsat",
+        "Sentinel-2"
+      ],
+      "signals": [
+        "metric limitation",
+        "alternative measures"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O06",
+      "source_id": "S20261225T0900Z-S06",
+      "locator": "Publisher English abstract and Chinese methods context",
+      "evidence_kind": "reported evidence",
+      "observation": "Five GSHHG resolution levels yielded estuary coastline lengths from 326.40 to 1509.47 km and estimated dimensions from 1.0262 to 1.2983. Resampling the same Landsat OLI images from 30m to 80m produced a 17.68% difference in coast length. The GSHHG data were closer to historical imagery, and the authors say one time slice cannot support change research alone.",
+      "interpretation": "Dataset fidelity is question dependent: a more detailed historical layer is not necessarily more suitable for current or longitudinal questions.",
+      "limits": "One region; scale, time and definition can co-vary; findings do not establish which dataset is universally superior.",
+      "context": "Pearl River estuary measurement",
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "research_types": [
+        "geographic data evaluation"
+      ],
+      "activities": [
+        "dataset selection",
+        "comparative measurement"
+      ],
+      "methods": [
+        "multi-resolution comparison",
+        "fractal dimension"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GSHHG",
+        "Landsat"
+      ],
+      "signals": [
+        "dataset aging",
+        "resolution sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O07",
+      "source_id": "S20261225T0900Z-S07",
+      "locator": "Full text, simulated maps, estimator comparison and Box 2",
+      "evidence_kind": "contradictory evidence",
+      "observation": "Tests on simulated maps with known dimensions found low estimates for very fine and very coarse box sizes, more accurate values at intermediate sizes, and limitations in previous estimates using all available scales. The authors distinguish evaluating a technique's accuracy from determining whether an empirical object is fractal.",
+      "interpretation": "More data at every available scale is not automatically more informative. Known-truth simulation can test a measurement procedure independently of the natural object's unknown parameter.",
+      "limits": "Results depend on the simulation model, resolution and measured range; intermediate values are not universal settings.",
+      "context": "Quantifying ecological habitat structure",
+      "regions": [
+        "Australia",
+        "Singapore"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecological methodology",
+        "simulation"
+      ],
+      "activities": [
+        "measure complexity",
+        "validate estimator"
+      ],
+      "methods": [
+        "simulations",
+        "box counting",
+        "variation method"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "finite resolution bias",
+        "sampling error"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T0900Z-O08",
+      "source_id": "S20261225T0900Z-S08",
+      "locator": "Full text, summary, algorithm and regression discussion",
+      "evidence_kind": "observed problem",
+      "observation": "The paper shows that common procedures can return a dimension even if the fitted estimate has no physical significance. The authors identify manual counting effort as a reason for too few measurement points and describe a computerized digitized-image alternative plus tests of the fit and residuals.",
+      "interpretation": "Automation can enable a more demanding empirical test rather than simply accelerate identical work; it can also produce a persuasive but meaningless number if validation is omitted.",
+      "limits": "Historical computational and regression recommendations; not a universal sample-size rule.",
+      "context": "Earth science fractal measurement",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "geophysical methodology"
+      ],
+      "activities": [
+        "measure",
+        "fit scaling relation",
+        "validate"
+      ],
+      "methods": [
+        "divider method",
+        "box counting",
+        "regression diagnostics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tedious manual measurement",
+        "automation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O09",
+      "source_id": "S20261225T0900Z-S09",
+      "locator": "Author-hosted abstract and publisher abstract",
+      "evidence_kind": "reported evidence",
+      "observation": "Known Brownian and Takagi data were used to compare box counting and a variation estimator. Finer sampling helped estimates at large known dimensions but could worsen them at small ones; rounding shifted results. The authors suggest the estimates may still give a useful monotonic descriptor.",
+      "interpretation": "An imperfect absolute measure may retain practical comparative value for an explicitly limited task, without justifying a physical interpretation.",
+      "limits": "Abstract only; simulated profiles and selected estimators, not all image-processing methods.",
+      "context": "Image analysis",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computer vision",
+        "measurement methodology"
+      ],
+      "activities": [
+        "estimator testing",
+        "image description"
+      ],
+      "methods": [
+        "simulation",
+        "box counting",
+        "variation method"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "resolution and quantization",
+        "relative descriptor"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O10",
+      "source_id": "S20261225T0900Z-S10",
+      "locator": "PubMed abstract",
+      "evidence_kind": "reported evidence",
+      "observation": "Replicated randomized plant observations across 11 spatial scales showed that the slope of the species-area relationship differed systematically by scale and habitat rather than being constant. The authors suggest different processes may explain different ranges.",
+      "interpretation": "Scale dependence need not reflect only a method artifact; it may reveal an ecological phenomenon involving distinct processes.",
+      "limits": "Abstract; the study does not independently identify every causal process, nor prove what holds in other ecosystems.",
+      "context": "Species richness studies",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecology",
+        "field research"
+      ],
+      "activities": [
+        "sampling",
+        "cross-scale comparison"
+      ],
+      "methods": [
+        "randomized replicated sampling",
+        "species-area curve"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "scale-specific processes"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O11",
+      "source_id": "S20261225T0900Z-S11",
+      "locator": "Indexed publisher and PubMed abstract with figure discussion excerpts",
+      "evidence_kind": "proposed explanation",
+      "observation": "The authors show that equal-area or rarefied-individual comparisons can remain dependent on grain, study extent and species pool. They propose a different measure of relative abundance to support certain scale-independent comparisons.",
+      "interpretation": "Standardization alone need not make studies comparable; different metrics may address different research questions, rather than one becoming the best overall biodiversity measure.",
+      "limits": "Abstract and indexed sections; proposed measure has scope conditions, spatial aggregation can persist and scale-dependent processes remain meaningful.",
+      "context": "Ecological biodiversity comparison and synthesis",
+      "regions": [
+        "United States",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ecological methodology",
+        "review"
+      ],
+      "activities": [
+        "effect size comparison",
+        "metric choice"
+      ],
+      "methods": [
+        "species-area curves",
+        "rarefaction",
+        "comparative analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "comparability challenge",
+        "alternative metric"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T0900Z-O12",
+      "source_id": "S20261225T0900Z-S12",
+      "locator": "Public ImageJ plugin manual, binary and grayscale counting, grid location",
+      "evidence_kind": "observed practice",
+      "observation": "The manual illustrates how different grid positions can change counts even on the same binary image and grid size, with a teaching example of 12 versus 14 occupied boxes. The program supports multiple grid positions and distinguishes how binary and grayscale images are counted.",
+      "interpretation": "A researcher-facing tool can make a scale-related choice explicit while existing software already implements multiple-position measurement.",
+      "limits": "Documentation and illustrative example, not a usability trial or a guarantee of valid fractal estimation.",
+      "context": "Image analysis tools",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "image analysis"
+      ],
+      "activities": [
+        "measure",
+        "configure parameters"
+      ],
+      "methods": [
+        "box counting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ImageJ",
+        "FracLac"
+      ],
+      "signals": [
+        "existing solution",
+        "grid-position sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0900Z-O13",
+      "source_id": "S20261225T0900Z-S13",
+      "locator": "Full worked R vignette, data selection, calculation and extrapolation",
+      "evidence_kind": "observed practice",
+      "observation": "The worked example selects Britain's largest polygon from a multi-polygon source, transforms its coordinates, makes measurements at six ruler lengths and fits a scaling relationship. The example then extrapolates toward much smaller rulers not measured in that exercise.",
+      "interpretation": "An accessible existing workflow enables direct experimentation; extrapolation outside the measured range must remain a model-dependent prediction rather than observed length.",
+      "limits": "Tutorial not executed by this scan; finite input resolution and shape selection limit the estimate; later critique of statistical self-similarity challenges unqualified extrapolation.",
+      "context": "Spatial-data-science education",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research education",
+        "spatial analysis"
+      ],
+      "activities": [
+        "data selection",
+        "measurement",
+        "method learning"
+      ],
+      "methods": [
+        "projection",
+        "divider approximation",
+        "regression"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "terra",
+        "geodata",
+        "GADM"
+      ],
+      "signals": [
+        "existing solution",
+        "extrapolation limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Return to venue-first exploration next. A later separate question could assess how investigators discover a characteristic unit or scale where it was not previously measurable; distinguish this from changing aggregation and avoid repeating the same fractal analogy."
+}
