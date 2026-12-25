@@ -1,0 +1,2052 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T2310Z",
+  "scheduled_for": "2026-12-25T23:10:00Z",
+  "recorded_at": "2026-12-25T23:16:49.883Z",
+  "note_path": "rounds/ongoing/2026-12-25/2310Z.md",
+  "status": "evidence",
+  "question": "When does the possibility of recovering an individual cell's past enable questions about development which could not be answered from a static cell-state atlas, and when do lineage relationships, expression-state trajectories, inferred historical events, directly tracked movements and actual times answer different questions? What new capabilities come with complementary methods, and what cannot be inferred even from rich endpoint data?",
+  "queries": [
+    "cell lineage tracing reconstruct developmental history natural somatic mutations human organ research limitations single cell lineage tree review",
+    "molecular recording cell lineage tracing developmental biology fundamentally new questions record history not endpoint single cell lineage tracing limitations review",
+    "cell lineage tracing live imaging versus retrospective lineage tracing cell fate embryo limitations convergence single cell transcriptomics study",
+    "human cell lineage tree using naturally occurring somatic mutations developmental biology original research lineage history",
+    "human developmental lineage somatic mutations reconstruct early embryogenesis independent study 2021 2023 2024 population patterns human brain mosaicism phylogeny",
+    "somatic mutations human embryonic development lineage asymmetric contribution first cell division 2017 Nature original study human development",
+    "retrospective lineage tracing human somatic mutations cell types origin human heart kidney brain independent Nature 2024 2025",
+    "cell lineage tracking imaging C elegans Sulston invariant lineage cell lineage variability recent studies live imaging embryo McDole 2018",
+    "cell lineage pseudotime not lineage ancestry state single cell transcriptomics lineage tracing Weinreb 2020 Science cell fate prediction actual lineage",
+    "fundamental limitations of pseudotime trajectory inference single cell snapshot cells time lineage convergence direct lineage tracing benchmarking",
+    "cell lineage reconstruction benchmarking challenge lineage tracing Dream benchmark cell lineage 2020 2021 performance tree accuracy",
+    "cell lineage automated microscopy benchmark cell tracking challenge errors lineage trees 2023 2024",
+    "fundamental limits dynamic inference single cell snapshots Weinreb 2018 PNAS trajectory different processes same distribution",
+    "live imaging mouse gastrulation 2018 McDole in toto cell trajectories developmental atlas errors incomplete tracking",
+    "cell tracking challenge 10 years benchmark 2023 live microscopy tracking cell lineage differences ground truth Nature Methods",
+    "cell tracking manual lineage C elegans Sulston 1983 variable cell position study lineage atlas WormAtlas",
+    "John Sulston cell lineage notebook direct observation interview scientist lineage research method diagrams years Cell lineage Nobel lecture",
+    "human embryonic cell lineage somatic mutations researchers interview why retrospective research cell lineage scientists Sanger 2021",
+    "cell lineage atlas researchers reference lineages WormAtlas Cell Tracking Challenge GitHub documentation cell lineage visualizer CeLaVi",
+    "Cell lineage fate state prediction pseudotime benchmark single cell 2019 Saelens trajectory inference 45 methods",
+    "\"Extensive phylogenies of human development inferred from somatic mutations\" PMC author manuscript",
+    "\"Clonal dynamics in early human embryogenesis inferred from somatic mutation\" PMC full text",
+    "\"Cell-type-resolved mosaicism reveals clonal dynamics of the human forebrain\" PubMed original",
+    "\"Somatic mosaicism reveals clonal distributions\" human neocortical development original PMC",
+    "cellular history recording protein gene expression events temporal history recording cells research review noninvasive lineage differentiation recorder",
+    "lineage and state recording molecular recorder developmental biology timestamp events mammalian cell history research 2025 2026 limitations",
+    "cell history recorder recording gene expression event in living cells original study retrospective temporal cell state 2024 2025 Nature developmental biology",
+    "molecular recording developmental event history cell state vs lineage research non-invasive readout time information limitations review",
+    "McDole Guignard 2018 in toto imaging mouse developmental atlas PMC results tracking lineage manual correction 48 hours",
+    "cell tracking challenge 10 years objective benchmarking author manuscript 2023  performance detection complete track error",
+    "Caenorhabditis elegans developmental position variability embryogenesis Guan 2019 cell lineage variability primary article PDF",
+    "cell lineage visualisation MaMuT large multi view lightsheet microscopy cell lineage Wolff 2018 eLife limitations",
+    "human embryonic cell lineage live imaging early human embryo first blastomeres asymmetry inner cell mass 2024 direct observation study",
+    "\"Somatic mosaicism reveals clonal distributions\" \"Breuss\" 2022 author pdf",
+    "\"Cell lineage reconstruction\" human living individuals postzygotic mutations lineage 2020 Bae Abyzov early developmental cell lineages",
+    "retrospective single cell lineage data visualization human somatic clone viewer researchers open interface limitations consent data",
+    "Somatic Mosaicism Across Human Tissues network data access donor consent tissue atlas data sharing privacy SMAtHT portal researcher community",
+    "cell tracking challenge participants forum tracking errors lineage analysis tracking manual correction Image.sc forum cell lineage tracking microscopy",
+    "site:forum.image.sc cell lineage tracking MaMuT Mastodon manual correction lineage tree tracking cells",
+    "site:github.com mastodon cell tracking lineage tree issue export cell tracking biological researcher",
+    "site:forum.image.sc \"lineage\" \"Mastodon\" tracking cells branching export",
+    "site:forum.image.sc \"lineage\" \"TrackMate\" cell division manual tracking",
+    "site:github.com/mastodon-sc/mastodon/issues lineage export tracking data",
+    "site:forum.image.sc \"cell tracking\" \"division\" \"manual\" biological",
+    "image.sc forum TrackMate cell division tracking splitting manually track cell lineage tree",
+    "image.sc forum Mastodon cell tracking export lineage tree Fiji researcher",
+    "cell tracking challenge forum cell division segmentation tracking errors ImageJ user lineage tracking",
+    "\"cell lineage\" \"forum.image.sc\" tracking",
+    "\"10.1242/dev.205569\" Mastodon Development benchmark cell lineage 2026 results",
+    "\"Tracking cell lineages in 3D by incremental deep learning\" eLife correction time training study",
+    "\"A comparison of single-cell trajectory inference methods\" Saelens PubMed benchmark author full article",
+    "\"A history-dependent integrase recorder of plant gene expression\" Arabidopsis PubMed limitations",
+    "\"Early developmental asymmetries in cell lineage trees in living individuals\" DOI Fasching",
+    "\"CeLaVi: an interactive cell lineage visualization tool\" doi gkab",
+    "\"Benchmarked approaches for reconstruction of in vitro cell lineages\" DOI Cell Systems",
+    "\"Tracking cell lineages in 3D by incremental deep learning\" author 23829 nuclei 8 hours PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "Generic research impossibility / negative knowledge",
+      "reason": "Several closely related questions already explored; narrowed instead to developmental history and the difference between state and fate."
+    },
+    {
+      "candidate": "The Cell Tracking Challenge: 10 years of objective benchmarking",
+      "reason": "Already S20261225T0450Z-S25; read again for distinction between complete tracks and local detection; no additional count."
+    },
+    {
+      "candidate": "Retrospective studies with inaccessible full text",
+      "reason": "Retained original accessible abstracts or measured figures only where sufficient, with explicit access limits; omitted other inaccessible items."
+    },
+    {
+      "candidate": "Newer molecular recording papers and specimen-level repositories",
+      "reason": "Did not pursue protocol or recorder optimization, raw human genomic data, restricted access, or detailed sensitive materials; retained research-level evidence on novel observation and limits."
+    },
+    {
+      "candidate": "Mastodon social media search matches",
+      "reason": "Unrelated same-name software omitted."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T2310Z-S01",
+      "key": "doi:10.1016/0012-1606(83)90201-4",
+      "url": "https://doi.org/10.1016/0012-1606(83)90201-4",
+      "title": "The Embryonic Cell Lineage of the Nematode Caenorhabditis elegans",
+      "type": "peer-reviewed article",
+      "reporter_role": "Sulston, Schierenberg, White and Thomson",
+      "published": 1983,
+      "accessed": "2026-12-25",
+      "scope_read": "Original author-lab PDF, introduction, results and discussion",
+      "access_limit": "Species-specific developmental regularity; assembled observations across specimens and bounded interactions, not universal invariance or direct proof of causal fate rules.",
+      "evidence_chain": "S20261225T2310Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T2310Z-S02",
+      "key": "doi:10.1371/journal.pgen.0020225",
+      "url": "https://doi.org/10.1371/journal.pgen.0020225",
+      "title": "Knight in Common Armor: An Interview with Sir John Sulston",
+      "type": "peer-reviewed article",
+      "reporter_role": "Jane Gitschier interviewing John Sulston",
+      "published": 2006,
+      "accessed": "2026-12-25",
+      "scope_read": "Full interview and example notebook discussion",
+      "access_limit": "Retrospective recollection by participant and one illustrated notebook, not independent timing or comparative productivity evidence. Linked to classic lineage work.",
+      "evidence_chain": "S20261225T2310Z-C02",
+      "related_ids": [
+        "S20261225T2310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S03",
+      "key": "doi:10.1016/j.cell.2018.09.031",
+      "url": "https://doi.org/10.1016/j.cell.2018.09.031",
+      "title": "In Toto Imaging and Reconstruction of Post-Implantation Mouse Development at the Single-Cell Level",
+      "type": "peer-reviewed article",
+      "reporter_role": "McDole, Guignard, Amat and colleagues",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher original summary and figure descriptions, supplemented by an independent review",
+      "access_limit": "Full article not accessible in this pass; review of this study notes errors preclude automatic complete lineage reconstruction in most regions. Model organism, defined developmental interval.",
+      "evidence_chain": "S20261225T2310Z-C03",
+      "related_ids": [
+        "S20261225T2310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S04",
+      "key": "doi:10.3389/fcell.2021.675013",
+      "url": "https://doi.org/10.3389/fcell.2021.675013",
+      "title": "Cell Tracking for Organoids: Lessons From Developmental Biology",
+      "type": "peer-reviewed article",
+      "reporter_role": "Betjes, Zheng, Kok, van Zon and Tans",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full open review, distinction between lineage tracing and tracking and challenges",
+      "access_limit": "Review rather than original imaging experiment; direct tracking has tissue penetration, time and throughput limits, and organoids are not complete organs.",
+      "evidence_chain": "S20261225T2310Z-C04",
+      "related_ids": [
+        "S20261225T2310Z-S03",
+        "S20261225T2310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S05",
+      "key": "doi:10.7554/elife.34410",
+      "url": "https://doi.org/10.7554/elife.34410",
+      "title": "Multi-view light-sheet imaging and tracking with the MaMuT software reveals the cell lineage of a direct developing arthropod limb",
+      "type": "peer-reviewed article",
+      "reporter_role": "Wolff and colleagues",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Original author-hosted PDF, results and software section",
+      "access_limit": "One research team's case and tool; not a universal annotation-time estimate, and later incomplete reconstruction explicitly recorded.",
+      "evidence_chain": "S20261225T2310Z-C05",
+      "related_ids": [
+        "S20261225T2310Z-S03",
+        "S20261225T2310Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S06",
+      "key": "doi:10.1038/nature13448",
+      "url": "https://doi.org/10.1038/nature13448",
+      "title": "Genome sequencing of normal cells reveals developmental lineages and mutational processes",
+      "type": "peer-reviewed article",
+      "reporter_role": "Behjati, Huch, van Boxtel and colleagues",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Original publisher abstract and figure descriptions",
+      "access_limit": "Abstract-level access; mutation burden is an indirect proxy affected by processes and division history; human applicability was proposed, not demonstrated in this study.",
+      "evidence_chain": "S20261225T2310Z-C06",
+      "related_ids": [
+        "S20261225T2310Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S07",
+      "key": "doi:10.1038/nature21703",
+      "url": "https://doi.org/10.1038/nature21703",
+      "title": "Somatic mutations reveal asymmetric cellular dynamics in the early human embryo",
+      "type": "peer-reviewed article",
+      "reporter_role": "Ju, Martincorena and colleagues",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Original indexed abstract and author text excerpts",
+      "access_limit": "Adults' blood is not all tissues; inference depends on detectable variation and cell doubling differs from actual individual division if cells die. Not direct imaging of embryos.",
+      "evidence_chain": "S20261225T2310Z-C07",
+      "related_ids": [
+        "S20261225T2310Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S08",
+      "key": "doi:10.1038/s41586-021-03548-6",
+      "url": "https://doi.org/10.1038/s41586-021-03548-6",
+      "title": "Lineage tracing of human development through somatic mutations",
+      "type": "peer-reviewed article",
+      "reporter_role": "Spencer Chapman and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original Nature article, abstract, findings, figures and data availability",
+      "access_limit": "Two fetal donors at different ages, not a continuous record of the same individual; lineage models depend on sampling and detectable variation. No raw genomic data accessed.",
+      "evidence_chain": "S20261225T2310Z-C08",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S09",
+      "key": "doi:10.1038/s41586-021-03790-y",
+      "url": "https://doi.org/10.1038/s41586-021-03790-y",
+      "title": "Extensive phylogenies of human development inferred from somatic mutations",
+      "type": "peer-reviewed article",
+      "reporter_role": "Coorens and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original indexed abstract, figure and data descriptions",
+      "access_limit": "Publisher full text unavailable; three primary donors and additional distinct comparison data. Reconstructed branches are not complete observed trajectories.",
+      "evidence_chain": "S20261225T2310Z-C09",
+      "related_ids": [
+        "S20261225T2310Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S10",
+      "key": "doi:10.1038/s41586-021-03786-8",
+      "url": "https://doi.org/10.1038/s41586-021-03786-8",
+      "title": "Clonal dynamics in early human embryogenesis inferred from somatic mutation",
+      "type": "peer-reviewed article",
+      "reporter_role": "Park, Mali, Kim and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original abstract and data descriptions, linked laboratory project account",
+      "access_limit": "Original publisher access failed; abstract and project documentation only, no raw genomes. Seven donors and investigator-inferred early bottlenecks rather than experimentally proven mechanism.",
+      "evidence_chain": "S20261225T2310Z-C10",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S11",
+      "key": "url:https://www.julab.kaist.ac.kr/somatic-clone-viewer",
+      "url": "https://www.julab.kaist.ac.kr/somatic-clone-viewer",
+      "title": "Somatic Clone Viewer (SCV)",
+      "type": "research publication or report",
+      "reporter_role": "KAIST COSMOS research group",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Complete public project description",
+      "access_limit": "Same chain as Park and colleagues; description only, underlying donor data and live visualization not accessed or tested.",
+      "evidence_chain": "S20261225T2310Z-C10",
+      "related_ids": [
+        "S20261225T2310Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S12",
+      "key": "doi:10.1126/science.abe1544",
+      "url": "https://doi.org/10.1126/science.abe1544",
+      "title": "Landmarks of human embryonic development inscribed in somatic mutations",
+      "type": "peer-reviewed article",
+      "reporter_role": "Bizzotto, Dou, Ganz and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original indexed abstract and figure captions",
+      "access_limit": "Small primary sample; model-dependent effective population sizes, incomplete classification, no donor-specific data retained.",
+      "evidence_chain": "S20261225T2310Z-C12",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S13",
+      "key": "doi:10.1038/s41586-022-04602-7",
+      "url": "https://doi.org/10.1038/s41586-022-04602-7",
+      "title": "Somatic mosaicism reveals clonal distributions of neocortical development",
+      "type": "peer-reviewed article",
+      "reporter_role": "Breuss, Yang, Schlachetzki and colleagues",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Original institutional manuscript, results and limits",
+      "access_limit": "One densely studied donor and three sparse comparisons; rare variants below detection limits not excluded, cell-type coverage uneven. No individual genotypes retained.",
+      "evidence_chain": "S20261225T2310Z-C13",
+      "related_ids": [
+        "S20261225T2310Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S14",
+      "key": "doi:10.1038/s41586-024-07292-5",
+      "url": "https://doi.org/10.1038/s41586-024-07292-5",
+      "title": "Cell-type-resolved mosaicism reveals clonal dynamics of the human forebrain",
+      "type": "peer-reviewed article",
+      "reporter_role": "Chung, Yang and colleagues",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Original indexed abstract and publisher figure descriptions",
+      "access_limit": "Publisher full article unavailable in this read; two donors, inference about origins rather than direct observation or universal account. Related author programme to Breuss et al.",
+      "evidence_chain": "S20261225T2310Z-C14",
+      "related_ids": [
+        "S20261225T2310Z-S13"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S15",
+      "key": "doi:10.1016/j.cell.2024.04.029",
+      "url": "https://doi.org/10.1016/j.cell.2024.04.029",
+      "title": "The first two blastomeres contribute unequally to the human embryo",
+      "type": "peer-reviewed article",
+      "reporter_role": "Junyent, Meglicki, Vetter and colleagues",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Original abstract in ETH institutional publication record",
+      "access_limit": "Full published PDF unavailable to this read; early-stage observations do not follow later adult tissues or establish a universal mechanism. No embryo handling instructions or participant data retained.",
+      "evidence_chain": "S20261225T2310Z-C15",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S09",
+        "S20261225T2310Z-S10",
+        "S20261225T2310Z-S12",
+        "S20261225T2310Z-S32"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S16",
+      "key": "doi:10.1038/s41467-024-53485-x",
+      "url": "https://doi.org/10.1038/s41467-024-53485-x",
+      "title": "Transgenerational transmission of post-zygotic mutations suggests symmetric contribution of first two blastomeres to human germline",
+      "type": "peer-reviewed article",
+      "reporter_role": "Jang, Tomasini, Bae, Szekely, Vaccarino and Abyzov",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Updated original open article, results and discussion",
+      "access_limit": "Indirect transmission analysis; corrected article marked March 2025, updated version read (correction notice itself inaccessible); mechanisms are hypotheses and more family studies are needed. No family-level records retained.",
+      "evidence_chain": "S20261225T2310Z-C16",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S09",
+        "S20261225T2310Z-S15",
+        "S20261225T2310Z-S32"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S17",
+      "key": "doi:10.1073/pnas.1714723115",
+      "url": "https://doi.org/10.1073/pnas.1714723115",
+      "title": "Fundamental limits on dynamic inference from single-cell snapshots",
+      "type": "peer-reviewed article",
+      "reporter_role": "Weinreb, Wolock, Tusi, Socolovsky and Klein",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Original author-hosted article, formal argument and discussion",
+      "access_limit": "Mathematical result under defined scenario; conditional predictions in a particular system do not remove fundamental ambiguity. No operational biological protocols retained.",
+      "evidence_chain": "S20261225T2310Z-C17",
+      "related_ids": [
+        "S20261225T2310Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S18",
+      "key": "doi:10.1126/science.aaw3381",
+      "url": "https://doi.org/10.1126/science.aaw3381",
+      "title": "Lineage tracing on transcriptional landscapes links state to fate during differentiation",
+      "type": "peer-reviewed article",
+      "reporter_role": "Weinreb and colleagues",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Original author-hosted full article, introduction and results",
+      "access_limit": "Specific model and experimental reference population; destructive state readout means the later fate of related cells is observed, not repeated complete measurements of the same cell. No experimental protocol retained.",
+      "evidence_chain": "S20261225T2310Z-C18",
+      "related_ids": [
+        "S20261225T2310Z-S17"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S19",
+      "key": "doi:10.1038/s41587-019-0071-9",
+      "url": "https://doi.org/10.1038/s41587-019-0071-9",
+      "title": "A comparison of single-cell trajectory inference methods",
+      "type": "peer-reviewed article",
+      "reporter_role": "Saelens, Cannoodt, Todorov and Saeys",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Final abstract in authors' university record",
+      "access_limit": "Final paper restricted to institution; abstract-level findings only. Benchmark reference and simulated data do not establish true time histories in unobserved cells.",
+      "evidence_chain": "S20261225T2310Z-C19",
+      "related_ids": [
+        "S20261225T2310Z-S17",
+        "S20261225T2310Z-S18"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S20",
+      "key": "doi:10.1371/journal.pcbi.1014370",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014370",
+      "title": "Assessing the inference of single-cell phylogenies and population dynamics from CRISPR lineage recordings",
+      "type": "peer-reviewed article",
+      "reporter_role": "Pilarski, Stadler and Seidel",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Original PLOS article, abstract and results/discussion at conceptual level",
+      "access_limit": "Simulation under idealized conditions, not empirical measurement of complex organisms; compute burden and model adequacy remain limitations. No operational recorder-design parameters retained.",
+      "evidence_chain": "S20261225T2310Z-C20",
+      "related_ids": [
+        "S20261225T2310Z-S18",
+        "S20261225T2310Z-S33"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S21",
+      "key": "doi:10.1242/dev.205569",
+      "url": "https://doi.org/10.1242/dev.205569",
+      "title": "Mastodon: the command center for large-scale lineage-tracing microscopy datasets",
+      "type": "peer-reviewed article",
+      "reporter_role": "Girstmair, Pietzsch, Ulman and colleagues",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Original full paper, introduction, design, results and validation sections",
+      "access_limit": "Developer-led demonstration; scale benchmarks partly simulated and dependent on display/hardware, no independent usability or lineage-accuracy result attributed solely to interface.",
+      "evidence_chain": "S20261225T2310Z-C21",
+      "related_ids": [
+        "S20261225T2310Z-S05",
+        "S20261225T0450Z-S25"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S22",
+      "key": "url:https://www.mpi-cbg.de/news-outreach/news-media/article/mastodon-the-command-center-for-tracking-cells-in-large-images",
+      "url": "https://www.mpi-cbg.de/news-outreach/news-media/article/mastodon-the-command-center-for-tracking-cells-in-large-images",
+      "title": "Mastodon: the command center for tracking cells in large images",
+      "type": "published interview",
+      "reporter_role": "MPI-CBG institutional news; interviews with software authors",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Complete institutional report, author statements",
+      "access_limit": "Same chain as Development paper; promotional institutional account, no independent usability evidence or direct test of the claimed superiority.",
+      "evidence_chain": "S20261225T2310Z-C21",
+      "related_ids": [
+        "S20261225T2310Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S23",
+      "key": "url:https://bruvellu.github.io/light-sheet-image-analysis-workshop-2026/practicals/practical_tracking/",
+      "url": "https://bruvellu.github.io/light-sheet-image-analysis-workshop-2026/practicals/practical_tracking/",
+      "title": "Cell tracking using Mastodon",
+      "type": "research publication or report",
+      "reporter_role": "Bruno Vellutini; microscopy workshop instructor",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Public workshop material, scope and sample data description",
+      "access_limit": "Teaching material, not measured adoption, novice success or correctness; demo data reused from Wolff study, distinct course activity.",
+      "evidence_chain": "S20261225T2310Z-C23",
+      "related_ids": [
+        "S20261225T2310Z-S05",
+        "S20261225T2310Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S24",
+      "key": "url:https://imagej.github.io/plugins/trackmate/tutorials/manual-track-editing",
+      "url": "https://imagej.github.io/plugins/trackmate/tutorials/manual-track-editing",
+      "title": "Manual editing of tracks using TrackMate",
+      "type": "research publication or report",
+      "reporter_role": "Jean-Yves Tinevez; developer and educator",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Complete tutorial and limitations on deliberately introduced edits",
+      "access_limit": "Deliberately degraded teaching example, not real-world error prevalence; no independent performance or ergonomic evaluation.",
+      "evidence_chain": "S20261225T2310Z-C24",
+      "related_ids": [
+        "S20261225T2310Z-S05",
+        "S20261225T2310Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S25",
+      "key": "url:https://github.com/GuignardLab/LineageTree",
+      "url": "https://github.com/GuignardLab/LineageTree",
+      "title": "LineageTree",
+      "type": "research publication or report",
+      "reporter_role": "Guignard Lab; open-source research software maintainers",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public README and described file interoperability",
+      "access_limit": "Repository documentation observed; no software execution or file-fidelity test, no adoption inference.",
+      "evidence_chain": "S20261225T2310Z-C25",
+      "related_ids": [
+        "S20261225T2310Z-S05",
+        "S20261225T2310Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S26",
+      "key": "doi:10.1093/nar/gkab325",
+      "url": "https://doi.org/10.1093/nar/gkab325",
+      "title": "CeLaVi: an interactive cell lineage visualization tool",
+      "type": "peer-reviewed article",
+      "reporter_role": "Salvador-Martínez, Grillo, Averof and Telford",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original journal paper, tool and demonstrations",
+      "access_limit": "Tool demonstration by authors; not an inference engine or verification of input lineage, and four examples do not establish universal support.",
+      "evidence_chain": "S20261225T2310Z-C26",
+      "related_ids": [
+        "S20261225T2310Z-S05",
+        "S20261225T2310Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S27",
+      "key": "url:https://prelights.biologists.com/highlights/celavi-an-interactive-cell-lineage-visualisation-tool/",
+      "url": "https://prelights.biologists.com/highlights/celavi-an-interactive-cell-lineage-visualisation-tool/",
+      "title": "CeLaVi: An Interactive Cell Lineage Visualisation Tool — highlight and author response",
+      "type": "research publication or report",
+      "reporter_role": "preLights commentator and author Irepan Salvador-Martínez",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Public commentary and the developer's four direct replies",
+      "access_limit": "Dialogue concerns the 2020 preprint version; current implementation not independently retested and no evidence of prevalence, adoption or successful comparison.",
+      "evidence_chain": "S20261225T2310Z-C26",
+      "related_ids": [
+        "S20261225T2310Z-S26",
+        "S20261225T2310Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S28",
+      "key": "doi:10.1038/s41576-024-00788-w",
+      "url": "https://doi.org/10.1038/s41576-024-00788-w",
+      "title": "The lives of cells, recorded",
+      "type": "peer-reviewed article",
+      "reporter_role": "Cross-disciplinary recording-technology perspective authors",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Original publisher abstract and author manuscript conceptual sections",
+      "access_limit": "Perspective, not a demonstrated universal recorder. Full publisher access restricted; no technical construction or optimization details retained.",
+      "evidence_chain": "S20261225T2310Z-C28",
+      "related_ids": [
+        "S20261225T2310Z-S17",
+        "S20261225T2310Z-S18",
+        "S20261225T2310Z-S35"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S29",
+      "key": "doi:10.1038/s41586-025-09096-7",
+      "url": "https://doi.org/10.1038/s41586-025-09096-7",
+      "title": "The Somatic Mosaicism across Human Tissues Network",
+      "type": "peer-reviewed article",
+      "reporter_role": "Coorens, Oh, Choi and consortium colleagues",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Original perspective and public network design",
+      "access_limit": "Programme description and intended cohort, not evidence that the planned survey is complete or that all lineage questions will become answerable.",
+      "evidence_chain": "S20261225T2310Z-C29",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S09",
+        "S20261225T2310Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S30",
+      "key": "url:https://data.smaht.org/",
+      "url": "https://data.smaht.org/",
+      "title": "Somatic Mosaicism across Human Tissues Data Portal",
+      "type": "research publication or report",
+      "reporter_role": "SMaHT Data Analysis Center",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public landing page and descriptions of benchmark and production records",
+      "access_limit": "Public landing only; dynamic counts unavailable, no individual or controlled-access dataset opened; same consortium chain.",
+      "evidence_chain": "S20261225T2310Z-C29",
+      "related_ids": [
+        "S20261225T2310Z-S29"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S31",
+      "key": "url:https://smaht.org/data-use-policy/",
+      "url": "https://smaht.org/data-use-policy/",
+      "title": "Somatic Mosaicism across Human Tissues (SMaHT) Network Data Use Policy",
+      "type": "research publication or report",
+      "reporter_role": "SMaHT policy working group and analysis center",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Public version 1.1.3, classifications and release sections",
+      "access_limit": "Policy as published, not legal advice or proof of enforcement; same consortium chain. No controlled or donor-level data requested or accessed.",
+      "evidence_chain": "S20261225T2310Z-C29",
+      "related_ids": [
+        "S20261225T2310Z-S29"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S32",
+      "key": "doi:10.1126/science.abe0981",
+      "url": "https://doi.org/10.1126/science.abe0981",
+      "title": "Early developmental asymmetries in cell lineage trees in living individuals",
+      "type": "peer-reviewed article",
+      "reporter_role": "Fasching, Jang, Tomasi and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original open article, reconstruction, ambiguous branches and results",
+      "access_limit": "Three individuals, not a population-wide estimate; alternatives and tissues differ, proposed causes of imbalance are hypotheses. No individual genomic or participant records retained.",
+      "evidence_chain": "S20261225T2310Z-C16",
+      "related_ids": [
+        "S20261225T2310Z-S07",
+        "S20261225T2310Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S33",
+      "key": "doi:10.1016/j.cels.2021.05.008",
+      "url": "https://doi.org/10.1016/j.cels.2021.05.008",
+      "title": "Benchmarked approaches for reconstruction of in vitro cell lineages and in silico models of C. elegans and M. musculus developmental trees",
+      "type": "peer-reviewed article",
+      "reporter_role": "Gong, Granados, Hu, Jones and DREAM challenge colleagues",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Original abstract and challenge materials in authors' Caltech institutional record",
+      "access_limit": "Abstract and institutional resource documentation only; much reference data simulated, no complete human history verified. No genetic recording design details retained.",
+      "evidence_chain": "S20261225T2310Z-C33",
+      "related_ids": [
+        "S20261225T2310Z-S20",
+        "S20261225T0450Z-S25"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S34",
+      "key": "doi:10.7554/elife.69380",
+      "url": "https://doi.org/10.7554/elife.69380",
+      "title": "Tracking cell lineages in 3D by incremental deep learning",
+      "type": "peer-reviewed article",
+      "reporter_role": "Sugawara, Çevrim and Averof",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Author preprint manuscript, final indexed abstract and related published paper",
+      "access_limit": "Developer evaluation, expert proofreading still necessary; final full article inaccessible but author preprint read. No general accuracy or novice-time estimate inferred.",
+      "evidence_chain": "S20261225T2310Z-C34",
+      "related_ids": [
+        "S20261225T2310Z-S05",
+        "S20261225T2310Z-S21",
+        "S20261225T0450Z-S25"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S35",
+      "key": "doi:10.1038/s41467-024-53716-1",
+      "url": "https://doi.org/10.1038/s41467-024-53716-1",
+      "title": "A history-dependent integrase recorder of plant gene expression with single-cell resolution",
+      "type": "peer-reviewed article",
+      "reporter_role": "Maranas, George, Scallon, VanGilder, Nemhauser and Guiziou",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Original abstract and outcome figures at a conceptual level",
+      "access_limit": "Model plant, selected signals and limited history rather than a complete record; imperfect recording and selection of lines constrain generalization. No construction or experimental instructions retained.",
+      "evidence_chain": "S20261225T2310Z-C35",
+      "related_ids": [
+        "S20261225T2310Z-S28",
+        "S20261225T2310Z-S18"
+      ]
+    },
+    {
+      "id": "S20261225T2310Z-S36",
+      "key": "reddit:t3_1jv5oy8",
+      "url": "https://www.reddit.com/comments/1jv5oy8/",
+      "title": "Where can I find solutions for cell track challenge",
+      "type": "forum discussion",
+      "reporter_role": "Public ImageJ forum questioner and respondents",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Public indexed question and accessible replies",
+      "access_limit": "Self-selected online question; no independently verified output, resolution or benchmark score, and only public indexed text available. No identity data retained.",
+      "evidence_chain": "S20261225T2310Z-C36",
+      "related_ids": [
+        "S20261225T2310Z-S24",
+        "S20261225T0450Z-S25"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T2310Z-O01",
+      "source_id": "S20261225T2310Z-S01",
+      "locator": "Original author-lab PDF, introduction, results and discussion",
+      "evidence_kind": "empirical direct observation",
+      "observation": "The researchers traced development from the fertilized egg to hatching, recording 671 generated cells and largely invariant lineages and fates. Despite the invariance, ancestry and functional tissue boundaries did not map simply onto one another. The authors distinguish this result from an exhaustive account of cellular movements and interactions.",
+      "interpretation": "Direct observation established a reusable reference for new biological questions long before contemporary sequence-based recording; lineage identity and function are different research objects.",
+      "limits": "Species-specific developmental regularity; assembled observations across specimens and bounded interactions, not universal invariance or direct proof of causal fate rules.",
+      "context": [
+        "developmental biology",
+        "nematode research"
+      ],
+      "regions": [
+        "United Kingdom",
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical direct observation"
+      ],
+      "activities": [
+        "reconstructing development"
+      ],
+      "methods": [
+        "microscopy",
+        "serial observations",
+        "lineage tree"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "foundational research capability",
+        "ordinary observation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O02",
+      "source_id": "S20261225T2310Z-S02",
+      "locator": "Full interview and example notebook discussion",
+      "evidence_kind": "firsthand interview",
+      "observation": "Sulston recalls a hobby project showing nerve cells appearing after hatching, contrary to a prevailing belief; direct observations prompted new lineage questions. He describes colored hand drawings identifying depth, marking uncertainty and stitching observations across selected stages, testing the assumption of repeatability. He preferred drawing known local details to reconstructing a whole stack of images and needed undisturbed working conditions.",
+      "interpretation": "An inexpensive representation emerged from an actual intellectual difficulty; temporal and spatial information, repeatability and sustained attention were integral rather than mere documentation.",
+      "limits": "Retrospective recollection by participant and one illustrated notebook, not independent timing or comparative productivity evidence. Linked to classic lineage work.",
+      "context": [
+        "developmental biology",
+        "researcher oral history"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "firsthand interview"
+      ],
+      "activities": [
+        "formulating questions",
+        "documenting development"
+      ],
+      "methods": [
+        "hand notation",
+        "direct observation",
+        "repeated verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "self-created method",
+        "unusual discovery",
+        "ordinary successful tool"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O03",
+      "source_id": "S20261225T2310Z-S03",
+      "locator": "Publisher original summary and figure descriptions, supplemented by an independent review",
+      "evidence_kind": "empirical resource development",
+      "observation": "The team developed prolonged cellular-resolution live imaging and constructed maps of cell movements, divisions, tissue morphogenesis and eventual fates across multiple mouse embryos aligned in space and time.",
+      "interpretation": "Imaging permits questions about where and when cells moved, which shared ancestry alone cannot answer; a comparative dynamic atlas is a new research object.",
+      "limits": "Full article not accessible in this pass; review of this study notes errors preclude automatic complete lineage reconstruction in most regions. Model organism, defined developmental interval.",
+      "context": [
+        "developmental biology",
+        "bioimaging"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical resource development"
+      ],
+      "activities": [
+        "tracking development"
+      ],
+      "methods": [
+        "live imaging",
+        "dynamic map",
+        "statistical atlas"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new observation capability",
+        "incomplete lineage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O04",
+      "source_id": "S20261225T2310Z-S04",
+      "locator": "Full open review, distinction between lineage tracing and tracking and challenges",
+      "evidence_kind": "methodological review",
+      "observation": "Review authors distinguish endpoint ancestry labels from live tracking of movement, growth, division and transient signaling. They cite mouse imaging that followed about ten thousand cells over two days, yet identity-switch errors prevented reliable automatic reconstruction of many detailed lineages.",
+      "interpretation": "Excellent time-lapse coverage of collective motion is not equivalent to accurate individual ancestry; different methods enable different questions.",
+      "limits": "Review rather than original imaging experiment; direct tracking has tissue penetration, time and throughput limits, and organoids are not complete organs.",
+      "context": [
+        "organoid research",
+        "microscopy"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological review"
+      ],
+      "activities": [
+        "choosing observation method"
+      ],
+      "methods": [
+        "cell tracking versus lineage tracing",
+        "comparative evidence"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "measurement distinction",
+        "accumulated errors"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O05",
+      "source_id": "S20261225T2310Z-S05",
+      "locator": "Original author-hosted PDF, results and software section",
+      "evidence_kind": "empirical tool development",
+      "observation": "A developing arthropod limb reconstruction required about ten weeks of dedicated manual tracking by an experienced annotator. The tool retained separate overlapping image views for cross-checking and linked them to editable lineages; another limb could not be fully followed at later stages because of data limitations.",
+      "interpretation": "Obtaining image data and obtaining a defensible lineage are distinct jobs; keeping raw alternate views enables checking rather than prematurely fusing all evidence.",
+      "limits": "One research team's case and tool; not a universal annotation-time estimate, and later incomplete reconstruction explicitly recorded.",
+      "context": [
+        "comparative developmental biology",
+        "bioimage analysis"
+      ],
+      "regions": [
+        "Germany",
+        "United States",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical tool development"
+      ],
+      "activities": [
+        "annotating and comparing lineages"
+      ],
+      "methods": [
+        "multi-view imaging",
+        "manual curation",
+        "linked graph"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "human effort",
+        "partially inaccessible data"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O06",
+      "source_id": "S20261225T2310Z-S06",
+      "locator": "Original publisher abstract and figure descriptions",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Naturally accumulated differences among cells from multiple tissues in healthy mice were used to infer early cell divisions and their contribution to adult tissues; tissue mutation counts and signatures differed.",
+      "interpretation": "Existing biological variation becomes a record of past events without observing an organism continuously; the approach opened a question about retrospective human development.",
+      "limits": "Abstract-level access; mutation burden is an indirect proxy affected by processes and division history; human applicability was proposed, not demonstrated in this study.",
+      "context": [
+        "developmental genetics",
+        "mouse research"
+      ],
+      "regions": [
+        "United Kingdom",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "inferring past development"
+      ],
+      "methods": [
+        "sequence comparison",
+        "lineage reconstruction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new research capability",
+        "indirect evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O07",
+      "source_id": "S20261225T2310Z-S07",
+      "locator": "Original indexed abstract and author text excerpts",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "The investigators used blood genome data of 241 adults to identify 163 early developmental mutations; inferred many early daughter lineages contributed to adult blood approximately two-to-one rather than equally.",
+      "interpretation": "A previously unavailable developmental question can be investigated years later through naturally acquired variation; symmetry of a division is not symmetry of eventual lineage contribution.",
+      "limits": "Adults' blood is not all tissues; inference depends on detectable variation and cell doubling differs from actual individual division if cells die. Not direct imaging of embryos.",
+      "context": [
+        "human developmental genetics",
+        "secondary analysis"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "studying past biological events"
+      ],
+      "methods": [
+        "naturally occurring variants",
+        "developmental inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unexpected developmental asymmetry",
+        "model limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O08",
+      "source_id": "S20261225T2310Z-S08",
+      "locator": "Original Nature article, abstract, findings, figures and data availability",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "511 blood-forming cell-derived colonies from two distinct developmental ages were analyzed alongside tissues of known embryonic origin. The authors inferred branching and divergence and found evidence of intermixing of developing blood precursors between tissue locations.",
+      "interpretation": "This approach makes relationships and developmental sequence investigable that conventional snapshots cannot directly connect; tissue membership and cell ancestry are not equivalent.",
+      "limits": "Two fetal donors at different ages, not a continuous record of the same individual; lineage models depend on sampling and detectable variation. No raw genomic data accessed.",
+      "context": [
+        "human developmental hematology"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "reconstructing fetal development"
+      ],
+      "methods": [
+        "lineage reconstruction",
+        "tissue comparisons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "natural record",
+        "finite samples"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O09",
+      "source_id": "S20261225T2310Z-S09",
+      "locator": "Original indexed abstract, figure and data descriptions",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Using 511 samples of normal tissues from three adult donors, the team reconstructed tissue phylogenies, including substantial shared embryonic ancestry for patches of adult colon. They found variation in inferred early development within and between individuals despite similar mature tissue patterns.",
+      "interpretation": "Similar endpoints may emerge from different developmental histories; a final anatomy cannot identify its history by itself.",
+      "limits": "Publisher full text unavailable; three primary donors and additional distinct comparison data. Reconstructed branches are not complete observed trajectories.",
+      "context": [
+        "human developmental genetics",
+        "tissue architecture"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "investigating paths to similar mature states"
+      ],
+      "methods": [
+        "tissue phylogeny",
+        "spatial comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "historical heterogeneity",
+        "endpoint ambiguity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O10",
+      "source_id": "S20261225T2310Z-S10",
+      "locator": "Original abstract and data descriptions, linked laboratory project account",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Researchers analyzed 334 cell-derived clones and 379 tissue samples from seven deceased adult donors. The authors report unequal early lineage contribution and differences in clonal balance across body locations, germ layers and organs.",
+      "interpretation": "Distributed biological records offer a retrospective developmental history even when longitudinal observation of the original individual is unavailable.",
+      "limits": "Original publisher access failed; abstract and project documentation only, no raw genomes. Seven donors and investigator-inferred early bottlenecks rather than experimentally proven mechanism.",
+      "context": [
+        "human developmental genetics"
+      ],
+      "regions": [
+        "South Korea"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "investigating human development"
+      ],
+      "methods": [
+        "natural variation",
+        "multisite tissue comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "independent context",
+        "variation",
+        "inferred history"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O11",
+      "source_id": "S20261225T2310Z-S11",
+      "locator": "Complete public project description",
+      "evidence_kind": "institutional tool documentation",
+      "observation": "The laboratory offers an interactive web interface to explore complex derived clone-and-tissue data from its seven-donor human development study.",
+      "interpretation": "Creating the data is not the same as making the resulting relationships interrogable by others; a domain-specific viewer already exists.",
+      "limits": "Same chain as Park and colleagues; description only, underlying donor data and live visualization not accessed or tested.",
+      "context": [
+        "human developmental genetics",
+        "research software"
+      ],
+      "regions": [
+        "South Korea"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "institutional tool documentation"
+      ],
+      "activities": [
+        "exploring research results"
+      ],
+      "methods": [
+        "interactive derived data viewer"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "dissemination infrastructure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O12",
+      "source_id": "S20261225T2310Z-S12",
+      "locator": "Original indexed abstract and figure captions",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Three individuals' tissues yielded natural markers of early lineages. Authors infer unequal early tissue contributions and approximate effective founder population sizes for selected developmental stages. The figure captions note uncertain generation assignment for later variants and that only 791 of 1,228 assessed cells were successfully allocated to lineage groups.",
+      "interpretation": "Retrospective research can estimate otherwise inaccessible population properties while leaving some cells and later branch generations unresolved.",
+      "limits": "Small primary sample; model-dependent effective population sizes, incomplete classification, no donor-specific data retained.",
+      "context": [
+        "human developmental genetics"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "estimating historical developmental populations"
+      ],
+      "methods": [
+        "multitissue lineage inference",
+        "classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "partial recovery",
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O13",
+      "source_id": "S20261225T2310Z-S13",
+      "locator": "Original institutional manuscript, results and limits",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Discovery across 25 samples from one donor produced 259 validated variants; three additional individuals had less detailed sampling. Variants with similar frequencies in single samples could have markedly different geographic distributions; local abundance alone was unreliable for inferring timing and spread.",
+      "interpretation": "Combining spatial sampling with cell identity adds evidence that a single retrospective marker cannot supply.",
+      "limits": "One densely studied donor and three sparse comparisons; rare variants below detection limits not excluded, cell-type coverage uneven. No individual genotypes retained.",
+      "context": [
+        "human neurosciences",
+        "developmental genetics"
+      ],
+      "regions": [
+        "United States",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "investigating neural origins"
+      ],
+      "methods": [
+        "multisite sampling",
+        "cross-validation",
+        "spatial lineage mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "partial evidence",
+        "misleading proxy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O14",
+      "source_id": "S20261225T2310Z-S14",
+      "locator": "Original indexed abstract and publisher figure descriptions",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Two donors' four hemispheres yielded 287 and 780 natural-marker variants, respectively. Their reconstruction suggested differing geographic spread for distinct neuronal populations and a possible shared local origin for a subset of cells previously understood differently.",
+      "interpretation": "Adding cell-type information to lineage evidence can refine a question about origins rather than just add descriptive detail.",
+      "limits": "Publisher full article unavailable in this read; two donors, inference about origins rather than direct observation or universal account. Related author programme to Breuss et al.",
+      "context": [
+        "human neuroscience",
+        "developmental genetics"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "investigating cell origins"
+      ],
+      "methods": [
+        "cell-type-specific lineage inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new question",
+        "limited specimens"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O15",
+      "source_id": "S20261225T2310Z-S15",
+      "locator": "Original abstract in ETH institutional publication record",
+      "evidence_kind": "empirical prospective observation",
+      "observation": "Prospective live observation and computational inference of early human embryos found unequal contributions by the first two cells to the embryonic body precursor, with a small internalization bottleneck. The study investigated when asymmetry arises rather than relying solely on sequence-derived adult patterns.",
+      "interpretation": "Prospective direct observation can address the timing and candidate mechanism behind a retrospective association.",
+      "limits": "Full published PDF unavailable to this read; early-stage observations do not follow later adult tissues or establish a universal mechanism. No embryo handling instructions or participant data retained.",
+      "context": [
+        "human developmental biology"
+      ],
+      "regions": [
+        "United States",
+        "Switzerland",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical prospective observation"
+      ],
+      "activities": [
+        "investigating origin of asymmetry"
+      ],
+      "methods": [
+        "live imaging",
+        "lineage inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "complementary evidence",
+        "new question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O16",
+      "source_id": "S20261225T2310Z-S16",
+      "locator": "Updated original open article, results and discussion",
+      "evidence_kind": "empirical retrospective comparison",
+      "observation": "In a previously studied family and analyses of larger familial datasets (including 1,934 quartets), authors found that unequal lineage contributions to body tissues were not reflected in transmission to offspring. The data were consistent with balanced allocation but also with an alternative random-allocation scenario; both early lineages contributed.",
+      "interpretation": "A developmental-history result for one tissue class is not automatically a result for another; access to intergenerational evidence makes a distinct question investigable.",
+      "limits": "Indirect transmission analysis; corrected article marked March 2025, updated version read (correction notice itself inaccessible); mechanisms are hypotheses and more family studies are needed. No family-level records retained.",
+      "context": [
+        "human developmental genetics",
+        "germline research"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective comparison"
+      ],
+      "activities": [
+        "comparing developmental histories"
+      ],
+      "methods": [
+        "family dataset reanalysis",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradiction to automatic generalization"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O17",
+      "source_id": "S20261225T2310Z-S17",
+      "locator": "Original author-hosted article, formal argument and discussion",
+      "evidence_kind": "methodological theory and model demonstration",
+      "observation": "The authors show that multiple dynamical processes can yield the same distribution of observed cell states, and underlying regulatory mechanisms can also differ. They derive a conditional model providing testable fate probabilities subject to explicit assumptions; hidden stable cellular properties can invalidate snapshot inference.",
+      "interpretation": "Even perfect endpoint measurements cannot generally identify a unique history; an analysis framework can be useful while explicitly stating the extra assumptions it requires.",
+      "limits": "Mathematical result under defined scenario; conditional predictions in a particular system do not remove fundamental ambiguity. No operational biological protocols retained.",
+      "context": [
+        "computational developmental biology",
+        "methods theory"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological theory and model demonstration"
+      ],
+      "activities": [
+        "selecting an inference model"
+      ],
+      "methods": [
+        "identifiability analysis",
+        "conditional modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "fundamental inference limit",
+        "conditional useful methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O18",
+      "source_id": "S20261225T2310Z-S18",
+      "locator": "Original author-hosted full article, introduction and results",
+      "evidence_kind": "empirical method comparison",
+      "observation": "Combined history and expression-state observations in mouse blood development distinguished two routes to a mature fate and found stable differences in fate tendency not apparent from individual expression snapshots. Authors report earlier fate restriction than state-only computational methods inferred, while some pseudotime progressions were consistent with the new observations.",
+      "interpretation": "Integrating complementary representations can both challenge and support a state-based method; ancestry, visible state and prospective fate are different.",
+      "limits": "Specific model and experimental reference population; destructive state readout means the later fate of related cells is observed, not repeated complete measurements of the same cell. No experimental protocol retained.",
+      "context": [
+        "developmental hematology",
+        "computational biology"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical method comparison"
+      ],
+      "activities": [
+        "studying state and fate"
+      ],
+      "methods": [
+        "state and lineage comparison",
+        "dynamic inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "hidden variables"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O19",
+      "source_id": "S20261225T2310Z-S19",
+      "locator": "Final abstract in authors' university record",
+      "evidence_kind": "empirical benchmark",
+      "observation": "The team compared 45 approaches on 110 real and 229 synthetic datasets across cell ordering, topology, scalability and usability. They found complementary strengths and recommended choosing among methods based on expected dataset characteristics and trajectory topology.",
+      "interpretation": "A family of computational methods need not have a universal winner; a reference trajectory and actual biological history are also distinct things.",
+      "limits": "Final paper restricted to institution; abstract-level findings only. Benchmark reference and simulated data do not establish true time histories in unobserved cells.",
+      "context": [
+        "computational biology",
+        "methods benchmarking"
+      ],
+      "regions": [
+        "Belgium",
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical benchmark"
+      ],
+      "activities": [
+        "selecting trajectory inference methods"
+      ],
+      "methods": [
+        "method comparison",
+        "real and synthetic datasets"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method choice",
+        "existing alternatives"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O20",
+      "source_id": "S20261225T2310Z-S20",
+      "locator": "Original PLOS article, abstract and results/discussion at conceptual level",
+      "evidence_kind": "simulation benchmark",
+      "observation": "Simulated lineage data with additional event ordering yielded better reconstructed trees, but did not substantially improve inferred population dynamics from that information alone. Models assuming memoryless division produced biased division/death-rate estimates when applied to synchronized divisions.",
+      "interpretation": "Better ancestry reconstruction is not automatically better inference of biological dynamics; model mismatch matters independently of the quality of records.",
+      "limits": "Simulation under idealized conditions, not empirical measurement of complex organisms; compute burden and model adequacy remain limitations. No operational recorder-design parameters retained.",
+      "context": [
+        "computational biology",
+        "lineage inference"
+      ],
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation benchmark"
+      ],
+      "activities": [
+        "evaluating limits of reconstruction"
+      ],
+      "methods": [
+        "phylogenetic reconstruction",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "mixed result",
+        "model misspecification"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O21",
+      "source_id": "S20261225T2310Z-S21",
+      "locator": "Original full paper, introduction, design, results and validation sections",
+      "evidence_kind": "tool development and demonstrations",
+      "observation": "The tool links editable tracking graphs to original microscopy and provides synchronized spatial, lineage, tabular and numerical views, with simplified branches as a second level of representation. Demonstrations span three developmental contexts and authors report scalable responsiveness; the data model retains missing detections and supports nonbinary events. On the authors' benchmark notebook, a detailed display of simulated data showed more than 3.5 seconds latency at 361,000 annotations per frame, whereas the simplified display remained below one second; they report the largest real reference dataset had about 21,000 cells at a single time.",
+      "interpretation": "An existing domain workbench treats reconstructed lineage as a revisable hypothesis grounded in raw observations, rather than a replacement for them.",
+      "limits": "Developer-led demonstration; scale benchmarks partly simulated and dependent on display/hardware, no independent usability or lineage-accuracy result attributed solely to interface.",
+      "context": [
+        "developmental biology",
+        "image analysis software"
+      ],
+      "regions": [
+        "Germany",
+        "France",
+        "Japan",
+        "Czechia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tool development and demonstrations"
+      ],
+      "activities": [
+        "exploring and revising inferred lineages"
+      ],
+      "methods": [
+        "linked views",
+        "human curation",
+        "interoperable representations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing successful solution",
+        "scalable infrastructure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O22",
+      "source_id": "S20261225T2310Z-S22",
+      "locator": "Complete institutional report, author statements",
+      "evidence_kind": "institutional interview",
+      "observation": "Researchers describe retaining links to original images while editing lineage, importing ten previously studied embryos for comparison and simulating very large datasets because available biological datasets did not exhaust the platform's capacity.",
+      "interpretation": "Engineering scale can remove a constraint, but simulated performance should not be confused with novel scientific measurements or downstream decisions.",
+      "limits": "Same chain as Development paper; promotional institutional account, no independent usability evidence or direct test of the claimed superiority.",
+      "context": [
+        "developmental biology",
+        "research software"
+      ],
+      "regions": [
+        "Germany",
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "institutional interview"
+      ],
+      "activities": [
+        "evaluating existing research tools"
+      ],
+      "methods": [
+        "software performance",
+        "linked data",
+        "3D visualization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "developer perspective",
+        "claim boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O23",
+      "source_id": "S20261225T2310Z-S23",
+      "locator": "Public workshop material, scope and sample data description",
+      "evidence_kind": "instructional resource",
+      "observation": "The 2026 course teaches manual lineage editing, semi-automated detection, graph exploration and automated tracking using an arthropod example from earlier studies. The demonstration archive is 4.3 GB and expands to roughly 23 GB.",
+      "interpretation": "An established learning path exists for researchers and still includes manual evidence curation; even training material requires substantive storage.",
+      "limits": "Teaching material, not measured adoption, novice success or correctness; demo data reused from Wolff study, distinct course activity.",
+      "context": [
+        "microscopy education",
+        "research training"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "instructional resource"
+      ],
+      "activities": [
+        "learning a research method"
+      ],
+      "methods": [
+        "workshop",
+        "manual and automated tracking",
+        "example data"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "training needs",
+        "storage constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O24",
+      "source_id": "S20261225T2310Z-S24",
+      "locator": "Complete tutorial and limitations on deliberately introduced edits",
+      "evidence_kind": "instructional resource",
+      "observation": "The lesson demonstrates spurious detections and missed links, deliberately creates missing cells as an instructional defect, and uses synchronized thumbnails and graph selection to correct two daughter branches. It advises the learner to time correction effort before deciding if a method is acceptable.",
+      "interpretation": "Existing tools explicitly support verification, and time cost of manual correction is a researcher's methodological choice; local detection quality and lineage quality differ.",
+      "limits": "Deliberately degraded teaching example, not real-world error prevalence; no independent performance or ergonomic evaluation.",
+      "context": [
+        "bioimage analysis",
+        "research education"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "instructional resource"
+      ],
+      "activities": [
+        "validating tracks"
+      ],
+      "methods": [
+        "manual correction",
+        "linked graph and image",
+        "training example"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "correction effort"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O25",
+      "source_id": "S20261225T2310Z-S25",
+      "locator": "Public README and described file interoperability",
+      "evidence_kind": "source repository documentation",
+      "observation": "Library documentation describes importing lineage data from several commonly used tracking packages, comparing trees and trajectories, visualizing lineages and spatial properties, and exporting different representations.",
+      "interpretation": "Existing cross-tool support reduces some barriers to bringing lineage objects into independent analytic tools; avoids assuming a new general workbench is required.",
+      "limits": "Repository documentation observed; no software execution or file-fidelity test, no adoption inference.",
+      "context": [
+        "computational developmental biology"
+      ],
+      "regions": [
+        "France",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "source repository documentation"
+      ],
+      "activities": [
+        "comparing lineage representations"
+      ],
+      "methods": [
+        "interoperability",
+        "lineage analysis",
+        "visualization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "domain-specific abstraction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O26",
+      "source_id": "S20261225T2310Z-S26",
+      "locator": "Original journal paper, tool and demonstrations",
+      "evidence_kind": "tool development",
+      "observation": "The web viewer links a lineage tree to a 3D spatial representation and optional annotations and expression measures across four example datasets, including one simulated object.",
+      "interpretation": "Lineage, cell location and character are complementary representations whose navigation can be joined without treating them as one measurement.",
+      "limits": "Tool demonstration by authors; not an inference engine or verification of input lineage, and four examples do not establish universal support.",
+      "context": [
+        "developmental biology",
+        "visualization"
+      ],
+      "regions": [
+        "United Kingdom",
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tool development"
+      ],
+      "activities": [
+        "exploring acquired lineages"
+      ],
+      "methods": [
+        "interactive tree and 3D visualization",
+        "annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "distinct input representations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O27",
+      "source_id": "S20261225T2310Z-S27",
+      "locator": "Public commentary and the developer's four direct replies",
+      "evidence_kind": "public professional discussion and developer reply",
+      "observation": "The commentator asks whether the tool can simultaneously compare expression from multiple studies or identify homologous cells across organisms. The author says these functions were not implemented, suggests loading and comparing exported views separately, describes a community-written converter for MaMuT data, and identifies time-varying 3D replay as a future direction.",
+      "interpretation": "A new research capability generates downstream questions about comparison and data integration, while ordinary exports and independently written bridging software may suffice.",
+      "limits": "Dialogue concerns the 2020 preprint version; current implementation not independently retested and no evidence of prevalence, adoption or successful comparison.",
+      "context": [
+        "developmental biology",
+        "researcher community"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public professional discussion and developer reply"
+      ],
+      "activities": [
+        "exploring and comparing lineages"
+      ],
+      "methods": [
+        "preprint commentary",
+        "tool limitation",
+        "workaround"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unmet comparison needs",
+        "user-generated bridge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O28",
+      "source_id": "S20261225T2310Z-S28",
+      "locator": "Original publisher abstract and author manuscript conceptual sections",
+      "evidence_kind": "research perspective",
+      "observation": "Authors distinguish four potential historical dimensions: lineage, extrinsic exposures, internal states and spatial location. They propose integrating later readouts and inference so that events no longer directly observable could be investigated.",
+      "interpretation": "Recording a history is a different research capability from measuring the same endpoint more efficiently; different kinds of remembered events need to be identified.",
+      "limits": "Perspective, not a demonstrated universal recorder. Full publisher access restricted; no technical construction or optimization details retained.",
+      "context": [
+        "developmental biology",
+        "emerging record technologies"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research perspective"
+      ],
+      "activities": [
+        "formulating new temporal questions"
+      ],
+      "methods": [
+        "conceptual taxonomy of cellular history"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging capabilities",
+        "anticipatory claims"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O29",
+      "source_id": "S20261225T2310Z-S29",
+      "locator": "Original perspective and public network design",
+      "evidence_kind": "consortium perspective and programme design",
+      "observation": "The consortium plans coverage across 19 tissue sites in 150 qualified deceased donors and describes distinct procurement, characterization, method-development and analysis-center roles, as well as a shared reference catalog and workbench.",
+      "interpretation": "A new means of studying developmental history requires institutional infrastructure, comparable records and access arrangements, not only a sequencing algorithm.",
+      "limits": "Programme description and intended cohort, not evidence that the planned survey is complete or that all lineage questions will become answerable.",
+      "context": [
+        "human genomics",
+        "research infrastructure"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "consortium perspective and programme design"
+      ],
+      "activities": [
+        "designing resources and shared research"
+      ],
+      "methods": [
+        "reference dataset",
+        "cross-center governance",
+        "data infrastructure"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "scale opportunity",
+        "institutional work"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O30",
+      "source_id": "S20261225T2310Z-S30",
+      "locator": "Public landing page and descriptions of benchmark and production records",
+      "evidence_kind": "public portal documentation",
+      "observation": "The portal distinguishes benchmarking material from production data and advertises a searchable, visualizable collection of somatic variation in normal tissues.",
+      "interpretation": "An existing infrastructure delivers access routes for different research activities; benchmark reference material is not the population to which findings are intended to apply.",
+      "limits": "Public landing only; dynamic counts unavailable, no individual or controlled-access dataset opened; same consortium chain.",
+      "context": [
+        "human genomics",
+        "data infrastructure"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "public portal documentation"
+      ],
+      "activities": [
+        "locating public research resources"
+      ],
+      "methods": [
+        "data discovery",
+        "benchmark vs production categorization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "data access boundary"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O31",
+      "source_id": "S20261225T2310Z-S31",
+      "locator": "Public version 1.1.3, classifications and release sections",
+      "evidence_kind": "institutional policy",
+      "observation": "Policy separates open aggregate/derived data from protected individual sequence and identifying clinical data, with formal research approval for protected records. It specifies different release cadence and attribution rules and additional restrictions for some datasets.",
+      "interpretation": "Ethical and governance constraints are not simply technical friction; access rights affect which retrospective questions can be pursued and with which data.",
+      "limits": "Policy as published, not legal advice or proof of enforcement; same consortium chain. No controlled or donor-level data requested or accessed.",
+      "context": [
+        "human genomics",
+        "data governance"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "institutional policy"
+      ],
+      "activities": [
+        "governing research reuse"
+      ],
+      "methods": [
+        "tiered access",
+        "versioned releases",
+        "data attribution"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "ethical boundary",
+        "organizational responsibility"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O32",
+      "source_id": "S20261225T2310Z-S32",
+      "locator": "Original open article, reconstruction, ambiguous branches and results",
+      "evidence_kind": "empirical retrospective study",
+      "observation": "Ten reconstructable divisions across two living participants and one deceased specimen yielded unequal offspring lineage contributions overall. In the two living individuals early lineages had about 90:10 representation in blood; where mutations were unobserved, several branching solutions were possible and alternatives were recorded.",
+      "interpretation": "Retrospective inference should preserve alternative trees instead of treating a selected visualization as the only historical account.",
+      "limits": "Three individuals, not a population-wide estimate; alternatives and tissues differ, proposed causes of imbalance are hypotheses. No individual genomic or participant records retained.",
+      "context": [
+        "human developmental genetics"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical retrospective study"
+      ],
+      "activities": [
+        "documenting historical uncertainty"
+      ],
+      "methods": [
+        "lineage reconstruction",
+        "alternate trees",
+        "tissue comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "ambiguous branch structure",
+        "lived participant research"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O33",
+      "source_id": "S20261225T2310Z-S33",
+      "locator": "Original abstract and challenge materials in authors' Caltech institutional record",
+      "evidence_kind": "collaborative benchmark",
+      "observation": "Twenty-two approaches were submitted for an experimental reference and modeled lineages on the order of one thousand and ten thousand cells. Some methods performed well, but tree structural properties prevented optimal reconstructions.",
+      "interpretation": "An independent comparison can identify limits arising from the object of inference, not simply insufficient computing resources.",
+      "limits": "Abstract and institutional resource documentation only; much reference data simulated, no complete human history verified. No genetic recording design details retained.",
+      "context": [
+        "computational developmental biology",
+        "benchmarking"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "collaborative benchmark"
+      ],
+      "activities": [
+        "evaluating lineage reconstruction"
+      ],
+      "methods": [
+        "algorithm comparison",
+        "experimental and simulated references"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "inference limitations",
+        "open evaluation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O34",
+      "source_id": "S20261225T2310Z-S34",
+      "locator": "Author preprint manuscript, final indexed abstract and related published paper",
+      "evidence_kind": "tool development and empirical demonstration",
+      "observation": "ELEPHANT combines human annotation, prediction and proofreading incrementally rather than requiring a full annotated dataset upfront. The authors demonstrate tracking through 504 timepoints across a week of crustacean leg regeneration and discuss scarcity of annotations and computing accessibility.",
+      "interpretation": "Annotation can be a repeated learning and verification cycle, not an all-or-nothing preprocessing step; an existing specialist tool supports that approach.",
+      "limits": "Developer evaluation, expert proofreading still necessary; final full article inaccessible but author preprint read. No general accuracy or novice-time estimate inferred.",
+      "context": [
+        "bioimage analysis",
+        "developmental biology"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tool development and empirical demonstration"
+      ],
+      "activities": [
+        "tracking and verifying development"
+      ],
+      "methods": [
+        "incremental annotation",
+        "expert proofreading",
+        "image tracking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "training burden"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T2310Z-O35",
+      "source_id": "S20261225T2310Z-S35",
+      "locator": "Original abstract and outcome figures at a conceptual level",
+      "evidence_kind": "empirical new measurement capability",
+      "observation": "The plant study used a selected historical readout of gene expression in lateral-root and stomatal development. A mature tissue snapshot supported two alternate developmental paths in stomata; the figures distinguish expected and imperfect recorder behavior and results from selected well-performing lines.",
+      "interpretation": "A deliberately acquired time history can reveal alternate routes to a similar mature form, not merely quantify the same endpoint more precisely.",
+      "limits": "Model plant, selected signals and limited history rather than a complete record; imperfect recording and selection of lines constrain generalization. No construction or experimental instructions retained.",
+      "context": [
+        "plant developmental biology"
+      ],
+      "regions": [
+        "United States",
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical new measurement capability"
+      ],
+      "activities": [
+        "investigating alternative developmental histories"
+      ],
+      "methods": [
+        "retrospective readout",
+        "developmental path comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging capability",
+        "record fidelity limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T2310Z-O36",
+      "source_id": "S20261225T2310Z-S36",
+      "locator": "Public indexed question and accessible replies",
+      "evidence_kind": "forum discussion",
+      "observation": "A report writer using a challenge dataset said detecting cells appeared successful while the actual tracking was inaccurate, and asked for assistance; a respondent proposed assessing movement between frames to help evaluate the software and compared other available tools.",
+      "interpretation": "The separation between detection and identity linking appears in ordinary user-level troubleshooting, not just benchmark design.",
+      "limits": "Self-selected online question; no independently verified output, resolution or benchmark score, and only public indexed text available. No identity data retained.",
+      "context": [
+        "image analysis training",
+        "public peer support"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "troubleshooting image analysis"
+      ],
+      "methods": [
+        "reported difficulty",
+        "peer troubleshooting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unresolved practical problem",
+        "stage distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Consider other distinct kinds of hard-to-observe history where evidence is generated incidentally by the phenomenon itself, deliberately recorded beforehand or inferred from later patterns. Screen against current inventories first; do not assume further biological detail is needed. Seek negative evidence and nontechnical requirements for new research capabilities."
+}
