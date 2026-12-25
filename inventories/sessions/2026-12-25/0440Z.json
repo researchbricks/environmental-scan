@@ -1,0 +1,1542 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T0440Z",
+  "scheduled_for": "2026-12-25T04:40:00Z",
+  "recorded_at": "2026-12-25T04:44:34.913Z",
+  "note_path": "rounds/ongoing/2026-12-25/0440Z.md",
+  "status": "evidence",
+  "question": "When researchers investigate whether an object belongs to a claimed author or historical context, what distinguishes evidence about its material age, production phases, authorship, custody, and the truth of its contents? How are disagreements and research abstention handled?",
+  "queries": [
+    "museum painting attribution technical art history conflicting evidence scientific analysis provenance attribution case study Rembrandt Vermeer conservation",
+    "art authentication scientific analysis provenance connoisseurship uncertainty conflicting evidence museum researcher attribution case",
+    "historical manuscript authenticity disputed provenance material analysis authenticity scholarly case studies papyrus ink research methodological limitations",
+    "archaeology authentication artefact material analysis provenance authenticity forgery museum contested attribution case study",
+    "museum authentication attribution different conclusions Girl with Flute Rijksmuseum National Gallery disagreement Vermeer 2023 museum curators",
+    "artifact authenticity museum research object provenance scientific analysis not conclusive papyrus manuscript authentication scholarly debate Gospel of Jesus wife provenance scholarly analysis",
+    "authentication historical document provenance paper scholarly analysis disputed Vinland map Yale 2021 research conclusion",
+    "museum historical artefact authentication scientific analysis uncertain judgement provenance ring Valletta archaeological museum",
+    "site:rijksmuseum.nl \"Girl with a Flute\" Vermeer Rijksmuseum attribution exhibition",
+    "site:rijksmuseum.nl Vermeer girl with a flute attribution Jonathan Janson 2023 exhibition Vermeer",
+    "art history attribution uncertainty museum catalogue terminology Getty ULAN attributed to workshop of circle of research uncertainty",
+    "art attribution computer vision expert consensus ground truth dataset contested painting attribution research art historical criticism machine learning",
+    "Raphael attribution AI painting St Cecilia Madonna della Rosa scholars disagreements art authentication model ground truth peer reviewed",
+    "painting attribution machine learning disagreement art historians insufficient training data uncertainty art history CNN criticism study",
+    "scholarly attribution disputed Shakespeare authorship stylometry consensus limitations collaborative authorship independent replication research historical texts",
+    "historical authenticity provenance archival diplomatics digital records InterPARES evidence authenticity reliability archivists research preservation",
+    "Raphael Madonna della Rosa artificial intelligence deep feature classification paper DOI art authentication 2023 Hassan Ugail",
+    "art authenticity attribution artificial intelligence art historians critique Raphael Madonna della Rosa dataset painting attribution CNN ground truth 2024",
+    "art attribution computer vision bias museum attribution uncertainty digital art history classification evaluation independent artworks leakage study painting",
+    "AI attribution art history disagreement two AI companies Raphael de Brécy Tondo experts analysis researchers public evidence",
+    "\"The young Van Dyck’s fingerprint\" technical disputed painting full text conclusion 2017 Antwerp Van Dyck attribution",
+    "\"Saul and David\" \"Separating two painting campaigns\" 2018 doi full text authorship",
+    "\"The attribution of two portraits of Rembrandt revisited\" DOI Rulkens",
+    "\"Copy or authentic\" \"Phoenician gold ring\" DOI Vella Malta",
+    "\"The young Van Dyck's fingerprint\" Ghent university biblio pdf 10.1186",
+    "\"Copy or authentic\" \"Vella\" \"ArcheoSciences\" doi",
+    "\"Rembrandt?: cooperative technical examinations\" five tronies author Oxford research"
+  ],
+  "screened": [
+    {
+      "candidate": "Getty CONA creator attribution guidelines",
+      "url": "https://www.getty.edu/publications/vocabularies-editorial-guidelines/cona-guidelines/3_editorial_rules/3.6_fields/3.6.1/",
+      "reason": "Already S20261223T0540Z-S08; do not recount. General guidelines on ambiguity are a new linked source in the existing evidence chain."
+    },
+    {
+      "candidate": "Earlier geographic origin and dissociation sessions",
+      "reason": "Related questions, not repeated. Historical author/period and provenance claims are distinguished from geographic origin and record reassociation."
+    },
+    {
+      "candidate": "Tondo AI disagreement article",
+      "reason": "Direct access blocked; not counted. Raphael studies and dataset documentation directly inspected instead."
+    },
+    {
+      "candidate": "Thessaloniki bronze statue study",
+      "reason": "Publisher blocked, excluded."
+    },
+    {
+      "candidate": "Frans Hals epilogue",
+      "reason": "Direct page blocked, not counted; full connoisseurship chapter accessible."
+    },
+    {
+      "candidate": "Technical examination details and personal allegations",
+      "reason": "Not retained. Collection concerns evidence interpretation, research methods at a high level, historical uncertainty and documentation, not operational methods to manufacture misleading objects or evade authentication."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T0440Z-S01",
+      "key": "doi:10.1057/s41599-025-05523-2",
+      "url": "https://doi.org/10.1057/s41599-025-05523-2",
+      "title": "The attribution of two portraits of Rembrandt revisited: a replication study in art history",
+      "type": "peer-reviewed study",
+      "reporter_role": "Rulkens and colleagues, art historians and conservators",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, protocol, results and expert discussion",
+      "access_limit": "Two paintings and four experts; certainty ratings are judgments, not ground-truth calibration. Historical methods and records incompletely recoverable.",
+      "evidence_chain": "S20261225T0440Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S02",
+      "key": "url:https://www.mauritshuis.nl/en/our-collection/restoration-and-research/is-it-a-rembrandt",
+      "url": "https://www.mauritshuis.nl/en/our-collection/restoration-and-research/is-it-a-rembrandt",
+      "title": "Rembrandt? Three paintings examined",
+      "type": "museum research account",
+      "reporter_role": "Mauritshuis curators and conservators",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Full museum account",
+      "access_limit": "Institutional public account, one case overlaps replication study. Other cases not quantified; no independent adjudication of candidate artists.",
+      "evidence_chain": "S20261225T0440Z-C01",
+      "related_ids": [
+        "S20261225T0440Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S03",
+      "key": "url:https://jhna.org/articles/rembrandt-saul-and-david-mauritshuis-progress-report/",
+      "url": "https://jhna.org/articles/rembrandt-saul-and-david-mauritshuis-progress-report/",
+      "title": "Rembrandt's Saul and David at the Mauritshuis: A Progress Report",
+      "type": "peer-reviewed progress report",
+      "reporter_role": "Gordenker and Noble, museum director and conservator",
+      "published": 2013,
+      "accessed": "2026-12-25",
+      "scope_read": "Full report, authorship, treatment and conclusion",
+      "access_limit": "Progress report prior to later restoration and scholarship, not final status or independent validation.",
+      "evidence_chain": "S20261225T0440Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S04",
+      "key": "url:https://www.nga.gov/research/publications/dutch-paintings-seventeenth-century/issues-attribution-rembrandt-workshop",
+      "url": "https://www.nga.gov/research/publications/dutch-paintings-seventeenth-century/issues-attribution-rembrandt-workshop",
+      "title": "Issues of Attribution in the Rembrandt Workshop",
+      "type": "scholarly museum catalogue essay",
+      "reporter_role": "Arthur K. Wheelock Jr., art historian",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Full catalogue essay",
+      "access_limit": "Expert historical synthesis and interpretation, not a systematic estimate of misattribution.",
+      "evidence_chain": "S20261225T0440Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S05",
+      "key": "doi:10.1021/ac048481i",
+      "url": "https://doi.org/10.1021/ac048481i",
+      "title": "Pigment Identification by Spectroscopic Means: Evidence Consistent with the Attribution of the Painting Young Woman Seated at a Virginal to Vermeer",
+      "type": "peer-reviewed analytical study",
+      "reporter_role": "Conservation scientists",
+      "published": 2005,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only; no operational material details retained; compatibility is not proof of attribution.",
+      "evidence_chain": "S20261225T0440Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S06",
+      "key": "url:https://jhna.org/articles/vermeers-studio-and-the-girl-with-a-flute/",
+      "url": "https://jhna.org/articles/vermeers-studio-and-the-girl-with-a-flute/",
+      "title": "Vermeer's Studio and the Girl with a Flute: New Findings from the National Gallery of Art",
+      "type": "peer-reviewed art history study",
+      "reporter_role": "National Gallery conservators, scientists and curators",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full text, comparisons and interpretation",
+      "access_limit": "Interpretive comparison of a limited oeuvre; identity of associate is not established, another institution disagreed. Specific replicative details omitted.",
+      "evidence_chain": "S20261225T0440Z-C05",
+      "related_ids": [
+        "S20261225T0440Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S07",
+      "key": "url:https://www.nga.gov/press/new-findings-national-gallery-art-suggest-existence-studio-vermeer",
+      "url": "https://www.nga.gov/press/new-findings-national-gallery-art-suggest-existence-studio-vermeer",
+      "title": "New Findings by National Gallery of Art Suggest the Existence of a Studio of Vermeer",
+      "type": "museum press statement",
+      "reporter_role": "National Gallery of Art research team",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Institutional release, study context",
+      "access_limit": "Same project as scholarly study, public institutional statement not independent evidence.",
+      "evidence_chain": "S20261225T0440Z-C05",
+      "related_ids": [
+        "S20261225T0440Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S08",
+      "key": "url:https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century-girl-flute-c-16691675",
+      "url": "https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century-girl-flute-c-16691675",
+      "title": "Dutch Paintings of the Seventeenth Century: Girl with a Flute, c. 1669/1675",
+      "type": "museum catalogue entry",
+      "reporter_role": "National Gallery of Art catalogue team",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Catalogue account, attribution history",
+      "access_limit": "Institutional catalogue same object; version/date not independently established, no independent replication.",
+      "evidence_chain": "S20261225T0440Z-C05",
+      "related_ids": [
+        "S20261225T0440Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S09",
+      "key": "url:https://www.theartnewspaper.com/2022/11/29/new-attributions-broaden-johannes-vermeer-canon-ahead-of-major-amsterdam-show",
+      "url": "https://www.theartnewspaper.com/2022/11/29/new-attributions-broaden-johannes-vermeer-canon-ahead-of-major-amsterdam-show",
+      "title": "Rijksmuseum upgrades three Vermeers ahead of blockbuster show—but not everyone agrees",
+      "type": "specialist journalism",
+      "reporter_role": "Art Newspaper reporter interviewing museum specialists",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, disagreement between museums",
+      "access_limit": "Secondary reporting, does not independently evaluate the painting or establish the current post-exhibition view.",
+      "evidence_chain": "S20261225T0440Z-C05",
+      "related_ids": [
+        "S20261225T0440Z-S06",
+        "S20261225T0440Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S10",
+      "key": "doi:10.1007/978-3-031-59489-2_2",
+      "url": "https://doi.org/10.1007/978-3-031-59489-2_2",
+      "title": "Frans Hals Connoisseurship",
+      "type": "scholarly book chapter",
+      "reporter_role": "Technical art historian",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Full chapter, history of research and approaches",
+      "access_limit": "Historical synthesis, not a random sample of all works or institutions; no detailed forgery methods retained.",
+      "evidence_chain": "S20261225T0440Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S11",
+      "key": "url:https://dev.collegeart.org/standards-and-guidelines/guidelines/authentications",
+      "url": "https://dev.collegeart.org/standards-and-guidelines/guidelines/authentications",
+      "title": "CAA Guidelines: Authentication and Attribution",
+      "type": "professional guidelines",
+      "reporter_role": "College Art Association",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Full guidance, recommended practice and ethics",
+      "access_limit": "Normative guidance, not measured practice or legal advice; no claim that consensus guarantees truth.",
+      "evidence_chain": "S20261225T0440Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S12",
+      "key": "url:https://library.yale.edu/news/beinecke-librarys-vinland-map-determined-be-fake",
+      "url": "https://library.yale.edu/news/beinecke-librarys-vinland-map-determined-be-fake",
+      "title": "Beinecke Library's Vinland Map determined to be a fake",
+      "type": "institutional research report",
+      "reporter_role": "Yale conservators and library staff",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full institutional account",
+      "access_limit": "Institutional report, not independent review of all data; no procedural authentication or evasion details retained.",
+      "evidence_chain": "S20261225T0440Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S13",
+      "key": "doi:10.1017/S0033822200064651",
+      "url": "https://doi.org/10.1017/S0033822200064651",
+      "title": "Determination of the Radiocarbon Age of Parchment of the Vinland Map",
+      "type": "peer-reviewed analytical study",
+      "reporter_role": "Donahue, Olin and Harbottle",
+      "published": 2002,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and original issue metadata",
+      "access_limit": "Abstract only in this review; separate question, same object. No numerical dating or specimen details retained.",
+      "evidence_chain": "S20261225T0440Z-C08",
+      "related_ids": [
+        "S20261225T0440Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S14",
+      "key": "url:https://news.harvard.edu/gazette/story/2014/04/papyrus-fragment-put-to-test/",
+      "url": "https://news.harvard.edu/gazette/story/2014/04/papyrus-fragment-put-to-test/",
+      "title": "Papyrus fragment put to test",
+      "type": "institutional news report",
+      "reporter_role": "Harvard Gazette reporting researcher account",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Full institutional report",
+      "access_limit": "Historical announcement, not current assessment. Same object as subsequent papers; claims about religious history not endorsed.",
+      "evidence_chain": "S20261225T0440Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S15",
+      "key": "doi:10.1017/S0028688515000120",
+      "url": "https://doi.org/10.1017/S0028688515000120",
+      "title": "Material Criteria and their Clues for Dating",
+      "type": "peer-reviewed critique",
+      "reporter_role": "Myriam Krutzsch and Ira Rabin, manuscript and material researchers",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only; no details retained that could guide document counterfeiting; same contested object.",
+      "evidence_chain": "S20261225T0440Z-C09",
+      "related_ids": [
+        "S20261225T0440Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S16",
+      "key": "url:https://www.cambridge.org/core/journals/new-testament-studies/article/editorial/7C8A4F4B97B379DAA77F1CD6C3BA2561",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/editorial/7C8A4F4B97B379DAA77F1CD6C3BA2561",
+      "title": "Editorial: Assessing the Jesus' Wife papyrus",
+      "type": "journal editorial",
+      "reporter_role": "New Testament Studies editor",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "Full editorial, rationale and appraisal of contributions",
+      "access_limit": "Editorial interpretation of studies, not new independent empirical work; no precise forensic indicators or allegations against individuals retained.",
+      "evidence_chain": "S20261225T0440Z-C09",
+      "related_ids": [
+        "S20261225T0440Z-S14",
+        "S20261225T0440Z-S15"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S17",
+      "key": "url:https://scienceforart.northwestern.edu/field-notes-events/articles/2015/pitfalls-of-science-authentication.html",
+      "url": "https://scienceforart.northwestern.edu/field-notes-events/articles/2015/pitfalls-of-science-authentication.html",
+      "title": "Pitfalls of Using Science to Authenticate Archaeological Artifacts",
+      "type": "researcher commentary",
+      "reporter_role": "Marc Walton, conservation scientist",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "Full field-notes article, ethical critique",
+      "access_limit": "Commentary and author's interpretation, not survey of abstention or independently verified motivations. No procedural evasion material retained.",
+      "evidence_chain": "S20261225T0440Z-C09",
+      "related_ids": [
+        "S20261225T0440Z-S14",
+        "S20261225T0440Z-S15"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S18",
+      "key": "url:https://www-current.chs.harvard.edu/theodore-nash-looting-and-faking/",
+      "url": "https://www-current.chs.harvard.edu/theodore-nash-looting-and-faking/",
+      "title": "Looting and Faking",
+      "type": "researcher essay",
+      "reporter_role": "Theodore Nash, classical archaeology scholar",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full institutional essay, provenance argument",
+      "access_limit": "Author argument and retrospective case account, not independent verification of every provenance claim. No personal allegations or evasion details retained.",
+      "evidence_chain": "S20261225T0440Z-C09",
+      "related_ids": [
+        "S20261225T0440Z-S14",
+        "S20261225T0440Z-S16"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S19",
+      "key": "url:https://www.um.edu.mt/library/oar/handle/123456789/15630",
+      "url": "https://www.um.edu.mt/library/oar/handle/123456789/15630",
+      "title": "Copy or authentic: analysis of a Phoenician gold ring from the National Museum of Archaeology, Valletta, Malta",
+      "type": "peer-reviewed study",
+      "reporter_role": "Vella, Licari, Vella, Sultana and Ciantar",
+      "published": 2009,
+      "accessed": "2026-12-25",
+      "scope_read": "Full journal PDF through institutional repository, history and conclusion",
+      "access_limit": "Particular museum case. Attribution of copy commissioning speculative, no material recipes or details retained.",
+      "evidence_chain": "S20261225T0440Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S20",
+      "key": "url:https://www.getty.edu/publications/categories-description-works-art/general-guidelines/",
+      "url": "https://www.getty.edu/publications/categories-description-works-art/general-guidelines/",
+      "title": "General Guidelines: Categories for the Description of Works of Art",
+      "type": "cataloguing standards documentation",
+      "reporter_role": "Getty Research Institute",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Full guidelines, ambiguity and null fields",
+      "access_limit": "Normative documentation, not evidence that every museum implements these practices.",
+      "evidence_chain": "getty-cona-creator-guidance",
+      "related_ids": [
+        "S20261223T0540Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S21",
+      "key": "doi:10.1186/s40494-023-01094-0",
+      "url": "https://doi.org/10.1186/s40494-023-01094-0",
+      "title": "Deep transfer learning for visual analysis and attribution of paintings by Raphael",
+      "type": "peer-reviewed exploratory study",
+      "reporter_role": "Ugail, Stork, Edwards, Seward and Brooke",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, validation dataset and limitations",
+      "access_limit": "Small curated image set, preliminary findings, selection of negative examples matters; not independent verification of attributions or general deployment. No model-building details retained.",
+      "evidence_chain": "S20261225T0440Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S22",
+      "key": "doi:10.1111/cura.12492",
+      "url": "https://doi.org/10.1111/cura.12492",
+      "title": "Complementing Connoisseurship With Artificial Intelligence",
+      "type": "peer-reviewed study",
+      "reporter_role": "Steven and Andrea Frank, Art Eye-D Associates",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only; authors affiliated with an art analysis company, selected cases and calibration not independently examined.",
+      "evidence_chain": "S20261225T0440Z-C13",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S23",
+      "key": "url:https://github.com/Art-Recognition/Raphael_Dataset",
+      "url": "https://github.com/Art-Recognition/Raphael_Dataset",
+      "title": "Raphael Dataset",
+      "type": "research dataset documentation",
+      "reporter_role": "Art Recognition data maintainers",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Public README and January 2026 update",
+      "access_limit": "Company dataset description, not independent validation; dataset download requires a form, no access requested or files copied.",
+      "evidence_chain": "S20261225T0440Z-C14",
+      "related_ids": [
+        "S20261225T0440Z-S21",
+        "S20261225T0440Z-S22"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S24",
+      "key": "url:https://www.nationalgallery.org.uk/paintings/catalogues/plazzotta-and-henry-2022/the-madonna-of-the-pinks-la-madonna-dei-garofani",
+      "url": "https://www.nationalgallery.org.uk/paintings/catalogues/plazzotta-and-henry-2022/the-madonna-of-the-pinks-la-madonna-dei-garofani",
+      "title": "The Madonna of the Pinks (La Madonna dei Garofani)",
+      "type": "scholarly museum catalogue entry",
+      "reporter_role": "National Gallery catalogue authors",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full catalogue, attribution history and competing opinions",
+      "access_limit": "Institutional catalogue has a stated interpretation; not independent proof of authorship or cause of neglect.",
+      "evidence_chain": "S20261225T0440Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S25",
+      "key": "url:https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-announces-list-of-vermeer-paintings",
+      "url": "https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-announces-list-of-vermeer-paintings",
+      "title": "Rijksmuseum Announces List of Vermeer Paintings in Landmark Exhibition",
+      "type": "museum statement",
+      "reporter_role": "Rijksmuseum",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full public release, loan list and research context",
+      "access_limit": "Institutional release, specific attribution controversy described in separate journalism; loan list alone cannot independently settle it.",
+      "evidence_chain": "S20261225T0440Z-C05",
+      "related_ids": [
+        "S20261225T0440Z-S06",
+        "S20261225T0440Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S26",
+      "key": "url:https://www.interpares.org/display_file/ip2_dissemination_bc_duranti_hill-ed_2010.pdf",
+      "url": "https://www.interpares.org/display_file/ip2_dissemination_bc_duranti_hill-ed_2010.pdf",
+      "title": "Structural and Formal Analysis: The Contribution of Diplomatics to Archival Appraisal in the Digital Environment",
+      "type": "scholarly book chapter",
+      "reporter_role": "InterPARES archival researchers",
+      "published": 2010,
+      "accessed": "2026-12-25",
+      "scope_read": "Full chapter PDF, pp. 22–23",
+      "access_limit": "Conceptual and procedural scholarship, not empirical proof of particular digital records or their factual assertions.",
+      "evidence_chain": "S20261225T0440Z-C16",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0440Z-S27",
+      "key": "doi:10.1186/s40494-018-0212-3",
+      "url": "https://doi.org/10.1186/s40494-018-0212-3",
+      "title": "Separating two painting campaigns in Saul and David, attributed to Rembrandt, using macroscale reflectance and XRF imaging spectroscopies and microscale paint analysis",
+      "type": "peer-reviewed study",
+      "reporter_role": "Dooley, Gifford, Van Loon and collaborating conservation scientists",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Full journal PDF hosted by TU Delft, historical argument, findings",
+      "access_limit": "Same object and overlapping research project with earlier progress report; alternative interpretations remain; no replicative material detail retained.",
+      "evidence_chain": "S20261225T0440Z-C02",
+      "related_ids": [
+        "S20261225T0440Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S28",
+      "key": "url:https://www.amjournal.org/publications/122",
+      "url": "https://www.amjournal.org/publications/122",
+      "title": "Rembrandt?: Cooperative Technical Examinations of Five Tronies by Rembrandt and his Circle",
+      "type": "peer-reviewed technical study",
+      "reporter_role": "Pottasch, Vandivere, Meloni, Van Loon and other museum researchers",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Full published paper PDF in Oxford repository, introduction and comparative findings",
+      "access_limit": "Shares several Mauritshuis cases with replication and museum coverage; other paintings add context, but not five independent replications.",
+      "evidence_chain": "S20261225T0440Z-C01",
+      "related_ids": [
+        "S20261225T0440Z-S01",
+        "S20261225T0440Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T0440Z-S29",
+      "key": "doi:10.1186/s40494-017-0136-3",
+      "url": "https://doi.org/10.1186/s40494-017-0136-3",
+      "title": "The young Van Dyck’s fingerprint: a technical approach to assess the authenticity of a disputed painting",
+      "type": "peer-reviewed study",
+      "reporter_role": "Harth, Van der Snickt, Schalm, Janssens and Blanckaert",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Full journal PDF, literature-based reference population and conclusions",
+      "access_limit": "One painting, limited reference subset, uncertain representativeness and altered condition; no procedural indicators for forgery retained.",
+      "evidence_chain": "S20261225T0440Z-C17",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T0440Z-O01",
+      "source_id": "S20261225T0440Z-S01",
+      "locator": "Full article, protocol, results and expert discussion",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Replicated a 1998–99 reversal of attribution using recovered archive records, interviews with original researchers and raw data when available, plus a conceptual replication with newer methods. Group discussion raised average certainty in one de-attribution yet lowered certainty about the relationship between the paintings.",
+      "interpretation": "Reproducing attribution reasoning may require reconstructing an informal original protocol; increased confidence in one proposition need not transfer to adjacent propositions.",
+      "limits": "Two paintings and four experts; certainty ratings are judgments, not ground-truth calibration. Historical methods and records incompletely recoverable.",
+      "context": "Art history replication",
+      "regions": [
+        "Netherlands",
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "replication",
+        "mixed methods"
+      ],
+      "activities": [
+        "reconstruct procedures",
+        "compare hypotheses",
+        "record expert reasoning"
+      ],
+      "methods": [
+        "archival research",
+        "expert consultation",
+        "technical examination"
+      ],
+      "frameworks_or_combinations": [
+        "preregistration",
+        "triangulation"
+      ],
+      "tools": [
+        "OSF"
+      ],
+      "signals": [
+        "uncertainty",
+        "methodological innovation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O02",
+      "source_id": "S20261225T0440Z-S02",
+      "locator": "Full museum account",
+      "evidence_kind": "reported-experience",
+      "observation": "Re-examination confirms the museum's former presumed self-portrait as a workshop copy, but its precise maker remains unresolved. Two other cases distinguish sitter identity, workshop authorship and a genuine signature from authorship of the entire painting.",
+      "interpretation": "A single gallery attribution label can conceal several distinct historical propositions. An authentic signature need not imply sole authorship.",
+      "limits": "Institutional public account, one case overlaps replication study. Other cases not quantified; no independent adjudication of candidate artists.",
+      "context": "Museum attribution practice",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "practice-based"
+      ],
+      "activities": [
+        "revise object labels",
+        "compare art-historical and technical evidence"
+      ],
+      "methods": [
+        "conservation research",
+        "comparative observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unresolved authorship",
+        "public correction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O03",
+      "source_id": "S20261225T0440Z-S03",
+      "locator": "Full report, authorship, treatment and conclusion",
+      "evidence_kind": "reported-experience",
+      "observation": "New examination resolved questions about original composition and surviving elements, but authorship remained contested; several plausible workshop collaboration scenarios were discussed. Additional understanding of the painting's condition also made the restoration decision more complex.",
+      "interpretation": "Technical research can generate new questions and improve treatment choices even without settling the headline attribution.",
+      "limits": "Progress report prior to later restoration and scholarship, not final status or independent validation.",
+      "context": "Museum conservation and art history",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "practice-based"
+      ],
+      "activities": [
+        "reconstruct material history",
+        "evaluate attribution"
+      ],
+      "methods": [
+        "comparative examination",
+        "archival research"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new questions",
+        "unresolved decision"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O04",
+      "source_id": "S20261225T0440Z-S04",
+      "locator": "Full catalogue essay",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Describes shifts from early precise Rembrandt Research Project judgments toward greater acknowledgment of uncertainty. Workshop practices could involve variable contributions by master and assistants, and some paintings remain unassigned to a specific collaborator.",
+      "interpretation": "Binary single-author classifications may misrepresent how an object was created; sophisticated expertise still depends on historically limited information.",
+      "limits": "Expert historical synthesis and interpretation, not a systematic estimate of misattribution.",
+      "context": "Technical art history",
+      "regions": [
+        "Netherlands",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "conceptual"
+      ],
+      "activities": [
+        "interpret collaborative production",
+        "revise classifications"
+      ],
+      "methods": [
+        "historiography",
+        "comparative attribution"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "change of categories",
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O05",
+      "source_id": "S20261225T0440Z-S05",
+      "locator": "Publisher abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Authors found material properties consistent with works from the claimed period and artist, explicitly distinguishing consistency with attribution from authentication.",
+      "interpretation": "Positive compatibility evidence can narrow an inquiry without uniquely identifying the creator.",
+      "limits": "Abstract only; no operational material details retained; compatibility is not proof of attribution.",
+      "context": "Technical art history",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "analytical",
+        "historical"
+      ],
+      "activities": [
+        "evaluate attribution evidence"
+      ],
+      "methods": [
+        "material examination",
+        "comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "asymmetric inference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O06",
+      "source_id": "S20261225T0440Z-S06",
+      "locator": "Full text, comparisons and interpretation",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Comparisons of multiple paintings and their internal stages suggested close familiarity with Vermeer's working practices but differences in execution. Authors interpreted the disputed work as a studio associate's creation rather than the master himself.",
+      "interpretation": "Similarities in process and differences in execution can expand a historical question about collaboration and training, not simply resolve a label.",
+      "limits": "Interpretive comparison of a limited oeuvre; identity of associate is not established, another institution disagreed. Specific replicative details omitted.",
+      "context": "Art history and conservation",
+      "regions": [
+        "United States",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "technical"
+      ],
+      "activities": [
+        "compare artistic processes",
+        "infer workshop relationships"
+      ],
+      "methods": [
+        "technical examination",
+        "stylistic comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging research question",
+        "expert disagreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O07",
+      "source_id": "S20261225T0440Z-S07",
+      "locator": "Institutional release, study context",
+      "evidence_kind": "reported-experience",
+      "observation": "Museum reports that pandemic closure enabled simultaneous examination of four paintings rarely removed from display together, building on decades of earlier research; interdisciplinary team revised attribution and proposed a studio associate.",
+      "interpretation": "Unexpected availability of multiple reference works can change what comparative research is possible.",
+      "limits": "Same project as scholarly study, public institutional statement not independent evidence.",
+      "context": "Museum research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based",
+        "historical"
+      ],
+      "activities": [
+        "coordinate access to study objects"
+      ],
+      "methods": [
+        "comparative examination"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unusual opportunity",
+        "interdisciplinary work"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O08",
+      "source_id": "S20261225T0440Z-S08",
+      "locator": "Catalogue account, attribution history",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Catalogue describes changing historical arguments and absence of surviving documentary record of a Vermeer studio. Some earlier scholars considered a later imitation; present attribution reasoning differs.",
+      "interpretation": "Absence of workshop documentation does not alone settle the collaboration question, and a catalogue can preserve prior interpretations.",
+      "limits": "Institutional catalogue same object; version/date not independently established, no independent replication.",
+      "context": "Museum catalogue research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical"
+      ],
+      "activities": [
+        "trace historical attribution"
+      ],
+      "methods": [
+        "literature review",
+        "catalogue research"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "missing documentation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O09",
+      "source_id": "S20261225T0440Z-S09",
+      "locator": "Full article, disagreement between museums",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Reports that the Rijksmuseum accepted the disputed Girl with a Flute as Vermeer despite the lending National Gallery's revised studio attribution. Both public labels coexisted.",
+      "interpretation": "Institutions may reasonably retain divergent judgments; catalogue authority is not the same as cross-institutional consensus.",
+      "limits": "Secondary reporting, does not independently evaluate the painting or establish the current post-exhibition view.",
+      "context": "Museum scholarship and public display",
+      "regions": [
+        "Netherlands",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "journalistic"
+      ],
+      "activities": [
+        "compare public interpretations"
+      ],
+      "methods": [
+        "interviews",
+        "document comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "disagreement",
+        "public labels"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O10",
+      "source_id": "S20261225T0440Z-S10",
+      "locator": "Full chapter, history of research and approaches",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Describes historically evolving connoisseurship and large Rembrandt and Hals projects in which scientific analysis rarely gave a conclusive binary decision. More detailed reporting gave later investigators better ways to check underlying assumptions and reference data.",
+      "interpretation": "Better access to evidence may improve reconstructability without implying definitive attribution; technical advances can expand what expertise investigates.",
+      "limits": "Historical synthesis, not a random sample of all works or institutions; no detailed forgery methods retained.",
+      "context": "Art history methodology",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "conceptual"
+      ],
+      "activities": [
+        "trace changes in attribution methods"
+      ],
+      "methods": [
+        "historiography",
+        "technical comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "evidence transparency",
+        "qualified conclusions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O11",
+      "source_id": "S20261225T0440Z-S11",
+      "locator": "Full guidance, recommended practice and ethics",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Guidance recommends combining scientific analysis, archival documentation and expert judgment; distinguishing opinion from certainty and direct examination from photographs; retaining records; withdrawing or seeking advice if consensus cannot be established.",
+      "interpretation": "There are professional and institutional constraints on which attribution questions should be answered and by whom.",
+      "limits": "Normative guidance, not measured practice or legal advice; no claim that consensus guarantees truth.",
+      "context": "Art historian professional practice",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional guidance"
+      ],
+      "activities": [
+        "decide whether to offer opinion",
+        "document scope"
+      ],
+      "methods": [
+        "triangulation",
+        "peer consultation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "professional responsibility",
+        "abstention"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O12",
+      "source_id": "S20261225T0440Z-S12",
+      "locator": "Full institutional account",
+      "evidence_kind": "reported-experience",
+      "observation": "Decades after acquisition and earlier disputed results, new more comprehensive examination led library researchers to conclude the map was modern rather than medieval. The library publicly revised its historical interpretation.",
+      "interpretation": "Some disputes do become sufficiently resolved by new evidence; uncertainty need not be preserved as if all competing interpretations retain equal support.",
+      "limits": "Institutional report, not independent review of all data; no procedural authentication or evasion details retained.",
+      "context": "Historical cartography and manuscript conservation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "technical"
+      ],
+      "activities": [
+        "reassess object status",
+        "communicate revision"
+      ],
+      "methods": [
+        "material examination",
+        "historical analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "resolution",
+        "public correction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O13",
+      "source_id": "S20261225T0440Z-S13",
+      "locator": "Publisher abstract and original issue metadata",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Study found that the map's physical support was compatible with the claimed historical period. Subsequent library research reached a different overall authenticity conclusion without negating the narrower measurement.",
+      "interpretation": "One piece of material evidence may answer a different historical proposition from the object-level claim.",
+      "limits": "Abstract only in this review; separate question, same object. No numerical dating or specimen details retained.",
+      "context": "Manuscript dating",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "analytical",
+        "historical"
+      ],
+      "activities": [
+        "date physical evidence"
+      ],
+      "methods": [
+        "radiocarbon analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "scope of inference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O14",
+      "source_id": "S20261225T0440Z-S14",
+      "locator": "Full institutional report",
+      "evidence_kind": "reported-experience",
+      "observation": "Reports preliminary conclusions about a disputed fragment based on multiple analyses and textual interpretation, while acknowledging unknown discovery context and uncertain authorship. Subsequent critiques disputed the historical conclusion.",
+      "interpretation": "Even explicit limits in an institutional announcement can coexist with an unsupported broader inference; the exact scope of a finding matters.",
+      "limits": "Historical announcement, not current assessment. Same object as subsequent papers; claims about religious history not endorsed.",
+      "context": "Historical textual scholarship",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "technical"
+      ],
+      "activities": [
+        "communicate early findings"
+      ],
+      "methods": [
+        "material and textual analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "incomplete provenance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O15",
+      "source_id": "S20261225T0440Z-S15",
+      "locator": "Publisher abstract",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Critically assesses scientific tests on the disputed fragment and concludes that the results say little about when its text was written, even if they can establish a different material fact.",
+      "interpretation": "Rejecting an inference is not necessarily rejecting the underlying measurements.",
+      "limits": "Abstract only; no details retained that could guide document counterfeiting; same contested object.",
+      "context": "Manuscript studies",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "methodological"
+      ],
+      "activities": [
+        "critique evidentiary scope"
+      ],
+      "methods": [
+        "technical appraisal"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "scope mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O16",
+      "source_id": "S20261225T0440Z-S16",
+      "locator": "Full editorial, rationale and appraisal of contributions",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Editor explains that public and scattered web debate required more durable scholarly publication. Several textual studies challenged the ancient-origin claim, and the editorial presents these together with material critiques as compelling evidence against it.",
+      "interpretation": "A fragmented public debate may become a documented scholarly record with competing forms of reasoning rather than a single test.",
+      "limits": "Editorial interpretation of studies, not new independent empirical work; no precise forensic indicators or allegations against individuals retained.",
+      "context": "Scholarly publishing and history",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "editorial"
+      ],
+      "activities": [
+        "organize criticism",
+        "document debate"
+      ],
+      "methods": [
+        "source criticism",
+        "editorial synthesis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "durable record",
+        "contradiction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O17",
+      "source_id": "S20261225T0440Z-S17",
+      "locator": "Full field-notes article, ethical critique",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Argues that research on unprovenanced artifacts can inadvertently confer unwarranted legitimacy or increase market value. Separates scientific results from the headline historical claim and describes why some specialists decline such work.",
+      "interpretation": "An inquiry may be ethically undesirable even when technically feasible; refusal can be a professional practice.",
+      "limits": "Commentary and author's interpretation, not survey of abstention or independently verified motivations. No procedural evasion material retained.",
+      "context": "Archaeological science",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual",
+        "professional practice"
+      ],
+      "activities": [
+        "evaluate ethical limits"
+      ],
+      "methods": [
+        "methodological critique"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "abstention",
+        "unintended consequences"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O18",
+      "source_id": "S20261225T0440Z-S18",
+      "locator": "Full institutional essay, provenance argument",
+      "evidence_kind": "reported-experience",
+      "observation": "Discusses how an investigation of the fragment's modern provenance contributed to the collapse of the initial authenticity case. Distinguishes disputed custody from proof that an object is not genuine, and calls attention to resources needed for provenance investigation.",
+      "interpretation": "Sometimes an inquiry into an object's social and custodial history is more decisive than another measurement of the object.",
+      "limits": "Author argument and retrospective case account, not independent verification of every provenance claim. No personal allegations or evasion details retained.",
+      "context": "Archaeological provenance",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "conceptual"
+      ],
+      "activities": [
+        "investigate custody",
+        "compare explanations"
+      ],
+      "methods": [
+        "archival investigation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "resource constraints",
+        "ethical questions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O19",
+      "source_id": "S20261225T0440Z-S19",
+      "locator": "Full journal PDF through institutional repository, history and conclusion",
+      "evidence_kind": "supporting-evidence",
+      "observation": "A ring differed from an earlier museum description. Documentary and non-invasive material examination led authors to interpret the current object as probably a copy, with its commissioning history uncertain.",
+      "interpretation": "The relationship between catalogue description and physical object itself can become an inquiry; a copy need not imply intentional deception.",
+      "limits": "Particular museum case. Attribution of copy commissioning speculative, no material recipes or details retained.",
+      "context": "Museum archaeology",
+      "regions": [
+        "Malta"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "technical"
+      ],
+      "activities": [
+        "reconcile documentary and physical evidence"
+      ],
+      "methods": [
+        "document study",
+        "material examination"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "changing identity",
+        "qualified conclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O20",
+      "source_id": "S20261225T0440Z-S20",
+      "locator": "Full guidelines, ambiguity and null fields",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Guidance separates incomplete information from explicit unknowns and cautions against merging conflicting source positions into an apparent scholarly consensus. Free-text display supports nuance alongside structured indexing.",
+      "interpretation": "Machine-readable fields and human-facing explanation can complement one another without erasing dispute.",
+      "limits": "Normative documentation, not evidence that every museum implements these practices.",
+      "context": "Cultural heritage knowledge organization",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "standards"
+      ],
+      "activities": [
+        "represent conflicting evidence"
+      ],
+      "methods": [
+        "controlled indexing",
+        "display text"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O21",
+      "source_id": "S20261225T0440Z-S21",
+      "locator": "Full article, validation dataset and limitations",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Study used 49 images regarded as Raphael and 49 contrasting images, reporting 98% validation classification accuracy and presenting visual attribution analyses. Authors explicitly limit the method to one component of a broader evidentiary process and note dependence on the comparison class.",
+      "interpretation": "Predicting agreement with available labels is a different task from establishing historical truth for disputed objects; benchmarking on clear examples need not establish difficult-case accuracy.",
+      "limits": "Small curated image set, preliminary findings, selection of negative examples matters; not independent verification of attributions or general deployment. No model-building details retained.",
+      "context": "Computational art analysis",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational",
+        "historical"
+      ],
+      "activities": [
+        "evaluate visual classifier"
+      ],
+      "methods": [
+        "machine learning",
+        "validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "computer vision"
+      ],
+      "signals": [
+        "data scarcity",
+        "limited external validity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O22",
+      "source_id": "S20261225T0440Z-S22",
+      "locator": "Publisher abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Authors propose a visual classifier to support attribution and mixed authorship hypotheses, reporting agreement with authoritative opinions for most selected disputed paintings and one exception.",
+      "interpretation": "Agreement with existing experts can be a useful comparison, but cannot settle which explanation is correct in disagreements.",
+      "limits": "Abstract only; authors affiliated with an art analysis company, selected cases and calibration not independently examined.",
+      "context": "Museum methodology",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational",
+        "historical"
+      ],
+      "activities": [
+        "compare computational and expert classification"
+      ],
+      "methods": [
+        "image classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "exception",
+        "method complement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O23",
+      "source_id": "S20261225T0440Z-S23",
+      "locator": "Public README and January 2026 update",
+      "evidence_kind": "reported-experience",
+      "observation": "Maintainers document curated positive and contrast image categories and catalogue identifiers. Two previously accepted images were removed in January 2026 after reassessment of preservation, restoration or object-status ambiguities.",
+      "interpretation": "Training-label maintenance is itself an art-historical judgment; a version update may be needed because a reference item is uncertain or poorly represented.",
+      "limits": "Company dataset description, not independent validation; dataset download requires a form, no access requested or files copied.",
+      "context": "Art attribution data work",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data curation",
+        "computational"
+      ],
+      "activities": [
+        "maintain reference labels",
+        "document changes"
+      ],
+      "methods": [
+        "catalogue review",
+        "dataset curation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference uncertainty",
+        "drift"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O24",
+      "source_id": "S20261225T0440Z-S24",
+      "locator": "Full catalogue, attribution history and competing opinions",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Documents centuries of varying opinions, periods of relative neglect, a 1991 rediscovery of interest and later technical investigation. A competing modern attribution was debated, while the catalogue explains why its authors favor Raphael.",
+      "interpretation": "Attribution history can itself affect visibility, access and willingness to reinvestigate an object; current acceptance does not erase the earlier evidence trail.",
+      "limits": "Institutional catalogue has a stated interpretation; not independent proof of authorship or cause of neglect.",
+      "context": "Museum history",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical"
+      ],
+      "activities": [
+        "retrace attribution history"
+      ],
+      "methods": [
+        "archive review",
+        "expert comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "neglect",
+        "reopening"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O25",
+      "source_id": "S20261225T0440Z-S25",
+      "locator": "Full public release, loan list and research context",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Exhibition list included Girl with a Flute within the Vermeer survey; collaboration and assembly of dispersed works were highlighted for researchers. This verifies inclusion, not a detailed methodological rebuttal of the lender's attribution.",
+      "interpretation": "The practical act of assembly can provide opportunities for comparison while different attribution positions persist.",
+      "limits": "Institutional release, specific attribution controversy described in separate journalism; loan list alone cannot independently settle it.",
+      "context": "Museum exhibition and research",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based"
+      ],
+      "activities": [
+        "assemble research materials"
+      ],
+      "methods": [
+        "inter-institutional collaboration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "access opportunity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O26",
+      "source_id": "S20261225T0440Z-S26",
+      "locator": "Full chapter PDF, pp. 22–23",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Distinguishes authenticity as a property of a record from authentication at a particular time. Recommends recording supporting context and reappraising when technological changes affect identity or feasibility of preservation.",
+      "interpretation": "Document authenticity may be maintained through explicitly recorded transformations, rather than relying on unchanged bytes as the entire criterion.",
+      "limits": "Conceptual and procedural scholarship, not empirical proof of particular digital records or their factual assertions.",
+      "context": "Archival diplomatics",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual",
+        "archival"
+      ],
+      "activities": [
+        "assess authenticity",
+        "preserve contextual evidence"
+      ],
+      "methods": [
+        "diplomatic appraisal",
+        "documentation"
+      ],
+      "frameworks_or_combinations": [
+        "InterPARES"
+      ],
+      "tools": [],
+      "signals": [
+        "identity over time",
+        "qualified judgment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O27",
+      "source_id": "S20261225T0440Z-S27",
+      "locator": "Full journal PDF hosted by TU Delft, historical argument, findings",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Complementary observations across surface and material layers associated stylistic differences with two painting stages. Authors discuss differing explanations for which hand made later revisions.",
+      "interpretation": "A well-supported separation of production phases does not itself settle who completed each phase, while allowing new, more specific research questions.",
+      "limits": "Same object and overlapping research project with earlier progress report; alternative interpretations remain; no replicative material detail retained.",
+      "context": "Technical art history",
+      "regions": [
+        "Netherlands",
+        "United States",
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "analytical"
+      ],
+      "activities": [
+        "distinguish phases of creation"
+      ],
+      "methods": [
+        "multimodal examination",
+        "comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "multiple explanations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O28",
+      "source_id": "S20261225T0440Z-S28",
+      "locator": "Full published paper PDF in Oxford repository, introduction and comparative findings",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Five character studies from three collections were compared across newer and earlier investigations. Three specialists used different reference databases for a single panel and obtained varying geographic/date judgments, prompting caution about reliance on one source. Project advances material history while leaving further attribution work open.",
+      "interpretation": "Multiple reference systems and object access arrangements can shape the answer, and collaborative comparison can expose this rather than merely increase observations.",
+      "limits": "Shares several Mauritshuis cases with replication and museum coverage; other paintings add context, but not five independent replications.",
+      "context": "International museum collaboration",
+      "regions": [
+        "Netherlands",
+        "United Kingdom",
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "analytical"
+      ],
+      "activities": [
+        "compare reference systems",
+        "share examination findings"
+      ],
+      "methods": [
+        "comparative conservation research",
+        "multimodal imaging"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference disagreement",
+        "collaborative access"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0440Z-O29",
+      "source_id": "S20261225T0440Z-S29",
+      "locator": "Full journal PDF, literature-based reference population and conclusions",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Examined a disputed painting from Antwerp against a literature-derived early-period reference set of 12 works. Some features matched while others differed; authors judged Van Dyck authorship unlikely, without excluding a seventeenth-century origin. They explicitly caution about reference representativeness and availability.",
+      "interpretation": "Evidence can rule against one candidate while supporting the broader historical period; reference research is necessary before interpreting deviations.",
+      "limits": "One painting, limited reference subset, uncertain representativeness and altered condition; no procedural indicators for forgery retained.",
+      "context": "Technical art history",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "analytical"
+      ],
+      "activities": [
+        "construct reference corpus",
+        "evaluate competing attribution"
+      ],
+      "methods": [
+        "literature review",
+        "comparative examination"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference scarcity",
+        "qualified exclusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Choose a new lens away from authenticity, archival provenance and quantitative experiment design; consider a question such as how people examine whether developing a skill changes which phenomena they can perceive or formulate, after checking the inventory for overlap."
+}
