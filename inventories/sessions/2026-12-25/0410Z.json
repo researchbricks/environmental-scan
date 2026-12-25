@@ -1,0 +1,1511 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T0410Z",
+  "scheduled_for": "2026-12-25T04:10:00Z",
+  "recorded_at": "2026-12-25T04:13:46.418Z",
+  "note_path": "rounds/ongoing/2026-12-25/0410Z.md",
+  "status": "evidence",
+  "question": "When do researchers measure an unknown quantity by making it equal to, or comparing it against, a reference rather than obtaining an absolute indication? What is learned from the achieved equality, when does the reference itself need construction or revision, and when do several distinct perceptual or physical relationships produce the same apparent match?",
+  "queries": [
+    "metrology null measurement comparison substitution methods measurement balance bridge NIST history measurement method",
+    "psychophysics method of adjustment matching point subjective equality comparison perceptual measurement bias empirical study",
+    "color matching heterochromatic flicker photometry null method observer differences measurement study",
+    "measurement by null comparison equivalence calibration substitution balances metrology historical research measurement",
+    "perceptual matching does not imply appearance scales measurement matching maximum likelihood difference scaling perceptual scale asymmetric matching study",
+    "point subjective equality method of adjustment vs forced choice matching bias empirical visual size time perception psychophysics",
+    "equal loudness comparison method matching versus magnitude estimation individual variability equal loudness contours research measurement",
+    "metrology comparison methods substitution weigh measurement uncertainty interlaboratory mass standards key comparison BIPM reference value",
+    "\"What Fechner could not do\" difference scaling Maertens full article Journal Vision",
+    "\"Toward reliable measurements of perceptual scales in multiple contexts\" full text journal vision",
+    "\"Conjoint measurement of perceived transparency\" checkerboards journal vision full",
+    "He Taveras Cruz Eskew 2020 four methods equiluminance measurements individual observers photometry minimum motion",
+    "museum conservation color matching metamerism pigment restoration visual instrumental comparison case study colour match lighting",
+    "visual color matching instrumental dental shade selection study metamerism observer agreement nonclinical research",
+    "color matching textile industry metamerism visual instrumental matching evaluation study color standards",
+    "historical light standardisation photometry cascade method historical review lamp comparison author",
+    "NIST \"Statistical Interpretation of Key Comparison Reference Value\" degrees equivalence PDF",
+    "NIST \"The Elements of Measurement\" null measurement systems author 2022",
+    "BIPM third key comparison kilogram realizations 2024 2025 final report consensus value 2026",
+    "comparative measurement null method measurement of temperature equality ice point fixed point thermometer historical calibration Chang boiling water measurement",
+    "MLDS R package maximum likelihood difference scaling Knoblauch Maloney journal statistical software",
+    "MLCM R package maximum likelihood conjoint measurement Knoblauch Maloney journal statistical software",
+    "\"The Elements of Measurement\" 2022 null measurement system pdf author",
+    "\"Heterochromatic modulation photometry\" Pokorny Smith Lutze 1989 Optica abstract"
+  ],
+  "screened": [
+    {
+      "candidate": "Calibrations by comparison in metrology review",
+      "reason": "Publisher blocked; no extra record."
+    },
+    {
+      "candidate": "Color Science in the Examination of Museum Objects: Nondestructive Procedures",
+      "url": "https://d2aohiyo3d3idm.cloudfront.net/publications/virtuallibrary/0892365862.pdf",
+      "reason": "Already S20261225T0220Z-S32. Its treatment of geometric metamerism is relevant; no new count."
+    },
+    {
+      "candidate": "Silvant et al. Metamerism and Blue Retouching in Ceramic Conservation",
+      "reason": "Existing 02:20 research on conservation color and illumination; not counted again."
+    },
+    {
+      "candidate": "Color difference for shade determination systematic review",
+      "url": "https://doi.org/10.1186/s13643-023-02263-9",
+      "reason": "Publisher and PubMed direct pages blocked, no extra claim."
+    },
+    {
+      "candidate": "Cross-modality matching in children and adults; standard staircase study",
+      "reason": "Direct abstract pages blocked; no extra records."
+    },
+    {
+      "candidate": "BIPM third comparison landing summary",
+      "url": "https://www.bipm.org/en/d/-ccm-m-k8-2024",
+      "reason": "Database and calculation documents already cover same evidence chain; summary not added again."
+    },
+    {
+      "candidate": "NIST erratum to statistical interpretation of key comparison reference",
+      "url": "https://www.nist.gov/publications/erratum-statistical-interpretation-key-comparison-reference-value-and-degrees",
+      "reason": "Erratum located and PDF opened; no detailed numerical formula copied from original."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T0410Z-S01",
+      "key": "url:https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication700-1.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication700-1.pdf",
+      "title": "A Primer for Mass Metrology",
+      "type": "government technical monograph",
+      "reporter_role": "National Bureau of Standards mass metrologists",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Sections 3.1–3.3 on direct and substitution weighing",
+      "access_limit": "Historical guide, not current accuracy of particular devices or experimental comparison.",
+      "evidence_chain": "S20261225T0410Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S02",
+      "key": "url:https://www.govinfo.gov/content/pkg/GOVPUB-C13-6619c05b9522eb9925d6280a46a02c60/pdf/GOVPUB-C13-6619c05b9522eb9925d6280a46a02c60.pdf",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-6619c05b9522eb9925d6280a46a02c60/pdf/GOVPUB-C13-6619c05b9522eb9925d6280a46a02c60.pdf",
+      "title": "Selected Laboratory and Measurement Practices and Procedures to Support Basic Mass Calibrations (2019 Ed)",
+      "type": "government methods handbook",
+      "reporter_role": "NIST laboratory metrology specialists",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Sections on comparison weighing, pp. 39 onward",
+      "access_limit": "Practice guidance, assumptions and conditions apply; no measured superiority across all devices.",
+      "evidence_chain": "S20261225T0410Z-C02",
+      "related_ids": [
+        "S20261225T0410Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S03",
+      "key": "url:https://www.imeko.org/publications/wc-2003/PWC-2003-TC1-005.pdf",
+      "url": "https://www.imeko.org/publications/wc-2003/PWC-2003-TC1-005.pdf",
+      "title": "Teaching General Metrology: Why, What, How?",
+      "type": "conference paper",
+      "reporter_role": "Aurel Millea, Radu Munteanu and Ionel Urdea Marcus, metrology educators",
+      "published": 2003,
+      "accessed": "2026-12-25",
+      "scope_read": "Section 2.7, measurement classification and comparison diagram",
+      "access_limit": "Proposed taxonomy and teaching experience, not a universal empirical law or controlled educational evaluation.",
+      "evidence_chain": "S20261225T0410Z-C03",
+      "related_ids": [
+        "S20261225T0410Z-S01",
+        "S20261225T0410Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S04",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/S0039368117302108",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0039368117302108",
+      "title": "Calibration: Modelling the measurement process",
+      "type": "peer-reviewed philosophy of science",
+      "reporter_role": "philosopher of measurement",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher preview, abstract/introduction and section snippets",
+      "access_limit": "Conceptual argument, preview only; not a controlled comparison.",
+      "evidence_chain": "S20261225T0410Z-C04",
+      "related_ids": [
+        "S20261225T0410Z-S03",
+        "S20261225T0410Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S05",
+      "key": "url:https://nvlpubs.nist.gov/nistpubs/jres/108/6/j86kac.pdf",
+      "url": "https://nvlpubs.nist.gov/nistpubs/jres/108/6/j86kac.pdf",
+      "title": "Statistical Interpretation of Key Comparison Reference Value and Degrees of Equivalence",
+      "type": "peer-reviewed methods paper",
+      "reporter_role": "Kacker, Datla and Parr, NIST measurement statisticians",
+      "published": 2003,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, pp. 439–446, three models and interpretations",
+      "access_limit": "Simple comparison of stable physical quantity; model assumptions explicit; separate later erratum surfaced, detailed formula not relied on.",
+      "evidence_chain": "S20261225T0410Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S06",
+      "key": "url:https://www.bipm.org/en/-/2023-02-20-key-comparison-kilogram",
+      "url": "https://www.bipm.org/en/-/2023-02-20-key-comparison-kilogram",
+      "title": "Second key comparison of kilogram realizations",
+      "type": "institutional results report",
+      "reporter_role": "BIPM and CCM comparison participants",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Full official summary lines 6–26",
+      "access_limit": "Institutional report summarizing one comparison; not independent of technical final report.",
+      "evidence_chain": "S20261225T0410Z-C06",
+      "related_ids": [
+        "S20261225T0410Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S07",
+      "key": "url:https://www.bipm.org/kcdb/comparison?id=1940",
+      "url": "https://www.bipm.org/kcdb/comparison?id=1940",
+      "title": "CCM.M-K8.2024 key comparison of kilogram realizations",
+      "type": "official database record",
+      "reporter_role": "BIPM comparison participants",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Approved results and metadata for 2024–2025 comparisons",
+      "access_limit": "One comparison; do not infer general lab quality or ranking.",
+      "evidence_chain": "S20261225T0410Z-C07",
+      "related_ids": [
+        "S20261225T0410Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S08",
+      "key": "url:https://www.bipm.org/en/-/2025-02-24-third-consensus-value-of-the-kilogram-to-be-implemented-1",
+      "url": "https://www.bipm.org/en/-/2025-02-24-third-consensus-value-of-the-kilogram-to-be-implemented-1",
+      "title": "Third Consensus Value of the Kilogram to be Implemented from 1 March 2026",
+      "type": "official announcement",
+      "reporter_role": "BIPM",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full announcement and background",
+      "access_limit": "Same 2024–2025 comparison chain; announcement not independent outcome evaluation.",
+      "evidence_chain": "S20261225T0410Z-C07",
+      "related_ids": [
+        "S20261225T0410Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S09",
+      "key": "url:https://www.bipm.org/documents/20126/286252479/Calculation%2Bof%2Bthe%2BConsensus%2BValue%2B2026/c8f356c3-d209-e847-4177-15ec5a1b53bc",
+      "url": "https://www.bipm.org/documents/20126/286252479/Calculation%2Bof%2Bthe%2BConsensus%2BValue%2B2026/c8f356c3-d209-e847-4177-15ec5a1b53bc",
+      "title": "Calculation of the Consensus Value for the Kilogram 2026",
+      "type": "technical committee note",
+      "reporter_role": "CCM mass dissemination task group",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full 2-page calculation note",
+      "access_limit": "Same comparison/coordination chain; not evidence that the underlying SI definition changed.",
+      "evidence_chain": "S20261225T0410Z-C07",
+      "related_ids": [
+        "S20261225T0410Z-S07",
+        "S20261225T0410Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S10",
+      "key": "url:https://www.nist.gov/programs-projects/calibration-mass-standards",
+      "url": "https://www.nist.gov/programs-projects/calibration-mass-standards",
+      "title": "Calibration of Mass Standards",
+      "type": "institutional service documentation",
+      "reporter_role": "NIST Mass and Force Group",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full page, updated August 7 2026",
+      "access_limit": "Same international reference chain; service descriptions, no individual customer outcomes.",
+      "evidence_chain": "S20261225T0410Z-C07",
+      "related_ids": [
+        "S20261225T0410Z-S08",
+        "S20261225T0410Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S11",
+      "key": "doi:10.1250/ast.35.1",
+      "url": "https://doi.org/10.1250/ast.35.1",
+      "title": "The very first step to start psychophysical experiments",
+      "type": "tutorial article",
+      "reporter_role": "acoustics and psychophysics researcher",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only; no new comparative outcome reported.",
+      "evidence_chain": "S20261225T0410Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S12",
+      "key": "doi:10.1017/sjp.2019.49",
+      "url": "https://doi.org/10.1017/sjp.2019.49",
+      "title": "The Do’s and Don’ts of Psychophysical Methods for Interpretability of Psychometric Functions and Their Descriptors",
+      "type": "peer-reviewed methods study",
+      "reporter_role": "García-Pérez and Alcalá-Quintana, psychophysical measurement researchers",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, presentation-order effects and empirical tests",
+      "access_limit": "Model-dependent, task-specific evidence; no claim that all conventional measures invalid.",
+      "evidence_chain": "S20261225T0410Z-C09",
+      "related_ids": [
+        "S20261225T0410Z-S11"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S13",
+      "key": "doi:10.1167/17.4.1",
+      "url": "https://doi.org/10.1167/17.4.1",
+      "title": "Maximum likelihood difference scales represent perceptual magnitudes and predict appearance matches",
+      "type": "peer-reviewed study",
+      "reporter_role": "Wiebel, Aguilar and Maertens, perception researchers",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "PubMed abstract",
+      "access_limit": "Abstract only; variance explained in study, not proof true cognitive encoding recovered.",
+      "evidence_chain": "S20261225T0410Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S14",
+      "key": "doi:10.1167/jov.20.4.19",
+      "url": "https://doi.org/10.1167/jov.20.4.19",
+      "title": "Toward reliable measurements of perceptual scales in multiple contexts",
+      "type": "peer-reviewed study",
+      "reporter_role": "Aguilar and Maertens",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, simulation and empirical comparison",
+      "access_limit": "Simulation uses chosen ground truths and empirical scenes with particular assumptions; not all methods tested.",
+      "evidence_chain": "S20261225T0410Z-C11",
+      "related_ids": [
+        "S20261225T0410Z-S13"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S15",
+      "key": "doi:10.1167/jov.24.5.5",
+      "url": "https://doi.org/10.1167/jov.24.5.5",
+      "title": "What Fechner could not do: Separating perceptual encoding and decoding with difference scaling",
+      "type": "peer-reviewed study",
+      "reporter_role": "Vincent, Maertens and Aguilar",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, analytical result, simulations and White effect experiment",
+      "access_limit": "Recovery simulations assume chosen model; related laboratory and methodology but separate experiment from 2020.",
+      "evidence_chain": "S20261225T0410Z-C12",
+      "related_ids": [
+        "S20261225T0410Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S16",
+      "key": "doi:10.1167/jov.22.2.2",
+      "url": "https://doi.org/10.1167/jov.22.2.2",
+      "title": "Conjoint measurement of perceived transparency and perceived contrast in variegated checkerboards",
+      "type": "peer-reviewed study",
+      "reporter_role": "Aguilar and Maertens",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, methods and results",
+      "access_limit": "Small sample, high burden, fixed task order; similar scale fits do not directly establish common neural mechanism.",
+      "evidence_chain": "S20261225T0410Z-C13",
+      "related_ids": [
+        "S20261225T0410Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S17",
+      "key": "url:https://opg.optica.org/josa/abstract.cfm?uri=josa-62-12-1508",
+      "url": "https://opg.optica.org/josa/abstract.cfm?uri=josa-62-12-1508",
+      "title": "Comparison of Four Methods of Heterochromatic Photometry",
+      "type": "peer-reviewed study",
+      "reporter_role": "Wagner and Boynton, visual scientists",
+      "published": 1972,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only, four observers; mechanism proposed not established.",
+      "evidence_chain": "S20261225T0410Z-C14",
+      "related_ids": [
+        "S20261225T0410Z-S18"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S18",
+      "key": "doi:10.1364/josaa.6.001618",
+      "url": "https://doi.org/10.1364/josaa.6.001618",
+      "title": "Heterochromatic modulation photometry",
+      "type": "peer-reviewed methods study",
+      "reporter_role": "Pokorny, Smith and Lutze",
+      "published": 1989,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher Optica abstract",
+      "access_limit": "Abstract-level account only; no universal accuracy result or protocol retained.",
+      "evidence_chain": "S20261225T0410Z-C15",
+      "related_ids": [
+        "S20261225T0410Z-S17"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S19",
+      "key": "doi:10.1167/jov.20.4.22",
+      "url": "https://doi.org/10.1167/jov.20.4.22",
+      "title": "Methods for determining equiluminance in terms of L/M cone ratios",
+      "type": "peer-reviewed study",
+      "reporter_role": "He, Taveras Cruz and Eskew",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, comparison of four task versions",
+      "access_limit": "Stimulus-specific and participant-specific comparisons; proposed multiple mechanisms not directly established.",
+      "evidence_chain": "S20261225T0410Z-C16",
+      "related_ids": [
+        "S20261225T0410Z-S20"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S20",
+      "key": "doi:10.1167/jov.21.7.15",
+      "url": "https://doi.org/10.1167/jov.21.7.15",
+      "title": "Modeling individual variations in equiluminance settings",
+      "type": "peer-reviewed reanalysis and modeling",
+      "reporter_role": "He, Taveras-Cruz and Eskew",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PMC article, abstract and model aim",
+      "access_limit": "Same 22-person dataset as prior work; model explanation not directly measured for each person.",
+      "evidence_chain": "S20261225T0410Z-C16",
+      "related_ids": [
+        "S20261225T0410Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S21",
+      "key": "doi:10.1121/1.1763601",
+      "url": "https://doi.org/10.1121/1.1763601",
+      "title": "Equal-loudness-level contours for pure tones",
+      "type": "peer-reviewed synthesis",
+      "reporter_role": "Suzuki and Takeshima, acoustics researchers",
+      "published": 2004,
+      "accessed": "2026-12-25",
+      "scope_read": "PubMed abstract",
+      "access_limit": "Abstract only, historical pure-tone stimuli, no present standard asserted or audio played.",
+      "evidence_chain": "S20261225T0410Z-C17",
+      "related_ids": [
+        "S20261225T0410Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S22",
+      "key": "doi:10.1121/1.3599022",
+      "url": "https://doi.org/10.1121/1.3599022",
+      "title": "Temporal integration of loudness measured using categorical loudness scaling and matching procedures",
+      "type": "peer-reviewed study",
+      "reporter_role": "Valente, Joshi and Jesteadt",
+      "published": 2011,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, methods/results and figure 1",
+      "access_limit": "Four participants; not generalizable to all hearing conditions. No sound rendered.",
+      "evidence_chain": "S20261225T0410Z-C18",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S23",
+      "key": "doi:10.1177/1477153520904755",
+      "url": "https://doi.org/10.1177/1477153520904755",
+      "title": "The standardisation of light and photometry – A historical review",
+      "type": "peer-reviewed historical review",
+      "reporter_role": "D. R. Bertenshaw, lighting specialist",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper, historical introduction and heterochromatic comparison sections",
+      "access_limit": "Historical synthesis, not measured current comparator performance.",
+      "evidence_chain": "S20261225T0410Z-C19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S24",
+      "key": "url:https://www.cultureelerfgoed.nl/site/binaries/site-content/collections/documents/2022/01/01/varnishing-and-inpainting/74314_RCE_Varnishing%2Band%2BInpainting_TG-A.pdf",
+      "url": "https://www.cultureelerfgoed.nl/site/binaries/site-content/collections/documents/2022/01/01/varnishing-and-inpainting/74314_RCE_Varnishing%2Band%2BInpainting_TG-A.pdf",
+      "title": "Varnishing and Inpainting/Retouching",
+      "type": "government conservation guide",
+      "reporter_role": "Cultural Heritage Agency conservation practitioners",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Metamerism and inpainting styles, pp. 51–52",
+      "access_limit": "Guide rather than comparative effectiveness study; no specific artwork or treatment reproduction.",
+      "evidence_chain": "S20261225T0410Z-C20",
+      "related_ids": [
+        "S20261225T0220Z-S32"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S25",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC5062144/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5062144/",
+      "title": "Comparison of accuracies of an intraoral spectrophotometer and conventional visual method for shade matching using two shade guide systems",
+      "type": "peer-reviewed study",
+      "reporter_role": "Parameswaran et al., dental materials researchers",
+      "published": 2016,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article abstract and methods/results",
+      "access_limit": "In vitro guide matching, different examiner numbers and replicate designs; not clinical advice.",
+      "evidence_chain": "S20261225T0410Z-C22",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0410Z-S26",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/28717795/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28717795/",
+      "title": "Comparison of visual shade matching and electronic color measurement device",
+      "type": "peer-reviewed comparative study",
+      "reporter_role": "Lehmann et al., materials color researchers",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "PubMed abstract",
+      "access_limit": "Abstract only; tab-matching accuracy not actual clinical outcome; reference assessment uses instrument, note possible dependence.",
+      "evidence_chain": "S20261225T0410Z-C23",
+      "related_ids": [
+        "S20261225T0410Z-S25"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S27",
+      "key": "doi:10.1021/acsmeasuresciau.2c00007",
+      "url": "https://doi.org/10.1021/acsmeasuresciau.2c00007",
+      "title": "The Elements of Measurement",
+      "type": "peer-reviewed review",
+      "reporter_role": "Christie Enke, analytical measurement researcher",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, introduction and null comparison discussion",
+      "access_limit": "Conceptual framework, not quantitative performance comparison; its delimitation of measurement is author's view.",
+      "evidence_chain": "S20261225T0410Z-C24",
+      "related_ids": [
+        "S20261225T0410Z-S01",
+        "S20261225T0410Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S28",
+      "key": "doi:10.18637/jss.v025.i02",
+      "url": "https://doi.org/10.18637/jss.v025.i02",
+      "title": "MLDS: Maximum Likelihood Difference Scaling in R",
+      "type": "peer-reviewed software article",
+      "reporter_role": "Knoblauch and Maloney",
+      "published": 2008,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and linked example materials",
+      "access_limit": "Documentation/example; no independent usability or validity across all tasks established.",
+      "evidence_chain": "S20261225T0410Z-C25",
+      "related_ids": [
+        "S20261225T0410Z-S13",
+        "S20261225T0410Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T0410Z-S29",
+      "key": "doi:10.32614/CRAN.package.MLCM",
+      "url": "https://doi.org/10.32614/CRAN.package.MLCM",
+      "title": "MLCM: Maximum Likelihood Conjoint Measurement",
+      "type": "software documentation",
+      "reporter_role": "Knoblauch, Maloney and Aguilar",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "CRAN package metadata and method description",
+      "access_limit": "Published package documentation, not hands-on test or user adoption evidence.",
+      "evidence_chain": "S20261225T0410Z-C26",
+      "related_ids": [
+        "S20261225T0410Z-S14",
+        "S20261225T0410Z-S15",
+        "S20261225T0410Z-S16"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T0410Z-O01",
+      "source_id": "S20261225T0410Z-S01",
+      "locator": "Sections 3.1–3.3 on direct and substitution weighing",
+      "evidence_kind": "suggested-solution",
+      "observation": "Primer distinguishes balancing a reference against an unknown, reading a calibrated balance directly, and substitution comparisons. Direct readings are convenient but not always adequate for precision work; the small difference against a known standard is often preferred.",
+      "interpretation": "A measurement number can come from the reference that matches rather than directly reading the property.",
+      "limits": "Historical guide, not current accuracy of particular devices or experimental comparison.",
+      "context": "Mass calibration",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology"
+      ],
+      "activities": [
+        "measure relative to standard"
+      ],
+      "methods": [
+        "substitution",
+        "null comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O02",
+      "source_id": "S20261225T0410Z-S02",
+      "locator": "Sections on comparison weighing, pp. 39 onward",
+      "evidence_kind": "suggested-solution",
+      "observation": "Handbook explains that substitution comparisons can cancel built-in weight error and reduce drift effects; both old mechanical and electronic balances use the relative principle. The known standard and local sensitivity still matter.",
+      "interpretation": "A useful method can survive changes in implementation technology.",
+      "limits": "Practice guidance, assumptions and conditions apply; no measured superiority across all devices.",
+      "context": "Mass calibration laboratory",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology"
+      ],
+      "activities": [
+        "calibrate mass"
+      ],
+      "methods": [
+        "reference comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing procedure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O03",
+      "source_id": "S20261225T0410Z-S03",
+      "locator": "Section 2.7, measurement classification and comparison diagram",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Paper distinguishes simultaneous comparison with a present reference from successive comparison where instrument stores prior calibration. Null, difference, substitution and transposition are different arrangements.",
+      "interpretation": "Comparison can be hidden behind a direct indication; temporal structure is part of the method.",
+      "limits": "Proposed taxonomy and teaching experience, not a universal empirical law or controlled educational evaluation.",
+      "context": "Measurement methodology",
+      "regions": [
+        "Romania"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual"
+      ],
+      "activities": [
+        "classify measurement methods"
+      ],
+      "methods": [
+        "methodological taxonomy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference timing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O04",
+      "source_id": "S20261225T0410Z-S04",
+      "locator": "Publisher preview, abstract/introduction and section snippets",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Author argues calibration consists of constructing and testing models linking instrument indications to measured quantities; distinctions among black-box, white-box and coherent calibration. Standards are valuable for common systems but not necessarily conceptually required for every calibration.",
+      "interpretation": "Matching standard values alone is not the whole process of establishing a measurement relation.",
+      "limits": "Conceptual argument, preview only; not a controlled comparison.",
+      "context": "Epistemology of measurement",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual"
+      ],
+      "activities": [
+        "understand calibration"
+      ],
+      "methods": [
+        "model-based analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative theory"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O05",
+      "source_id": "S20261225T0410Z-S05",
+      "locator": "Full PDF, pp. 439–446, three models and interpretations",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Distinguishes reference estimate, deviations from it and pairwise differences along with uncertainties; different assumptions about systematic or random between-lab variation alter interpretation of the results.",
+      "interpretation": "Numerical differences are not automatic binary declarations of equivalence or disagreement.",
+      "limits": "Simple comparison of stable physical quantity; model assumptions explicit; separate later erratum surfaced, detailed formula not relied on.",
+      "context": "Interlaboratory comparison",
+      "regions": [
+        "United States",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "statistical methods"
+      ],
+      "activities": [
+        "compare laboratory values"
+      ],
+      "methods": [
+        "model-based uncertainty"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "multiple statistical interpretations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O06",
+      "source_id": "S20261225T0410Z-S06",
+      "locator": "Full official summary lines 6–26",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Nine institutes contributed realizations using different approaches. Weighted reference deviated −0.0152 mg from previously maintained mass unit, standard uncertainty 0.0074 mg; overall consistency test passed but two most precise individual results disagreed.",
+      "interpretation": "An overall consensus criterion can coexist with disagreement among precise reference realizations.",
+      "limits": "Institutional report summarizing one comparison; not independent of technical final report.",
+      "context": "International mass standards",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology",
+        "comparative measurement"
+      ],
+      "activities": [
+        "compare realizations"
+      ],
+      "methods": [
+        "reference standards",
+        "uncertainty analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "aggregate versus pair agreement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O07",
+      "source_id": "S20261225T0410Z-S07",
+      "locator": "Approved results and metadata for 2024–2025 comparisons",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Records ten participating institutes, deviation/uncertainty for each, and a weighted reference value of −0.0107 mg relative to previous definition with uncertainty 0.0064 mg. One participant did not contribute to reference calculation.",
+      "interpretation": "Reference is constructed with explicit participation rules and uncertainties rather than a hidden fixed ground truth.",
+      "limits": "One comparison; do not infer general lab quality or ranking.",
+      "context": "International realization of kilogram",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology"
+      ],
+      "activities": [
+        "compare standards",
+        "document equivalence"
+      ],
+      "methods": [
+        "weighted reference comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "explicit reference membership"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O08",
+      "source_id": "S20261225T0410Z-S08",
+      "locator": "Full announcement and background",
+      "evidence_kind": "reported-experience",
+      "observation": "New dissemination consensus adjustment is −12 micrograms relative to former prototype, 5 micrograms lower than previous consensus, standard uncertainty 20 micrograms. Use of consensus remains transitional while independent realizations develop.",
+      "interpretation": "A common reference can be a deliberate coordination convention during scientific measurement improvement.",
+      "limits": "Same 2024–2025 comparison chain; announcement not independent outcome evaluation.",
+      "context": "International standards coordination",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology"
+      ],
+      "activities": [
+        "coordinate common reference"
+      ],
+      "methods": [
+        "consensus adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference version"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O09",
+      "source_id": "S20261225T0410Z-S09",
+      "locator": "Full 2-page calculation note",
+      "evidence_kind": "reported-experience",
+      "observation": "Arithmetic mean across last three comparisons was −14.9 micrograms; agreed adjustment rule limits change between comparisons and implemented adjustment is −12 micrograms. Certificates should state which reference version was used.",
+      "interpretation": "Estimated result and implemented common reference are distinct; policy limits influence how measurements are disseminated.",
+      "limits": "Same comparison/coordination chain; not evidence that the underlying SI definition changed.",
+      "context": "International metrology coordination",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology"
+      ],
+      "activities": [
+        "calculate consensus",
+        "maintain traceability"
+      ],
+      "methods": [
+        "documented averaging and adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "versioned reference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O10",
+      "source_id": "S20261225T0410Z-S10",
+      "locator": "Full page, updated August 7 2026",
+      "evidence_kind": "reported-experience",
+      "observation": "National service confirms its mass scale was updated to reflect March 2026 international consensus; traceability passes through a set of maintained physical artifacts and working standards.",
+      "interpretation": "An operational recipient implements the new common reference without physically changing original definition.",
+      "limits": "Same international reference chain; service descriptions, no individual customer outcomes.",
+      "context": "National calibration services",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrology",
+        "practice-based"
+      ],
+      "activities": [
+        "transfer reference",
+        "calibrate standards"
+      ],
+      "methods": [
+        "traceability chain"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing infrastructure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O11",
+      "source_id": "S20261225T0410Z-S11",
+      "locator": "Publisher abstract",
+      "evidence_kind": "suggested-solution",
+      "observation": "Tutorial explains adjustment, limit and constant-stimulus methods for estimating subjective equality and discrimination threshold, warning that technical procedures can bias them.",
+      "interpretation": "The same nominal target can be inferred via different participant activities.",
+      "limits": "Abstract only; no new comparative outcome reported.",
+      "context": "Psychophysical methods training",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods instruction"
+      ],
+      "activities": [
+        "select equality measure"
+      ],
+      "methods": [
+        "adjustment",
+        "limits",
+        "constant stimuli"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method choice",
+        "potential bias"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O12",
+      "source_id": "S20261225T0410Z-S12",
+      "locator": "Full article, presentation-order effects and empirical tests",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Indecision model separates sensory, decisional and response components. Identical stimuli can yield shifted apparent equality points under presentation-order effects. Data from three timing tasks with same observers support shared underlying functions with different observed curves; author recommends not pooling presentation orders uncritically.",
+      "interpretation": "Identical-looking response rates need not directly measure equal perception.",
+      "limits": "Model-dependent, task-specific evidence; no claim that all conventional measures invalid.",
+      "context": "Perceptual measurement",
+      "regions": [
+        "Spain",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods research"
+      ],
+      "activities": [
+        "test equality estimates"
+      ],
+      "methods": [
+        "process model",
+        "response format comparison"
+      ],
+      "frameworks_or_combinations": [
+        "indecision model"
+      ],
+      "tools": [],
+      "signals": [
+        "order effect",
+        "interpretive limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O13",
+      "source_id": "S20261225T0410Z-S13",
+      "locator": "PubMed abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Within-context comparison scaling predicted conventional lightness adjustment matches. A contrast model accounted for 98% of scaling variance and 88% of matching variance in the reported data.",
+      "interpretation": "Ordinary matching remains useful as a prediction target even when it does not identify a complete scale.",
+      "limits": "Abstract only; variance explained in study, not proof true cognitive encoding recovered.",
+      "context": "Lightness perception",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "methods research"
+      ],
+      "activities": [
+        "test predicted matching"
+      ],
+      "methods": [
+        "maximum likelihood difference scaling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method",
+        "scale inference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O14",
+      "source_id": "S20261225T0410Z-S14",
+      "locator": "Full PDF, simulation and empirical comparison",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Multiple internal scales could yield the same matching function. Conjoint measurement recovered three simulated observer models, while difference scaling recovered only the lightness-constant model correctly. With checkerboard versus center-surround stimuli, estimates diverged in the latter; conjoint scales predicted asymmetric matches better.",
+      "interpretation": "A matched endpoint carries less information than separate relations of input to experienced magnitude.",
+      "limits": "Simulation uses chosen ground truths and empirical scenes with particular assumptions; not all methods tested.",
+      "context": "Visual psychophysics",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "simulation"
+      ],
+      "activities": [
+        "compare scaling methods"
+      ],
+      "methods": [
+        "maximum likelihood conjoint measurement",
+        "difference scaling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "nonidentifiability",
+        "method choice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O15",
+      "source_id": "S20261225T0410Z-S15",
+      "locator": "Full PDF, analytical result, simulations and White effect experiment",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Authors show analytically that infinitely many encoding-function pairs give identical appearance matching data; conjoint measurement recovered simulated functions and predicted matching data for White's effect including individual differences.",
+      "interpretation": "A null match can be an observable relation without specifying the encoded perceptual scales.",
+      "limits": "Recovery simulations assume chosen model; related laboratory and methodology but separate experiment from 2020.",
+      "context": "Perception research",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "mathematical"
+      ],
+      "activities": [
+        "distinguish encoding and response"
+      ],
+      "methods": [
+        "conjoint measurement",
+        "matching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "nonidentifiability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O16",
+      "source_id": "S20261225T0410Z-S16",
+      "locator": "Full PDF, methods and results",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Seven observers, including two authors, judged transparency or contrast in separate experiments with 630 unique paired comparisons repeated ten times. Both derived scales followed similar patterns predicted by logarithmic contrast models.",
+      "interpretation": "Richer paired judgments may reveal a candidate common mechanism that a simple match cannot distinguish.",
+      "limits": "Small sample, high burden, fixed task order; similar scale fits do not directly establish common neural mechanism.",
+      "context": "Visual transparency research",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental"
+      ],
+      "activities": [
+        "compare perceptual scales"
+      ],
+      "methods": [
+        "conjoint measurement",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R"
+      ],
+      "signals": [
+        "burden",
+        "alternative mechanism"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O17",
+      "source_id": "S20261225T0410Z-S17",
+      "locator": "Publisher abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Same four observers used two direct brightness methods, flicker and minimally distinct border. Two direct methods agreed with each other but differed greatly from the latter pair. Authors propose additional chromatic contributions to direct brightness.",
+      "interpretation": "Different apparent nulls can define different perceptual quantities, not necessarily poor repeatability.",
+      "limits": "Abstract only, four observers; mechanism proposed not established.",
+      "context": "Photometric research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental"
+      ],
+      "activities": [
+        "compare matching criteria"
+      ],
+      "methods": [
+        "brightness matching",
+        "minimum flicker",
+        "border matching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "criterion dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O18",
+      "source_id": "S20261225T0410Z-S18",
+      "locator": "Publisher Optica abstract",
+      "evidence_kind": "suggested-solution",
+      "observation": "Authors propose a procedure with one fixed transition (perceived flicker to steady) instead of relying on multiple subjective endpoints; report red/green matching examples.",
+      "interpretation": "Researchers may design the comparison event to reduce ambiguity in what observers are asked to notice.",
+      "limits": "Abstract-level account only; no universal accuracy result or protocol retained.",
+      "context": "Photometry method development",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods research"
+      ],
+      "activities": [
+        "design perceptual comparison"
+      ],
+      "methods": [
+        "modulation comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "consistent response criterion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O19",
+      "source_id": "S20261225T0410Z-S19",
+      "locator": "Full PDF, comparison of four task versions",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Flicker and minimum-motion tasks gave good within-observer precision and retest reliability, both surpassing distinct-border tasks in these conditions; temporal and spatial criteria produced different mean settings.",
+      "interpretation": "Reducing variability within the same task need not make different null criteria interchangeable.",
+      "limits": "Stimulus-specific and participant-specific comparisons; proposed multiple mechanisms not directly established.",
+      "context": "Color vision research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "methods research"
+      ],
+      "activities": [
+        "compare equiluminance criteria"
+      ],
+      "methods": [
+        "repeatability",
+        "cross-task comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reliability",
+        "criterion dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O20",
+      "source_id": "S20261225T0410Z-S20",
+      "locator": "Full PMC article, abstract and model aim",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Reanalysis of 22 observers finds between-person variation nearly five times precision within participants. Several candidate physiological factors explain much of observed variation but not two extreme settings.",
+      "interpretation": "A single standard observer can be useful for calibration but poorly represent individuals.",
+      "limits": "Same 22-person dataset as prior work; model explanation not directly measured for each person.",
+      "context": "Color vision research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary analysis",
+        "modeling"
+      ],
+      "activities": [
+        "explain individual variation"
+      ],
+      "methods": [
+        "model fitting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "individual reference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O21",
+      "source_id": "S20261225T0410Z-S21",
+      "locator": "PubMed abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "International synthesis of 12 studies followed concerns about older equal-loudness contours. New estimates differed markedly below 500 Hz from Robinson and Dadson's older curves, often as much as 14 dB.",
+      "interpretation": "An internationally used perceptual reference can require empirical revision.",
+      "limits": "Abstract only, historical pure-tone stimuli, no present standard asserted or audio played.",
+      "context": "Psychoacoustic measurement",
+      "regions": [
+        "Japan",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary analysis"
+      ],
+      "activities": [
+        "compare reference contours"
+      ],
+      "methods": [
+        "study synthesis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "revised reference"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O22",
+      "source_id": "S20261225T0410Z-S22",
+      "locator": "Full article, methods/results and figure 1",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Four listeners completed category rating and direct matching tasks with short and long tones. Both indicated nonmonotonic duration effects; category ratings varied more within participants, while direct matches varied more across participants. Results depended in part on which stimulus was fixed.",
+      "interpretation": "Simple categories can approximate matching for one goal, but arbitrary category numbers are not ratio measures.",
+      "limits": "Four participants; not generalizable to all hearing conditions. No sound rendered.",
+      "context": "Psychoacoustics",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental"
+      ],
+      "activities": [
+        "compare auditory methods"
+      ],
+      "methods": [
+        "categorical rating",
+        "matching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method tradeoff",
+        "reference order"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O23",
+      "source_id": "S20261225T0410Z-S23",
+      "locator": "Full paper, historical introduction and heterochromatic comparison sections",
+      "evidence_kind": "reported-experience",
+      "observation": "Growth of public gas lighting created demand for quantifying illumination, improving standards and measuring equipment. Comparing lights of unlike colors posed difficulties; historical cascades used intermediate references, before modern instrumental methods developed.",
+      "interpretation": "A reference can be institutionally created for a practical need and a chain of intermediate comparisons can bridge difficulty comparing unlike objects.",
+      "limits": "Historical synthesis, not measured current comparator performance.",
+      "context": "History of lighting and measurement",
+      "regions": [
+        "United Kingdom",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical",
+        "review"
+      ],
+      "activities": [
+        "reconstruct method development"
+      ],
+      "methods": [
+        "historical source analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference evolution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O24",
+      "source_id": "S20261225T0410Z-S24",
+      "locator": "Metamerism and inpainting styles, pp. 51–52",
+      "evidence_kind": "suggested-solution",
+      "observation": "A color match in daylight may become visible under artificial light or photography. Some conservation approaches intentionally leave retouching distinguishable to researchers or visibly distinct, even while restoring overall coherence.",
+      "interpretation": "Matching can be chosen or deliberately limited depending on ethical and practical goals.",
+      "limits": "Guide rather than comparative effectiveness study; no specific artwork or treatment reproduction.",
+      "context": "Painting conservation",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based"
+      ],
+      "activities": [
+        "match or distinguish replacement"
+      ],
+      "methods": [
+        "comparison under different lighting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "intentional distinction",
+        "contextual match"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O25",
+      "source_id": "S20261225T0410Z-S25",
+      "locator": "Full article abstract and methods/results",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Laboratory study compared ten visual examiners with two instrument examiners using repeated matches to known target tabs. Visual method gave greater accuracy; instrument gave stronger agreement between raters; performance varied by shade guide.",
+      "interpretation": "Consistency and correctness of a match are different outcomes; instrument use is not universally superior.",
+      "limits": "In vitro guide matching, different examiner numbers and replicate designs; not clinical advice.",
+      "context": "Dental material color matching research",
+      "regions": [
+        "India"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental"
+      ],
+      "activities": [
+        "compare reference matches"
+      ],
+      "methods": [
+        "visual matching",
+        "spectrophotometry",
+        "agreement assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "different criteria"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T0410Z-O26",
+      "source_id": "S20261225T0410Z-S26",
+      "locator": "PubMed abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "100 observers matched tabs to a masked duplicate shade set, with instrument confirmation of equivalent tabs. Visual match rate 72.5%, instrument 98.9% in this study.",
+      "interpretation": "A well-defined reference task can favor an instrument even when other studies find visual advantages.",
+      "limits": "Abstract only; tab-matching accuracy not actual clinical outcome; reference assessment uses instrument, note possible dependence.",
+      "context": "Dental material color matching research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental"
+      ],
+      "activities": [
+        "compare matching procedures"
+      ],
+      "methods": [
+        "masked reference match",
+        "spectrophotometry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "successful instrument"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O27",
+      "source_id": "S20261225T0410Z-S27",
+      "locator": "Full PDF, introduction and null comparison discussion",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Enke describes general measurement systems as sequences of conversion devices, separating qualitative observation, numerical measurement and interpretation. Null comparison uses a reference matched to the quantity instead of relying on the entire device conversion curve.",
+      "interpretation": "The comparison logic can be abstracted from particular hardware, allowing researchers to understand rather than only operate instruments.",
+      "limits": "Conceptual framework, not quantitative performance comparison; its delimitation of measurement is author's view.",
+      "context": "Analytical measurement research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual",
+        "review"
+      ],
+      "activities": [
+        "describe measurement systems"
+      ],
+      "methods": [
+        "null comparison",
+        "measurement taxonomy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "transferable method model"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0410Z-O28",
+      "source_id": "S20261225T0410Z-S28",
+      "locator": "Publisher abstract and linked example materials",
+      "evidence_kind": "suggested-solution",
+      "observation": "R package estimates a perceptual scale from comparisons of the sizes of pairs of differences and includes an internal consistency test; example involves judging differences in correlation between scatterplots.",
+      "interpretation": "Comparisons among differences, rather than a single equality match, can be a measurement activity about perceived plot features.",
+      "limits": "Documentation/example; no independent usability or validity across all tasks established.",
+      "context": "Psychophysical methods software",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational methods"
+      ],
+      "activities": [
+        "estimate perceptual scales"
+      ],
+      "methods": [
+        "maximum likelihood difference scaling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "MLDS"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T0410Z-O29",
+      "source_id": "S20261225T0410Z-S29",
+      "locator": "CRAN package metadata and method description",
+      "evidence_kind": "suggested-solution",
+      "observation": "Version 0.4.4 (Feb 2026) fits contributions of several stimulus dimensions to judgments, allowing competing assumptions about interactions; provided as R source and binary packages.",
+      "interpretation": "Existing research infrastructure supports scaling beyond simple adjustment without building a custom method each time.",
+      "limits": "Published package documentation, not hands-on test or user adoption evidence.",
+      "context": "Psychophysical data analysis",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "computational methods"
+      ],
+      "activities": [
+        "fit competing scale models"
+      ],
+      "methods": [
+        "conjoint measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "MLCM"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Choose a new research phenomenon unrelated to pairwise ranking, matching and validation on the next structured wake; revisit open discovery proportion after this slot."
+}
