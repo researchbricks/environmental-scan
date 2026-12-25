@@ -1,0 +1,1601 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T0430Z",
+  "scheduled_for": "2026-12-25T04:30:00Z",
+  "recorded_at": "2026-12-25T04:34:41.522Z",
+  "note_path": "rounds/ongoing/2026-12-25/0430Z.md",
+  "status": "evidence",
+  "question": "When does the effect of an intervention depend on other units' assignments, and when should researchers prevent, estimate, or deliberately investigate that dependence rather than assume independent outcomes?",
+  "queries": [
+    "randomized experiments interference spillovers research design exposure mapping Aronow Samii empirical study",
+    "randomized saturation design spillovers study network experiment Baird Bohren McIntosh Ozler",
+    "field experiment interference neighboring plots agricultural experiments border effects research design empirical",
+    "spillover effects randomized trial controls behavioral social networks field experiment direct indirect effects evidence",
+    "marketplace a b experiment interference switchback experiment randomized testing Airbnb Holtz design empirical assess bias",
+    "online experimentation network interference LinkedIn A/B test network effects cluster randomization empirical research",
+    "field experiment measuring spillover effects randomized saturation cash transfer local economy Kenya Egger",
+    "randomization test interference spillover null effects spillovers experiments empirical design exposure mapping misspecified",
+    "switchback experiments design carryover effects Bojinov Simchi Levi Zhao real world online experiment results",
+    "interference spillover experiment R package interference estimatr spatialeffect github issues exposure mapping",
+    "randomized experiments spillover effects how to measure J-PAL randomization unit spillover practitioner guidance field research",
+    "ecology experiment treatment interference spillover plot design mobile insects edge effects experiment field research spacing design",
+    "\"Causal assumptions and causal inference in ecological experiments\" journal",
+    "randomized experiment spillover null effects peer effects field study school students insurance information spillovers not detected study",
+    "DoorDash engineering switchback experimentation design marketplace carryover real world blog experiment",
+    "github SpatialEffect R package interference szonszein issues design-based spillover estimation",
+    "Crépon Duflo Gurgand Rathelot Zamora Do labor market policies have displacement effects clustered randomized experiment job placement full paper results",
+    "randomized saturation design spillovers null effects field experiment education social programs no evidence spillovers research",
+    "SpatialEffect R package GitHub spatial experiments interference Wang Aronow Samii",
+    "joint trials interference education experiment control contamination qualitative interviews teachers sharing materials randomized controlled trial",
+    "randomized education trial contamination between schools teachers interview control group shared programme process evaluation contamination observed",
+    "randomized experiment spillover no evidence of spillover education peers intervention Kenya India field experiment",
+    "interference between concurrently running online experiments interaction effects Bing Microsoft empirical audit experiments no interaction",
+    "A/B tests interactions concurrent experiments empirical interaction effects Google Microsoft experimentation large scale",
+    "\"Estimating Causal Effects in Experiments with Network Spillovers\" Zonszein handbook 2025",
+    "\"Reducing Interference Bias in Online Marketplace Pricing Experiments\" journal DOI Holtz",
+    "\"Design and Analysis of Switchback Experiments\" DOI Bojinov",
+    "\"Design-Based Inference for Spatial Experiments under Unknown Interference\" DOI",
+    "Holtz Lobel Liskovich Aral marketplace pricing interference bias final published \"interference\" 2024 2025 Holtz Airbnb Management Science",
+    "Bojinov Simchi Levi Zhao design analysis switchback 10.1287/mnsc.2022.4583 publisher",
+    "\"Estimating causal effects in experiments with network spillovers\" site:elgaronline.com",
+    "\"Network experimentation at scale\" Karrer published DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "Ghana market information spillovers (S20261221T1650Z-S06)",
+      "reason": "Existing source, not recounted."
+    },
+    {
+      "candidate": "Treatment Spillover Effects across Survey Experiments (S20261224T0920Z-S13)",
+      "reason": "Existing evidence on concurrent survey experiments, related but distinct from cross-unit exposure."
+    },
+    {
+      "candidate": "2020 Airbnb preprint",
+      "url": "https://arxiv.org/abs/2004.12489",
+      "reason": "Same work as 2025 final DOI, final paper updates the estimated percentage; counted once as final publication."
+    },
+    {
+      "candidate": "Switchback and network experimentation preprints",
+      "reason": "Canonical final DOIs used where verified; access to author preprints described accurately."
+    },
+    {
+      "candidate": "2025 handbook chapter audited by Aronow",
+      "url": "https://doi.org/10.4337/9781802207309.00025",
+      "reason": "Publisher full chapter not verified; audit explicitly unofficial, separate 2021 chapter is not the publication audited."
+    },
+    {
+      "candidate": "Online experimentation practitioner interview on Experiment Nation",
+      "reason": "Direct page inaccessible; not registered."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T0430Z-S01",
+      "key": "doi:10.1007/s13253-023-00544-3",
+      "url": "https://doi.org/10.1007/s13253-023-00544-3",
+      "title": "Design of Agricultural Field Experiments Accounting for both Complex Blocking Structures and Network Effects",
+      "type": "peer-reviewed study",
+      "reporter_role": "Agricultural statisticians and Rothamsted collaborators",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, motivating experiment, model and discussion",
+      "access_limit": "Original study not designed to distinguish these two networks; optimized design results conditional on assumed linear model and prespecified graph.",
+      "evidence_chain": "S20261225T0430Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S02",
+      "key": "doi:10.1017/S002185960007444X",
+      "url": "https://doi.org/10.1017/S002185960007444X",
+      "title": "Inter-plot interference and nearest-neighbour analysis of field experiments",
+      "type": "peer-reviewed study",
+      "reporter_role": "Ainsley, Dyke and Jenkyn, agricultural researchers",
+      "published": 1995,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher summary",
+      "access_limit": "Summary only; simulation conditions not extrapolated to all field experiments.",
+      "evidence_chain": "S20261225T0430Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S03",
+      "key": "doi:10.2135/cropsci2001.412406x",
+      "url": "https://doi.org/10.2135/cropsci2001.412406x",
+      "title": "Control of Interplot Interference in Grain Maize: A Multi-Site Comparison",
+      "type": "peer-reviewed study",
+      "reporter_role": "David, Monod, Lorgeou and colleagues",
+      "published": 2001,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and trial description",
+      "access_limit": "Abstract only; particular cultivars, locations and layouts; reference design not proof of no residual interference.",
+      "evidence_chain": "S20261225T0430Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S04",
+      "key": "doi:10.1017/S0021859602002630",
+      "url": "https://doi.org/10.1017/S0021859602002630",
+      "title": "Some problems in the design and analysis of field experiments subject to inter-plot interference",
+      "type": "peer-reviewed study",
+      "reporter_role": "Dyke, Todd and Jenkyn, agricultural researchers",
+      "published": 2002,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only; third year lacked the parallel systematic design; not generalized to other biological systems.",
+      "evidence_chain": "S20261225T0430Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S05",
+      "key": "doi:10.1162/rest_a_00716",
+      "url": "https://doi.org/10.1162/rest_a_00716",
+      "title": "Optimal design of experiments in the presence of interference",
+      "type": "peer-reviewed methodological study",
+      "reporter_role": "Baird, Bohren, McIntosh and Özler",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Institutional abstract and author working-paper description",
+      "access_limit": "Partial-interference and variance-model assumptions; methodological derivations not field prevalence.",
+      "evidence_chain": "S20261225T0430Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S06",
+      "key": "doi:10.1214/16-AOAS1005",
+      "url": "https://doi.org/10.1214/16-AOAS1005",
+      "title": "Estimating Average Causal Effects Under General Interference, with Application to a Social Network Experiment",
+      "type": "peer-reviewed methodological study",
+      "reporter_role": "Aronow and Samii",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Institutional abstract and author paper description",
+      "access_limit": "The stated interference structure must be known under the framework; simulations and one application cannot establish universal validity.",
+      "evidence_chain": "S20261225T0430Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S07",
+      "key": "doi:10.1145/3097983.3098192",
+      "url": "https://doi.org/10.1145/3097983.3098192",
+      "title": "Detecting Network Effects: Randomizing over Randomized Experiments",
+      "type": "peer-reviewed industry research",
+      "reporter_role": "Saveski and colleagues, LinkedIn experimentation researchers",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Conference abstract and author engineering account",
+      "access_limit": "Conference abstract; author blog gives detail; limited set of experiments and nonzero cross-cluster links.",
+      "evidence_chain": "S20261225T0430Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S08",
+      "key": "url:https://www.linkedin.com/blog/engineering/ab-testing-experimentation/detecting-interference-an-a-b-test-of-a-b-tests",
+      "url": "https://www.linkedin.com/blog/engineering/ab-testing-experimentation/detecting-interference-an-a-b-test-of-a-b-tests",
+      "title": "Detecting interference: An A/B test of A/B tests",
+      "type": "first-person engineering blog",
+      "reporter_role": "LinkedIn experimentation team",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Full engineering blog, clustering and case comparison",
+      "access_limit": "Same research line as conference paper; metric units and full platform context not inferable from numeric example; low power noted.",
+      "evidence_chain": "S20261225T0430Z-C07",
+      "related_ids": [
+        "S20261225T0430Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S09",
+      "key": "doi:10.1287/mnsc.2020.01157",
+      "url": "https://doi.org/10.1287/mnsc.2020.01157",
+      "title": "Reducing Interference Bias in Online Marketplace Experiments Using Cluster Randomization: Evidence from a Pricing Meta-experiment on Airbnb",
+      "type": "peer-reviewed field experiment",
+      "reporter_role": "Holtz, Felipe Lobel, Ruben Lobel, Liskovich and Aral",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Final full article hosted by author's institution pp. 390–406, comparison with 2020 preprint",
+      "access_limit": "Final figure supersedes preprint estimate, not two independent experiments. Cluster design may retain some interference, and the relationship to market conditions was not statistically established.",
+      "evidence_chain": "S20261225T0430Z-C08",
+      "related_ids": [
+        "S20261225T0430Z-S07"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S10",
+      "key": "doi:10.3982/ECTA17945",
+      "url": "https://doi.org/10.3982/ECTA17945",
+      "title": "General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya",
+      "type": "peer-reviewed field experiment",
+      "reporter_role": "Egger and colleagues, development economists",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper, market price surveys and discussion",
+      "access_limit": "Setting-specific study; spillover interpretation depends on local economic context, distance model and timing; not a universal transfer multiplier.",
+      "evidence_chain": "S20261225T0430Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S11",
+      "key": "doi:10.1002/jae.70076",
+      "url": "https://doi.org/10.1002/jae.70076",
+      "title": "Conditional Randomization Tests for the Specification of Interference Structure",
+      "type": "peer-reviewed study",
+      "reporter_role": "Hoshino and colleagues, applied econometricians",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, simulation and empirical application summaries",
+      "access_limit": "Not rejecting a mapping does not prove it correct; existing datasets and restricted test alternatives, no new independent experiment.",
+      "evidence_chain": "S20261225T0430Z-C10",
+      "related_ids": [
+        "S20261225T0430Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S12",
+      "key": "url:https://www.povertyactionlab.org/resource/randomization",
+      "url": "https://www.povertyactionlab.org/resource/randomization",
+      "title": "Randomization",
+      "type": "research training guide",
+      "reporter_role": "J-PAL research methods team",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Full guidance, choosing randomization unit and spillovers",
+      "access_limit": "Teaching examples and methodological guidance, not a sampled study of researchers.",
+      "evidence_chain": "S20261225T0430Z-C11",
+      "related_ids": [
+        "S20261225T0430Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S13",
+      "key": "url:https://methods.egap.org/guides/data-collection/spillovers_en.html",
+      "url": "https://methods.egap.org/guides/data-collection/spillovers_en.html",
+      "title": "10 Things to Know About Spillovers",
+      "type": "research methods guide",
+      "reporter_role": "Evidence in Governance and Politics methods team",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Full guide, assumptions, examples",
+      "access_limit": "Illustrative examples and methods guide; not measurements of frequency.",
+      "evidence_chain": "S20261225T0430Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S14",
+      "key": "doi:10.1016/j.tree.2021.08.008",
+      "url": "https://doi.org/10.1016/j.tree.2021.08.008",
+      "title": "Causal assumptions and causal inference in ecological experiments",
+      "type": "peer-reviewed conceptual review",
+      "reporter_role": "Kimmel and colleagues, ecologists",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Journal highlights, abstract and section excerpts",
+      "access_limit": "Full text not accessible in opened publisher version; review conclusions, not new prevalence estimates.",
+      "evidence_chain": "S20261225T0430Z-C13",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S15",
+      "key": "url:https://code.tubitv.com/switchback-experimentation-at-tubi-d063645be030",
+      "url": "https://code.tubitv.com/switchback-experimentation-at-tubi-d063645be030",
+      "title": "Switchback Experimentation at Tubi",
+      "type": "engineering blog",
+      "reporter_role": "Noah Silbert, Tubi researcher",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full engineering blog, complications and pipeline",
+      "access_limit": "Practitioner account of design choices; no controlled comparative outcome available.",
+      "evidence_chain": "S20261225T0430Z-C14",
+      "related_ids": [
+        "S20261225T0430Z-S16"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S16",
+      "key": "doi:10.1287/mnsc.2022.4583",
+      "url": "https://doi.org/10.1287/mnsc.2022.4583",
+      "title": "Design and Analysis of Switchback Experiments",
+      "type": "peer-reviewed methodological study",
+      "reporter_role": "Bojinov, Simchi-Levi and Zhao, operations researchers",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher record and author preprint abstract",
+      "access_limit": "Simulation evaluation; carryover assumptions and design constraints limit generalization; not a new field trial.",
+      "evidence_chain": "S20261225T0430Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S17",
+      "key": "url:https://careersatdoordash.com/blog/experiment-rigor-for-switchback-experiment-analysis/",
+      "url": "https://careersatdoordash.com/blog/experiment-rigor-for-switchback-experiment-analysis/",
+      "title": "Experiment Rigor for Switchback Experiment Analysis",
+      "type": "engineering blog",
+      "reporter_role": "Carla Sneider and Yixin Tang, DoorDash researchers",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Full engineering article, design and analysis challenges",
+      "access_limit": "Company self-report; 30% faster decision iteration not independently verified; solutions depend on data and intended estimand.",
+      "evidence_chain": "S20261225T0430Z-C16",
+      "related_ids": [
+        "S20261225T0430Z-S15",
+        "S20261225T0430Z-S16"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S18",
+      "key": "url:https://careersatdoordash.com/blog/doordash-ads-uses-budget-a-b-experimentation/",
+      "url": "https://careersatdoordash.com/blog/doordash-ads-uses-budget-a-b-experimentation/",
+      "title": "How DoorDash Ads keep consumers first with budget A/B experimentation",
+      "type": "engineering blog",
+      "reporter_role": "Nikhil Thomas Joy, DoorDash engineering",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Full engineering article, alternatives and framework",
+      "access_limit": "Company implementation account; claims of unbiased measurement do not prove elimination of all other spillover pathways, no independent comparison.",
+      "evidence_chain": "S20261225T0430Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S19",
+      "key": "doi:10.1093/qje/qjt001",
+      "url": "https://doi.org/10.1093/qje/qjt001",
+      "title": "Do Labor Market Policies have Displacement Effects? Evidence from a Clustered Randomized Experiment",
+      "type": "peer-reviewed field experiment",
+      "reporter_role": "Crépon, Duflo, Gurgand, Rathelot and Zamora",
+      "published": 2013,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and working-paper description",
+      "access_limit": "Specific population and labor markets; effects transitory, differential competition and uptake; ministry funded study, two authors worked for it.",
+      "evidence_chain": "S20261225T0430Z-C18",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S20",
+      "key": "url:https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/WWEd_scoping-feasibility-report_v.1.0.0.pdf",
+      "url": "https://d2tic4wvo1iusb.cloudfront.net/production/documents/projects/WWEd_scoping-feasibility-report_v.1.0.0.pdf",
+      "title": "Exploring the Feasibility of Teacher-Led Micro-RCTS for Educational Evaluation",
+      "type": "research feasibility report",
+      "reporter_role": "Education Endowment Foundation evaluation team",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, implementation findings and interviews pp. 24–30",
+      "access_limit": "Small feasibility sample, self-reported contamination not directly measured causal spillover; no general prevalence claim.",
+      "evidence_chain": "S20261225T0430Z-C19",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S21",
+      "key": "url:https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/689631/Evaluation_of_Community-Based_English_Language_Provision.pdf",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/689631/Evaluation_of_Community-Based_English_Language_Provision.pdf",
+      "title": "Evaluation of Community-Based English Language Provision: Process Evaluation",
+      "type": "government evaluation report",
+      "reporter_role": "Independent evaluation team commissioned by UK government",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, executive summary and fidelity findings",
+      "access_limit": "Process assessment, no evidence of contamination is not proof of no unobserved exposure; contextual feasibility and recruitment constraints.",
+      "evidence_chain": "S20261225T0430Z-C20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S22",
+      "key": "url:https://www.microsoft.com/en-us/research/articles/a-b-interactions-a-call-to-relax/",
+      "url": "https://www.microsoft.com/en-us/research/articles/a-b-interactions-a-call-to-relax/",
+      "title": "A/B Interactions: A Call to Relax",
+      "type": "first-person research blog",
+      "reporter_role": "Monwhea Jeng, Microsoft Experimentation Platform",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Full research blog and analysis",
+      "access_limit": "Four products, one day each, not all interactions had adequate power; does not disprove cross-unit effects or other contexts.",
+      "evidence_chain": "S20261225T0430Z-C21",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S23",
+      "key": "url:https://github.com/szonszein/interference",
+      "url": "https://github.com/szonszein/interference",
+      "title": "interference: An R package for design-based estimation of spillover effects",
+      "type": "software documentation",
+      "reporter_role": "Package maintainers",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public README, version guidance, Bernoulli assignment source file",
+      "access_limit": "Source inspection only; no code executed and no numerical effect established for any published result. See author audit separately.",
+      "evidence_chain": "S20261225T0430Z-C22",
+      "related_ids": [
+        "S20261225T0430Z-S24",
+        "S20261225T0430Z-S29"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S24",
+      "key": "url:https://pmaronow.github.io/llm-audit/works/P044/index.html",
+      "url": "https://pmaronow.github.io/llm-audit/works/P044/index.html",
+      "title": "Corrections to: Estimating Causal Effects in Experiments with Network Spillovers",
+      "type": "author-supervised unofficial audit",
+      "reporter_role": "Peter Aronow with LLM-generated audit text",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Audit introduction, summary, sampler concern N014, reproduction limitations",
+      "access_limit": "Explicitly LLM-generated and unofficial; coauthors and publisher have not accepted corrections. Direct source inspection confirms the repeated-vector behavior, not all mathematical claims or impact on results.",
+      "evidence_chain": "S20261225T0430Z-C22",
+      "related_ids": [
+        "S20261225T0430Z-S23"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S25",
+      "key": "doi:10.1007/s13253-022-00517-y",
+      "url": "https://doi.org/10.1007/s13253-022-00517-y",
+      "title": "Inference in Spatial Experiments with Interference using the SpatialEffect Package",
+      "type": "peer-reviewed tutorial",
+      "reporter_role": "Wang, Samii, Aronow and collaborators",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Institutional summary and linked package vignette",
+      "access_limit": "Article summary and tutorial; suggests possible spillovers rather than conclusive evidence; assumptions on spatial dependence remain.",
+      "evidence_chain": "S20261225T0430Z-C23",
+      "related_ids": [
+        "S20261225T0430Z-S26",
+        "S20261225T0430Z-S27"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S26",
+      "key": "url:https://github.com/YeWang1576/SpatialEffectPackage",
+      "url": "https://github.com/YeWang1576/SpatialEffectPackage",
+      "title": "SpatialEffect",
+      "type": "research software",
+      "reporter_role": "Package developers",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public repository README and files",
+      "access_limit": "README and repository inventory only; not installed, benchmarked or checked for maintenance or license fit.",
+      "evidence_chain": "S20261225T0430Z-C23",
+      "related_ids": [
+        "S20261225T0430Z-S25",
+        "S20261225T0430Z-S27"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S27",
+      "key": "url:https://cdsamii.github.io/cds-demos/external/spatial-vignette.html",
+      "url": "https://cdsamii.github.io/cds-demos/external/spatial-vignette.html",
+      "title": "Design-Based Inference for Spatial Effects with the SpatialEffect package",
+      "type": "author tutorial",
+      "reporter_role": "Cyrus Samii and Ye Wang",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "Full HTML vignette, approach and setup",
+      "access_limit": "Historical tutorial version, method terminology has changed; examples not independently rerun.",
+      "evidence_chain": "S20261225T0430Z-C23",
+      "related_ids": [
+        "S20261225T0430Z-S25",
+        "S20261225T0430Z-S26"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S28",
+      "key": "doi:10.1017/S0030605319000188",
+      "url": "https://doi.org/10.1017/S0030605319000188",
+      "title": "What role should randomized control trials play in providing the evidence base for conservation?",
+      "type": "peer-reviewed perspective",
+      "reporter_role": "Pynegar, Gibbons, Asquith and Jones, conservation evaluators",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, Watershared experience and methodological discussion",
+      "access_limit": "The described diffusion was an anticipated possibility, not demonstrated spillover. Case-based discussion and methodological argument.",
+      "evidence_chain": "S20261225T0430Z-C24",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T0430Z-S29",
+      "key": "doi:10.1017/9781108777919.021",
+      "url": "https://doi.org/10.1017/9781108777919.021",
+      "title": "Spillover Effects in Experimental Data",
+      "type": "scholarly book chapter",
+      "reporter_role": "Aronow, Eckles, Samii and Zonszein",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher summary; software repository cross-check",
+      "access_limit": "Publisher chapter summary only; the later 2025 handbook chapter audit is a distinct publication and should not be attributed to this chapter.",
+      "evidence_chain": "S20261225T0430Z-C22",
+      "related_ids": [
+        "S20261225T0430Z-S23"
+      ]
+    },
+    {
+      "id": "S20261225T0430Z-S30",
+      "key": "doi:10.1145/3447548.3467091",
+      "url": "https://doi.org/10.1145/3447548.3467091",
+      "title": "Network Experimentation at Scale",
+      "type": "peer-reviewed conference report",
+      "reporter_role": "Karrer and colleagues, Facebook experimentation team",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full author preprint, framework, limitations, cluster design",
+      "access_limit": "Company research report; standard errors rely on appropriate independence assumptions, graph quality matters, no claim of universal superiority.",
+      "evidence_chain": "S20261225T0430Z-C25",
+      "related_ids": [
+        "S20261225T0430Z-S07",
+        "S20261225T0430Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T0430Z-O01",
+      "source_id": "S20261225T0430Z-S01",
+      "locator": "Full article, motivating experiment, model and discussion",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Rothamsted trial reanalysis compared spatial proximity and farming-operation network specifications against existing block effects. Network contributions remained substantial; the proximity graph appeared more informative. Designs optimized for suspected interference were at least as efficient as conventional designs in modeled comparisons.",
+      "interpretation": "Knowledge of the actual relationship between units may matter more than a generic spatial correlation adjustment, and the same phenomenon can be nuisance or target.",
+      "limits": "Original study not designed to distinguish these two networks; optimized design results conditional on assumed linear model and prespecified graph.",
+      "context": "Agricultural trial design",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "statistical"
+      ],
+      "activities": [
+        "design field experiment",
+        "model between-unit effects"
+      ],
+      "methods": [
+        "network design",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [
+        "blocking",
+        "network adjacency"
+      ],
+      "tools": [],
+      "signals": [
+        "domain expertise",
+        "potential bias"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O02",
+      "source_id": "S20261225T0430Z-S02",
+      "locator": "Publisher summary",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Theoretical and simulation comparisons showed that nearest-neighbor adjustment can lower residual variance yet increase average treatment-effect bias relative to randomized-block analysis when plots interfere.",
+      "interpretation": "A more precise estimate is not necessarily a closer estimate of the treatment effect.",
+      "limits": "Summary only; simulation conditions not extrapolated to all field experiments.",
+      "context": "Field trial statistics",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation",
+        "methodological"
+      ],
+      "activities": [
+        "evaluate adjustment"
+      ],
+      "methods": [
+        "simulation",
+        "design comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "precision vs bias"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O03",
+      "source_id": "S20261225T0430Z-S03",
+      "locator": "Publisher abstract and trial description",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Two French experimental series in 1994–96 compared two- and four-row plots with reference plots including unharvested border rows. Shorter plants had reduced estimated yield in the narrow plots; modeling helped, but wider plots appeared more reliable.",
+      "interpretation": "Sometimes an ordinary physical design change reduces bias better than statistical adjustment.",
+      "limits": "Abstract only; particular cultivars, locations and layouts; reference design not proof of no residual interference.",
+      "context": "Cultivar field trials",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental"
+      ],
+      "activities": [
+        "compare physical and analytic controls"
+      ],
+      "methods": [
+        "multi-site trial",
+        "reference comparisons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing effective solution",
+        "space constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O04",
+      "source_id": "S20261225T0430Z-S04",
+      "locator": "Publisher abstract",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "Contrasted balanced and systematic designs in historical field experiments. Detectable interference in two years did not appear in a third; an adjusted analysis increased estimated treatment differences in the first two but failed when interference was slight.",
+      "interpretation": "An adjustment useful when interference is considerable can fail when it is small; detecting and minimizing interference are distinct goals.",
+      "limits": "Abstract only; third year lacked the parallel systematic design; not generalized to other biological systems.",
+      "context": "Agricultural field trials",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "methodological"
+      ],
+      "activities": [
+        "compare design and analysis"
+      ],
+      "methods": [
+        "balanced designs",
+        "year comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "context-sensitive adjustment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O05",
+      "source_id": "S20261225T0430Z-S05",
+      "locator": "Institutional abstract and author working-paper description",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Develops two-stage randomized saturation design for separating between-group treatment-intensity variation from own assignment. Analytical results show a tradeoff: designs supporting additional spillover comparisons lose power for average treatment effects.",
+      "interpretation": "Deciding whether between-unit effects are themselves a research question changes the design objective and allocation of finite sample resources.",
+      "limits": "Partial-interference and variance-model assumptions; methodological derivations not field prevalence.",
+      "context": "Development economics",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "experimental design"
+      ],
+      "activities": [
+        "select estimands",
+        "design randomization"
+      ],
+      "methods": [
+        "randomized saturation"
+      ],
+      "frameworks_or_combinations": [
+        "potential outcomes",
+        "clustered errors"
+      ],
+      "tools": [],
+      "signals": [
+        "power tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O06",
+      "source_id": "S20261225T0430Z-S06",
+      "locator": "Institutional abstract and author paper description",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Separates assignment distribution, mapping from assignments to exposure, and substantive estimand. Develops design-based estimators for a known interference structure, with naturalistic simulations and school network application.",
+      "interpretation": "Exposure mapping is a researcher-specified representation, not automatically given by individual randomization.",
+      "limits": "The stated interference structure must be known under the framework; simulations and one application cannot establish universal validity.",
+      "context": "Social network research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "experimental"
+      ],
+      "activities": [
+        "formalize exposure",
+        "estimate causal effects"
+      ],
+      "methods": [
+        "inverse probability weighting",
+        "randomization inference"
+      ],
+      "frameworks_or_combinations": [
+        "potential outcomes",
+        "exposure mapping"
+      ],
+      "tools": [],
+      "signals": [
+        "assumption explicit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O07",
+      "source_id": "S20261225T0430Z-S07",
+      "locator": "Conference abstract and author engineering account",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Tests network interference through concurrent individual and cluster randomization, comparing estimated effects. Two online experiments demonstrate a difference in estimates consistent with network effects.",
+      "interpretation": "Experiment design can itself become a comparison experiment, not merely an untested methodological decision.",
+      "limits": "Conference abstract; author blog gives detail; limited set of experiments and nonzero cross-cluster links.",
+      "context": "Online platform experimentation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "methodological"
+      ],
+      "activities": [
+        "test assumption",
+        "compare randomizations"
+      ],
+      "methods": [
+        "meta-experiment",
+        "cluster randomization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "network spillovers"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O08",
+      "source_id": "S20261225T0430Z-S08",
+      "locator": "Full engineering blog, clustering and case comparison",
+      "evidence_kind": "reported-experience",
+      "observation": "Team reports comparing clustering algorithms and choosing 10,000 clusters as a practical compromise between power and isolation. In one example, estimated effects were 0.81 under cluster vs 0.24 under individual assignment, in the post-treatment period.",
+      "interpretation": "Large infrastructure and balancing requirements can arise because clusters are not naturally isolated.",
+      "limits": "Same research line as conference paper; metric units and full platform context not inferable from numeric example; low power noted.",
+      "context": "Product experimentation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based",
+        "experimental"
+      ],
+      "activities": [
+        "implement design",
+        "choose partition"
+      ],
+      "methods": [
+        "graph clustering",
+        "stratified randomization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Hadoop",
+        "reLDG"
+      ],
+      "signals": [
+        "infrastructure",
+        "power vs isolation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O09",
+      "source_id": "S20261225T0430Z-S09",
+      "locator": "Final full article hosted by author's institution pp. 390–406, comparison with 2020 preprint",
+      "evidence_kind": "supporting-evidence",
+      "observation": "The final fee-policy meta-experiment estimates that 19.76% of the individual-randomized effect estimate was removed by clustering; the 2020 preprint reported 32.60%. Evidence about market constraints and cluster quality in the final paper was suggestive but not significant.",
+      "interpretation": "Changing the assignment unit can reveal a hidden consequence of competitive substitution; detection itself depends on uptake.",
+      "limits": "Final figure supersedes preprint estimate, not two independent experiments. Cluster design may retain some interference, and the relationship to market conditions was not statistically established.",
+      "context": "Online marketplace research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "compare experiment designs"
+      ],
+      "methods": [
+        "meta-experiment",
+        "cluster randomization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "bias lower bound",
+        "weak detection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O10",
+      "source_id": "S20261225T0430Z-S10",
+      "locator": "Full paper, market price surveys and discussion",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Across a large randomized village-based transfer study, researchers gathered repeated market-price data and estimated substantial effects on nonrecipients and firms, with recipient and nonrecipient consumption effects converging roughly a year after final transfers.",
+      "interpretation": "Effects on untreated units may be the central policy phenomenon rather than unwanted leakage into a control group.",
+      "limits": "Setting-specific study; spillover interpretation depends on local economic context, distance model and timing; not a universal transfer multiplier.",
+      "context": "Regional economic field research",
+      "regions": [
+        "Kenya"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "economic"
+      ],
+      "activities": [
+        "measure aggregate consequences",
+        "observe markets"
+      ],
+      "methods": [
+        "field experiment",
+        "repeated market surveys"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "indirect effects",
+        "scale dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O11",
+      "source_id": "S20261225T0430Z-S11",
+      "locator": "Full article, simulation and empirical application summaries",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Compares nested exposure mappings via conditional randomization tests. Two reanalyses support different compact descriptions of peer exposure (number treated versus at least one treated). Authors show power can be low for an ill-chosen alternative mapping.",
+      "interpretation": "The form of between-unit dependence is itself testable to a degree; a one-size-fits-all mapping is unwarranted.",
+      "limits": "Not rejecting a mapping does not prove it correct; existing datasets and restricted test alternatives, no new independent experiment.",
+      "context": "Applied network econometrics",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "secondary analysis"
+      ],
+      "activities": [
+        "compare exposure models"
+      ],
+      "methods": [
+        "conditional randomization tests"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "different mechanisms",
+        "limited detection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O12",
+      "source_id": "S20261225T0430Z-S12",
+      "locator": "Full guidance, choosing randomization unit and spillovers",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Distinguishes observation, delivery and randomization units; separates direct leakage into control groups from missing consequences at full scale. Notes clustering can reduce one problem at the cost of effective sample size, while randomized saturation can intentionally investigate it.",
+      "interpretation": "Methods choice depends on the question and delivery constraints, not just statistical sophistication.",
+      "limits": "Teaching examples and methodological guidance, not a sampled study of researchers.",
+      "context": "Impact evaluation practice",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "training",
+        "methodological"
+      ],
+      "activities": [
+        "choose assignment unit"
+      ],
+      "methods": [
+        "cluster randomization",
+        "saturation design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff",
+        "existing guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O13",
+      "source_id": "S20261225T0430Z-S13",
+      "locator": "Full guide, assumptions, examples",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Distinguishes a biased estimate of the intended estimand from a valid estimate of a different quantity, and highlights that exposure to others' assignments has assignment probabilities of its own.",
+      "interpretation": "Writing the question and estimand down explicitly can clarify why a standard comparison is misleading, without treating it as intrinsically wrong.",
+      "limits": "Illustrative examples and methods guide; not measurements of frequency.",
+      "context": "Research methods instruction",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "training"
+      ],
+      "activities": [
+        "define estimand",
+        "plan measurement"
+      ],
+      "methods": [
+        "exposure mapping",
+        "randomization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "estimand mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O14",
+      "source_id": "S20261225T0430Z-S14",
+      "locator": "Journal highlights, abstract and section excerpts",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Reviews additional causal assumptions alongside randomization, among them no interference, and discusses design and analysis alternatives when assumptions fail. Argues that experimental and observational designs both require scrutiny.",
+      "interpretation": "Random allocation does not remove all ecological assumptions; the nature of the process under study matters.",
+      "limits": "Full text not accessible in opened publisher version; review conclusions, not new prevalence estimates.",
+      "context": "Experimental ecology",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual",
+        "review"
+      ],
+      "activities": [
+        "evaluate assumptions"
+      ],
+      "methods": [
+        "potential outcomes",
+        "review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "challenge to experimental hierarchy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O15",
+      "source_id": "S20261225T0430Z-S15",
+      "locator": "Full engineering blog, complications and pipeline",
+      "evidence_kind": "reported-experience",
+      "observation": "Reports that temporal assignment windows give much smaller effective samples than individual-user designs; time-varying demand and carryover complicate analysis. Team selected constrained permutation testing and implemented parameterized switchback experiments in its existing platform.",
+      "interpretation": "Changing to time-based assignment trades between-unit interference for possible carryover; research infrastructure can accommodate the new design.",
+      "limits": "Practitioner account of design choices; no controlled comparative outcome available.",
+      "context": "Product research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based",
+        "experimental"
+      ],
+      "activities": [
+        "implement switchback design"
+      ],
+      "methods": [
+        "permutation testing",
+        "assignment windows"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Popper"
+      ],
+      "signals": [
+        "power loss",
+        "carryover"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O16",
+      "source_id": "S20261225T0430Z-S16",
+      "locator": "Publisher record and author preprint abstract",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Derives experimental design and randomization-based inference under different assumed durations of residual treatment effects; addresses misspecified durations and proposes data-driven identification, with simulation evaluations.",
+      "interpretation": "Temporal interference creates a distinct design problem when whole units alternate treatments.",
+      "limits": "Simulation evaluation; carryover assumptions and design constraints limit generalization; not a new field trial.",
+      "context": "Operations research",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "simulation"
+      ],
+      "activities": [
+        "design temporal experiment"
+      ],
+      "methods": [
+        "switchback",
+        "randomization inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "carryover assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O17",
+      "source_id": "S20261225T0430Z-S17",
+      "locator": "Full engineering article, design and analysis challenges",
+      "evidence_kind": "reported-experience",
+      "observation": "Regional-time randomization reduces cross-delivery dependence. Delivery-level analysis ignores nesting; aggregation reduces effective sample size and can yield different directional results than delivery weighting. Team compared modeling approaches and reported faster iteration.",
+      "interpretation": "Assignment, unit of statistical independence and substantive unit of interest need not agree.",
+      "limits": "Company self-report; 30% faster decision iteration not independently verified; solutions depend on data and intended estimand.",
+      "context": "Product experimentation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based",
+        "experimental"
+      ],
+      "activities": [
+        "compare unit of analysis",
+        "improve analysis"
+      ],
+      "methods": [
+        "multilevel modeling",
+        "covariate adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "nested observations",
+        "power"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O18",
+      "source_id": "S20261225T0430Z-S18",
+      "locator": "Full engineering article, alternatives and framework",
+      "evidence_kind": "reported-experience",
+      "observation": "Team reports that shared spending limits can generate apparent gains through cross-group competition; describes separating budgets across simultaneously assigned groups rather than switching whole markets over time.",
+      "interpretation": "A research design can change the experimental environment itself to limit a known channel of dependence, rather than estimating it after collection.",
+      "limits": "Company implementation account; claims of unbiased measurement do not prove elimination of all other spillover pathways, no independent comparison.",
+      "context": "Advertising marketplace experiments",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based",
+        "experimental"
+      ],
+      "activities": [
+        "isolate shared resources"
+      ],
+      "methods": [
+        "budget partition",
+        "comparative design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "architectural changes",
+        "claimed solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O19",
+      "source_id": "S20261225T0430Z-S19",
+      "locator": "Publisher abstract and working-paper description",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "In a French job-placement evaluation, randomly varying the share assigned across labor markets exposed positive short-term stable employment effects among assigned job seekers partly offset by adverse effects on other eligible workers. Reported net benefits were small.",
+      "interpretation": "A positive recipient-level finding can coexist with weak overall gains in a competitive system.",
+      "limits": "Specific population and labor markets; effects transitory, differential competition and uptake; ministry funded study, two authors worked for it.",
+      "context": "Labor market policy research",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "measure displacement"
+      ],
+      "methods": [
+        "randomized saturation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "direct vs aggregate effects"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O20",
+      "source_id": "S20261225T0430Z-S20",
+      "locator": "Full PDF, implementation findings and interviews pp. 24–30",
+      "evidence_kind": "reported-experience",
+      "observation": "Three of four class-level respondents vs two of seven small-group respondents agreed they avoided contamination. Three of seven small-group teachers reported allocation changes, none at class level. Interviews described overlap arising from ordinary classroom spelling activity rather than intentional deviation.",
+      "interpretation": "Practitioner-led experiments reveal barriers rooted in normal working practices; perfect protocol separation may be impractical.",
+      "limits": "Small feasibility sample, self-reported contamination not directly measured causal spillover; no general prevalence claim.",
+      "context": "Teacher-led inquiry",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "feasibility",
+        "mixed methods"
+      ],
+      "activities": [
+        "conduct classroom inquiry",
+        "assess implementation"
+      ],
+      "methods": [
+        "survey",
+        "interviews",
+        "micro-RCT"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "staffing",
+        "timetabling",
+        "routine overlap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O21",
+      "source_id": "S20261225T0430Z-S21",
+      "locator": "Full PDF, executive summary and fidelity findings",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "527 learners recruited against target 600. Clustering acquaintances and training delivery staff reportedly helped preserve allocations despite requests to switch. Process evidence found no premature material exposure or control contamination.",
+      "interpretation": "Ordinary coordination and staff training may suffice to prevent a feared interference channel in some contexts.",
+      "limits": "Process assessment, no evidence of contamination is not proof of no unobserved exposure; contextual feasibility and recruitment constraints.",
+      "context": "Adult education evaluation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "process evaluation",
+        "mixed methods"
+      ],
+      "activities": [
+        "monitor implementation fidelity"
+      ],
+      "methods": [
+        "interviews",
+        "cluster randomization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "successful coordination",
+        "recruitment difficulty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O22",
+      "source_id": "S20261225T0430Z-S22",
+      "locator": "Full research blog and analysis",
+      "evidence_kind": "contradictory-evidence",
+      "observation": "For one day per each of four products, authors assessed concurrent test pairs across metrics. Three products showed no significant aggregate excess after correction; one showed 0.002% anomalous pair metrics, with no case of significant opposite-direction estimates.",
+      "interpretation": "Not all simultaneous experiments require isolation; concurrent-treatment interaction is distinct from cross-unit spillover and may be weak in well-managed product settings.",
+      "limits": "Four products, one day each, not all interactions had adequate power; does not disprove cross-unit effects or other contexts.",
+      "context": "Product experimentation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary analysis",
+        "practice-based"
+      ],
+      "activities": [
+        "audit concurrent tests"
+      ],
+      "methods": [
+        "pairwise interaction tests",
+        "multiple-testing correction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "rare detected interactions",
+        "power tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O23",
+      "source_id": "S20261225T0430Z-S23",
+      "locator": "Public README, version guidance, Bernoulli assignment source file",
+      "evidence_kind": "observed-problem",
+      "observation": "Repository provides code and version-specific installation guidance. In the opened Bernoulli sampler source, both individual and cluster routines redraw repeated assignment vectors rather than retaining duplicates.",
+      "interpretation": "An implementation can impose constraints different from a named conceptual design; package version and actual sampling behavior matter.",
+      "limits": "Source inspection only; no code executed and no numerical effect established for any published result. See author audit separately.",
+      "context": "Statistical research software",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software",
+        "methodological"
+      ],
+      "activities": [
+        "implement assignment sampling",
+        "verify software assumptions"
+      ],
+      "methods": [
+        "source inspection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "interference"
+      ],
+      "signals": [
+        "version dependence",
+        "potential implementation discrepancy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O24",
+      "source_id": "S20261225T0430Z-S24",
+      "locator": "Audit introduction, summary, sampler concern N014, reproduction limitations",
+      "evidence_kind": "reported-experience",
+      "observation": "Unofficial author-supervised audit distinguishes reproduced results from concerns, including mismatch between independent Bernoulli assignment and rejection of duplicate vectors in the package. Several original outputs were reproduced; no printed table cell was shown wrong by the finite-simulation variance concern.",
+      "interpretation": "A method author can use computational review to refine documentation and implementation assumptions, but the audit is a lead rather than adjudicated correction.",
+      "limits": "Explicitly LLM-generated and unofficial; coauthors and publisher have not accepted corrections. Direct source inspection confirms the repeated-vector behavior, not all mathematical claims or impact on results.",
+      "context": "Research software and self-correction",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "audit",
+        "methodological"
+      ],
+      "activities": [
+        "recheck published methods"
+      ],
+      "methods": [
+        "source inspection",
+        "reproduction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unofficial correction",
+        "independent verification needed"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O25",
+      "source_id": "S20261225T0430Z-S25",
+      "locator": "Institutional summary and linked package vignette",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Introduces a distance-indexed average response averaged over other intervention assignments, and demonstrates the method in a reanalysis of community forest conservation in Uganda that suggests spatial effects conventional analyses missed.",
+      "interpretation": "Researchers can reformulate a question around distance to an intervention site when direct specification of every relationship is impractical.",
+      "limits": "Article summary and tutorial; suggests possible spillovers rather than conclusive evidence; assumptions on spatial dependence remain.",
+      "context": "Spatial impact evaluation",
+      "regions": [
+        "Uganda"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "secondary analysis"
+      ],
+      "activities": [
+        "estimate distance-dependent effects"
+      ],
+      "methods": [
+        "design-based inference",
+        "spatial analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "SpatialEffect"
+      ],
+      "signals": [
+        "modeling alternatives"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O26",
+      "source_id": "S20261225T0430Z-S26",
+      "locator": "Public repository README and files",
+      "evidence_kind": "supporting-evidence",
+      "observation": "Repository includes a package, source, vignette and replication directory, describing estimation of response-by-distance and uncertainty.",
+      "interpretation": "An existing specialized research tool already supports this task.",
+      "limits": "README and repository inventory only; not installed, benchmarked or checked for maintenance or license fit.",
+      "context": "Spatial statistical research software",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software"
+      ],
+      "activities": [
+        "estimate spatial response"
+      ],
+      "methods": [
+        "software implementation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "SpatialEffect"
+      ],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "not-tested"
+    },
+    {
+      "id": "S20261225T0430Z-O27",
+      "source_id": "S20261225T0430Z-S27",
+      "locator": "Full HTML vignette, approach and setup",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Tutorial shows how intervention nodes and raster-cell observations can differ; summarizes outcomes at chosen distances and defines an averaged intervention response over other assignments. Describes source package as then in development.",
+      "interpretation": "Researchers must decide spatial observation resolution and the meaning of distances, not merely run an estimator.",
+      "limits": "Historical tutorial version, method terminology has changed; examples not independently rerun.",
+      "context": "Spatial analysis training",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "training",
+        "methodological"
+      ],
+      "activities": [
+        "connect intervention and observation units"
+      ],
+      "methods": [
+        "circle averages",
+        "design-based estimation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "SpatialEffect"
+      ],
+      "signals": [
+        "unit distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O28",
+      "source_id": "S20261225T0430Z-S28",
+      "locator": "Full article, Watershared experience and methodological discussion",
+      "evidence_kind": "reported-experience",
+      "observation": "Watershared evaluators considered the possibility that untreated communities might independently adopt protective practices after seeing outcomes elsewhere, which would be welcomed by the program but reduce measured contrast. The evaluation combined qualitative and quantitative investigations.",
+      "interpretation": "Program success and experiment separation can conflict; learning how an intervention spreads can be valuable even if the original contrast weakens.",
+      "limits": "The described diffusion was an anticipated possibility, not demonstrated spillover. Case-based discussion and methodological argument.",
+      "context": "Conservation evaluation",
+      "regions": [
+        "Bolivia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed methods",
+        "methodological"
+      ],
+      "activities": [
+        "evaluate intervention",
+        "investigate motivations"
+      ],
+      "methods": [
+        "field evaluation",
+        "qualitative inquiry"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "value conflict",
+        "possible diffusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O29",
+      "source_id": "S20261225T0430Z-S29",
+      "locator": "Publisher summary; software repository cross-check",
+      "evidence_kind": "proposed-explanation",
+      "observation": "Reviews general networks and hierarchical structures, distinguishing interference as a nuisance from a substantive question. Uses simulated examples and the interference package.",
+      "interpretation": "Different research structures call for different models and assignment strategies; an existing teaching/software chain addresses these decisions.",
+      "limits": "Publisher chapter summary only; the later 2025 handbook chapter audit is a distinct publication and should not be attributed to this chapter.",
+      "context": "Research methods instruction",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological",
+        "training"
+      ],
+      "activities": [
+        "select design",
+        "estimate spillover"
+      ],
+      "methods": [
+        "network modeling",
+        "simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R",
+        "interference"
+      ],
+      "signals": [
+        "existing resources"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T0430Z-O30",
+      "source_id": "S20261225T0430Z-S30",
+      "locator": "Full author preprint, framework, limitations, cluster design",
+      "evidence_kind": "reported-experience",
+      "observation": "Describes a deployed system for concurrent unit- and cluster-randomized experiments, variance adjustment and actual product case studies. Unlike a purely balanced-cluster approach, authors report imbalanced clusters with adjustment can improve the tradeoff. They explicitly describe expert model validation across many domains as unsolved at their scale.",
+      "interpretation": "A technically preferable model may be organizationally infeasible; an imperfect design-based default is sometimes chosen for usability and robustness.",
+      "limits": "Company research report; standard errors rely on appropriate independence assumptions, graph quality matters, no claim of universal superiority.",
+      "context": "Online experimentation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental",
+        "practice-based"
+      ],
+      "activities": [
+        "build reusable experiment framework",
+        "assess bias and variance"
+      ],
+      "methods": [
+        "mixed randomization",
+        "regression adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "experiment platform"
+      ],
+      "signals": [
+        "scale constraints",
+        "expertise barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Explore a distinctly different research phenomenon, such as the criteria for authenticating objects or documents when material and provenance evidence disagree. Check earlier evidence before choosing the question."
+}
