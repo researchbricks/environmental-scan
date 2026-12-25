@@ -1,0 +1,800 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1110Z",
+  "scheduled_for": "2026-12-25T11:10:00Z",
+  "recorded_at": "2026-12-25T11:14:48.292Z",
+  "note_path": "rounds/ongoing/2026-12-25/1110Z.md",
+  "status": "evidence",
+  "question": "When long-running research instruments or classifications become unfit for emerging questions, how do researchers preserve comparability while enabling new observations? What forms of overlapping measurements, dual coding, retrospective transformation and deliberate discontinuity are actually practiced?",
+  "queries": [
+    "long running surveys questionnaire change split ballot bridging measurement instrument comparability census research methodology",
+    "long term ecological monitoring change measurement method calibration overlap old new observer instrument time series",
+    "historical official statistics classification changes bridge coding comparability occupational classification time series",
+    "long running survey changing question wording maintaining trend Pew Gallup research split form",
+    "site:pewresearch.org methods transition telephone online trends mode experiment comparing survey trend questions",
+    "General Social Survey 2021 2022 mode experiment replicating trends bridge study GSS old new survey",
+    "site:ons.gov.uk classification change dual coding occupational statistics break in series SOC 2020",
+    "site:bls.gov redesign current population survey 1994 parallel survey effect comparison measurement change",
+    "historical measurement scale obsolete question wording survey historical continuity changes response categories long term study old questions problematic",
+    "European Social Survey question wording change split ballot harmonization time series changing questionnaires research documentation",
+    "long term monitoring method change old new instrument challenges overlap temperature homogenization measurement continuity empirical",
+    "survey questions changing meaning over time same wording measurement invariance historical survey response research",
+    "Cowan Hout Perrett Updating A Time-Series of Survey Questions The Case of Abortion Attitudes DOI"
+  ],
+  "screened": [
+    {
+      "candidate": "25 Dec 11:00 temporal durability",
+      "reason": "Immediate predecessor addressed durability of claims and the ability to retest; this is a targeted examination of the changing instrument rather than a new claim of an absent theme."
+    },
+    {
+      "candidate": "23 Dec 07:10 answered research questions; 25 Dec 04:10 reference measurements and 09:00 observation scales",
+      "reason": "Read question/inventory context; prior work on reuse, matching and resolution reinforces the need not to call measurement continuity newly discovered."
+    },
+    {
+      "candidate": "Pew survey writing and AAPOR best practices",
+      "reason": "Generic guidance not separately retained; prioritized reported transitions and debates about what cannot be bridged."
+    },
+    {
+      "candidate": "GSS codebook and report abstracts",
+      "reason": "Companion documentation, not separately counted as independent evidence of mode transitions."
+    },
+    {
+      "candidate": "Historical and current CPS redesign studies",
+      "reason": "Different eras of data collection; 1994 and 1995 bridge analyses grouped as one declared chain, 2026 intended modernization separate."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1110Z-S01",
+      "key": "url:https://www.pewresearch.org/short-reads/2019/02/27/what-our-transition-to-online-polling-means-for-decades-of-phone-survey-trends/",
+      "url": "https://www.pewresearch.org/short-reads/2019/02/27/what-our-transition-to-online-polling-means-for-decades-of-phone-survey-trends/",
+      "title": "What shifting to online polling means for our long-term phone survey trends",
+      "type": "research institute methods note",
+      "reporter_role": "Pew Research Center survey researchers",
+      "published": 2019,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant sections",
+      "access_limit": "Institution's own operational policy; no general estimate of correctly identifying breaks. Different sampling frames can also change the population reached.",
+      "evidence_chain": "S20261225T1110Z-C01",
+      "related_ids": [
+        "S20261225T1110Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S02",
+      "key": "url:https://www.pewresearch.org/short-reads/2015/05/14/where-web-surveys-produce-different-results-than-phone-interviews/",
+      "url": "https://www.pewresearch.org/short-reads/2015/05/14/where-web-surveys-produce-different-results-than-phone-interviews/",
+      "title": "Methods can matter: Where Web surveys produce different results than phone interviews",
+      "type": "research institute report",
+      "reporter_role": "Pew Research Center",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "indexed author report",
+      "access_limit": "Same transition research programme as 2019 account; selected report, no independent reanalysis or quantitative distribution retained.",
+      "evidence_chain": "S20261225T1110Z-C01",
+      "related_ids": [
+        "S20261225T1110Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S03",
+      "key": "url:https://www.norc.org/research/library/mode-sequencing-insights-from-the-general-social-survey.html",
+      "url": "https://www.norc.org/research/library/mode-sequencing-insights-from-the-general-social-survey.html",
+      "title": "Mode-Sequencing Insights from the General Social Survey",
+      "type": "methodological research brief",
+      "reporter_role": "NORC survey design researchers",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "full design and findings sections",
+      "access_limit": "About one fifth of web-first nonrespondents received in-person follow-up, unlike full web follow-up in the converse sequence. Assignment to sequence does not randomly assign final response mode.",
+      "evidence_chain": "S20261225T1110Z-C02",
+      "related_ids": [
+        "S20261225T1110Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S04",
+      "key": "url:https://gss.norc.org/get-documentation/methodological-reports.html",
+      "url": "https://gss.norc.org/get-documentation/methodological-reports.html",
+      "title": "General Social Survey methodological reports — MR 140 and MR 141",
+      "type": "research programme documentation",
+      "reporter_role": "NORC GSS methodology teams",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "report abstracts for MR 140 updated July 2026 and MR 141",
+      "access_limit": "Index includes report abstracts rather than reanalysis of complete data; MR140 extends same NORC sequence experiment and MR141 covers related, not identical item experiments. Conservatively grouped.",
+      "evidence_chain": "S20261225T1110Z-C02",
+      "related_ids": [
+        "S20261225T1110Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S05",
+      "key": "url:https://www.bls.gov/osmr/research-papers/1995/ec950090.htm",
+      "url": "https://www.bls.gov/osmr/research-papers/1995/ec950090.htm",
+      "title": "The CPS After the Redesign: Refocusing the Economic Lens",
+      "type": "government working paper",
+      "reporter_role": "Anne Polivka and Stephen Miller",
+      "published": 1995,
+      "accessed": "2026-12-25",
+      "scope_read": "official abstract",
+      "access_limit": "Official working paper abstract; adjustment assumptions not independently examined; null is not equivalence.",
+      "evidence_chain": "S20261225T1110Z-C03",
+      "related_ids": [
+        "S20261225T1110Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S06",
+      "key": "url:https://blsmon1.bls.gov/osmr/research-papers/1994/cp940050.htm",
+      "url": "https://blsmon1.bls.gov/osmr/research-papers/1994/cp940050.htm",
+      "title": "Effect of Design Differences Between the Parallel Survey and the New CPS",
+      "type": "government research paper",
+      "reporter_role": "BLS bridge research team",
+      "published": 1994,
+      "accessed": "2026-12-25",
+      "scope_read": "indexed author abstract",
+      "access_limit": "Interim analysis of same redesign, not independent evidence; later analysis uses additional phases and different adjustments.",
+      "evidence_chain": "S20261225T1110Z-C03",
+      "related_ids": [
+        "S20261225T1110Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S07",
+      "key": "url:https://www.bls.gov/bls/congressional-reports/report-to-the-appropriations-committees-on-modernizing-the-current-population-survey-april-2026.htm",
+      "url": "https://www.bls.gov/bls/congressional-reports/report-to-the-appropriations-committees-on-modernizing-the-current-population-survey-april-2026.htm",
+      "title": "Bureau of Labor Statistics Report to the Appropriations Committees on Modernizing the Current Population Survey, April 2026",
+      "type": "government report",
+      "reporter_role": "BLS and Census programme officials",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant status and redesign sections",
+      "access_limit": "Government's request and prospective plans as of April 2026; no independent confirmation of latest deployment, user demand estimate or ultimate performance.",
+      "evidence_chain": "S20261225T1110Z-C04",
+      "related_ids": [
+        "S20261225T1110Z-S05",
+        "S20261225T1110Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S08",
+      "key": "url:https://www.bls.gov/cps/constio198399.htm",
+      "url": "https://www.bls.gov/cps/constio198399.htm",
+      "title": "Historical CPS employment for 1983–99 on the 2002 Census industry and occupational classifications",
+      "type": "statistical agency technical note",
+      "reporter_role": "BLS labour statistics researchers",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "full methodology",
+      "access_limit": "Official method and estimates, not verified historical truth; coding error possible.",
+      "evidence_chain": "S20261225T1110Z-C05",
+      "related_ids": [
+        "S20261225T1110Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S09",
+      "key": "url:https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020/soc2020volume1structureanddescriptionsofunitgroups",
+      "url": "https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020/soc2020volume1structureanddescriptionsofunitgroups",
+      "title": "SOC 2020 Volume 1: structure and descriptions of unit groups",
+      "type": "official classification documentation",
+      "reporter_role": "ONS Classification Unit",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant sections on occupational trends and continuity",
+      "access_limit": "The old codes in the comparison were refined by experts; retrospective conversions outside the calibration period may mislead. The stable-index method's broader deployment and outcomes not established by this passage.",
+      "evidence_chain": "S20261225T1110Z-C06",
+      "related_ids": [
+        "S20261225T1110Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1110Z-S10",
+      "key": "doi:10.18148/srm/2021.v15i1.7725",
+      "url": "https://doi.org/10.18148/srm/2021.v15i1.7725",
+      "title": "How to Reconstruct a Trend when Survey Questions Have Changed Over Time: Methods for Scale Homogenization Applied to the Case of Life Satisfaction in Japan 1958-2007",
+      "type": "journal article",
+      "reporter_role": "Tineke de Jonge, Ayako Kamesaka and Ruut Veenhoven",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "full author manuscript, sections on competing transformations and discussion; official DOI verified",
+      "access_limit": "Author-recommended reconstruction using a reference distribution; unknown historical subjective interpretation, no independent reanalysis here. Alternative transforms produce different conclusions.",
+      "evidence_chain": "S20261225T1110Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1110Z-S11",
+      "key": "url:https://www.surveypractice.org/article/3069-comparability-of-measurement-in-public-opinion-polls",
+      "url": "https://www.surveypractice.org/article/3069-comparability-of-measurement-in-public-opinion-polls",
+      "title": "Comparability of Measurement in Public Opinion Polls",
+      "type": "survey methods article",
+      "reporter_role": "survey methodology authors",
+      "published": 2011,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant discussion",
+      "access_limit": "Conceptual criticism illustrated with historical cases; no estimated overall incidence of semantic change.",
+      "evidence_chain": "S20261225T1110Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1110Z-S12",
+      "key": "doi:10.1007/s10661-018-6900-3",
+      "url": "https://doi.org/10.1007/s10661-018-6900-3",
+      "title": "Statistical models for evaluating suspected artefacts in long-term environmental monitoring data",
+      "type": "journal article",
+      "reporter_role": "environmental monitoring statisticians",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "full relevant simulation and case-study discussion",
+      "access_limit": "Results specific to the modeled time series and simulation assumptions; no universal overlap length. Laboratory practice data absent in real case.",
+      "evidence_chain": "S20261225T1110Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1110Z-S13",
+      "key": "doi:10.1007/s10661-022-10348-6",
+      "url": "https://doi.org/10.1007/s10661-022-10348-6",
+      "title": "Eight things you should never do in a monitoring program: an Australian perspective",
+      "type": "journal article",
+      "reporter_role": "Australian ecology monitoring researchers",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "indexed author text; publisher open unsuccessful",
+      "access_limit": "Methodological perspective, not empirical comparative estimate; full page not accessed.",
+      "evidence_chain": "S20261225T1110Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1110Z-S14",
+      "key": "doi:10.1002/joc.8406",
+      "url": "https://doi.org/10.1002/joc.8406",
+      "title": "Climatological reference stations: Definitions and requirements",
+      "type": "journal article",
+      "reporter_role": "climate metrology researchers",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "indexed article text",
+      "access_limit": "Technical requirements and recommendations; scope read limited, no measured benefit retained.",
+      "evidence_chain": "S20261225T1110Z-C11",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1110Z-S15",
+      "key": "doi:10.1177/00491241211043140",
+      "url": "https://doi.org/10.1177/00491241211043140",
+      "title": "Updating a Time-Series of Survey Questions: The Case of Abortion Attitudes in the General Social Survey",
+      "type": "journal article",
+      "reporter_role": "Sarah Cowan, Michael Hout and Stuart Perrett",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "publisher abstract and public NORC author manuscript, design and results sections",
+      "access_limit": "Selected expert panel and authors' reported findings; no independent reproduction, no claim about individual participants or current policy. Additional items do not retroactively produce earlier measurements.",
+      "evidence_chain": "S20261225T1110Z-C12",
+      "related_ids": [
+        "S20261225T1110Z-S03",
+        "S20261225T1110Z-S04"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1110Z-O01",
+      "source_id": "S20261225T1110Z-S01",
+      "locator": "full relevant sections",
+      "evidence_kind": "reported finding",
+      "observation": "Randomized phone/web assessments revealed mode differences for some items but not others; one 2017 approval item was 48% in both modes. The Center distinguishes restarting a series, marking the mode transition on a continuing graph, and continuing where comparable. It also distinguishes real change, interviewing mode, sample and implementation.",
+      "interpretation": "Continuity can be a judgment at question level rather than one automatic policy for all variables.",
+      "limits": "Institution's own operational policy; no general estimate of correctly identifying breaks. Different sampling frames can also change the population reached.",
+      "context": "Public opinion survey research",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey research"
+      ],
+      "activities": [
+        "transitioning instruments",
+        "trend reporting"
+      ],
+      "methods": [
+        "randomized mode experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "mode-sensitive questions",
+        "discontinuity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O02",
+      "source_id": "S20261225T1110Z-S02",
+      "locator": "indexed author report",
+      "evidence_kind": "reported finding",
+      "observation": "Two randomly selected groups of the American Trends Panel answered the same 60 questions via interviewer-led phone or self-administered web. The institute reports differences occurred fairly often but usually were small, with item-specific patterns.",
+      "interpretation": "A changed data collection channel does not automatically imply a greatly changed measurement.",
+      "limits": "Same transition research programme as 2019 account; selected report, no independent reanalysis or quantitative distribution retained.",
+      "context": "Survey methods",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experiment"
+      ],
+      "activities": [
+        "testing mode effects"
+      ],
+      "methods": [
+        "randomized comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "item dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O03",
+      "source_id": "S20261225T1110Z-S03",
+      "locator": "full design and findings sections",
+      "evidence_kind": "reported finding",
+      "observation": "After remote collection in 2021, 2022 cases were randomly invited to begin in person or on the web with subsequent mode options. Both sequences achieved about 50% weighted response, with 1,540 and 2,004 completes respectively. Author comparisons report similar weighted sample composition and survey results across full sequences, but differences in early costs and follow-up.",
+      "interpretation": "An improved collection workflow need not destroy continuity; the whole recruitment sequence is the comparison unit.",
+      "limits": "About one fifth of web-first nonrespondents received in-person follow-up, unlike full web follow-up in the converse sequence. Assignment to sequence does not randomly assign final response mode.",
+      "context": "National recurring survey",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methodology"
+      ],
+      "activities": [
+        "redesign",
+        "nonresponse follow-up"
+      ],
+      "methods": [
+        "randomized sequence experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "cost vs continuity",
+        "response rates"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1110Z-O04",
+      "source_id": "S20261225T1110Z-S04",
+      "locator": "report abstracts for MR 140 updated July 2026 and MR 141",
+      "evidence_kind": "reported finding",
+      "observation": "MR140 reports broadly comparable two-mode sequence results across 2022/2024, while web-first cost less per completed interview and in-person-first's web follow-up improved response with fewer sampling complications. MR141 reports few differences from grids but adding formerly volunteered options to visible web lists increased those answers for nearly every item. The team recommends caution combining the latter variables.",
+      "interpretation": "Changing mode may leave some structures intact and alter other question meanings or affordances, requiring separate assessment.",
+      "limits": "Index includes report abstracts rather than reanalysis of complete data; MR140 extends same NORC sequence experiment and MR141 covers related, not identical item experiments. Conservatively grouped.",
+      "context": "National social indicators",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological experiments"
+      ],
+      "activities": [
+        "revising questionnaires",
+        "data documentation"
+      ],
+      "methods": [
+        "item experiment",
+        "randomized sequence"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "hidden response categories",
+        "different comparability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O05",
+      "source_id": "S20261225T1110Z-S05",
+      "locator": "official abstract",
+      "evidence_kind": "reported finding",
+      "observation": "The redesigned 1994 labour survey was assessed with two phases of overlapping data collection using new and old questionnaires. The authors' final adjusted comparison did not identify a statistically significant effect on overall unemployment, but found changes in reasons, duration, occupation and part-time estimates.",
+      "interpretation": "Even an apparently stable headline can conceal changed submeasure estimates.",
+      "limits": "Official working paper abstract; adjustment assumptions not independently examined; null is not equivalence.",
+      "context": "Official labour statistics",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "survey methods"
+      ],
+      "activities": [
+        "bridge survey",
+        "estimating adjustment"
+      ],
+      "methods": [
+        "parallel collection",
+        "generalized least squares"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "submeasure differences"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O06",
+      "source_id": "S20261225T1110Z-S06",
+      "locator": "indexed author abstract",
+      "evidence_kind": "reported finding",
+      "observation": "The parallel survey ran July 1992–December 1993, but differed from eventual production in population controls, post-stratification and share of interviews at central telephone facilities. The interim report explicitly does not claim a complete estimate of redesign effect.",
+      "interpretation": "Parallel studies may not mimic production even when they use identical questionnaire versions.",
+      "limits": "Interim analysis of same redesign, not independent evidence; later analysis uses additional phases and different adjustments.",
+      "context": "Official labour statistics",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "measurement research"
+      ],
+      "activities": [
+        "bridge design",
+        "estimating effects"
+      ],
+      "methods": [
+        "parallel survey",
+        "design comparisons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "bridge mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O07",
+      "source_id": "S20261225T1110Z-S07",
+      "locator": "full relevant status and redesign sections",
+      "evidence_kind": "reported experience",
+      "observation": "The agency reports the sample of 60,000 eligible households unchanged since 1981 despite 61% growth in represented population and lower participation; precision and speed of detecting changes have deteriorated. An internet self-response instrument is in development; needed field testing had not been completed as of the report. It cites the 1994 redesign's 18-month, 12,000-household bridge as rationale for a new parallel survey.",
+      "interpretation": "Doing nothing to an old method can itself undermine comparability and access. Replacing it entails organizational and funding demands.",
+      "limits": "Government's request and prospective plans as of April 2026; no independent confirmation of latest deployment, user demand estimate or ultimate performance.",
+      "context": "Official statistical infrastructure",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method modernization"
+      ],
+      "activities": [
+        "resource planning",
+        "testing",
+        "redesign"
+      ],
+      "methods": [
+        "field tests",
+        "parallel survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "declining response",
+        "unfunded field testing"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O08",
+      "source_id": "S20261225T1110Z-S08",
+      "locator": "full methodology",
+      "evidence_kind": "reported finding",
+      "observation": "For 1983–99 records only the old classification was coded; BLS uses dual-coded 2000–02 data to reconstruct historical estimates with conversion factors. In one example, 92% of old construction employment maps to the new construction category. Officials explicitly note that earlier distributions could differ and totals may not match the official composited estimates.",
+      "interpretation": "A conversion from aggregate categories based on a later period cannot recreate all earlier individual assignments.",
+      "limits": "Official method and estimates, not verified historical truth; coding error possible.",
+      "context": "Occupational statistics",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical data reconstruction"
+      ],
+      "activities": [
+        "classification revision",
+        "harmonization"
+      ],
+      "methods": [
+        "dual coding",
+        "conversion factors"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unrecoverable detail",
+        "nonstationary mapping"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O09",
+      "source_id": "S20261225T1110Z-S09",
+      "locator": "full relevant sections on occupational trends and continuity",
+      "evidence_kind": "reported finding",
+      "observation": "Expert coders classified 11 quarters of labour survey records using both 2010 and 2020 classifications; ONS reports about two percentage points more employed males in professional group under the new definitions, with similar directional shifts for women. It compares retrospective dual coding, continuous dual coding, and stable index identifiers referring to versioned classifications; prolonged parallel publication may delay adoption.",
+      "interpretation": "A permanent identifier could preserve the ability to reclassify without treating category boundaries as unchanging.",
+      "limits": "The old codes in the comparison were refined by experts; retrospective conversions outside the calibration period may mislead. The stable-index method's broader deployment and outcomes not established by this passage.",
+      "context": "Occupational classification research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "statistical standards"
+      ],
+      "activities": [
+        "classification redesign",
+        "dual coding"
+      ],
+      "methods": [
+        "occupational analysis",
+        "index mapping"
+      ],
+      "frameworks_or_combinations": [
+        "SOC"
+      ],
+      "tools": [],
+      "signals": [
+        "changing qualifications",
+        "legacy adoption"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O10",
+      "source_id": "S20261225T1110Z-S10",
+      "locator": "full author manuscript, sections on competing transformations and discussion; official DOI verified",
+      "evidence_kind": "reported finding",
+      "observation": "Japan's recurring life-satisfaction survey changed questions and scales several times, including labels and a change of topic framing. Three prior reconstructions differed. Authors report that a reference-distribution technique produces a near-flat overall reconstructed 1958–2007 trend, but discusses assumptions about response meaning and seed distributions.",
+      "interpretation": "A harmonized series may be one of several plausible reconstructions rather than the uniquely recovered trend.",
+      "limits": "Author-recommended reconstruction using a reference distribution; unknown historical subjective interpretation, no independent reanalysis here. Alternative transforms produce different conclusions.",
+      "context": "Subjective wellbeing surveys",
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary analysis"
+      ],
+      "activities": [
+        "reconstructing trends",
+        "harmonizing scales"
+      ],
+      "methods": [
+        "comparison of reconstruction approaches"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "different conclusions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O11",
+      "source_id": "S20261225T1110Z-S11",
+      "locator": "full relevant discussion",
+      "evidence_kind": "proposed explanation",
+      "observation": "The authors argue identical wording in the same position can still refer to different ideas for respondents as historical conditions change. They discuss vague concepts in public opinion surveys and the problem of disentangling changing meanings from changing beliefs.",
+      "interpretation": "An unchanged question is not an immutable measuring instrument in social research.",
+      "limits": "Conceptual criticism illustrated with historical cases; no estimated overall incidence of semantic change.",
+      "context": "Public opinion methodology",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological reflection"
+      ],
+      "activities": [
+        "question revision",
+        "interpretation"
+      ],
+      "methods": [
+        "conceptual analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "semantic drift"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1110Z-O12",
+      "source_id": "S20261225T1110Z-S12",
+      "locator": "full relevant simulation and case-study discussion",
+      "evidence_kind": "reported finding",
+      "observation": "Authors use simulation and Swedish water-monitoring examples. In one simulation of a true 7.3% decline with no level shift, adjustment without overlap could miss by up to four percentage points; with 40 overlapping observations most estimates were much closer, though wrong linear trend fits remained possible. At a laboratory change lacking detailed practices they could not attribute suspected shifts to lab versus other changes.",
+      "interpretation": "An apparently better instrument can cause a continuity loss not fully repairable after the fact.",
+      "limits": "Results specific to the modeled time series and simulation assumptions; no universal overlap length. Laboratory practice data absent in real case.",
+      "context": "Long-term environmental monitoring",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method validation",
+        "simulation"
+      ],
+      "activities": [
+        "instrument transition",
+        "trend correction"
+      ],
+      "methods": [
+        "parallel observation",
+        "mixed additive models"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "overlap matters",
+        "uncertain retrospective correction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O13",
+      "source_id": "S20261225T1110Z-S13",
+      "locator": "indexed author text; publisher open unsuccessful",
+      "evidence_kind": "suggested solution",
+      "observation": "Monitoring authors caution against changing methods mid-series without calibration. They also recognize real reasons to change, including decreasing detectability, more accurate methods, staffing and cost, and discuss overlapping old/new observations.",
+      "interpretation": "Preserving an unfit instrument is not the goal; the trade-off depends on the evolving phenomenon and research purpose.",
+      "limits": "Methodological perspective, not empirical comparative estimate; full page not accessed.",
+      "context": "Biodiversity monitoring",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "monitoring design"
+      ],
+      "activities": [
+        "calibration",
+        "selecting methods"
+      ],
+      "methods": [
+        "parallel sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "declining detectability",
+        "cost-value tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O14",
+      "source_id": "S20261225T1110Z-S14",
+      "locator": "indexed article text",
+      "evidence_kind": "suggested solution",
+      "observation": "Authors distinguish traceable calibration from environmental influence on readings after instrument changes. They recommend overlap covering representative ranges of observed climate conditions so changes in influence quantities can be understood.",
+      "interpretation": "Two calibrated instruments can still differ in actual environments; calibration documentation does not alone establish continuity.",
+      "limits": "Technical requirements and recommendations; scope read limited, no measured benefit retained.",
+      "context": "Climate observation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "metrological methodology"
+      ],
+      "activities": [
+        "instrument replacement",
+        "maintaining reference stations"
+      ],
+      "methods": [
+        "parallel observations",
+        "measurement traceability"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "environmental influence",
+        "traceability limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1110Z-O15",
+      "source_id": "S20261225T1110Z-S15",
+      "locator": "publisher abstract and public NORC author manuscript, design and results sections",
+      "evidence_kind": "reported finding",
+      "observation": "Conventional items from 1965 continued to form a reliable legal-attitudes scale, but newer dimensions were not captured. The investigators commissioned memos from nine selected domain experts, coded themes, reviewed previous instruments, consulted five question-design experts, piloted and included new items alongside old ones in 2018. They report additional variation that the existing scale missed; respondent fatigue restricts expansion.",
+      "interpretation": "An old item can be useful and reliable yet incomplete in relation to a broadened research question. Expert and participant-facing work can help add measures without simply erasing the older ones.",
+      "limits": "Selected expert panel and authors' reported findings; no independent reproduction, no claim about individual participants or current policy. Additional items do not retroactively produce earlier measurements.",
+      "context": "Recurring social attitudes survey",
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "survey research",
+        "mixed-methods question development"
+      ],
+      "research_types": [
+        "question discovery",
+        "instrument revision"
+      ],
+      "activities": [
+        "thematic coding",
+        "expert consultation",
+        "pilot"
+      ],
+      "methods": [],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "content validity",
+        "new dimensions",
+        "respondent burden"
+      ],
+      "signals": null,
+      "technology_maturity": "mixed"
+    }
+  ],
+  "next_gap": "Return to venue-first or clearly different inquiry rather than another technical comparison; look for values and motivations of inquiry or play and the unanticipated discovery of a problem. Check latest thematic note and past inventory."
+}
