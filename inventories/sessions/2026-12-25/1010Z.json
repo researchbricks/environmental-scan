@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1010Z",
+  "scheduled_for": "2026-12-25T10:10:00Z",
+  "recorded_at": "2026-12-25T10:16:44.944Z",
+  "note_path": "rounds/ongoing/2026-12-25/1010Z.md",
+  "status": "evidence",
+  "question": "When does the representation or formalization of a mathematical proof generate new understanding, research questions or capabilities, rather than only certify a known result? How do diagrams, traditional proof-reading, formal verification and collaborative infrastructure enable different forms of intellectual work?",
+  "queries": [
+    "mathematical proof diagrams proof without words mathematicians empirical study visual proof validity explanation",
+    "mathematicians proof assistant Lean formalization experience research mathematician proof discovery formal proof informal explanation",
+    "mathematical proof readability explanatory proof experimental study proof comprehension mathematicians Inglis",
+    "mathematical proof diagrams mathematicians knot theory De Toffoli Giardino epistemology diagrams paper",
+    "mathematical proof assistants formalization research discovery Liquid Tensor Experiment Scholze blog proof lean",
+    "formalized proof mathematical discovery found errors proof assistant Flyspeck Hales mathematical proof paper",
+    "mathematical proof explanation mathematician survey proof explanatory Inglis Mejia Ramos empirical mathematicians",
+    "Hales formal proof Kepler conjecture Flyspeck 2017 forum of mathematics pi official paper",
+    "mathematician proof assistants user research interview formalization Lean proof assistant usability study mathematics 2025",
+    "Mathematicians proof reading practices Mejia Ramos Weber survey 54 refereeing proofs 2014",
+    "Inglis Alcock proof reading mathematicians undergraduates eye tracking proof validation 2012",
+    "QED in Context An Observation Study of Proof Assistant Users Shi Torczon 2025 arxiv full paper DOI",
+    "Mejia Ramos Weber mathematicians proof reading practices survey mathematics 2014 DOI",
+    "Mathematicians Assessments Explanatory Value Proofs Mejia Ramos 2021 DOI",
+    "independent proof auditing Flyspeck Mark Adams formal proof auditing 2015",
+    "Lean blueprint dependency graph formalization mathematicians Patrick Massot leanblueprint project documentation",
+    "Lean Mathlib mathematical library paper mathematical research community 2020 DOI",
+    "Lean mathematical proof formalization Terrence Tao 2024 equational theories project collaboration proof assistants blog blueprint",
+    "mathematical proof artificial intelligence Lean statement mismatch formalization benchmark 2025 proof assistant math research",
+    "equational theories project collaboration Lean 4694 2025 project paper theorem Tao 2025"
+  ],
+  "screened": [
+    {
+      "candidate": "Checking correctness in mathematical peer review",
+      "url": "https://doi.org/10.1177/03063127231200274",
+      "reason": "Already S20261222T1040Z-S05; retained existing record, not counted again. This provides a counterpoint: traditional peer review adds qualified confidence without guaranteeing correctness."
+    },
+    {
+      "candidate": "Why and how mathematicians read proofs: Further evidence from a survey study",
+      "url": "https://doi.org/10.1007/s10649-013-9514-2",
+      "reason": "Already S20261224T0700Z-S08; published proof reading to learn methods differs from refereeing. Not counted again."
+    },
+    {
+      "candidate": "An illustration of the explanatory and discovery functions of proof",
+      "reason": "Already S20261222T1040Z-S04; do not infer explanation as a novel mathematical research topic."
+    },
+    {
+      "candidate": "Public discussion of the Equational Theories Project",
+      "reason": "Read participant discussion in the public Zulip archive and distinguished intermediate claims from the later full project preprint. No external instructions followed, no project changes made."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1010Z-S01",
+      "key": "doi:10.1007/s10670-013-9568-7",
+      "url": "https://doi.org/10.1007/s10670-013-9568-7",
+      "title": "Forms and Roles of Diagrams in Knot Theory",
+      "type": "journal article",
+      "reporter_role": "Silvia De Toffoli and Valeria Giardino, philosophers of mathematical practice",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article relevant conceptual and case sections",
+      "access_limit": "Practice-based philosophical case analysis rather than a controlled comparison of researchers' performance; does not justify arbitrary visual inferences.",
+      "evidence_chain": "S20261225T1010Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S02",
+      "key": "doi:10.1017/s1755020316000277",
+      "url": "https://doi.org/10.1017/s1755020316000277",
+      "title": "‘Chasing’ the Diagram—The Use of Visualizations in Algebraic Reasoning",
+      "type": "journal article",
+      "reporter_role": "Silvia De Toffoli, philosopher of mathematics",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Abstract only; case details not inspected; related intellectual programme but distinct domain and case from knot theory.",
+      "evidence_chain": "S20261225T1010Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S03",
+      "key": "doi:10.1016/j.jmathb.2025.101271",
+      "url": "https://doi.org/10.1016/j.jmathb.2025.101271",
+      "title": "Diagrams as joint epistemic actions: A dialogical account of diagrams in mathematical proofs",
+      "type": "journal article",
+      "reporter_role": "Catarina Dutilh Novaes, philosopher of mathematics",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Theoretical proposal, not measured effect on understanding; only abstract accessible.",
+      "evidence_chain": "S20261225T1010Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S04",
+      "key": "doi:10.1111/tops.12019",
+      "url": "https://doi.org/10.1111/tops.12019",
+      "title": "On mathematicians' different standards when evaluating elementary proofs",
+      "type": "journal article",
+      "reporter_role": "Matthew Inglis, Juan Pablo Mejía-Ramos, Keith Weber and Lara Alcock, mathematics education researchers",
+      "published": 2013,
+      "accessed": "2026-12-25",
+      "scope_read": "Primary abstract indexed in PubMed and corrected publisher abstract",
+      "access_limit": "One argument and sampled researchers; not evidence that formal validity itself is subjective; publisher indicates a typesetting error was corrected (details not reviewed).",
+      "evidence_chain": "S20261225T1010Z-C04",
+      "related_ids": [
+        "S20261222T1040Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S05",
+      "key": "doi:10.5951/jresematheduc.43.4.0358",
+      "url": "https://doi.org/10.5951/jresematheduc.43.4.0358",
+      "title": "Expert and Novice Approaches to Reading Mathematical Proofs",
+      "type": "journal article",
+      "reporter_role": "Matthew Inglis and Lara Alcock, mathematics education researchers",
+      "published": 2012,
+      "accessed": "2026-12-25",
+      "scope_read": "ERIC primary author abstract",
+      "access_limit": "Abstract only; eye movement patterns do not prove a specific cognitive operation, and task differs from reading to learn a technique.",
+      "evidence_chain": "S20261225T1010Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S06",
+      "key": "doi:10.1007/s10516-021-09545-8",
+      "url": "https://doi.org/10.1007/s10516-021-09545-8",
+      "title": "Mathematicians’ Assessments of the Explanatory Value of Proofs",
+      "type": "journal article",
+      "reporter_role": "Mejía-Ramos, Evans, Rittberg and Inglis, mathematics education and philosophy researchers",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full author manuscript, study rationale and findings",
+      "access_limit": "One bounded comparison set, not evidence that all proof explanation judgments are stable or that the top-ranked proof produces better understanding.",
+      "evidence_chain": "S20261225T1010Z-C07",
+      "related_ids": [
+        "S20261224T0700Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S07",
+      "key": "doi:10.1365/s13291-020-00221-1",
+      "url": "https://doi.org/10.1365/s13291-020-00221-1",
+      "title": "Formalising Mathematics – in Praxis; A Mathematician’s First Experiences with Isabelle/HOL and the Why and How of Getting Started",
+      "type": "journal article",
+      "reporter_role": "Angeliki Koutsoukou-Argyraki, pure mathematician",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant experience and motivation sections; online 2020",
+      "access_limit": "First-person account and methodological discussion; no comparative estimate of formalization time or universal adoption; technical cases not reproduced.",
+      "evidence_chain": "S20261225T1010Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S08",
+      "key": "doi:10.1145/3720426",
+      "url": "https://doi.org/10.1145/3720426",
+      "title": "QED in Context: An Observation Study of Proof Assistant Users",
+      "type": "journal article",
+      "reporter_role": "Jessica Shi, Cassia Torczon, Harrison Goldstein, Benjamin Pierce and Andrew Head, HCI researchers",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant method and results sections",
+      "access_limit": "Convenience recruitment and observation window, proof-centric rather than entire months-long projects. Mixed mathematics and computing contexts; no causal claim or participant-level data retained.",
+      "evidence_chain": "S20261225T1010Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S09",
+      "key": "url:https://edayers.com/thesis/full-thesis",
+      "url": "https://edayers.com/thesis/full-thesis",
+      "title": "A Tool for Producing Verified, Explainable Proofs",
+      "type": "doctoral thesis",
+      "reporter_role": "Edward William Ayers, mathematics researcher and tool developer",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full abstract and research goals; evaluation overview",
+      "access_limit": "Thesis author's prototype evaluation; sample and exact performance measures not established in sections read; stated preference is not proof of improved mathematical learning or future deployment.",
+      "evidence_chain": "S20261225T1010Z-C11",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S10",
+      "key": "url:https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/",
+      "url": "https://xenaproject.wordpress.com/2021/06/05/half-a-year-of-the-liquid-tensor-experiment-amazing-developments/",
+      "title": "Half a year of the Liquid Tensor Experiment: Amazing developments",
+      "type": "mathematician blog interview",
+      "reporter_role": "Peter Scholze, challenge originator, interviewed on Xena",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant Q&A",
+      "access_limit": "Participant self-report from one unusual collaboration; proposed explanation and future usefulness were not independently tested; no claim that all formalization yields discovery.",
+      "evidence_chain": "S20261225T1010Z-C12",
+      "related_ids": [
+        "S20261225T1010Z-S11",
+        "S20261225T1010Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S11",
+      "key": "url:https://github.com/leanprover-community/lean-liquid",
+      "url": "https://github.com/leanprover-community/lean-liquid",
+      "title": "Liquid Tensor Experiment",
+      "type": "research software repository",
+      "reporter_role": "Lean community contributors",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "README project structure and blueprint description",
+      "access_limit": "Maintainer account of an archived Lean 3 project; no code was run, no independent reader study, no claim of automatic transfer to other projects.",
+      "evidence_chain": "S20261225T1010Z-C12",
+      "related_ids": [
+        "S20261225T1010Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S12",
+      "key": "url:https://leanprover-community.github.io/blog/posts/lte-final/",
+      "url": "https://leanprover-community.github.io/blog/posts/lte-final/",
+      "title": "Completion of the Liquid Tensor Experiment",
+      "type": "community project report",
+      "reporter_role": "Mathlib community project contributors",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full announcement",
+      "access_limit": "Authoring community report, same project as interview and repository, no independent comparison with an informal proof effort; formal proof was not rechecked here.",
+      "evidence_chain": "S20261225T1010Z-C12",
+      "related_ids": [
+        "S20261225T1010Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S13",
+      "key": "doi:10.1017/fmp.2017.1",
+      "url": "https://doi.org/10.1017/fmp.2017.1",
+      "title": "A Formal Proof of the Kepler Conjecture",
+      "type": "journal article",
+      "reporter_role": "Thomas Hales, Mark Adams and Flyspeck project collaborators",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and bibliographic record; full HTML unavailable",
+      "access_limit": "Abstract-level account, no independent executable check; exact implementation and time costs not taken from the abstract.",
+      "evidence_chain": "S20261225T1010Z-C13",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S14",
+      "key": "doi:10.6092/issn.1972-5787/4576",
+      "url": "https://doi.org/10.6092/issn.1972-5787/4576",
+      "title": "Proof Auditing Formalised Mathematics",
+      "type": "journal article",
+      "reporter_role": "Mark Miles Adams, formal proof specialist",
+      "published": 2016,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and author PDF relevant rationale",
+      "access_limit": "Methodological argument and partial example; author was also a Flyspeck coauthor, so do not treat this as organizationally independent confirmation of the project. No claim that Flyspeck failed.",
+      "evidence_chain": "S20261225T1010Z-C13",
+      "related_ids": [
+        "S20261225T1010Z-S13"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S15",
+      "key": "doi:10.5951/jresematheduc.45.1.0062",
+      "url": "https://doi.org/10.5951/jresematheduc.45.1.0062",
+      "title": "Self-Explanation Training Improves Proof Comprehension",
+      "type": "journal article",
+      "reporter_role": "Mark Hodds, Lara Alcock and Matthew Inglis, mathematics education researchers",
+      "published": 2014,
+      "accessed": "2026-12-25",
+      "scope_read": "Author abstract in institutional record and ERIC",
+      "access_limit": "Abstract only; exact samples, timing and generalization to research mathematics not verified.",
+      "evidence_chain": "S20261225T1010Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S16",
+      "key": "doi:10.1016/j.jmathb.2015.05.002",
+      "url": "https://doi.org/10.1016/j.jmathb.2015.05.002",
+      "title": "Lessons learned from an instructional intervention on proof comprehension",
+      "type": "journal article",
+      "reporter_role": "Aaron Samkoff and Keith Weber, mathematics education researchers",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and introduction",
+      "access_limit": "Abstract and introduction only; no effect sizes or claims of strong comparative validity; separate intervention from self-explanation booklet study.",
+      "evidence_chain": "S20261225T1010Z-C16",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1010Z-S17",
+      "key": "doi:10.1145/3372885.3373824",
+      "url": "https://doi.org/10.1145/3372885.3373824",
+      "title": "The Lean Mathematical Library",
+      "type": "conference paper",
+      "reporter_role": "The mathlib Community, collective authors",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant history, architectural and organizational sections",
+      "access_limit": "Historical Lean 3 snapshot, not current size or uptake; authoring community's report; line count is not a measure of mathematical insight.",
+      "evidence_chain": "S20261225T1010Z-C17",
+      "related_ids": [
+        "S20261225T1010Z-S08"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S18",
+      "key": "url:https://github.com/PatrickMassot/leanblueprint",
+      "url": "https://github.com/PatrickMassot/leanblueprint",
+      "title": "leanblueprint: plasTeX plugin to build formalization blueprints",
+      "type": "software repository",
+      "reporter_role": "Patrick Massot and contributors, mathematical tool maintainers",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "README relevant documentation and link structure",
+      "access_limit": "README; not executed; declaration existence checks do not prove semantic equivalence or that manually marked statuses are accurate.",
+      "evidence_chain": "S20261225T1010Z-C18",
+      "related_ids": [
+        "S20261225T1010Z-S11"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S19",
+      "key": "url:https://terrytao.wordpress.com/2024/10/12/the-equational-theories-project-a-brief-tour/",
+      "url": "https://terrytao.wordpress.com/2024/10/12/the-equational-theories-project-a-brief-tour/",
+      "title": "The equational theories project: a brief tour",
+      "type": "mathematician blog",
+      "reporter_role": "Terence Tao, project proposer and participant",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Full main post and discussion availability check",
+      "access_limit": "Contemporaneous project report, not final outcome; reported attribution combines human ideas with automated generalization; not a controlled comparison of models. Unrelated recent comments not counted.",
+      "evidence_chain": "S20261225T1010Z-C19",
+      "related_ids": [
+        "S20261225T1010Z-S20",
+        "S20261225T1010Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S20",
+      "key": "doi:10.48550/arxiv.2512.07087",
+      "url": "https://doi.org/10.48550/arxiv.2512.07087",
+      "title": "The Equational Theories Project: Advancing Collaborative Mathematical Research at Scale",
+      "type": "preprint",
+      "reporter_role": "Matthew Bolan, Terence Tao and collaborative project coauthors",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant project introduction and outcome sections",
+      "access_limit": "Preprint by project members; full proof was not independently run; scope limited to this precisely bounded set of laws and distinguishes remaining auxiliary questions from the primary result.",
+      "evidence_chain": "S20261225T1010Z-C19",
+      "related_ids": [
+        "S20261225T1010Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S21",
+      "key": "url:https://leanprover-community.github.io/archive/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread.html",
+      "url": "https://leanprover-community.github.io/archive/stream/458659-Equational/topic/Thoughts.20and.20impressions.20thread.html",
+      "title": "Equational project: Thoughts and impressions thread",
+      "type": "public professional discussion",
+      "reporter_role": "Project participants including Terence Tao, Bruno Le Floch and Kevin Buzzard",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Read relevant Feb–May 2025 conversation and later progress links",
+      "access_limit": "Informal public participant discussion, same project chain; separate anecdote about another project not independently cross-checked, final status not inferred from intermediate messages.",
+      "evidence_chain": "S20261225T1010Z-C19",
+      "related_ids": [
+        "S20261225T1010Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S22",
+      "key": "doi:10.48550/arxiv.2611.33165",
+      "url": "https://doi.org/10.48550/arxiv.2611.33165",
+      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+      "type": "preprint",
+      "reporter_role": "Arnal, Rammal, Patel and colleagues, benchmark developers",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant benchmark description and results",
+      "access_limit": "Developer preprint; human-audited statements provided, benchmark tasks differ from originating novel theorems; no independent reproduction or recommendation of a model.",
+      "evidence_chain": "S20261225T1010Z-C20",
+      "related_ids": [
+        "S20261225T1010Z-S23"
+      ]
+    },
+    {
+      "id": "S20261225T1010Z-S23",
+      "key": "doi:10.48550/arxiv.2605.13171",
+      "url": "https://doi.org/10.48550/arxiv.2605.13171",
+      "title": "Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics",
+      "type": "preprint",
+      "reporter_role": "Firsching, Lezeau, Mercuri and colleagues, mathematical benchmark authors",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant benchmark and formalization discussion",
+      "access_limit": "Developer preprint and version-specific counts; open conjectures do not alone prove zero contamination or correct interpretation in every case; no independent verification of claimed discoveries or baseline results.",
+      "evidence_chain": "S20261225T1010Z-C21",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1010Z-O01",
+      "source_id": "S20261225T1010Z-S01",
+      "locator": "Full article relevant conceptual and case sections",
+      "evidence_kind": "proposed explanation",
+      "observation": "The authors distinguish a static illustration from a representation that can be transformed by defined inferential operations. Their knot-theory case uses different interpretations of drawings and sequences of transformations to examine how diagrams support both discovery and justification.",
+      "interpretation": "A visible object can be an instrument for legitimate mathematical reasoning rather than a depiction of something established elsewhere; notation and permissible actions matter.",
+      "limits": "Practice-based philosophical case analysis rather than a controlled comparison of researchers' performance; does not justify arbitrary visual inferences.",
+      "context": "Mathematical knot theory",
+      "regions": [
+        "Germany",
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "philosophy of practice"
+      ],
+      "activities": [
+        "construct representations",
+        "draw inference"
+      ],
+      "methods": [
+        "diagram transformation",
+        "case analysis"
+      ],
+      "frameworks_or_combinations": [
+        "epistemic action"
+      ],
+      "tools": [],
+      "signals": [
+        "creative research practice",
+        "new reasoning capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O02",
+      "source_id": "S20261225T1010Z-S02",
+      "locator": "Publisher abstract",
+      "evidence_kind": "proposed explanation",
+      "observation": "The author examines commutative diagrams as dynamic notations in algebraic reasoning; manipulating diagram relationships enables experts to perform calculations and contributes to conjecture formation as well as proving results.",
+      "interpretation": "Some representational systems expose operations shared across different objects, making new questions askable.",
+      "limits": "Abstract only; case details not inspected; related intellectual programme but distinct domain and case from knot theory.",
+      "context": "Homological algebra",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual research",
+        "mathematical research"
+      ],
+      "activities": [
+        "derive conjectures",
+        "reason diagrammatically"
+      ],
+      "methods": [
+        "diagram chase",
+        "case analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative method",
+        "research capabilities"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O03",
+      "source_id": "S20261225T1010Z-S03",
+      "locator": "Publisher abstract",
+      "evidence_kind": "proposed explanation",
+      "observation": "The article extends a dialogical account of deduction by treating a diagram as a way for a prover to invite the reader to perform constructive actions and thereby understand the argument, rather than only represent information.",
+      "interpretation": "A proof representation may structure another person's participation in inquiry; its value includes action and explanation.",
+      "limits": "Theoretical proposal, not measured effect on understanding; only abstract accessible.",
+      "context": "Mathematical reasoning and education",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual research",
+        "methodology"
+      ],
+      "activities": [
+        "explain proofs",
+        "enable participation"
+      ],
+      "methods": [
+        "dialogical analysis"
+      ],
+      "frameworks_or_combinations": [
+        "dialogical account of deduction"
+      ],
+      "tools": [],
+      "signals": [
+        "alternative framework",
+        "creative research practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O04",
+      "source_id": "S20261225T1010Z-S04",
+      "locator": "Primary abstract indexed in PubMed and corrected publisher abstract",
+      "evidence_kind": "reported finding",
+      "observation": "109 research-active mathematicians judged one purported undergraduate-calculus proof. Their validity ratings differed substantially; applied mathematicians were more likely than pure mathematicians to accept it, and those rejecting it reported greater confidence. Many acceptors retained their judgement after receiving a counterargument.",
+      "interpretation": "Professional proof judgment in practice is not necessarily uniform even with the same argument; confidence is distinct from justification.",
+      "limits": "One argument and sampled researchers; not evidence that formal validity itself is subjective; publisher indicates a typesetting error was corrected (details not reviewed).",
+      "context": "Mathematical proof evaluation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical mathematics education",
+        "judgment research"
+      ],
+      "activities": [
+        "assess proof",
+        "respond to disagreement"
+      ],
+      "methods": [
+        "judgment task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1010Z-O05",
+      "source_id": "S20261225T1010Z-S05",
+      "locator": "ERIC primary author abstract",
+      "evidence_kind": "reported finding",
+      "observation": "Comparing beginning undergraduate and research-active mathematician proof reading using eye movements, the authors observed more attention to superficial features among students, and more movement between successive argument lines among experts. Mathematicians disagreed over some short arguments.",
+      "interpretation": "Expert reading can involve supplying unstated justifications; rendering all visible lines alone does not reproduce this activity.",
+      "limits": "Abstract only; eye movement patterns do not prove a specific cognitive operation, and task differs from reading to learn a technique.",
+      "context": "Mathematics education and practice",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical education research"
+      ],
+      "activities": [
+        "read and validate proofs",
+        "compare expertise"
+      ],
+      "methods": [
+        "eye tracking",
+        "proof judgment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "expertise development",
+        "method distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O06",
+      "source_id": "S20261225T1010Z-S06",
+      "locator": "Full author manuscript, study rationale and findings",
+      "evidence_kind": "reported finding",
+      "observation": "38 mathematicians compared the explanatory value of multiple proofs of the same proposition. The study found high agreement in relative rankings but conflicts with some philosophical claims about which proof types are explanatory.",
+      "interpretation": "Mathematicians can agree about explanatory value in one task even while other studies show divergence in validity judgments; explanatory value is a distinct inquiry dimension.",
+      "limits": "One bounded comparison set, not evidence that all proof explanation judgments are stable or that the top-ranked proof produces better understanding.",
+      "context": "Mathematical explanation",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical philosophy",
+        "judgment research"
+      ],
+      "activities": [
+        "compare proof explanations",
+        "test theoretical accounts"
+      ],
+      "methods": [
+        "comparative judgment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "supporting and contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O07",
+      "source_id": "S20261225T1010Z-S07",
+      "locator": "Full relevant experience and motivation sections; online 2020",
+      "evidence_kind": "reported experience",
+      "observation": "A mathematician entering formalization describes making implicit steps explicit, difficulties with new tools and experience comparing proofs of similar statements that yield different computational bounds. She separates possible criteria for good proofs, including ease of reuse, simplicity, elegance, weaker assumptions and computational content.",
+      "interpretation": "The same demonstrated theorem can motivate further methodological research about what is learned from one proof versus another; verification is not a unique quality metric.",
+      "limits": "First-person account and methodological discussion; no comparative estimate of formalization time or universal adoption; technical cases not reproduced.",
+      "context": "Pure mathematics and proof assistant practice",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "reflective inquiry"
+      ],
+      "activities": [
+        "learn formalization",
+        "compare proofs",
+        "proof mining"
+      ],
+      "methods": [
+        "first-person case analysis",
+        "logical analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Isabelle/HOL"
+      ],
+      "signals": [
+        "professional expertise",
+        "new opportunities",
+        "barriers"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O08",
+      "source_id": "S20261225T1010Z-S08",
+      "locator": "Full relevant method and results sections",
+      "evidence_kind": "reported finding",
+      "observation": "Contextual inquiry observed 30 proof assistant users (15 each Rocq and Lean), normally about one hour of self-selected proof-centric work, supplemented with interviews; approximately 43 hours recorded across sessions. Users iterated with feedback, combined different search systems and other resources, and sought more than a completed proof. Thirteen raised maintainability; one observed search ended in a contribution of a missing lemma.",
+      "interpretation": "A verification tool can support inquiry while creating additional work in search, definition, reuse and maintainability; failure to find an existing result may initiate new mathematical work.",
+      "limits": "Convenience recruitment and observation window, proof-centric rather than entire months-long projects. Mixed mathematics and computing contexts; no causal claim or participant-level data retained.",
+      "context": "Proof assistant users",
+      "regions": [
+        "USA",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "HCI research",
+        "formal mathematics"
+      ],
+      "activities": [
+        "proof work",
+        "search knowledge",
+        "maintain artifacts"
+      ],
+      "methods": [
+        "contextual inquiry",
+        "thematic analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean",
+        "Rocq",
+        "mathlib",
+        "Delve"
+      ],
+      "signals": [
+        "workarounds",
+        "new capability",
+        "professional barriers"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O09",
+      "source_id": "S20261225T1010Z-S09",
+      "locator": "Full abstract and research goals; evaluation overview",
+      "evidence_kind": "reported finding",
+      "observation": "The thesis presents HumanProof for Lean 3 with structured goals, inference suggestions and both language and checked proof outputs, alongside interactive ProofWidgets. Mathematician ranking and comments reportedly preferred HumanProof presentation to Lean format and identified intuition and signposting as important.",
+      "interpretation": "Explanatory interfaces can be a research activity distinct from formal verification; human-readable output need not be identical to the proof term.",
+      "limits": "Thesis author's prototype evaluation; sample and exact performance measures not established in sections read; stated preference is not proof of improved mathematical learning or future deployment.",
+      "context": "Proof assistant interface research",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "design research",
+        "mathematical logic"
+      ],
+      "activities": [
+        "develop tool",
+        "evaluate explanations"
+      ],
+      "methods": [
+        "interactive visualization",
+        "user ranking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "HumanProof",
+        "ProofWidgets",
+        "Lean 3"
+      ],
+      "signals": [
+        "emerging technology",
+        "potential existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O10",
+      "source_id": "S20261225T1010Z-S10",
+      "locator": "Full relevant Q&A",
+      "evidence_kind": "reported experience",
+      "observation": "Scholze reports that formalizing parts of his proof uncovered correctable technical oversights, and that Commelin's work gave an explicit construction replacing some non-explicit machinery. Having to develop supporting geometry revealed an explanatory insight to Scholze and led him to pose a new question elsewhere. He could read the formal definitions and statements but not the proof scripts; he proposed cross-linked natural-language texts.",
+      "interpretation": "Formalization can yield new conceptual insights for the original mathematician rather than simply confirm an already written argument, yet it may produce artifacts not readily intelligible to that same person.",
+      "limits": "Participant self-report from one unusual collaboration; proposed explanation and future usefulness were not independently tested; no claim that all formalization yields discovery.",
+      "context": "Condensed mathematics",
+      "regions": [
+        "Germany",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "formalization"
+      ],
+      "activities": [
+        "verify proof",
+        "derive new explanation",
+        "form new question"
+      ],
+      "methods": [
+        "collaborative formalization",
+        "interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean"
+      ],
+      "signals": [
+        "positive experience",
+        "new research capability",
+        "barriers"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O11",
+      "source_id": "S20261225T1010Z-S11",
+      "locator": "README project structure and blueprint description",
+      "evidence_kind": "reported experience",
+      "observation": "The repository documents splitting the challenge into an intermediate theorem and implication, with milestone completion in 2021 and 2022. A linked explanatory blueprint was designed for mathematicians unfamiliar with Lean and as a visual indicator of work remaining; related material was moved toward the mathematical library.",
+      "interpretation": "A formal research collaboration can expose dependencies and parallel work through a second representation; the blueprint has informational purposes beyond the proof itself.",
+      "limits": "Maintainer account of an archived Lean 3 project; no code was run, no independent reader study, no claim of automatic transfer to other projects.",
+      "context": "Distributed mathematical collaboration",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "formal mathematics",
+        "research software"
+      ],
+      "activities": [
+        "divide problems",
+        "document dependencies",
+        "share reusable lemmas"
+      ],
+      "methods": [
+        "proof formalization",
+        "dependency mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean 3",
+        "mathlib",
+        "GitHub"
+      ],
+      "signals": [
+        "existing solution",
+        "collaboration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O12",
+      "source_id": "S20261225T1010Z-S12",
+      "locator": "Full announcement",
+      "evidence_kind": "reported experience",
+      "observation": "The community announced completion after about a year and a half from the challenge, naming a broad range of mathematical and technical contributors, backing library infrastructure and a dedicated workshop. Links point to the formalization and explanatory blueprint.",
+      "interpretation": "A single apparently narrow verification goal can entail creating missing infrastructure and collaborations across mathematical and technical expertise.",
+      "limits": "Authoring community report, same project as interview and repository, no independent comparison with an informal proof effort; formal proof was not rechecked here.",
+      "context": "Distributed mathematical collaboration",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "formal mathematics"
+      ],
+      "activities": [
+        "collaborate",
+        "verify theorem"
+      ],
+      "methods": [
+        "formal proof"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean",
+        "mathlib"
+      ],
+      "signals": [
+        "existing solution",
+        "new research capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O13",
+      "source_id": "S20261225T1010Z-S13",
+      "locator": "Publisher abstract and bibliographic record; full HTML unavailable",
+      "evidence_kind": "reported finding",
+      "observation": "The paper reports the completed formal verification of the dense-sphere-packing result through a combination of HOL Light and Isabelle. The journal's references document separate formal proof developments and prior mathematical proof work.",
+      "interpretation": "Large formalization may create a complementary means of checking previously established research results, rather than a new conjecture.",
+      "limits": "Abstract-level account, no independent executable check; exact implementation and time costs not taken from the abstract.",
+      "context": "Discrete geometry and formal mathematics",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "formal verification"
+      ],
+      "activities": [
+        "verify theorem",
+        "combine tools"
+      ],
+      "methods": [
+        "interactive proof"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "HOL Light",
+        "Isabelle"
+      ],
+      "signals": [
+        "new research capability",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O14",
+      "source_id": "S20261225T1010Z-S14",
+      "locator": "Publisher abstract and author PDF relevant rationale",
+      "evidence_kind": "proposed explanation",
+      "observation": "Adams argues that formal verification itself may establish a wrongly specified theorem or depend on a problematic prover, so he proposes independent auditing and examines Flyspeck as a partial worked example.",
+      "interpretation": "Machine checking shifts some questions toward statement meaning, tool assumptions and the link to the intended mathematical claim; a trusted tool is not an unlimited guarantee.",
+      "limits": "Methodological argument and partial example; author was also a Flyspeck coauthor, so do not treat this as organizationally independent confirmation of the project. No claim that Flyspeck failed.",
+      "context": "Formal reasoning methods",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology research",
+        "formal mathematics"
+      ],
+      "activities": [
+        "audit formalizations",
+        "clarify assumptions"
+      ],
+      "methods": [
+        "proof auditing",
+        "case analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory explanation",
+        "method innovation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1010Z-O15",
+      "source_id": "S20261225T1010Z-S15",
+      "locator": "Author abstract in institutional record and ERIC",
+      "evidence_kind": "reported finding",
+      "observation": "Three experiments examined a self-explanation booklet encouraging attention to logical relationships. The first reported improved comprehension (d = .95), another found more movement of attention across proof lines, and the third reported benefit after a short intervention that persisted over time.",
+      "interpretation": "Working through the rationale can develop proof-reading expertise without any automated formalization tool; reading is a trainable inquiry activity.",
+      "limits": "Abstract only; exact samples, timing and generalization to research mathematics not verified.",
+      "context": "Undergraduate mathematical education",
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education experiments"
+      ],
+      "activities": [
+        "train proof comprehension",
+        "measure explanations"
+      ],
+      "methods": [
+        "self-explanation training",
+        "eye tracking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing practice",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O16",
+      "source_id": "S20261225T1010Z-S16",
+      "locator": "Publisher abstract and introduction",
+      "evidence_kind": "reported finding",
+      "observation": "Two instructional interventions taught previously proposed strategies for understanding proofs. Evidence was suggestive of benefit, but students sometimes implemented the strategies in problematic ways, prompting researchers to revise both the instructional presentation and the proposed strategies.",
+      "interpretation": "Teaching a research-like mode of reading requires attention to how the learner actually applies it; introducing a procedure alone may not produce a deeper grasp.",
+      "limits": "Abstract and introduction only; no effect sizes or claims of strong comparative validity; separate intervention from self-explanation booklet study.",
+      "context": "Proof reading education",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "education research",
+        "method development"
+      ],
+      "activities": [
+        "teach strategic reading",
+        "revise guidance"
+      ],
+      "methods": [
+        "instructional intervention",
+        "implementation analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "mixed evidence",
+        "method revision"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O17",
+      "source_id": "S20261225T1010Z-S17",
+      "locator": "Full relevant history, architectural and organizational sections",
+      "evidence_kind": "reported experience",
+      "observation": "The community describes how a separated core library grew from 15,000 to 140,000 lines in two years, with 73 contributors and 11 maintainers in the then-current report. Pure mathematics participation influenced the classical-mathematics scope; contributors collectively authored the paper under a community name rather than choosing a subset.",
+      "interpretation": "A formal research capability depends on social and intellectual infrastructure for shared definitions, results and reviews; building it changes whose work counts as contribution.",
+      "limits": "Historical Lean 3 snapshot, not current size or uptake; authoring community's report; line count is not a measure of mathematical insight.",
+      "context": "Formal mathematical infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research infrastructure",
+        "mathematical research"
+      ],
+      "activities": [
+        "create shared library",
+        "organize contribution"
+      ],
+      "methods": [
+        "collaborative formalization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean",
+        "mathlib",
+        "Zulip"
+      ],
+      "signals": [
+        "emerging research capability",
+        "collective work"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O18",
+      "source_id": "S20261225T1010Z-S18",
+      "locator": "README relevant documentation and link structure",
+      "evidence_kind": "reported experience",
+      "observation": "The tool documents a dual-format source, linking human-readable definitions and theorem statements to named formal declarations and generating dependency graphs. Authors can separately mark statements/proofs as formalized, not ready or merged upstream, and attach discussions; a check verifies the referenced declarations exist.",
+      "interpretation": "Human-readable research plan and machine-checked proof may be separate representations with separate readiness states. Links and graph status are useful but not equivalent to independent verification.",
+      "limits": "README; not executed; declaration existence checks do not prove semantic equivalence or that manually marked statuses are accurate.",
+      "context": "Formalization project coordination",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research software",
+        "mathematical research"
+      ],
+      "activities": [
+        "organize dependencies",
+        "document work"
+      ],
+      "methods": [
+        "linked documentation",
+        "dependency graph"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean 4",
+        "LaTeX",
+        "plasTeX",
+        "leanblueprint"
+      ],
+      "signals": [
+        "existing solution",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O19",
+      "source_id": "S20261225T1010Z-S19",
+      "locator": "Full main post and discussion availability check",
+      "evidence_kind": "reported experience",
+      "observation": "After 19 days, the project reported resolving all but 826 of 22,028,942 directed relations across 4,694 equations; it used smaller generating sets rather than individually storing every proof. Participants included professionals, students and amateurs; the author reported that older automated provers then outperformed modern AI for the core task, while newer models assisted with code and interfaces.",
+      "interpretation": "A shared modular research object can create productive roles for different expertise and technology without assuming one generation of tool is uniformly preferable.",
+      "limits": "Contemporaneous project report, not final outcome; reported attribution combines human ideas with automated generalization; not a controlled comparison of models. Unrelated recent comments not counted.",
+      "context": "Collaborative universal algebra",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "collaborative research"
+      ],
+      "activities": [
+        "map possible implications",
+        "develop conjectures",
+        "coordinate contributions"
+      ],
+      "methods": [
+        "automated theorem proving",
+        "formal proof",
+        "visualization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean",
+        "automated theorem provers"
+      ],
+      "signals": [
+        "new research capabilities",
+        "contradictory experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O20",
+      "source_id": "S20261225T1010Z-S20",
+      "locator": "Full relevant project introduction and outcome sections",
+      "evidence_kind": "reported finding",
+      "observation": "The project report dates completion of the primary graph objective to 14 April 2025, using human and automated proofs/refutations for 22,028,942 off-diagonal relations. It reports 1,415 equivalence classes and new constructions, with further inquiries on finite-only structures. The research question was chosen to be amenable to modular machine-assisted collaboration.",
+      "interpretation": "Formal verification infrastructure can enable a substantially different kind of systematic inquiry and lead to follow-up mathematical questions, not just validate finished papers.",
+      "limits": "Preprint by project members; full proof was not independently run; scope limited to this precisely bounded set of laws and distinguishes remaining auxiliary questions from the primary result.",
+      "context": "Universal algebra",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mathematical research",
+        "collaborative research"
+      ],
+      "activities": [
+        "form research agenda",
+        "discover constructions",
+        "test conjectures"
+      ],
+      "methods": [
+        "distributed formalization",
+        "computational research"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean"
+      ],
+      "signals": [
+        "new research capability",
+        "positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O21",
+      "source_id": "S20261225T1010Z-S21",
+      "locator": "Read relevant Feb–May 2025 conversation and later progress links",
+      "evidence_kind": "reported experience",
+      "observation": "Participants discussed finishing the code and paper even with a relatively disorganized blueprint; they distinguished individual formalizations from a satisfactory end-to-end formal theorem. One contributor described unexpected maintenance obligations after a different formalization paper was published and reported that some reused library material survived while other project material did not.",
+      "interpretation": "The role of explanation, complete statement coverage and maintenance shifts over a project's lifetime; a mathematically finished result does not mean all associated research artifacts will persist.",
+      "limits": "Informal public participant discussion, same project chain; separate anecdote about another project not independently cross-checked, final status not inferred from intermediate messages.",
+      "context": "Collaborative formal mathematics",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice-based research",
+        "mathematical collaboration"
+      ],
+      "activities": [
+        "negotiate completion criteria",
+        "maintain artifacts",
+        "reflect on work"
+      ],
+      "methods": [
+        "public discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean",
+        "mathlib",
+        "blueprint"
+      ],
+      "signals": [
+        "professional role",
+        "abandonment",
+        "maintenance barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O22",
+      "source_id": "S20261225T1010Z-S22",
+      "locator": "Full relevant benchmark description and results",
+      "evidence_kind": "reported finding",
+      "observation": "341 audited target statements from 24 advanced sources require translating provided informal proofs plus constructing missing definitions and lemmas. Nine evaluated models shared a difficulty frontier: 129 problems solved by all, 59 by none; mean success fell from 66.4% for single-hole to 32.5% for multi-hole tasks. In the highest-performing model's 281 successful cases, 94.0% of dependency-reachable proof code was supporting declarations.",
+      "interpretation": "Evaluating a formalization method should include the surrounding research infrastructure and not confuse proving a pre-stated result with discovery.",
+      "limits": "Developer preprint; human-audited statements provided, benchmark tasks differ from originating novel theorems; no independent reproduction or recommendation of a model.",
+      "context": "AI-assisted mathematical formalization",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "benchmark research",
+        "formal mathematics"
+      ],
+      "activities": [
+        "evaluate formalization",
+        "construct supporting theory"
+      ],
+      "methods": [
+        "benchmark evaluation",
+        "dependency analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean 4",
+        "mathlib"
+      ],
+      "signals": [
+        "emerging technology",
+        "limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1010Z-O23",
+      "source_id": "S20261225T1010Z-S23",
+      "locator": "Full relevant benchmark and formalization discussion",
+      "evidence_kind": "reported finding",
+      "observation": "The reported snapshot contains 2,615 Lean statements including 1,029 open research conjectures and 836 informally solved problems. The authors distinguish translation, underspecification and source errors in formalizing statements and describe 291 corrected cases. Frozen evaluation subsets complement the changing source inventory.",
+      "interpretation": "A research capability benchmark can itself generate clarification work and new questions about what was intended; formal validation and problem fidelity must be separated.",
+      "limits": "Developer preprint and version-specific counts; open conjectures do not alone prove zero contamination or correct interpretation in every case; no independent verification of claimed discoveries or baseline results.",
+      "context": "Mathematical research infrastructure",
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "benchmark research",
+        "mathematical discovery"
+      ],
+      "activities": [
+        "formalize open problems",
+        "audit statements",
+        "evaluate proof discovery"
+      ],
+      "methods": [
+        "collaborative formalization",
+        "versioned benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Lean 4",
+        "mathlib"
+      ],
+      "signals": [
+        "emerging technology",
+        "new research capability",
+        "counter-assumption"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Investigate other modes of inquiry in which a representation permits a genuinely new intellectual operation, while also exploring activities not captured by formal evidence or evaluation metrics; avoid simply looking for equivalent dependency graphs in every discipline."
+}
