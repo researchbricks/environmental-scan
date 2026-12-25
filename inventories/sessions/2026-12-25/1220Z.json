@@ -1,0 +1,1169 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1220Z",
+  "scheduled_for": "2026-12-25T12:20:00Z",
+  "recorded_at": "2026-12-25T12:25:28.992Z",
+  "note_path": "rounds/ongoing/2026-12-25/1220Z.md",
+  "status": "evidence",
+  "question": "When does an infrastructure, device, signal or archive originally produced for another purpose make an otherwise impractical research question possible? Which aspects of the new capability arise from density, prior collection, new instrumentation or the permissions and practices required to use it, and when are ordinary dedicated instruments preferable?",
+  "queries": [
+    "scientific instrument exaptation repurposing research tools scientific discovery unexpected use scientific instruments case study",
+    "commercial microwave links rainfall opportunistic sensing Netherlands Africa research validation rainfall gauges network Overeem 2013",
+    "MyShake smartphone earthquake research five years observations earthquake network research waveform deployment evaluation Kong",
+    "smartphone maps ionosphere millions Android phones Science Nature 2024 GPS research ionosphere comparison",
+    "weather radar birds migration new research continental nocturnal migration radar observational data US seasonal migration study Horton 2019",
+    "opportunistic sensing research mobile phone environmental data availability bias commercial data access weather radar biological data legal challenges",
+    "commercial microwave links rainfall data access open data operator collaboration project obstacles systematic review opportunistic rainfall sensing",
+    "windshield wipers mobile rain gauges cars rainfall research field validation wiper data 2019",
+    "opportunistic sensing rain amateur weather stations citizen science rain gauge quality evaluation Netherlands",
+    "fiber optic telecommunication dark fiber distributed acoustic sensing scientific research monitoring ocean earthquakes validation existing infrastructure"
+  ],
+  "screened": [
+    {
+      "candidate": "Rombeek et al., Evaluation of high-intensity rainfall observations from personal weather stations in the Netherlands",
+      "url": "https://doi.org/10.5194/hess-29-4585-2025",
+      "reason": "Canonical DOI and title already in S20261221T0530Z-S02. Re-read conclusions (large initial biases; adjustment helps, extreme intensities remain missed) for contrast only."
+    },
+    {
+      "candidate": "MyShake 2019 preprint",
+      "url": "https://arxiv.org/abs/1904.09755",
+      "reason": "Published paper found and read from corresponding institutional PDF; one record."
+    },
+    {
+      "candidate": "Nature ionosphere and European weather-radar HTML",
+      "reason": "Initial publisher and PMC HTML reads unavailable; publisher PDFs obtained. Corrected ionosphere caption separately attributed to publisher."
+    },
+    {
+      "candidate": "National Dutch instantaneous-link accuracy; Burkina Faso multi-source 2025; cross-calibration of radars",
+      "reason": "Full access failed, excluded. Detailed Burkina Faso 2023 paper obtained via institutional repository."
+    },
+    {
+      "candidate": "Smartphone cosmic ray detection",
+      "reason": "Initial search surfaced proposed and prototype studies; not required for this bounded comparison, no assumption of verified global network."
+    },
+    {
+      "candidate": "Horton et al. nocturnal phenology",
+      "reason": "Indexed abstract only; retained accessible full forecasting study and comparative field and dataset papers instead."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1220Z-S01",
+      "key": "doi:10.1126/sciadv.1501055",
+      "url": "https://doi.org/10.1126/sciadv.1501055",
+      "title": "MyShake: A smartphone seismic network for earthquake early warning and beyond",
+      "type": "research article",
+      "reporter_role": "Kong et al., seismologists and computer scientists",
+      "published": "2016",
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper, motivation, tests and proof of concept",
+      "access_limit": "Proof of concept, controlled tests and initial smaller release; broader research applications proposed, not demonstrated here.",
+      "evidence_chain": "S20261225T1220Z-C01",
+      "related_ids": [
+        "S20261225T1220Z-S02",
+        "S20261225T1220Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S02",
+      "key": "doi:10.1002/2016gl070955",
+      "url": "https://doi.org/10.1002/2016gl070955",
+      "title": "MyShake: Initial observations from a global smartphone seismic network",
+      "type": "research article",
+      "reporter_role": "Kong, Allen and Schreier, MyShake team",
+      "published": "2016",
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, operational results and limitations",
+      "access_limit": "Same programme as prototype, later actual deployment. Counts of downloads not observations. One example comparison and differences in siting prevent a general replacement claim.",
+      "evidence_chain": "S20261225T1220Z-C01",
+      "related_ids": [
+        "S20261225T1220Z-S01",
+        "S20261225T1220Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S03",
+      "key": "doi:10.1785/0220190097",
+      "url": "https://doi.org/10.1785/0220190097",
+      "title": "Assessing the Sensitivity and Accuracy of the MyShake Smartphone Seismic Network to Detect and Characterize Earthquakes",
+      "type": "research article",
+      "reporter_role": "Kong et al., MyShake researchers",
+      "published": "2019",
+      "accessed": "2026-12-25",
+      "scope_read": "Published paper PDF, data, selected event comparison and discussion",
+      "access_limit": "Selected high-coverage subgroup; catalogue used to identify candidate events and seismologist checked records, so not an independent detection benchmark for all earthquakes. Same programme and overlapping collection as earlier report.",
+      "evidence_chain": "S20261225T1220Z-C01",
+      "related_ids": [
+        "S20261225T1220Z-S01",
+        "S20261225T1220Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S04",
+      "key": "doi:10.1038/s41586-024-08072-x",
+      "url": "https://doi.org/10.1038/s41586-024-08072-x",
+      "title": "Mapping the ionosphere with millions of phones",
+      "type": "research article",
+      "reporter_role": "Smith et al., Google Research, academic collaborators",
+      "published": "2024",
+      "accessed": "2026-12-25",
+      "scope_read": "PDF, abstract, main mapping comparison and extended figures",
+      "access_limit": "Demonstration uses selected devices, daytime data and adequate measurement density; models are unreliable in some locations. Location-accuracy gain in evaluation is not universal operational improvement.",
+      "evidence_chain": "S20261225T1220Z-C02",
+      "related_ids": [
+        "S20261225T1220Z-S05",
+        "S20261225T1220Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S05",
+      "key": "url:https://research.google/blog/mapping-the-ionosphere-with-the-power-of-android/",
+      "url": "https://research.google/blog/mapping-the-ionosphere-with-the-power-of-android/",
+      "title": "Mapping the ionosphere with the power of Android",
+      "type": "research team blog",
+      "reporter_role": "Google Research authors of Nature paper",
+      "published": "2024",
+      "accessed": "2026-12-25",
+      "scope_read": "Full team explanation, data protection and coverage",
+      "access_limit": "Same study, not independent corroboration. Privacy descriptions from data controller, not an independent privacy audit or verification of individual consent. No personal data accessed.",
+      "evidence_chain": "S20261225T1220Z-C02",
+      "related_ids": [
+        "S20261225T1220Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S06",
+      "key": "doi:10.1038/s41586-024-08520-8",
+      "url": "https://doi.org/10.1038/s41586-024-08520-8",
+      "title": "Publisher Correction: Mapping the ionosphere with millions of phones",
+      "type": "publisher correction",
+      "reporter_role": "Nature and article authors",
+      "published": "2024-12-17",
+      "accessed": "2026-12-25",
+      "scope_read": "Full correction PDF, Fig. 4 caption",
+      "access_limit": "Caption correction only; no claim that scientific analysis changed. Same evidence chain.",
+      "evidence_chain": "S20261225T1220Z-C02",
+      "related_ids": [
+        "S20261225T1220Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S07",
+      "key": "doi:10.1175/jhm-d-23-0015.1",
+      "url": "https://doi.org/10.1175/jhm-d-23-0015.1",
+      "title": "High-Resolution Rainfall Maps from Commercial Microwave Links for a Data-Scarce Region in West Africa",
+      "type": "research article",
+      "reporter_role": "Djibo et al., hydrometeorological researchers in Burkina Faso and Germany",
+      "published": "2023",
+      "accessed": "2026-12-25",
+      "scope_read": "Full paper PDF, data, validation and conclusions",
+      "access_limit": "Only a single daily reference gauge, so high spatial and subdaily fidelity not independently validated; thinning supports robustness but cannot verify the entire map. Dense city coverage not comparable to rural areas.",
+      "evidence_chain": "S20261225T1220Z-C03",
+      "related_ids": [
+        "S20261225T1220Z-S08",
+        "S20261225T1220Z-S09",
+        "S20261225T1220Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S08",
+      "key": "url:https://hsaf.meteoam.it/sites/default/files/studies/ReportV4_2023-Dec-14-4.pdf",
+      "url": "https://hsaf.meteoam.it/sites/default/files/studies/ReportV4_2023-Dec-14-4.pdf",
+      "title": "H SAF Precipitation Products Evaluation in Sub-Saharan Africa",
+      "type": "project report",
+      "reporter_role": "Kumah Kwabena Kingsley, TAHMO associate scientist",
+      "published": "2023",
+      "accessed": "2026-12-25",
+      "scope_read": "Cover, introduction and dataset sections",
+      "access_limit": "One project report; no evidence of operator wrongdoing and no account of later recovery. Other study objectives continued with conventional observations.",
+      "evidence_chain": "S20261225T1220Z-C04",
+      "related_ids": [
+        "S20261225T1220Z-S07",
+        "S20261225T1220Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S09",
+      "key": "doi:10.5194/essd-14-5411-2022",
+      "url": "https://doi.org/10.5194/essd-14-5411-2022",
+      "title": "OpenMRG: Open data from Microwave links, Radar, and Gauges for rainfall quantification in Gothenburg, Sweden",
+      "type": "data paper",
+      "reporter_role": "Andersson et al., SMHI and collaborating researchers",
+      "published": "2022",
+      "accessed": "2026-12-25",
+      "scope_read": "Dataset description, origins and availability",
+      "access_limit": "One city and three summer months; not a generally available commercial-data feed or proof of year-round validity.",
+      "evidence_chain": "S20261225T1220Z-C05",
+      "related_ids": [
+        "S20261225T1220Z-S07",
+        "S20261225T1220Z-S08",
+        "S20261225T1220Z-S10",
+        "S20261225T1220Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S10",
+      "key": "doi:10.5194/amt-9-2425-2016",
+      "url": "https://doi.org/10.5194/amt-9-2425-2016",
+      "title": "Retrieval algorithm for rainfall mapping from microwave links in a cellular communication network",
+      "type": "methods paper",
+      "reporter_role": "Overeem, Leijnse and Uijlenhoet, hydrologists",
+      "published": "2016",
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and methodological summary; full software README separately read",
+      "access_limit": "Abstract-level paper access, example and software availability from authors not independently executed; cannot infer countrywide accuracy from scale.",
+      "evidence_chain": "S20261225T1220Z-C06",
+      "related_ids": [
+        "S20261225T1220Z-S09",
+        "S20261225T1220Z-S11"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S11",
+      "key": "url:https://github.com/overeem11/RAINLINK",
+      "url": "https://github.com/overeem11/RAINLINK",
+      "title": "RAINLINK: Retrieval algorithm for rainfall mapping from microwave links in a cellular communication network",
+      "type": "software repository",
+      "reporter_role": "RAINLINK maintainers",
+      "published": "2024",
+      "accessed": "2026-12-25",
+      "scope_read": "Repository README, version comparison and maintenance notice",
+      "access_limit": "Maintainer account rather than reproduced tests; code not run. Same method family as 2016 paper; distinct implementation status.",
+      "evidence_chain": "S20261225T1220Z-C06",
+      "related_ids": [
+        "S20261225T1220Z-S10",
+        "S20261225T1220Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S12",
+      "key": "doi:10.12688/openreseurope.16068.2",
+      "url": "https://doi.org/10.12688/openreseurope.16068.2",
+      "title": "Data formats and standards for opportunistic rainfall sensors",
+      "type": "peer-reviewed open letter",
+      "reporter_role": "Fencl et al., OpenSense community researchers",
+      "published": "2024",
+      "accessed": "2026-12-25",
+      "scope_read": "Version of record introduction, rationale and scope",
+      "access_limit": "Community proposal and self-reported acceptance, not independent uptake or benefit. Earlier version not separate evidence.",
+      "evidence_chain": "S20261225T1220Z-C07",
+      "related_ids": [
+        "S20261225T1220Z-S09",
+        "S20261225T1220Z-S11",
+        "S20261225T1220Z-S13"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S13",
+      "key": "doi:10.1175/jhm-d-25-0043.1",
+      "url": "https://doi.org/10.1175/jhm-d-25-0043.1",
+      "title": "How Close Are Opportunistic Rainfall Observations to Providing Societal Benefit?",
+      "type": "review and community status report",
+      "reporter_role": "Olsson et al., OpenSense researchers and weather services",
+      "published": "2025",
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant PDF, method, operational questionnaire and limitations",
+      "access_limit": "Review of heterogeneous overlapping studies plus community self-ratings; not an independent outcome evaluation or global prevalence estimate. Cites the OpenMRG and standards records.",
+      "evidence_chain": "S20261225T1220Z-C08",
+      "related_ids": [
+        "S20261225T1220Z-S07",
+        "S20261225T1220Z-S08",
+        "S20261225T1220Z-S09",
+        "S20261225T1220Z-S12",
+        "S20261221T0530Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S14",
+      "key": "doi:10.1038/s41598-018-36282-7",
+      "url": "https://doi.org/10.1038/s41598-018-36282-7",
+      "title": "Windshield wipers on connected vehicles produce high-accuracy rainfall maps",
+      "type": "research article",
+      "reporter_role": "Bartos et al., civil and mechanical engineering researchers",
+      "published": "2019",
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF, field observations, results and methods",
+      "access_limit": "Small local fleet and few events. Video establishes wet/dry state not quantitative intensity; withheld wiper outcome is not independent validation of exact rain totals or flood prevention.",
+      "evidence_chain": "S20261225T1220Z-C09",
+      "related_ids": [
+        "S20261225T1220Z-S15",
+        "S20261221T0530Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S15",
+      "key": "url:https://cee.engin.umich.edu/2019/01/17/how-connected-vehicles-wipers-could-help-prevent-flooding/",
+      "url": "https://cee.engin.umich.edu/2019/01/17/how-connected-vehicles-wipers-could-help-prevent-flooding/",
+      "title": "How connected vehicles’ wipers could help prevent flooding",
+      "type": "university research news",
+      "reporter_role": "University of Michigan interviewing study authors",
+      "published": "2019",
+      "accessed": "2026-12-25",
+      "scope_read": "Full article; original programme provenance",
+      "access_limit": "Same project as Bartos et al., not independent evidence. Proposed flood-management benefits not measured; no driver data retained.",
+      "evidence_chain": "S20261225T1220Z-C09",
+      "related_ids": [
+        "S20261225T1220Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S16",
+      "key": "url:https://indico.kit.edu/event/5317/contributions/22730/",
+      "url": "https://indico.kit.edu/event/5317/contributions/22730/",
+      "title": "Delft Measures: assessment of citizen science rainfall observations",
+      "type": "conference abstract",
+      "reporter_role": "Droste, Boonstra, Bogert and De Vries, citizen science researchers",
+      "published": "2026",
+      "accessed": "2026-12-25",
+      "scope_read": "Full conference contribution abstract",
+      "access_limit": "Conference abstract only, no effect sizes or full validation; no independently measured benefit of dialogue.",
+      "evidence_chain": "S20261225T1220Z-C11",
+      "related_ids": [
+        "S20261221T0530Z-S02",
+        "S20261225T1220Z-S13"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S17",
+      "key": "doi:10.1111/1365-2664.13174",
+      "url": "https://doi.org/10.1111/1365-2664.13174",
+      "title": "Field validation of radar systems for monitoring bird migration",
+      "type": "research article",
+      "reporter_role": "Nilsson et al., radar ornithologists",
+      "published": "2018",
+      "accessed": "2026-12-25",
+      "scope_read": "Abstract, introduction and field methods",
+      "access_limit": "One co-located field campaign; conditions affected correspondence; not general equivalence across radar systems.",
+      "evidence_chain": "S20261225T1220Z-C12",
+      "related_ids": [
+        "S20261225T1220Z-S18",
+        "S20261225T1220Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S18",
+      "key": "doi:10.1038/s41597-025-04641-5",
+      "url": "https://doi.org/10.1038/s41597-025-04641-5",
+      "title": "Biological data derived from European weather radars",
+      "type": "data paper",
+      "reporter_role": "Desmet et al., INBO and European collaborating researchers",
+      "published": "2025",
+      "accessed": "2026-12-25",
+      "scope_read": "Full PDF including access conditions, processing and dataset scope",
+      "access_limit": "Coverage varies by station and year; taxonomic resolution is low, so field records remain needed. Derived data cannot support all recomputation from raw signals.",
+      "evidence_chain": "S20261225T1220Z-C13",
+      "related_ids": [
+        "S20261225T1220Z-S17",
+        "S20261225T1220Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S19",
+      "key": "doi:10.1111/cobi.13740",
+      "url": "https://doi.org/10.1111/cobi.13740",
+      "title": "Near-term ecological forecasting for dynamic aeroconservation of migratory birds",
+      "type": "research article",
+      "reporter_role": "Horton et al., migration ecology researchers",
+      "published": "2021",
+      "accessed": "2026-12-25",
+      "scope_read": "Full relevant article, objectives and forecast comparison",
+      "access_limit": "Evaluation models assume perfectly effective protective action for the target calculation. Does not demonstrate that the predicted intervention saved birds. Related radar archives can underlie multiple papers.",
+      "evidence_chain": "S20261225T1220Z-C14",
+      "related_ids": [
+        "S20261225T1220Z-S17",
+        "S20261225T1220Z-S18"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S20",
+      "key": "doi:10.1038/s41467-019-13262-7",
+      "url": "https://doi.org/10.1038/s41467-019-13262-7",
+      "title": "Distributed sensing of microseisms and teleseisms with submarine dark fibers",
+      "type": "research article",
+      "reporter_role": "Williams et al., seismology and optics research team",
+      "published": "2019",
+      "accessed": "2026-12-25",
+      "scope_read": "PDF, introduction, results and discussion",
+      "access_limit": "Field demonstration of a bounded record, not general replacement for long-term ocean instrumentation. Technical deployment details and infrastructure locations not retained.",
+      "evidence_chain": "S20261225T1220Z-C15",
+      "related_ids": [
+        "S20261225T1220Z-S21",
+        "S20261225T1220Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1220Z-S21",
+      "key": "doi:10.1038/s41467-019-13793-z",
+      "url": "https://doi.org/10.1038/s41467-019-13793-z",
+      "title": "Distributed sensing of earthquakes and ocean-solid Earth interactions on seafloor telecom cables",
+      "type": "research article",
+      "reporter_role": "Sladen et al., geophysical and optical researchers",
+      "published": "2019",
+      "accessed": "2026-12-25",
+      "scope_read": "PDF, observations and comparison",
+      "access_limit": "One field demonstration and a specific coastal comparison; extrapolation to all ocean regions or continuous global deployment is untested. No physical deployment details retained.",
+      "evidence_chain": "S20261225T1220Z-C16",
+      "related_ids": [
+        "S20261225T1220Z-S20"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1220Z-O01",
+      "source_id": "S20261225T1220Z-S01",
+      "locator": "Full paper, motivation, tests and proof of concept",
+      "evidence_kind": "reported finding",
+      "observation": "Researchers shifted from distributing dedicated low-cost acceleration sensors to distributing software for privately owned phones. Shake-table tests showed good agreement when attached; freely moving phones sometimes slid and underestimated peaks. A prototype distinguished earthquake-like motion from ordinary movement.",
+      "interpretation": "A widely distributed existing device changes the feasible sampling network, not necessarily the quality of an individual observation.",
+      "limits": "Proof of concept, controlled tests and initial smaller release; broader research applications proposed, not demonstrated here.",
+      "context": "seismology",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "instrument development",
+        "applied research"
+      ],
+      "activities": [
+        "new sensing capability",
+        "testing instruments"
+      ],
+      "methods": [
+        "controlled experiments",
+        "crowdsourcing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MyShake"
+      ],
+      "signals": [
+        "previously unavailable spatial coverage",
+        "device motion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O02",
+      "source_id": "S20261225T1220Z-S02",
+      "locator": "Full article, operational results and limitations",
+      "evidence_kind": "reported finding",
+      "observation": "After six months the project counted about 200,000 downloads, 36,000 installations and 8,000–10,000 daily contributors. A seismologist-confirmed waveform existed for 237 events; one yielded 103 useful traces. Phone peaks averaged twice nearby conventional stations in that comparison; owners sometimes picked up phones during events.",
+      "interpretation": "A consumer network is an actual research instrument only when enough devices are actively contributing; buildings and users introduce new signals as well as confounding.",
+      "limits": "Same programme as prototype, later actual deployment. Counts of downloads not observations. One example comparison and differences in siting prevent a general replacement claim.",
+      "context": "seismology",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "citizen science"
+      ],
+      "activities": [
+        "collecting waveforms",
+        "research deployment"
+      ],
+      "methods": [
+        "instrument comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MyShake"
+      ],
+      "signals": [
+        "participation",
+        "spatial coverage",
+        "confounding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O03",
+      "source_id": "S20261225T1220Z-S03",
+      "locator": "Published paper PDF, data, selected event comparison and discussion",
+      "evidence_kind": "reported finding",
+      "observation": "The archive contains 757 events over two years, fewer than the conventional networks across magnitude bins. About 7,000 daily contributing phones from nearly 300,000 cumulative downloads. For 21 events with adequate phase and geometric coverage, median location error was 2.7 km compared with a reference catalogue, and median origin-time error 0.2 s.",
+      "interpretation": "The network can contribute to basic event characterization where data density is adequate; event coverage is an eligibility condition for the proposed use.",
+      "limits": "Selected high-coverage subgroup; catalogue used to identify candidate events and seismologist checked records, so not an independent detection benchmark for all earthquakes. Same programme and overlapping collection as earlier report.",
+      "context": "seismology",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research"
+      ],
+      "activities": [
+        "event characterization"
+      ],
+      "methods": [
+        "reference comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "MyShake"
+      ],
+      "signals": [
+        "conditional capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O04",
+      "source_id": "S20261225T1220Z-S04",
+      "locator": "PDF, abstract, main mapping comparison and extended figures",
+      "evidence_kind": "reported finding",
+      "observation": "Aggregated satellite navigation measurements from millions of Android phones approximately doubled observed ionospheric coverage relative to station observations. The analysis resolved previously poorly mapped plasma structures in regions with dense phone use and sparse stations. One comparison in the North Atlantic gave nonphysical negative estimates with high uncertainty.",
+      "interpretation": "A signal imperfection for the phone's original purpose becomes the research signal, and aggregation enables regional observations inaccessible at comparable detail to existing stations.",
+      "limits": "Demonstration uses selected devices, daytime data and adequate measurement density; models are unreliable in some locations. Location-accuracy gain in evaluation is not universal operational improvement.",
+      "context": "ionospheric research",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "industrial research"
+      ],
+      "activities": [
+        "identifying research signals",
+        "new sensing capability"
+      ],
+      "methods": [
+        "distributed measurement",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Android"
+      ],
+      "signals": [
+        "new data coverage",
+        "nonphysical estimates"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O05",
+      "source_id": "S20261225T1220Z-S05",
+      "locator": "Full team explanation, data protection and coverage",
+      "evidence_kind": "reported experience",
+      "observation": "Authors explain prior trials with tens or hundreds of phones were insufficient. The demonstration grouped devices with relevant settings enabled and excluded sparsely sampled areas; grouping traded spatial resolution for statistical reliability. Authors describe aggregate outputs and protections against identification.",
+      "interpretation": "Capability arises from access to a population of devices, not merely from adding a measurement module on one phone. Sampling exclusions constrain geography.",
+      "limits": "Same study, not independent corroboration. Privacy descriptions from data controller, not an independent privacy audit or verification of individual consent. No personal data accessed.",
+      "context": "industrial space-physics research",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "applied research"
+      ],
+      "activities": [
+        "aggregating measurements",
+        "data governance"
+      ],
+      "methods": [
+        "large-scale observations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Android"
+      ],
+      "signals": [
+        "access to devices",
+        "privacy",
+        "sampling"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O06",
+      "source_id": "S20261225T1220Z-S06",
+      "locator": "Full correction PDF, Fig. 4 caption",
+      "evidence_kind": "observed",
+      "observation": "Publisher corrected the date of the South American plasma structure in a figure from May 2024 to October 2023; says HTML and PDF were corrected.",
+      "interpretation": "A novel observation still needs accurate dated context for later interpretation.",
+      "limits": "Caption correction only; no claim that scientific analysis changed. Same evidence chain.",
+      "context": "space physics publication",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "scientific publishing"
+      ],
+      "activities": [
+        "correcting publication"
+      ],
+      "methods": [
+        "publisher correction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "temporal provenance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O07",
+      "source_id": "S20261225T1220Z-S07",
+      "locator": "Full paper PDF, data, validation and conclusions",
+      "evidence_kind": "reported finding",
+      "observation": "Rain observations derived from 100 unique link paths over the 2020 monsoon yielded 5-minute maps on a 0.55-km grid in Ouagadougou. At the single accessible daily gauge, correlation exceeded 0.95 and estimates were about 10% lower. Removing nearby links synthetically degraded results mostly at the broadest exclusion.",
+      "interpretation": "Existing communication infrastructure enables fine-grained research on rainfall patterns where conventional measurement is sparse.",
+      "limits": "Only a single daily reference gauge, so high spatial and subdaily fidelity not independently validated; thinning supports robustness but cannot verify the entire map. Dense city coverage not comparable to rural areas.",
+      "context": "urban hydrometeorology",
+      "regions": [
+        "Burkina Faso"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research"
+      ],
+      "activities": [
+        "mapping rainfall",
+        "making new observations"
+      ],
+      "methods": [
+        "sensor fusion",
+        "reference comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "previously unavailable resolution",
+        "reference scarcity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O08",
+      "source_id": "S20261225T1220Z-S08",
+      "locator": "Cover, introduction and dataset sections",
+      "evidence_kind": "reported finding",
+      "observation": "Investigator planned to use telecom-derived rainfall data in Ghana to assess satellite rainfall products. A data-sharing agreement was reached; the provider could not supply a sufficient historical period at an appropriate temporal resolution. The objective was abandoned; the study compared satellite estimates with over 200 weather stations.",
+      "interpretation": "Infrastructure may exist, and formal permission may be secured, yet data generated for another task may never have been stored in a form that can answer the new question.",
+      "limits": "One project report; no evidence of operator wrongdoing and no account of later recovery. Other study objectives continued with conventional observations.",
+      "context": "satellite product evaluation",
+      "regions": [
+        "Ghana",
+        "Sub-Saharan Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "environmental evaluation"
+      ],
+      "activities": [
+        "finding data",
+        "abandoning planned method"
+      ],
+      "methods": [
+        "gauge comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "missing archive",
+        "data resolution",
+        "impossible activity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1220Z-O09",
+      "source_id": "S20261225T1220Z-S09",
+      "locator": "Dataset description, origins and availability",
+      "evidence_kind": "reported finding",
+      "observation": "The team released a summer pilot dataset with observations from 364 operating microwave links together with gauges, radar and meteorological measurements; the project required a weather institute, telecom vendor and operator partnership. Authors identify access to commercial raw data as a key obstacle.",
+      "interpretation": "Making an unusual research instrument useful to others requires authorized access to its readings and co-recorded reference observations; a novel dataset can become an enabling research resource.",
+      "limits": "One city and three summer months; not a generally available commercial-data feed or proof of year-round validity.",
+      "context": "hydrometeorological data production",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research infrastructure",
+        "observational research"
+      ],
+      "activities": [
+        "creating complementary datasets",
+        "sharing data"
+      ],
+      "methods": [
+        "benchmark dataset"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "OpenMRG"
+      ],
+      "signals": [
+        "operator cooperation",
+        "data access"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O10",
+      "source_id": "S20261225T1220Z-S10",
+      "locator": "Publisher abstract and methodological summary; full software README separately read",
+      "evidence_kind": "reported finding",
+      "observation": "The method paper describes maps at 15-minute intervals for a national network of roughly 2,400 commercial links and releases a modular R package with a two-day example dataset of about 2,600 links.",
+      "interpretation": "Publication of a usable method can separate data-access obstacles from algorithm access, permitting further method development.",
+      "limits": "Abstract-level paper access, example and software availability from authors not independently executed; cannot infer countrywide accuracy from scale.",
+      "context": "hydrological method development",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods research"
+      ],
+      "activities": [
+        "adapting operational signals",
+        "sharing research code"
+      ],
+      "methods": [
+        "methodological demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RAINLINK"
+      ],
+      "signals": [
+        "tool reuse",
+        "limited example data"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O11",
+      "source_id": "S20261225T1220Z-S11",
+      "locator": "Repository README, version comparison and maintenance notice",
+      "evidence_kind": "observed",
+      "observation": "README reports three months of testing across over 1,500 link paths for v1.3, small differences against an earlier version, removal of most visualization functionality, and cessation of R package development with a recommendation for existing Python tools. It clarifies output timestamps represent end of intervals.",
+      "interpretation": "A novel research capability can persist through ordinary open-source maintenance and migration between tools, rather than a new platform.",
+      "limits": "Maintainer account rather than reproduced tests; code not run. Same method family as 2016 paper; distinct implementation status.",
+      "context": "hydrology software",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research software development"
+      ],
+      "activities": [
+        "maintaining methods",
+        "sharing tool metadata"
+      ],
+      "methods": [
+        "version comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "RAINLINK",
+        "pycomlink",
+        "poligrain"
+      ],
+      "signals": [
+        "maintenance",
+        "tool migration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261225T1220Z-O12",
+      "source_id": "S20261225T1220Z-S12",
+      "locator": "Version of record introduction, rationale and scope",
+      "evidence_kind": "reported finding",
+      "observation": "Guidelines draw on a survey and discussion of a research community of over 100 members, addressing differing raw formats for commercial and satellite links and personal weather stations. They prescribe common metadata and machine- and human-readable formats for historical series; real-time operational requirements remain outside scope.",
+      "interpretation": "The unexpected use of existing devices creates a new disciplinary coordination need; open conventions can address it without a proprietary research environment.",
+      "limits": "Community proposal and self-reported acceptance, not independent uptake or benefit. Earlier version not separate evidence.",
+      "context": "opportunistic precipitation sensing",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "community standards development"
+      ],
+      "activities": [
+        "method coordination",
+        "data sharing"
+      ],
+      "methods": [
+        "survey",
+        "working groups"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "netCDF",
+        "CSV"
+      ],
+      "signals": [
+        "format heterogeneity",
+        "open standards"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O13",
+      "source_id": "S20261225T1220Z-S13",
+      "locator": "Full relevant PDF, method, operational questionnaire and limitations",
+      "evidence_kind": "reported finding",
+      "observation": "17 countries replied to the questionnaire and 13 reported using personal stations or commercial links. Most self-rated as gaining research experience; quasi-operational status reported only for commercial links in Germany and personal stations in Poland. Additional local operational examples and pricing, network change and data access constraints were reported.",
+      "interpretation": "Research feasibility and widespread operational use are separate. A working system may be nontechnical-limited by continuity of negotiated data.",
+      "limits": "Review of heterogeneous overlapping studies plus community self-ratings; not an independent outcome evaluation or global prevalence estimate. Cites the OpenMRG and standards records.",
+      "context": "hydrometeorological services",
+      "regions": [
+        "Europe",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research review",
+        "status assessment"
+      ],
+      "activities": [
+        "evaluating adoption",
+        "translating methods"
+      ],
+      "methods": [
+        "questionnaire",
+        "literature review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "operations",
+        "restrictive access",
+        "network change"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O14",
+      "source_id": "S20261225T1220Z-S14",
+      "locator": "Full PDF, field observations, results and methods",
+      "evidence_kind": "reported finding",
+      "observation": "Nearly 70 connected vehicles supplied wiper data from a prior transport study. Across three storms, binary wiper state identified rain in companion video with 93.1% sensitivity and 98.2% specificity; wiper speed was a poor measure of rain intensity. Updating radar fields improved prediction of withheld vehicle states.",
+      "interpretation": "An ordinary behavior-related signal can reveal fine location and timing of rainfall that conventional observations miss, while not measuring rainfall amount.",
+      "limits": "Small local fleet and few events. Video establishes wet/dry state not quantitative intensity; withheld wiper outcome is not independent validation of exact rain totals or flood prevention.",
+      "context": "urban rainfall and transport data",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research"
+      ],
+      "activities": [
+        "repurposing collected data",
+        "sensor fusion"
+      ],
+      "methods": [
+        "video comparison",
+        "held-out test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new temporal resolution",
+        "proxy limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O15",
+      "source_id": "S20261225T1220Z-S15",
+      "locator": "Full article; original programme provenance",
+      "evidence_kind": "reported experience",
+      "observation": "Researchers describe accessing data from vehicles in the university's 2014 connected-vehicle Safety Pilot rather than creating a rainfall sensor fleet. They frame linking water and transport systems as a first step and state further work is required.",
+      "interpretation": "An earlier research infrastructure made a later, different research question possible.",
+      "limits": "Same project as Bartos et al., not independent evidence. Proposed flood-management benefits not measured; no driver data retained.",
+      "context": "engineering research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary data analysis"
+      ],
+      "activities": [
+        "repurposing research datasets"
+      ],
+      "methods": [
+        "cross-disciplinary cooperation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "incidental measurements",
+        "new research question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O16",
+      "source_id": "S20261225T1220Z-S16",
+      "locator": "Full conference contribution abstract",
+      "evidence_kind": "reported finding",
+      "observation": "About 50 garden weather stations participate in a continuing collaboration; eight were collocated in deliberately varied siting configurations, with three properly installed reference stations. Authors report biases from instrument and exposure, and credit regular exchanges with residents for explaining maintenance and anomalies.",
+      "interpretation": "People who own and situate ordinary measurement devices contribute contextual knowledge, in contrast to incidental instrumentation whose owners do not participate in method design.",
+      "limits": "Conference abstract only, no effect sizes or full validation; no independently measured benefit of dialogue.",
+      "context": "urban citizen science",
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "citizen science",
+        "field experiment"
+      ],
+      "activities": [
+        "interpreting sensor context",
+        "community research"
+      ],
+      "methods": [
+        "collocated comparison",
+        "workshops"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "local knowledge",
+        "siting"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O17",
+      "source_id": "S20261225T1220Z-S17",
+      "locator": "Abstract, introduction and field methods",
+      "evidence_kind": "reported finding",
+      "observation": "Four radar systems were compared during autumn migration. Relative seasonal patterns corresponded across three, absolute intensities reasonably matched only dedicated bird radar and weather radar; estimated speeds differed. Weather radar enabled continuous macro-scale movements without tagging; tracking radar was best for individual flight.",
+      "interpretation": "A different kind of question about population-scale movement becomes possible, while individuals and species need separately appropriate tools.",
+      "limits": "One co-located field campaign; conditions affected correspondence; not general equivalence across radar systems.",
+      "context": "ornithology",
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "monitoring migration",
+        "instrument selection"
+      ],
+      "methods": [
+        "comparative field campaign"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "novel scale",
+        "complementary conventional methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O18",
+      "source_id": "S20261225T1220Z-S18",
+      "locator": "Full PDF including access conditions, processing and dataset scope",
+      "evidence_kind": "reported finding",
+      "observation": "Two standardized biological datasets cover 141 stations in 18 countries across 2008–23. Access to raw weather records was restricted for researchers; the derived data can be shared. Processing for weather sometimes removed the very biological signals of interest, while unfiltered inputs allowed higher quality products.",
+      "interpretation": "Research can emerge from observations incidental to a different science; how the original agency filters data determines what questions can later be asked.",
+      "limits": "Coverage varies by station and year; taxonomic resolution is low, so field records remain needed. Derived data cannot support all recomputation from raw signals.",
+      "context": "aeroecology",
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "data infrastructure"
+      ],
+      "activities": [
+        "recovering biological observations",
+        "sharing derived data"
+      ],
+      "methods": [
+        "secondary data analysis",
+        "cross-disciplinary collaboration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "vol2bird",
+        "bioRad",
+        "Aloft"
+      ],
+      "signals": [
+        "previously unavailable continental coverage",
+        "loss of incidental signal"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O19",
+      "source_id": "S20261225T1220Z-S19",
+      "locator": "Full relevant article, objectives and forecast comparison",
+      "evidence_kind": "reported finding",
+      "observation": "The team used millions of weather radar records from 143 sites to compare forecast-selected migration nights with fixed historical windows. Their modeling found forecast selection required on average 7.3 fewer spring and 12.8 fewer autumn action nights at a target of covering half the migratory movement.",
+      "interpretation": "Archived meteorological sensing enables an additional conservation question: when to intervene, not merely where and how many birds move.",
+      "limits": "Evaluation models assume perfectly effective protective action for the target calculation. Does not demonstrate that the predicted intervention saved birds. Related radar archives can underlie multiple papers.",
+      "context": "aeroecology and conservation",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "predictive research"
+      ],
+      "activities": [
+        "evaluating intervention timing"
+      ],
+      "methods": [
+        "ecological forecasting",
+        "historical comparator"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new applications",
+        "conditional benefit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O20",
+      "source_id": "S20261225T1220Z-S20",
+      "locator": "PDF, introduction, results and discussion",
+      "evidence_kind": "reported finding",
+      "observation": "Researchers used pre-existing optical fiber installed for another infrastructure-monitoring purpose to observe ocean wave interactions and a distant earthquake. Their analysis recovered wave phases, but high-frequency waveform fidelity was limited; the detailed analysis covers a one-hour record.",
+      "interpretation": "Physical infrastructure need not have stored measurements previously: new authorized instruments may use a pre-existing material medium to observe processes that were difficult to observe directly.",
+      "limits": "Field demonstration of a bounded record, not general replacement for long-term ocean instrumentation. Technical deployment details and infrastructure locations not retained.",
+      "context": "ocean seismology",
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research",
+        "instrumentation"
+      ],
+      "activities": [
+        "observing ocean processes"
+      ],
+      "methods": [
+        "distributed acoustic sensing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new observing capability",
+        "limited fidelity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1220Z-O21",
+      "source_id": "S20261225T1220Z-S21",
+      "locator": "PDF, observations and comparison",
+      "evidence_kind": "reported finding",
+      "observation": "A separate team reports direct observations of wave–seafloor interaction from coast to deep ocean and a small regional earthquake, with aspects comparable to a coastal seismic station. They note expense of purpose-built seafloor instrumentation and uncertainty in how cable surroundings affect observations.",
+      "interpretation": "Repurposing an installed medium can enable previously inaccessible simultaneous observations across environments, not just cheaper measurements at existing stations.",
+      "limits": "One field demonstration and a specific coastal comparison; extrapolation to all ocean regions or continuous global deployment is untested. No physical deployment details retained.",
+      "context": "marine geophysics",
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field research"
+      ],
+      "activities": [
+        "new observational methods"
+      ],
+      "methods": [
+        "distributed acoustic sensing",
+        "comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new area of inquiry",
+        "coupling uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Investigate non-instrumental forms of repurposing in which ordinary social practices or records become research opportunities, or cases where genuinely new capabilities never become sustained inquiry. Screen historical and ongoing inventories first."
+}
