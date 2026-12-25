@@ -1,0 +1,1784 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261225T1150Z",
+  "scheduled_for": "2026-12-25T11:50:00Z",
+  "recorded_at": "2026-12-25T11:55:51.839Z",
+  "note_path": "rounds/ongoing/2026-12-25/1150Z.md",
+  "status": "evidence",
+  "question": "When people and researchers encounter continuous behavior, how do they discover the events or units that matter, how do expertise, purpose and representation change these boundaries, and when are alternative event maps, fixed time sampling or ordinary observation more appropriate?",
+  "queries": [
+    "event segmentation naturalistic behavior observers fine coarse boundaries everyday activities agreement Zacks Tversky experiment event units",
+    "qualitative video analysis event segmentation behavioral coding segmentation unitization agreement research observational methods event boundaries continuous behavior",
+    "researcher video annotation behavior coding unitizing temporal segmentation event boundaries observational research human coders disagreement ethology",
+    "conversation analysis interaction coding unitizing segmentation turns events qualitative research video analysis coding segments agreement boundaries",
+    "Bakeman Quera Gnisci 2009 observer agreement continuous recording event alignment unitizing code time kappa observational research",
+    "unitizing reliability qualitative data text segmentation Krippendorff unitizing researchers qualitative coding experiment boundaries data",
+    "event segmentation behavioral coding ethogram event sampling continuous time interval sampling comparison empirical observational research video segmentation",
+    "qualitative coding unitization video annotation researchers segment boundaries disagreement ELAN BORIS github issues point state event overlap",
+    "site:github.com/olivierfriard/BORIS/issues start stop state event same time annotation point events behavior coding issue",
+    "site:github.com ELAN annotation tiers segmentation overlaps time align annotation issue transcription linguistics annotation researchers",
+    "site:github.com event segmentation annotation action video boundaries annotations temporal segmentation research dataset disagreement issue",
+    "video analysis researchers unitization segmentation qualitative coding boundaries interaction analysis video methods Jordan Henderson 1995 data session segmentation episodes",
+    "\"Measuring event segmentation\" \"stability\" event boundary agreement across groups full text DOI",
+    "event segmentation expertise observers familiar task actions experts novices segmentation boundaries study dancers sports first person third person event segmentation",
+    "event segmentation participants events goals action subjective boundaries cultural knowledge event segmentation field study differences researchers",
+    "event segmentation video benchmark generic event boundary detection human annotators multiple annotations Kinetics GEBD paper 2021 boundary ambiguity",
+    "Seelandt 2018 live coding versus video coding medical team debriefs reliability observational studies 47 behaviours DOI",
+    "\"Coding actions in social interaction\" \"Potentials and problems\" 2025 full pdf conversation analysis expandability",
+    "Jordan Henderson Interaction Analysis Foundations and Practice chunking protocol 1995 DOI video segment boundaries",
+    "\"Observer Agreement for Timed-Event Sequential Data\" Bakeman Quera DOI 2009 comparison time event algorithms simulation",
+    "\"Finding codability\" \"Ways to code and quantify interaction\" Stivers Rossi 2025 conversation analysts study DOI",
+    "\"Coding repair in social interaction\" negotiating shared understanding 2025 coder unit methods DOI",
+    "conversation analysis coding action sequences qualitative quantification Stivers 2015 coding social interaction possibility limitations",
+    "\"Coding actions in social interaction\" 2025 Selting repository pdf",
+    "\"On the Reliability of Unitizing Continuous Data\" Krippendorff DOI 1995 author repository",
+    "\"Coding In-depth Semistructured Interviews\" unitization intercoder reliability Campbell 2013 empirical data pdf",
+    "\"Remembering and communicating structure in events\" Zacks Tversky Iyer DOI 2001",
+    "\"Culture influences how people divide continuous sensory experience into events\" DOI 2020 Sasmita Swallow sample",
+    "Schwan Garsoffky 2004 cognitive representation film event boundaries omitted event segmentation video recall DOI experimental study",
+    "event segmentation human observers event boundaries video playback speed slow motion memory segmentation data video study event comprehension",
+    "event segmentation guidelines intervention video learning memory segment events Flores Bailey 2017 effect segmenting improves memory DOI",
+    "qualitative research video segmentation video annotation tutorial event boundaries participant-led video analysis researcher participant joint segmentation data session",
+    "Krippendorff 1995 \"On the Reliability of Unitizing Continuous Data\" author year 1995 1994 271061",
+    "Generic Event Boundary Detection benchmark Shou ICCV 2021 DOI 10.1109 ICCV event segmentation",
+    "\"People can reliably detect action changes and goal changes during naturalistic perception\" full article DOI",
+    "\"Qualitative Analysis of Video Data: Standards and Heuristics\" 2016 authors ISLS repository"
+  ],
+  "screened": [
+    {
+      "candidate": "Finding codability: Ways to code and quantify interaction for Conversation Analysts",
+      "url": "https://doi.org/10.1080/08351813.2025.2528491",
+      "reason": "Already S20261224T0030Z-S06; read as conceptual neighbour, not added."
+    },
+    {
+      "candidate": "Coding Social Interaction: A Heretical Approach in Conversation Analysis?",
+      "url": "https://doi.org/10.1080/08351813.2015.993837",
+      "reason": "Already S20261224T0030Z-S05."
+    },
+    {
+      "candidate": "The visual-verbal video analysis method",
+      "url": "https://doi.org/10.1177/16094069231185452",
+      "reason": "Only abstract recovered in direct view; general method less central than specific empirical examples, not added."
+    },
+    {
+      "candidate": "Generic event segmentation research on game recordings",
+      "reason": "Other sources offered suitable controlled everyday-activity comparisons, so excluded."
+    },
+    {
+      "candidate": "Pepper ELAN importer and pyMPI",
+      "reason": "Relevant documentation screened, but not necessary to repeat generic format conversion as a lens after the specific corpus checker and workshop examples."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261225T1150Z-S01",
+      "key": "doi:10.1037/0096-3445.130.1.29",
+      "url": "https://doi.org/10.1037/0096-3445.130.1.29",
+      "title": "Perceiving, remembering, and communicating structure in events",
+      "type": "journal article",
+      "reporter_role": "Zacks, Tversky and Iyer, cognitive psychologists",
+      "published": 2001,
+      "accessed": "2026-12-25",
+      "scope_read": "Full author-hosted article, five experiments and discussion",
+      "access_limit": "Controlled small sets of familiar activities, inferences about cognitive schemas; does not establish a canonical segmentation for any research question.",
+      "evidence_chain": "S20261225T1150Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1150Z-S02",
+      "key": "doi:10.3758/s13428-022-01832-5",
+      "url": "https://doi.org/10.3758/s13428-022-01832-5",
+      "title": "Measuring event segmentation: An investigation into the stability of event boundary agreement across groups",
+      "type": "journal article",
+      "reporter_role": "Sasmita and Swallow, cognitive researchers",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full author PDF, bootstrapping comparisons of groups of 2–32",
+      "access_limit": "Resampled specific datasets; lab and online material differ together; not a universal minimum sample requirement.",
+      "evidence_chain": "S20261225T1150Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1150Z-S03",
+      "key": "doi:10.1016/j.cognition.2020.104450",
+      "url": "https://doi.org/10.1016/j.cognition.2020.104450",
+      "title": "Culture influences how people divide continuous sensory experience into events",
+      "type": "journal article",
+      "reporter_role": "Swallow and Wang, cognitive and cultural psychologists",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract and methods plus conference predecessor",
+      "access_limit": "Two selected groups and particular videos; cultural interpretation is not randomized, and no broad population generalization.",
+      "evidence_chain": "S20261225T1150Z-C03",
+      "related_ids": [
+        "S20261225T1150Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S04",
+      "key": "doi:10.3758/s13421-024-01525-8",
+      "url": "https://doi.org/10.3758/s13421-024-01525-8",
+      "title": "People can reliably detect action changes and goal changes during naturalistic perception",
+      "type": "journal article",
+      "reporter_role": "Su and Swallow, cognitive researchers",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article PDF, abstract, procedure and interpretation",
+      "access_limit": "Observed association and statistical adjustment do not directly establish a person's actual intention; constrained stimuli.",
+      "evidence_chain": "S20261225T1150Z-C04",
+      "related_ids": [
+        "S20261225T1150Z-S01",
+        "S20261225T1150Z-S02",
+        "S20261225T1150Z-S03"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S05",
+      "key": "doi:10.3389/fpsyg.2014.01500",
+      "url": "https://doi.org/10.3389/fpsyg.2014.01500",
+      "title": "Segmentation of dance movement: effects of expertise, visual familiarity, motor experience and music",
+      "type": "journal article",
+      "reporter_role": "Bläsing, dance cognition researcher",
+      "published": 2015,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, two experiments",
+      "access_limit": "Specific dance phrase, repeated views and order limitations; not a test of better factual annotation.",
+      "evidence_chain": "S20261225T1150Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1150Z-S06",
+      "key": "doi:10.3390/vision4030035",
+      "url": "https://doi.org/10.3390/vision4030035",
+      "title": "Expert Event Segmentation of Dance Is Genre-Specific and Primes Verbal Memory",
+      "type": "journal article",
+      "reporter_role": "Di Nota and colleagues, perception researchers",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full text, 112 participants in six groups",
+      "access_limit": "Specific stimuli with different movement/voice characteristics, order/repeated-trial concerns; group selection by experience.",
+      "evidence_chain": "S20261225T1150Z-C06",
+      "related_ids": [
+        "S20261225T1150Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S07",
+      "key": "doi:10.3389/fpsyg.2021.733896",
+      "url": "https://doi.org/10.3389/fpsyg.2021.733896",
+      "title": "Shared Representations in Athletes: Segmenting Action Sequences From Taekwondo Reveals Implicit Agreement",
+      "type": "journal article",
+      "reporter_role": "sport cognition researchers",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full text, expert vs control segmentation and qualitative discussion",
+      "access_limit": "Small domain-specific sample and filmed forms; a referee is not ground truth for every perceptual question; no training or competition tactics retained.",
+      "evidence_chain": "S20261225T1150Z-C07",
+      "related_ids": [
+        "S20261225T1150Z-S05",
+        "S20261225T1150Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S08",
+      "key": "doi:10.1177/17470218231176471",
+      "url": "https://doi.org/10.1177/17470218231176471",
+      "title": "The role of visual and auditory information in social event segmentation",
+      "type": "journal article",
+      "reporter_role": "Ristic and Capozzi, social cognition researchers",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article; audiovisual, visual-only, audio-only variants of 135s video",
+      "access_limit": "Single staged clip, repeated view and explicit definitions, group threshold based on 2-second bins; not a general effect of all multimodal research.",
+      "evidence_chain": "S20261225T1150Z-C08",
+      "related_ids": [
+        "S20261225T1150Z-S04"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S09",
+      "key": "doi:10.1037/xlm0000367",
+      "url": "https://doi.org/10.1037/xlm0000367",
+      "title": "Event segmentation improves event memory up to one month later",
+      "type": "journal article",
+      "reporter_role": "Flores, Bailey, Eisenberg and Zacks, memory researchers",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Full institutional PDF; five experiments",
+      "access_limit": "Specific viewing and recall tasks; no inference to accuracy or retained context of research-team summaries.",
+      "evidence_chain": "S20261225T1150Z-C09",
+      "related_ids": [
+        "S20261225T1150Z-S01"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S10",
+      "key": "doi:10.1002/acp.940",
+      "url": "https://doi.org/10.1002/acp.940",
+      "title": "The cognitive representation of filmic event summaries",
+      "type": "journal article",
+      "reporter_role": "Schwan and Garsoffky, media cognition researchers",
+      "published": 2004,
+      "accessed": "2026-12-25",
+      "scope_read": "Publisher abstract; two event sequences and two summary designs",
+      "access_limit": "Abstract only; two event sequences, memory outcomes rather than interpretation accuracy.",
+      "evidence_chain": "S20261225T1150Z-C10",
+      "related_ids": [
+        "S20261225T1150Z-S09"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S11",
+      "key": "doi:10.1186/s41235-016-0043-2",
+      "url": "https://doi.org/10.1186/s41235-016-0043-2",
+      "title": "Effects of cues to event segmentation on subsequent memory",
+      "type": "journal article",
+      "reporter_role": "event cognition researchers",
+      "published": 2017,
+      "accessed": "2026-12-25",
+      "scope_read": "Detailed indexed article methods and PubMed abstract; three presentation conditions",
+      "access_limit": "Direct full-text open blocked; indexed methods and abstract; combined cues prevent attribution to any one component; not a universal editing prescription.",
+      "evidence_chain": "S20261225T1150Z-C11",
+      "related_ids": [
+        "S20261225T1150Z-S09",
+        "S20261225T1150Z-S10"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S12",
+      "key": "doi:10.1207/s15327809jls0401_2",
+      "url": "https://doi.org/10.1207/s15327809jls0401_2",
+      "title": "Interaction Analysis: Foundations and Practice",
+      "type": "journal article",
+      "reporter_role": "Jordan and Henderson, interaction analysis researchers",
+      "published": 1995,
+      "accessed": "2026-12-25",
+      "scope_read": "Public indexed full-text version, section 6 on beginnings/endings and segmentation",
+      "access_limit": "Methodological account with examples; no quantified comparison; public full-text rendering rather than publisher landing alone.",
+      "evidence_chain": "S20261225T1150Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261225T1150Z-S13",
+      "key": "url:https://juliekallio.com/2018/02/01/article-thoughts-interaction-analysis-by-jordan-and-henderson-1995/",
+      "url": "https://juliekallio.com/2018/02/01/article-thoughts-interaction-analysis-by-jordan-and-henderson-1995/",
+      "title": "Article Thoughts: Interaction Analysis, by Jordan and Henderson (1995)",
+      "type": "researcher blog",
+      "reporter_role": "Julie Kallio, education dissertation researcher",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Full reflection on research design",
+      "access_limit": "Planning reflection, not evidence that the revised design worked; no personal participant details retained.",
+      "evidence_chain": "S20261225T1150Z-C13",
+      "related_ids": [
+        "S20261225T1150Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S14",
+      "key": "doi:10.22318/icls2016.163",
+      "url": "https://doi.org/10.22318/icls2016.163",
+      "title": "Qualitative Analysis of Video Data: Standards and Heuristics",
+      "type": "conference paper",
+      "reporter_role": "Ramey and coauthors, learning sciences researchers",
+      "published": 2016,
+      "accessed": "2026-12-25",
+      "scope_read": "Full conference symposium on multiple datasets; unitization section and figure 2",
+      "access_limit": "Practitioner case-based heuristics, not standardized universal tolerances or independent performance tests; footage not inspected.",
+      "evidence_chain": "S20261225T1150Z-C14",
+      "related_ids": [
+        "S20261225T1150Z-S12"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S15",
+      "key": "doi:10.1080/08351813.2025.2528494",
+      "url": "https://doi.org/10.1080/08351813.2025.2528494",
+      "title": "Coding actions in social interaction: Potentials and problems",
+      "type": "journal article",
+      "reporter_role": "Deppermann and Gubina, conversation analysts",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Detailed indexed discussion of five problems; direct publisher view unavailable",
+      "access_limit": "Indexed article extracts rather than full direct view; argument based on case examples, not rates of ambiguous coding.",
+      "evidence_chain": "S20261225T1150Z-C15",
+      "related_ids": [
+        "S20261225T1150Z-S12",
+        "S20261224T0030Z-S06"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S16",
+      "key": "doi:10.1080/08351813.2025.2528495",
+      "url": "https://doi.org/10.1080/08351813.2025.2528495",
+      "title": "Negotiating shared understanding: Coding repair in social interaction",
+      "type": "journal article",
+      "reporter_role": "Healey, Hough, vom Lehn, Özkan and McCabe, interdisciplinary language researchers",
+      "published": 2025,
+      "accessed": "2026-12-25",
+      "scope_read": "Full publisher version at institutional repository; overview and discussion",
+      "access_limit": "Review and examples rather than a single controlled comparison; English/German data; no extrapolation to health diagnosis.",
+      "evidence_chain": "S20261225T1150Z-C16",
+      "related_ids": [
+        "S20261225T1150Z-S15",
+        "S20261224T0030Z-S05"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S17",
+      "key": "doi:10.1177/0049124113500475",
+      "url": "https://doi.org/10.1177/0049124113500475",
+      "title": "Coding In-depth Semistructured Interviews: Problems of Unitization and Intercoder Reliability and Agreement",
+      "type": "journal article",
+      "reporter_role": "Campbell and coauthors, organizational sociologists",
+      "published": 2013,
+      "accessed": "2026-12-25",
+      "scope_read": "Full institutional PDF; example project of 101 transcripts",
+      "access_limit": "One complex project; raw percentage measure not chance corrected, authors acknowledge potential cueing; negotiation is not independent reliability.",
+      "evidence_chain": "S20261225T1150Z-C17",
+      "related_ids": [
+        "S20261225T1150Z-S15",
+        "S20261225T1150Z-S14"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S18",
+      "key": "doi:10.2307/271061",
+      "url": "https://doi.org/10.2307/271061",
+      "title": "On the Reliability of Unitizing Continuous Data",
+      "type": "methods article",
+      "reporter_role": "Klaus Krippendorff, methodological researcher",
+      "published": 1995,
+      "accessed": "2026-12-25",
+      "scope_read": "Indexed abstract; full article access not established",
+      "access_limit": "Methodological derivation, abstract only; no empirical comparison inspected.",
+      "evidence_chain": "S20261225T1150Z-C18",
+      "related_ids": [
+        "S20261225T1150Z-S17"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S19",
+      "key": "doi:10.3758/bf03192842",
+      "url": "https://doi.org/10.3758/bf03192842",
+      "title": "Observer agreement for event sequences: Methods and software for sequence alignment and reliability estimates",
+      "type": "journal article",
+      "reporter_role": "Quera, Bakeman and Gnisci, observational methodologists",
+      "published": 2007,
+      "accessed": "2026-12-25",
+      "scope_read": "Full publisher PDF, sequence alignment and simulation",
+      "access_limit": "Simulation and mutually exclusive/exhaustive categories; no claim about overlapping naturalistic events or gold-standard event identity.",
+      "evidence_chain": "S20261225T1150Z-C19",
+      "related_ids": [
+        "S20261225T1150Z-S18"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S20",
+      "key": "doi:10.3758/brm.41.1.137",
+      "url": "https://doi.org/10.3758/brm.41.1.137",
+      "title": "Observer Agreement for Timed-Event Sequential Data: A Comparison of Time-Based and Event-Based Algorithms",
+      "type": "journal article",
+      "reporter_role": "Bakeman, Quera and Gnisci, observational methodologists",
+      "published": 2009,
+      "accessed": "2026-12-25",
+      "scope_read": "Full public author copy, simulated comparisons and example tables",
+      "access_limit": "Simulated observer accuracy and predefined event system; implementation-specific examples do not establish which metric is always right.",
+      "evidence_chain": "S20261225T1150Z-C20",
+      "related_ids": [
+        "S20261225T1150Z-S19"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S21",
+      "key": "doi:10.1177/16094069211002418",
+      "url": "https://doi.org/10.1177/16094069211002418",
+      "title": "Visual and Statistical Methods to Calculate Intercoder Reliability for Time-Resolved Observational Research",
+      "type": "journal article",
+      "reporter_role": "Malviya, Buswell and Berdanier, engineering education researchers",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, novel overlap comparisons and worked examples",
+      "access_limit": "Method development with two observational examples; not independent validation across domains or every chance-adjustment assumption.",
+      "evidence_chain": "S20261225T1150Z-C21",
+      "related_ids": [
+        "S20261225T1150Z-S20"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S22",
+      "key": "doi:10.1007/s10869-017-9506-9",
+      "url": "https://doi.org/10.1007/s10869-017-9506-9",
+      "title": "Modeling Temporal Interaction Dynamics in Organizational Settings",
+      "type": "journal article",
+      "reporter_role": "organizational psychology methodologists",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, defining units and tools sections",
+      "access_limit": "Methods article with illustrative cases; no experimental comparison of all methods.",
+      "evidence_chain": "S20261225T1150Z-C22",
+      "related_ids": [
+        "S20261225T1150Z-S20",
+        "S20261225T1150Z-S17"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S23",
+      "key": "doi:10.1177/1046496420904126",
+      "url": "https://doi.org/10.1177/1046496420904126",
+      "title": "Capturing Team Dynamics in the Wild: The Communication Analysis Tool",
+      "type": "journal article",
+      "reporter_role": "Klonek, Meinecke, Hay and Parker, organizational researchers",
+      "published": 2020,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, field example and reliability measures",
+      "access_limit": "One example field context, count-based ICC does not test timing agreement; software author report not independent product evaluation.",
+      "evidence_chain": "S20261225T1150Z-C23",
+      "related_ids": [
+        "S20261225T1150Z-S22"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S24",
+      "key": "doi:10.1136/bmjstel-2017-000233",
+      "url": "https://doi.org/10.1136/bmjstel-2017-000233",
+      "title": "DE-CODE: a coding scheme for assessing debriefing interactions",
+      "type": "journal article",
+      "reporter_role": "Seelandt and coauthors, simulation debriefing researchers",
+      "published": 2018,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article methods, indexed abstract results; 32 facilitator and 15 learner codes",
+      "access_limit": "Specific debriefing settings, not a universal clinical or learning outcome claim; full numeric live/video comparison not recovered here.",
+      "evidence_chain": "S20261225T1150Z-C24",
+      "related_ids": [
+        "S20261225T1150Z-S23"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S25",
+      "key": "doi:10.1038/s41598-022-07169-5",
+      "url": "https://doi.org/10.1038/s41598-022-07169-5",
+      "title": "A simulated comparison of behavioural observation sampling methods",
+      "type": "journal article",
+      "reporter_role": "behavioural observation methodologists",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Full article, 1,800 simulated hours with frequency and duration conditions",
+      "access_limit": "Simulation with stipulated distributions and timing; not a general comparison of human labor, observer fatigue, or every real-world phenomenon.",
+      "evidence_chain": "S20261225T1150Z-C25",
+      "related_ids": [
+        "S20261225T1150Z-S20"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S26",
+      "key": "url:https://github.com/olivierfriard/BORIS/discussions/740",
+      "url": "https://github.com/olivierfriard/BORIS/discussions/740",
+      "title": "Simultaneous state events? (BORIS discussion #740)",
+      "type": "GitHub discussion",
+      "reporter_role": "research tool user and maintainer",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Public report and maintainer reply",
+      "access_limit": "User report and maintainer explanation in 2024, no current-version test or confirmation that the workaround met the need.",
+      "evidence_chain": "S20261225T1150Z-C26",
+      "related_ids": [
+        "S20261225T1150Z-S21"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S27",
+      "key": "url:https://github.com/olivierfriard/BORIS/issues/758",
+      "url": "https://github.com/olivierfriard/BORIS/issues/758",
+      "title": "Timestamp/frame mismatch for simultaneous coded events (BORIS issue #758)",
+      "type": "GitHub issue",
+      "reporter_role": "research tool user",
+      "published": 2024,
+      "accessed": "2026-12-25",
+      "scope_read": "Public report, no visible resolution",
+      "access_limit": "Single unverified report, no visible fix or version-specific test.",
+      "evidence_chain": "S20261225T1150Z-C27",
+      "related_ids": [
+        "S20261225T1150Z-S26"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S28",
+      "key": "url:https://github.com/djvill/elan-file-checkers",
+      "url": "https://github.com/djvill/elan-file-checkers",
+      "title": "APLS Transcription Checker (elan-file-checkers)",
+      "type": "GitHub repository",
+      "reporter_role": "Dan Villarreal, linguistics researcher/developer",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public README explaining checker and examples",
+      "access_limit": "Provider documentation, not run; threshold is corpus-specific, no independent usability or outcome test.",
+      "evidence_chain": "S20261225T1150Z-C28",
+      "related_ids": [
+        "S20261225T1150Z-S27"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S29",
+      "key": "url:https://github.com/cbodnaruk/ELAN-Workshop",
+      "url": "https://github.com/cbodnaruk/ELAN-Workshop",
+      "title": "ELAN Workshop",
+      "type": "public course repository",
+      "reporter_role": "documentary linguistics workshop instructor",
+      "published": null,
+      "accessed": "2026-12-25",
+      "scope_read": "Public README, recording, segmentation and transcription sections",
+      "access_limit": "One instructor account and tutorial rather than measured time or evidence of unmet need; no participant materials accessed.",
+      "evidence_chain": "S20261225T1150Z-C29",
+      "related_ids": [
+        "S20261225T1150Z-S28"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S30",
+      "key": "doi:10.1109/iccv48922.2021.00797",
+      "url": "https://doi.org/10.1109/iccv48922.2021.00797",
+      "title": "Generic Event Boundary Detection: A Benchmark for Event Segmentation",
+      "type": "conference paper",
+      "reporter_role": "Shou and coauthors, computer vision researchers",
+      "published": 2021,
+      "accessed": "2026-12-25",
+      "scope_read": "Full CVF paper, annotation training and evaluation sections",
+      "access_limit": "Internet clip benchmark and guideline-selected granularity; no proof that output matches research-specific action categories; no models run.",
+      "evidence_chain": "S20261225T1150Z-C30",
+      "related_ids": [
+        "S20261225T1150Z-S01",
+        "S20261225T1150Z-S02"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S31",
+      "key": "url:https://github.com/showlab/GEB-Plus",
+      "url": "https://github.com/showlab/GEB-Plus",
+      "title": "GEB+: A Benchmark for Generic Event Boundary Captioning, Grounding and Retrieval",
+      "type": "GitHub research repository",
+      "reporter_role": "GEB+ research authors",
+      "published": 2022,
+      "accessed": "2026-12-25",
+      "scope_read": "Public README and dataset documentation",
+      "access_limit": "Project documentation, data and models not accessed; related benchmark extension not independent evidence about human research annotation.",
+      "evidence_chain": "S20261225T1150Z-C31",
+      "related_ids": [
+        "S20261225T1150Z-S30"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S32",
+      "key": "url:https://github.com/happyharrycn/actionformer_release/issues/119",
+      "url": "https://github.com/happyharrycn/actionformer_release/issues/119",
+      "title": "Some Confusion about annotation (ActionFormer issue #119)",
+      "type": "GitHub issue",
+      "reporter_role": "benchmark user and project collaborator",
+      "published": 2023,
+      "accessed": "2026-12-25",
+      "scope_read": "Public issue and replies",
+      "access_limit": "Single public report; no data inspected, occurrence not independently established.",
+      "evidence_chain": "S20261225T1150Z-C32",
+      "related_ids": [
+        "S20261225T1150Z-S30"
+      ]
+    },
+    {
+      "id": "S20261225T1150Z-S33",
+      "key": "url:https://github.com/meituan-longcat/LARYBench/issues/15",
+      "url": "https://github.com/meituan-longcat/LARYBench/issues/15",
+      "title": "Annotation Quality Problems in LARYBench Human_1st Classification (#15)",
+      "type": "GitHub issue",
+      "reporter_role": "benchmark user and project contributor",
+      "published": 2026,
+      "accessed": "2026-12-25",
+      "scope_read": "Public issue and author/contributor replies",
+      "access_limit": "Public developer exchange, no independent dataset audit or new release; suggested approach not an implemented solution.",
+      "evidence_chain": "S20261225T1150Z-C33",
+      "related_ids": [
+        "S20261225T1150Z-S32"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261225T1150Z-O01",
+      "source_id": "S20261225T1150Z-S01",
+      "locator": "Full author-hosted article, five experiments and discussion",
+      "evidence_kind": "reported finding",
+      "observation": "Participants marked fine and coarse boundaries in everyday activities; coarse boundaries were closer to fine boundaries than chance. Concurrent verbal description strengthened alignment. Attempts to manipulate familiarity through instruction or selecting experts did not succeed. Readers regrouped brief fine-unit descriptions with considerable agreement with original coarse boundaries but used fewer units.",
+      "interpretation": "The way observers describe activity can change the granularity of its perceived structure; a transcript can transmit some structure without reproducing the video.",
+      "limits": "Controlled small sets of familiar activities, inferences about cognitive schemas; does not establish a canonical segmentation for any research question.",
+      "context": "cognitive event research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology"
+      ],
+      "activities": [
+        "segmenting",
+        "remembering",
+        "describing"
+      ],
+      "methods": [
+        "video experiment",
+        "hierarchical comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "multiple granularity",
+        "null finding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O02",
+      "source_id": "S20261225T1150Z-S02",
+      "locator": "Full author PDF, bootstrapping comparisons of groups of 2–32",
+      "evidence_kind": "reported finding",
+      "observation": "Depending on measure and material, 6–18 viewers were needed to detect movie-specific segmentation reliably within a sample. Group-to-group agreement and fine-grained comparisons stabilized sooner than individual-to-group and coarse-grained ones. Agreement index stabilized around 14 in laboratory commercial films and 18 in online everyday videos.",
+      "interpretation": "The intended inference determines what counts as an adequate comparison: group event maps versus one person's similarity to a group.",
+      "limits": "Resampled specific datasets; lab and online material differ together; not a universal minimum sample requirement.",
+      "context": "event perception methodology",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology",
+        "methods"
+      ],
+      "activities": [
+        "estimating boundaries",
+        "sample planning"
+      ],
+      "methods": [
+        "bootstrap comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "sample dependence",
+        "individual variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O03",
+      "source_id": "S20261225T1150Z-S03",
+      "locator": "Publisher abstract and methods plus conference predecessor",
+      "evidence_kind": "reported finding",
+      "observation": "US and Indian viewers segmented activities filmed in the US and India. US viewers marked more events and their boundaries corresponded more with visual changes, whereas Indian viewers' boundaries corresponded more with goal changes. No evidence that match between the viewer and filming setting affected segmentation.",
+      "interpretation": "Normative segmentation can be culturally situated; disagreement need not represent a coding error or lack of familiarity.",
+      "limits": "Two selected groups and particular videos; cultural interpretation is not randomized, and no broad population generalization.",
+      "context": "cross-cultural perception",
+      "regions": [
+        "India",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "cognitive psychology"
+      ],
+      "activities": [
+        "comparing event perceptions"
+      ],
+      "methods": [
+        "video segmentation task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "cultural variation",
+        "null familiarity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O04",
+      "source_id": "S20261225T1150Z-S04",
+      "locator": "Full article PDF, abstract, procedure and interpretation",
+      "evidence_kind": "reported finding",
+      "observation": "Untrained observers consistently identified action and goal changes in both first- and third-person everyday activity videos; the relationship with identified event boundaries remained after accounting for visual change and onsets/offsets of object contact.",
+      "interpretation": "A boundary in a stream is not necessarily a simple visual transition; perceived goals constitute a distinct kind of evidence.",
+      "limits": "Observed association and statistical adjustment do not directly establish a person's actual intention; constrained stimuli.",
+      "context": "naturalistic perception",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology"
+      ],
+      "activities": [
+        "identifying activity transitions"
+      ],
+      "methods": [
+        "video segmentation",
+        "visual feature comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "goal inference",
+        "multiple cues"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O05",
+      "source_id": "S20261225T1150Z-S05",
+      "locator": "Full article, two experiments",
+      "evidence_kind": "reported finding",
+      "observation": "Experienced dancers marked fewer boundaries than nondancers, particularly early in viewing; music increased boundaries among nondancers but reduced them among dancers. Amateurs who learned the phrase later marked fewer boundaries in some trials.",
+      "interpretation": "Perceptual units can be altered by learning a movement, not simply through more accurate timestamp capture.",
+      "limits": "Specific dance phrase, repeated views and order limitations; not a test of better factual annotation.",
+      "context": "dance cognition",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology",
+        "dance research"
+      ],
+      "activities": [
+        "learning",
+        "segmenting movements"
+      ],
+      "methods": [
+        "video experiment",
+        "pre/post practice"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "embodied expertise",
+        "modality"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O06",
+      "source_id": "S20261225T1150Z-S06",
+      "locator": "Full text, 112 participants in six groups",
+      "evidence_kind": "reported finding",
+      "observation": "Expert segmentation differences did not broadly transfer to unfamiliar genres or acting sequences. Authors report familiar-genre effects especially among Bharatanatyam dancers and note the segmentation effect was limited to the first half of ten trials; not all predicted expertise effects appeared.",
+      "interpretation": "Domain specialization changes what observers treat as a unit, but expertise in another domain need not transfer; repeated exposure can reduce sensitivity to first encounter.",
+      "limits": "Specific stimuli with different movement/voice characteristics, order/repeated-trial concerns; group selection by experience.",
+      "context": "performing arts research",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology"
+      ],
+      "activities": [
+        "testing expertise transfer"
+      ],
+      "methods": [
+        "video task",
+        "group comparisons"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "limited transfer",
+        "stimulus differences"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O07",
+      "source_id": "S20261225T1150Z-S07",
+      "locator": "Full text, expert vs control segmentation and qualitative discussion",
+      "evidence_kind": "reported finding",
+      "observation": "Expert athletes showed greater agreement about boundary locations, but expertise did not systematically change the grain size; individuals varied widely in number of units. Authors also compared patterns descriptively with a referee's boundaries and participants' stated criteria.",
+      "interpretation": "A group might converge in boundary placement without choosing the same number of units; shared expertise and granularity are separate.",
+      "limits": "Small domain-specific sample and filmed forms; a referee is not ground truth for every perceptual question; no training or competition tactics retained.",
+      "context": "sport perception research",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology",
+        "sport science"
+      ],
+      "activities": [
+        "comparing perceived units"
+      ],
+      "methods": [
+        "video segmentation",
+        "self-report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "shared expertise",
+        "individual differences"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O08",
+      "source_id": "S20261225T1150Z-S08",
+      "locator": "Full article; audiovisual, visual-only, audio-only variants of 135s video",
+      "evidence_kind": "reported finding",
+      "observation": "Group-defined boundaries overlapped for social/non-social judgments but some were unique to modality and order. Individual reliability averaged .401 audiovisual versus .347 single modality; social vs nonsocial consistency .504 versus .416. Some consistency differences depended on order and task.",
+      "interpretation": "A researcher's choice of sensory stream and what counts as social activity can change the resulting event map; one modality may still retain many boundaries.",
+      "limits": "Single staged clip, repeated view and explicit definitions, group threshold based on 2-second bins; not a general effect of all multimodal research.",
+      "context": "social interaction perception",
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology"
+      ],
+      "activities": [
+        "comparing modalities",
+        "segmenting"
+      ],
+      "methods": [
+        "video/audio experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "modality dependence",
+        "overlap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O09",
+      "source_id": "S20261225T1150Z-S09",
+      "locator": "Full institutional PDF; five experiments",
+      "evidence_kind": "reported finding",
+      "observation": "Attending to meaningful event divisions while viewing videos improved subsequent memory versus comparison tasks at delays from ten minutes to one month; individual segmentation agreement also predicted later memory.",
+      "interpretation": "Asking viewers to segment changes the activity they perform, not just how researchers label a recording. It may affect recall-based studies.",
+      "limits": "Specific viewing and recall tasks; no inference to accuracy or retained context of research-team summaries.",
+      "context": "memory research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology"
+      ],
+      "activities": [
+        "manipulating viewing task"
+      ],
+      "methods": [
+        "controlled experiments",
+        "delayed memory tests"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reactivity",
+        "memory"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O10",
+      "source_id": "S20261225T1150Z-S10",
+      "locator": "Publisher abstract; two event sequences and two summary designs",
+      "evidence_kind": "reported finding",
+      "observation": "Summaries retaining boundary moments were perceived as more structured and recalled more coherently than those retaining segment middles; retention was not more complete than for unshortened portrayals. Recalled event steps overlapped only moderately across boundary summaries.",
+      "interpretation": "Condensing around transitions can change what is remembered without replacing whole-record review.",
+      "limits": "Abstract only; two event sequences, memory outcomes rather than interpretation accuracy.",
+      "context": "film cognition",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology",
+        "media research"
+      ],
+      "activities": [
+        "summary design",
+        "recall"
+      ],
+      "methods": [
+        "experimental comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "meaningful selection",
+        "ordinary alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O11",
+      "source_id": "S20261225T1150Z-S11",
+      "locator": "Detailed indexed article methods and PubMed abstract; three presentation conditions",
+      "evidence_kind": "reported finding",
+      "observation": "Videos were shown unedited or with combined attention cues at normed event boundaries or midpoints. Boundary cuing improved memory, and midpoint cues also improved memory to a lesser degree.",
+      "interpretation": "Facilitating structured attention may matter even if a particular proposed boundary is imperfect; the cue itself is an intervention.",
+      "limits": "Direct full-text open blocked; indexed methods and abstract; combined cues prevent attribution to any one component; not a universal editing prescription.",
+      "context": "memory research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experimental psychology"
+      ],
+      "activities": [
+        "cuing attention"
+      ],
+      "methods": [
+        "controlled video experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "observer reactivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O12",
+      "source_id": "S20261225T1150Z-S12",
+      "locator": "Public indexed full-text version, section 6 on beginnings/endings and segmentation",
+      "evidence_kind": "reported experience",
+      "observation": "Authors describe iterative chunking: analysts first noticed changes, then returned to articulate the criteria, drawing on contextual knowledge and sometimes local expertise. Classroom example shows an official end bell preceded participants' jointly achieved closing.",
+      "interpretation": "An event may be actively accomplished by participants, not fixed by an external interval, and its boundaries may become the research question.",
+      "limits": "Methodological account with examples; no quantified comparison; public full-text rendering rather than publisher landing alone.",
+      "context": "interaction analysis",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "ethnographic research",
+        "learning sciences"
+      ],
+      "activities": [
+        "discovering event structure",
+        "reviewing video"
+      ],
+      "methods": [
+        "interaction analysis",
+        "iterative observation"
+      ],
+      "frameworks_or_combinations": [
+        "Interaction Analysis"
+      ],
+      "tools": [],
+      "signals": [
+        "participant meaning",
+        "theory-driven unit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O13",
+      "source_id": "S20261225T1150Z-S13",
+      "locator": "Full reflection on research design",
+      "evidence_kind": "reported experience",
+      "observation": "Author considered the method too micro-level for her narrative questions, but found useful directions for identifying discrepant evidence, beginnings/endings and activity outside formal schedules. Video permission constraints meant working from fieldnotes instead.",
+      "interpretation": "A method can generate questions without being adopted wholesale; fieldnotes may be the appropriate representation when filming is unsuitable.",
+      "limits": "Planning reflection, not evidence that the revised design worked; no personal participant details retained.",
+      "context": "education research",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research"
+      ],
+      "activities": [
+        "choosing methods",
+        "fieldnote analysis"
+      ],
+      "methods": [
+        "research reflection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "ethical constraints",
+        "nontechnical alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O14",
+      "source_id": "S20261225T1150Z-S14",
+      "locator": "Full conference symposium on multiple datasets; unitization section and figure 2",
+      "evidence_kind": "reported experience",
+      "observation": "Classroom researchers used rough activity grids, density of sensitizing tags and episode checks before detailed turn coding. They spent substantial time discussing what counted as an episode; changing theoretical frameworks led to different units on identical video. Other group used multiple camera views to expand around moments of interest.",
+      "interpretation": "Different levels of agreement serve different decisions; tracing early unit selection can reveal how a qualitative analysis came to exist rather than simply score code agreement.",
+      "limits": "Practitioner case-based heuristics, not standardized universal tolerances or independent performance tests; footage not inspected.",
+      "context": "learning sciences",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "multimodal research"
+      ],
+      "activities": [
+        "sampling episodes",
+        "transcription",
+        "coding"
+      ],
+      "methods": [
+        "iterative video analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unit ambiguity",
+        "representativeness"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O15",
+      "source_id": "S20261225T1150Z-S15",
+      "locator": "Detailed indexed discussion of five problems; direct publisher view unavailable",
+      "evidence_kind": "reported experience",
+      "observation": "Authors describe cases where a naturally occurring action expands after a first plausible boundary and can require a different code when continuation is included. Prosodic detail and later uptake can change the action's interpretation; fixed mutually exclusive coding units can conflict with this.",
+      "interpretation": "Some action boundaries are revisable in light of later turns; forcing independent fixed events can change the object of inquiry.",
+      "limits": "Indexed article extracts rather than full direct view; argument based on case examples, not rates of ambiguous coding.",
+      "context": "conversation analysis",
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "linguistics"
+      ],
+      "activities": [
+        "action categorization",
+        "unit selection"
+      ],
+      "methods": [
+        "case analysis",
+        "conversation analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "context-sensitive boundaries",
+        "coding limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O16",
+      "source_id": "S20261225T1150Z-S16",
+      "locator": "Full publisher version at institutional repository; overview and discussion",
+      "evidence_kind": "reported experience",
+      "observation": "Existing repair protocols trade interactional detail for systematic comparisons; repair functions are harder to encode than more observable forms. Authors describe how manual and automated coding expand scale and support interdisciplinary inquiry, but emphasize that codes need validation.",
+      "interpretation": "Partial codability can be useful without claiming exhaustive representation; a fine-grained case can answer a question missed by a scalable coding scheme.",
+      "limits": "Review and examples rather than a single controlled comparison; English/German data; no extrapolation to health diagnosis.",
+      "context": "language and interaction research",
+      "regions": [
+        "UK",
+        "Germany"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "research_types": [
+        "conversation analysis",
+        "mixed-methods research"
+      ],
+      "activities": [
+        "developing protocols",
+        "coding multimodal repair"
+      ],
+      "methods": [
+        "methodological review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "detail-scale tradeoff",
+        "context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O17",
+      "source_id": "S20261225T1150Z-S17",
+      "locator": "Full institutional PDF; example project of 101 transcripts",
+      "evidence_kind": "reported experience",
+      "observation": "The investigators initially coded different lengths of meaningful text; they standardized PI-defined units by providing uncoded marked passages to a second coder. Even after iterations independent agreement plateaued at 54% across all primary/secondary codes (65% primary only). They negotiated remaining differences, split coding into two passes and retained a codebook.",
+      "interpretation": "Shared units make the consistency of category assignments estimable but no longer independently test the unitizing decisions; resources and expertise shape the method.",
+      "limits": "One complex project; raw percentage measure not chance corrected, authors acknowledge potential cueing; negotiation is not independent reliability.",
+      "context": "semistructured interview analysis",
+      "regions": [
+        "Denmark",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research"
+      ],
+      "activities": [
+        "unitizing text",
+        "codebook refinement"
+      ],
+      "methods": [
+        "negotiated coding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ATLAS.ti"
+      ],
+      "signals": [
+        "workaround",
+        "expertise",
+        "limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O18",
+      "source_id": "S20261225T1150Z-S18",
+      "locator": "Indexed abstract; full article access not established",
+      "evidence_kind": "suggested solution",
+      "observation": "Proposes a chance-adjusted reliability coefficient for identifying units in a continuum, distinguishing agreement about locations and extent from agreement about category assignment.",
+      "interpretation": "Analysis of reproducibility may require assessing segmentation rather than treating researcher-defined units as given.",
+      "limits": "Methodological derivation, abstract only; no empirical comparison inspected.",
+      "context": "content analysis methodology",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research methods"
+      ],
+      "activities": [
+        "assessing unitization"
+      ],
+      "methods": [
+        "reliability coefficient"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "segmentation uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O19",
+      "source_id": "S20261225T1150Z-S19",
+      "locator": "Full publisher PDF, sequence alignment and simulation",
+      "evidence_kind": "reported finding",
+      "observation": "Without event onset times, two observers' unequal-length categorical sequences cannot necessarily be directly paired. Authors evaluated methods for optimal sequence alignment using simulation and developed ELign to calculate alignment-based kappa.",
+      "interpretation": "An apparent difference in event count can prevent direct comparison even when observers used the same codes; assumptions about missing events enter the alignment.",
+      "limits": "Simulation and mutually exclusive/exhaustive categories; no claim about overlapping naturalistic events or gold-standard event identity.",
+      "context": "observational methods",
+      "regions": [
+        "Spain",
+        "United States",
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods research"
+      ],
+      "activities": [
+        "aligning event sequences"
+      ],
+      "methods": [
+        "simulation",
+        "sequence alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ELign"
+      ],
+      "signals": [
+        "missing boundaries",
+        "existing tool"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O20",
+      "source_id": "S20261225T1150Z-S20",
+      "locator": "Full public author copy, simulated comparisons and example tables",
+      "evidence_kind": "reported finding",
+      "observation": "Five simulated algorithms (two time-based and three event-based) were compared. In an example, GSEQ identified possible omitted/extra events that other algorithms treated as category disagreements. An 80% overlap requirement also produced different matches. Authors recommend reporting time- and event-based measures.",
+      "interpretation": "Duration overlap, omission and classification error are different questions, not one universal reliability number.",
+      "limits": "Simulated observer accuracy and predefined event system; implementation-specific examples do not establish which metric is always right.",
+      "context": "observational methods",
+      "regions": [
+        "Spain",
+        "United States",
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods research"
+      ],
+      "activities": [
+        "assessing agreement"
+      ],
+      "methods": [
+        "simulation",
+        "event comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "GSEQ",
+        "INTERACT",
+        "The Observer"
+      ],
+      "signals": [
+        "metric dependence",
+        "multiple representations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O21",
+      "source_id": "S20261225T1150Z-S21",
+      "locator": "Full article, novel overlap comparisons and worked examples",
+      "evidence_kind": "suggested solution",
+      "observation": "Proposes visual and statistical representations for agreement when events partly overlap and multiple behaviors occur simultaneously; one technique maps coded durations to a grid at a selected resolution, another uses a point-cloud representation. The researchers reject assigning all timing deviations to total disagreement.",
+      "interpretation": "Representing duration and categories separately makes the meaning of disagreement inspectable; resolution remains an analytic choice.",
+      "limits": "Method development with two observational examples; not independent validation across domains or every chance-adjustment assumption.",
+      "context": "engineering education",
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative research",
+        "methods"
+      ],
+      "activities": [
+        "visualizing code agreement"
+      ],
+      "methods": [
+        "time-resolved comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "partial agreement",
+        "simultaneity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O22",
+      "source_id": "S20261225T1150Z-S22",
+      "locator": "Full article, defining units and tools sections",
+      "evidence_kind": "suggested solution",
+      "observation": "A speaker turn may serve a network question but a single turn can contain both an idea and its justification, requiring finer units. For group affect, fixed time intervals may be more fitting. The authors describe hiring one trained unitizer then independent coders, but caution that the unitizer might merge distinct behaviors.",
+      "interpretation": "The research question determines a useful unit; agreement after prior segmentation cannot validate that segmentation.",
+      "limits": "Methods article with illustrative cases; no experimental comparison of all methods.",
+      "context": "team interaction research",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "organizational research"
+      ],
+      "activities": [
+        "defining units",
+        "selecting methods"
+      ],
+      "methods": [
+        "interaction coding",
+        "time sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "The Observer XT",
+        "INTERACT"
+      ],
+      "signals": [
+        "ordinary alternatives",
+        "unit validity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O23",
+      "source_id": "S20261225T1150Z-S23",
+      "locator": "Full article, field example and reliability measures",
+      "evidence_kind": "reported experience",
+      "observation": "Field team initially relied on live coding while building trust for recording. In one 50-minute live-coded expert panel, absolute-frequency ICCs varied by code (.90 exploration, .80 exploitation, .55 inquiry). Their software distinguishes rank consistency from absolute frequency agreement.",
+      "interpretation": "Live coding may be useful when video is not permitted; agreement about overall frequencies is not proof of agreement on specific event boundaries.",
+      "limits": "One example field context, count-based ICC does not test timing agreement; software author report not independent product evaluation.",
+      "context": "team dynamics field research",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "organizational research"
+      ],
+      "activities": [
+        "live observation",
+        "coding"
+      ],
+      "methods": [
+        "timed-event sampling",
+        "ICC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Communication Analysis Tool"
+      ],
+      "signals": [
+        "recording constraints",
+        "existing alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O24",
+      "source_id": "S20261225T1150Z-S24",
+      "locator": "Full article methods, indexed abstract results; 32 facilitator and 15 learner codes",
+      "evidence_kind": "reported finding",
+      "observation": "Researchers first observed five debriefing videos and iteratively revised codes with experts, removing overlapping categories. They found satisfactory reliability using both live and recorded coding; every fourth video and all live sessions were double coded.",
+      "interpretation": "Methods and activity constraints can determine whether live observation is satisfactory rather than defaulting to full recordings.",
+      "limits": "Specific debriefing settings, not a universal clinical or learning outcome claim; full numeric live/video comparison not recovered here.",
+      "context": "team training research",
+      "regions": [
+        "Switzerland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research",
+        "education research"
+      ],
+      "activities": [
+        "iterative coding scheme design",
+        "live observation"
+      ],
+      "methods": [
+        "observation",
+        "reliability assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "DE-CODE",
+        "INTERACT"
+      ],
+      "signals": [
+        "non-video alternative",
+        "overlapping categories"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O25",
+      "source_id": "S20261225T1150Z-S25",
+      "locator": "Full article, 1,800 simulated hours with frequency and duration conditions",
+      "evidence_kind": "reported finding",
+      "observation": "Pinpoint sampling exhibited minimal mean error across simulated conditions; one-zero interval errors increased at longer intervals. Longer intervals increased variance in both. The simulated event and state streams used different frequencies/durations and allowed comparisons with known observation time.",
+      "interpretation": "Continuous exhaustive coding is not the only legitimate way to estimate behavior prevalence, but time proportions and counts of episodes must be distinguished.",
+      "limits": "Simulation with stipulated distributions and timing; not a general comparison of human labor, observer fatigue, or every real-world phenomenon.",
+      "context": "human and animal behavior methodology",
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods research"
+      ],
+      "activities": [
+        "sampling design"
+      ],
+      "methods": [
+        "simulation",
+        "time sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "R"
+      ],
+      "signals": [
+        "ordinary alternative",
+        "frequency vs duration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O26",
+      "source_id": "S20261225T1150Z-S26",
+      "locator": "Public report and maintainer reply",
+      "evidence_kind": "reported experience",
+      "observation": "User wanted to represent simultaneous contacts of one kind involving different individuals; starting a second event ended the first in their setup. Maintainer said distinct behavior labels were required in the then-current tool.",
+      "interpretation": "A software representation can constrain an investigator's ontology; separating labels may encode actor distinctions into the category rather than preserve a single concept.",
+      "limits": "User report and maintainer explanation in 2024, no current-version test or confirmation that the workaround met the need.",
+      "context": "behavior annotation",
+      "regions": [
+        "unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research"
+      ],
+      "activities": [
+        "annotating simultaneous events"
+      ],
+      "methods": [
+        "software discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BORIS"
+      ],
+      "signals": [
+        "constraint",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O27",
+      "source_id": "S20261225T1150Z-S27",
+      "locator": "Public report, no visible resolution",
+      "evidence_kind": "reported experience",
+      "observation": "Reporter said revisiting an existing event showed a media position/frame unequal to the saved value, making it difficult to annotate concurrent behavior at identical times.",
+      "interpretation": "A technical timestamp discrepancy differs from genuine uncertainty about whether events coincide.",
+      "limits": "Single unverified report, no visible fix or version-specific test.",
+      "context": "behavior annotation",
+      "regions": [
+        "unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational research"
+      ],
+      "activities": [
+        "timestamping",
+        "annotating overlap"
+      ],
+      "methods": [
+        "issue report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "BORIS"
+      ],
+      "signals": [
+        "technical friction",
+        "unresolved"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O28",
+      "source_id": "S20261225T1150Z-S28",
+      "locator": "Public README explaining checker and examples",
+      "evidence_kind": "reported experience",
+      "observation": "Developer reports nearly invisible short overlaps across ELAN tiers can create orphan turns in the target LaBB-CAT corpus; longer overlap can prevent phonetic alignment. Checker validates formats and tier conventions, flags overlaps and snaps near boundaries using a configurable threshold.",
+      "interpretation": "An interoperability workaround can resolve accidental timing gaps but also imposes a definition of acceptable overlap; intentional simultaneous speech must be distinguished from UI artifacts.",
+      "limits": "Provider documentation, not run; threshold is corpus-specific, no independent usability or outcome test.",
+      "context": "speech corpus research",
+      "regions": [
+        "New Zealand",
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "linguistics",
+        "research software"
+      ],
+      "activities": [
+        "transcription quality control"
+      ],
+      "methods": [
+        "file convention validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ELAN",
+        "Praat",
+        "LaBB-CAT",
+        "Shiny"
+      ],
+      "signals": [
+        "existing solution",
+        "interoperability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O29",
+      "source_id": "S20261225T1150Z-S29",
+      "locator": "Public README, recording, segmentation and transcription sections",
+      "evidence_kind": "reported experience",
+      "observation": "Instructor describes speaker-specific utterance segments then separate transcription and translation as necessary for long recordings, and calls segmentation the most time-consuming and tedious part. The workshop uses synchronized audio/video and separate tracks, while noting consent can require an alternative to video.",
+      "interpretation": "The task can be practical, repetitive work, but utterance boundaries and recording decisions retain analytic significance.",
+      "limits": "One instructor account and tutorial rather than measured time or evidence of unmet need; no participant materials accessed.",
+      "context": "documentary linguistics training",
+      "regions": [
+        "unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "linguistics",
+        "research education"
+      ],
+      "activities": [
+        "segmenting utterances",
+        "transcribing"
+      ],
+      "methods": [
+        "workshop",
+        "language documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "ELAN"
+      ],
+      "signals": [
+        "reported frustration",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O30",
+      "source_id": "S20261225T1150Z-S30",
+      "locator": "Full CVF paper, annotation training and evaluation sections",
+      "evidence_kind": "reported finding",
+      "observation": "Benchmark used approximately 60,000 video clips split into three sets. Around 40 annotators were trained, averaging about five minutes per video. Validation table indicates most usable videos received five annotations. Evaluation accepted separate rater references, using best match to account for plausible variation.",
+      "interpretation": "A taxonomy-free segmentation task can treat multiple human boundaries as legitimate rather than require one canonical event map.",
+      "limits": "Internet clip benchmark and guideline-selected granularity; no proof that output matches research-specific action categories; no models run.",
+      "context": "computer vision research",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "machine learning research"
+      ],
+      "activities": [
+        "constructing benchmarks",
+        "annotating boundaries"
+      ],
+      "methods": [
+        "multi-annotator benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [
+        "Kinetics-GEBD"
+      ],
+      "signals": [
+        "emerging capability",
+        "annotation variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O31",
+      "source_id": "S20261225T1150Z-S31",
+      "locator": "Public README and dataset documentation",
+      "evidence_kind": "observed",
+      "observation": "Authors describe raw 170,000 boundaries for about 12,000 clips from one to eight annotators, and filtered 40,000 anchors chosen by selecting the most consistent annotator and merging descriptions from others. Raw and filtered versions are separately documented.",
+      "interpretation": "An aggregate event representation preserves some diversity in descriptions while reducing diversity of boundary locations; filtering creates a different evidence object.",
+      "limits": "Project documentation, data and models not accessed; related benchmark extension not independent evidence about human research annotation.",
+      "context": "computer vision research",
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "machine learning research"
+      ],
+      "activities": [
+        "benchmarking",
+        "organizing annotations"
+      ],
+      "methods": [
+        "multi-annotator data"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation tradeoff",
+        "existing resource"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O32",
+      "source_id": "S20261225T1150Z-S32",
+      "locator": "Public issue and replies",
+      "evidence_kind": "reported experience",
+      "observation": "Reporter found overlapping instances with the same category in a benchmark and asked why they were not combined, later saying the cases were rare. Maintainer closed the issue due to inactivity and did not establish the correct interpretation.",
+      "interpretation": "Overlap could indicate co-occurring actions, ambiguous definitions or annotator error; issue closure does not resolve the ontology question.",
+      "limits": "Single public report; no data inspected, occurrence not independently established.",
+      "context": "video benchmark research",
+      "regions": [
+        "unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "machine learning research"
+      ],
+      "activities": [
+        "checking event labels"
+      ],
+      "methods": [
+        "issue discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "ambiguity",
+        "unresolved"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261225T1150Z-O33",
+      "source_id": "S20261225T1150Z-S33",
+      "locator": "Public issue and author/contributor replies",
+      "evidence_kind": "reported experience",
+      "observation": "Contributor acknowledged imprecise boundaries and inconsistent categories persisted despite machine-generated resegmentation and manual sampling. They characterized absolute benchmark accuracy as difficult to interpret; reporter proposed reviewing the taxonomy itself, and distinguishing hard samples from annotation errors. No completed revision was shown.",
+      "interpretation": "Emerging automated segmentation may reveal rather than solve inadequately specified categories; relative model comparison and accurate reconstruction are different objectives.",
+      "limits": "Public developer exchange, no independent dataset audit or new release; suggested approach not an implemented solution.",
+      "context": "machine learning benchmark research",
+      "regions": [
+        "unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "machine learning research"
+      ],
+      "activities": [
+        "benchmark quality assessment"
+      ],
+      "methods": [
+        "issue-based critique"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging technology",
+        "taxonomy ambiguity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Explore how investigators intentionally change the scale of attention during a first-pass encounter without fixing a permanent unit of analysis, and how learners or researchers decide that finer detail is irrelevant. Check prior microhistory, zoom, granularity and selective attention inventories before pursuing."
+}
