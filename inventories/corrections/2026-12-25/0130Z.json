@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "target": "inventories/sessions/2026-12-25/0130Z.json",
+  "checkpoint": "a88fc76795d7e9d64cdbaf69bbc5dd0d1c3083bf",
+  "reason": "Post-publication verification corrected a contact-count denominator and exact source titles. Original records and IDs remain.",
+  "corrections": [
+    {
+      "observation_id": "S20261225T0130Z-O12",
+      "replace": {
+        "observation": "Among 76 participating conference attendees, 329 diary reports corresponded to 199 contacts; 130 of those contacts were reported by both participants, not the overlap between sensors and diaries. Sensors recorded 316 contacts. At report level 191 diary entries matched sensor records, 407 sensor-recorded potential reports were absent from diaries, 104 diary reports did not match sensor records and 34 had unknown ID. Twenty percent of respondents with >1 reported contact said that the diary was too much work and 25% had difficulty remembering contacts."
+      },
+      "verification": [
+        "https://link.springer.com/article/10.1186/s12879-016-1676-y"
+      ]
+    },
+    {
+      "source_id": "S20261225T0130Z-S04",
+      "replace": {
+        "title": "Organizational network perceptions versus reality: A small world after all?"
+      },
+      "verification": [
+        "https://doi.org/10.1016/j.obhdp.2007.12.003"
+      ]
+    },
+    {
+      "source_id": "S20261225T0130Z-S14",
+      "replace": {
+        "title": "The relationship between self-reported received and perceived social support: a meta-analytic review"
+      },
+      "verification": [
+        "https://pubmed.ncbi.nlm.nih.gov/17308966/"
+      ]
+    }
+  ]
+}
