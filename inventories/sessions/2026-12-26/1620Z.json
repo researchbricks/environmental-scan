@@ -1,0 +1,4173 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1620Z",
+  "scheduled_for": "2026-12-26T16:20:00Z",
+  "recorded_at": "2026-12-26T16:27:11.793Z",
+  "note_path": "rounds/ongoing/2026-12-26/1620Z.md",
+  "status": "evidence",
+  "question": "How do researchers construct, contest and revise chronologies from incomplete and imperfectly dated physical records and partially ordered events? What can relative ordering, direct age estimates, inter-record marker alignment, model assumptions and uncertainty each establish; when does chronological reconstruction create a new capability or render a particular question unanswerable?",
+  "queries": [
+    "archaeological chronology Bayesian chronological modelling order stratigraphy multiple evidence uncertainty Bronk Ramsey OxCal archaeological dating methods critique",
+    "dendrochronology crossdating independent chronological reconstruction false rings missing rings chronology disagreement tree rings methodology",
+    "palaeoclimate chronology age depth model uncertainty compare age models Bacon Bchron radiocarbon sediment chronological uncertainty event synchronization",
+    "chronological reconstruction undated archaeological artifact seriation relative chronology correspondence analysis uncertainty stratigraphy archaeological methods",
+    "archaeological chronological modeling compare OxCal BCal ChronoModel Bchron Bayesian calibration software archaeologists user experience critique chronology",
+    "age depth model comparison different models Bacon Bchron clam sediment chronology uncertainty benchmarking empirical Blind tests age model",
+    "Harris matrix archaeology stratigraphy partial order digital chronology tool Harris Matrix composer stratigraphic disagreement archaeologists",
+    "archaeology chronology seriation uncertainty reproducible archaeological chronology software R package seriation archaeologists case study",
+    "OxCal archaeological chronological modelling users forum difficulty model agreement index help stratigraphy Bayesian dates OxCal Google groups",
+    "rbacon chronological age depth modeling github issue model ages age uncertainty sediment hiatus user problem",
+    "Harris matrix archaeological stratigraphy software GitHub issue archaeology phase chronology archaeologists digital stratigraphy Linked Data",
+    "dendrochronology crossdating software dplR COFECHA user limitations independent validation tree ring dates statistical crossdating research",
+    "paleoclimate chronological uncertainty leads lags synchronization age uncertainties event alignment paleoclimate records Bayesian different chronologies ice cores tephra",
+    "paleoclimate event synchronization chronological uncertainty age models simulated age uncertainty correlation proxies leads lags methodology",
+    "layer counting ice core chronology uncertainty independent synchronization volcanic horizons annual layer counting chronology GICC05 revised uncertainty",
+    "tephrochronology correlation independent dating marker horizons uncertainty synchronous events different sediment archives critique methodology",
+    "chronological archaeology statistical seriation frequency seriation test Peeples Schachner archaeological assemblage method chronology uncertainty",
+    "archaeological seriation Lipo Madsen iterative deterministic frequency seriation assumptions temporal sequence cultural history comparison",
+    "archaeological stratigraphic sequence diagrams Bayesian chronological models Dye Buck Harris matrix graph archaeological chronology R",
+    "chronological networks ChronoLog Levy Geeraerts Pluquet computer assisted chronological research consistency constraints Egypt archaeological chronology software",
+    "dendrochronological dating statistical tests false matches crossdating spurious correlation archaeological tree ring chronology validation English oak Baillie",
+    "dendrochronology chronology building missing rings false dating expert disagreement validation tree ring crossdating automated versus manual",
+    "crossdating tree rings chronology Bayesian radiocarbon wiggle matching historic buildings case dendrochronology insufficient rings date disagreement",
+    "dendrochronology dating practitioners dendrochronology forum tree ring crossdating difficulty chronology research community software",
+    "chronological uncertainty archaeology Bayesian chronological modeling prior assumptions Steier Rom criticism Bronk Ramsey 2000 Bayesian calibration",
+    "archaeological Bayesian chronological models alternative chronological assumptions model comparison dates archaeology case study disagreement chronology Bayesian modeling",
+    "Bayesian chronological modelling archaeology training practitioners barriers survey sample chronological projects archaeology  radiocarbon modelling reporting quality review reproducibility",
+    "age depth model uncertainty published chronologies reproducibility data metadata quality palaeoclimate modelling study age uncertainty repository GitHub"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory review",
+      "reason": "Question/title probes across 1,187 session inventories: chronology, stratigraphy, age-depth, crossdating, radiocarbon, temporal ordering and alignment found related material including 22 Dec 15:50, 23 Dec 17:10, 24 Dec 02:50, 24 Dec 13:40, 25 Dec 13:40, 25 Dec 22:30 and today 12:40. Not a claim of absent coverage."
+    },
+    {
+      "candidate": "Duplicate and overlap handling",
+      "reason": "Did not re-add earlier oxygen-isotope dendrochronology and Mexico study (22 Dec 15:50 S01–S05), Rethinking Halaf Chronologies and Dividing Time (24 Dec 02:50 S01/S03), or PalMod synthesis S20261219T2210Z-S02. Focus on chronology models, mismatch and timing of different record-forming events."
+    },
+    {
+      "candidate": "Evidence",
+      "reason": "Opened original methods/results for archaeological chronology, known-age model simulation, stratigraphic workflow, ChronoLog, comparative LANDO, GICC21, LegacyAge and Paleochrono, plus public documentation and four OxCal forum discussions with replies and one public GitHub issue. Abstract-only entries labeled. No private records, exact excavation locations beyond published general region, personal sample identifiers, sensitive human data, or tool testing claimed."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1620Z-S01",
+      "key": "url:https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/bayesian-chronological-modelling",
+      "url": "https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/bayesian-chronological-modelling",
+      "title": "Radiocarbon Dating and Chronological Modelling: Bayesian Chronological Modelling",
+      "type": "professional guidance",
+      "reporter_role": "Historic England",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Professional guidance; sections on chronology, model checks, sensitivity",
+      "access_limit": "Professional guidance, not an independent test of model accuracy.",
+      "evidence_chain": "S20261226T1620Z-C01",
+      "related_ids": [
+        "S20261226T1620Z-S02",
+        "S20261226T1620Z-S14",
+        "S20261226T1620Z-S15",
+        "S20261226T1620Z-S16"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S02",
+      "key": "url:https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/the-bayesian-process/",
+      "url": "https://historicengland.org.uk/images-books/publications/radiocarbon-dating-chronological-modelling/the-bayesian-process/",
+      "title": "Radiocarbon Dating and Chronological Modelling: The Bayesian Process",
+      "type": "professional guidance",
+      "reporter_role": "Historic England",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Professional guidance; research design, reporting and replication",
+      "access_limit": "Guidance; no comparative estimate.",
+      "evidence_chain": "S20261226T1620Z-C01",
+      "related_ids": [
+        "S20261226T1620Z-S01",
+        "S20261226T1620Z-S19",
+        "S20261226T1620Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S03",
+      "key": "url:https://www.cambridge.org/core/journals/american-antiquity/article/abs/seriation-method-and-its-evaluation/9a8e7be2d8876ee572dbcb0e48533c1d",
+      "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/seriation-method-and-its-evaluation/9A8E7BE2D8876EE572DBCB0E48533C1D",
+      "title": "Seriation Method and Its Evaluation",
+      "type": "methodological article",
+      "reporter_role": "Robert Dunnell",
+      "published": 1970,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract",
+      "access_limit": "Historical methodological analysis; abstract; criteria may not cover modern approaches.",
+      "evidence_chain": "S20261226T1620Z-C03",
+      "related_ids": [
+        "S20261226T1620Z-S04",
+        "S20261226T1620Z-S05",
+        "S20261226T1620Z-S06",
+        "S20261226T1620Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S04",
+      "key": "doi:10.2307/279310",
+      "url": "https://doi.org/10.2307/279310",
+      "title": "On the Methodological Validity of Frequency Seriation",
+      "type": "methodological critique",
+      "reporter_role": "Archaeological methodological critic",
+      "published": 1973,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher abstract; critique of popularity curves",
+      "access_limit": "Historical critique; does not establish that all subsequent seriation methods fail; abstract.",
+      "evidence_chain": "S20261226T1620Z-C04",
+      "related_ids": [
+        "S20261226T1620Z-S03",
+        "S20261226T1620Z-S07",
+        "S20261226T1620Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S05",
+      "key": "doi:10.2307/2694696",
+      "url": "https://doi.org/10.2307/2694696",
+      "title": "Seriation, Superposition, and Interdigitation: A History of Americanist Graphic Depictions of Culture Change",
+      "type": "historical methodological study",
+      "reporter_role": "Lyman, O'Brien and Lee",
+      "published": 1998,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Historical analysis; abstract, no accuracy benchmark.",
+      "evidence_chain": "S20261226T1620Z-C05",
+      "related_ids": [
+        "S20261226T1620Z-S03",
+        "S20261226T1620Z-S06"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S06",
+      "key": "url:https://www.cambridge.org/core/journals/american-antiquity/article/abs/stratigraphy-and-seriation/8195738886b56d21b549060459cfd5c4",
+      "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/stratigraphy-and-seriation/8195738886B56D21B549060459CFD5C4",
+      "title": "Stratigraphy and Seriation",
+      "type": "methodological article",
+      "reporter_role": "John Howland Rowe",
+      "published": 1961,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher abstract",
+      "access_limit": "Historical conceptual argument, abstract only; no universal guarantee from combining.",
+      "evidence_chain": "S20261226T1620Z-C06",
+      "related_ids": [
+        "S20261226T1620Z-S03",
+        "S20261226T1620Z-S08",
+        "S20261226T1620Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S07",
+      "key": "doi:10.1016/j.jas.2013.07.013",
+      "url": "https://doi.org/10.1016/j.jas.2013.07.013",
+      "title": "The goodness of fit and statistical significance of seriation solutions",
+      "type": "methods paper",
+      "reporter_role": "Marko Porčić",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract/introduction",
+      "access_limit": "Methods article; accessible excerpts; fitness is not validation of historical time.",
+      "evidence_chain": "S20261226T1620Z-C07",
+      "related_ids": [
+        "S20261226T1620Z-S03",
+        "S20261226T1620Z-S04",
+        "S20261226T1620Z-S09",
+        "S20261226T1620Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S08",
+      "key": "url:https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/abs/reliability-of-using-surface-data-for-seriation/04999ff2adbbb275a7642bf021f8f88e",
+      "url": "https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/abs/reliability-of-using-surface-data-for-seriation/04999FF2ADBBB275A7642BF021F8F88E",
+      "title": "The Reliability of Using Surface Data for Seriation",
+      "type": "comparative study",
+      "reporter_role": "Jordan T. Downey",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher abstract; seven sites in Peru",
+      "access_limit": "Seven sites; relative resemblance is not assemblage representativeness or absolute dating; no site coordinates retained.",
+      "evidence_chain": "S20261226T1620Z-C08",
+      "related_ids": [
+        "S20261226T1620Z-S06",
+        "S20261226T1620Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S09",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/pmc4414518/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4414518/",
+      "title": "A Theoretically-Sufficient and Computationally-Practical Technique for Deterministic Frequency Seriation",
+      "type": "method development",
+      "reporter_role": "Lipo and colleagues",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract; archaeological ceramic case and code/data",
+      "access_limit": "Authors' example, explicitly does not solve all seriation problems; no reproduction performed.",
+      "evidence_chain": "S20261226T1620Z-C09",
+      "related_ids": [
+        "S20261226T1620Z-S10",
+        "S20261226T1620Z-S11",
+        "S20261226T1620Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S10",
+      "key": "url:https://github.com/clipo/idss-seriation",
+      "url": "https://github.com/clipo/idss-seriation",
+      "title": "IDSS seriation implementation",
+      "type": "software repository",
+      "reporter_role": "Lipo and contributors",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Repository linked by original method paper",
+      "access_limit": "Not executed; same study chain; current maintenance not verified.",
+      "evidence_chain": "S20261226T1620Z-C09",
+      "related_ids": [
+        "S20261226T1620Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S11",
+      "key": "doi:10.1111/arcm.13066",
+      "url": "https://doi.org/10.1111/arcm.13066",
+      "title": "Prerequisites for a computational approach to Minoan chronology",
+      "type": "methodological article",
+      "reporter_role": "Archaeological chronology researchers",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts; pottery and absolute dates",
+      "access_limit": "Proposal and discussion; no independent test here; site details omitted.",
+      "evidence_chain": "S20261226T1620Z-C11",
+      "related_ids": [
+        "S20261226T1620Z-S03",
+        "S20261226T1620Z-S12",
+        "S20261226T1620Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S12",
+      "key": "url:https://packages.tesselle.org/kairos/",
+      "url": "https://packages.tesselle.org/kairos/",
+      "title": "Analysis of Chronological Patterns from Archaeological Count Data — kairos",
+      "type": "software documentation",
+      "reporter_role": "Tesselle maintainers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Package documentation",
+      "access_limit": "Documentation only; no benchmark or usability study.",
+      "evidence_chain": "S20261226T1620Z-C12",
+      "related_ids": [
+        "S20261226T1620Z-S07",
+        "S20261226T1620Z-S11",
+        "S20261226T1620Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S13",
+      "key": "url:https://github.com/archaeoscan/seriarc",
+      "url": "https://github.com/Archaeoscan/SeriARC",
+      "title": "SeriARC: Archaeological Seriation and Correspondence Analysis",
+      "type": "software repository",
+      "reporter_role": "SeriARC author",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Public repository readme",
+      "access_limit": "README author's claim; not run; manual rather than automated UI testing.",
+      "evidence_chain": "S20261226T1620Z-C13",
+      "related_ids": [
+        "S20261226T1620Z-S11",
+        "S20261226T1620Z-S12",
+        "S20261226T1620Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S14",
+      "key": "doi:10.1111/arcm.12998",
+      "url": "https://doi.org/10.1111/arcm.12998",
+      "title": "Bayesian radiocarbon modelling for beginners",
+      "type": "tutorial article",
+      "reporter_role": "Chronological modelling researchers",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts and teaching examples",
+      "access_limit": "Methodological tutorial; example models, no comparison of training outcomes.",
+      "evidence_chain": "S20261226T1620Z-C14",
+      "related_ids": [
+        "S20261226T1620Z-S01",
+        "S20261226T1620Z-S15",
+        "S20261226T1620Z-S28"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S15",
+      "key": "doi:10.1080/00438243.2015.1067640",
+      "url": "https://doi.org/10.1080/00438243.2015.1067640",
+      "title": "Quality in Bayesian chronological models in archaeology",
+      "type": "methodological critique",
+      "reporter_role": "Alex Bayliss",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Article and author-hosted PDF sections",
+      "access_limit": "Author assessment and guidance, not systematic effect evaluation.",
+      "evidence_chain": "S20261226T1620Z-C15",
+      "related_ids": [
+        "S20261226T1620Z-S01",
+        "S20261226T1620Z-S16",
+        "S20261226T1620Z-S17",
+        "S20261226T1620Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S16",
+      "key": "url:https://www.cambridge.org/core/journals/american-antiquity/article/myths-and-realities-of-bayesian-chronological-modeling-revealed/f02b247e777529f4500181216c307284",
+      "url": "https://www.cambridge.org/core/journals/american-antiquity/article/myths-and-realities-of-bayesian-chronological-modeling-revealed/F02B247E777529F4500181216C307284",
+      "title": "The Myths and Realities of Bayesian Chronological Modeling Revealed",
+      "type": "methodological discussion",
+      "reporter_role": "Bayesian chronological modelling authors",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Opened full article; methodological examples and reporting challenges",
+      "access_limit": "Practice/position article; particular examples not general independent outcomes.",
+      "evidence_chain": "S20261226T1620Z-C16",
+      "related_ids": [
+        "S20261226T1620Z-S15",
+        "S20261226T1620Z-S17",
+        "S20261226T1620Z-S19"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S17",
+      "key": "url:https://www.cambridge.org/core/journals/radiocarbon/article/use-of-bayesian-statistics-for-14c-dates-of-chronologically-ordered-samples-a-critical-analysis/c6f0f19625d6879dbc809e21d0ee7d38",
+      "url": "https://www.cambridge.org/core/journals/radiocarbon/article/use-of-bayesian-statistics-for-14c-dates-of-chronologically-ordered-samples-a-critical-analysis/C6F0F19625D6879DBC809E21D0EE7D38",
+      "title": "The Use of Bayesian Statistics for 14C Dates of Chronologically Ordered Samples: A Critical Analysis",
+      "type": "simulation and critique",
+      "reporter_role": "Steier and Rom",
+      "published": 2000,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract and article PDF",
+      "access_limit": "Historical software versions and simulated assumptions; not evidence every current tool has this problem.",
+      "evidence_chain": "S20261226T1620Z-C17",
+      "related_ids": [
+        "S20261226T1620Z-S18",
+        "S20261226T1620Z-S19",
+        "S20261226T1620Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S18",
+      "key": "doi:10.1017/s0959774307000145",
+      "url": "https://doi.org/10.1017/s0959774307000145",
+      "title": "Bradshaw and Bayes: Towards a Timetable for the Neolithic",
+      "type": "methodological article",
+      "reporter_role": "Bayliss and colleagues",
+      "published": 2007,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract and methodological introduction",
+      "access_limit": "Methodological framing, not new independent comparison.",
+      "evidence_chain": "S20261226T1620Z-C18",
+      "related_ids": [
+        "S20261226T1620Z-S17",
+        "S20261226T1620Z-S20",
+        "S20261226T1620Z-S21"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S19",
+      "key": "url:https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/how-many-dates-do-i-need/5669e28fef120f5e21b7e35a6c541046",
+      "url": "https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/how-many-dates-do-i-need/5669E28FEF120F5E21B7E35A6C541046",
+      "title": "How Many Dates Do I Need?: Using Simulations to Determine Robust Age Estimations of Archaeological Contexts",
+      "type": "methods tutorial; simulation",
+      "reporter_role": "Archaeological chronological modelling researchers",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Full text methods framing and worked scenarios",
+      "access_limit": "Simulation scenarios, not observed reduction in field costs; date needs depend on question and context.",
+      "evidence_chain": "S20261226T1620Z-C19",
+      "related_ids": [
+        "S20261226T1620Z-S02",
+        "S20261226T1620Z-S16",
+        "S20261226T1620Z-S17",
+        "S20261226T1620Z-S46"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S20",
+      "key": "doi:10.1371/journal.pone.0243719",
+      "url": "https://doi.org/10.1371/journal.pone.0243719",
+      "title": "Central European Early Bronze Age chronology revisited: A Bayesian examination of large-scale radiocarbon dating",
+      "type": "empirical reanalysis",
+      "reporter_role": "Central European archaeology researchers",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Full methods excerpts; multiple phase sequence, sensitivity",
+      "access_limit": "Conditional on collected samples and contiguous-phase assumptions; diagnostic agreement is not truth.",
+      "evidence_chain": "S20261226T1620Z-C20",
+      "related_ids": [
+        "S20261226T1620Z-S18",
+        "S20261226T1620Z-S21",
+        "S20261226T1620Z-S24",
+        "S20261224T0250Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S21",
+      "key": "url:https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/abs/radiocarbon-data-bayesian-modeling-and-alternative-historical-frameworks/2b5b61f459858da6f6a4b05b17a2457c",
+      "url": "https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/abs/radiocarbon-data-bayesian-modeling-and-alternative-historical-frameworks/2B5B61F459858DA6F6A4B05B17A2457C",
+      "title": "Radiocarbon Data, Bayesian Modeling, and Alternative Historical Frameworks: A Case Study From the US Southeast",
+      "type": "case reanalysis",
+      "reporter_role": "Archaeological chronology researchers",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract; legacy Appalachian data",
+      "access_limit": "Regional historical case, abstract; modeled alternatives not proof of one causal account.",
+      "evidence_chain": "S20261226T1620Z-C21",
+      "related_ids": [
+        "S20261226T1620Z-S20",
+        "S20261226T1620Z-S22",
+        "S20261226T1620Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S22",
+      "key": "doi:10.1016/j.jas.2019.105043",
+      "url": "https://doi.org/10.1016/j.jas.2019.105043",
+      "title": "Challenges in sample processing within radiocarbon dating and their impact in 14C-dates-as-data studies",
+      "type": "method review",
+      "reporter_role": "Becerra-Valdivia, Leal-Cervantes, Wood and Higham",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Review abstract and highlights",
+      "access_limit": "Review; domain-specific; where bias unquantifiable authors question sole reliance.",
+      "evidence_chain": "S20261226T1620Z-C22",
+      "related_ids": [
+        "S20261226T1620Z-S15",
+        "S20261226T1620Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S23",
+      "key": "doi:10.1515/opar-2024-0015",
+      "url": "https://doi.org/10.1515/opar-2024-0015",
+      "title": "The BIAD Standards: Recommendations for Archaeological Data Publication and Insights From the Big Interdisciplinary Archaeological Database",
+      "type": "standards and practice report",
+      "reporter_role": "BIAD project researchers",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Data publication recommendations",
+      "access_limit": "Project recommendations; no measured adoption or verification of all legacy data.",
+      "evidence_chain": "S20261226T1620Z-C23",
+      "related_ids": [
+        "S20261226T1620Z-S02",
+        "S20261226T1620Z-S15",
+        "S20261226T1620Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S24",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0305440323000432",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440323000432",
+      "title": "Bayesian chronology construction and substance time",
+      "type": "conceptual methodology",
+      "reporter_role": "Thomas Dye",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts; event vs substance-time conceptualization",
+      "access_limit": "Method/theory article; particular genealogy models not a universal account.",
+      "evidence_chain": "S20261226T1620Z-C24",
+      "related_ids": [
+        "S20261226T1620Z-S25",
+        "S20261226T1620Z-S26",
+        "S20261226T1620Z-S20"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S25",
+      "key": "doi:10.1016/j.jas.2015.08.008",
+      "url": "https://doi.org/10.1016/j.jas.2015.08.008",
+      "title": "Archaeological sequence diagrams and Bayesian chronological models",
+      "type": "method development",
+      "reporter_role": "Thomas Dye and Caitlin Buck",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract and author manuscript sections; graph example",
+      "access_limit": "Proof of concept; particular example; not usability or accuracy trial.",
+      "evidence_chain": "S20261226T1620Z-C25",
+      "related_ids": [
+        "S20261226T1620Z-S24",
+        "S20261226T1620Z-S26",
+        "S20261226T1620Z-S28",
+        "S20261226T1620Z-S37"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S26",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0305440320301461",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440320301461",
+      "title": "Chronological networks in archaeology: A formalised scheme",
+      "type": "method development",
+      "reporter_role": "Levy, Geeraerts, Pluquet and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract; author PDF and Egypt case",
+      "access_limit": "Model demonstration; logical consistency is conditional on input validity.",
+      "evidence_chain": "S20261226T1620Z-C26",
+      "related_ids": [
+        "S20261226T1620Z-S27",
+        "S20261226T1620Z-S28",
+        "S20261226T1620Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S27",
+      "key": "url:https://chrono.ulb.be/download/",
+      "url": "https://chrono.ulb.be/download/",
+      "title": "ChronoLog downloads and case-study files",
+      "type": "software documentation",
+      "reporter_role": "Université libre de Bruxelles ChronoLog team",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Release and sample-file page",
+      "access_limit": "Software documentation; no installation tested; same tool chain.",
+      "evidence_chain": "S20261226T1620Z-C26",
+      "related_ids": [
+        "S20261226T1620Z-S26",
+        "S20261226T1620Z-S28"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S28",
+      "key": "url:https://www.cambridge.org/core/journals/radiocarbon/article/from-chronological-networks-to-bayesian-models-chronolog-as-a-frontend-to-oxcal/4a082d5ddd43b395d476d4de3c3613b6",
+      "url": "https://www.cambridge.org/core/journals/radiocarbon/article/from-chronological-networks-to-bayesian-models-chronolog-as-a-frontend-to-oxcal/4A082D5DDD43B395D476D4DE3C3613B6",
+      "title": "From Chronological Networks to Bayesian Models: ChronoLog as a Front-End to OxCal",
+      "type": "software methods paper",
+      "reporter_role": "Levy and colleagues",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Full methods; three publication case studies",
+      "access_limit": "Author case demonstrations; assertion about saving time and errors not independently measured.",
+      "evidence_chain": "S20261226T1620Z-C26",
+      "related_ids": [
+        "S20261226T1620Z-S26",
+        "S20261226T1620Z-S25",
+        "S20261226T1620Z-S29",
+        "S20261226T1620Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S29",
+      "key": "url:https://bcal.sheffield.ac.uk/info/index.html",
+      "url": "https://bcal.sheffield.ac.uk/info/index.html",
+      "title": "General BCal Information",
+      "type": "software documentation",
+      "reporter_role": "BCal team",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Developer documentation, interpretation cautions",
+      "access_limit": "Documentation; no measured frequency of problems.",
+      "evidence_chain": "S20261226T1620Z-C29",
+      "related_ids": [
+        "S20261226T1620Z-S14",
+        "S20261226T1620Z-S17",
+        "S20261226T1620Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S30",
+      "key": "doi:10.1111/arcm.13063",
+      "url": "https://doi.org/10.1111/arcm.13063",
+      "title": "A new conservative and robust Bayesian approach for the event date model in chronology building",
+      "type": "method development",
+      "reporter_role": "ChronoModel research team",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts; event-date model and history of software",
+      "access_limit": "Authors' method description; no blanket accuracy superiority.",
+      "evidence_chain": "S20261226T1620Z-C30",
+      "related_ids": [
+        "S20261226T1620Z-S29",
+        "S20261226T1620Z-S14",
+        "S20261226T1620Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S31",
+      "key": "url:https://cran.r-project.org/web/packages/eratosthenes/readme/readme.html",
+      "url": "https://cran.r-project.org/web/packages/eratosthenes/readme/README.html",
+      "title": "eratosthenes: toolkit for archaeological chronology-building",
+      "type": "software documentation",
+      "reporter_role": "Package author",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "CRAN readme",
+      "access_limit": "Developer documentation; not independently run.",
+      "evidence_chain": "S20261226T1620Z-C31",
+      "related_ids": [
+        "S20261226T1620Z-S26",
+        "S20261226T1620Z-S30"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S32",
+      "key": "url:https://hmc.archpro.science/",
+      "url": "https://hmc.archpro.science/",
+      "title": "Harris Matrix Composer",
+      "type": "software documentation",
+      "reporter_role": "HMC project team",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Project page; graph editor and installation",
+      "access_limit": "Documentation and availability only; no application test.",
+      "evidence_chain": "S20261226T1620Z-C32",
+      "related_ids": [
+        "S20261226T1620Z-S33",
+        "S20261226T1620Z-S34",
+        "S20261226T1620Z-S35"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S33",
+      "key": "url:https://www.cg.tuwien.ac.at/research/publications/2008/tra08b/",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2008/TRA08b/",
+      "title": "The Harris Matrix Composer - A New Tool to Manage Archaeological Stratigraphy",
+      "type": "software methods publication",
+      "reporter_role": "Traxler and colleagues",
+      "published": 2008,
+      "accessed": "2026-12-26",
+      "scope_read": "University research publication abstract",
+      "access_limit": "Historical developer evaluation; no current comparative testing.",
+      "evidence_chain": "S20261226T1620Z-C32",
+      "related_ids": [
+        "S20261226T1620Z-S32",
+        "S20261226T1620Z-S34",
+        "S20261226T1620Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S34",
+      "key": "url:https://hmc.archpro.science/research",
+      "url": "https://hmc.archpro.science/research",
+      "title": "Harris Matrix Composer research",
+      "type": "project documentation",
+      "reporter_role": "HMC team",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Project research page; expansion of relative and absolute dating",
+      "access_limit": "Developer account; not independently verified adoption.",
+      "evidence_chain": "S20261226T1620Z-C32",
+      "related_ids": [
+        "S20261226T1620Z-S32",
+        "S20261226T1620Z-S33",
+        "S20261226T1620Z-S35"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S35",
+      "key": "url:https://www.cambridge.org/core/journals/antiquity/article/resurrecting-reinterpreting-and-reusing-stratigraphy-an-afterlife-for-archaeological-data/ad263a28a7ce91ae9f3c0960c434104b",
+      "url": "https://www.cambridge.org/core/journals/antiquity/article/resurrecting-reinterpreting-and-reusing-stratigraphy-an-afterlife-for-archaeological-data/AD263A28A7CE91AE9F3C0960C434104B",
+      "title": "Resurrecting, reinterpreting and reusing stratigraphy: an afterlife for archaeological data",
+      "type": "practice study; prototype",
+      "reporter_role": "May, Taylor, Binding and colleagues",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Full article; field recording versus post-excavation model; prototype",
+      "access_limit": "Practice review and prototype; not independently tested; not all excavation types use same approach.",
+      "evidence_chain": "S20261226T1620Z-C35",
+      "related_ids": [
+        "S20261226T1620Z-S36",
+        "S20261226T1620Z-S25",
+        "S20261226T1620Z-S32",
+        "S20261226T1620Z-S37"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S36",
+      "key": "url:https://intarch.ac.uk/journal/issue61/2/full-text.html",
+      "url": "https://intarch.ac.uk/journal/issue61/2/full-text.html",
+      "title": "Stratigraphic Analysis and The Matrix: connecting and reusing digital records and archives of archaeological investigations",
+      "type": "project research report",
+      "reporter_role": "May, Taylor and Binding",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Article sections on workflow and tool requirements",
+      "access_limit": "Related project to Antiquity article; overlaps evidence; not independent adoption trial.",
+      "evidence_chain": "S20261226T1620Z-C35",
+      "related_ids": [
+        "S20261226T1620Z-S35",
+        "S20261226T1620Z-S37",
+        "S20261226T1620Z-S39"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S37",
+      "key": "url:https://github.com/joeroe/stratigraphr",
+      "url": "https://github.com/joeroe/stratigraphr",
+      "title": "stratigraphr: R package for archaeological stratigraphy and chronological sequences",
+      "type": "software repository",
+      "reporter_role": "Joe Roe",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "GitHub readme; package structure",
+      "access_limit": "Developer documentation; not executed; historical API migration.",
+      "evidence_chain": "S20261226T1620Z-C37",
+      "related_ids": [
+        "S20261226T1620Z-S38",
+        "S20261226T1620Z-S25",
+        "S20261226T1620Z-S39"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S38",
+      "key": "url:https://cran.csail.mit.edu/web/packages/stratigraphr/vignettes/stratigraphr.html",
+      "url": "https://cran.csail.mit.edu/web/packages/stratigraphr/vignettes/stratigraphr.html",
+      "title": "Stratigraphic graphs",
+      "type": "software tutorial",
+      "reporter_role": "stratigraphr author",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Package vignette",
+      "access_limit": "Tutorial; same software chain; no empirical users tested.",
+      "evidence_chain": "S20261226T1620Z-C37",
+      "related_ids": [
+        "S20261226T1620Z-S37",
+        "S20261226T1620Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S39",
+      "key": "url:https://www.iosa.it/software/harris-matrix/",
+      "url": "https://www.iosa.it/software/harris-matrix/",
+      "title": "Harris Matrix",
+      "type": "software and format documentation",
+      "reporter_role": "IOSA project",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Software project and specification description",
+      "access_limit": "Specification documentation; actual interoperability and adoption not independently tested.",
+      "evidence_chain": "S20261226T1620Z-C39",
+      "related_ids": [
+        "S20261226T1620Z-S36",
+        "S20261226T1620Z-S37",
+        "S20261226T1620Z-S40"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S40",
+      "key": "url:https://github.com/archiveheritagegroup/atom-extensions-catalog/issues/306",
+      "url": "https://github.com/ArchiveHeritageGroup/atom-extensions-catalog/issues/306",
+      "title": "Harris Matrix: no transitive reduction, no export, and no relationship import - gaps found against established open-source stratigraphy tools",
+      "type": "GitHub issue",
+      "reporter_role": "Plugin issue author and discussion",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Public issue; comparisons and follow-up comments",
+      "access_limit": "Issue author report; not a verified independent execution, resolution or product evaluation; no site records retained.",
+      "evidence_chain": "S20261226T1620Z-C40",
+      "related_ids": [
+        "S20261226T1620Z-S32",
+        "S20261226T1620Z-S35",
+        "S20261226T1620Z-S37",
+        "S20261226T1620Z-S39"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S41",
+      "key": "url:https://oxcal.org/oxcalhelp/hlp_contents.html",
+      "url": "https://oxcal.org/oxcalhelp/hlp_contents.html",
+      "title": "OxCal Help Contents",
+      "type": "software documentation",
+      "reporter_role": "Oxford Radiocarbon Accelerator Unit",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Software documentation",
+      "access_limit": "Documentation; version not independently run.",
+      "evidence_chain": "S20261226T1620Z-C41",
+      "related_ids": [
+        "S20261226T1620Z-S28",
+        "S20261226T1620Z-S29",
+        "S20261226T1620Z-S42",
+        "S20261226T1620Z-S43"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S42",
+      "key": "url:https://groups.google.com/g/oxcal/c/aqszullrr10",
+      "url": "https://groups.google.com/g/oxcal/c/AQSZuLlrr10",
+      "title": "Hard to understand low agreement for a date in a model",
+      "type": "forum discussion",
+      "reporter_role": "OxCal user and respondents",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Public discussion and replies",
+      "access_limit": "Individual unverified self-report and reply; no final model independently assessed; identifiers omitted.",
+      "evidence_chain": "S20261226T1620Z-C42",
+      "related_ids": [
+        "S20261226T1620Z-S41",
+        "S20261226T1620Z-S43",
+        "S20261226T1620Z-S46"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S43",
+      "key": "url:https://groups.google.com/g/oxcal/c/qv41naztgie",
+      "url": "https://groups.google.com/g/oxcal/c/qV41nAzTGiE",
+      "title": "Sequential/overlapping phases in model and low agreement of individual determinations",
+      "type": "forum discussion",
+      "reporter_role": "OxCal user and respondents",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Public thread and replies",
+      "access_limit": "Public thread; no independent validation of revised chronology, sample/site details omitted.",
+      "evidence_chain": "S20261226T1620Z-C43",
+      "related_ids": [
+        "S20261226T1620Z-S41",
+        "S20261226T1620Z-S42",
+        "S20261226T1620Z-S44",
+        "S20261226T1620Z-S46"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S44",
+      "key": "url:https://groups.google.com/g/oxcal/c/mzobcfywvws",
+      "url": "https://groups.google.com/g/oxcal/c/mZObcfYWVWs",
+      "title": "Modeling radiocarbon dates and OSL dates from multiple sites?",
+      "type": "forum discussion",
+      "reporter_role": "OxCal user and respondent",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Public question and reply",
+      "access_limit": "One forum exchange; no independent outcome.",
+      "evidence_chain": "S20261226T1620Z-C44",
+      "related_ids": [
+        "S20261226T1620Z-S41",
+        "S20261226T1620Z-S45"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S45",
+      "key": "url:https://groups.google.com/g/oxcal/c/py2of-kzfyi",
+      "url": "https://groups.google.com/g/oxcal/c/PY2OF-kZfyI",
+      "title": "INTIMATE events",
+      "type": "forum discussion",
+      "reporter_role": "OxCal user and respondent",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Public question and reply",
+      "access_limit": "Question and suggestion only; no established scientific result or validation.",
+      "evidence_chain": "S20261226T1620Z-C45",
+      "related_ids": [
+        "S20261226T1620Z-S44",
+        "S20261226T1620Z-S56",
+        "S20261226T1620Z-S62"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S46",
+      "key": "url:https://www.sciencedirect.com/science/article/abs/pii/s1871101414000958",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1871101414000958",
+      "title": "Multiple Bayesian modelling approaches to a suite of radiocarbon dates from ovens excavated at Ysgol yr Hendre, Caernarfon, North Wales",
+      "type": "case study; methodological discussion",
+      "reporter_role": "Archaeological chronology authors",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract and discussion",
+      "access_limit": "Case and authors' experience; no survey of all users; no site details retained.",
+      "evidence_chain": "S20261226T1620Z-C46",
+      "related_ids": [
+        "S20261226T1620Z-S14",
+        "S20261226T1620Z-S15",
+        "S20261226T1620Z-S42",
+        "S20261226T1620Z-S43"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S47",
+      "key": "doi:10.1016/j.quascirev.2003.11.003",
+      "url": "https://doi.org/10.1016/j.quascirev.2003.11.003",
+      "title": "All age–depth models are wrong: but how badly?",
+      "type": "simulation benchmark",
+      "reporter_role": "Telford, Heegaard and Birks",
+      "published": 2004,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract; simulations using annually laminated sediments",
+      "access_limit": "Simulated dates based on particular real annual-layer sediments; historical methods.",
+      "evidence_chain": "S20261226T1620Z-C47",
+      "related_ids": [
+        "S20261226T1620Z-S48",
+        "S20261226T1620Z-S49",
+        "S20261226T1620Z-S50"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S48",
+      "key": "doi:10.1177/0959683616675939",
+      "url": "https://doi.org/10.1177/0959683616675939",
+      "title": "All age–depth models are wrong, but are getting better",
+      "type": "comparative simulation",
+      "reporter_role": "Trachsel and Telford",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract and method comparison; four modeling routines",
+      "access_limit": "Varved-sediment simulated anchors; no claim about all cores.",
+      "evidence_chain": "S20261226T1620Z-C48",
+      "related_ids": [
+        "S20261226T1620Z-S47",
+        "S20261226T1620Z-S49",
+        "S20261226T1620Z-S50"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S49",
+      "key": "doi:10.1016/j.quageo.2017.02.004",
+      "url": "https://doi.org/10.1016/j.quageo.2017.02.004",
+      "title": "Reconstructing the accumulation history of a saltmarsh sediment core: Which age-depth model is best?",
+      "type": "comparison study",
+      "reporter_role": "Wright, Edwards and colleagues",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Synthetic and real data; five programs; highlights",
+      "access_limit": "Specific synthetic and saltmarsh scenarios; abstract.",
+      "evidence_chain": "S20261226T1620Z-C49",
+      "related_ids": [
+        "S20261226T1620Z-S47",
+        "S20261226T1620Z-S48",
+        "S20261226T1620Z-S50"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S50",
+      "key": "url:https://gchron.copernicus.org/articles/4/269/2022/",
+      "url": "https://gchron.copernicus.org/articles/4/269/2022/",
+      "title": "Improving age–depth relationships by using the LANDO (“Linked age and depth modeling”) model ensemble",
+      "type": "method development and evaluation",
+      "reporter_role": "LANDO team",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Full article, five model systems; continuous, conflicting and multicore cases",
+      "access_limit": "Models share monotonic assumptions; ensemble interval not independently proven valid; case-specific.",
+      "evidence_chain": "S20261226T1620Z-C50",
+      "related_ids": [
+        "S20261226T1620Z-S48",
+        "S20261226T1620Z-S49",
+        "S20261226T1620Z-S51",
+        "S20261226T1620Z-S53"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S51",
+      "key": "url:https://essd.copernicus.org/articles/14/1331/2022/",
+      "url": "https://essd.copernicus.org/articles/14/1331/2022/",
+      "title": "Harmonized chronologies of a global late Quaternary pollen dataset (LegacyAge 1.0)",
+      "type": "data synthesis",
+      "reporter_role": "Li and colleagues",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Full article: 3,471 initially modeled, 2,831 retained",
+      "access_limit": "Selected models using authors' criteria; narrow uncertainty not independent truth; not full validation.",
+      "evidence_chain": "S20261226T1620Z-C51",
+      "related_ids": [
+        "S20261226T1620Z-S50",
+        "S20261226T1620Z-S52",
+        "S20261226T1620Z-S53",
+        "S20261219T2210Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S52",
+      "key": "doi:10.1111/geb.13693",
+      "url": "https://doi.org/10.1111/geb.13693",
+      "title": "A guide to the processing and standardization of global palaeoecological data for large-scale syntheses using fossil pollen",
+      "type": "methods guide",
+      "reporter_role": "Palaeoecological synthesis authors",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts and definitions",
+      "access_limit": "Guidance; target dataset characteristics limit generalization.",
+      "evidence_chain": "S20261226T1620Z-C52",
+      "related_ids": [
+        "S20261226T1620Z-S51",
+        "S20261226T1620Z-S53",
+        "S20261219T2210Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S53",
+      "key": "url:https://cran.r-project.org/web/packages/rbacon/vignettes/rbacon.html",
+      "url": "https://cran.r-project.org/web/packages/rbacon/vignettes/rbacon.html",
+      "title": "rbacon vignette",
+      "type": "software tutorial",
+      "reporter_role": "Maarten Blaauw and rbacon contributors",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "R package tutorial and diagnostic examples",
+      "access_limit": "Developer teaching examples; no independent run.",
+      "evidence_chain": "S20261226T1620Z-C53",
+      "related_ids": [
+        "S20261226T1620Z-S50",
+        "S20261226T1620Z-S51",
+        "S20261226T1620Z-S54"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S54",
+      "key": "url:https://github.com/cran/rbacon/blob/master/news.md",
+      "url": "https://github.com/cran/rbacon/blob/master/NEWS.md",
+      "title": "rbacon NEWS",
+      "type": "software changelog",
+      "reporter_role": "rbacon maintainers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Release log excerpts",
+      "access_limit": "Developer release notes; no specific historical dataset proven affected.",
+      "evidence_chain": "S20261226T1620Z-C53",
+      "related_ids": [
+        "S20261226T1620Z-S53"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S55",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0277379110004087",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277379110004087",
+      "title": "Out of tune: the dangers of aligning proxy archives",
+      "type": "methodological critique",
+      "reporter_role": "Maarten Blaauw",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract/introduction and historical examples",
+      "access_limit": "Review and illustrative cases; not a blanket prohibition on tuning.",
+      "evidence_chain": "S20261226T1620Z-C55",
+      "related_ids": [
+        "S20261226T1620Z-S56",
+        "S20261226T1620Z-S57",
+        "S20261226T1620Z-S58",
+        "S20261219T2210Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S56",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0277379112000273",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277379112000273",
+      "title": "Tracing time in the ocean: a brief review of chronological constraints (60–8 kyr) on North Atlantic marine event-based stratigraphies",
+      "type": "review",
+      "reporter_role": "Marine chronostratigraphy researchers",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract and rationale",
+      "access_limit": "Review's recommended anchors depend on research purpose and region.",
+      "evidence_chain": "S20261226T1620Z-C56",
+      "related_ids": [
+        "S20261226T1620Z-S55",
+        "S20261226T1620Z-S57",
+        "S20261226T1620Z-S58"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S57",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s027737911830845x",
+      "url": "https://www.sciencedirect.com/science/article/pii/S027737911830845x",
+      "title": "Correlating paleoclimate time series: Sources of uncertainty and potential pitfalls",
+      "type": "methods article",
+      "reporter_role": "Palaeoclimate statistics researchers",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract and methods framing",
+      "access_limit": "Particular statistical framework; no general estimate from abstract.",
+      "evidence_chain": "S20261226T1620Z-C57",
+      "related_ids": [
+        "S20261226T1620Z-S55",
+        "S20261226T1620Z-S56",
+        "S20261226T1620Z-S62"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S58",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0277379118306620",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277379118306620",
+      "title": "Construction of a tephra-based multi-archive coherent chronological framework for the last deglaciation in the Mediterranean region",
+      "type": "comparative chronology study",
+      "reporter_role": "Marine and terrestrial palaeoclimate researchers",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts; multi-archive framework",
+      "access_limit": "Correct layer identity and deposition assumptions needed; site details omitted.",
+      "evidence_chain": "S20261226T1620Z-C58",
+      "related_ids": [
+        "S20261226T1620Z-S55",
+        "S20261226T1620Z-S56",
+        "S20261226T1620Z-S59"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S59",
+      "key": "url:https://hgss.copernicus.org/articles/13/93/2022/",
+      "url": "https://hgss.copernicus.org/articles/13/93/2022/",
+      "title": "Global tephra studies: role and importance of the international tephra research group ‘Commission on Tephrochronology’ in its first 60 years",
+      "type": "historical disciplinary review",
+      "reporter_role": "Tephrochronology commission researchers",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Historical article; age transfer and multiple methods",
+      "access_limit": "Review/history; marker identification not guaranteed; not a precision estimate.",
+      "evidence_chain": "S20261226T1620Z-C59",
+      "related_ids": [
+        "S20261226T1620Z-S58",
+        "S20261226T1620Z-S60"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S60",
+      "key": "url:https://cp.copernicus.org/articles/18/1125/2022/",
+      "url": "https://cp.copernicus.org/articles/18/1125/2022/",
+      "title": "A multi-ice-core, annual-layer-counted Greenland ice-core chronology for the last 3800 years: GICC21",
+      "type": "chronology construction study",
+      "reporter_role": "Sinnl and colleagues",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Full methods/results; six deep and three shallow ice cores",
+      "access_limit": "Late-Holocene scope, common marker and bias assumptions; not a universal chronological standard.",
+      "evidence_chain": "S20261226T1620Z-C60",
+      "related_ids": [
+        "S20261226T1620Z-S61",
+        "S20261226T1620Z-S63",
+        "S20261226T1620Z-S65"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S61",
+      "key": "url:https://essd.copernicus.org/articles/15/3351/2023/",
+      "url": "https://essd.copernicus.org/articles/15/3351/2023/",
+      "title": "Ice-core data used for the construction of the Greenland Ice-Core Chronology 2005 and 2021 (GICC05 and GICC21)",
+      "type": "data publication",
+      "reporter_role": "Ice core chronology data team",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Dataset paper methods; original layer boundaries and uncertainty",
+      "access_limit": "Related GICC study chain; data not reprocessed here.",
+      "evidence_chain": "S20261226T1620Z-C60",
+      "related_ids": [
+        "S20261226T1620Z-S60",
+        "S20261226T1620Z-S65"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S62",
+      "key": "url:https://gmd.copernicus.org/articles/17/8735/2024/",
+      "url": "https://gmd.copernicus.org/articles/17/8735/2024/",
+      "title": "The Paleochrono-1.1 probabilistic model to derive a common age model for several paleoclimatic sites using absolute and relative dating constraints",
+      "type": "method development",
+      "reporter_role": "Paleochrono team",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Full methods and limitations; comparison with SISALv2 models",
+      "access_limit": "Conditional assumptions; no universal validation; author-developed model.",
+      "evidence_chain": "S20261226T1620Z-C62",
+      "related_ids": [
+        "S20261226T1620Z-S55",
+        "S20261226T1620Z-S57",
+        "S20261226T1620Z-S60",
+        "S20261226T1620Z-S63"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S63",
+      "key": "url:https://cp.copernicus.org/articles/20/1415/2024/",
+      "url": "https://cp.copernicus.org/articles/20/1415/2024/",
+      "title": "Continuous synchronization of the Greenland ice-core and U–Th timescales using probabilistic inversion",
+      "type": "comparative modelling study",
+      "reporter_role": "Climate chronology researchers",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Article results excerpts; alternative continuous synchronization",
+      "access_limit": "Assumed external time reference; caution problematic interval; not independent proof absolute timescale exact.",
+      "evidence_chain": "S20261226T1620Z-C63",
+      "related_ids": [
+        "S20261226T1620Z-S60",
+        "S20261226T1620Z-S62",
+        "S20261226T1620Z-S65"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S64",
+      "key": "url:https://cp.copernicus.org/articles/15/1793/2019/",
+      "url": "https://cp.copernicus.org/articles/15/1793/2019/",
+      "title": "The SP19 chronology for the South Pole Ice Core – Part 1: volcanic matching and annual layer counting",
+      "type": "chronology study",
+      "reporter_role": "South Pole Ice Core chronology researchers",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Methods/results excerpts",
+      "access_limit": "Particular core and interval, not general superiority of chemical signals.",
+      "evidence_chain": "S20261226T1620Z-C64",
+      "related_ids": [
+        "S20261226T1620Z-S60",
+        "S20261226T1620Z-S65"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S65",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0277379106002587",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0277379106002587",
+      "title": "The Greenland Ice Core Chronology 2005, 15–42 ka. Part 1: constructing the time scale",
+      "type": "chronology construction study",
+      "reporter_role": "Andersen and colleagues",
+      "published": 2006,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract and original method",
+      "access_limit": "Counting ambiguity does not necessarily capture systematic bias; later GICC revisions listed separately.",
+      "evidence_chain": "S20261226T1620Z-C65",
+      "related_ids": [
+        "S20261226T1620Z-S60",
+        "S20261226T1620Z-S61",
+        "S20261226T1620Z-S63"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S66",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0305440387800055",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440387800055",
+      "title": "Cross-dating methods in dendrochronology",
+      "type": "method comparison",
+      "reporter_role": "Dendrochronological method researchers",
+      "published": 1987,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract; alternative statistical matching methods",
+      "access_limit": "Historical datasets and methods; no blanket assessment of current software.",
+      "evidence_chain": "S20261226T1620Z-C66",
+      "related_ids": [
+        "S20261226T1620Z-S67",
+        "S20261226T1620Z-S68",
+        "S20261226T1620Z-S69",
+        "S20261222T1550Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S67",
+      "key": "doi:10.1016/j.quageo.2023.101470",
+      "url": "https://doi.org/10.1016/j.quageo.2023.101470",
+      "title": "Distinguishing Type I and II errors in statistical tree-ring dating",
+      "type": "method evaluation",
+      "reporter_role": "Samuli Helama",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher abstract and highlights",
+      "access_limit": "Specific datasets and resampling; abstract.",
+      "evidence_chain": "S20261226T1620Z-C67",
+      "related_ids": [
+        "S20261226T1620Z-S66",
+        "S20261226T1620Z-S68",
+        "S20261226T1620Z-S71"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S68",
+      "key": "url:https://www.frames.gov/catalog/65622",
+      "url": "https://www.frames.gov/catalog/65622",
+      "title": "Evaluating crossdating accuracy: a manual and tutorial for the computer program COFECHA",
+      "type": "software methods tutorial",
+      "reporter_role": "Grissino-Mayer",
+      "published": 2001,
+      "accessed": "2026-12-26",
+      "scope_read": "Tutorial and author PDF introduction",
+      "access_limit": "Tutorial; no comparative measured benefits, historic implementation.",
+      "evidence_chain": "S20261226T1620Z-C68",
+      "related_ids": [
+        "S20261226T1620Z-S66",
+        "S20261226T1620Z-S69",
+        "S20261226T1620Z-S71"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S69",
+      "key": "doi:10.1016/j.dendro.2009.12.001",
+      "url": "https://doi.org/10.1016/j.dendro.2009.12.001",
+      "title": "Statistical and visual crossdating in R using the dplR library",
+      "type": "software methods paper",
+      "reporter_role": "Andrew Bunn",
+      "published": 2010,
+      "accessed": "2026-12-26",
+      "scope_read": "Technical note; known dated file demonstration",
+      "access_limit": "Demonstration on known example; no independent software test.",
+      "evidence_chain": "S20261226T1620Z-C69",
+      "related_ids": [
+        "S20261226T1620Z-S68",
+        "S20261226T1620Z-S70",
+        "S20261226T1620Z-S72"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S70",
+      "key": "url:https://opendendro.github.io/dplr-workshop/xdate.html",
+      "url": "https://opendendro.github.io/dplR-workshop/xdate.html",
+      "title": "Learning to Love dplR — xDate",
+      "type": "training tutorial",
+      "reporter_role": "OpenDendro workshop team",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Workshop tutorial",
+      "access_limit": "Teaching exercise, not evaluation of learning outcomes; same dplR tool chain.",
+      "evidence_chain": "S20261226T1620Z-C69",
+      "related_ids": [
+        "S20261226T1620Z-S69",
+        "S20261226T1620Z-S73"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S71",
+      "key": "doi:10.1111/arcm.70054",
+      "url": "https://doi.org/10.1111/arcm.70054",
+      "title": "Automated Crossdating With a Modified Version of the Dendrochronology Program CROS",
+      "type": "software methods paper",
+      "reporter_role": "Dendrochronology software researcher",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract and examples",
+      "access_limit": "Developer test; narrow examples, no user time comparison; not independently run.",
+      "evidence_chain": "S20261226T1620Z-C71",
+      "related_ids": [
+        "S20261226T1620Z-S66",
+        "S20261226T1620Z-S67",
+        "S20261226T1620Z-S68",
+        "S20261226T1620Z-S69"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S72",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s1125786520301363",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1125786520301363",
+      "title": "RingdateR: A statistical and graphical tool for crossdating",
+      "type": "software methods paper",
+      "reporter_role": "RingdateR authors",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpt; tool and judgement",
+      "access_limit": "Software demonstration; not independently run.",
+      "evidence_chain": "S20261226T1620Z-C72",
+      "related_ids": [
+        "S20261226T1620Z-S69",
+        "S20261226T1620Z-S71",
+        "S20261225T1340Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S73",
+      "key": "url:https://ltrr.arizona.edu/instructions",
+      "url": "https://ltrr.arizona.edu/instructions",
+      "title": "Crossdating Exercise Instructions",
+      "type": "training resources",
+      "reporter_role": "Laboratory of Tree-Ring Research, University of Arizona",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Educational resources and spreadsheet template",
+      "access_limit": "Illustrated educational exercise; no measured learning outcomes.",
+      "evidence_chain": "S20261226T1620Z-C73",
+      "related_ids": [
+        "S20261226T1620Z-S68",
+        "S20261226T1620Z-S70"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S74",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s0168583x18301885",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168583x18301885",
+      "title": "14C wiggle-matching of short tree-ring sequences from post-medieval buildings in England",
+      "type": "method evaluation",
+      "reporter_role": "Marshall and colleagues",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Article abstract and author manuscript; 25 short matches on blocks of 29–30 rings",
+      "access_limit": "Specific time period and comparison; not all calibration intervals equally supported.",
+      "evidence_chain": "S20261226T1620Z-C74",
+      "related_ids": [
+        "S20261226T1620Z-S75",
+        "S20261226T1620Z-S76",
+        "S20261224T1820Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S75",
+      "key": "url:https://www.cambridge.org/core/journals/radiocarbon/article/refining-the-hallstatt-plateau-shortterm-14c-variability-and-small-scale-offsets-in-50-consecutive-single-treerings-from-southwest-scotland-dendrodated-to-510460-bc/5bc4fbdc71e00ec84b094d8306ba9c3e",
+      "url": "https://www.cambridge.org/core/journals/radiocarbon/article/refining-the-hallstatt-plateau-shortterm-14c-variability-and-small-scale-offsets-in-50-consecutive-single-treerings-from-southwest-scotland-dendrodated-to-510460-bc/5BC4FBDC71E00EC84B094D8306BA9C3E",
+      "title": "Refining the Hallstatt Plateau: Short-Term 14C Variability and Small Scale Offsets in 50 Consecutive Single Tree-Rings from Southwest Scotland Dendro-Dated to 510–460 BC",
+      "type": "method validation",
+      "reporter_role": "Radiocarbon calibration researchers",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts; known-age annual sequence",
+      "access_limit": "One known reference sequence; regional/time limitations.",
+      "evidence_chain": "S20261226T1620Z-C75",
+      "related_ids": [
+        "S20261226T1620Z-S74",
+        "S20261226T1620Z-S76"
+      ]
+    },
+    {
+      "id": "S20261226T1620Z-S76",
+      "key": "url:https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-tree-rings-an-archaeological-swot-analysis/3b0b6b44e8adde2af2afd2d2935c45a8",
+      "url": "https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-tree-rings-an-archaeological-swot-analysis/3B0B6B44E8ADDE2AF2AFD2D2935C45A8",
+      "title": "IntCal20 Tree Rings: An Archaeological SWOT Analysis",
+      "type": "methodological evaluation",
+      "reporter_role": "Radiocarbon specialists",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Article excerpts; comparison with calibration and interlaboratory data",
+      "access_limit": "Specific reference and empirical examples; not broad lab validation.",
+      "evidence_chain": "S20261226T1620Z-C76",
+      "related_ids": [
+        "S20261226T1620Z-S74",
+        "S20261226T1620Z-S75"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1620Z-O01",
+      "source_id": "S20261226T1620Z-S01",
+      "locator": "Professional guidance; sections on chronology, model checks, sensitivity",
+      "evidence_kind": "professional guidance",
+      "observation": "Combines calibrated dates and independent relative evidence such as stratigraphic order; models have assumptions about sample association and phases; alternative models can test sensitivity. Outliers require archaeological interpretation, not automatic deletion.",
+      "interpretation": "A chronology is a constructed research object with assumptions and multiple possible versions.",
+      "limits": "Professional guidance, not an independent test of model accuracy.",
+      "context": [
+        "Archaeology",
+        "heritage"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional guidance"
+      ],
+      "activities": [
+        "chronology construction"
+      ],
+      "methods": [
+        "Bayesian modelling",
+        "sensitivity analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method choice",
+        "context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O02",
+      "source_id": "S20261226T1620Z-S02",
+      "locator": "Professional guidance; research design, reporting and replication",
+      "evidence_kind": "professional guidance",
+      "observation": "Reports should include date objectives, available funding, changes to objectives, sampling, legacy source information and model assumptions; simulation may inform how many samples are useful before collection.",
+      "interpretation": "Research design can be changed by achievable chronological resolution, not solely by workflow convenience.",
+      "limits": "Guidance; no comparative estimate.",
+      "context": [
+        "Professional archaeology"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional guidance"
+      ],
+      "activities": [
+        "planning",
+        "publication"
+      ],
+      "methods": [
+        "sampling design",
+        "model reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "precision and resource tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O03",
+      "source_id": "S20261226T1620Z-S03",
+      "locator": "Article abstract",
+      "evidence_kind": "methodological article",
+      "observation": "Differentiates formal statistical ordering of assemblages from archaeological inference of chronology; specifies comparable duration, cultural tradition, relevant classes and independent seriations.",
+      "interpretation": "An approximate order can be meaningful but similarity does not automatically imply chronology.",
+      "limits": "Historical methodological analysis; abstract; criteria may not cover modern approaches.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "sequence inference"
+      ],
+      "methods": [
+        "seriation",
+        "comparative validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "construct distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O04",
+      "source_id": "S20261226T1620Z-S04",
+      "locator": "Publisher abstract; critique of popularity curves",
+      "evidence_kind": "methodological critique",
+      "observation": "Argues conventional unimodal frequency curves can suppress important changes and that comparable proportions across assemblages are not guaranteed.",
+      "interpretation": "A successful-looking sequence may be an artifact of the ordering criterion.",
+      "limits": "Historical critique; does not establish that all subsequent seriation methods fail; abstract.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological critique"
+      ],
+      "activities": [
+        "method appraisal"
+      ],
+      "methods": [
+        "frequency seriation",
+        "assumptions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "hidden structure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O05",
+      "source_id": "S20261226T1620Z-S05",
+      "locator": "Publisher abstract",
+      "evidence_kind": "historical methodological study",
+      "observation": "Distinguishes frequency-based ordering without direction from percentage stratigraphy, whose superposition provides direction. Authors note histories frequently conflate the techniques.",
+      "interpretation": "The same graph shape can represent different kinds of evidence about temporal order.",
+      "limits": "Historical analysis; abstract, no accuracy benchmark.",
+      "context": [
+        "Archaeology",
+        "history of methods"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical methodological study"
+      ],
+      "activities": [
+        "method selection"
+      ],
+      "methods": [
+        "method comparison",
+        "historical analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concept confusion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O06",
+      "source_id": "S20261226T1620Z-S06",
+      "locator": "Publisher abstract",
+      "evidence_kind": "methodological article",
+      "observation": "Mixing, filling or collecting can disrupt cultural order inferred from physical layers; seriation may face outside influence or archaizing. Authors recommend using independent methods as checks.",
+      "interpretation": "Physical position and time of production/deposition are not identical observations.",
+      "limits": "Historical conceptual argument, abstract only; no universal guarantee from combining.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "temporal reasoning"
+      ],
+      "methods": [
+        "stratigraphy",
+        "seriation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "formation effects",
+        "complementary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O07",
+      "source_id": "S20261226T1620Z-S07",
+      "locator": "Abstract/introduction",
+      "evidence_kind": "methods paper",
+      "observation": "Proposes fit assessment by comparing the number of modes from observed and randomized correspondence-analysis solutions; a unimodal pattern can arise from gradients other than time.",
+      "interpretation": "Chronology must be distinguished from an alternative latent spatial or cultural gradient.",
+      "limits": "Methods article; accessible excerpts; fitness is not validation of historical time.",
+      "context": [
+        "Archaeological statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods paper"
+      ],
+      "activities": [
+        "evaluate sequence"
+      ],
+      "methods": [
+        "correspondence analysis",
+        "seriation assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative explanation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O08",
+      "source_id": "S20261226T1620Z-S08",
+      "locator": "Publisher abstract; seven sites in Peru",
+      "evidence_kind": "comparative study",
+      "observation": "Seven-site comparison found surface assemblages did not statistically resemble excavated ones closely, yet their relative dates typically resembled excavated assemblages' dates.",
+      "interpretation": "A cheap less-destructive method may estimate order for some questions despite not representing the excavated population of artifacts.",
+      "limits": "Seven sites; relative resemblance is not assemblage representativeness or absolute dating; no site coordinates retained.",
+      "context": [
+        "Archaeological survey"
+      ],
+      "regions": [
+        "Peru"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative study"
+      ],
+      "activities": [
+        "method evaluation"
+      ],
+      "methods": [
+        "surface survey",
+        "excavation comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "resource tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O09",
+      "source_id": "S20261226T1620Z-S09",
+      "locator": "Abstract; archaeological ceramic case and code/data",
+      "evidence_kind": "method development",
+      "observation": "Authors present a search approach avoiding manual trial-and-error fitting, matching earlier findings while exposing further structure in cultural transmission.",
+      "interpretation": "Computational feasible alternative orderings can support substantive questions beyond simply assigning dates.",
+      "limits": "Authors' example, explicitly does not solve all seriation problems; no reproduction performed.",
+      "context": [
+        "Archaeology",
+        "computational methods"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "ordering",
+        "interpretation"
+      ],
+      "methods": [
+        "deterministic seriation",
+        "case comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing software",
+        "new analyses"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O10",
+      "source_id": "S20261226T1620Z-S10",
+      "locator": "Repository linked by original method paper",
+      "evidence_kind": "software repository",
+      "observation": "Implementation and data accompany paper, enabling researchers to inspect the proposed ordering procedure.",
+      "interpretation": "Existing executable method and example evidence can be reused rather than rebuilding from descriptions.",
+      "limits": "Not executed; same study chain; current maintenance not verified.",
+      "context": [
+        "Archaeology",
+        "software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software repository"
+      ],
+      "activities": [
+        "computational analysis"
+      ],
+      "methods": [
+        "algorithm implementation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing reusable solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O11",
+      "source_id": "S20261226T1620Z-S11",
+      "locator": "Article excerpts; pottery and absolute dates",
+      "evidence_kind": "methodological article",
+      "observation": "Argues for careful comparable pottery sequence evidence, excluding some mixed deposits as invalid for seriation; identifies existing PAST and TOSCA tools.",
+      "interpretation": "Automating an ordering step cannot determine whether assemblages represent comparable temporal samples.",
+      "limits": "Proposal and discussion; no independent test here; site details omitted.",
+      "context": [
+        "Aegean archaeology"
+      ],
+      "regions": [
+        "Greece"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "research design"
+      ],
+      "methods": [
+        "pottery seriation",
+        "chronology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "mixed deposits",
+        "software availability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O12",
+      "source_id": "S20261226T1620Z-S12",
+      "locator": "Package documentation",
+      "evidence_kind": "software documentation",
+      "observation": "Provides seriation assessment/refinement, ceramic date estimates and duration density estimates from count data; uses tidy data structure and tabula companion.",
+      "interpretation": "File-based tools already support established specialist chronological methods without a general-purpose new application.",
+      "limits": "Documentation only; no benchmark or usability study.",
+      "context": [
+        "Archaeology",
+        "software"
+      ],
+      "regions": [
+        "France",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "statistical analysis"
+      ],
+      "methods": [
+        "R",
+        "seriation",
+        "date estimation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O13",
+      "source_id": "S20261226T1620Z-S13",
+      "locator": "Public repository readme",
+      "evidence_kind": "software repository",
+      "observation": "Interactive Shiny application claims to combine compositional seriation, correspondence analysis and absolute dates using local OxCal integration; includes manual example-data testing.",
+      "interpretation": "Existing interfaces combine previously separate analytical activities; local dependencies and user validation remain important.",
+      "limits": "README author's claim; not run; manual rather than automated UI testing.",
+      "context": [
+        "Archaeology",
+        "software"
+      ],
+      "regions": [
+        "Germany",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software repository"
+      ],
+      "activities": [
+        "analysis",
+        "visualization"
+      ],
+      "methods": [
+        "Shiny",
+        "seriation",
+        "Bayesian modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing workflow",
+        "dependency"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O14",
+      "source_id": "S20261226T1620Z-S14",
+      "locator": "Article excerpts and teaching examples",
+      "evidence_kind": "tutorial article",
+      "observation": "Describes how relative sequence knowledge and multiple expert judgments can be incorporated, and why some undated layers are explicitly included only when their dates are research targets.",
+      "interpretation": "What gets modeled is driven by the question, not simply inclusion of all available records.",
+      "limits": "Methodological tutorial; example models, no comparison of training outcomes.",
+      "context": [
+        "Archaeology",
+        "palaeoenvironmental science"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tutorial article"
+      ],
+      "activities": [
+        "model design"
+      ],
+      "methods": [
+        "Bayesian modeling",
+        "expert knowledge"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method flexibility",
+        "learning"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O15",
+      "source_id": "S20261226T1620Z-S15",
+      "locator": "Article and author-hosted PDF sections",
+      "evidence_kind": "methodological critique",
+      "observation": "Reports methodological uptake outpacing care in sample selection and reporting, stresses radiocarbon measurements date samples, not contexts; proposes reporting checklists.",
+      "interpretation": "Traceability must include how a sample relates to an inferred past event, not only link to a lab result.",
+      "limits": "Author assessment and guidance, not systematic effect evaluation.",
+      "context": [
+        "Professional archaeology"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological critique"
+      ],
+      "activities": [
+        "model audit"
+      ],
+      "methods": [
+        "sample evaluation",
+        "reporting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "context loss",
+        "quality"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O16",
+      "source_id": "S20261226T1620Z-S16",
+      "locator": "Opened full article; methodological examples and reporting challenges",
+      "evidence_kind": "methodological discussion",
+      "observation": "Warns against rejecting dates solely due to uncertainty width because an older less-precise date may have closer relationship to target activity; proficiency requires archaeology, dating and statistics. They report recovery of context metadata can require extensive research and sometimes contact with original laboratories; sensitivity comparisons often absent.",
+      "interpretation": "A narrow uncertainty interval is not a sufficient quality measure; domain and statistical skill interact.",
+      "limits": "Practice/position article; particular examples not general independent outcomes.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological discussion"
+      ],
+      "activities": [
+        "research judgment"
+      ],
+      "methods": [
+        "date selection",
+        "Bayesian modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "evidence-quality distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O17",
+      "source_id": "S20261226T1620Z-S17",
+      "locator": "Abstract and article PDF",
+      "evidence_kind": "simulation and critique",
+      "observation": "Simulated known dates show hidden prior assumptions in some implementations could yield apparent precision with poorer chronological accuracy.",
+      "interpretation": "Formal output can be misleading if assumptions are inaccessible; need validation against known generative conditions.",
+      "limits": "Historical software versions and simulated assumptions; not evidence every current tool has this problem.",
+      "context": [
+        "Archaeological statistics"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation and critique"
+      ],
+      "activities": [
+        "method validation"
+      ],
+      "methods": [
+        "known-time simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "hidden defaults"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O18",
+      "source_id": "S20261226T1620Z-S18",
+      "locator": "Abstract and methodological introduction",
+      "evidence_kind": "methodological article",
+      "observation": "Explains sensitivity to informative assumptions and sample accuracy; dates in associated studies conditional on models, not mechanically determined.",
+      "interpretation": "An investigator can treat alternative chronologies as explicitly revisable hypotheses.",
+      "limits": "Methodological framing, not new independent comparison.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "theory and empirical timing"
+      ],
+      "methods": [
+        "Bayesian model construction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "assumption sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O19",
+      "source_id": "S20261226T1620Z-S19",
+      "locator": "Full text methods framing and worked scenarios",
+      "evidence_kind": "methods tutorial; simulation",
+      "observation": "Notes sampling simulations remain specialist work even as interpretation tools are common. Simulations show some calibration-curve reversals cannot be overcome simply by more dates, making alternative dating evidence relevant.",
+      "interpretation": "Feasibility of a research question may be evaluated before spending time and resources on samples.",
+      "limits": "Simulation scenarios, not observed reduction in field costs; date needs depend on question and context.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods tutorial; simulation"
+      ],
+      "activities": [
+        "research planning"
+      ],
+      "methods": [
+        "design simulation",
+        "sample selection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "training gap",
+        "resource allocation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O20",
+      "source_id": "S20261226T1620Z-S20",
+      "locator": "Full methods excerpts; multiple phase sequence, sensitivity",
+      "evidence_kind": "empirical reanalysis",
+      "observation": "Model combines dated observations with phase ordering, using agreement diagnostics for problematic placements and KDE summaries; prior order often materially affects ranges.",
+      "interpretation": "Chronological classification and date measurement are mutually informing but separate stages.",
+      "limits": "Conditional on collected samples and contiguous-phase assumptions; diagnostic agreement is not truth.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "Central Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical reanalysis"
+      ],
+      "activities": [
+        "legacy evidence analysis"
+      ],
+      "methods": [
+        "Bayesian phase model",
+        "diagnostics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "revising chronology"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O21",
+      "source_id": "S20261226T1620Z-S21",
+      "locator": "Abstract; legacy Appalachian data",
+      "evidence_kind": "case reanalysis",
+      "observation": "Compared models representing competing assumptions about timing and pace of transformation; proposed using alternate chronologies as hypotheses for future field and lab research.",
+      "interpretation": "Reanalysis can create new research questions without discarding earlier records.",
+      "limits": "Regional historical case, abstract; modeled alternatives not proof of one causal account.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "case reanalysis"
+      ],
+      "activities": [
+        "hypothesis development"
+      ],
+      "methods": [
+        "comparative chronology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new questions from legacy data"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O22",
+      "source_id": "S20261226T1620Z-S22",
+      "locator": "Review abstract and highlights",
+      "evidence_kind": "method review",
+      "observation": "Challenges use of distributions of radiocarbon dates as proxies for past population activity because sample processing and selection can bias which dates exist.",
+      "interpretation": "A chronology dataset is also a history of sampling and successful measurement, not an unbiased event tally.",
+      "limits": "Review; domain-specific; where bias unquantifiable authors question sole reliance.",
+      "context": [
+        "Archaeology",
+        "radiocarbon specialists"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method review"
+      ],
+      "activities": [
+        "data reuse"
+      ],
+      "methods": [
+        "bias analysis",
+        "sample history"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "limits of secondary data"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O23",
+      "source_id": "S20261226T1620Z-S23",
+      "locator": "Data publication recommendations",
+      "evidence_kind": "standards and practice report",
+      "observation": "Recommends recording failed analyses and implausible dates with reasons, original measurements, errors and contextual metadata rather than hiding contradictory results.",
+      "interpretation": "Future questions may depend on rejected measurements and the reasons for exclusion.",
+      "limits": "Project recommendations; no measured adoption or verification of all legacy data.",
+      "context": [
+        "Archaeological data curation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "standards and practice report"
+      ],
+      "activities": [
+        "publication"
+      ],
+      "methods": [
+        "data management",
+        "failed analysis documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unreported negative evidence",
+        "reuse"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O24",
+      "source_id": "S20261226T1620Z-S24",
+      "locator": "Article excerpts; event vs substance-time conceptualization",
+      "evidence_kind": "conceptual methodology",
+      "observation": "Distinguishes timing of stratigraphic deposition from genealogy of artifacts, where branching, transformation and recombination may occur. Both chronological representations can be modeled.",
+      "interpretation": "A dated sequence of events is not necessarily the evolution of the objects found there.",
+      "limits": "Method/theory article; particular genealogy models not a universal account.",
+      "context": [
+        "Archaeology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conceptual methodology"
+      ],
+      "activities": [
+        "conceptual modeling"
+      ],
+      "methods": [
+        "Bayesian chronology",
+        "genealogy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "distinct temporal objects"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O25",
+      "source_id": "S20261226T1620Z-S25",
+      "locator": "Abstract and author manuscript sections; graph example",
+      "evidence_kind": "method development",
+      "observation": "Mapped stratigraphic directed graphs into possible chronological models; archaeological contexts, directly dated events, and phase boundaries are distinct entities; demonstrated proof of concept.",
+      "interpretation": "A computational transformation between representations can retain relations while making assumptions explicit, but is not automatic inference of duration.",
+      "limits": "Proof of concept; particular example; not usability or accuracy trial.",
+      "context": [
+        "Archaeology",
+        "statistics"
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "model construction"
+      ],
+      "methods": [
+        "directed graphs",
+        "Bayesian modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation translation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O26",
+      "source_id": "S20261226T1620Z-S26",
+      "locator": "Abstract; author PDF and Egypt case",
+      "evidence_kind": "method development",
+      "observation": "Proposes temporal entities, constraints, synchronisms and interactive consistency checking; deterministic tightened bounds show implications of particular inputs.",
+      "interpretation": "Inconsistent or underdetermined chronologies can be useful results rather than being forced to exact dates.",
+      "limits": "Model demonstration; logical consistency is conditional on input validity.",
+      "context": [
+        "Archaeology",
+        "computer science"
+      ],
+      "regions": [
+        "Belgium",
+        "Israel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "temporal modelling"
+      ],
+      "methods": [
+        "constraint networks",
+        "chronology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "logical uncertainty",
+        "alternatives"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O27",
+      "source_id": "S20261226T1620Z-S27",
+      "locator": "Release and sample-file page",
+      "evidence_kind": "software documentation",
+      "observation": "Lists Java application, case-study file downloads, timeline and CSV import/export features.",
+      "interpretation": "Existing tool supports iterative research using portable models; dependency on Java and format compatibility are relevant.",
+      "limits": "Software documentation; no installation tested; same tool chain.",
+      "context": [
+        "Archaeology",
+        "software"
+      ],
+      "regions": [
+        "Belgium"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "model reuse"
+      ],
+      "methods": [
+        "desktop chronology",
+        "CSV"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "dependencies"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O28",
+      "source_id": "S20261226T1620Z-S28",
+      "locator": "Full methods; three publication case studies",
+      "evidence_kind": "software methods paper",
+      "observation": "Describes graphical editing of conceptual chronological objects and deterministic consistency bounds, generating scripts for statistical chronology. Developers distinguish novice support from experienced users editing a generated skeleton.",
+      "interpretation": "A domain-specific visual interface can bridge researcher's conceptual constraints and code while preserving ability to inspect output.",
+      "limits": "Author case demonstrations; assertion about saving time and errors not independently measured.",
+      "context": [
+        "Archaeology",
+        "software"
+      ],
+      "regions": [
+        "Belgium",
+        "Israel"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods paper"
+      ],
+      "activities": [
+        "model building",
+        "script generation"
+      ],
+      "methods": [
+        "graphical modelling",
+        "code generation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "skill gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O29",
+      "source_id": "S20261226T1620Z-S29",
+      "locator": "Developer documentation, interpretation cautions",
+      "evidence_kind": "software documentation",
+      "observation": "Warns translating relative knowledge into software constraints can be time-consuming and unexpectedly error-prone; multiple runs and model sensitivity are needed for interpretation.",
+      "interpretation": "Usability problems arise from expressing conceptual assumptions, not only entering numerical data.",
+      "limits": "Documentation; no measured frequency of problems.",
+      "context": [
+        "Archaeological modelling"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "model specification"
+      ],
+      "methods": [
+        "Bayesian calibration",
+        "sensitivity"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "translation error",
+        "researcher guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O30",
+      "source_id": "S20261226T1620Z-S30",
+      "locator": "Article excerpts; event-date model and history of software",
+      "evidence_kind": "method development",
+      "observation": "Combines different sample date evidence and expert assumptions about relative chronology; represents observations and prior information explicitly; method differs from BCal and OxCal.",
+      "interpretation": "Different models encode the relationship between target event and observations in different ways.",
+      "limits": "Authors' method description; no blanket accuracy superiority.",
+      "context": [
+        "Archaeology",
+        "statistics"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "model selection"
+      ],
+      "methods": [
+        "event-date model",
+        "outlier uncertainty"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative modelling approach"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O31",
+      "source_id": "S20261226T1620Z-S31",
+      "locator": "CRAN readme",
+      "evidence_kind": "software documentation",
+      "observation": "Includes relational and absolute constraints from contexts/finds and allows potential redeposition or spurious associations; goal includes dating artifact types beyond calibration software alone.",
+      "interpretation": "The target object's date may differ from the date of the context where it was found; formal representations need both.",
+      "limits": "Developer documentation; not independently run.",
+      "context": [
+        "Archaeology",
+        "software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "model construction"
+      ],
+      "methods": [
+        "R",
+        "relational constraints",
+        "chronological sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "specialized capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O32",
+      "source_id": "S20261226T1620Z-S32",
+      "locator": "Project page; graph editor and installation",
+      "evidence_kind": "software documentation",
+      "observation": "Provides interactive graph composition for deposits, surfaces and relational sequences; notes unsupported experimental release compatibility limitations.",
+      "interpretation": "Existing specialist visual editor addresses irreversible field record creation.",
+      "limits": "Documentation and availability only; no application test.",
+      "context": [
+        "Archaeological fieldwork"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "stratigraphic documentation"
+      ],
+      "methods": [
+        "graph editor"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "platform limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O33",
+      "source_id": "S20261226T1620Z-S33",
+      "locator": "University research publication abstract",
+      "evidence_kind": "software methods publication",
+      "observation": "Authors evaluated earlier software and report either theoretical mismatch or usability problems; propose a graphical relation editor and envisaged GIS links.",
+      "interpretation": "A research diagram has domain-specific semantics that generic drawing tools may not enforce.",
+      "limits": "Historical developer evaluation; no current comparative testing.",
+      "context": [
+        "Archaeological field recording"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods publication"
+      ],
+      "activities": [
+        "recording",
+        "linking data"
+      ],
+      "methods": [
+        "graph editing",
+        "GIS integration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "usability",
+        "semantic mismatch"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O34",
+      "source_id": "S20261226T1620Z-S34",
+      "locator": "Project research page; expansion of relative and absolute dating",
+      "evidence_kind": "project documentation",
+      "observation": "Describes later extension aligning relative stratigraphy with absolute chronological intervals and GIS while maintaining the relative structure.",
+      "interpretation": "A timeline representation and a precedence network can coexist without collapsing distinct relations.",
+      "limits": "Developer account; not independently verified adoption.",
+      "context": [
+        "Archaeological analysis"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "project documentation"
+      ],
+      "activities": [
+        "temporal visualization"
+      ],
+      "methods": [
+        "stratigraphic graph",
+        "timeline",
+        "GIS"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing extension"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O35",
+      "source_id": "S20261226T1620Z-S35",
+      "locator": "Full article; field recording versus post-excavation model; prototype",
+      "evidence_kind": "practice study; prototype",
+      "observation": "Describes matrices used during excavation, then reinterpreted with grouped phases/dates afterwards; practices vary by organization, digital records often incomplete. Phaser allows CSV imports and exports, relative/absolute relations; explicitly prototype.",
+      "interpretation": "An observation model can become an interpretation model, so preserving original relations and later hypotheses helps reopening research.",
+      "limits": "Practice review and prototype; not independently tested; not all excavation types use same approach.",
+      "context": [
+        "Archaeological digital archives"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practice study; prototype"
+      ],
+      "activities": [
+        "data analysis",
+        "archiving"
+      ],
+      "methods": [
+        "stratigraphic recording",
+        "graph model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "record/interpretation distinction",
+        "reuse"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O36",
+      "source_id": "S20261226T1620Z-S36",
+      "locator": "Article sections on workflow and tool requirements",
+      "evidence_kind": "project research report",
+      "observation": "Describes variability in archive outputs; grouping and phase lists may remain without raw relationships or excavation boundaries, limiting reuse. Team narrowed Phaser scope to temporal analysis instead of rebuilding GIS capabilities.",
+      "interpretation": "A specialist tool can complement existing solutions and preserve evidence needed to revisit interpretations.",
+      "limits": "Related project to Antiquity article; overlaps evidence; not independent adoption trial.",
+      "context": [
+        "Archaeological data reuse"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "project research report"
+      ],
+      "activities": [
+        "archiving",
+        "design"
+      ],
+      "methods": [
+        "workflow review",
+        "prototype design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "lost raw relations",
+        "scope choice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O37",
+      "source_id": "S20261226T1620Z-S37",
+      "locator": "GitHub readme; package structure",
+      "evidence_kind": "software repository",
+      "observation": "Uses tidygraph objects to analyze relative stratigraphic relations and CQL interface to OxCal; former tidy radiocarbon data functions moved to c14 package.",
+      "interpretation": "Researchers can integrate specialized interoperable smaller components instead of a monolithic chronology app.",
+      "limits": "Developer documentation; not executed; historical API migration.",
+      "context": [
+        "Archaeological computational research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software repository"
+      ],
+      "activities": [
+        "analysis",
+        "data transformation"
+      ],
+      "methods": [
+        "R",
+        "graph analysis",
+        "CQL"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing modular workflow"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O38",
+      "source_id": "S20261226T1620Z-S38",
+      "locator": "Package vignette",
+      "evidence_kind": "software tutorial",
+      "observation": "Separates pure directed acyclic graph of above/below relations from Harris matrix drawing and associated metadata such as equivalence and phase assignment.",
+      "interpretation": "Separating evidence structure from visual layout improves reasoning and reuse across representations.",
+      "limits": "Tutorial; same software chain; no empirical users tested.",
+      "context": [
+        "Archaeology",
+        "computational methods"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software tutorial"
+      ],
+      "activities": [
+        "data interpretation"
+      ],
+      "methods": [
+        "graph modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O39",
+      "source_id": "S20261226T1620Z-S39",
+      "locator": "Software project and specification description",
+      "evidence_kind": "software and format documentation",
+      "observation": "Describes Harris Matrix Data Package using CSV and formal schema with companion command-line tool to exchange stratigraphy.",
+      "interpretation": "Existing interoperable formats can preserve core relationships without mapping everything into a generic ontology.",
+      "limits": "Specification documentation; actual interoperability and adoption not independently tested.",
+      "context": [
+        "Archaeological data infrastructure"
+      ],
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software and format documentation"
+      ],
+      "activities": [
+        "record exchange"
+      ],
+      "methods": [
+        "CSV",
+        "formal schema"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "interoperability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O40",
+      "source_id": "S20261226T1620Z-S40",
+      "locator": "Public issue; comparisons and follow-up comments",
+      "evidence_kind": "GitHub issue",
+      "observation": "Issue documents missing import/export and graph features relative to existing tools; follow-up notes phase label numbering could mislead automated consistency checks, prompting reconsideration of reported findings.",
+      "interpretation": "Concrete maintenance work exposes difference between graph validity and domain-specific phase semantics.",
+      "limits": "Issue author report; not a verified independent execution, resolution or product evaluation; no site records retained.",
+      "context": [
+        "Archaeological software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub issue"
+      ],
+      "activities": [
+        "software evaluation"
+      ],
+      "methods": [
+        "tool comparison",
+        "example diagnostics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "interoperability",
+        "false alarms"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O41",
+      "source_id": "S20261226T1620Z-S41",
+      "locator": "Software documentation",
+      "evidence_kind": "software documentation",
+      "observation": "Reports model schema, raw data, outlier analysis and machine-readable outputs; warns that model choices may bias results in unintended ways and points to experienced users/discussion group.",
+      "interpretation": "Software can expose analysis provenance, but expert critique remains necessary.",
+      "limits": "Documentation; version not independently run.",
+      "context": [
+        "Chronological modelling"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "model construction",
+        "provenance"
+      ],
+      "methods": [
+        "CQL",
+        "report",
+        "export"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing tool",
+        "interpretation support"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O42",
+      "source_id": "S20261226T1620Z-S42",
+      "locator": "Public discussion and replies",
+      "evidence_kind": "forum discussion",
+      "observation": "User reported low agreement in a six-date chronology despite plausible relative order. Respondent explained excessive numbers of boundaries could over-constrain model; user acknowledged guidance and considered changes.",
+      "interpretation": "A validity diagnostic may reveal the researcher's model structure rather than bad measurement; expert dialogue helps.",
+      "limits": "Individual unverified self-report and reply; no final model independently assessed; identifiers omitted.",
+      "context": [
+        "Archaeological chronological modelling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "model revision"
+      ],
+      "methods": [
+        "model debugging",
+        "peer advice"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "confusion",
+        "support"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O43",
+      "source_id": "S20261226T1620Z-S43",
+      "locator": "Public thread and replies",
+      "evidence_kind": "forum discussion",
+      "observation": "Users distinguished missing syntax in pasted input from deeper incorrect assumption of strictly successive phases; archaeological evidence suggested overlap and user intended to correct model.",
+      "interpretation": "A syntactic issue and conceptual chronology issue can coexist; software support alone doesn't resolve substantive assumptions.",
+      "limits": "Public thread; no independent validation of revised chronology, sample/site details omitted.",
+      "context": [
+        "Archaeological chronological modelling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "model revision"
+      ],
+      "methods": [
+        "peer support",
+        "model structure"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "conceptual mismatch",
+        "troubleshooting"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O44",
+      "source_id": "S20261226T1620Z-S44",
+      "locator": "Public question and reply",
+      "evidence_kind": "forum discussion",
+      "observation": "Asked how to combine different dating methods from multiple sites; reply notes models depend on logical relations among sites and research question.",
+      "interpretation": "Combining data sources needs a legitimate temporal relation, not merely a common file format.",
+      "limits": "One forum exchange; no independent outcome.",
+      "context": [
+        "Archaeological chronology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "multi-source chronology"
+      ],
+      "methods": [
+        "method questions",
+        "constraints"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "need for guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O45",
+      "source_id": "S20261226T1620Z-S45",
+      "locator": "Public question and reply",
+      "evidence_kind": "forum discussion",
+      "observation": "Researcher could not find guidance for representing uncertain tie-point event timing; response differentiates event definition and counting uncertainty, and warns time scales may disagree.",
+      "interpretation": "A comparison requires carrying uncertainty on both archives and the linking event, not exact synchronization by default.",
+      "limits": "Question and suggestion only; no established scientific result or validation.",
+      "context": [
+        "Palaeoclimate archaeology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "comparison"
+      ],
+      "methods": [
+        "event constraints",
+        "peer advice"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "documentation gap",
+        "mixed uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O46",
+      "source_id": "S20261226T1620Z-S46",
+      "locator": "Article abstract and discussion",
+      "evidence_kind": "case study; methodological discussion",
+      "observation": "Authors note limited formal training for new practitioners and reliance on help pages and forum despite widespread software adoption. Compare multiple models and argue sample-context assumptions should be published.",
+      "interpretation": "A mature tool can have substantial conceptual-training and reporting needs.",
+      "limits": "Case and authors' experience; no survey of all users; no site details retained.",
+      "context": [
+        "Professional archaeology"
+      ],
+      "regions": [
+        "Wales"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "case study; methodological discussion"
+      ],
+      "activities": [
+        "model construction"
+      ],
+      "methods": [
+        "model comparison",
+        "training"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "skill gap",
+        "existing community"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O47",
+      "source_id": "S20261226T1620Z-S47",
+      "locator": "Abstract; simulations using annually laminated sediments",
+      "evidence_kind": "simulation benchmark",
+      "observation": "Spline methods performed better when many dates were available; with few dates, no model reliably approximated known chronology and confidence intervals were overly optimistic.",
+      "interpretation": "Missing anchors can be a fundamental research limit, not a software optimization task.",
+      "limits": "Simulated dates based on particular real annual-layer sediments; historical methods.",
+      "context": [
+        "Palaeoecology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation benchmark"
+      ],
+      "activities": [
+        "model evaluation"
+      ],
+      "methods": [
+        "simulated dates",
+        "known-time comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "insufficient observations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O48",
+      "source_id": "S20261226T1620Z-S48",
+      "locator": "Abstract and method comparison; four modeling routines",
+      "evidence_kind": "comparative simulation",
+      "observation": "CLAM, OxCal, Bacon and Bchron produced mean models close to known annual ages; uncertainty estimates and estimated variability differed and model settings mattered.",
+      "interpretation": "Algorithm agreement on means is not uncertainty calibration agreement.",
+      "limits": "Varved-sediment simulated anchors; no claim about all cores.",
+      "context": [
+        "Palaeoecology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative simulation"
+      ],
+      "activities": [
+        "model evaluation"
+      ],
+      "methods": [
+        "age-depth model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "uncertainty discrepancy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O49",
+      "source_id": "S20261226T1620Z-S49",
+      "locator": "Synthetic and real data; five programs; highlights",
+      "evidence_kind": "comparison study",
+      "observation": "No one method best on tested data; simulation tested smallest resolvable accumulation change. Authors report no spurious oscillations from their tested models.",
+      "interpretation": "Choice can depend on research objective and resolution, not universal rankings.",
+      "limits": "Specific synthetic and saltmarsh scenarios; abstract.",
+      "context": [
+        "Palaeoenvironmental science"
+      ],
+      "regions": [
+        "UK",
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparison study"
+      ],
+      "activities": [
+        "method selection"
+      ],
+      "methods": [
+        "simulation",
+        "age models"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "no universal winner"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O50",
+      "source_id": "S20261226T1620Z-S50",
+      "locator": "Full article, five model systems; continuous, conflicting and multicore cases",
+      "evidence_kind": "method development and evaluation",
+      "observation": "All five gave models for continuous record, but clam failed on conflicting dates and other models diverged. Authors caution contradictory data should be investigated before fitting. Used independent lithological proxy to compare results; 33-core example.",
+      "interpretation": "Ensembles reveal disagreement and failures rather than erase them; external evidence can support model selection.",
+      "limits": "Models share monotonic assumptions; ensemble interval not independently proven valid; case-specific.",
+      "context": [
+        "Palaeoenvironmental science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development and evaluation"
+      ],
+      "activities": [
+        "model appraisal"
+      ],
+      "methods": [
+        "ensemble",
+        "alternative models",
+        "proxy comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradiction",
+        "tool failure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O51",
+      "source_id": "S20261226T1620Z-S51",
+      "locator": "Full article: 3,471 initially modeled, 2,831 retained",
+      "evidence_kind": "data synthesis",
+      "observation": "Discarded 640 records lacking two reliable anchors; identified 139 with reservoir effects, 533 waterline problems, 125 hiatuses, 924 changed date selection and 743 multiple issues. Replaced least-squares ranking with visual model comparison because of outlier sensitivity and overfitting.",
+      "interpretation": "Large-scale harmonization can require contextual human judgment and may exclude data from particular downstream analyses; exclusions should be recorded.",
+      "limits": "Selected models using authors' criteria; narrow uncertainty not independent truth; not full validation.",
+      "context": [
+        "Palaeoecology",
+        "data synthesis"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data synthesis"
+      ],
+      "activities": [
+        "data integration",
+        "chronology"
+      ],
+      "methods": [
+        "visual model evaluation",
+        "metadata",
+        "age-depth modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "data limitations",
+        "manual curation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O52",
+      "source_id": "S20261226T1620Z-S52",
+      "locator": "Article excerpts and definitions",
+      "evidence_kind": "methods guide",
+      "observation": "Distinguishes depth scales, chronological anchor points, uncertain ages and age-depth models; chronology issues are separate from ecology and proxy representation.",
+      "interpretation": "Merging data across investigations requires retaining the evidence-to-time relationship, not just assigning timestamps.",
+      "limits": "Guidance; target dataset characteristics limit generalization.",
+      "context": [
+        "Palaeoecology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods guide"
+      ],
+      "activities": [
+        "data preparation"
+      ],
+      "methods": [
+        "metadata standardization",
+        "age modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O53",
+      "source_id": "S20261226T1620Z-S53",
+      "locator": "R package tutorial and diagnostic examples",
+      "evidence_kind": "software tutorial",
+      "observation": "Shows defaults can bypass dates incompatible with assumed accumulation behavior, warns summaries of age estimates alone omit uncertainty and describes inspecting age distributions and boundary conditions.",
+      "interpretation": "Principled age models have informative defaults requiring domain scrutiny and uncertainty-aware reporting.",
+      "limits": "Developer teaching examples; no independent run.",
+      "context": [
+        "Palaeoenvironmental science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software tutorial"
+      ],
+      "activities": [
+        "analysis",
+        "model evaluation"
+      ],
+      "methods": [
+        "Bayesian age-depth model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "default assumptions",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O54",
+      "source_id": "S20261226T1620Z-S54",
+      "locator": "Release log excerpts",
+      "evidence_kind": "software changelog",
+      "observation": "Reports changes to hiatus and boundary handling, correction of date-fit reporting, explicit missing/extra CSV separators and unit options.",
+      "interpretation": "Ordinary spreadsheet import and software version issues can affect scientific chronology; release records matter for repeatability.",
+      "limits": "Developer release notes; no specific historical dataset proven affected.",
+      "context": [
+        "Palaeoenvironmental computational research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software changelog"
+      ],
+      "activities": [
+        "reproducibility"
+      ],
+      "methods": [
+        "maintenance",
+        "input validation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "bug fixes",
+        "file formats"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O55",
+      "source_id": "S20261226T1620Z-S55",
+      "locator": "Article abstract/introduction and historical examples",
+      "evidence_kind": "methodological critique",
+      "observation": "Warns alignment of records using assumed synchronous proxy events can conceal true lag, while dating errors can also create false synchrony. Some proxy sites may respond differently.",
+      "interpretation": "Alignment is itself an analytical hypothesis, not a neutral preprocessing operation.",
+      "limits": "Review and illustrative cases; not a blanket prohibition on tuning.",
+      "context": [
+        "Palaeoecology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological critique"
+      ],
+      "activities": [
+        "alignment",
+        "hypothesis testing"
+      ],
+      "methods": [
+        "proxy comparison",
+        "chronology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "circularity risk"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O56",
+      "source_id": "S20261226T1620Z-S56",
+      "locator": "Article abstract and rationale",
+      "evidence_kind": "review",
+      "observation": "Authors favor certain warming-transition tie points for common time axes while explicitly noting tuned records cannot independently assess phasing of the very events used for tuning.",
+      "interpretation": "A common chronology can help some questions while precluding others.",
+      "limits": "Review's recommended anchors depend on research purpose and region.",
+      "context": [
+        "Palaeoceanography"
+      ],
+      "regions": [
+        "North Atlantic"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "review"
+      ],
+      "activities": [
+        "chronology selection"
+      ],
+      "methods": [
+        "event stratigraphy",
+        "tie-point alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "question-dependent constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O57",
+      "source_id": "S20261226T1620Z-S57",
+      "locator": "Article abstract and methods framing",
+      "evidence_kind": "methods article",
+      "observation": "Investigates how irregular sample spacing, age model interpolation and calibration uncertainty affect correlation estimates; uses probabilistic model for correlation.",
+      "interpretation": "Time uncertainty affects relationship estimates even when measured values are otherwise reliable.",
+      "limits": "Particular statistical framework; no general estimate from abstract.",
+      "context": [
+        "Palaeoclimate",
+        "statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods article"
+      ],
+      "activities": [
+        "comparative analysis"
+      ],
+      "methods": [
+        "probabilistic correlation",
+        "uneven sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "uncertainty propagation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O58",
+      "source_id": "S20261226T1620Z-S58",
+      "locator": "Article excerpts; multi-archive framework",
+      "evidence_kind": "comparative chronology study",
+      "observation": "Uses volcanic ash layers as independent common-event anchors where radiocarbon ages and proxy alignments differ across archives.",
+      "interpretation": "Shared independently identified markers may enable meaningful lead/lag questions beyond proxy-based alignment.",
+      "limits": "Correct layer identity and deposition assumptions needed; site details omitted.",
+      "context": [
+        "Palaeoclimate"
+      ],
+      "regions": [
+        "Mediterranean"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative chronology study"
+      ],
+      "activities": [
+        "time comparison"
+      ],
+      "methods": [
+        "tephrochronology",
+        "multi-archive alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new investigation capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O59",
+      "source_id": "S20261226T1620Z-S59",
+      "locator": "Historical article; age transfer and multiple methods",
+      "evidence_kind": "historical disciplinary review",
+      "observation": "Describes disciplinary coordination around eruption-related time-marker layers and ways multiple dating methods provide chronological constraints.",
+      "interpretation": "Research communities create transferable anchors and standards that enable comparison among independently collected sequences.",
+      "limits": "Review/history; marker identification not guaranteed; not a precision estimate.",
+      "context": [
+        "Geochronology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "historical disciplinary review"
+      ],
+      "activities": [
+        "chronology construction"
+      ],
+      "methods": [
+        "age transfer",
+        "standards"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "shared infrastructure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O60",
+      "source_id": "S20261226T1620Z-S60",
+      "locator": "Full methods/results; six deep and three shallow ice cores",
+      "evidence_kind": "chronology construction study",
+      "observation": "New common chronology used separate automated annual-layer counts, tie-point matches and multiple observers' manual comparison. StratiCounter over- and under-counted different cores; could not jointly model them or detect all disturbances. Multiple proxies are not all independent.",
+      "interpretation": "New automated tools enable larger analysis but cross-record comparison and interpretive labor remain intrinsic.",
+      "limits": "Late-Holocene scope, common marker and bias assumptions; not a universal chronological standard.",
+      "context": [
+        "Glaciology",
+        "palaeoclimate"
+      ],
+      "regions": [
+        "Greenland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "chronology construction study"
+      ],
+      "activities": [
+        "multi-archive analysis"
+      ],
+      "methods": [
+        "automated counting",
+        "manual cross-check",
+        "uncertainty"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "human correction",
+        "instrument limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O61",
+      "source_id": "S20261226T1620Z-S61",
+      "locator": "Dataset paper methods; original layer boundaries and uncertainty",
+      "evidence_kind": "data publication",
+      "observation": "Publishes observations and original marks for earlier chronology as well as newer work. Distinguishes layers counted as uncertain, historical counting rules, and varying data availability.",
+      "interpretation": "Preserving original human judgments enables a new generation of researchers to revise chronology rather than retain only final dates.",
+      "limits": "Related GICC study chain; data not reprocessed here.",
+      "context": [
+        "Glaciology",
+        "data curation"
+      ],
+      "regions": [
+        "Greenland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "data publication"
+      ],
+      "activities": [
+        "data archiving"
+      ],
+      "methods": [
+        "layer marked records",
+        "metadata"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "legacy evidence",
+        "reuse"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O62",
+      "source_id": "S20261226T1620Z-S62",
+      "locator": "Full methods and limitations; comparison with SISALv2 models",
+      "evidence_kind": "method development",
+      "observation": "Common models require independent Gaussian errors, violated by calibrated dates and correlated/misidentified tie points. Compared with existing methods, uncertainties sometimes smaller. Authors warn a common chronology does not replace improving individual sites.",
+      "interpretation": "Agreement across sources can create hidden confidence if errors are dependent; model limitations should travel with output.",
+      "limits": "Conditional assumptions; no universal validation; author-developed model.",
+      "context": [
+        "Palaeoclimate"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "model construction"
+      ],
+      "methods": [
+        "probabilistic common age model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "non-independent uncertainties",
+        "existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O63",
+      "source_id": "S20261226T1620Z-S63",
+      "locator": "Article results excerpts; alternative continuous synchronization",
+      "evidence_kind": "comparative modelling study",
+      "observation": "Finds different directions of likely over- and undercounting across periods; conditional on external timescale accuracy, estimates uncertainty and challenges simple accumulation-rate explanation.",
+      "interpretation": "Independent timescales can reveal systematic errors not captured by local ambiguous-layer counts.",
+      "limits": "Assumed external time reference; caution problematic interval; not independent proof absolute timescale exact.",
+      "context": [
+        "Palaeoclimate"
+      ],
+      "regions": [
+        "Greenland",
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative modelling study"
+      ],
+      "activities": [
+        "model revision"
+      ],
+      "methods": [
+        "probabilistic inversion",
+        "independent timescale"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "challenging established chronology"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O64",
+      "source_id": "S20261226T1620Z-S64",
+      "locator": "Methods/results excerpts",
+      "evidence_kind": "chronology study",
+      "observation": "Visual and chemistry layer counts used different constraints and had different uncertainties; investigators chose not to reconcile them in less reliable intervals and relied on chemistry counts.",
+      "interpretation": "Combining every measurement is not always appropriate; method-specific uncertainty can justify leaving discordance explicit.",
+      "limits": "Particular core and interval, not general superiority of chemical signals.",
+      "context": [
+        "Glaciology"
+      ],
+      "regions": [
+        "Antarctica"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "chronology study"
+      ],
+      "activities": [
+        "research judgment"
+      ],
+      "methods": [
+        "annual layer counting",
+        "comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unreconciled methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O65",
+      "source_id": "S20261226T1620Z-S65",
+      "locator": "Article abstract and original method",
+      "evidence_kind": "chronology construction study",
+      "observation": "Uncertain annual marks used for maximum counting error; relative error varied in different climatic intervals, approximately 4–7%.",
+      "interpretation": "Chronological uncertainty can depend on physical record formation and accumulated interpretation.",
+      "limits": "Counting ambiguity does not necessarily capture systematic bias; later GICC revisions listed separately.",
+      "context": [
+        "Glaciology"
+      ],
+      "regions": [
+        "Greenland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "chronology construction study"
+      ],
+      "activities": [
+        "chronology construction"
+      ],
+      "methods": [
+        "annual layer counting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "variable uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O66",
+      "source_id": "S20261226T1620Z-S66",
+      "locator": "Abstract; alternative statistical matching methods",
+      "evidence_kind": "method comparison",
+      "observation": "Accounts for multiple comparisons when matching unknown and known time series. Different preprocessing methods sometimes missed known dates or produced spurious ones even in uncomplicated examples; short sequences especially problematic.",
+      "interpretation": "A high match coefficient alone cannot establish time alignment; alternatives and false matches matter.",
+      "limits": "Historical datasets and methods; no blanket assessment of current software.",
+      "context": [
+        "Dendrochronology",
+        "archaeology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method comparison"
+      ],
+      "activities": [
+        "sequence alignment"
+      ],
+      "methods": [
+        "cross-correlation",
+        "statistical matching"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "false matches",
+        "method selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O67",
+      "source_id": "S20261226T1620Z-S67",
+      "locator": "Publisher abstract and highlights",
+      "evidence_kind": "method evaluation",
+      "observation": "Resampled tree-ring datasets to examine dating error; no universal acceptance rule identified, and missed matches depended on ecological conditions.",
+      "interpretation": "Statistical thresholds cannot fully substitute for knowledge of how records form.",
+      "limits": "Specific datasets and resampling; abstract.",
+      "context": [
+        "Dendrochronology"
+      ],
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method evaluation"
+      ],
+      "activities": [
+        "quality checks"
+      ],
+      "methods": [
+        "resampling",
+        "false-positive/negative analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "no universal criterion"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O68",
+      "source_id": "S20261226T1620Z-S68",
+      "locator": "Tutorial and author PDF introduction",
+      "evidence_kind": "software methods tutorial",
+      "observation": "Presents statistical diagnostics as checks after visual/graphical crossdating and emphasizes final decision lies with dendrochronologist; development drew on user feedback.",
+      "interpretation": "A mature computational assistant can work alongside physical evidence and judgment rather than prescribe decisions.",
+      "limits": "Tutorial; no comparative measured benefits, historic implementation.",
+      "context": [
+        "Dendrochronology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods tutorial"
+      ],
+      "activities": [
+        "measurement verification"
+      ],
+      "methods": [
+        "visual dating",
+        "COFECHA"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "human review",
+        "existing tool"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O69",
+      "source_id": "S20261226T1620Z-S69",
+      "locator": "Technical note; known dated file demonstration",
+      "evidence_kind": "software methods paper",
+      "observation": "Shows suspect sequences can be inspected with moving correlations, segment comparisons and automatic skeleton plots; integrates multiple steps into one R environment.",
+      "interpretation": "Inspection of local alignment is distinct from overall correlation and supports correction.",
+      "limits": "Demonstration on known example; no independent software test.",
+      "context": [
+        "Dendrochronology"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods paper"
+      ],
+      "activities": [
+        "analysis",
+        "visualization"
+      ],
+      "methods": [
+        "R",
+        "crossdating",
+        "skeleton plots"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing integrated workflow"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O70",
+      "source_id": "S20261226T1620Z-S70",
+      "locator": "Workshop tutorial",
+      "evidence_kind": "training tutorial",
+      "observation": "Intentionally misdates an otherwise dated series and demonstrates detecting it; stresses reexamining wood rather than treating statistical matches as definitive.",
+      "interpretation": "A deliberately known error can teach users to recognize failure rather than assume the algorithm knows the truth.",
+      "limits": "Teaching exercise, not evaluation of learning outcomes; same dplR tool chain.",
+      "context": [
+        "Dendrochronology education"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "training tutorial"
+      ],
+      "activities": [
+        "training",
+        "error diagnosis"
+      ],
+      "methods": [
+        "synthetic error",
+        "crossdating"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method learning",
+        "human judgment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O71",
+      "source_id": "S20261226T1620Z-S71",
+      "locator": "Article abstract and examples",
+      "evidence_kind": "software methods paper",
+      "observation": "Author notes repeatedly entering identical master-series files manually for each unknown series, and proposes automated data input. Demonstration includes a COFECHA configuration missing several segment matches despite known endpoint.",
+      "interpretation": "A concrete researcher friction concerns batch input and reviewing evidence, rather than inventing matching algorithms.",
+      "limits": "Developer test; narrow examples, no user time comparison; not independently run.",
+      "context": [
+        "Dendrochronology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods paper"
+      ],
+      "activities": [
+        "analysis",
+        "tool development"
+      ],
+      "methods": [
+        "batch input",
+        "crossdating comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "manual repetition",
+        "existing workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O72",
+      "source_id": "S20261226T1620Z-S72",
+      "locator": "Article excerpt; tool and judgement",
+      "evidence_kind": "software methods paper",
+      "observation": "Combines statistics and visual checks for missing or false rings and evaluates how added sequence affects chronology statistics; final acceptance stays with researcher after reinspection.",
+      "interpretation": "Iterative inclusion can change the reference itself; preserving match decisions and data versions matters.",
+      "limits": "Software demonstration; not independently run.",
+      "context": [
+        "Dendrochronology and other annually layered records"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods paper"
+      ],
+      "activities": [
+        "sequence building"
+      ],
+      "methods": [
+        "graphical crossdating",
+        "reference construction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solver",
+        "human judgment"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O73",
+      "source_id": "S20261226T1620Z-S73",
+      "locator": "Educational resources and spreadsheet template",
+      "evidence_kind": "training resources",
+      "observation": "Students first construct floating chronology from relative alignment, then connect it to master chronology to obtain dates.",
+      "interpretation": "Learning to date includes recognizing relative order and absolute anchoring as separate operations; ordinary hand-drawn tasks suffice.",
+      "limits": "Illustrated educational exercise; no measured learning outcomes.",
+      "context": [
+        "Dendrochronology education"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "training resources"
+      ],
+      "activities": [
+        "method learning"
+      ],
+      "methods": [
+        "skeleton plotting",
+        "spreadsheet"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "low-tech existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1620Z-O74",
+      "source_id": "S20261226T1620Z-S74",
+      "locator": "Article abstract and author manuscript; 25 short matches on blocks of 29–30 rings",
+      "evidence_kind": "method evaluation",
+      "observation": "Tests alternative dating when traditional crossdating fails due to short series or unsuitable characteristics. Notes prior work where combined high-precision matches failed to include known date.",
+      "interpretation": "Alternative measurements can make previously undatable evidence usable; precision still needs validation with known references.",
+      "limits": "Specific time period and comparison; not all calibration intervals equally supported.",
+      "context": [
+        "Building conservation",
+        "archaeology"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method evaluation"
+      ],
+      "activities": [
+        "method selection"
+      ],
+      "methods": [
+        "wiggle matching",
+        "known age tests"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative capability",
+        "failed prior interval"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O75",
+      "source_id": "S20261226T1620Z-S75",
+      "locator": "Article excerpts; known-age annual sequence",
+      "evidence_kind": "method validation",
+      "observation": "Authors intended to test short-sequence dating with known calendar age, but encountered unexpected calibration issues prompting reconsideration of relation between observations and calibration curve.",
+      "interpretation": "Validation studies may generate new methodological questions rather than simply confirm precision.",
+      "limits": "One known reference sequence; regional/time limitations.",
+      "context": [
+        "Radiocarbon calibration"
+      ],
+      "regions": [
+        "Scotland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method validation"
+      ],
+      "activities": [
+        "method development"
+      ],
+      "methods": [
+        "known-age comparison",
+        "chronological modelling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unexpected finding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1620Z-O76",
+      "source_id": "S20261226T1620Z-S76",
+      "locator": "Article excerpts; comparison with calibration and interlaboratory data",
+      "evidence_kind": "methodological evaluation",
+      "observation": "High-resolution annual calibration can enable precise dating with shorter sequences, but authors emphasize measurements in interlaboratory exercises have substantially greater dispersion than calibration data.",
+      "interpretation": "A high-resolution reference only helps if measurement and model accuracy support it; calibration resolution is not achieved dating accuracy.",
+      "limits": "Specific reference and empirical examples; not broad lab validation.",
+      "context": [
+        "Radiocarbon",
+        "archaeology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological evaluation"
+      ],
+      "activities": [
+        "method appraisal"
+      ],
+      "methods": [
+        "calibration comparison",
+        "interlaboratory evidence"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference quality",
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Consider other fields in which separately recorded observations must be aligned with uncertain clocks or markers to answer substantive questions; screen corpus before collection and distinguish clock synchronization from retrospective chronology reconstruction. Preserve cases where retaining multiple timebases or not imposing a timeline is appropriate."
+}
