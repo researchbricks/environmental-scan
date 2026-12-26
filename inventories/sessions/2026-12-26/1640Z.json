@@ -1,0 +1,2446 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1640Z",
+  "scheduled_for": "2026-12-26T16:40:00Z",
+  "recorded_at": "2026-12-26T16:46:14.719Z",
+  "note_path": "rounds/ongoing/2026-12-26/1640Z.md",
+  "status": "evidence",
+  "question": "When researchers align separate contemporary recordings, what makes differently recorded timestamps refer to the same event, when are fixed offset, changing clock rates, actual latency, missing samples and playback errors distinct problems, and what precision is required to investigate a genuine temporal relationship?",
+  "queries": [
+    "multimodal behavioral recording synchronization clock drift researchers lab streaming layer performance synchronization",
+    "synchronizing video audio physiological data behavioral research clock drift synchronization validation ELAN",
+    "researchers multimodal data synchronization clock offset video sensor synchronization open source dataset research",
+    "lab streaming layer github issue clock synchronization timestamps latency drift",
+    "ELAN forum video sync offset drift multiple videos annotation MPI user synchronization audio duration",
+    "Artoni 2017 effective synchronization EEG motion capture drift synchronization method paper",
+    "SyncWISE window induced shift estimation video accelerometry field study paper results",
+    "clock drift synchronization environmental sensor data long term monitoring research",
+    "OpenSync Razavi 2022 open source platform synchronization data streams performance benchmark",
+    "PsychoPy forum synchronization webcam audio timestamps drift events",
+    "multimodal synchronization timestamp clock mapping BIDS EEG eye tracking physio synchronization reporting standard"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory screening",
+      "reason": "1,189 session questions and titles searched for synchron*, multimodal, time alignment, timestamp, timebase and clock drift. 36 candidate sessions returned in broad search; relevant prior sources retained as related, not re-entered. Exact source registry and fuzzy title check found no prior duplicates for this session."
+    },
+    {
+      "candidate": "Evidence",
+      "reason": "Read complete accessible forum discussions and replies, full methods and institutional reports where available. Publisher-index excerpts and abstracts explicitly marked when open failed or was limited. Historical user reports are contextual, not current software evaluations. Associated documentation/code grouped with primary evidence when applicable."
+    },
+    {
+      "candidate": "Boundaries",
+      "reason": "No protected music, participant media, individual research data, sensitive locations or surveillance application details acquired. Excluded technical weapon-related contexts and the retracted eye-tracking reporting article. Separate reported experience from independently demonstrated cause. No product design prescription."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1640Z-S01",
+      "key": "doi:10.1162/imag.a.136",
+      "url": "https://doi.org/10.1162/IMAG.a.136",
+      "title": "The lab streaming layer for synchronized multimodal recording",
+      "type": "research article",
+      "reporter_role": "Kothe et al.",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed full-text excerpts and PubMed abstract; overview and performance",
+      "access_limit": "Maintainer-led framework paper; benchmark context specific; PMC open returned browser check. Some authors compensated by LSL-related vendor or consulting.",
+      "evidence_chain": "S20261226T1640Z-C01",
+      "related_ids": [
+        "S20261225T0600Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S02",
+      "key": "url:https://labstreaminglayer.readthedocs.io/info/time_synchronization.html",
+      "url": "https://labstreaminglayer.readthedocs.io/info/time_synchronization.html",
+      "title": "Time Synchronization — Labstreaminglayer 1.13 documentation",
+      "type": "software documentation",
+      "reporter_role": "LSL maintainers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Official technical documentation; timestamp and import sections",
+      "access_limit": "Description of designed behaviour; non-LSL clocks need additional linkage, drift may be nonlinear.",
+      "evidence_chain": "S20261226T1640Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S03",
+      "key": "url:https://github.com/sccn/labstreaminglayer/issues/134",
+      "url": "https://github.com/sccn/labstreaminglayer/issues/134",
+      "title": "LSL timestamps jump in EEG hyperscanning set-up #134",
+      "type": "forum discussion",
+      "reporter_role": "EEG experimenter and LSL collaborator",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Full issue and author follow-up through 2026",
+      "access_limit": "Author report, cause not independently demonstrated; no proof issue solved.",
+      "evidence_chain": "S20261226T1640Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S04",
+      "key": "url:https://github.com/sccn/labstreaminglayer/issues/127",
+      "url": "https://github.com/sccn/labstreaminglayer/issues/127",
+      "title": "How to apply time synchronization properly #127",
+      "type": "forum discussion",
+      "reporter_role": "Multimodal experiment developer and LSL maintainer",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Issue body and indexed maintainer reply",
+      "access_limit": "Single self-reported setup, outcome unknown; no personal logs retained.",
+      "evidence_chain": "S20261226T1640Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S05",
+      "key": "url:https://github.com/sccn/labstreaminglayer/issues/99",
+      "url": "https://github.com/sccn/labstreaminglayer/issues/99",
+      "title": "Streams with manual timestamps sent by LSL to Labrecorder are incorrectly loaded from .xdf #99",
+      "type": "forum discussion",
+      "reporter_role": "Research software users and maintainers",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed discussion excerpts",
+      "access_limit": "Excerpt only; final outcome unverified.",
+      "evidence_chain": "S20261226T1640Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S06",
+      "key": "url:https://github.com/xdf-modules/pyxdf/blob/main/changelog.md",
+      "url": "https://github.com/xdf-modules/pyxdf/blob/main/CHANGELOG.md",
+      "title": "pyxdf CHANGELOG",
+      "type": "software documentation",
+      "reporter_role": "pyxdf contributors",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Changelog excerpts, recent synchronization changes",
+      "access_limit": "Maintainer changelog, not independent prevalence or comparison.",
+      "evidence_chain": "S20261226T1640Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S07",
+      "key": "doi:10.3389/fnhum.2017.00652",
+      "url": "https://doi.org/10.3389/fnhum.2017.00652",
+      "title": "Effective Synchronization of EEG and EMG for Mobile Brain/Body Imaging in Clinical Settings",
+      "type": "empirical methods article",
+      "reporter_role": "Artoni et al.",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Full paper methods, results and discussion",
+      "access_limit": "Specific apparatus; not universal safe session length, nor proof of causal brain-muscle links.",
+      "evidence_chain": "S20261226T1640Z-C07",
+      "related_ids": [
+        "S20261226T1640Z-S01",
+        "S20261226T1640Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S08",
+      "key": "doi:10.1186/s42490-026-00114-x",
+      "url": "https://doi.org/10.1186/s42490-026-00114-x",
+      "title": "Multimodal data synchronization: a high-level software methodology for heterogeneous devices",
+      "type": "research article",
+      "reporter_role": "Damiano Fruet, Stefano Cimignolo and Giandomenico Nollo",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed article abstract and methods excerpts",
+      "access_limit": "Full open failed; no quantitative result asserted.",
+      "evidence_chain": "S20261226T1640Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S09",
+      "key": "doi:10.1177/25152459261442338",
+      "url": "https://doi.org/10.1177/25152459261442338",
+      "title": "Data Collection in Multimodal Language and Communication Research: A Flexible Decision Framework",
+      "type": "methodological guidance",
+      "reporter_role": "Bauer et al.",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Published institutional manuscript, framework and three case-study sections",
+      "access_limit": "Illustrative cases and guidance, not a head-to-head general benchmark.",
+      "evidence_chain": "S20261226T1640Z-C09",
+      "related_ids": [
+        "S20261226T1640Z-S11",
+        "S20261226T1640Z-S24",
+        "S20261226T1640Z-S25",
+        "S20261224T0900Z-S05"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S10",
+      "key": "doi:10.3758/s13428-026-02988-0",
+      "url": "https://doi.org/10.3758/s13428-026-02988-0",
+      "title": "From zero to lab: Guidelines and practical implementation for building a multimodal experimental psychology and cognitive neuroscience laboratory",
+      "type": "methodological guidance",
+      "reporter_role": "Laboratory setup authors",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed publisher/PMC sections on multimodal integration",
+      "access_limit": "Guidelines rather than comparative outcomes; no verification of supported devices here.",
+      "evidence_chain": "S20261226T1640Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S11",
+      "key": "doi:10.3758/s13428-019-01271-9",
+      "url": "https://doi.org/10.3758/s13428-019-01271-9",
+      "title": "The quantification of gesture–speech synchrony: A tutorial and validation of multimodal data acquisition using device-based and video-based motion tracking",
+      "type": "research article",
+      "reporter_role": "Wim Pouw, James P. Trujillo and James A. Dixon",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed methods excerpts and validation summary",
+      "access_limit": "Publisher open failed; no copied media; comparative accuracy results not quantified here.",
+      "evidence_chain": "S20261226T1640Z-C11",
+      "related_ids": [
+        "S20261226T1640Z-S17",
+        "S20261225T0600Z-S08"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S12",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/pmc12162570/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162570/",
+      "title": "Psychophysiological research in real-world environments: methodological perspectives from the SLU Multisensory Outdoor Laboratory",
+      "type": "methodological account",
+      "reporter_role": "SENSOLA lab researchers",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed methods section on synchronization",
+      "access_limit": "Lab-specific account; no cost or error-rate comparison.",
+      "evidence_chain": "S20261226T1640Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S13",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/pmc7343175/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7343175/",
+      "title": "Automated sensing of daily activity: A new lens into development",
+      "type": "methodological guidance",
+      "reporter_role": "Developmental science authors",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed full text; synchronization and analysis examples",
+      "access_limit": "Methodological perspective, not measured error distribution.",
+      "evidence_chain": "S20261226T1640Z-C13",
+      "related_ids": [
+        "S20261226T1640Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S14",
+      "key": "doi:10.1145/3359427.3361920",
+      "url": "https://doi.org/10.1145/3359427.3361920",
+      "title": "Synchronization between Sensors and Cameras in Movement Data Labeling Frameworks",
+      "type": "conference paper",
+      "reporter_role": "Movement data labeling researchers",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher indexed abstract",
+      "access_limit": "Abstract only; comparative numerical error not checked.",
+      "evidence_chain": "S20261226T1640Z-C14",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S15",
+      "key": "doi:10.1145/3411824",
+      "url": "https://doi.org/10.1145/3411824",
+      "title": "SyncWISE: Window Induced Shift Estimation for Synchronization of Video and Accelerometry from Wearable Sensors",
+      "type": "empirical methods article",
+      "reporter_role": "Yun C. Zhang, Shibo Zhang et al.",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Author project page methods, dataset and evaluation",
+      "access_limit": "Specific datasets and tolerance; author test; not universal drift repair. No participant footage retained.",
+      "evidence_chain": "S20261226T1640Z-C15",
+      "related_ids": [
+        "S20261226T1640Z-S13",
+        "S20261226T1640Z-S16"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S16",
+      "key": "url:https://github.com/habitslab/syncwise",
+      "url": "https://github.com/HAbitsLab/SyncWISE",
+      "title": "SyncWISE research code",
+      "type": "software repository",
+      "reporter_role": "SyncWISE authors",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Repository README indexed excerpts",
+      "access_limit": "Associated same study, not independent validation; not executed.",
+      "evidence_chain": "S20261226T1640Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S17",
+      "key": "url:https://www.mpi.nl/tools/elan/docs/manual/sec_synchronizing_video_files.html",
+      "url": "https://www.mpi.nl/tools/elan/docs/manual/Sec_Synchronizing_video_files.html",
+      "title": "Synchronizing video files (ELAN manual)",
+      "type": "software documentation",
+      "reporter_role": "The Language Archive",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Manual synchronization section",
+      "access_limit": "Offset procedure is not a general drift correction; documentation not hands-on test.",
+      "evidence_chain": "S20261226T1640Z-C17",
+      "related_ids": [
+        "S20261226T1640Z-S18",
+        "S20261226T1640Z-S19",
+        "S20261226T1640Z-S20",
+        "S20261226T1640Z-S21",
+        "S20261226T1640Z-S22",
+        "S20261226T1640Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S18",
+      "key": "url:https://www.mpi.nl/tools/elan/docs/manual/sec_media_files_and_annotation_files.html",
+      "url": "https://www.mpi.nl/tools/elan/docs/manual/Sec_Media_Files_and_Annotation_Files.html",
+      "title": "Media Files and Annotation Files",
+      "type": "software documentation",
+      "reporter_role": "The Language Archive",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Official manual indexed section",
+      "access_limit": "Not tested; does not show alignment accuracy for all codecs.",
+      "evidence_chain": "S20261226T1640Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S19",
+      "key": "url:https://archive.mpi.nl/forums/t/video-synchronization/2255",
+      "url": "https://archive.mpi.nl/forums/t/video-synchronization/2255",
+      "title": "Video Synchronization",
+      "type": "forum discussion",
+      "reporter_role": "ELAN researcher and maintainer",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Full thread; question, workaround and manual suggestion",
+      "access_limit": "Historical support report; current behavior not tested.",
+      "evidence_chain": "S20261226T1640Z-C19",
+      "related_ids": [
+        "S20261226T1640Z-S17",
+        "S20261226T1640Z-S18"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S20",
+      "key": "url:https://archive.mpi.nl/forums/t/synchronizing-multiple-videos-controlling-audio-playback/3923",
+      "url": "https://archive.mpi.nl/forums/t/synchronizing-multiple-videos-controlling-audio-playback/3923",
+      "title": "Synchronizing multiple videos & controlling audio playback",
+      "type": "forum discussion",
+      "reporter_role": "ELAN user and maintainer",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed thread including maintainer replies; live page under maintenance",
+      "access_limit": "Historical indexed excerpts; full thread unavailable now; not current product test.",
+      "evidence_chain": "S20261226T1640Z-C20",
+      "related_ids": [
+        "S20261226T1640Z-S17"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S21",
+      "key": "url:https://archive.mpi.nl/forums/t/video-processing-time/3282",
+      "url": "https://archive.mpi.nl/forums/t/video-processing-time/3282",
+      "title": "Video Processing & Time?",
+      "type": "forum discussion",
+      "reporter_role": "ELAN team user and maintainer",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed question and maintainer reply",
+      "access_limit": "Specific file/OS/player behaviors; not independent benchmark or current version check.",
+      "evidence_chain": "S20261226T1640Z-C21",
+      "related_ids": [
+        "S20261226T1640Z-S17",
+        "S20261226T1640Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S22",
+      "key": "url:https://archive.mpi.nl/forums/t/problem-with-variable-sampling-rate-on-timeseries-data/1907",
+      "url": "https://archive.mpi.nl/forums/t/problem-with-variable-sampling-rate-on-timeseries-data/1907",
+      "title": "problem with variable sampling rate on timeseries data",
+      "type": "forum discussion",
+      "reporter_role": "Sensor analysis team and ELAN maintainer",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed discussion and maintainer response",
+      "access_limit": "Historical issue; resolution not confirmed from excerpt.",
+      "evidence_chain": "S20261226T1640Z-C22",
+      "related_ids": [
+        "S20261226T1640Z-S17",
+        "S20261226T1640Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S23",
+      "key": "url:https://archive.mpi.nl/forums/t/zeroing-time-stamp-offset/3466",
+      "url": "https://archive.mpi.nl/forums/t/zeroing-time-stamp-offset/3466",
+      "title": "Zeroing time stamp offset",
+      "type": "forum discussion",
+      "reporter_role": "ELAN annotations team",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed question and user update",
+      "access_limit": "Single support thread; workaround not systematically tested.",
+      "evidence_chain": "S20261226T1640Z-C23",
+      "related_ids": [
+        "S20261226T1640Z-S21"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S24",
+      "key": "url:https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/archive/analysing-audiovisual-data",
+      "url": "https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/archive/analysing-audiovisual-data",
+      "title": "Analysing audiovisual data",
+      "type": "practitioner account",
+      "reporter_role": "University of Surrey QUIC project",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Full archival case, research process and comparative guidance",
+      "access_limit": "Single historical Transana 2.42 case, old version comparisons; no causal performance data.",
+      "evidence_chain": "S20261226T1640Z-C24",
+      "related_ids": [
+        "S20261226T1640Z-S17",
+        "S20261226T1640Z-S25",
+        "S20261226T1640Z-S26"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S25",
+      "key": "url:https://www.cambridge.org/core/books/abs/cambridge-handbook-of-methods-in-conversation-analysis/working-with-data-i-field-recordings/2835b3c76417c26e92f69193ec88af16",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-methods-in-conversation-analysis/working-with-data-i-field-recordings/2835b3c76417c26e92f69193ec88af16",
+      "title": "Working with Data I: Field Recordings",
+      "type": "handbook chapter",
+      "reporter_role": "Conversation analysis handbook chapter authors",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher chapter overview and indexed methods excerpts",
+      "access_limit": "Publisher abstract and indexed excerpts only; not a controlled comparison.",
+      "evidence_chain": "S20261226T1640Z-C25",
+      "related_ids": [
+        "S20261226T1640Z-S24"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S26",
+      "key": "url:https://www.dote.aau.dk/what-is-dote",
+      "url": "https://www.dote.aau.dk/what-is-dote",
+      "title": "DOTE & DOTEbase — Software to support Transcription and Qualitative Analysis of Social Conduct and Multimodal Interaction",
+      "type": "software documentation",
+      "reporter_role": "Aalborg University DOTE developers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Product documentation, capabilities",
+      "access_limit": "Vendor/project description; not independently tested.",
+      "evidence_chain": "S20261226T1640Z-C26",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S27",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/pmc5051647/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5051647/",
+      "title": "3D for the people: multi-camera motion capture in the field with consumer-grade cameras and open source software",
+      "type": "methodological article",
+      "reporter_role": "Field motion-capture researchers",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed methods section",
+      "access_limit": "Specific camera tests; no protected recording accessed.",
+      "evidence_chain": "S20261226T1640Z-C27",
+      "related_ids": [
+        "S20261226T1640Z-S28"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S28",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/pmc8516111/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8516111/",
+      "title": "Video Recording and Analysis of Avian Movements and Behavior: Insights from Courtship Case Studies",
+      "type": "methodological article",
+      "reporter_role": "Avian behavior researchers",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed case study guidance",
+      "access_limit": "Case-based guidance; no sensitive location or raw footage retained.",
+      "evidence_chain": "S20261226T1640Z-C28",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S29",
+      "key": "doi:10.1111/lnc3.12443",
+      "url": "https://doi.org/10.1111/lnc3.12443",
+      "title": "Multi-speaker experimental designs: Methodological considerations",
+      "type": "methodological guidance",
+      "reporter_role": "Speech experiment methodology authors",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher indexed excerpt on recording setup",
+      "access_limit": "Method guidance, not benchmark across labs.",
+      "evidence_chain": "S20261226T1640Z-C29",
+      "related_ids": [
+        "S20261226T1640Z-S11"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S30",
+      "key": "doi:10.3758/s13428-020-01517-x",
+      "url": "https://doi.org/10.3758/s13428-020-01517-x",
+      "title": "Eye tracking in human interaction: Possibilities and limitations",
+      "type": "methodological review",
+      "reporter_role": "Eye tracking methodology authors",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Publisher indexed synchronization section",
+      "access_limit": "Review and guidance; no general quantified guarantee.",
+      "evidence_chain": "S20261226T1640Z-C30",
+      "related_ids": [
+        "S20261226T1640Z-S32",
+        "S20261226T1640Z-S33"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S31",
+      "key": "doi:10.3758/s13428-024-02529-7",
+      "url": "https://doi.org/10.3758/s13428-024-02529-7",
+      "title": "The fundamentals of eye tracking part 4: Tools for conducting an eye tracking study",
+      "type": "methodological review",
+      "reporter_role": "Eye tracking tutorial authors",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed PMC/publisher tools and synchronization excerpts",
+      "access_limit": "Guidance; not a comparative installation test.",
+      "evidence_chain": "S20261226T1640Z-C31",
+      "related_ids": [
+        "S20261226T1640Z-S30",
+        "S20261226T1640Z-S33",
+        "S20261226T1640Z-S38"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S32",
+      "key": "doi:10.16910/jemr.11.2.5",
+      "url": "https://doi.org/10.16910/jemr.11.2.5",
+      "title": "Synchronizing eye tracking and optical motion capture: How to bring them together",
+      "type": "empirical methods article",
+      "reporter_role": "Birgitta Burger, Anna Puupponen and Tommi Jantunen",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed results and discussion, pilot and second collection",
+      "access_limit": "Specific protocol with short recordings; no long-term drift validation.",
+      "evidence_chain": "S20261226T1640Z-C32",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S33",
+      "key": "doi:10.1016/j.jneumeth.2021.109458",
+      "url": "https://doi.org/10.1016/j.jneumeth.2021.109458",
+      "title": "OpenSync: An open-source platform for synchronizing multiple measures in neuroscience experiments",
+      "type": "research article",
+      "reporter_role": "Moein Razavi et al.",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "PubMed abstract and indexed comparison",
+      "access_limit": "Author-reported results; no independent timing or adoption test.",
+      "evidence_chain": "S20261226T1640Z-C33",
+      "related_ids": [
+        "S20261226T1640Z-S01",
+        "S20261226T1640Z-S31"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S34",
+      "key": "url:https://discourse.psychopy.org/t/adding-precise-measure-of-system-clock-to-psychopy-output/8426",
+      "url": "https://discourse.psychopy.org/t/adding-precise-measure-of-system-clock-to-psychopy-output/8426",
+      "title": "Adding precise measure of system clock to psychopy output",
+      "type": "forum discussion",
+      "reporter_role": "Experiment researcher and community contributors",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Full community thread",
+      "access_limit": "Historical advice; no final verification by researcher.",
+      "evidence_chain": "S20261226T1640Z-C34",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S35",
+      "key": "url:https://discourse.psychopy.org/t/incorrect-and-inconsistently-incorrect-time-stamps-from-psychopy/32295",
+      "url": "https://discourse.psychopy.org/t/incorrect-and-inconsistently-incorrect-time-stamps-from-psychopy/32295",
+      "title": "Incorrect and inconsistently incorrect time stamps from PsychoPy?",
+      "type": "forum discussion",
+      "reporter_role": "Speech production experiment researcher",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Full thread and author follow-up",
+      "access_limit": "Single report; no data files downloaded, no root cause or remedy verified.",
+      "evidence_chain": "S20261226T1640Z-C35",
+      "related_ids": [
+        "S20261226T1640Z-S34",
+        "S20261226T1640Z-S36",
+        "S20261226T1450Z-S44"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S36",
+      "key": "url:https://discourse.psychopy.org/t/synchronising-clocks-between-psychopy-and-emotiv/33069",
+      "url": "https://discourse.psychopy.org/t/synchronising-clocks-between-psychopy-and-emotiv/33069",
+      "title": "Synchronising clocks between PsychoPy and Emotiv",
+      "type": "forum discussion",
+      "reporter_role": "Experimenter and community responder",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed question and reply",
+      "access_limit": "Historical thread; alignment quality not verified.",
+      "evidence_chain": "S20261226T1640Z-C36",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S37",
+      "key": "url:https://ihrke.github.io/pypillometry/notebooks/importdata_behaviour.html",
+      "url": "https://ihrke.github.io/pypillometry/notebooks/importdata_behaviour.html",
+      "title": "Events from a behaviour log — pypillometry",
+      "type": "software documentation",
+      "reporter_role": "pypillometry maintainers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Worked notebook indexed details",
+      "access_limit": "Illustrative example, not general timing benchmark.",
+      "evidence_chain": "S20261226T1640Z-C37",
+      "related_ids": [
+        "S20261226T1640Z-S34",
+        "S20261226T1640Z-S38"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S38",
+      "key": "url:https://www.eyetracking-eeg.org/tutorial.html",
+      "url": "https://www.eyetracking-eeg.org/tutorial.html",
+      "title": "EYE-EEG toolbox: Tutorial",
+      "type": "software documentation",
+      "reporter_role": "EYE-EEG developers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Tutorial excerpt on synchronization evaluation",
+      "access_limit": "Tool guidance; not independently tested.",
+      "evidence_chain": "S20261226T1640Z-C38",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S39",
+      "key": "url:https://www.nature.com/articles/s41597-024-03738-7",
+      "url": "https://www.nature.com/articles/s41597-024-03738-7",
+      "title": "Unobtrusive measurement of cognitive load and physiological signals in uncontrolled environments",
+      "type": "dataset article",
+      "reporter_role": "Dataset research team",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed methods synchronization and labeling sections",
+      "access_limit": "Dataset description; no claim that uncontrolled records reached equivalent physical accuracy.",
+      "evidence_chain": "S20261226T1640Z-C39",
+      "related_ids": [
+        "S20261226T1640Z-S13",
+        "S20261226T1640Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S40",
+      "key": "url:https://www.nature.com/articles/s41597-024-04227-7",
+      "url": "https://www.nature.com/articles/s41597-024-04227-7",
+      "title": "Simultaneous Dataset of Brain, Eye and Hand during Visuomotor Tasks",
+      "type": "dataset article",
+      "reporter_role": "Dataset research team",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed data validation section",
+      "access_limit": "Dataset report; numerical alignment residuals not captured in indexed excerpt.",
+      "evidence_chain": "S20261226T1640Z-C40",
+      "related_ids": [
+        "S20261226T1640Z-S07",
+        "S20261226T1640Z-S32"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S41",
+      "key": "url:https://ieeexplore.ieee.org/abstract/document/9097594",
+      "url": "https://ieeexplore.ieee.org/abstract/document/9097594",
+      "title": "Time Awareness in Deep Learning-Based Multimodal Fusion Across Smartphone Platforms",
+      "type": "conference paper",
+      "reporter_role": "Smartphone multimodal fusion researchers",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed abstract; measurement and classifier effects",
+      "access_limit": "Abstract only; not universal effect or current devices.",
+      "evidence_chain": "S20261226T1640Z-C41",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1640Z-S42",
+      "key": "url:https://github.com/bids-standard/bids-specification/issues/86",
+      "url": "https://github.com/bids-standard/bids-specification/issues/86",
+      "title": "SimultaneousRecording and SimultaneousRecordingWith #86",
+      "type": "forum discussion",
+      "reporter_role": "BIDS specification discussion participants",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed issue debate",
+      "access_limit": "Historical proposal, not current spec or adoption evidence.",
+      "evidence_chain": "S20261226T1640Z-C42",
+      "related_ids": [
+        "S20261226T1640Z-S43",
+        "S20261226T1640Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S43",
+      "key": "url:https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electromyography.html",
+      "url": "https://bids-specification.readthedocs.io/en/stable/modality-specific-files/electromyography.html",
+      "title": "Electromyography — Brain Imaging Data Structure 1.11.2",
+      "type": "standard documentation",
+      "reporter_role": "BIDS community",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Stable specification indexed synchronization metadata",
+      "access_limit": "Specification, not validation of recorded metadata; shared clock may not ensure hardware latency accounted for.",
+      "evidence_chain": "S20261226T1640Z-C42",
+      "related_ids": [
+        "S20261226T1640Z-S42"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S44",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/pmc3231459/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3231459/",
+      "title": "Enviro-Net: From Networks of Ground-Based Sensor Systems to a Web Platform for Sensor Data Management",
+      "type": "research article",
+      "reporter_role": "Environmental sensing researchers",
+      "published": 2011,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed timekeeping and data-management section",
+      "access_limit": "Historical platform-specific account; aggregation not appropriate for rapid events.",
+      "evidence_chain": "S20261226T1640Z-C44",
+      "related_ids": [
+        "S20261226T1640Z-S45",
+        "S20261226T1640Z-S46"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S45",
+      "key": "doi:10.1186/s40462-024-00512-7",
+      "url": "https://doi.org/10.1186/s40462-024-00512-7",
+      "title": "Time synchronisation for millisecond-precision on bio-loggers",
+      "type": "research article",
+      "reporter_role": "Ecological bio-logging researchers",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed results and methods discussion",
+      "access_limit": "Publisher open failed; specific tests only; no sensitive animal location data retained.",
+      "evidence_chain": "S20261226T1640Z-C45",
+      "related_ids": [
+        "S20261226T1640Z-S44",
+        "S20261226T1640Z-S46"
+      ]
+    },
+    {
+      "id": "S20261226T1640Z-S46",
+      "key": "url:https://www.ncei.noaa.gov/products/passive-acoustic-data",
+      "url": "https://www.ncei.noaa.gov/products/passive-acoustic-data",
+      "title": "Passive Acoustic Data",
+      "type": "institutional guidance",
+      "reporter_role": "NOAA National Centers for Environmental Information",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed data archive quality guidance",
+      "access_limit": "Institutional guidance; archive data not accessed, no sensitive recordings.",
+      "evidence_chain": "S20261226T1640Z-C46",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1640Z-O01",
+      "source_id": "S20261226T1640Z-S01",
+      "locator": "Indexed full-text excerpts and PubMed abstract; overview and performance",
+      "evidence_kind": "research article",
+      "observation": "Authors describe incompatible platforms, acquisition staff training, drift and delays before timestamps; LSL records streams on a common network but cannot itself measure input-device throughput delays.",
+      "interpretation": "A unified clock is not the same as a unified observation time.",
+      "limits": "Maintainer-led framework paper; benchmark context specific; PMC open returned browser check. Some authors compensated by LSL-related vendor or consulting.",
+      "context": [
+        "Neuroscience",
+        "multimodal acquisition"
+      ],
+      "regions": [
+        "US",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "data acquisition",
+        "synchronization"
+      ],
+      "methods": [
+        "network timestamping",
+        "calibration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "setup burden"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O02",
+      "source_id": "S20261226T1640Z-S02",
+      "locator": "Official technical documentation; timestamp and import sections",
+      "evidence_kind": "software documentation",
+      "observation": "Raw timestamps and clock offsets are stored separately; import maps clock offsets using linear drift and estimates regular sample intervals separately across interruptions. Monotonic time is not wall time. Some real-time applications prioritize delay, not synchronization.",
+      "interpretation": "A transformation history permits later re-alignment and question-dependent precision.",
+      "limits": "Description of designed behaviour; non-LSL clocks need additional linkage, drift may be nonlinear.",
+      "context": [
+        "Research infrastructure"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "data integration",
+        "analysis preparation"
+      ],
+      "methods": [
+        "clock mapping",
+        "dejittering"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O03",
+      "source_id": "S20261226T1640Z-S03",
+      "locator": "Full issue and author follow-up through 2026",
+      "evidence_kind": "forum discussion",
+      "observation": "Researcher initially suspected a clock reset after 10–20-second jumps in five of 96 recordings. Changing import options did not remove the jumps, and researcher later reported genuinely lost data. Identical device models still have different rates, collaborator noted.",
+      "interpretation": "Smoothing a discontinuity could hide loss rather than repair alignment; checking independent coverage changes the diagnosis.",
+      "limits": "Author report, cause not independently demonstrated; no proof issue solved.",
+      "context": [
+        "Neuroscience",
+        "team studies"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "quality assurance",
+        "alignment"
+      ],
+      "methods": [
+        "timestamp inspection",
+        "follow-up diagnosis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "data loss",
+        "mistaken explanation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O04",
+      "source_id": "S20261226T1640Z-S04",
+      "locator": "Issue body and indexed maintainer reply",
+      "evidence_kind": "forum discussion",
+      "observation": "Researcher had difficulty applying examples and clock correction to a PC, VR device and EEG stream despite reading documentation. Reply explains source vs receiver clock and separate stored offsets; recommends physically measuring display latency.",
+      "interpretation": "Researchers need to understand which clock a number belongs to, not simply enable a sync flag.",
+      "limits": "Single self-reported setup, outcome unknown; no personal logs retained.",
+      "context": [
+        "Experimental psychology",
+        "VR research"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "experiment setup"
+      ],
+      "methods": [
+        "clock mapping",
+        "physical timing marker"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "documentation friction",
+        "calibration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O05",
+      "source_id": "S20261226T1640Z-S05",
+      "locator": "Indexed discussion excerpts",
+      "evidence_kind": "forum discussion",
+      "observation": "Maintainer distinguishes source-provided timestamps plus known clock mapping from timestamps generated when data chunks arrive. Constant device delays affect absolute comparisons even when streams appear aligned.",
+      "interpretation": "Explicit origin of the time label is material to research claims.",
+      "limits": "Excerpt only; final outcome unverified.",
+      "context": [
+        "Research engineering"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "data preparation"
+      ],
+      "methods": [
+        "manual timestamping",
+        "chunked acquisition"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "timestamp semantics"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O06",
+      "source_id": "S20261226T1640Z-S06",
+      "locator": "Changelog excerpts, recent synchronization changes",
+      "evidence_kind": "software documentation",
+      "observation": "Changes include avoiding linear dejittering for streams marked as permitting dropped samples, correcting corrupted clock synchronization and splitting at negative intervals.",
+      "interpretation": "Post-processing version may affect historical alignment; data recovery and time mapping are distinct operations.",
+      "limits": "Maintainer changelog, not independent prevalence or comparison.",
+      "context": [
+        "Neuroinformatics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "data import",
+        "quality control"
+      ],
+      "methods": [
+        "version tracking",
+        "clock correction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "corrections"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O07",
+      "source_id": "S20261226T1640Z-S07",
+      "locator": "Full paper methods, results and discussion",
+      "evidence_kind": "empirical methods article",
+      "observation": "Clinically certified devices may lack accessible APIs. Tested start/end markers as fallback: 10-minute sessions had 1.7 ms jitter and observed −5 to 5 ms range; even fitted records showed residual nonlinear trend. Advertised rates alone produced 10 ms mismatch after one minute. Authors allow coarser sync for 0.2–0.5 s windows.",
+      "interpretation": "Hardware constraints can determine which causal-time questions are investigable; fallback can suffice when calibrated.",
+      "limits": "Specific apparatus; not universal safe session length, nor proof of causal brain-muscle links.",
+      "context": [
+        "Clinical research",
+        "mobile brain/body imaging"
+      ],
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical methods article"
+      ],
+      "activities": [
+        "study design",
+        "quality validation"
+      ],
+      "methods": [
+        "shared markers",
+        "residual analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "precision tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O08",
+      "source_id": "S20261226T1640Z-S08",
+      "locator": "Indexed article abstract and methods excerpts",
+      "evidence_kind": "research article",
+      "observation": "Authors propose logging device-specific and computer timestamps together to estimate offset and skew, motivated by hardware complexity and scalability.",
+      "interpretation": "Documenting both native and mapped time can avoid conflating data sources.",
+      "limits": "Full open failed; no quantitative result asserted.",
+      "context": [
+        "Biomedical engineering"
+      ],
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "instrumentation",
+        "acquisition"
+      ],
+      "methods": [
+        "dual timestamping",
+        "software alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "proposed method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O09",
+      "source_id": "S20261226T1640Z-S09",
+      "locator": "Published institutional manuscript, framework and three case-study sections",
+      "evidence_kind": "methodological guidance",
+      "observation": "Decision framework relates synchronization precision to expected effect magnitude, uses logged button presses across camera and stimulus streams in an example, and recommends documenting device configurations and post-processing. Case studies span controlled gesture elicitation, signed-language corpus and naturalistic primate research; later governance or pilot constraints can force earlier decisions to be revised.",
+      "interpretation": "The research question determines precision; choices about setup and transformations belong in methods.",
+      "limits": "Illustrative cases and guidance, not a head-to-head general benchmark.",
+      "context": [
+        "Language and communication research"
+      ],
+      "regions": [
+        "Germany",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological guidance"
+      ],
+      "activities": [
+        "study design",
+        "synchronization"
+      ],
+      "methods": [
+        "decision framework",
+        "multimodal collection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing practice",
+        "documentation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O10",
+      "source_id": "S20261226T1640Z-S10",
+      "locator": "Indexed publisher/PMC sections on multimodal integration",
+      "evidence_kind": "methodological guidance",
+      "observation": "Authors note native synchronization can be available for devices from same manufacturer; cross-manufacturer setups need additional methods. Integration involves both intra- and interparticipant time alignment.",
+      "interpretation": "A specialist lab may need integration competence beyond research methods; a native single-vendor solution can be appropriate.",
+      "limits": "Guidelines rather than comparative outcomes; no verification of supported devices here.",
+      "context": [
+        "Cognitive neuroscience",
+        "experimental psychology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological guidance"
+      ],
+      "activities": [
+        "laboratory planning"
+      ],
+      "methods": [
+        "hardware synchronization",
+        "software integration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "setup burden",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O11",
+      "source_id": "S20261226T1640Z-S11",
+      "locator": "Indexed methods excerpts and validation summary",
+      "evidence_kind": "research article",
+      "observation": "Authors align separate high-quality audio and motion tracking with video via linked audio streams, then annotate using ELAN and merge sampled observations on time; compare two low-cost motion methods against wired tracking.",
+      "interpretation": "An audio stream can provide a bridge without claiming physical gesture and speech are simultaneous.",
+      "limits": "Publisher open failed; no copied media; comparative accuracy results not quantified here.",
+      "context": [
+        "Gesture and speech research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "acquisition",
+        "annotation"
+      ],
+      "methods": [
+        "waveform alignment",
+        "multimodal annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing workflow",
+        "lower-cost methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O12",
+      "source_id": "S20261226T1640Z-S12",
+      "locator": "Indexed methods section on synchronization",
+      "evidence_kind": "methodological account",
+      "observation": "Outdoor lab combines automated and manual synchronization depending on devices; visual observation of sensor movement offers common events. Manual paths take time and may introduce errors; offline clocks need attention.",
+      "interpretation": "Field constraints make instrument diversity and daily routines part of methodological decisions.",
+      "limits": "Lab-specific account; no cost or error-rate comparison.",
+      "context": [
+        "Outdoor environmental psychology"
+      ],
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological account"
+      ],
+      "activities": [
+        "fieldwork",
+        "alignment"
+      ],
+      "methods": [
+        "manual anchors",
+        "sensor integration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "effort"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O13",
+      "source_id": "S20261226T1640Z-S13",
+      "locator": "Indexed full text; synchronization and analysis examples",
+      "evidence_kind": "methodological guidance",
+      "observation": "Authors point out few seconds of drift may be fine comparing hourly activity with EMA, whereas long sessions make identifiable common cues scarce or masked. They recommend pilot testing complete pipelines.",
+      "interpretation": "More precision is not automatically more useful; unobtrusive sensing has synchronization and feasibility limits.",
+      "limits": "Methodological perspective, not measured error distribution.",
+      "context": [
+        "Developmental research",
+        "everyday activity"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological guidance"
+      ],
+      "activities": [
+        "study design",
+        "field monitoring"
+      ],
+      "methods": [
+        "multisensor pilot",
+        "aggregation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "question dependent precision",
+        "field difficulty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O14",
+      "source_id": "S20261226T1640Z-S14",
+      "locator": "Publisher indexed abstract",
+      "evidence_kind": "conference paper",
+      "observation": "Two labeling arrangements are compared: one accurate synchronization approach has greater overhead and scalability limits; another uses device clocks to make multiple camera/subject sessions easier to coordinate.",
+      "interpretation": "Design tradeoff includes researcher scheduling and setup work, not only clock accuracy.",
+      "limits": "Abstract only; comparative numerical error not checked.",
+      "context": [
+        "Movement science",
+        "data annotation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "label preparation"
+      ],
+      "methods": [
+        "camera and sensor synchronization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff",
+        "scalability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O15",
+      "source_id": "S20261226T1640Z-S15",
+      "locator": "Author project page methods, dataset and evaluation",
+      "evidence_kind": "empirical methods article",
+      "observation": "163 clips (45.2 hours, 21 participants); authors report 90% within 700 ms on one dataset, with tests introducing random known shifts and comparison on kitchen activity data. Selected high-quality windows mitigate missingness.",
+      "interpretation": "Existing post-hoc method can recover usable approximate alignment, not necessarily very fine onset times.",
+      "limits": "Specific datasets and tolerance; author test; not universal drift repair. No participant footage retained.",
+      "context": [
+        "Wearable behavior research"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical methods article"
+      ],
+      "activities": [
+        "field data integration"
+      ],
+      "methods": [
+        "window matching",
+        "benchmarking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "missingness"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O16",
+      "source_id": "S20261226T1640Z-S16",
+      "locator": "Repository README indexed excerpts",
+      "evidence_kind": "software repository",
+      "observation": "Repository provides code for synthetic and real shifts and baseline comparisons.",
+      "interpretation": "A reproducible artifact can enable adoption independently of building new tools.",
+      "limits": "Associated same study, not independent validation; not executed.",
+      "context": [
+        "Wearable behavior research"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software repository"
+      ],
+      "activities": [
+        "analysis"
+      ],
+      "methods": [
+        "reproducible comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O17",
+      "source_id": "S20261226T1640Z-S17",
+      "locator": "Manual synchronization section",
+      "evidence_kind": "software documentation",
+      "observation": "ELAN can adjust each media offset by visually aligning common event or by entering known offset; annotations may need shifting if synchronization changes after annotation.",
+      "interpretation": "Alignment change can alter already established evidence references.",
+      "limits": "Offset procedure is not a general drift correction; documentation not hands-on test.",
+      "context": [
+        "Linguistics",
+        "multimodal annotation"
+      ],
+      "regions": [
+        "Netherlands",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "annotation",
+        "evidence linkage"
+      ],
+      "methods": [
+        "manual alignment",
+        "linked files"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "annotation revision"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O18",
+      "source_id": "S20261226T1640Z-S18",
+      "locator": "Official manual indexed section",
+      "evidence_kind": "software documentation",
+      "observation": "Annotation file stores alignment and annotation separately from media; WAV conversion can give a more accurate waveform or better performance, and replacing files may require realignment.",
+      "interpretation": "Native media and analytic mappings can be distinct versioned objects.",
+      "limits": "Not tested; does not show alignment accuracy for all codecs.",
+      "context": [
+        "Linguistics",
+        "CAQDAS"
+      ],
+      "regions": [
+        "Netherlands",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "project setup"
+      ],
+      "methods": [
+        "linked media",
+        "conversion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "file choice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O19",
+      "source_id": "S20261226T1640Z-S19",
+      "locator": "Full thread; question, workaround and manual suggestion",
+      "evidence_kind": "forum discussion",
+      "observation": "Researcher needed preserve earlier audio and gaps from switched-off camera. Maintainer said negative offsets unsupported in that version and padding was the workaround; user suggested clarifying documentation.",
+      "interpretation": "Different start/stop coverage matters; forcing common intersection can erase legitimately observed activity.",
+      "limits": "Historical support report; current behavior not tested.",
+      "context": [
+        "Linguistic annotation"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "annotation",
+        "data preparation"
+      ],
+      "methods": [
+        "padding",
+        "offset mapping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "documentation need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O20",
+      "source_id": "S20261226T1640Z-S20",
+      "locator": "Indexed thread including maintainer replies; live page under maintenance",
+      "evidence_kind": "forum discussion",
+      "observation": "User described rough sync in another tool then enters offsets; maintainer acknowledges original two-video sync mode later expanded, and reproduces volume behavior on Windows. Some same lab files behave differently across PCs.",
+      "interpretation": "An available multi-stream tool can still require surrounding applications and environmental diagnosis.",
+      "limits": "Historical indexed excerpts; full thread unavailable now; not current product test.",
+      "context": [
+        "Multimedia annotation"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "analysis preparation"
+      ],
+      "methods": [
+        "external prealignment",
+        "player control"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "compatibility"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O21",
+      "source_id": "S20261226T1640Z-S21",
+      "locator": "Indexed question and maintainer reply",
+      "evidence_kind": "forum discussion",
+      "observation": "Team aligns annotated camera footage with a stream outside ELAN. Maintainer warns player reported position and visible frame can differ, sometimes by 1–2 frames after seeking; keyframe-only encoding larger and requires conversion.",
+      "interpretation": "A stable clock map does not guarantee precise display of the corresponding frame.",
+      "limits": "Specific file/OS/player behaviors; not independent benchmark or current version check.",
+      "context": [
+        "Movement annotation"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "annotation",
+        "cross-tool integration"
+      ],
+      "methods": [
+        "frame seeking",
+        "media conversion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "display uncertainty",
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O22",
+      "source_id": "S20261226T1640Z-S22",
+      "locator": "Indexed discussion and maintainer response",
+      "evidence_kind": "forum discussion",
+      "observation": "Team reports video-sensor sync works well but rate varies due to hardware; interpolation beforehand worked yet conflicted with collaborators' workflow. Maintainer describes noncontinuous time-value representation as option.",
+      "interpretation": "A transformation can fix one person's data while breaking downstream collaboration; native irregular samples may matter.",
+      "limits": "Historical issue; resolution not confirmed from excerpt.",
+      "context": [
+        "Accelerometry research"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "annotation",
+        "collaboration"
+      ],
+      "methods": [
+        "irregular sampling",
+        "interpolation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "workflow constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O23",
+      "source_id": "S20261226T1640Z-S23",
+      "locator": "Indexed question and user update",
+      "evidence_kind": "forum discussion",
+      "observation": "Same video/annotation showed gesture start at differing frame timestamps across devices. MOV worked for zeroing but froze some machines; re-encoding MP4 without B-frames appeared to improve behavior.",
+      "interpretation": "Inter-annotator disagreement can originate in representation rather than judgments.",
+      "limits": "Single support thread; workaround not systematically tested.",
+      "context": [
+        "Gesture annotation"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "quality assurance"
+      ],
+      "methods": [
+        "cross-device comparison",
+        "re-encoding"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "reproducibility"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O24",
+      "source_id": "S20261226T1640Z-S24",
+      "locator": "Full archival case, research process and comparative guidance",
+      "evidence_kind": "practitioner account",
+      "observation": "Researcher initially imported all meeting recordings, later revisited actual start/contents and found redundant angles; retained three useful perspectives. Multi-view display size and overview imposed costs. Separate synchronized transcripts could serve distinct purposes.",
+      "interpretation": "Existing multi-stream support does not imply more streams are better; research question selects perspectives.",
+      "limits": "Single historical Transana 2.42 case, old version comparisons; no causal performance data.",
+      "context": [
+        "Qualitative social research",
+        "remote meetings"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner account"
+      ],
+      "activities": [
+        "data selection",
+        "qualitative analysis"
+      ],
+      "methods": [
+        "multi-stream selection",
+        "analytical logging"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive experience",
+        "abandoned redundancy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O25",
+      "source_id": "S20261226T1640Z-S25",
+      "locator": "Publisher chapter overview and indexed methods excerpts",
+      "evidence_kind": "handbook chapter",
+      "observation": "Chapter addresses handling multiple recording sources and choosing codecs/formats from field recording through preparation for detailed analysis.",
+      "interpretation": "Technical preparation is situated in interpretive research practice, not an isolated processing task.",
+      "limits": "Publisher abstract and indexed excerpts only; not a controlled comparison.",
+      "context": [
+        "Conversation analysis"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "handbook chapter"
+      ],
+      "activities": [
+        "data preparation"
+      ],
+      "methods": [
+        "field recording preparation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O26",
+      "source_id": "S20261226T1640Z-S26",
+      "locator": "Product documentation, capabilities",
+      "evidence_kind": "software documentation",
+      "observation": "Developer describes synched recording playback, manually crafted linked transcripts and plain-text representation; multiple transcripts can be combined for review.",
+      "interpretation": "An existing environment serves detailed human interpretation, not just automatic transcription.",
+      "limits": "Vendor/project description; not independently tested.",
+      "context": [
+        "Conversation analysis",
+        "social conduct"
+      ],
+      "regions": [
+        "Denmark"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "transcription",
+        "analysis"
+      ],
+      "methods": [
+        "manual transcription",
+        "synced playback"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O27",
+      "source_id": "S20261226T1640Z-S27",
+      "locator": "Indexed methods section",
+      "evidence_kind": "methodological article",
+      "observation": "Even cameras started from same remote can start several frames apart; authors use sound alignment while recognizing sound propagation differences across dispersed cameras.",
+      "interpretation": "A shared recorded marker may itself have physical travel time; do not assume common detection means simultaneous observation.",
+      "limits": "Specific camera tests; no protected recording accessed.",
+      "context": [
+        "Field biomechanics",
+        "comparative behaviour"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "field data collection"
+      ],
+      "methods": [
+        "consumer camera alignment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "low-cost method",
+        "physical caveat"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O28",
+      "source_id": "S20261226T1640Z-S28",
+      "locator": "Indexed case study guidance",
+      "evidence_kind": "methodological article",
+      "observation": "Authors note relative timing should be established; extra audio track with camera timing marks supports long recordings, but 2D views can suffice if relevant movement is describable in 2D.",
+      "interpretation": "Additional instrumentation can be avoided when the question is simple enough.",
+      "limits": "Case-based guidance; no sensitive location or raw footage retained.",
+      "context": [
+        "Animal behavior research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "study design",
+        "observation"
+      ],
+      "methods": [
+        "video",
+        "relative timing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing methods",
+        "scope restraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O29",
+      "source_id": "S20261226T1640Z-S29",
+      "locator": "Publisher indexed excerpt on recording setup",
+      "evidence_kind": "methodological guidance",
+      "observation": "For multiple speakers and modalities a single computer/data acquisition card may reduce postprocessing; separate clocks bring clock-rate and timestamp issues.",
+      "interpretation": "Sometimes changing recording design eliminates the alignment task.",
+      "limits": "Method guidance, not benchmark across labs.",
+      "context": [
+        "Speech research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological guidance"
+      ],
+      "activities": [
+        "study design"
+      ],
+      "methods": [
+        "shared acquisition",
+        "multi-speaker design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "simpler alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O30",
+      "source_id": "S20261226T1640Z-S30",
+      "locator": "Publisher indexed synchronization section",
+      "evidence_kind": "methodological review",
+      "observation": "Common events, shared timebase or master clock can align multiple eye trackers; screen-mediated interaction also has display delays.",
+      "interpretation": "Participant-facing timing differs from acquisition timestamps, especially remote interaction.",
+      "limits": "Review and guidance; no general quantified guarantee.",
+      "context": [
+        "Interaction research",
+        "gaze"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological review"
+      ],
+      "activities": [
+        "experimental design"
+      ],
+      "methods": [
+        "shared events",
+        "timing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing practices",
+        "latency"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O31",
+      "source_id": "S20261226T1640Z-S31",
+      "locator": "Indexed PMC/publisher tools and synchronization excerpts",
+      "evidence_kind": "methodological review",
+      "observation": "Review maps vendor hardware, vendor software, generic OpenSync/LSL and modality-specific tools; setup validation remains necessary.",
+      "interpretation": "Existing ecosystems provide options; integration choices depend on combination and research requirements.",
+      "limits": "Guidance; not a comparative installation test.",
+      "context": [
+        "Eye-tracking research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological review"
+      ],
+      "activities": [
+        "study preparation"
+      ],
+      "methods": [
+        "tool selection",
+        "calibration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solutions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O32",
+      "source_id": "S20261226T1640Z-S32",
+      "locator": "Indexed results and discussion, pilot and second collection",
+      "evidence_kind": "empirical methods article",
+      "observation": "9/10 and 72/80 motion sync points matched ground truth exactly; eye tracking 5/10 and 71/80; residuals at most one frame per stream, worst combined estimate 25 ms. Longer tests only around one minute; researchers recommended larger sampling rate for fast movements.",
+      "interpretation": "Accuracy sufficient for one question may fail for microsaccades or longer observations.",
+      "limits": "Specific protocol with short recordings; no long-term drift validation.",
+      "context": [
+        "Eye tracking",
+        "biomechanics"
+      ],
+      "regions": [
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical methods article"
+      ],
+      "activities": [
+        "method testing"
+      ],
+      "methods": [
+        "intrinsic movement alignment",
+        "ground truth"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "precision limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O33",
+      "source_id": "S20261226T1640Z-S33",
+      "locator": "PubMed abstract and indexed comparison",
+      "evidence_kind": "research article",
+      "observation": "OpenSync integrates behavioral, physiology, and task events with two case studies (PsychoPy and Unity); authors report microsecond resolution and recording in background.",
+      "interpretation": "Software availability may reduce proprietary dependency; resolution of timestamp mapping is not proof of end-to-end physical correctness.",
+      "limits": "Author-reported results; no independent timing or adoption test.",
+      "context": [
+        "Neuroscience",
+        "behavioral science"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "experiment setup"
+      ],
+      "methods": [
+        "multi-measure acquisition",
+        "case study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing open tool"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O34",
+      "source_id": "S20261226T1640Z-S34",
+      "locator": "Full community thread",
+      "evidence_kind": "forum discussion",
+      "observation": "Researcher wants video metadata and experiment output on same PC yet uncertain fractional times correspond. Responders propose relating timestamp to experiment baseline and screen refresh, using Builder code component instead of editing compiled script.",
+      "interpretation": "Researchers need understandable timing concepts and compatible workflow, even when using one PC.",
+      "limits": "Historical advice; no final verification by researcher.",
+      "context": [
+        "Experimental psychology"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "experiment setup"
+      ],
+      "methods": [
+        "system clock",
+        "event logging"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "uncertainty",
+        "peer support"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O35",
+      "source_id": "S20261226T1640Z-S35",
+      "locator": "Full thread and author follow-up",
+      "evidence_kind": "forum discussion",
+      "observation": "Researcher observed some sessions correct, others 28 seconds off decreasing to 23, without clear log warnings; corresponding audio exposed issue. Hardware clock suspected but unconfirmed, results considered unusable.",
+      "interpretation": "Some forms of otherwise silent failure are discoverable only with independent marker; suspicion not diagnosis.",
+      "limits": "Single report; no data files downloaded, no root cause or remedy verified.",
+      "context": [
+        "Speech production"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "quality checking"
+      ],
+      "methods": [
+        "independent audio comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "abandoned data",
+        "unexplained error"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O36",
+      "source_id": "S20261226T1640Z-S36",
+      "locator": "Indexed question and reply",
+      "evidence_kind": "forum discussion",
+      "observation": "Different numerical event times (89 vs 134 seconds) initially surprised researcher; respondent explained streams can start at different zeros and proposed defining common reference before collection.",
+      "interpretation": "Apparent mismatch may be harmless coordinate difference rather than measurement failure.",
+      "limits": "Historical thread; alignment quality not verified.",
+      "context": [
+        "EEG experiment"
+      ],
+      "regions": [
+        "Unspecified"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "experiment setup"
+      ],
+      "methods": [
+        "relative clocks",
+        "event marker"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "concept confusion",
+        "peer support"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O37",
+      "source_id": "S20261226T1640Z-S37",
+      "locator": "Worked notebook indexed details",
+      "evidence_kind": "software documentation",
+      "observation": "Example fits clock map using shared trial starts; reports about 72 ms/hour drift and residual comparable to one display frame because log and trigger represent differing moments.",
+      "interpretation": "Expose residuals instead of silently shifting every event; common labels may not mean exact same instant.",
+      "limits": "Illustrative example, not general timing benchmark.",
+      "context": [
+        "Pupillometry"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "analysis preparation"
+      ],
+      "methods": [
+        "paired event regression",
+        "residual review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "timestamp semantics"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O38",
+      "source_id": "S20261226T1640Z-S38",
+      "locator": "Tutorial excerpt on synchronization evaluation",
+      "evidence_kind": "software documentation",
+      "observation": "Even perfect residual alignment of shared events can hide constant event latency; tutorial uses correspondence of gaze and independent electrical eye signal as further check.",
+      "interpretation": "Validation measure needs independence from fitting markers; apparent fit is not necessarily accuracy.",
+      "limits": "Tool guidance; not independently tested.",
+      "context": [
+        "Eye tracking",
+        "EEG"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "quality validation"
+      ],
+      "methods": [
+        "independent signal check"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "hidden bias"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O39",
+      "source_id": "S20261226T1640Z-S39",
+      "locator": "Indexed methods synchronization and labeling sections",
+      "evidence_kind": "dataset article",
+      "observation": "Study logs synchronizing events; controlled data processed with Jointly and peak detection to handle drift, while uncontrolled labels use common time stamps rather than same correction.",
+      "interpretation": "Different data subsets may warrant different alignment confidence and provenance.",
+      "limits": "Dataset description; no claim that uncontrolled records reached equivalent physical accuracy.",
+      "context": [
+        "Cognitive load",
+        "everyday physiology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "dataset article"
+      ],
+      "activities": [
+        "field data preparation"
+      ],
+      "methods": [
+        "peak alignment",
+        "log-based labeling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O40",
+      "source_id": "S20261226T1640Z-S40",
+      "locator": "Indexed data validation section",
+      "evidence_kind": "dataset article",
+      "observation": "Behavioral, eye-tracking and fNIRS streams showed differing offsets and drift; authors report improved alignment after calibration and note stochastic effects of drivers and transmission.",
+      "interpretation": "Cumulative differences in samples should be assessed, not inferred from nominal rate.",
+      "limits": "Dataset report; numerical alignment residuals not captured in indexed excerpt.",
+      "context": [
+        "Visuomotor research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "dataset article"
+      ],
+      "activities": [
+        "dataset construction"
+      ],
+      "methods": [
+        "calibration",
+        "cross-modal dataset"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method",
+        "clock drift"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O41",
+      "source_id": "S20261226T1640Z-S41",
+      "locator": "Indexed abstract; measurement and classifier effects",
+      "evidence_kind": "conference paper",
+      "observation": "System clocks differed by milliseconds to seconds. For one human activity classifier 600 ms mismatch degraded accuracy 3%; observed Android clock errors up to 25% degradation in their tests.",
+      "interpretation": "Alignment error propagates to analysis outcome in context-specific ways; task validation matters.",
+      "limits": "Abstract only; not universal effect or current devices.",
+      "context": [
+        "Mobile sensing",
+        "machine learning"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "validation"
+      ],
+      "methods": [
+        "clock measurement",
+        "classifier comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "analysis sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O42",
+      "source_id": "S20261226T1640Z-S42",
+      "locator": "Indexed issue debate",
+      "evidence_kind": "forum discussion",
+      "observation": "Participants debated distinguishing simultaneous versus sequential records, recording shared events for each modality, and whether splitting files from a common-clock container is redundant; question of primary measure-folder placement.",
+      "interpretation": "A data architecture can obscure co-recorded relationships or force arbitrary primacy.",
+      "limits": "Historical proposal, not current spec or adoption evidence.",
+      "context": [
+        "Research data standards",
+        "neuroimaging"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "data organization"
+      ],
+      "methods": [
+        "data modeling",
+        "standards discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "schema tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O43",
+      "source_id": "S20261226T1640Z-S43",
+      "locator": "Stable specification indexed synchronization metadata",
+      "evidence_kind": "standard documentation",
+      "observation": "Current guidance says to define how recordings are synchronized; one option is common-clock timestamps via modality latency channel. Precise acquisition times support synchronization metadata.",
+      "interpretation": "Standardized description allows reuse without flattening all modalities.",
+      "limits": "Specification, not validation of recorded metadata; shared clock may not ensure hardware latency accounted for.",
+      "context": [
+        "Neuroimaging",
+        "EMG"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "standard documentation"
+      ],
+      "activities": [
+        "data stewardship"
+      ],
+      "methods": [
+        "metadata",
+        "common acquisition time"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing standard"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O44",
+      "source_id": "S20261226T1640Z-S44",
+      "locator": "Indexed timekeeping and data-management section",
+      "evidence_kind": "research article",
+      "observation": "Temperature can change clock rates and interrupted power reset timestamps. Hourly/daily aggregation often attenuates errors; simple hour adjustments cannot correct physical drift.",
+      "interpretation": "Some environmental inquiry does not require fine-grained alignment; unresolved reset and rate changes must be distinguished.",
+      "limits": "Historical platform-specific account; aggregation not appropriate for rapid events.",
+      "context": [
+        "Environmental monitoring"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "data management"
+      ],
+      "methods": [
+        "data aggregation",
+        "timekeeping"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "coarse alternative",
+        "power failure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1640Z-O45",
+      "source_id": "S20261226T1640Z-S45",
+      "locator": "Indexed results and methods discussion",
+      "evidence_kind": "research article",
+      "observation": "Temperature and voltage affect clock rates nonlinearly; test reports <=60 ms for hourly and <=185 ms daily reset in 95% of cases at 0–50 °C for tested clock approach. PubMed abstract reports median relative 40 ms in a ten-day ecological tag deployment.",
+      "interpretation": "Long deployments require environmental assumptions; precision may carry energy costs.",
+      "limits": "Publisher open failed; specific tests only; no sensitive animal location data retained.",
+      "context": [
+        "Ecological monitoring"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "field instrumentation"
+      ],
+      "methods": [
+        "validation across temperatures"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "environment-dependence",
+        "existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1640Z-O46",
+      "source_id": "S20261226T1640Z-S46",
+      "locator": "Indexed data archive quality guidance",
+      "evidence_kind": "institutional guidance",
+      "observation": "Guidance notes drift over long deployments varies with temperature and clock quality; sample counts may be altered or irregular, and data quality flags distinguish unknown from unusable.",
+      "interpretation": "Data stewards can preserve uncertainty rather than imply all archived times are equivalent.",
+      "limits": "Institutional guidance; archive data not accessed, no sensitive recordings.",
+      "context": [
+        "Environmental monitoring",
+        "archival stewardship"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "institutional guidance"
+      ],
+      "activities": [
+        "archive curation"
+      ],
+      "methods": [
+        "quality flags",
+        "timekeeping metadata"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing standard",
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Probe an orthogonal thematic direction rather than further general time-integration cases; future narrow follow-up could compare researcher experiences of discovering and interpreting latent temporal errors across different questions, retaining native time and derived representations without assuming standardization is always preferable."
+}
