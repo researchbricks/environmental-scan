@@ -1,0 +1,2425 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1410Z",
+  "scheduled_for": "2026-12-26T14:10:00Z",
+  "recorded_at": "2026-12-26T14:17:35.034Z",
+  "note_path": "rounds/ongoing/2026-12-26/1410Z.md",
+  "status": "evidence",
+  "question": "What kinds of research questions can topological data analysis make tractable, and when does the resulting shape correspond to meaningful phenomena rather than sampling, representation or computational choices?",
+  "queries": [
+    "topological data analysis scientific discovery shape of data persistent homology new research questions applications review limitations",
+    "topological data analysis empirical ecological data persistent homology research loop connectivity ecology examples",
+    "topological data analysis humanities language literary texts mapper research applications empirical study",
+    "topological data analysis material science persistent homology new structure research discoveries applications limitations comparison",
+    "persistent homology ecology landscape ecology ecological communities topological data analysis study ecosystems",
+    "topological data analysis persistent homology authors literature stylistic analysis digital humanities text research",
+    "persistent homology music analysis topology article rhythm melody research no audio",
+    "topological data analysis mapper urban science social networks persistent homology application empirical",
+    "topological data analysis benchmark persistent homology performance classical statistics not better limitations real datasets empirical study",
+    "topological data analysis ecological landscape topology species distribution vegetation spatial patterns applied persistent homology actual study",
+    "persistent homology landscape patterns ecology forest fire land cover applications ecological research topology holes",
+    "topological data analysis persistent homology archaeology cultural heritage objects shape morphology empirical research",
+    "topological data analysis benchmark time series classification TOTOPO UCR comprehensive study empirical",
+    "topological data analysis comparison baselines not improve prediction persistence diagram benchmark persistence images",
+    "mapper topological data analysis parameter sensitivity statistical inference mapper graph instability study exploratory analysis",
+    "topological data analysis persistent homology user study visualization interpretation mapper graphs practitioners research",
+    "\"persistent homology\" ecology \"spatial\" ecological patterns plant leaves ecological study TDA forest ecology",
+    "topological data analysis ecological landscape patterns arid vegetation persistent homology desertification field data",
+    "topological data analysis cloud patterns mesoscale organization satellite image classification AIES primer performance comparison",
+    "topological data analysis astronomy cosmic web persistent homology cosmology observational simulations voids study",
+    "topological data analysis as a morphometric method plant leaf shape persistence homology analysis Li 2018",
+    "topological data analysis persistent homology plant root architecture shape phenotyping research methods study",
+    "persistent homology social network collaboration science structural holes higher order scientific collaboration network study empirical",
+    "topological data analysis text natural language processing topology authorship classification baselines 19th century novelists",
+    "persistent homology open source tool Ripser GUDHI giotto-tda paper benchmark topological data analysis software",
+    "KeplerMapper GitHub mapper parameter selection graph interpretation issue memory performance topological data analysis",
+    "topological data analysis user interface visual analytics topology persistence diagrams user study domain experts topology tool",
+    "topological data analysis statistical inference persistence diagrams confidence sets bootstrap Fasy 2014 false positives",
+    "topological data analysis interactive visualization user study mapper domain experts visualization tda graph user study",
+    "topological data analysis persistence diagrams visualization interpretation user study topology domain scientists",
+    "topological data analysis qualitative data mapper social sciences qualitative interviews mixed methods exploratory research",
+    "topological data analysis persistent homology NLP comparative study negative results authorship classification topology vs baseline",
+    "\"Topological Signature of 19th Century Novelists\" number novels accuracy classification results authors",
+    "\"Persistent Homology: An Introduction and a New Text Representation\" Zhu results text classification",
+    "topological data analysis word embeddings semantics topological persistent homology NLP lexical synonymy study limitation",
+    "topological data analysis English historical language dialect distance topology sociolinguistics study persistent homology mapper",
+    "topological data analysis learning analytics mapper educational research student learning behavior exploration empirical study topological data analysis",
+    "topological data analysis sport performance movement patterns athlete trajectory topology data analysis research study",
+    "persistent homology archaeological pottery morphometric shape topological data analysis fossils study",
+    "persistent homology material glass structure medium range rings experimental diffraction topology Nakamura 2016 empirical",
+    "\"Mapper\" \"learning analytics\" topological data analysis student data empirical learning trajectories",
+    "topological data analysis educational data mining students learning analytics persistent homology homework assessment study",
+    "\"topological data analysis\" \"ecology\" \"persistent homology\" spatial distribution study animal movement swarms collective behavior",
+    "\"topological data analysis\" archaeology morphometric museum shape fossil specimens persistent homology comparative 2019",
+    "persistent homology statistics long-lived features noise short-lived loops signal Fasy Bobrowski persistence topological noise study",
+    "persistent homology representative cycles nonunique localization researcher interpretation caveat optimization loops",
+    "\"topological data analysis\" user guide \"persistence diagrams\" visual cognition perceptual study diagrams 2024",
+    "\"No free lunch\" \"topological data analysis\" persistent homology baseline interpretability data analysis"
+  ],
+  "screened": [
+    {
+      "candidate": "Existing inventory: 1,174 session records",
+      "reason": "Checked question and source-title matches for this method; no dedicated session, with adjacent shape comparison and mathematical investigation retained as context."
+    },
+    {
+      "candidate": "Applications with operationally sensitive details, biological sequences, clinical examples or protected music",
+      "reason": "Excluded from evidence; retained only high-level, non-sensitive methodological and text-only disciplinary examples independently relevant to the question."
+    },
+    {
+      "candidate": "Different descriptions of the same glass research",
+      "reason": "Professional association coverage retained as a distinct source but assigned the same chain as its primary research paper."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1410Z-S01",
+      "key": "url:https://www.nature.com/articles/s42254-020-00249-3",
+      "url": "https://www.nature.com/articles/s42254-020-00249-3",
+      "title": "Topological methods for data modelling",
+      "type": "methods review",
+      "reporter_role": "Gunnar Carlsson, review author",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Review, abstract and mathematical overview",
+      "access_limit": "Review of possibilities rather than evidence of superiority for every data set.",
+      "evidence_chain": "S20261226T1410Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S02",
+      "key": "doi:10.1140/epjds/s13688-017-0104-x",
+      "url": "https://doi.org/10.1140/epjds/s13688-017-0104-x",
+      "title": "Topological analysis of data",
+      "type": "methods review",
+      "reporter_role": "Mathematical and network-science researchers",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, methodological discussion",
+      "access_limit": "Overview; feasibility depends on representation and size.",
+      "evidence_chain": "S20261226T1410Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S03",
+      "key": "doi:10.3389/frai.2021.667963",
+      "url": "https://doi.org/10.3389/frai.2021.667963",
+      "title": "An Introduction to Topological Data Analysis: Fundamental and Practical Aspects for Data Scientists",
+      "type": "methods tutorial",
+      "reporter_role": "Frédéric Chazal and Bertrand Michel",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Review, Mapper and persistent homology sections",
+      "access_limit": "No generic guarantee that a selected graph is meaningful; vectorization may sacrifice direct interpretation.",
+      "evidence_chain": "S20261226T1410Z-C03",
+      "related_ids": [
+        "S20261226T1410Z-S01",
+        "S20261226T1410Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S04",
+      "key": "doi:10.1007/s10462-025-11462-w",
+      "url": "https://doi.org/10.1007/s10462-025-11462-w",
+      "title": "Topological data analysis and topological deep learning beyond persistent homology: a review",
+      "type": "methods review",
+      "reporter_role": "Su and colleagues",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Review, limitations and alternative methods",
+      "access_limit": "Synthesis of methodological literature; no universal comparison of alternatives.",
+      "evidence_chain": "S20261226T1410Z-C04",
+      "related_ids": [
+        "S20261226T1410Z-S03",
+        "S20261226T1410Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S05",
+      "key": "doi:10.3390/math14122205",
+      "url": "https://doi.org/10.3390/math14122205",
+      "title": "Topological Data Analysis: Foundations, Algorithms, and Emerging Applications",
+      "type": "methods review",
+      "reporter_role": "Review and reporting-audit authors",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, reporting and methodological recommendations",
+      "access_limit": "Items not clearly reported in publications are not necessarily absent from the original work.",
+      "evidence_chain": "S20261226T1410Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S06",
+      "key": "doi:10.1140/epjds/s13688-017-0109-5",
+      "url": "https://doi.org/10.1140/epjds/s13688-017-0109-5",
+      "title": "A roadmap for the computation of persistent homology",
+      "type": "comparative benchmark",
+      "reporter_role": "Benchmark research team",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, comparative results",
+      "access_limit": "Historical benchmark on selected inputs and software versions, not a current ranking.",
+      "evidence_chain": "S20261226T1410Z-C06",
+      "related_ids": [
+        "S20261226T1410Z-S07",
+        "S20261226T1410Z-S40"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S07",
+      "key": "url:https://journal.r-project.org/articles/rj-2021-033/",
+      "url": "https://journal.r-project.org/articles/RJ-2021-033/",
+      "title": "Benchmarking R packages for Calculation of Persistent Homology",
+      "type": "comparative benchmark",
+      "reporter_role": "Somasundaram and colleagues",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, benchmark comparisons",
+      "access_limit": "Selected synthetic configurations, dimensions and versions; different complexes are not interchangeable.",
+      "evidence_chain": "S20261226T1410Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S08",
+      "key": "url:https://jmlr.org/papers/v19/17-291.html",
+      "url": "https://jmlr.org/papers/v19/17-291.html",
+      "title": "Statistical Analysis and Parameter Selection for Mapper",
+      "type": "method development",
+      "reporter_role": "Carrière, Michel and Oudot",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, theoretical and empirical method",
+      "access_limit": "Theoretical assumptions and one-dimensional Mapper setting constrain generalization.",
+      "evidence_chain": "S20261226T1410Z-C08",
+      "related_ids": [
+        "S20261226T1410Z-S03",
+        "S20261226T1410Z-S09",
+        "S20261226T1410Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S09",
+      "key": "doi:10.1137/24m1641312",
+      "url": "https://doi.org/10.1137/24m1641312",
+      "title": "G-Mapper: Learning a Cover in the Mapper Construction",
+      "type": "method development",
+      "reporter_role": "G-Mapper research team",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, algorithm evaluation",
+      "access_limit": "Benchmark-specific result; graph legibility and domain interpretability not measured universally.",
+      "evidence_chain": "S20261226T1410Z-C09",
+      "related_ids": [
+        "S20261226T1410Z-S08"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S10",
+      "key": "doi:10.1214/14-aos1252",
+      "url": "https://doi.org/10.1214/14-aos1252",
+      "title": "Confidence Sets for Persistence Diagrams",
+      "type": "method development",
+      "reporter_role": "Fasy and colleagues",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, confidence-set construction",
+      "access_limit": "Confidence procedures apply under mathematical and sampling assumptions; not a universal test of physical reality.",
+      "evidence_chain": "S20261226T1410Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S11",
+      "key": "doi:10.3389/fams.2023.1179301",
+      "url": "https://doi.org/10.3389/fams.2023.1179301",
+      "title": "Stability and machine learning applications of persistent homology using the Delaunay-Rips complex",
+      "type": "method development",
+      "reporter_role": "Method comparison researchers",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, comparison and theoretical discussion",
+      "access_limit": "Selected implementations and examples; downstream performance is not guaranteed by a stability theorem.",
+      "evidence_chain": "S20261226T1410Z-C11",
+      "related_ids": [
+        "S20261226T1410Z-S04",
+        "S20261226T1410Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S12",
+      "key": "doi:10.1007/s10462-024-10710-9",
+      "url": "https://doi.org/10.1007/s10462-024-10710-9",
+      "title": "Topological deep learning: a review of an emerging paradigm",
+      "type": "methods review",
+      "reporter_role": "Review authors",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, challenges section",
+      "access_limit": "Review, not an outcome study of research teams.",
+      "evidence_chain": "S20261226T1410Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S13",
+      "key": "url:https://arxiv.org/abs/2010.05056",
+      "url": "https://arxiv.org/abs/2010.05056",
+      "title": "TOTOPO: Classifying univariate and multivariate time series with Topological Data Analysis",
+      "type": "comparative preprint",
+      "reporter_role": "Time-series classification researchers",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Preprint, benchmark results",
+      "access_limit": "Preprint and benchmark-specific; no causal explanation of differences between data sets.",
+      "evidence_chain": "S20261226T1410Z-C13",
+      "related_ids": [
+        "S20261226T1410Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S14",
+      "key": "doi:10.1002/wics.1548",
+      "url": "https://doi.org/10.1002/wics.1548",
+      "title": "An introduction to persistent homology for time series",
+      "type": "methods tutorial",
+      "reporter_role": "Tutorial authors",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Tutorial, representations and examples",
+      "access_limit": "Educational examples rather than proof of benefit over other time-series methods.",
+      "evidence_chain": "S20261226T1410Z-C14",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S15",
+      "key": "doi:10.3934/math.2026737",
+      "url": "https://doi.org/10.3934/math.2026737",
+      "title": "Topological characterization of ecological dynamics via persistent homology",
+      "type": "empirical analysis",
+      "reporter_role": "Ecological mathematics researchers",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, BioTIME analysis and results",
+      "access_limit": "Observational data and particular summaries; correlations do not establish causal explanation.",
+      "evidence_chain": "S20261226T1410Z-C15",
+      "related_ids": [
+        "S20261226T1410Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S16",
+      "key": "url:https://www.nature.com/articles/s44260-024-00003-1",
+      "url": "https://www.nature.com/articles/s44260-024-00003-1",
+      "title": "A computational topology-based spatiotemporal analysis technique for honeybee aggregation",
+      "type": "empirical method evaluation",
+      "reporter_role": "Collective-behavior research team",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, laboratory and simulation comparison",
+      "access_limit": "Laboratory and simulated case; no general claim about natural populations.",
+      "evidence_chain": "S20261226T1410Z-C16",
+      "related_ids": [
+        "S20261226T1410Z-S17"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S17",
+      "key": "url:https://www.siam.org/publications/siam-news/articles/topological-data-analysis-of-collective-motion",
+      "url": "https://www.siam.org/publications/siam-news/articles/topological-data-analysis-of-collective-motion",
+      "title": "Topological Data Analysis of Collective Motion",
+      "type": "professional feature",
+      "reporter_role": "Applied mathematics practitioners writing for SIAM News",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Professional feature, conceptual examples",
+      "access_limit": "Professional explanation, not independent evidence of empirical superiority or a user study.",
+      "evidence_chain": "S20261226T1410Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S18",
+      "key": "doi:10.3389/fpls.2018.00553",
+      "url": "https://doi.org/10.3389/fpls.2018.00553",
+      "title": "Topological Data Analysis as a Morphometric Method: Using Persistent Homology to Demarcate a Leaf Morphospace",
+      "type": "empirical analysis",
+      "reporter_role": "Li and colleagues",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, sample and morphometric analysis",
+      "access_limit": "Taxonomic classification is not direct validation of causal mechanisms; landmark methods remain useful when corresponding points can be identified.",
+      "evidence_chain": "S20261226T1410Z-C18",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S19",
+      "key": "doi:10.1016/j.nocx.2022.100123",
+      "url": "https://doi.org/10.1016/j.nocx.2022.100123",
+      "title": "Persistent homology: A tool to understand medium-range order glass structure",
+      "type": "methods review",
+      "reporter_role": "Glass structure review authors",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Review, structural interpretation",
+      "access_limit": "Review; structural and property relationships are not resolved by the descriptor alone.",
+      "evidence_chain": "S20261226T1410Z-C19",
+      "related_ids": [
+        "S20261226T1410Z-S20",
+        "S20261226T1410Z-S21",
+        "S20261226T1410Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S20",
+      "key": "doi:10.1088/0957-4484/26/30/304001",
+      "url": "https://doi.org/10.1088/0957-4484/26/30/304001",
+      "title": "Persistent homology and many-body atomic structure for medium-range order in the glass",
+      "type": "empirical modeling",
+      "reporter_role": "Nakamura and colleagues",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, structural comparison",
+      "access_limit": "Comparisons depend on computationally represented structures; no proof of a causal property relation.",
+      "evidence_chain": "S20261226T1410Z-C20",
+      "related_ids": [
+        "S20261226T1410Z-S21"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S21",
+      "key": "doi:10.1073/pnas.1520877113",
+      "url": "https://doi.org/10.1073/pnas.1520877113",
+      "title": "Hierarchical structures of amorphous solids characterized by persistent homology",
+      "type": "empirical modeling",
+      "reporter_role": "Hiraoka and colleagues",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, structural and diffraction interpretation",
+      "access_limit": "Interpretation in examined models, not general proof that all structural features have the same physical meaning.",
+      "evidence_chain": "S20261226T1410Z-C21",
+      "related_ids": [
+        "S20261226T1410Z-S20"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S22",
+      "key": "doi:10.1126/sciadv.abc2320",
+      "url": "https://doi.org/10.1126/sciadv.abc2320",
+      "title": "Revealing hidden medium-range order in amorphous materials using topological data analysis",
+      "type": "empirical modeling",
+      "reporter_role": "Materials structure research team",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, cross-model comparisons",
+      "access_limit": "Model comparison; does not establish a general structure-to-property mapping.",
+      "evidence_chain": "S20261226T1410Z-C22",
+      "related_ids": [
+        "S20261226T1410Z-S23"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S23",
+      "key": "url:https://ceramics.org/ceramic-tech-today/persistence-is-key-topological-data-analysis-reveals-hidden-medium-range-order-in-glass/",
+      "url": "https://ceramics.org/ceramic-tech-today/persistence-is-key-topological-data-analysis-reveals-hidden-medium-range-order-in-glass/",
+      "title": "Persistence is key: Topological data analysis reveals hidden medium-range order in glass",
+      "type": "professional feature",
+      "reporter_role": "American Ceramic Society professional coverage",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Professional article discussing the 2020 Science Advances study",
+      "access_limit": "Reports the same study as the preceding article, not independent confirmation.",
+      "evidence_chain": "S20261226T1410Z-C22",
+      "related_ids": [
+        "S20261226T1410Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S24",
+      "key": "url:https://journals.ametsoc.org/view/journals/aies/2/1/aies-d-22-0039.1.xml",
+      "url": "https://journals.ametsoc.org/view/journals/aies/2/1/aies-d-22-0039.1.xml",
+      "title": "A Primer on Topological Data Analysis to Support Image Analysis Tasks in Environmental Science",
+      "type": "empirical methods tutorial",
+      "reporter_role": "Ver Hoef, Adams, King and Ebert-Uphoff",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, environmental-image example",
+      "access_limit": "Case-specific expert labels and image transformation; not validation for all satellite imagery.",
+      "evidence_chain": "S20261226T1410Z-C24",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S25",
+      "key": "url:https://academic.oup.com/mnras/article/507/2/2968/6353532",
+      "url": "https://academic.oup.com/mnras/article/507/2/2968/6353532",
+      "title": "Persistent homology of the cosmic web – I. Hierarchical topology in ΛCDM cosmologies",
+      "type": "empirical modeling",
+      "reporter_role": "Cosmology research team",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, simulated large-scale structure",
+      "access_limit": "Simulation data; observational application and comparison need separate evidence.",
+      "evidence_chain": "S20261226T1410Z-C25",
+      "related_ids": [
+        "S20261226T1410Z-S26",
+        "S20261226T1410Z-S27"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S26",
+      "key": "doi:10.1103/1c23-8l95",
+      "url": "https://doi.org/10.1103/1c23-8l95",
+      "title": "Counting voids and filaments: Betti curves as a topological probe of cosmology",
+      "type": "empirical modeling",
+      "reporter_role": "Cosmology researchers",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, simulation-based inference",
+      "access_limit": "Simulation-based result; real galaxy observation not established here.",
+      "evidence_chain": "S20261226T1410Z-C26",
+      "related_ids": [
+        "S20261226T1410Z-S25",
+        "S20261226T1410Z-S27"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S27",
+      "key": "doi:10.1007/s00159-026-00166-x",
+      "url": "https://doi.org/10.1007/s00159-026-00166-x",
+      "title": "The era of precision cosmology with voids",
+      "type": "methods review",
+      "reporter_role": "Cosmology review authors",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Review, definitions and void-finding approaches",
+      "access_limit": "Review of available methods; does not show one definition is generally best.",
+      "evidence_chain": "S20261226T1410Z-C27",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S28",
+      "key": "doi:10.3390/bdcc2040033",
+      "url": "https://doi.org/10.3390/bdcc2040033",
+      "title": "Topological Signature of 19th Century Novelists: Persistent Homology in Text Mining",
+      "type": "empirical analysis",
+      "reporter_role": "Text-mining research team",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, classification setup and limitations",
+      "access_limit": "Graph extraction errors and selected sample; author classification does not establish a literary explanation.",
+      "evidence_chain": "S20261226T1410Z-C28",
+      "related_ids": [
+        "S20261226T1410Z-S29",
+        "S20261226T1410Z-S30",
+        "S20261226T1410Z-S31"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S29",
+      "key": "url:https://ijcai.org/proceedings/2013/288",
+      "url": "https://ijcai.org/proceedings/2013/288",
+      "title": "Persistent Homology: An Introduction and a New Text Representation for Natural Language Processing",
+      "type": "method development",
+      "reporter_role": "Xiaojin Zhu",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Proceedings, illustrative representation",
+      "access_limit": "Illustration and proposed method, not general evidence of predictive superiority or reader meaning.",
+      "evidence_chain": "S20261226T1410Z-C29",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S30",
+      "key": "url:https://aclanthology.org/w17-2628/",
+      "url": "https://aclanthology.org/W17-2628/",
+      "title": "Does the Geometry of Word Embeddings Help Document Classification? A Case Study on Persistent Homology-Based Representations",
+      "type": "comparative empirical study",
+      "reporter_role": "Michel and colleagues",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Proceedings, comparison results",
+      "access_limit": "Specific embeddings, data and classifiers; does not rule out other uses of topology.",
+      "evidence_chain": "S20261226T1410Z-C30",
+      "related_ids": [
+        "S20261226T1410Z-S31"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S31",
+      "key": "url:https://arxiv.org/abs/2003.13138",
+      "url": "https://arxiv.org/abs/2003.13138",
+      "title": "Topological Data Analysis in Text Classification: Extracting Features with Additive Information",
+      "type": "comparative preprint",
+      "reporter_role": "Text classification research team",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Preprint, comparative feature evaluation",
+      "access_limit": "Preprint; feature gains depend on particular data and models.",
+      "evidence_chain": "S20261226T1410Z-C31",
+      "related_ids": [
+        "S20261226T1410Z-S30"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S32",
+      "key": "url:https://authors.library.caltech.edu/records/q2w3t-6td28",
+      "url": "https://authors.library.caltech.edu/records/q2w3t-6td28",
+      "title": "Persistent Topology of Syntax",
+      "type": "empirical analysis",
+      "reporter_role": "Linguistics and mathematics researchers",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Repository article, language comparisons",
+      "access_limit": "Representation, language sample and interpretation constrain claims; no validation of mysterious loops as linguistic mechanisms.",
+      "evidence_chain": "S20261226T1410Z-C32",
+      "related_ids": [
+        "S20261226T1410Z-S33"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S33",
+      "key": "url:https://aclanthology.org/2024.findings-emnlp.705/",
+      "url": "https://aclanthology.org/2024.findings-emnlp.705/",
+      "title": "The Shape of Word Embeddings: Quantifying Non-Isometry with Topological Data Analysis",
+      "type": "empirical analysis",
+      "reporter_role": "Draganov and Skiena",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Proceedings, comparison and limitations",
+      "access_limit": "Statistical signal does not establish cultural or linguistic mechanism; examined embedding choices only.",
+      "evidence_chain": "S20261226T1410Z-C33",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S34",
+      "key": "url:https://snap.stanford.edu/social2012/papers/carstens-horadam.pdf",
+      "url": "https://snap.stanford.edu/social2012/papers/carstens-horadam.pdf",
+      "title": "Persistent Homology of Collaboration Networks",
+      "type": "empirical analysis",
+      "reporter_role": "Carstens and Horadam",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Proceedings, coauthorship network comparison",
+      "access_limit": "Coauthorship proxy and randomized model do not establish motivation, quality or individual intentions.",
+      "evidence_chain": "S20261226T1410Z-C34",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S35",
+      "key": "doi:10.18608/jla.2017.42.6",
+      "url": "https://doi.org/10.18608/jla.2017.42.6",
+      "title": "A User's Guide to Topological Data Analysis",
+      "type": "methods tutorial",
+      "reporter_role": "Elizabeth Munch",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Educational tutorial, Mapper and persistence overview",
+      "access_limit": "Tutorial, no measured training outcome or human usability benchmark.",
+      "evidence_chain": "S20261226T1410Z-C35",
+      "related_ids": [
+        "S20261226T1410Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S36",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/32614445/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32614445/",
+      "title": "TDAview: an online visualization tool for topological data analysis",
+      "type": "software paper",
+      "reporter_role": "Tool development team",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Abstract, interface capabilities",
+      "access_limit": "Developer-reported capability, no hands-on evaluation of software or user outcome; no biomedical examples retained.",
+      "evidence_chain": "S20261226T1410Z-C36",
+      "related_ids": [
+        "S20261226T1410Z-S38",
+        "S20261226T1410Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S37",
+      "key": "url:https://impact.ornl.gov/en/publications/a-comparative-study-of-the-perceptual-sensitivity-of-topological-/",
+      "url": "https://impact.ornl.gov/en/publications/a-comparative-study-of-the-perceptual-sensitivity-of-topological-/",
+      "title": "A Comparative Study of the Perceptual Sensitivity of Topological Visualizations to Feature Variations",
+      "type": "comparative empirical study",
+      "reporter_role": "Visualization research team",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Research report, comparative perception results",
+      "access_limit": "Task-specific comparative study, not evidence that analysts understand all topological features or prefer them.",
+      "evidence_chain": "S20261226T1410Z-C37",
+      "related_ids": [
+        "S20261226T1410Z-S39"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S38",
+      "key": "url:https://www.sci.utah.edu/~beiwang/publications/mapperinteractive_beiwang_2021.pdf",
+      "url": "https://www.sci.utah.edu/~beiwang/publications/MapperInteractive_BeiWang_2021.pdf",
+      "title": "Mapper Interactive: A Scalable, Extendable, and Interactive Toolbox for the Visual Exploration of High-Dimensional Data",
+      "type": "software paper",
+      "reporter_role": "Tool development researchers",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Paper, computational benchmark and interface",
+      "access_limit": "Benchmark-specific developer report; no observed research productivity effects or current version claim.",
+      "evidence_chain": "S20261226T1410Z-C38",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S39",
+      "key": "doi:10.1111/cgf.14331",
+      "url": "https://doi.org/10.1111/cgf.14331",
+      "title": "Scalar Field Comparison with Topological Descriptors: Properties and Applications for Scientific Visualization",
+      "type": "methods review",
+      "reporter_role": "Scientific visualization research team",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Review, task taxonomy",
+      "access_limit": "Taxonomy and review rather than measured success for every application.",
+      "evidence_chain": "S20261226T1410Z-C39",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S40",
+      "key": "doi:10.1007/s41468-021-00071-5",
+      "url": "https://doi.org/10.1007/s41468-021-00071-5",
+      "title": "Ripser: efficient computation of Vietoris–Rips persistence barcodes",
+      "type": "software paper",
+      "reporter_role": "Ulrich Bauer",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Article, benchmark and implementation overview",
+      "access_limit": "Historical comparison against selected versions; not a ranking across all topological computations.",
+      "evidence_chain": "S20261226T1410Z-C40",
+      "related_ids": [
+        "S20261226T1410Z-S06",
+        "S20261226T1410Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S41",
+      "key": "url:https://github.com/scikit-tda/kepler-mapper",
+      "url": "https://github.com/scikit-tda/kepler-mapper",
+      "title": "KeplerMapper",
+      "type": "software documentation",
+      "reporter_role": "Open-source package maintainers",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Repository readme, project description",
+      "access_limit": "Maintainer documentation only, not a hands-on test or independent evaluation.",
+      "evidence_chain": "S20261226T1410Z-C41",
+      "related_ids": [
+        "S20261226T1410Z-S38",
+        "S20261226T1410Z-S42"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S42",
+      "key": "url:https://jmlr.org/papers/v22/20-325.html",
+      "url": "https://jmlr.org/papers/v22/20-325.html",
+      "title": "giotto-tda: A Topological Data Analysis Toolkit for Machine Learning and Data Exploration",
+      "type": "software paper",
+      "reporter_role": "Toolkit development team",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Paper, software scope",
+      "access_limit": "Software paper and illustrative examples, no user outcome measured or current compatibility tested.",
+      "evidence_chain": "S20261226T1410Z-C42",
+      "related_ids": [
+        "S20261226T1410Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1410Z-S43",
+      "key": "url:https://arxiv.org/abs/2612.21693",
+      "url": "https://arxiv.org/abs/2612.21693",
+      "title": "On the Value of Chromatic Information in Persistent Homology",
+      "type": "methods preprint",
+      "reporter_role": "Preprint authors",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Preprint, comparative experiments",
+      "access_limit": "New preprint; conclusions preliminary, and specific comparison scope limits generalization.",
+      "evidence_chain": "S20261226T1410Z-C43",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1410Z-S44",
+      "key": "doi:10.1080/17459737.2023.2219994",
+      "url": "https://doi.org/10.1080/17459737.2023.2219994",
+      "title": "A framework for topological music analysis (TMA)",
+      "type": "methods article",
+      "reporter_role": "Music analysis and mathematical research team",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Text-only article, methodology and computational limitations",
+      "access_limit": "Case-specific score-based analysis; no musical material, notation or audio retrieved or reproduced.",
+      "evidence_chain": "S20261226T1410Z-C44",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1410Z-O01",
+      "source_id": "S20261226T1410Z-S01",
+      "locator": "Review, abstract and mathematical overview",
+      "evidence_kind": "methods review",
+      "observation": "Describes data in terms of non-linear shape and graph representations, including connectivity and holes that are not expressed directly by a matrix or standard partition into clusters.",
+      "interpretation": "Topology can change the object of investigation from grouped observations to relations between regions across scales.",
+      "limits": "Review of possibilities rather than evidence of superiority for every data set.",
+      "context": [
+        "Mathematical data science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "represent data",
+        "discover structure"
+      ],
+      "methods": [
+        "topological modelling",
+        "exploratory data analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new research lens",
+        "non-linear structure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O02",
+      "source_id": "S20261226T1410Z-S02",
+      "locator": "Article, methodological discussion",
+      "evidence_kind": "methods review",
+      "observation": "The authors describe topological summaries that reduce dimensionality while retaining aspects of structure, and note difficulties in scaling computations and localizing holes.",
+      "interpretation": "A detected feature and a human-inspectable explanation of its origin are distinct deliverables.",
+      "limits": "Overview; feasibility depends on representation and size.",
+      "context": [
+        "Network science",
+        "mathematical research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "explore complex data",
+        "interpret summary"
+      ],
+      "methods": [
+        "topological analysis",
+        "dimension reduction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "localization",
+        "computational constraints"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O03",
+      "source_id": "S20261226T1410Z-S03",
+      "locator": "Review, Mapper and persistent homology sections",
+      "evidence_kind": "methods tutorial",
+      "observation": "Mapper depends on filter and cover choices. Graphs may be compared across parameter settings; statistical guarantees have assumptions. Persistence summaries can be transformed into numerical features for machine learning.",
+      "interpretation": "A researcher must distinguish choosing a graph for insight from making a statistically justified claim or a predictive model.",
+      "limits": "No generic guarantee that a selected graph is meaningful; vectorization may sacrifice direct interpretation.",
+      "context": [
+        "Statistics",
+        "data science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods tutorial"
+      ],
+      "activities": [
+        "choose representation",
+        "validate feature"
+      ],
+      "methods": [
+        "Mapper",
+        "persistent homology",
+        "vectorization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "parameter sensitivity",
+        "exploratory versus confirmatory"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O04",
+      "source_id": "S20261226T1410Z-S04",
+      "locator": "Review, limitations and alternative methods",
+      "evidence_kind": "methods review",
+      "observation": "The review discusses why persistence can be insensitive to non-topological changes, why structured or non-geometric data may require other representations, and the cost of computation.",
+      "interpretation": "An emerging method may broaden research capability by revealing particular properties while concealing others.",
+      "limits": "Synthesis of methodological literature; no universal comparison of alternatives.",
+      "context": [
+        "Mathematical data science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "choose method",
+        "evaluate fit"
+      ],
+      "methods": [
+        "persistent homology",
+        "alternative topological representations"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation limits",
+        "method selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O05",
+      "source_id": "S20261226T1410Z-S05",
+      "locator": "Article, reporting and methodological recommendations",
+      "evidence_kind": "methods review",
+      "observation": "The authors emphasize computational budgets, parameter reporting, comparisons and ablations in evaluating topological approaches.",
+      "interpretation": "The ability to reproduce a new analytical lens depends on exposing its construction and assumptions.",
+      "limits": "Items not clearly reported in publications are not necessarily absent from the original work.",
+      "context": [
+        "Data science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "document settings",
+        "compare models"
+      ],
+      "methods": [
+        "reporting audit",
+        "ablation",
+        "comparative evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reproducibility",
+        "methodological costs"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O06",
+      "source_id": "S20261226T1410Z-S06",
+      "locator": "Article, comparative results",
+      "evidence_kind": "comparative benchmark",
+      "observation": "On their benchmark, Ripser was fastest for Vietoris–Rips computations; library rankings differed for cubical and alpha complexes. GUDHI showed lower memory use for tested cubical data while DIPHA showed faster runtime.",
+      "interpretation": "There is no single computation engine that is best independently of representation and machine constraints.",
+      "limits": "Historical benchmark on selected inputs and software versions, not a current ranking.",
+      "context": [
+        "Computational topology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative benchmark"
+      ],
+      "activities": [
+        "select implementation",
+        "plan computation"
+      ],
+      "methods": [
+        "runtime and memory benchmarking",
+        "persistent homology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "software tradeoffs",
+        "computational scale"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O07",
+      "source_id": "S20261226T1410Z-S07",
+      "locator": "Article, benchmark comparisons",
+      "evidence_kind": "comparative benchmark",
+      "observation": "Tests on samples of 25–500 points show differing performance by dimension; GUDHI was fast in low dimensions and Ripser-derived tools showed memory advantages in other settings.",
+      "interpretation": "Even within one familiar research environment, a new capability may involve different computational choices.",
+      "limits": "Selected synthetic configurations, dimensions and versions; different complexes are not interchangeable.",
+      "context": [
+        "Statistical computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative benchmark"
+      ],
+      "activities": [
+        "select software",
+        "estimate resources"
+      ],
+      "methods": [
+        "R package evaluation",
+        "computational benchmarking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "software selection",
+        "resource constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O08",
+      "source_id": "S20261226T1410Z-S08",
+      "locator": "Article, theoretical and empirical method",
+      "evidence_kind": "method development",
+      "observation": "The authors relate one-dimensional Mapper to a Reeb graph and derive confidence procedures for topological features under stated assumptions; they propose parameter selection informed by statistics.",
+      "interpretation": "Exploration across parameter choices can be complemented by explicit uncertainty rather than choosing an attractive graph.",
+      "limits": "Theoretical assumptions and one-dimensional Mapper setting constrain generalization.",
+      "context": [
+        "Statistical topology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "assess stability",
+        "select model"
+      ],
+      "methods": [
+        "statistical inference",
+        "Mapper",
+        "confidence regions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "uncertainty",
+        "parameter selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O09",
+      "source_id": "S20261226T1410Z-S09",
+      "locator": "Article, algorithm evaluation",
+      "evidence_kind": "method development",
+      "observation": "The method learns a cover through a mixture-model based criterion; reported comparisons show preservation of data shape with fewer computational demands than a prior iterative approach in tested cases.",
+      "interpretation": "Part of graph construction can be selected algorithmically rather than exclusively by analyst intuition.",
+      "limits": "Benchmark-specific result; graph legibility and domain interpretability not measured universally.",
+      "context": [
+        "Computational topology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "choose parameter",
+        "inspect graph"
+      ],
+      "methods": [
+        "adaptive cover",
+        "comparative evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method automation",
+        "representation choice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O10",
+      "source_id": "S20261226T1410Z-S10",
+      "locator": "Article, confidence-set construction",
+      "evidence_kind": "method development",
+      "observation": "The paper develops confidence sets to help distinguish signal from sampling-related noise in persistence diagrams.",
+      "interpretation": "A visually long-lived topological feature need not be statistically supported without considering data and uncertainty.",
+      "limits": "Confidence procedures apply under mathematical and sampling assumptions; not a universal test of physical reality.",
+      "context": [
+        "Statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "validate feature",
+        "quantify uncertainty"
+      ],
+      "methods": [
+        "confidence sets",
+        "persistent homology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "uncertainty",
+        "inferential assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O11",
+      "source_id": "S20261226T1410Z-S11",
+      "locator": "Article, comparison and theoretical discussion",
+      "evidence_kind": "method development",
+      "observation": "The authors compare filtrations and discuss theoretical stability and computational tradeoffs for machine-learning tasks.",
+      "interpretation": "Stability of a topological object and stability of a subsequent summary or prediction are different questions.",
+      "limits": "Selected implementations and examples; downstream performance is not guaranteed by a stability theorem.",
+      "context": [
+        "Applied mathematics",
+        "machine learning"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "evaluate representation",
+        "choose features"
+      ],
+      "methods": [
+        "filtration comparison",
+        "theoretical analysis",
+        "machine learning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "stability",
+        "computational feasibility"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O12",
+      "source_id": "S20261226T1410Z-S12",
+      "locator": "Article, challenges section",
+      "evidence_kind": "methods review",
+      "observation": "Highlights computational complexity, finite-sampling guarantees and uncertainty about expected topology for high-dimensional data; approaches vary with the filtration and representation.",
+      "interpretation": "Research teams can gain a new set of modelling options without gaining a ready answer about which method applies.",
+      "limits": "Review, not an outcome study of research teams.",
+      "context": [
+        "Machine learning",
+        "applied mathematics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "select representation",
+        "assess feasibility"
+      ],
+      "methods": [
+        "topological deep learning",
+        "literature synthesis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "theory gaps",
+        "scalability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O13",
+      "source_id": "S20261226T1410Z-S13",
+      "locator": "Preprint, benchmark results",
+      "evidence_kind": "comparative preprint",
+      "observation": "The proposed topological approach was best on about 20% of tested univariate and 40% of multivariate benchmark data sets.",
+      "interpretation": "Topology may add useful features to certain time series but did not lead the majority of these comparisons.",
+      "limits": "Preprint and benchmark-specific; no causal explanation of differences between data sets.",
+      "context": [
+        "Time-series research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative preprint"
+      ],
+      "activities": [
+        "compare algorithms",
+        "classify time series"
+      ],
+      "methods": [
+        "time-series classification",
+        "benchmark comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "negative evidence",
+        "task-dependent performance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O14",
+      "source_id": "S20261226T1410Z-S14",
+      "locator": "Tutorial, representations and examples",
+      "evidence_kind": "methods tutorial",
+      "observation": "Demonstrates ways to form geometric representations from time series and summarize their topological features for clustering and classification.",
+      "interpretation": "Choice of time-series representation changes what temporal structure can be investigated.",
+      "limits": "Educational examples rather than proof of benefit over other time-series methods.",
+      "context": [
+        "Time-series analysis",
+        "statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods tutorial"
+      ],
+      "activities": [
+        "transform data",
+        "classify",
+        "explore patterns"
+      ],
+      "methods": [
+        "time-series analysis",
+        "persistent homology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation design",
+        "alternative capabilities"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O15",
+      "source_id": "S20261226T1410Z-S15",
+      "locator": "Article, BioTIME analysis and results",
+      "evidence_kind": "empirical analysis",
+      "observation": "In 500 ecological series the reported realm variable accounted for less than 0.01% of variance; Betti summaries correlated with series length (rho approximately 0.684–0.746).",
+      "interpretation": "A topological pattern may reflect how long observations were collected rather than an ecosystem-level mechanism.",
+      "limits": "Observational data and particular summaries; correlations do not establish causal explanation.",
+      "context": [
+        "Ecology",
+        "mathematical research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical analysis"
+      ],
+      "activities": [
+        "explore dynamics",
+        "test alternative explanations"
+      ],
+      "methods": [
+        "longitudinal data",
+        "topological summary",
+        "correlation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "sampling effects",
+        "contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O16",
+      "source_id": "S20261226T1410Z-S16",
+      "locator": "Article, laboratory and simulation comparison",
+      "evidence_kind": "empirical method evaluation",
+      "observation": "Topology-based descriptions distinguish phases of aggregation in experimental and simulated data; the authors note a simplifying point representation of individuals and its effect on component estimates.",
+      "interpretation": "A new shape-based approach may detect temporal organization but depends on how observable entities are represented.",
+      "limits": "Laboratory and simulated case; no general claim about natural populations.",
+      "context": [
+        "Behavioral ecology",
+        "mathematical modeling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical method evaluation"
+      ],
+      "activities": [
+        "characterize collective behavior",
+        "compare observations"
+      ],
+      "methods": [
+        "topological dynamics",
+        "simulation comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new measurement",
+        "representation caveat"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O17",
+      "source_id": "S20261226T1410Z-S17",
+      "locator": "Professional feature, conceptual examples",
+      "evidence_kind": "professional feature",
+      "observation": "Describes visual summaries that portray topology across both time and scale.",
+      "interpretation": "Dynamic geometry can be a research object distinct from average movement or a snapshot of a group.",
+      "limits": "Professional explanation, not independent evidence of empirical superiority or a user study.",
+      "context": [
+        "Applied mathematics",
+        "collective behavior"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional feature"
+      ],
+      "activities": [
+        "visualize evolving data",
+        "interpret patterns"
+      ],
+      "methods": [
+        "visualization",
+        "topological summaries"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new research lens",
+        "temporal structure"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O18",
+      "source_id": "S20261226T1410Z-S18",
+      "locator": "Article, sample and morphometric analysis",
+      "evidence_kind": "empirical analysis",
+      "observation": "Analyzed 182,707 leaf outlines spanning 141 families and 75 sites. The authors demonstrate classification and a shared comparison space even where outlines lack obviously homologous landmarks.",
+      "interpretation": "Topology can broaden which objects are comparable when conventional landmark definitions fit only subsets of observations.",
+      "limits": "Taxonomic classification is not direct validation of causal mechanisms; landmark methods remain useful when corresponding points can be identified.",
+      "context": [
+        "Plant morphology",
+        "biodiversity"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical analysis"
+      ],
+      "activities": [
+        "compare shape",
+        "classify"
+      ],
+      "methods": [
+        "comparative morphometrics",
+        "persistent homology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new comparability",
+        "alternatives"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O19",
+      "source_id": "S20261226T1410Z-S19",
+      "locator": "Review, structural interpretation",
+      "evidence_kind": "methods review",
+      "observation": "Discusses medium-range organization that can be studied without presupposing a particular network, beyond simply counting local rings. Structural inputs may come from computational reconstructions.",
+      "interpretation": "A new descriptor can make competing conceptions of material structure investigable.",
+      "limits": "Review; structural and property relationships are not resolved by the descriptor alone.",
+      "context": [
+        "Materials science",
+        "structural analysis"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "identify structures",
+        "interpret models"
+      ],
+      "methods": [
+        "topological structural characterization",
+        "comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new observable",
+        "inference limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O20",
+      "source_id": "S20261226T1410Z-S20",
+      "locator": "Article, structural comparison",
+      "evidence_kind": "empirical modeling",
+      "observation": "Persistent homology distinguished aspects of modeled amorphous silica from comparisons with random and periodic configurations.",
+      "interpretation": "Research can target organization at intermediate scales rather than only local or long-range crystalline order.",
+      "limits": "Comparisons depend on computationally represented structures; no proof of a causal property relation.",
+      "context": [
+        "Materials science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical modeling"
+      ],
+      "activities": [
+        "compare structures",
+        "explore material organization"
+      ],
+      "methods": [
+        "topological descriptors",
+        "model comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new observable",
+        "comparative structures"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O21",
+      "source_id": "S20261226T1410Z-S21",
+      "locator": "Article, structural and diffraction interpretation",
+      "evidence_kind": "empirical modeling",
+      "observation": "The authors identify hierarchical ring structures in amorphous-solid models and relate the geometry to a diffraction characteristic.",
+      "interpretation": "Topology can provide a link between structure inferred from models and a distinct measurement modality.",
+      "limits": "Interpretation in examined models, not general proof that all structural features have the same physical meaning.",
+      "context": [
+        "Materials science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical modeling"
+      ],
+      "activities": [
+        "interpret structure",
+        "compare measurement"
+      ],
+      "methods": [
+        "persistent homology",
+        "structural interpretation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "cross-method explanation",
+        "hierarchy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O22",
+      "source_id": "S20261226T1410Z-S22",
+      "locator": "Article, cross-model comparisons",
+      "evidence_kind": "empirical modeling",
+      "observation": "Tests several modeled glasses and expands comparisons to a larger set of configurations; ring size and shape differentiation adds information beyond conventional ring counting.",
+      "interpretation": "Alternative representations may expose a distinction that an established aggregate count conceals.",
+      "limits": "Model comparison; does not establish a general structure-to-property mapping.",
+      "context": [
+        "Materials science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical modeling"
+      ],
+      "activities": [
+        "characterize model structures",
+        "compare methods"
+      ],
+      "methods": [
+        "topological descriptor",
+        "conventional baseline comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new research capability",
+        "complementary methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O23",
+      "source_id": "S20261226T1410Z-S23",
+      "locator": "Professional article discussing the 2020 Science Advances study",
+      "evidence_kind": "professional feature",
+      "observation": "Explains how a global structural perspective supplements conventional ring analysis.",
+      "interpretation": "A disciplinary explainer shows how researchers position an unfamiliar method against familiar practices.",
+      "limits": "Reports the same study as the preceding article, not independent confirmation.",
+      "context": [
+        "Ceramics",
+        "materials research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional feature"
+      ],
+      "activities": [
+        "communicate method",
+        "compare descriptors"
+      ],
+      "methods": [
+        "professional communication",
+        "method comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method adoption",
+        "interpretation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O24",
+      "source_id": "S20261226T1410Z-S24",
+      "locator": "Article, environmental-image example",
+      "evidence_kind": "empirical methods tutorial",
+      "observation": "The authors use topological descriptors of image intensity, including cloud categories annotated by experts, together with a conventional classifier and interpretation of features.",
+      "interpretation": "Human-defined labels and a new geometric descriptor can complement each other; topology is not a substitute for defining the phenomenon.",
+      "limits": "Case-specific expert labels and image transformation; not validation for all satellite imagery.",
+      "context": [
+        "Environmental science",
+        "remote sensing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical methods tutorial"
+      ],
+      "activities": [
+        "define labels",
+        "analyze images"
+      ],
+      "methods": [
+        "image analysis",
+        "expert annotation",
+        "classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new image descriptor",
+        "combined methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O25",
+      "source_id": "S20261226T1410Z-S25",
+      "locator": "Article, simulated large-scale structure",
+      "evidence_kind": "empirical modeling",
+      "observation": "Examines components, loops and voids over model epochs. Persistence diagrams convey scale information beyond aggregate Euler or Betti summaries.",
+      "interpretation": "A new observability lens can distinguish dimensions of organization and their evolution, not merely speed up an established statistic.",
+      "limits": "Simulation data; observational application and comparison need separate evidence.",
+      "context": [
+        "Astronomy",
+        "cosmology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical modeling"
+      ],
+      "activities": [
+        "characterize cosmic structure",
+        "compare models"
+      ],
+      "methods": [
+        "persistent homology",
+        "simulations",
+        "comparative descriptors"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new observable",
+        "simulation limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O26",
+      "source_id": "S20261226T1410Z-S26",
+      "locator": "Article, simulation-based inference",
+      "evidence_kind": "empirical modeling",
+      "observation": "Investigates topological counts derived from simulated halo populations in a Bayesian parameter-estimation task.",
+      "interpretation": "The same style of descriptor can be used as evidence in model comparison rather than simply visualization.",
+      "limits": "Simulation-based result; real galaxy observation not established here.",
+      "context": [
+        "Cosmology",
+        "mathematical statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical modeling"
+      ],
+      "activities": [
+        "estimate parameters",
+        "compare models"
+      ],
+      "methods": [
+        "topological summaries",
+        "Bayesian inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new inference target",
+        "proxy validity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O27",
+      "source_id": "S20261226T1410Z-S27",
+      "locator": "Review, definitions and void-finding approaches",
+      "evidence_kind": "methods review",
+      "observation": "Distinguishes void definitions and methods including spherical and other void finders and topological approaches.",
+      "interpretation": "Using different algorithms may change the meaning of the object called a void, not simply its detection accuracy.",
+      "limits": "Review of available methods; does not show one definition is generally best.",
+      "context": [
+        "Astronomy",
+        "cosmology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "define object",
+        "select method"
+      ],
+      "methods": [
+        "void identification",
+        "conceptual comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "construct definition",
+        "alternative methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O28",
+      "source_id": "S20261226T1410Z-S28",
+      "locator": "Article, classification setup and limitations",
+      "evidence_kind": "empirical analysis",
+      "observation": "Represents narrative character relations in graphs and evaluates topological features in cross-validated binary authorship classification on selected books.",
+      "interpretation": "Topological features can create a stylometric research question about relational narrative organization.",
+      "limits": "Graph extraction errors and selected sample; author classification does not establish a literary explanation.",
+      "context": [
+        "Digital humanities",
+        "text mining"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical analysis"
+      ],
+      "activities": [
+        "represent text",
+        "classify"
+      ],
+      "methods": [
+        "character networks",
+        "authorship classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "novel analytic lens",
+        "construct validity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O29",
+      "source_id": "S20261226T1410Z-S29",
+      "locator": "Proceedings, illustrative representation",
+      "evidence_kind": "method development",
+      "observation": "Uses persistent homology to propose a way to represent textual semantic structure including recurring connections.",
+      "interpretation": "A loop in a representation can become a candidate research object in discourse analysis; whether readers interpret it similarly remains open.",
+      "limits": "Illustration and proposed method, not general evidence of predictive superiority or reader meaning.",
+      "context": [
+        "Natural language processing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "method development"
+      ],
+      "activities": [
+        "model text",
+        "explore discourse"
+      ],
+      "methods": [
+        "text representation",
+        "persistent homology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "conceptual innovation",
+        "interpretation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O30",
+      "source_id": "S20261226T1410Z-S30",
+      "locator": "Proceedings, comparison results",
+      "evidence_kind": "comparative empirical study",
+      "observation": "The topological representations underperformed simpler TF-IDF representations in examined topic and sentiment classification tasks.",
+      "interpretation": "A newer geometrical representation is not necessarily more informative for a familiar classification question.",
+      "limits": "Specific embeddings, data and classifiers; does not rule out other uses of topology.",
+      "context": [
+        "Natural language processing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative empirical study"
+      ],
+      "activities": [
+        "compare representation",
+        "predict labels"
+      ],
+      "methods": [
+        "document classification",
+        "baseline comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "ordinary method works"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O31",
+      "source_id": "S20261226T1410Z-S31",
+      "locator": "Preprint, comparative feature evaluation",
+      "evidence_kind": "comparative preprint",
+      "observation": "Examines persistence features derived from embeddings alongside TF-IDF and reports complementary information in tested classification settings.",
+      "interpretation": "Combining new and old representations is a separate possibility from replacing an established method.",
+      "limits": "Preprint; feature gains depend on particular data and models.",
+      "context": [
+        "Natural language processing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative preprint"
+      ],
+      "activities": [
+        "combine methods",
+        "compare prediction"
+      ],
+      "methods": [
+        "feature combination",
+        "document classification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "complementary information",
+        "conditional improvement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O32",
+      "source_id": "S20261226T1410Z-S32",
+      "locator": "Repository article, language comparisons",
+      "evidence_kind": "empirical analysis",
+      "observation": "The authors report erratic results over the full language data, with some components corresponding to subgroups when restricted to individual families; the meaning of some loops remained unclear.",
+      "interpretation": "An algorithm can yield mathematically identifiable topology without a clear linguistic explanation.",
+      "limits": "Representation, language sample and interpretation constrain claims; no validation of mysterious loops as linguistic mechanisms.",
+      "context": [
+        "Linguistics",
+        "mathematical research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical analysis"
+      ],
+      "activities": [
+        "compare languages",
+        "investigate anomalies"
+      ],
+      "methods": [
+        "syntactic representation",
+        "topology",
+        "subgroup comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unexplained result",
+        "interpretation limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O33",
+      "source_id": "S20261226T1410Z-S33",
+      "locator": "Proceedings, comparison and limitations",
+      "evidence_kind": "empirical analysis",
+      "observation": "The researchers find a weak but significant language-related signal in embedding topology and discuss effects of an outlying token and computational dimensionality.",
+      "interpretation": "The shape of an embedding is itself a research object, but outliers and design of the representation can drive differences.",
+      "limits": "Statistical signal does not establish cultural or linguistic mechanism; examined embedding choices only.",
+      "context": [
+        "Linguistics",
+        "machine learning"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical analysis"
+      ],
+      "activities": [
+        "compare representations",
+        "assess outliers"
+      ],
+      "methods": [
+        "embedding comparison",
+        "persistent homology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation as object",
+        "sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O34",
+      "source_id": "S20261226T1410Z-S34",
+      "locator": "Proceedings, coauthorship network comparison",
+      "evidence_kind": "empirical analysis",
+      "observation": "Uses weighted collaboration networks and randomized comparisons to investigate graph topology.",
+      "interpretation": "A collaboration network can be studied through higher-order structure rather than only individual connections or centrality.",
+      "limits": "Coauthorship proxy and randomized model do not establish motivation, quality or individual intentions.",
+      "context": [
+        "Science of science",
+        "network analysis"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical analysis"
+      ],
+      "activities": [
+        "represent collaboration",
+        "compare network structure"
+      ],
+      "methods": [
+        "network comparison",
+        "randomized baseline"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative network lens",
+        "proxy validity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O35",
+      "source_id": "S20261226T1410Z-S35",
+      "locator": "Educational tutorial, Mapper and persistence overview",
+      "evidence_kind": "methods tutorial",
+      "observation": "Introduces topological data analysis to domain researchers, distinguishing graph-based Mapper and persistence-based summaries.",
+      "interpretation": "Method learning includes understanding the purpose of representation, not just running an algorithm.",
+      "limits": "Tutorial, no measured training outcome or human usability benchmark.",
+      "context": [
+        "Learning analytics",
+        "mathematical research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods tutorial"
+      ],
+      "activities": [
+        "learn method",
+        "interpret result"
+      ],
+      "methods": [
+        "method instruction",
+        "exploratory visualization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "research expertise",
+        "method literacy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O36",
+      "source_id": "S20261226T1410Z-S36",
+      "locator": "Abstract, interface capabilities",
+      "evidence_kind": "software paper",
+      "observation": "Reports an interactive web visualization of prepared topological graphs and associated metadata; the system uses uploaded graph data.",
+      "interpretation": "An existing tool addresses interactive inspection after computation; computation and visualization are separate researcher activities.",
+      "limits": "Developer-reported capability, no hands-on evaluation of software or user outcome; no biomedical examples retained.",
+      "context": [
+        "Research software",
+        "visualization"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software paper"
+      ],
+      "activities": [
+        "inspect results",
+        "compare metadata"
+      ],
+      "methods": [
+        "interactive visualization",
+        "graph exploration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "data preparation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O37",
+      "source_id": "S20261226T1410Z-S37",
+      "locator": "Research report, comparative perception results",
+      "evidence_kind": "comparative empirical study",
+      "observation": "Compares sensitivity to feature variations across visual representations; both persistence-based diagrams and conventional color representations showed strong sensitivity for particular comparisons, while isocontours were weaker.",
+      "interpretation": "Visualization choice can change what a human analyst detects, even when mathematical information is available.",
+      "limits": "Task-specific comparative study, not evidence that analysts understand all topological features or prefer them.",
+      "context": [
+        "Scientific visualization",
+        "human-computer interaction"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative empirical study"
+      ],
+      "activities": [
+        "choose visualization",
+        "detect change"
+      ],
+      "methods": [
+        "perceptual experiment",
+        "visualization comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "human interpretation",
+        "ordinary alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O38",
+      "source_id": "S20261226T1410Z-S38",
+      "locator": "Paper, computational benchmark and interface",
+      "evidence_kind": "software paper",
+      "observation": "Reports interactive parameter exploration and a benchmark of approximately three minutes on a million 256-dimensional points, about four times faster than the compared conventional implementation.",
+      "interpretation": "Existing software can reduce iteration time while leaving domain interpretation and selection of filters to the researcher.",
+      "limits": "Benchmark-specific developer report; no observed research productivity effects or current version claim.",
+      "context": [
+        "Scientific visualization",
+        "research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software paper"
+      ],
+      "activities": [
+        "explore parameters",
+        "inspect graph"
+      ],
+      "methods": [
+        "interactive Mapper",
+        "computational benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing tool",
+        "scalable exploration"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O39",
+      "source_id": "S20261226T1410Z-S39",
+      "locator": "Review, task taxonomy",
+      "evidence_kind": "methods review",
+      "observation": "Organizes comparisons of scalar fields for single, time-varying and ensemble data, addressing differing research purposes and descriptor properties.",
+      "interpretation": "A method inventory benefits from distinguishing the comparison a researcher intends from the diagnostic it outputs.",
+      "limits": "Taxonomy and review rather than measured success for every application.",
+      "context": [
+        "Scientific visualization"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods review"
+      ],
+      "activities": [
+        "define comparison",
+        "select descriptor"
+      ],
+      "methods": [
+        "task taxonomy",
+        "scalar-field comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method-purpose fit",
+        "new analytic targets"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O40",
+      "source_id": "S20261226T1410Z-S40",
+      "locator": "Article, benchmark and implementation overview",
+      "evidence_kind": "software paper",
+      "observation": "Describes an efficient implementation of a particular type of persistence computation and reports comparisons against selected libraries.",
+      "interpretation": "Access to a new method depends in part on practical computational implementations.",
+      "limits": "Historical comparison against selected versions; not a ranking across all topological computations.",
+      "context": [
+        "Computational mathematics",
+        "research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software paper"
+      ],
+      "activities": [
+        "compute summary",
+        "compare implementation"
+      ],
+      "methods": [
+        "algorithm evaluation",
+        "benchmarking"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "efficiency"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O41",
+      "source_id": "S20261226T1410Z-S41",
+      "locator": "Repository readme, project description",
+      "evidence_kind": "software documentation",
+      "observation": "Documents a Python Mapper implementation with configurable inputs and interactive graph visualization, designed to work with familiar machine-learning tooling.",
+      "interpretation": "A configurable existing tool already supports exploratory graph construction; a new research platform is not necessary to make the method available.",
+      "limits": "Maintainer documentation only, not a hands-on test or independent evaluation.",
+      "context": [
+        "Research software",
+        "computational topology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "compute graph",
+        "inspect results"
+      ],
+      "methods": [
+        "Mapper",
+        "interactive graph visualization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "interoperability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O42",
+      "source_id": "S20261226T1410Z-S42",
+      "locator": "Paper, software scope",
+      "evidence_kind": "software paper",
+      "observation": "Presents a machine-learning-compatible toolkit for computing and transforming topological features for data exploration and learning.",
+      "interpretation": "A mature research workflow can combine topology with mainstream statistical pipelines rather than requiring special-purpose infrastructure.",
+      "limits": "Software paper and illustrative examples, no user outcome measured or current compatibility tested.",
+      "context": [
+        "Research software",
+        "machine learning"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software paper"
+      ],
+      "activities": [
+        "construct features",
+        "compare models"
+      ],
+      "methods": [
+        "topological feature extraction",
+        "machine-learning integration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1410Z-O43",
+      "source_id": "S20261226T1410Z-S43",
+      "locator": "Preprint, comparative experiments",
+      "evidence_kind": "methods preprint",
+      "observation": "Investigates how additional information attached to points may affect topological summaries, with comparisons against conventional persistent homology.",
+      "interpretation": "The field continues to debate which information can be kept when constructing a topological object.",
+      "limits": "New preprint; conclusions preliminary, and specific comparison scope limits generalization.",
+      "context": [
+        "Computational topology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods preprint"
+      ],
+      "activities": [
+        "compare descriptors",
+        "preserve information"
+      ],
+      "methods": [
+        "representation comparison",
+        "controlled experiments"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging method",
+        "retained context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1410Z-O44",
+      "source_id": "S20261226T1410Z-S44",
+      "locator": "Text-only article, methodology and computational limitations",
+      "evidence_kind": "methods article",
+      "observation": "Investigates score-based structural comparisons and identifies computational limits for some high-dimensional calculations on event sequences.",
+      "interpretation": "A mathematical method may support an alternative question about symbolic structure, subject to resource and representation limits.",
+      "limits": "Case-specific score-based analysis; no musical material, notation or audio retrieved or reproduced.",
+      "context": [
+        "Musicology",
+        "mathematical research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods article"
+      ],
+      "activities": [
+        "compare structures",
+        "evaluate feasibility"
+      ],
+      "methods": [
+        "topological analysis",
+        "structural comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new analytic lens",
+        "computational limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Investigate how researchers choose a meaningful representation when raw observations admit several equally plausible geometries; for domain-specific evidence look for researchers rejecting a striking topological feature after attempting to locate or explain it, or people using ordinary geometric descriptions successfully instead. Reassess gap against the inventory, including recent shape and object sessions."
+}
