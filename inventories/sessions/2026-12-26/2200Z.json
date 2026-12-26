@@ -1,0 +1,1861 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T2200Z",
+  "scheduled_for": "2026-12-26T22:00:00Z",
+  "recorded_at": "2026-12-26T22:03:24.371Z",
+  "note_path": "rounds/ongoing/2026-12-26/2200Z.md",
+  "status": "evidence",
+  "question": "When does an ordinary process measurement become a worthwhile question for investigation, when is the appropriate response to leave a stable process alone or redesign the system, and what distinguishes a statistical signal, an identified cause, a desired performance level and demonstrated improvement?",
+  "queries": [
+    "statistical process control research common cause special cause investigation tampering Deming experiment empirical healthcare improvement control charts",
+    "statistical process control control charts healthcare systematic review interpretation effectiveness improvement research Benneyan",
+    "run charts quality improvement detection shifts simulation false positives data rules Perla Anhøj",
+    "statistical process control monitoring process drift software engineering service call centre false alarm investigate measurement",
+    "control charts interpretation randomized experiment control charts managers NHS board conclusions league table red amber green Schmidt research",
+    "statistical process control healthcare control charts errors systematic review empirical correctly constructed charts 2020",
+    "Deming funnel experiment tampering simulation empirical human decision making process variation control charts experiment",
+    "statistical process control manufacturing implementation qualitative interviews barriers small businesses control charts response operators",
+    "control charts managers decision experiment NHS Making Data Count statistical process control 2024 randomized data presentation time series charts board",
+    "statistical process control chart NHS board interrupted time series randomized trial Making Data Count use outcomes qualitative study",
+    "Koetsier control chart methodological criteria 64 charts systematic review statistical process control healthcare",
+    "statistical process control practitioner forum reddit control chart special cause reaction plan investigate out of control chart qicharts github",
+    "control charts software engineering empirical process control software development statistical process control limitations case study",
+    "statistical process control environmental monitoring laboratories quality control false alarms Westgard control rules data monitoring",
+    "statistical process control applied education school improvement control charts statistical variation research school districts",
+    "control chart software GitHub qicharts2 NHS plotly SPC issue baselines recalculating control limits",
+    "control chart monitoring surgical outcomes cluster randomized trial feedback control chart 40 hospitals France Lancet BMJ study results",
+    "control charts interrupted time series statistical process control false positives simulation autocorrelation seasonality healthcare quality improvement",
+    "statistical process control chart overdispersion large sample size comparison Laney control chart root cause false alarm",
+    "site:github.com control chart SPC issues recalculating baseline qicharts2 NHS plot"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory",
+      "reason": "The adjacent coincidence and flawed-example studies are different phenomena; no focused SPC source or registry duplicate was found."
+    },
+    {
+      "candidate": "Evidence",
+      "reason": "Separated simulated rule performance, subjective decision choices, retrospective program uptake, randomized training, observed interpretation, and multicomponent outcome trials."
+    },
+    {
+      "candidate": "Scope",
+      "reason": "No operational medical advice or patient records; public methods, aggregate reports and documented software only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T2200Z-S01",
+      "key": "doi:10.1136/qhc.12.6.458",
+      "url": "https://doi.org/10.1136/qhc.12.6.458",
+      "title": "Statistical process control as a tool for research and healthcare improvement",
+      "type": "methodology",
+      "reporter_role": "Benneyan, Lloyd and Plsek",
+      "published": 2003,
+      "accessed": "2026-12-26",
+      "scope_read": "Methods and practical cases",
+      "access_limit": "Methods examples; signal is not proof of cause.",
+      "evidence_chain": "S20261226T2200Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S02",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/17913782/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17913782/",
+      "title": "Application of statistical process control in healthcare improvement: systematic review",
+      "type": "systematic review",
+      "reporter_role": "Thor et al.",
+      "published": 2007,
+      "accessed": "2026-12-26",
+      "scope_read": "57 empirical publications from 311 screened; 97 variables",
+      "access_limit": "Most included studies not designed to isolate SPC effectiveness.",
+      "evidence_chain": "S20261226T2200Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S03",
+      "key": "doi:10.3414/me11-01-0055",
+      "url": "https://doi.org/10.3414/me11-01-0055",
+      "title": "Control charts in healthcare quality improvement. A systematic review on adherence to methodological criteria",
+      "type": "systematic review",
+      "reporter_role": "Koetsier et al.",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "34 studies, 64 charts",
+      "access_limit": "Published-study chart audit, not causal outcome assessment.",
+      "evidence_chain": "S20261226T2200Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S04",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/36603595/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36603595/",
+      "title": "Control Charts Usage for Monitoring Performance in Surgery: A Systematic Review",
+      "type": "systematic review",
+      "reporter_role": "Authors as indexed",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "113 studies; median 1916 monitored patients",
+      "access_limit": "Studies through 2019; no pooled causal effect here.",
+      "evidence_chain": "S20261226T2200Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S05",
+      "key": "doi:10.1371/journal.pone.0113825",
+      "url": "https://doi.org/10.1371/journal.pone.0113825",
+      "title": "Run Charts Revisited: A Simulation Study of Run Chart Rules for Detection of Non-Random Variation in Health Care Processes",
+      "type": "simulation",
+      "reporter_role": "Anhøj and Olesen",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "Simulation of shifts and drifts",
+      "access_limit": "Simulated processes, not real decisions or outcomes.",
+      "evidence_chain": "S20261226T2200Z-C05",
+      "related_ids": [
+        "S20261226T2200Z-S06",
+        "S20261226T2200Z-S07",
+        "S20261226T2200Z-S33"
+      ]
+    },
+    {
+      "id": "S20261226T2200Z-S06",
+      "key": "doi:10.1371/journal.pone.0121349",
+      "url": "https://doi.org/10.1371/journal.pone.0121349",
+      "title": "Diagnostic Value of Run Chart Analysis: Using Likelihood Ratios to Compare Run Chart Rules on Simulated Data Series",
+      "type": "simulation",
+      "reporter_role": "Anhøj",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "2000 simulated series, 24 points",
+      "access_limit": "Simulated 2SD shift; illustrative real chart not independent trial.",
+      "evidence_chain": "S20261226T2200Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S07",
+      "key": "doi:10.1186/s12874-018-0564-0",
+      "url": "https://doi.org/10.1186/s12874-018-0564-0",
+      "title": "Sense and sensibility: on the diagnostic value of control chart rules for detection of shifts in time series data",
+      "type": "simulation",
+      "reporter_role": "Anhøj and colleagues",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Simulated shifts",
+      "access_limit": "Normal modeled 2SD shifts may not resemble real changes.",
+      "evidence_chain": "S20261226T2200Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S08",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC4680165/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4680165/",
+      "title": "Statistical process control and interrupted time series: a golden opportunity for impact evaluation in quality improvement",
+      "type": "methodology",
+      "reporter_role": "Authors as indexed",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Method comparison",
+      "access_limit": "Neither design automatically removes concurrent changes or confounding.",
+      "evidence_chain": "S20261226T2200Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S09",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/15252005/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15252005/",
+      "title": "A randomized controlled trial of league tables and control charts as aids to health service decision-making",
+      "type": "experiment",
+      "reporter_role": "Authors as indexed",
+      "published": 2004,
+      "accessed": "2026-12-26",
+      "scope_read": "57 returned questionnaires; presentation randomized",
+      "access_limit": "Reported hypothetical action, not completed investigations or benefit.",
+      "evidence_chain": "S20261226T2200Z-C09",
+      "related_ids": [
+        "S20261226T2200Z-S10",
+        "S20261226T2200Z-S11",
+        "S20261226T2200Z-S12",
+        "S20261226T2200Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T2200Z-S10",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/27034337/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27034337/",
+      "title": "Considering chance in quality and safety performance measures: an analysis of performance reports by boards in English NHS trusts",
+      "type": "document analysis",
+      "reporter_role": "Authors as indexed",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "30 board papers, 1488 charts",
+      "access_limit": "Document audit, not proof of misinterpretation by boards.",
+      "evidence_chain": "S20261226T2200Z-C10",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S11",
+      "key": "url:https://qualitysafety.bmj.com/content/32/2/100",
+      "url": "https://qualitysafety.bmj.com/content/32/2/100",
+      "title": "Retrospective evaluation of an intervention based on training sessions to increase the use of control charts in hospitals",
+      "type": "observational evaluation",
+      "reporter_role": "Authors as indexed",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Matched-control historical training evaluation",
+      "access_limit": "Nonrandom allocation and unobserved adoption differences.",
+      "evidence_chain": "S20261226T2200Z-C11",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S12",
+      "key": "doi:10.1136/bmjqs-2024-017094",
+      "url": "https://doi.org/10.1136/bmjqs-2024-017094",
+      "title": "Cluster randomised evaluation of a training intervention to increase the use of statistical process control charts for hospitals in England: making data count",
+      "type": "cluster randomized trial",
+      "reporter_role": "Authors as indexed",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "15 hospitals took part in randomized arms",
+      "access_limit": "Possible contamination and broad uncertainty; uptake not outcomes.",
+      "evidence_chain": "S20261226T2200Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S13",
+      "key": "url:https://clinicaltrials.gov/study/NCT04977414",
+      "url": "https://clinicaltrials.gov/study/NCT04977414",
+      "title": "Making Data Count Intervention Evaluation",
+      "type": "trial registration",
+      "reporter_role": "Trial investigators",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Registration of hospital cluster trial",
+      "access_limit": "Protocol not separate result; actual recruitment differed from planned 20 hospitals.",
+      "evidence_chain": "S20261226T2200Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S14",
+      "key": "url:https://bmjleader.bmj.com/content/10/1/21",
+      "url": "https://bmjleader.bmj.com/content/10/1/21",
+      "title": "Using Statistical Process Control through the Making Data Count approach to visualise data in NHS Trusts: a mixed-methods study",
+      "type": "mixed methods",
+      "reporter_role": "Authors as indexed",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "14 executive and nonexecutive interviews, 13 meetings across five trusts",
+      "access_limit": "Selected trusts; one author worked for program; no outcomes tested.",
+      "evidence_chain": "S20261226T2200Z-C14",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S15",
+      "key": "doi:10.1136/bmj.m3840",
+      "url": "https://doi.org/10.1136/bmj.m3840",
+      "title": "Effect of monitoring surgical outcomes using control charts to reduce major adverse events in patients: cluster randomised trial",
+      "type": "cluster randomized trial",
+      "reporter_role": "Duclos et al.",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "40 departments, 155362 patients",
+      "access_limit": "Open-label package: effect cannot be assigned to chart alone; specific surgical setting.",
+      "evidence_chain": "S20261226T2200Z-C15",
+      "related_ids": [
+        "S20261226T2200Z-S16",
+        "S20261226T2200Z-S17"
+      ]
+    },
+    {
+      "id": "S20261226T2200Z-S16",
+      "key": "doi:10.1136/bmjqs-2022-015390",
+      "url": "https://doi.org/10.1136/bmjqs-2022-015390",
+      "title": "Economic analysis of surgical outcome monitoring using control charts: the SHEWHART cluster randomised trial",
+      "type": "secondary trial analysis",
+      "reporter_role": "Authors as indexed",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Same 40 departments and 155362 patients",
+      "access_limit": "Same multicomponent trial; payment-context-specific.",
+      "evidence_chain": "S20261226T2200Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S17",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC9583445/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9583445/",
+      "title": "Early recognition and response to increases in surgical site infections using optimised statistical process control charts—The early 2RIS trial",
+      "type": "trial and evidence review",
+      "reporter_role": "Trial investigators",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Multicentre stepped wedge cluster trial",
+      "access_limit": "This extracted observation concerns the paper's prior evidence summary; no claim about its primary effect without inspecting results.",
+      "evidence_chain": "S20261226T2200Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S18",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC1464080/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1464080/",
+      "title": "A practical method for monitoring general practice mortality in the UK: findings from a pilot study in a health board of Northern Ireland",
+      "type": "pilot",
+      "reporter_role": "Authors as indexed",
+      "published": 2005,
+      "accessed": "2026-12-26",
+      "scope_read": "Two-year primary-care pilot",
+      "access_limit": "Uncontrolled pilot, examples not general effect estimates.",
+      "evidence_chain": "S20261226T2200Z-C18",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S19",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/23365140/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23365140/",
+      "title": "Statistical process control charts for attribute data involving very large sample sizes: a review of problems and solutions",
+      "type": "review",
+      "reporter_role": "Authors as indexed",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Large subgroup count data",
+      "access_limit": "Method review; adjusted charts still require context judgment.",
+      "evidence_chain": "S20261226T2200Z-C19",
+      "related_ids": [
+        "S20261226T2200Z-S20"
+      ]
+    },
+    {
+      "id": "S20261226T2200Z-S20",
+      "key": "doi:10.1080/00224065.1991.11979321",
+      "url": "https://doi.org/10.1080/00224065.1991.11979321",
+      "title": "Some Statistical Process Control Methods for Autocorrelated Data",
+      "type": "methodology",
+      "reporter_role": "Authors as indexed",
+      "published": 1991,
+      "accessed": "2026-12-26",
+      "scope_read": "Autocorrelated observations",
+      "access_limit": "Theoretical and methodological result.",
+      "evidence_chain": "S20261226T2200Z-C20",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S21",
+      "key": "url:https://deming.org/explore/the-funnel-experiment/",
+      "url": "https://deming.org/explore/the-funnel-experiment/",
+      "title": "The Funnel Experiment",
+      "type": "educational material",
+      "reporter_role": "Deming Institute",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Teaching demonstration",
+      "access_limit": "Controlled pedagogic example, not universal policy for changing processes.",
+      "evidence_chain": "S20261226T2200Z-C21",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S22",
+      "key": "url:https://deming.org/impact-of-process-tampering-on-variation-experiment-presented-at-engineering-education-conference/",
+      "url": "https://deming.org/impact-of-process-tampering-on-variation-experiment-presented-at-engineering-education-conference/",
+      "title": "Impact of Process Tampering on Variation (Experiment)",
+      "type": "teaching report",
+      "reporter_role": "Deming Institute contributor",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Student classroom process demonstration",
+      "access_limit": "Educational report, not independent industrial field trial.",
+      "evidence_chain": "S20261226T2200Z-C22",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S23",
+      "key": "doi:10.1590/0103-6513.220816",
+      "url": "https://doi.org/10.1590/0103-6513.220816",
+      "title": "Success factors in the implementation of statistical process control: action research in a chemical plant",
+      "type": "action research",
+      "reporter_role": "Authors as indexed",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Action research in plant",
+      "access_limit": "Single plant action research; continued use not isolated causal effect.",
+      "evidence_chain": "S20261226T2200Z-C23",
+      "related_ids": [
+        "S20261226T2200Z-S24",
+        "S20261226T2200Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T2200Z-S24",
+      "key": "doi:10.1300/j075v11n02_03",
+      "url": "https://doi.org/10.1300/j075v11n02_03",
+      "title": "The Effects of Performance Feedback on the Implementation of a Statistical Process Control (SPC) Program",
+      "type": "behavioral intervention",
+      "reporter_role": "Authors as indexed",
+      "published": 1991,
+      "accessed": "2026-12-26",
+      "scope_read": "Three operators in a small machine shop",
+      "access_limit": "Very small setting; completion distinct from product quality.",
+      "evidence_chain": "S20261226T2200Z-C24",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S25",
+      "key": "url:https://www.mdpi.com/2571-5577/7/2/24",
+      "url": "https://www.mdpi.com/2571-5577/7/2/24",
+      "title": "Industry 4.0 and Smart Systems in Manufacturing: Guidelines for the Implementation of a Smart Statistical Process Control",
+      "type": "interviews and survey",
+      "reporter_role": "Authors as indexed",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Manager interview and specialist questionnaire",
+      "access_limit": "Validation of proposed guidelines, no comparative deployment outcomes.",
+      "evidence_chain": "S20261226T2200Z-C25",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S26",
+      "key": "doi:10.1177/016146812012201407",
+      "url": "https://doi.org/10.1177/016146812012201407",
+      "title": "Developing and Using Indicators for Continuous Improvement",
+      "type": "case study",
+      "reporter_role": "Authors as indexed",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Two education district case studies",
+      "access_limit": "Case descriptions, effectiveness of chosen actions not established.",
+      "evidence_chain": "S20261226T2200Z-C26",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S27",
+      "key": "url:https://scholar.nycu.edu.tw/en/publications/monitoring-the-software-development-process-using-a-short-run-con/",
+      "url": "https://scholar.nycu.edu.tw/en/publications/monitoring-the-software-development-process-using-a-short-run-con/",
+      "title": "Monitoring the software development process using a short-run control chart",
+      "type": "methodology",
+      "reporter_role": "Authors as indexed",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Software development process",
+      "access_limit": "Accessible abstract on proposal; no claimed general efficacy.",
+      "evidence_chain": "S20261226T2200Z-C27",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S28",
+      "key": "url:https://citic.ucr.ac.cr/node/406",
+      "url": "https://citic.ucr.ac.cr/node/406",
+      "title": "Application of Statistical Process Control to Software Defect Metrics: An Industry Experience Report",
+      "type": "case report",
+      "reporter_role": "Authors as indexed",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Software engineering organization",
+      "access_limit": "Single organization report; no experimental comparison.",
+      "evidence_chain": "S20261226T2200Z-C28",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S29",
+      "key": "doi:10.1002/qre.4680030104",
+      "url": "https://doi.org/10.1002/qre.4680030104",
+      "title": "Using statistical control charts for software quality control",
+      "type": "methodology",
+      "reporter_role": "Gardiner and Montgomery",
+      "published": 1987,
+      "accessed": "2026-12-26",
+      "scope_read": "Software defects",
+      "access_limit": "Method proposal, not proof of project quality.",
+      "evidence_chain": "S20261226T2200Z-C29",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S30",
+      "key": "url:https://westgard.com/downloads/papers-downloads/27-westgard-rules-paper/file.html",
+      "url": "https://westgard.com/downloads/papers-downloads/27-westgard-rules-paper/file.html",
+      "title": "A multi-rule Shewhart chart for quality control in clinical chemistry",
+      "type": "methodology",
+      "reporter_role": "Westgard et al.",
+      "published": 1981,
+      "accessed": "2026-12-26",
+      "scope_read": "Laboratory quality control methods",
+      "access_limit": "Method paper and modeled error rates, not quantified field behavior.",
+      "evidence_chain": "S20261226T2200Z-C30",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S31",
+      "key": "doi:10.1208/s12248-019-0354-6",
+      "url": "https://doi.org/10.1208/s12248-019-0354-6",
+      "title": "Quality Controls in Ligand Binding Assays: Recommendations and Best Practices for Preparation, Qualification, Maintenance of Lot to Lot Consistency, and Prevention of Assay Drift",
+      "type": "guidance",
+      "reporter_role": "Authors as indexed",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Laboratory assay quality recommendations",
+      "access_limit": "Guidance, not comparative field evaluation.",
+      "evidence_chain": "S20261226T2200Z-C31",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S32",
+      "key": "url:https://www.england.nhs.uk/statistical-process-control-multiple-chart-tool/",
+      "url": "https://www.england.nhs.uk/statistical-process-control-multiple-chart-tool/",
+      "title": "Statistical process control – multiple chart tool",
+      "type": "software documentation",
+      "reporter_role": "NHS England",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Spreadsheet dashboard tool",
+      "access_limit": "Documentation, no test of suitability for other processes.",
+      "evidence_chain": "S20261226T2200Z-C32",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S33",
+      "key": "url:https://anhoej.github.io/qicharts2/",
+      "url": "https://anhoej.github.io/qicharts2/",
+      "title": "Quality Improvement Charts: qicharts2",
+      "type": "software documentation",
+      "reporter_role": "Jacob Anhøj",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "R package",
+      "access_limit": "Software documentation; underlying rule evidence separate; not executed.",
+      "evidence_chain": "S20261226T2200Z-C33",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S34",
+      "key": "url:https://aus-doh-safety-and-quality.github.io/controlcharts/",
+      "url": "https://aus-doh-safety-and-quality.github.io/controlcharts/",
+      "title": "Interactive Plotting for Funnel Plots and Statistical Process Control Charts",
+      "type": "software documentation",
+      "reporter_role": "Australian Commission on Safety and Quality in Health Care",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "R/JavaScript tool",
+      "access_limit": "Documentation only; no empirical effect on decisions.",
+      "evidence_chain": "S20261226T2200Z-C34",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S35",
+      "key": "url:https://github.com/suanto/pycontrolcharts",
+      "url": "https://github.com/suanto/pycontrolcharts",
+      "title": "pycontrolcharts",
+      "type": "software documentation",
+      "reporter_role": "suanto",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Python package documentation",
+      "access_limit": "Repository description only; untested.",
+      "evidence_chain": "S20261226T2200Z-C35",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S36",
+      "key": "url:https://www.reddit.com/r/statistics/comments/taa24s",
+      "url": "https://www.reddit.com/r/statistics/comments/taa24s",
+      "title": "Control chart question",
+      "type": "forum",
+      "reporter_role": "Public forum contributors",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Question and peer replies",
+      "access_limit": "Unverified anonymous question, not evidence of prevalence or correctness.",
+      "evidence_chain": "S20261226T2200Z-C36",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T2200Z-S37",
+      "key": "url:https://www.england.nhs.uk/long-read/the-insightful-provider-board/",
+      "url": "https://www.england.nhs.uk/long-read/the-insightful-provider-board/",
+      "title": "The insightful provider board",
+      "type": "guidance",
+      "reporter_role": "NHS England",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Governance guidance",
+      "access_limit": "Institutional guidance; adoption and outcomes assessed separately.",
+      "evidence_chain": "S20261226T2200Z-C37",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T2200Z-O01",
+      "source_id": "S20261226T2200Z-S01",
+      "locator": "Methods and practical cases",
+      "evidence_kind": "methodology",
+      "observation": "Repeated measures naturally fluctuate; time-series control charts distinguish baseline variability from signals that justify inquiry.",
+      "interpretation": "Ongoing monitoring and conventional aggregation answer different timing questions.",
+      "limits": "Methods examples; signal is not proof of cause.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "monitor process"
+      ],
+      "methods": [
+        "SPC",
+        "time series"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O02",
+      "source_id": "S20261226T2200Z-S02",
+      "locator": "57 empirical publications from 311 screened; 97 variables",
+      "evidence_kind": "systematic review",
+      "observation": "Multiple organizational levels and patient-led applications; adaptation included risk adjustment and stratification. The review found no guarantee that sharing charts leads to improvement.",
+      "interpretation": "Representation is not itself intervention.",
+      "limits": "Most included studies not designed to isolate SPC effectiveness.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "evaluate method"
+      ],
+      "methods": [
+        "SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "mixed evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O03",
+      "source_id": "S20261226T2200Z-S03",
+      "locator": "34 studies, 64 charts",
+      "evidence_kind": "systematic review",
+      "observation": "48.4% did not adhere to the recommended data-point criterion, 43.7% to skewness transformation, 40% of phase comparisons lacked stable first phase.",
+      "interpretation": "Routine use does not establish correct interpretation.",
+      "limits": "Published-study chart audit, not causal outcome assessment.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "evaluate analysis"
+      ],
+      "methods": [
+        "chart audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "implementation gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O04",
+      "source_id": "S20261226T2200Z-S04",
+      "locator": "113 studies; median 1916 monitored patients",
+      "evidence_kind": "systematic review",
+      "observation": "57.5% concentrated on methods, 24.8% retrospective assessment, 17.7% prospective improvement; only three assessed outcome impact.",
+      "interpretation": "Detecting signals and testing consequences are different research activities.",
+      "limits": "Studies through 2019; no pooled causal effect here.",
+      "context": [
+        "Performance research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "evaluate implementation"
+      ],
+      "methods": [
+        "SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "evidence gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O05",
+      "source_id": "S20261226T2200Z-S05",
+      "locator": "Simulation of shifts and drifts",
+      "evidence_kind": "simulation",
+      "observation": "Shift/crossing rules maintained roughly 5% false signals across chart lengths; trend rule performed poorly for its intended linear drift detection.",
+      "interpretation": "A familiar rule might be less useful than its name suggests.",
+      "limits": "Simulated processes, not real decisions or outcomes.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation"
+      ],
+      "activities": [
+        "choose detection rule"
+      ],
+      "methods": [
+        "run charts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O06",
+      "source_id": "S20261226T2200Z-S06",
+      "locator": "2000 simulated series, 24 points",
+      "evidence_kind": "simulation",
+      "observation": "Compared three rule sets; Perla rules had low positive likelihood ratios; an actual historical chart illustrated unpersistent signals.",
+      "interpretation": "Detection reliability depends on chosen rules and follow-up horizon.",
+      "limits": "Simulated 2SD shift; illustrative real chart not independent trial.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation"
+      ],
+      "activities": [
+        "evaluate detection"
+      ],
+      "methods": [
+        "rule comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "false alarms"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O07",
+      "source_id": "S20261226T2200Z-S07",
+      "locator": "Simulated shifts",
+      "evidence_kind": "simulation",
+      "observation": "More rules and longer series increase false positives; changing tentative baseline limits can make signals appear and disappear.",
+      "interpretation": "A rule violation is provisional during baseline learning.",
+      "limits": "Normal modeled 2SD shifts may not resemble real changes.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "simulation"
+      ],
+      "activities": [
+        "select detection rule"
+      ],
+      "methods": [
+        "control charts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O08",
+      "source_id": "S20261226T2200Z-S08",
+      "locator": "Method comparison",
+      "evidence_kind": "methodology",
+      "observation": "SPC supplies quick updated signals; interrupted time series additionally estimates change against modeled prior trends and needs autocorrelation adjustment.",
+      "interpretation": "Operational cue and causal effect estimate are distinct.",
+      "limits": "Neither design automatically removes concurrent changes or confounding.",
+      "context": [
+        "Evaluation research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "evaluate intervention"
+      ],
+      "methods": [
+        "SPC",
+        "interrupted time series"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O09",
+      "source_id": "S20261226T2200Z-S09",
+      "locator": "57 returned questionnaires; presentation randomized",
+      "evidence_kind": "experiment",
+      "observation": "Participants proposed investigating more providers with ranked tables than control charts in three cases: 3.3 vs 1.8%, 15.9 vs 6.7%, 5.9 vs 0.7%.",
+      "interpretation": "How variation is represented changes chosen research targets.",
+      "limits": "Reported hypothetical action, not completed investigations or benefit.",
+      "context": [
+        "Healthcare management"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "experiment"
+      ],
+      "activities": [
+        "prioritize inquiry"
+      ],
+      "methods": [
+        "chart framing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "decision impact"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O10",
+      "source_id": "S20261226T2200Z-S10",
+      "locator": "30 board papers, 1488 charts",
+      "evidence_kind": "document analysis",
+      "observation": "Only 6 of 72 control charts in audit specified how control limits were set.",
+      "interpretation": "Missing method metadata can prevent scrutiny of signals.",
+      "limits": "Document audit, not proof of misinterpretation by boards.",
+      "context": [
+        "Health management"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "document analysis"
+      ],
+      "activities": [
+        "document analysis"
+      ],
+      "methods": [
+        "reporting audit"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "implementation gap"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O11",
+      "source_id": "S20261226T2200Z-S11",
+      "locator": "Matched-control historical training evaluation",
+      "evidence_kind": "observational evaluation",
+      "observation": "Post-training chart use was ninefold higher than comparator in retrospective evaluation.",
+      "interpretation": "Organizational training may facilitate a method.",
+      "limits": "Nonrandom allocation and unobserved adoption differences.",
+      "context": [
+        "Hospital governance"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "observational evaluation"
+      ],
+      "activities": [
+        "learn method"
+      ],
+      "methods": [
+        "training",
+        "chart uptake"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O12",
+      "source_id": "S20261226T2200Z-S12",
+      "locator": "15 hospitals took part in randomized arms",
+      "evidence_kind": "cluster randomized trial",
+      "observation": "Postrandomization difference in SPC chart use 9 percentage points, 95% CI -34 to 52, not significant.",
+      "interpretation": "The retrospective training association did not establish incremental causal benefit.",
+      "limits": "Possible contamination and broad uncertainty; uptake not outcomes.",
+      "context": [
+        "Hospital governance"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "cluster randomized trial"
+      ],
+      "activities": [
+        "evaluate method training"
+      ],
+      "methods": [
+        "training",
+        "chart uptake"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O13",
+      "source_id": "S20261226T2200Z-S13",
+      "locator": "Registration of hospital cluster trial",
+      "evidence_kind": "trial registration",
+      "observation": "Registered primary outcome was change in fraction of charts using SPC from baseline to five months.",
+      "interpretation": "The registered target was method use, not quality outcomes.",
+      "limits": "Protocol not separate result; actual recruitment differed from planned 20 hospitals.",
+      "context": [
+        "Hospital governance"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "trial registration"
+      ],
+      "activities": [
+        "plan evaluation"
+      ],
+      "methods": [
+        "preregistration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "scope"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O14",
+      "source_id": "S20261226T2200Z-S14",
+      "locator": "14 executive and nonexecutive interviews, 13 meetings across five trusts",
+      "evidence_kind": "mixed methods",
+      "observation": "71 of 99 performance statements were supported by relevant SPC chart; directors valued monitoring and investigation; researchers caution managers want to demonstrate improvement.",
+      "interpretation": "Evidence routines include interpretation, training and organizational incentives.",
+      "limits": "Selected trusts; one author worked for program; no outcomes tested.",
+      "context": [
+        "Hospital governance"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "mixed methods"
+      ],
+      "activities": [
+        "interpret data"
+      ],
+      "methods": [
+        "interviews",
+        "observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive and cultural barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O15",
+      "source_id": "S20261226T2200Z-S15",
+      "locator": "40 departments, 155362 patients",
+      "evidence_kind": "cluster randomized trial",
+      "observation": "Multicomponent monitoring, local champions and feedback reduced composite adverse event risk by 0.9 percentage points (95% CI 0.4 to 1.4) relative to controls.",
+      "interpretation": "Organized feedback and investigation can improve outcomes, not merely chart counts.",
+      "limits": "Open-label package: effect cannot be assigned to chart alone; specific surgical setting.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "cluster randomized trial"
+      ],
+      "activities": [
+        "evaluate implementation"
+      ],
+      "methods": [
+        "SPC",
+        "feedback",
+        "DID"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O16",
+      "source_id": "S20261226T2200Z-S16",
+      "locator": "Same 40 departments and 155362 patients",
+      "evidence_kind": "secondary trial analysis",
+      "observation": "Bed-days per patient decreased by 3.3% relative to controls (95% CI 2.1 to 4.6).",
+      "interpretation": "Additional consequences can be measured in same study, not independent confirmations.",
+      "limits": "Same multicomponent trial; payment-context-specific.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "secondary trial analysis"
+      ],
+      "activities": [
+        "evaluate outcomes"
+      ],
+      "methods": [
+        "economic evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O17",
+      "source_id": "S20261226T2200Z-S17",
+      "locator": "Multicentre stepped wedge cluster trial",
+      "evidence_kind": "trial and evidence review",
+      "observation": "Review within paper identifies only two prior randomized analyses of feedback on infection or surgical outcomes, with one nonsignificant UK comparison and one positive French trial.",
+      "interpretation": "Evidence for process monitoring should distinguish prospective outcome comparisons from detection experiments.",
+      "limits": "This extracted observation concerns the paper's prior evidence summary; no claim about its primary effect without inspecting results.",
+      "context": [
+        "Quality improvement"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "trial and evidence review"
+      ],
+      "activities": [
+        "review outcomes"
+      ],
+      "methods": [
+        "stepped wedge",
+        "SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "mixed evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O18",
+      "source_id": "S20261226T2200Z-S18",
+      "locator": "Two-year primary-care pilot",
+      "evidence_kind": "pilot",
+      "observation": "Investigation of high signals checked data, case mix, structures, processes and individuals in order; examples included nursing-home composition and deprivation not captured by adjustment.",
+      "interpretation": "An unusual measure may prompt investigation of measurement and context rather than blame.",
+      "limits": "Uncontrolled pilot, examples not general effect estimates.",
+      "context": [
+        "Primary care research"
+      ],
+      "regions": [
+        "Northern Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "pilot"
+      ],
+      "activities": [
+        "investigate signal"
+      ],
+      "methods": [
+        "hypothesis testing",
+        "SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O19",
+      "source_id": "S20261226T2200Z-S19",
+      "locator": "Large subgroup count data",
+      "evidence_kind": "review",
+      "observation": "Traditional attribute charts can make most points appear outside narrow limits when within-subgroup model misses between-subgroup variation.",
+      "interpretation": "Increasing sample size can worsen practical alert interpretation.",
+      "limits": "Method review; adjusted charts still require context judgment.",
+      "context": [
+        "Statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "review"
+      ],
+      "activities": [
+        "choose chart"
+      ],
+      "methods": [
+        "overdispersion",
+        "Laney chart"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O20",
+      "source_id": "S20261226T2200Z-S20",
+      "locator": "Autocorrelated observations",
+      "evidence_kind": "methodology",
+      "observation": "Conventional independent-data charts can produce substantially more false alarms; discusses adapted methods.",
+      "interpretation": "Sequential dependency is a substantive assumption in flagging research targets.",
+      "limits": "Theoretical and methodological result.",
+      "context": [
+        "Industrial statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "validate model"
+      ],
+      "methods": [
+        "autocorrelation",
+        "EWMA"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O21",
+      "source_id": "S20261226T2200Z-S21",
+      "locator": "Teaching demonstration",
+      "evidence_kind": "educational material",
+      "observation": "Adjusting a stable process based on each deviation can produce greater variation than leaving it unchanged.",
+      "interpretation": "Restraint can be an investigatively informed decision.",
+      "limits": "Controlled pedagogic example, not universal policy for changing processes.",
+      "context": [
+        "Quality management"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "educational material"
+      ],
+      "activities": [
+        "learn variation"
+      ],
+      "methods": [
+        "demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O22",
+      "source_id": "S20261226T2200Z-S22",
+      "locator": "Student classroom process demonstration",
+      "evidence_kind": "teaching report",
+      "observation": "Reports replication of overadjustment effect and identifiable procedural slip retained in chart as a learning example.",
+      "interpretation": "Keeping an anomalous observation can aid investigation rather than deleting it.",
+      "limits": "Educational report, not independent industrial field trial.",
+      "context": [
+        "Engineering education"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "teaching report"
+      ],
+      "activities": [
+        "train researchers"
+      ],
+      "methods": [
+        "process demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "learning"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O23",
+      "source_id": "S20261226T2200Z-S23",
+      "locator": "Action research in plant",
+      "evidence_kind": "action research",
+      "observation": "Workers and production teams asked for confidence in measurement, clear procedures, training and discussion of previous failed initiatives; charts accepted with indication of continuing use.",
+      "interpretation": "Operational investigation depends on social implementation and trust, not just charts.",
+      "limits": "Single plant action research; continued use not isolated causal effect.",
+      "context": [
+        "Industrial process improvement"
+      ],
+      "regions": [
+        "Brazil"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "action research"
+      ],
+      "activities": [
+        "implement monitoring"
+      ],
+      "methods": [
+        "participatory implementation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "barrier",
+        "workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O24",
+      "source_id": "S20261226T2200Z-S24",
+      "locator": "Three operators in a small machine shop",
+      "evidence_kind": "behavioral intervention",
+      "observation": "Initially low completion of data collection and recording improved after face-to-face foreman feedback was introduced.",
+      "interpretation": "Work routines and feedback affect whether monitoring data exist at all.",
+      "limits": "Very small setting; completion distinct from product quality.",
+      "context": [
+        "Industrial process improvement"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "behavioral intervention"
+      ],
+      "activities": [
+        "collect monitoring data"
+      ],
+      "methods": [
+        "feedback",
+        "baseline"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "adoption"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O25",
+      "source_id": "S20261226T2200Z-S25",
+      "locator": "Manager interview and specialist questionnaire",
+      "evidence_kind": "interviews and survey",
+      "observation": "Discusses whether operators or automated diagnosis systems interpret SPC results and select actions.",
+      "interpretation": "Automation shifts inquiry responsibilities rather than removing interpretive work.",
+      "limits": "Validation of proposed guidelines, no comparative deployment outcomes.",
+      "context": [
+        "Industrial research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "interviews and survey"
+      ],
+      "activities": [
+        "design monitoring"
+      ],
+      "methods": [
+        "smart SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "changing roles"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O26",
+      "source_id": "S20261226T2200Z-S26",
+      "locator": "Two education district case studies",
+      "evidence_kind": "case study",
+      "observation": "Used outlier visualization across schools and multiple-measure subgroup indicators; central office leaders interpreted and used results, and authors call for follow-up against alternative actions.",
+      "interpretation": "Indicators need intended users and feasible next inquiries, not just rankings.",
+      "limits": "Case descriptions, effectiveness of chosen actions not established.",
+      "context": [
+        "Education research"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "case study"
+      ],
+      "activities": [
+        "formulate inquiry"
+      ],
+      "methods": [
+        "SPC",
+        "subgroup indicators"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "research practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O27",
+      "source_id": "S20261226T2200Z-S27",
+      "locator": "Software development process",
+      "evidence_kind": "methodology",
+      "observation": "Conventional charts require substantial homogeneous data, often lacking early in software development; proposes short-run Q charts.",
+      "interpretation": "Transfer of manufacturing methods may require changed assumptions.",
+      "limits": "Accessible abstract on proposal; no claimed general efficacy.",
+      "context": [
+        "Software engineering"
+      ],
+      "regions": [
+        "Taiwan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "monitor process"
+      ],
+      "methods": [
+        "short-run SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O28",
+      "source_id": "S20261226T2200Z-S28",
+      "locator": "Software engineering organization",
+      "evidence_kind": "case report",
+      "observation": "Reports process-specific selection and theoretical assumptions of defect charts and resulting analysis.",
+      "interpretation": "Software-specific heterogeneity makes chart design an investigative task.",
+      "limits": "Single organization report; no experimental comparison.",
+      "context": [
+        "Software engineering"
+      ],
+      "regions": [
+        "Costa Rica"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "case report"
+      ],
+      "activities": [
+        "evaluate process"
+      ],
+      "methods": [
+        "SPC",
+        "software metrics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "adaptation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O29",
+      "source_id": "S20261226T2200Z-S29",
+      "locator": "Software defects",
+      "evidence_kind": "methodology",
+      "observation": "Models observed defect data as a sample from the unknown state of entire project.",
+      "interpretation": "Observed defects are not all defects; monitoring relies on detection process.",
+      "limits": "Method proposal, not proof of project quality.",
+      "context": [
+        "Software engineering"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "monitor software"
+      ],
+      "methods": [
+        "control charts"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "epistemic limit"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O30",
+      "source_id": "S20261226T2200Z-S30",
+      "locator": "Laboratory quality control methods",
+      "evidence_kind": "methodology",
+      "observation": "Discusses growing false rejection rates with more measurements under a simplistic rule and repeated runs without investigating cause.",
+      "interpretation": "Frequent alarms can condition users to dismiss valid alarms.",
+      "limits": "Method paper and modeled error rates, not quantified field behavior.",
+      "context": [
+        "Laboratory research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "validate measurement"
+      ],
+      "methods": [
+        "multirule SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alarm fatigue"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O31",
+      "source_id": "S20261226T2200Z-S31",
+      "locator": "Laboratory assay quality recommendations",
+      "evidence_kind": "guidance",
+      "observation": "Distinguishes statistical control from ability to meet specifications and cautions supplementary rules increase false alarms.",
+      "interpretation": "A stable measurement process can still be inadequate for intended scientific use.",
+      "limits": "Guidance, not comparative field evaluation.",
+      "context": [
+        "Laboratory research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "guidance"
+      ],
+      "activities": [
+        "verify measurement"
+      ],
+      "methods": [
+        "SPC",
+        "assay drift"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O32",
+      "source_id": "S20261226T2200Z-S32",
+      "locator": "Spreadsheet dashboard tool",
+      "evidence_kind": "software documentation",
+      "observation": "Plots up to 25 charts with common date format, provides summary variation and assurance indicators.",
+      "interpretation": "Existing low-friction tools support team monitoring.",
+      "limits": "Documentation, no test of suitability for other processes.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "visualize data"
+      ],
+      "methods": [
+        "SPC dashboard"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O33",
+      "source_id": "S20261226T2200Z-S33",
+      "locator": "R package",
+      "evidence_kind": "software documentation",
+      "observation": "Offers run, Shewhart and Pareto charts with documented selection of rules and experimental Bernoulli CUSUM.",
+      "interpretation": "Mature open analysis tools already exist for several chart types.",
+      "limits": "Software documentation; underlying rule evidence separate; not executed.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "analyze data"
+      ],
+      "methods": [
+        "R",
+        "SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O34",
+      "source_id": "S20261226T2200Z-S34",
+      "locator": "R/JavaScript tool",
+      "evidence_kind": "software documentation",
+      "observation": "Provides interactive control charts and calculated limits as outputs.",
+      "interpretation": "Existing tools bridge machine-readable metrics and visual inspection.",
+      "limits": "Documentation only; no empirical effect on decisions.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "visualize data"
+      ],
+      "methods": [
+        "interactive SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O35",
+      "source_id": "S20261226T2200Z-S35",
+      "locator": "Python package documentation",
+      "evidence_kind": "software documentation",
+      "observation": "Supports applying run tests against precomputed baselines, phase/specification metadata and JSON output.",
+      "interpretation": "Reproducible phase and limit representations already exist.",
+      "limits": "Repository description only; untested.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "document model"
+      ],
+      "methods": [
+        "Python",
+        "SPC"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T2200Z-O36",
+      "source_id": "S20261226T2200Z-S36",
+      "locator": "Question and peer replies",
+      "evidence_kind": "forum",
+      "observation": "Asker was unsure whether latest data should continually redefine mean and SD; replies distinguish baseline limits from subsequent monitoring and investigating out-of-control points.",
+      "interpretation": "Analysts can need conceptual guidance even with easy chart generation.",
+      "limits": "Unverified anonymous question, not evidence of prevalence or correctness.",
+      "context": [
+        "Applied statistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum"
+      ],
+      "activities": [
+        "learn method"
+      ],
+      "methods": [
+        "baseline design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T2200Z-O37",
+      "source_id": "S20261226T2200Z-S37",
+      "locator": "Governance guidance",
+      "evidence_kind": "guidance",
+      "observation": "Encourages replacing simple traffic-light reporting with time-based SPC and explanatory narratives.",
+      "interpretation": "Monitoring should support inquiry rather than reduce it to red/green classification.",
+      "limits": "Institutional guidance; adoption and outcomes assessed separately.",
+      "context": [
+        "Hospital governance"
+      ],
+      "regions": [
+        "England"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "guidance"
+      ],
+      "activities": [
+        "prioritize inquiry"
+      ],
+      "methods": [
+        "performance reports"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Select a separate phenomenon after checking coverage, potentially how investigators choose which apparent inconsistencies deserve explanation rather than assuming signal detection is generalizable."
+}
