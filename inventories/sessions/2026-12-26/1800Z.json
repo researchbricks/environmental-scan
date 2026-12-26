@@ -1,0 +1,1705 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1800Z",
+  "scheduled_for": "2026-12-26T18:00:00Z",
+  "recorded_at": "2026-12-26T18:04:50.169Z",
+  "note_path": "rounds/ongoing/2026-12-26/1800Z.md",
+  "status": "evidence",
+  "question": "When researchers reconstruct an argument as a map or graph, what becomes available for inquiry that differs from a text summary, a concept map, a direct quotation, a causal graph, or a record of debate? How do representing an inference, identifying actual argumentative moves, evaluating validity or evidence, learning to reason, and generating new research questions differ?",
+  "queries": [
+    "argument mapping research methods scholarly argument analysis argument maps empirical evaluation critical thinking evidence limitations",
+    "argument mapping qualitative research informal argument diagram mapping policy discourse evidence Toulmin application study",
+    "argument mapping software researchers evidence argument maps Kialo Rationale Argdown limitations usability research",
+    "argument mining manual annotation agreement claims premises argumentation schemes scientific papers corpus research",
+    "argument mapping empirical study critical thinking van Gelder Harrell 2008 argument diagrams philosophy randomized controlled trial Kaeppel",
+    "argument mapping research tools scientific evidence argumentation maps research collaboration evidence ontology nanopublications argument structure",
+    "argument mapping scientific arguments research Toulmin evidence warrant scientific argumentation interrater coding limitations Osborne Erduran Simon",
+    "argument mapping qualitative research debate mapping Compendium IBIS researchers issue based information system study design rationale",
+    "argument mapping deliberation scientific reasoning research evidence mapping researchmaps Silva limitations experiment verification",
+    "argument mapping critical thinking systematic review 102 empirical studies full authors DOI",
+    "argument mapping critical thinking argument visualization randomized trial learning LLM 2026 study",
+    "argument mining claims evidence scientific papers annotation corpus scientific argumentation PICO SciFact claims evidence support limitations",
+    "\"ResearchMaps.org for integrating and planning research\" Silva DOI maps scoring",
+    "\"Improving analytical reasoning and argument understanding\" doi authors visualization seminar",
+    "\"An examination of the effects of argument mapping\" DOI Dwyer memory comprehension",
+    "\"effects of argument mapping-infused critical thinking instruction\" doi reflective judgement Dwyer",
+    "argument mapping scientific discourse argument mining annotation Kirschner 2015 argumentative relations research articles corpus",
+    "argument mining for organizational research computer aided analysis organizational talk 2026 authors sample",
+    "argument mining argument maps tools AIFdb OVA argument web annotate real-time argument mapping",
+    "\"Identifying critical thinking skills used by experts versus novices\" argument maps author DOI",
+    "argument mapping GitHub argdown user issue layout argument map readability source links",
+    "argument visualization argument mapping \"Show me your opinion\" perceptual cues experiment van Amelsvoort Maes",
+    "scientific argumentation mining Kirschner Linking the Thoughts ACL anthology annotation agreement",
+    "\"argument mapping\" \"Some Benefits\" Rathkopf reductio equivocation argument map PDF"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory and scope",
+      "reason": "Question/title scan for argument diagramming, maps, mining, schemes and Toulmin model found no exact match; nearby discourse, evidence, causal reasoning and graph-related sessions are not assumed absent. This session distinguishes inference representation from other maps."
+    },
+    {
+      "candidate": "Evidence",
+      "reason": "Two reviews, experimental, quasi-experimental, qualitative and corpus annotation studies compared with primary tool documents and user GitHub discussions. Related same-author educational publications and same-tool documentation grouped conservatively. Some full articles unavailable, limits documented. No external conversation, raw participant data or political persuasion activity."
+    },
+    {
+      "candidate": "Boundaries",
+      "reason": "Software documentation was inspected, not executed. No inference of actual current deployment success. Human disagreement, model benchmark scores and valid inference kept separate. Exact registry and fuzzy-title check yielded no duplicate."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1800Z-S01",
+      "key": "doi:10.1007/s10503-023-09626-5",
+      "url": "https://doi.org/10.1007/s10503-023-09626-5",
+      "title": "Some Benefits and Limitations of Modern Argument Map Representation",
+      "type": "peer-reviewed conceptual article",
+      "reporter_role": "Charles Rathkopf",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Conceptual article on representational properties and difficult argument types",
+      "access_limit": "Conceptual analysis and examples, not comparative user experiment; publisher direct open failed but author PDF and abstract accessible.",
+      "evidence_chain": "S20261226T1800Z-C01",
+      "related_ids": [
+        "S20261226T1800Z-S12",
+        "S20261226T1800Z-S14",
+        "S20261226T1800Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S02",
+      "key": "doi:10.1111/hequ.70063",
+      "url": "https://doi.org/10.1111/hequ.70063",
+      "title": "Argument Mapping in Higher Education: A Systematic Review",
+      "type": "systematic review",
+      "reporter_role": "John C. Nesbit; Qing Liu",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "124 coded studies, 102 empirical postsecondary studies",
+      "access_limit": "Review abstract, references and manuscript excerpts; heterogeneity and not pooled treatment effect here; spreadsheet available by request only.",
+      "evidence_chain": "S20261226T1800Z-C02",
+      "related_ids": [
+        "S20261226T1800Z-S03",
+        "S20261226T1800Z-S04",
+        "S20261226T1800Z-S06",
+        "S20261226T1800Z-S07",
+        "S20261226T1800Z-S08",
+        "S20261226T1800Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S03",
+      "key": "doi:10.3389/feduc.2025.1672105",
+      "url": "https://doi.org/10.3389/feduc.2025.1672105",
+      "title": "Charting the field: a review of argument visualization research for writing, learning, and reasoning",
+      "type": "scoping review",
+      "reporter_role": "Daniel Chang; Michael Pin-Chuan Lin; Gwo-Jen Hwang",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Scoping review of higher education visualization tools",
+      "access_limit": "Scoping synthesis, not comparative effectiveness estimate; studies report heterogeneous measurements.",
+      "evidence_chain": "S20261226T1800Z-C03",
+      "related_ids": [
+        "S20261226T1800Z-S02",
+        "S20261226T1800Z-S11"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S04",
+      "key": "doi:10.1080/07294360.2010.502559",
+      "url": "https://doi.org/10.1080/07294360.2010.502559",
+      "title": "Argument diagramming and critical thinking in introductory philosophy",
+      "type": "quasi-experiment",
+      "reporter_role": "Maralee Harrell",
+      "published": 2011,
+      "accessed": "2026-12-26",
+      "scope_read": "Naturalistic quasi-experiment, 269 introductory philosophy students across two studies",
+      "access_limit": "Nonrandom course context and argument analysis tasks; same cohort as other Harrell reports possible.",
+      "evidence_chain": "S20261226T1800Z-C04",
+      "related_ids": [
+        "S20261226T1800Z-S05",
+        "S20261226T1800Z-S06"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S05",
+      "key": "url:https://thinkeranalytix.org/wp-content/uploads/2018/09/harrellinquiry2012.pdf",
+      "url": "https://thinkeranalytix.org/wp-content/uploads/2018/09/HarrellInquiry2012.pdf",
+      "title": "Assessing the Efficacy of Argument Diagramming to Teach Critical Thinking Skills in Introduction to Philosophy",
+      "type": "research article",
+      "reporter_role": "Maralee Harrell",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Two semesters at Carnegie Mellon, four and five lectures respectively",
+      "access_limit": "Likely re-reporting overlapping study as 2011; cannot count independently; course outcomes not actual research quality.",
+      "evidence_chain": "S20261226T1800Z-C04",
+      "related_ids": [
+        "S20261226T1800Z-S04"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S06",
+      "key": "doi:10.1038/s41539-018-0038-5",
+      "url": "https://doi.org/10.1038/s41539-018-0038-5",
+      "title": "Improving analytical reasoning and argument understanding: a quasi-experimental field study of argument visualization",
+      "type": "quasi-experiment",
+      "reporter_role": "Simon Cullen; Judith Fan; Eva van der Brugge; Adam Elga",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "105 seminar students and 56 controls, Princeton, seven 12-week seminars",
+      "access_limit": "Nonrandom enrollment; control did not receive equivalent nonvisual argument instruction, so mapping-specific effect cannot be isolated.",
+      "evidence_chain": "S20261226T1800Z-C06",
+      "related_ids": [
+        "S20261226T1800Z-S04",
+        "S20261226T1800Z-S08",
+        "S20261226T1800Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S07",
+      "key": "doi:10.1016/j.tsc.2012.12.002",
+      "url": "https://doi.org/10.1016/j.tsc.2012.12.002",
+      "title": "An examination of the effects of argument mapping on students’ memory and comprehension performance",
+      "type": "peer-reviewed experiment",
+      "reporter_role": "Christopher Dwyer; Michael Hogan; Ian Stewart",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Three experiments comparing reading and creating maps, outlines, summaries and text",
+      "access_limit": "Specific learning materials and outcomes; related earlier Dwyer study, partly replication.",
+      "evidence_chain": "S20261226T1800Z-C07",
+      "related_ids": [
+        "S20261226T1800Z-S09",
+        "S20261226T1800Z-S08",
+        "S20261226T1800Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S08",
+      "key": "doi:10.1016/j.tsc.2014.12.002",
+      "url": "https://doi.org/10.1016/j.tsc.2014.12.002",
+      "title": "The effects of argument mapping-infused critical thinking instruction on reflective judgement performance",
+      "type": "randomized experiment",
+      "reporter_role": "Christopher Dwyer; Michael Hogan; Ian Stewart",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "81 undergraduates randomized to mapping, outline and no-training groups; six weeks and six-month follow-up",
+      "access_limit": "Small subgroup cells, baseline disposition moderation and different outcome instrument; not general failure of argument mapping.",
+      "evidence_chain": "S20261226T1800Z-C08",
+      "related_ids": [
+        "S20261226T1800Z-S07",
+        "S20261226T1800Z-S09",
+        "S20261226T1800Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S09",
+      "key": "url:https://www.sciencedirect.com/science/article/pii/s1871187109000224",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1871187109000224",
+      "title": "The evaluation of argument mapping as a learning tool: Comparing the effects of map reading versus text reading on comprehension and recall of arguments",
+      "type": "peer-reviewed experiment",
+      "reporter_role": "Christopher Dwyer; Michael Hogan; Ian Stewart",
+      "published": 2010,
+      "accessed": "2026-12-26",
+      "scope_read": "400 undergraduate volunteers, text vs color or monochrome maps of two argument sizes",
+      "access_limit": "Fixed argument and duration; later experiments elaborate related design.",
+      "evidence_chain": "S20261226T1800Z-C07",
+      "related_ids": [
+        "S20261226T1800Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S10",
+      "key": "url:https://research.universityofgalway.ie/en/publications/the-promotion-of-critical-thinking-skills-through-argument-mappin-6/",
+      "url": "https://research.universityofgalway.ie/en/publications/the-promotion-of-critical-thinking-skills-through-argument-mappin-6/",
+      "title": "The promotion of critical thinking skills through argument mapping",
+      "type": "research book chapter",
+      "reporter_role": "Christopher Dwyer and colleagues",
+      "published": 2011,
+      "accessed": "2026-12-26",
+      "scope_read": "Controlled trial of map training versus hierarchical summary and control",
+      "access_limit": "Repository abstract; not evidence of equivalence or effect outside particular setting.",
+      "evidence_chain": "S20261226T1800Z-C10",
+      "related_ids": [
+        "S20261226T1800Z-S07",
+        "S20261226T1800Z-S08"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S11",
+      "key": "url:https://kmel-journal.org/ojs/index.php/online-publication/article/view/507",
+      "url": "https://kmel-journal.org/ojs/index.php/online-publication/article/view/507",
+      "title": "Identifying critical thinking skills used by experts versus novices to construct argument maps in a computer-aided mapping tool",
+      "type": "qualitative study",
+      "reporter_role": "Allan Jeong; Hae Young Kim",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "4 expert and 5 novice map makers; video, think-aloud and retrospective interviews",
+      "access_limit": "Very small purposive qualitative sample; sequence association does not establish causal mechanism or universal skill taxonomy.",
+      "evidence_chain": "S20261226T1800Z-C11",
+      "related_ids": [
+        "S20261226T1800Z-S03",
+        "S20261226T1800Z-S04"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S12",
+      "key": "doi:10.1007/s11251-016-9378-9",
+      "url": "https://doi.org/10.1007/s11251-016-9378-9",
+      "title": "Show me your opinion. Perceptual cues in creating and reading argument diagrams",
+      "type": "peer-reviewed study",
+      "reporter_role": "Marije van Amelsvoort; Alfons Maes",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Two studies on diagram creation and interpretation of argumentative position",
+      "access_limit": "Specific for/against diagrams, stance recognition not validity or argument quality; no general rule that layout is neutral.",
+      "evidence_chain": "S20261226T1800Z-C12",
+      "related_ids": [
+        "S20261226T1800Z-S01",
+        "S20261226T1800Z-S32"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S13",
+      "key": "doi:10.1016/j.ijhcs.2012.04.002",
+      "url": "https://doi.org/10.1016/j.ijhcs.2012.04.002",
+      "title": "LASAD: Flexible representations for computer-based collaborative argumentation",
+      "type": "empirical system evaluation",
+      "reporter_role": "F. Loll; N. Pinkwart",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Evaluation varying collaborative versus individual use and argument representations",
+      "access_limit": "Publisher excerpt, more viewpoints or nodes do not independently establish correctness.",
+      "evidence_chain": "S20261226T1800Z-C13",
+      "related_ids": [
+        "S20261226T1800Z-S02",
+        "S20261226T1800Z-S11",
+        "S20261226T1800Z-S31"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S14",
+      "key": "doi:10.1111/lnc3.12505",
+      "url": "https://doi.org/10.1111/lnc3.12505",
+      "title": "Annotation for computational argumentation analysis: Issues and perspectives",
+      "type": "research review",
+      "reporter_role": "Anna Lindahl; Lars Borin",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Review of annotated corpora across different argument theories and computational tasks",
+      "access_limit": "Survey not systematic model-performance benchmark; agreement metrics and corpus domains nonidentical.",
+      "evidence_chain": "S20261226T1800Z-C14",
+      "related_ids": [
+        "S20261226T1800Z-S15",
+        "S20261226T1800Z-S16",
+        "S20261226T1800Z-S17",
+        "S20261226T1800Z-S18",
+        "S20261226T1800Z-S19"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S15",
+      "key": "doi:10.1007/s10503-020-09519-x",
+      "url": "https://doi.org/10.1007/s10503-020-09519-x",
+      "title": "Annotating Argument Schemes",
+      "type": "peer-reviewed methodology",
+      "reporter_role": "Jacky Visser; John Lawrence; Chris Reed; Jean Wagemans; Douglas Walton",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Comparison of Walton scheme taxonomy and Periodic Table of Arguments, corpus annotation",
+      "access_limit": "Study-specific corpora and schemes; shared label choice not synonymous with argument validity.",
+      "evidence_chain": "S20261226T1800Z-C15",
+      "related_ids": [
+        "S20261226T1800Z-S14",
+        "S20261226T1800Z-S16",
+        "S20261226T1800Z-S20"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S16",
+      "key": "doi:10.18653/v1/w19-4520",
+      "url": "https://doi.org/10.18653/v1/W19-4520",
+      "title": "Towards Assessing Argumentation Annotation - A First Step",
+      "type": "conference research",
+      "reporter_role": "Anna Lindahl; Lars Borin; Jacobo Rouces",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Two linguistically trained annotators, text not presegmented into arguments",
+      "access_limit": "Small feasibility study; greater agreement after collapsing labels trades off detail.",
+      "evidence_chain": "S20261226T1800Z-C16",
+      "related_ids": [
+        "S20261226T1800Z-S14",
+        "S20261226T1800Z-S17",
+        "S20261226T1800Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S17",
+      "key": "url:https://aclanthology.org/2022.isa-1.9/",
+      "url": "https://aclanthology.org/2022.isa-1.9/",
+      "title": "Do machines dream of artificial agreement?",
+      "type": "conference research",
+      "reporter_role": "Anna Lindahl",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Five argumentation corpora and their evaluation practices",
+      "access_limit": "Methodological review, five corpora; no universal agreement threshold established.",
+      "evidence_chain": "S20261226T1800Z-C17",
+      "related_ids": [
+        "S20261226T1800Z-S14",
+        "S20261226T1800Z-S16",
+        "S20261226T1800Z-S18"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S18",
+      "key": "doi:10.3115/v1/w15-0501",
+      "url": "https://doi.org/10.3115/v1/W15-0501",
+      "title": "Linking the Thoughts: Analysis of Argumentation Structures in Scientific Publications",
+      "type": "conference methodology",
+      "reporter_role": "Christian Kirschner; Judith Eckle-Kohler; Iryna Gurevych",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Four annotators on 24 educational research articles",
+      "access_limit": "Small specific domain; sentence-based units may obscure fine-grained inference; manuscript excerpt and citation accessible.",
+      "evidence_chain": "S20261226T1800Z-C18",
+      "related_ids": [
+        "S20261226T1800Z-S19",
+        "S20261226T1800Z-S20",
+        "S20261226T1800Z-S21"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S19",
+      "key": "doi:10.18653/v1/w18-5206",
+      "url": "https://doi.org/10.18653/v1/W18-5206",
+      "title": "An Argument-Annotated Corpus of Scientific Publications",
+      "type": "conference research",
+      "reporter_role": "Anne Lauscher; Goran Glavaš; Simone Paolo Ponzetto",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Existing Dr Inventor corpus augmented with argumentative layer",
+      "access_limit": "Corpus and scheme context; abstract accessible, not evaluation of independent researchers' practical use.",
+      "evidence_chain": "S20261226T1800Z-C19",
+      "related_ids": [
+        "S20261226T1800Z-S18",
+        "S20261226T1800Z-S21"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S20",
+      "key": "doi:10.18653/v1/w18-5213",
+      "url": "https://doi.org/10.18653/v1/W18-5213",
+      "title": "Proposed Method for Annotation of Scientific Arguments in Terms of Semantic Relations and Argument Schemes",
+      "type": "conference methodology",
+      "reporter_role": "Nancy L. Green",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Encoding arguments in one journal article",
+      "access_limit": "One worked example, not scaled or externally evaluated.",
+      "evidence_chain": "S20261226T1800Z-C20",
+      "related_ids": [
+        "S20261226T1800Z-S15",
+        "S20261226T1800Z-S18",
+        "S20261226T1800Z-S23",
+        "S20261226T1800Z-S24"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S21",
+      "key": "doi:10.1016/j.datak.2020.101840",
+      "url": "https://doi.org/10.1016/j.datak.2020.101840",
+      "title": "Mining arguments in scientific abstracts with discourse-level embeddings",
+      "type": "peer-reviewed methodology",
+      "reporter_role": "Scientific argument mining authors",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Corpus of computational linguistics abstracts previously annotated for discourse",
+      "access_limit": "Initial experiments with specific abstract domain, no demonstrated general text analysis validity.",
+      "evidence_chain": "S20261226T1800Z-C21",
+      "related_ids": [
+        "S20261226T1800Z-S19",
+        "S20261226T1800Z-S18"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S22",
+      "key": "doi:10.1371/journal.pone.0195271",
+      "url": "https://doi.org/10.1371/journal.pone.0195271",
+      "title": "ResearchMaps.org for integrating and planning research",
+      "type": "peer-reviewed tool research",
+      "reporter_role": "Nicholas J. Matiasz; Justin Wood; Pranav Doshi; William Speier; Barry Beckemeyer; Wei Wang; William Hsu; Alcino J. Silva",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Open-source biology research mapping prototype and case examples",
+      "access_limit": "Author case and tool design, no independent comparison or current deployment verification; method limited to connection experiments.",
+      "evidence_chain": "S20261226T1800Z-C22",
+      "related_ids": [
+        "S20261226T1800Z-S23",
+        "S20261226T1800Z-S24",
+        "S20261226T1800Z-S20"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S23",
+      "key": "doi:10.1186/2041-1480-5-28",
+      "url": "https://doi.org/10.1186/2041-1480-5-28",
+      "title": "Micropublications: a semantic model for claims, evidence, arguments and annotations in biomedical communications",
+      "type": "peer-reviewed methodological framework",
+      "reporter_role": "Tim Clark and colleagues",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "Semantic representation framework and worked biomedical examples",
+      "access_limit": "Proposed ontology and examples, not evidence of widespread adoption or usability; no clinical recommendations.",
+      "evidence_chain": "S20261226T1800Z-C23",
+      "related_ids": [
+        "S20261226T1800Z-S22",
+        "S20261226T1800Z-S24",
+        "S20261226T1800Z-S20"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S24",
+      "key": "doi:10.1186/2041-1480-5-s1-s1",
+      "url": "https://doi.org/10.1186/2041-1480-5-s1-s1",
+      "title": "SEE: structured representation of scientific evidence in the biomedical domain using Semantic Web techniques",
+      "type": "peer-reviewed framework",
+      "reporter_role": "Christian Bölling; Michael Weidlich; Hermann-Georg Holzhütter",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "Model for experimental context, reasoning and information sources",
+      "access_limit": "Framework and examples; not a measured improvement over ordinary prose or established annotations.",
+      "evidence_chain": "S20261226T1800Z-C24",
+      "related_ids": [
+        "S20261226T1800Z-S23",
+        "S20261226T1800Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S25",
+      "key": "url:https://argdown.org/guide/creating-argument-maps.html",
+      "url": "https://argdown.org/guide/creating-argument-maps.html",
+      "title": "Creating Argument Maps",
+      "type": "software documentation",
+      "reporter_role": "Argdown project",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Tool documentation for text-based notation and multiple map projections",
+      "access_limit": "Documentation only, not run; markup learning cost and actual user outcomes unknown.",
+      "evidence_chain": "S20261226T1800Z-C25",
+      "related_ids": [
+        "S20261226T1800Z-S26",
+        "S20261226T1800Z-S27",
+        "S20261226T1800Z-S28"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S26",
+      "key": "url:https://github.com/argdown/argdown/discussions/443",
+      "url": "https://github.com/argdown/argdown/discussions/443",
+      "title": "How to show Premise-conclusion-structures at a rendered graphic map?",
+      "type": "forum discussion",
+      "reporter_role": "Argdown user and project responder",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Public GitHub discussion with accepted answer",
+      "access_limit": "One self-selected support thread; accepted answer not verified user execution, no private information retained.",
+      "evidence_chain": "S20261226T1800Z-C26",
+      "related_ids": [
+        "S20261226T1800Z-S25",
+        "S20261226T1800Z-S28"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S27",
+      "key": "url:https://github.com/argdown/argdown/discussions/251",
+      "url": "https://github.com/argdown/argdown/discussions/251",
+      "title": "pure p-c mapper?",
+      "type": "forum discussion",
+      "reporter_role": "Argdown user and maintainers",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Public GitHub discussion about teaching and rapid collaborative map construction",
+      "access_limit": "Single public discussion; no usage outcome established; respondent's claims not generalized.",
+      "evidence_chain": "S20261226T1800Z-C27",
+      "related_ids": [
+        "S20261226T1800Z-S25",
+        "S20261226T1800Z-S26"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S28",
+      "key": "url:https://github.com/argdown/argdown/blob/main/packages/argdown-docs/docs/guide/changing-the-graph-layout.md",
+      "url": "https://github.com/argdown/argdown/blob/main/packages/argdown-docs/docs/guide/changing-the-graph-layout.md",
+      "title": "Changing the graph layout",
+      "type": "software documentation",
+      "reporter_role": "Argdown project",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Layout documentation and GraphML export",
+      "access_limit": "Documentation only; no export performed and no adoption metric.",
+      "evidence_chain": "S20261226T1800Z-C25",
+      "related_ids": [
+        "S20261226T1800Z-S25",
+        "S20261226T1800Z-S26"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S29",
+      "key": "url:https://arg.tech/ova/",
+      "url": "https://arg.tech/ova/",
+      "title": "OVA online visualisation of argument analysis",
+      "type": "software documentation",
+      "reporter_role": "ARG-tech",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "OVA3 developer documentation",
+      "access_limit": "Developer-reported capability, no test of current deployment, scale or comparative outcomes.",
+      "evidence_chain": "S20261226T1800Z-C29",
+      "related_ids": [
+        "S20261226T1800Z-S30",
+        "S20261226T1800Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S30",
+      "key": "url:https://github.com/arg-tech/ova3",
+      "url": "https://github.com/arg-tech/OVA3",
+      "title": "OVA3 repository",
+      "type": "software repository",
+      "reporter_role": "ARG-tech",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Open software project repository",
+      "access_limit": "Developer documentation; feature functionality not tested and adoption figures not independently verified.",
+      "evidence_chain": "S20261226T1800Z-C29",
+      "related_ids": [
+        "S20261226T1800Z-S29"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S31",
+      "key": "url:https://cic.uts.edu.au/tools/knowledge-cartography/",
+      "url": "https://cic.uts.edu.au/tools/knowledge-cartography/",
+      "title": "Knowledge Cartography: mapping deliberation on wicked problems",
+      "type": "research project documentation",
+      "reporter_role": "UTS Connected Intelligence Centre research group",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Research programme description and Compendium IBIS representation",
+      "access_limit": "Programme description; not independently evaluated in this source; multiple approaches differ.",
+      "evidence_chain": "S20261226T1800Z-C31",
+      "related_ids": [
+        "S20261226T1800Z-S13",
+        "S20261226T1800Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1800Z-S32",
+      "key": "url:https://arxiv.org/abs/2608.27932",
+      "url": "https://arxiv.org/abs/2608.27932",
+      "title": "Graphionale: How Graph Visualizations of LLM Rationales Affect Human Decision Making",
+      "type": "preprint",
+      "reporter_role": "Graphionale research team",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Formative co-design and online study N=204 comparing textual and graphical rationales",
+      "access_limit": "Preprint; methods and reported results accessed; model rationale not necessarily faithful account of model computation, not validated scientific reasoning.",
+      "evidence_chain": "S20261226T1800Z-C32",
+      "related_ids": [
+        "S20261226T1800Z-S12",
+        "S20261226T1800Z-S06",
+        "S20261226T1800Z-S08"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1800Z-O01",
+      "source_id": "S20261226T1800Z-S01",
+      "locator": "Conceptual article on representational properties and difficult argument types",
+      "evidence_kind": "peer-reviewed conceptual article",
+      "observation": "Reductio, equivocation, logical analogy and mathematical arguments challenge standard maps because reasoning shifts between language and statements about language; author considers alternative representations.",
+      "interpretation": "Map structure may hide rather than clarify certain reasoning, independently of its visual neatness.",
+      "limits": "Conceptual analysis and examples, not comparative user experiment; publisher direct open failed but author PDF and abstract accessible.",
+      "context": [
+        "Philosophy and argumentation research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed conceptual article"
+      ],
+      "activities": [
+        "choose representations"
+      ],
+      "methods": [
+        "argument analysis, representation critique"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterargument, limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O02",
+      "source_id": "S20261226T1800Z-S02",
+      "locator": "124 coded studies, 102 empirical postsecondary studies",
+      "evidence_kind": "systematic review",
+      "observation": "44% of empirical studies assessed attitudes, 40% collaborative mapping and 51% map quality or structure; critical thinking was most frequently studied causal outcome, only one considered adequate for conventional meta-analysis.",
+      "interpretation": "Positive attitudes, map quality and actual reasoning are distinct endpoints.",
+      "limits": "Review abstract, references and manuscript excerpts; heterogeneity and not pooled treatment effect here; spreadsheet available by request only.",
+      "context": [
+        "Education researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "assess mapping interventions"
+      ],
+      "methods": [
+        "study classification, evidence review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "research gap, limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O03",
+      "source_id": "S20261226T1800Z-S03",
+      "locator": "Scoping review of higher education visualization tools",
+      "evidence_kind": "scoping review",
+      "observation": "Review identifies writing, reasoning and collaborative uses; novices struggle to link claims and may face new cognitive demands. Authors explicitly did not apply risk-of-bias tools because scope was landscape mapping.",
+      "interpretation": "The same notation may scaffold or burden depending on proficiency and task.",
+      "limits": "Scoping synthesis, not comparative effectiveness estimate; studies report heterogeneous measurements.",
+      "context": [
+        "Education researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "scoping review"
+      ],
+      "activities": [
+        "compare research practices"
+      ],
+      "methods": [
+        "literature mapping, thematic review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unmet need, existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O04",
+      "source_id": "S20261226T1800Z-S04",
+      "locator": "Naturalistic quasi-experiment, 269 introductory philosophy students across two studies",
+      "evidence_kind": "quasi-experiment",
+      "observation": "Initially low-achieving students taught diagramming improved on argument analysis more than comparable controls; high achievers did not show a significant difference.",
+      "interpretation": "Benefit may depend on starting skill; no demonstrated necessity of a particular software package.",
+      "limits": "Nonrandom course context and argument analysis tasks; same cohort as other Harrell reports possible.",
+      "context": [
+        "Philosophy students and educators"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quasi-experiment"
+      ],
+      "activities": [
+        "develop reasoning skill"
+      ],
+      "methods": [
+        "pre/post comparison, argument diagramming"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution, heterogeneity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O05",
+      "source_id": "S20261226T1800Z-S05",
+      "locator": "Two semesters at Carnegie Mellon, four and five lectures respectively",
+      "evidence_kind": "research article",
+      "observation": "Author reports improved argument analysis with diagram instruction compared with traditional instruction; uses two semester cohorts and addresses assessment of particular skills.",
+      "interpretation": "Diagramming is a learned practice and can be taught without inference about software quality.",
+      "limits": "Likely re-reporting overlapping study as 2011; cannot count independently; course outcomes not actual research quality.",
+      "context": [
+        "Philosophy education"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research article"
+      ],
+      "activities": [
+        "teach analysis"
+      ],
+      "methods": [
+        "course evaluation, pre/post"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O06",
+      "source_id": "S20261226T1800Z-S06",
+      "locator": "105 seminar students and 56 controls, Princeton, seven 12-week seminars",
+      "evidence_kind": "quasi-experiment",
+      "observation": "Seminar students did argument visualization exercises with individualized feedback; LSAT logical reasoning gain relative to comparison d=0.71, 95% CI 0.37–1.04; essays also more accurate and structured.",
+      "interpretation": "Repeated active practice plus feedback may transfer to different texts.",
+      "limits": "Nonrandom enrollment; control did not receive equivalent nonvisual argument instruction, so mapping-specific effect cannot be isolated.",
+      "context": [
+        "University students and educators"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "quasi-experiment"
+      ],
+      "activities": [
+        "develop reasoning ability"
+      ],
+      "methods": [
+        "practice, feedback, pre/post reasoning tests"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive evidence, confounding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O07",
+      "source_id": "S20261226T1800Z-S07",
+      "locator": "Three experiments comparing reading and creating maps, outlines, summaries and text",
+      "evidence_kind": "peer-reviewed experiment",
+      "observation": "Immediate argument recall was higher with map reading or construction across passive and active settings; experiments varied argument size, recall interval and environment.",
+      "interpretation": "Retention and comprehension need separate evaluation; visual representation may help recall even without creating the map.",
+      "limits": "Specific learning materials and outcomes; related earlier Dwyer study, partly replication.",
+      "context": [
+        "Psychology of learning"
+      ],
+      "regions": [
+        "Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed experiment"
+      ],
+      "activities": [
+        "evaluate information representation"
+      ],
+      "methods": [
+        "controlled experiments, recall and comprehension"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive evidence, limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O08",
+      "source_id": "S20261226T1800Z-S08",
+      "locator": "81 undergraduates randomized to mapping, outline and no-training groups; six weeks and six-month follow-up",
+      "evidence_kind": "randomized experiment",
+      "observation": "No overall main effect of mapping on reflective judgement; low baseline disposition subgroup improved immediately with mapping, high disposition subgroup showed decrease while outline and control improved.",
+      "interpretation": "Generalized reflective judgement is distinct from map performance or reasoning test gains.",
+      "limits": "Small subgroup cells, baseline disposition moderation and different outcome instrument; not general failure of argument mapping.",
+      "context": [
+        "Psychology of learning"
+      ],
+      "regions": [
+        "Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "randomized experiment"
+      ],
+      "activities": [
+        "evaluate skills transfer"
+      ],
+      "methods": [
+        "pre/post follow-up, subgroup analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O09",
+      "source_id": "S20261226T1800Z-S09",
+      "locator": "400 undergraduate volunteers, text vs color or monochrome maps of two argument sizes",
+      "evidence_kind": "peer-reviewed experiment",
+      "observation": "Map readers scored higher on memory but not comprehension, and larger arguments were harder to assimilate in allotted time.",
+      "interpretation": "Visuals should be judged against the particular purpose of reading, not only recall benefits.",
+      "limits": "Fixed argument and duration; later experiments elaborate related design.",
+      "context": [
+        "Learning psychology"
+      ],
+      "regions": [
+        "Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed experiment"
+      ],
+      "activities": [
+        "evaluate representation"
+      ],
+      "methods": [
+        "controlled format comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence, positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O10",
+      "source_id": "S20261226T1800Z-S10",
+      "locator": "Controlled trial of map training versus hierarchical summary and control",
+      "evidence_kind": "research book chapter",
+      "observation": "Map group outperformed no-training comparison on evaluation and inductive reasoning; outlining group also improved on analysis and induction, with no significant map-outline difference at post-test.",
+      "interpretation": "Ordinary structured text is a credible alternative to graph format.",
+      "limits": "Repository abstract; not evidence of equivalence or effect outside particular setting.",
+      "context": [
+        "University education"
+      ],
+      "regions": [
+        "Ireland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research book chapter"
+      ],
+      "activities": [
+        "evaluate research training"
+      ],
+      "methods": [
+        "controlled trial, critical thinking test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence, existing alternative"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O11",
+      "source_id": "S20261226T1800Z-S11",
+      "locator": "4 expert and 5 novice map makers; video, think-aloud and retrospective interviews",
+      "evidence_kind": "qualitative study",
+      "observation": "Experts applied a five-step sequence more consistently and produced more accurate maps; novices differed in ordering and revision of links.",
+      "interpretation": "Map construction itself is observable research activity, not merely a finished artifact.",
+      "limits": "Very small purposive qualitative sample; sequence association does not establish causal mechanism or universal skill taxonomy.",
+      "context": [
+        "Educational technology researchers"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "qualitative study"
+      ],
+      "activities": [
+        "observe reasoning strategies"
+      ],
+      "methods": [
+        "screen recording, think-aloud, interview"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "changing practice, expertise"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O12",
+      "source_id": "S20261226T1800Z-S12",
+      "locator": "Two studies on diagram creation and interpretation of argumentative position",
+      "evidence_kind": "peer-reviewed study",
+      "observation": "Creators clustered and highlighted arguments spatially; readers interpreted position best using combined text and graphical cues, and often relied on graphic cues alone.",
+      "interpretation": "Layout can influence interpretation beyond explicit reasoning links.",
+      "limits": "Specific for/against diagrams, stance recognition not validity or argument quality; no general rule that layout is neutral.",
+      "context": [
+        "Communication and learning researchers"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed study"
+      ],
+      "activities": [
+        "investigate interpretation"
+      ],
+      "methods": [
+        "diagram generation, reader response"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "representation effect"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O13",
+      "source_id": "S20261226T1800Z-S13",
+      "locator": "Evaluation varying collaborative versus individual use and argument representations",
+      "evidence_kind": "empirical system evaluation",
+      "observation": "Groups tended to include more viewpoints, producing more elaborated maps; study distinguishes effects of representation and collaborative use.",
+      "interpretation": "Elaboration may result from social configuration rather than software alone.",
+      "limits": "Publisher excerpt, more viewpoints or nodes do not independently establish correctness.",
+      "context": [
+        "Learning science researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical system evaluation"
+      ],
+      "activities": [
+        "study collaborative reasoning"
+      ],
+      "methods": [
+        "collaboration, experimental representation comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution, mixed evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O14",
+      "source_id": "S20261226T1800Z-S14",
+      "locator": "Review of annotated corpora across different argument theories and computational tasks",
+      "evidence_kind": "research review",
+      "observation": "Distinguishes dialectical/normative, rhetorical and discourse analysis; claim/premise agreement varies by corpus and task, e.g. essays vs product reviews; moderate human agreement can coexist with high model F1.",
+      "interpretation": "Argument data are theoretically constructed, not a unitary textual ground truth.",
+      "limits": "Survey not systematic model-performance benchmark; agreement metrics and corpus domains nonidentical.",
+      "context": [
+        "Linguistics and NLP researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research review"
+      ],
+      "activities": [
+        "design annotation schemes"
+      ],
+      "methods": [
+        "corpus comparison, annotation theory"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contested constructs, limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O15",
+      "source_id": "S20261226T1800Z-S15",
+      "locator": "Comparison of Walton scheme taxonomy and Periodic Table of Arguments, corpus annotation",
+      "evidence_kind": "peer-reviewed methodology",
+      "observation": "Researchers describe two classifications for patterns of inference and note limitations of earlier small, poorly validated or ad hoc corpora.",
+      "interpretation": "Choosing an argument ontology changes what can be studied about inference.",
+      "limits": "Study-specific corpora and schemes; shared label choice not synonymous with argument validity.",
+      "context": [
+        "Argumentation and computational linguistics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed methodology"
+      ],
+      "activities": [
+        "classify inference patterns"
+      ],
+      "methods": [
+        "scheme annotation, corpus analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method, limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O16",
+      "source_id": "S20261226T1800Z-S16",
+      "locator": "Two linguistically trained annotators, text not presegmented into arguments",
+      "evidence_kind": "conference research",
+      "observation": "Annotators disagreed on number of arguments, components and scheme labels; agreement improved with grouping schemes.",
+      "interpretation": "Unit identification and label assignment are different research problems.",
+      "limits": "Small feasibility study; greater agreement after collapsing labels trades off detail.",
+      "context": [
+        "Computational linguistics"
+      ],
+      "regions": [
+        "Sweden"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference research"
+      ],
+      "activities": [
+        "assess coding feasibility"
+      ],
+      "methods": [
+        "manual annotation, scheme comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence, limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O17",
+      "source_id": "S20261226T1800Z-S17",
+      "locator": "Five argumentation corpora and their evaluation practices",
+      "evidence_kind": "conference research",
+      "observation": "High model F1 sometimes coexists with moderate annotator agreement; post-production treatment can raise measured agreement. Author calls for standardization of evaluation.",
+      "interpretation": "High benchmark performance can measure conformity to a selected label rather than resolution of genuine disagreement.",
+      "limits": "Methodological review, five corpora; no universal agreement threshold established.",
+      "context": [
+        "NLP research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference research"
+      ],
+      "activities": [
+        "audit evaluation"
+      ],
+      "methods": [
+        "benchmark review, disagreement analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence, methodological question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O18",
+      "source_id": "S20261226T1800Z-S18",
+      "locator": "Four annotators on 24 educational research articles",
+      "evidence_kind": "conference methodology",
+      "observation": "Created four types of binary relations between sentences and a graph-aware agreement measure to compare structurally different annotations.",
+      "interpretation": "Graph structure is itself an analytical object; agreement requires more than node labels.",
+      "limits": "Small specific domain; sentence-based units may obscure fine-grained inference; manuscript excerpt and citation accessible.",
+      "context": [
+        "Computational linguistics"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference methodology"
+      ],
+      "activities": [
+        "annotate scientific argument"
+      ],
+      "methods": [
+        "graph annotation, interannotator comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing tool, research challenge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O19",
+      "source_id": "S20261226T1800Z-S19",
+      "locator": "Existing Dr Inventor corpus augmented with argumentative layer",
+      "evidence_kind": "conference research",
+      "observation": "Researchers align argumentative components and relations with other annotation dimensions, including paper discourse roles and citation contexts.",
+      "interpretation": "Multi-layer corpus allows analysis of relation between rhetoric and argument without equating them.",
+      "limits": "Corpus and scheme context; abstract accessible, not evaluation of independent researchers' practical use.",
+      "context": [
+        "Computational linguistics"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference research"
+      ],
+      "activities": [
+        "compare research representations"
+      ],
+      "methods": [
+        "multi-layer annotation, corpus analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new capability, existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O20",
+      "source_id": "S20261226T1800Z-S20",
+      "locator": "Encoding arguments in one journal article",
+      "evidence_kind": "conference methodology",
+      "observation": "Uses semantic entities and relations to represent propositional content within scheme instances, publishes catalogue and annotated article.",
+      "interpretation": "Interpretation of scientific inference may require domain concepts rather than surface text spans alone.",
+      "limits": "One worked example, not scaled or externally evaluated.",
+      "context": [
+        "Computational argumentation"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference methodology"
+      ],
+      "activities": [
+        "formalize scientific reasoning"
+      ],
+      "methods": [
+        "semantic annotation, argument schemes"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "proposed method, limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O21",
+      "source_id": "S20261226T1800Z-S21",
+      "locator": "Corpus of computational linguistics abstracts previously annotated for discourse",
+      "evidence_kind": "peer-reviewed methodology",
+      "observation": "Added argument annotation layer and investigated transfer from discourse parsing where jointly labeled corpora are scarce.",
+      "interpretation": "Reusing discourse labels may help generate structures, but does not equate discourse and arguments.",
+      "limits": "Initial experiments with specific abstract domain, no demonstrated general text analysis validity.",
+      "context": [
+        "NLP researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed methodology"
+      ],
+      "activities": [
+        "extract argument structures"
+      ],
+      "methods": [
+        "transfer learning, layered annotation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging capability, data shortage"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O22",
+      "source_id": "S20261226T1800Z-S22",
+      "locator": "Open-source biology research mapping prototype and case examples",
+      "evidence_kind": "peer-reviewed tool research",
+      "observation": "Maps classes of experimental support for possible connections; authors report formalizing disparate findings helped identify a phenomenon for subsequent research. Edge scores do not use p-values, and edges are not formal causal graph edges.",
+      "interpretation": "Mapping can generate a question rather than merely organize conclusions, but its edge semantics must be explicit.",
+      "limits": "Author case and tool design, no independent comparison or current deployment verification; method limited to connection experiments.",
+      "context": [
+        "Biological researchers"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed tool research"
+      ],
+      "activities": [
+        "plan and integrate experiments"
+      ],
+      "methods": [
+        "graph representation, experiment planning"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution, methodological limitation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O23",
+      "source_id": "S20261226T1800Z-S23",
+      "locator": "Semantic representation framework and worked biomedical examples",
+      "evidence_kind": "peer-reviewed methodological framework",
+      "observation": "Proposes representing experimental evidence, method provenance, natural language claims, challenges and disagreement beyond a single assertion; notes prior structured abstract initiatives faltered amid limited incentives/tooling.",
+      "interpretation": "Rich representation can be valuable without requiring authors to formalize everything.",
+      "limits": "Proposed ontology and examples, not evidence of widespread adoption or usability; no clinical recommendations.",
+      "context": [
+        "Scientific communication researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed methodological framework"
+      ],
+      "activities": [
+        "represent scientific evidence"
+      ],
+      "methods": [
+        "RDF, argument modeling, provenance"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing framework, unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O24",
+      "source_id": "S20261226T1800Z-S24",
+      "locator": "Model for experimental context, reasoning and information sources",
+      "evidence_kind": "peer-reviewed framework",
+      "observation": "Authors distinguish observation production methods, inference, and agents or sources through which claims propagate.",
+      "interpretation": "Argument edge without the method or context cannot fully represent evidence appraisal.",
+      "limits": "Framework and examples; not a measured improvement over ordinary prose or established annotations.",
+      "context": [
+        "Scientific knowledge representation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "peer-reviewed framework"
+      ],
+      "activities": [
+        "document evidence context"
+      ],
+      "methods": [
+        "semantic web, structured evidence"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "proposed solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O25",
+      "source_id": "S20261226T1800Z-S25",
+      "locator": "Tool documentation for text-based notation and multiple map projections",
+      "evidence_kind": "software documentation",
+      "observation": "Argdown separates argument data from visualization; text nodes and relationships persist while configuration can change displayed structure.",
+      "interpretation": "Research output can preserve relations while allowing different presentations for different purposes.",
+      "limits": "Documentation only, not run; markup learning cost and actual user outcomes unknown.",
+      "context": [
+        "Argumentation practitioners and researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "represent reasoning"
+      ],
+      "methods": [
+        "markup, graph visualization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O26",
+      "source_id": "S20261226T1800Z-S26",
+      "locator": "Public GitHub discussion with accepted answer",
+      "evidence_kind": "forum discussion",
+      "observation": "User could see the map but not internal premises; responder explains defaults hide premise-conclusion structure within argument node and points to alternate syntax.",
+      "interpretation": "Default visualization can conceal detail the analyst wants; configuration solves one stated issue.",
+      "limits": "One self-selected support thread; accepted answer not verified user execution, no private information retained.",
+      "context": [
+        "Software users and maintainers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "inspect inference details"
+      ],
+      "methods": [
+        "issue report, documentation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "frustration, workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O27",
+      "source_id": "S20261226T1800Z-S27",
+      "locator": "Public GitHub discussion about teaching and rapid collaborative map construction",
+      "evidence_kind": "forum discussion",
+      "observation": "User describes desire for dynamic renumbering and concern that markup editing and revisions might take too long during live class analysis; maintainers describe map node conventions.",
+      "interpretation": "Representation has workflow cost during live inquiry even when expressive enough for static maps.",
+      "limits": "Single public discussion; no usage outcome established; respondent's claims not generalized.",
+      "context": [
+        "Educator/software users"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "forum discussion"
+      ],
+      "activities": [
+        "map arguments collaboratively"
+      ],
+      "methods": [
+        "requirements discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "frustration, unmet need"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O28",
+      "source_id": "S20261226T1800Z-S28",
+      "locator": "Layout documentation and GraphML export",
+      "evidence_kind": "software documentation",
+      "observation": "Export to yEd permits manual graph layout but parser cannot convert edited GraphML back to source code.",
+      "interpretation": "A portable visual export is not necessarily a reversible research representation.",
+      "limits": "Documentation only; no export performed and no adoption metric.",
+      "context": [
+        "Argumentation software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "preserve editable representation"
+      ],
+      "methods": [
+        "export, layout configuration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "limitation, existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1800Z-O29",
+      "source_id": "S20261226T1800Z-S29",
+      "locator": "OVA3 developer documentation",
+      "evidence_kind": "software documentation",
+      "observation": "Supports simple arguments, complex dialogue and optional Inference Anchoring Theory; uses AIF representation and connects analysis with Argument Web.",
+      "interpretation": "Existing tools already implement multiple levels of argument representation.",
+      "limits": "Developer-reported capability, no test of current deployment, scale or comparative outcomes.",
+      "context": [
+        "Argumentation researchers"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "analyze argument discourse"
+      ],
+      "methods": [
+        "argument annotation, structured representation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O30",
+      "source_id": "S20261226T1800Z-S30",
+      "locator": "Open software project repository",
+      "evidence_kind": "software repository",
+      "observation": "README describes collaborative editing, PDF annotation and utterance timestamps, AIF interaction and user manual.",
+      "interpretation": "Argument maps can coexist with source documents and timed dialogue, useful for distinguishing map from source.",
+      "limits": "Developer documentation; feature functionality not tested and adoption figures not independently verified.",
+      "context": [
+        "Argumentation researchers"
+      ],
+      "regions": [
+        "United Kingdom"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software repository"
+      ],
+      "activities": [
+        "map dialogue"
+      ],
+      "methods": [
+        "open-source tooling, source anchoring"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O31",
+      "source_id": "S20261226T1800Z-S31",
+      "locator": "Research programme description and Compendium IBIS representation",
+      "evidence_kind": "research project documentation",
+      "observation": "IBIS prompts distinction among questions, positions and supporting or opposing arguments; Compendium visual hypertext supports structured discussion.",
+      "interpretation": "Mapping deliberation includes question formation, not only evaluating finished arguments.",
+      "limits": "Programme description; not independently evaluated in this source; multiple approaches differ.",
+      "context": [
+        "Knowledge cartography researchers"
+      ],
+      "regions": [
+        "Australia"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "research project documentation"
+      ],
+      "activities": [
+        "structure collaborative inquiry"
+      ],
+      "methods": [
+        "IBIS, facilitated dialogue"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing framework"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1800Z-O32",
+      "source_id": "S20261226T1800Z-S32",
+      "locator": "Formative co-design and online study N=204 comparing textual and graphical rationales",
+      "evidence_kind": "preprint",
+      "observation": "Authors report graph rationales improved trust calibration for verbal reasoning but impaired it for visual reasoning; cognitive effort and satisfaction also diverged.",
+      "interpretation": "Perceived helpfulness and correctly calibrated reliance are not the same, and task modality matters.",
+      "limits": "Preprint; methods and reported results accessed; model rationale not necessarily faithful account of model computation, not validated scientific reasoning.",
+      "context": [
+        "HCI researchers"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "preprint"
+      ],
+      "activities": [
+        "evaluate visual rationale"
+      ],
+      "methods": [
+        "co-design, online comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence, emerging technology"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Return to broad collection. If warranted later, examine ordinary researcher-generated argument reconstructions in practice and compare effects against paper, prose outlines and existing tools, with independent assessment of factual accuracy and reasoning rather than user preference alone."
+}
