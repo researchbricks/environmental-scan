@@ -1,0 +1,2368 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1450Z",
+  "scheduled_for": "2026-12-26T14:50:00Z",
+  "recorded_at": "2026-12-26T14:55:54.246Z",
+  "note_path": "rounds/ongoing/2026-12-26/1450Z.md",
+  "status": "evidence",
+  "question": "How do researchers investigate the smallest observable difference, and when do thresholds describe perceptual sensitivity, response criteria, learning, practical performance or consumer relevance? How do experimental tasks, sampling and analysis alter the boundary, and what can be learned when different definitions yield different results?",
+  "queries": [
+    "psychophysics just noticeable difference method difference threshold Weber law empirical comparison perceptual threshold study",
+    "psychophysical threshold estimation staircase methods comparison empirical simulations method constant stimuli threshold bias",
+    "perceptual threshold signal detection criterion sensitivity detection discrimination psychophysics empirical study",
+    "just noticeable difference visualization perception color interface data graphics empirical threshold study",
+    "psychophysics threshold estimation online experiment standard software PsychoPy jsPsych lab versus online threshold comparison",
+    "psychophysical threshold individual differences reliability task lapse Wichmann Hill psychometric function empirical",
+    "perceptual threshold acceptability difference detectability food sensory consumer product sensory discrimination triangle test meaningful difference",
+    "perceptible difference user experience latency just noticeable difference interaction study threshold acceptable response time",
+    "just noticeable difference latency touch interaction user experience direct touch latency Jota Ng study threshold preference",
+    "just noticeable difference color video compression quality subjective threshold acceptability study visual difference",
+    "psychophysics threshold estimation software psignifit psychometric function Bayesian Schuett Wichmann Hill lapse",
+    "perceptual learning threshold task specificity training transfer psychophysics empirical discrimination",
+    "just noticeable difference perceived latency direct touch task Jota 2013 how fast is fast enough",
+    "noticeable difference subjective quality acceptability image compression just noticeable difference dataset empirical observer",
+    "sensory difference consumer relevance threshold difference liking salt reduction discrimination consumer study minimum noticeable difference food",
+    "Wichmann Hill psychometric function fitting sampling goodness of fit 2001 Schuett 2016 Bayesian inference nonstationary observers",
+    "psychometric threshold estimation Schütt Harmeling Macke Wichmann 2016 Bayesian inference nonstationary observers",
+    "Psychophysics online visual threshold estimation lab web contrast sensitivity experiment individual agreement",
+    "psychophysical stimulus threshold psychopy forum staircase estimate threshold nonconvergence researchers Github",
+    "tetrad triangle discrimination tests sensory statistics observed variance consumer relevance sensory scientists authors"
+  ],
+  "screened": [
+    "1,178 session inventories; title and question search for perceptual threshold, signal detection, JND, psychophysics, matching; cross-check with prior sessions.",
+    "Primary study abstracts, accessible article sections and author-hosted PDFs; developer and course documentation. PMC/PubMed direct full-text access encountered verification pages on some sources; indexed abstracts and author/publisher excerpts used where available, not claimed as full-text review.",
+    "Current register exact keys and local normalized title/key duplicate checks. No underlying images, audio, personal data or sensory records accessed."
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1450Z-S01",
+      "key": "doi:10.1163/156856807780421174",
+      "url": "https://doi.org/10.1163/156856807780421174",
+      "title": "A comparison of fixed-step-size and Bayesian staircases for sensory threshold estimation",
+      "type": "comparative study",
+      "reporter_role": "Alcalá-Quintana and García-Pérez",
+      "published": 2007,
+      "accessed": "2026-12-26",
+      "scope_read": "Simulations and empirical visual two-choice experiment",
+      "access_limit": "One visual experiment; causes not isolated.",
+      "evidence_chain": "S20261226T1450Z-C01",
+      "related_ids": [
+        "S20261226T1450Z-S04",
+        "S20261226T1450Z-S05"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S02",
+      "key": "doi:10.3758/s13428-026-03038-5",
+      "url": "https://doi.org/10.3758/s13428-026-03038-5",
+      "title": "A novel bias-free approach for robust perceptual threshold estimation",
+      "type": "journal article",
+      "reporter_role": "Tarasi, Covelli, Bertini and Romei",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "69 participants in independent detection test blocks; independent 46-person supplementary sample",
+      "access_limit": "Specific experiment; authors' designation bias-free is conditional.",
+      "evidence_chain": "S20261226T1450Z-C02",
+      "related_ids": [
+        "S20261226T1450Z-S03",
+        "S20261226T1450Z-S01",
+        "S20261226T1450Z-S05"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S03",
+      "key": "https://www.ncbi.nlm.nih.gov/books/nbk219045/?report=classic",
+      "url": "s://www.ncbi.nlm.nih.gov/books/nbk219045/?report=classic",
+      "title": "Detection sensitivity and response bias",
+      "type": "methodological chapter",
+      "reporter_role": "National Research Council",
+      "published": 1985,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological appendix",
+      "access_limit": "Historical methodological discussion, not current validation.",
+      "evidence_chain": "S20261226T1450Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S04",
+      "key": "doi:10.1016/0042-6989(94)90039-6",
+      "url": "https://doi.org/10.1016/0042-6989(94)90039-6",
+      "title": "Efficient and unbiased modifications of the QUEST threshold method",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 1994,
+      "accessed": "2026-12-26",
+      "scope_read": "Theory, simulations and experimental evaluation",
+      "access_limit": "Historical tested variants, not general proof.",
+      "evidence_chain": "S20261226T1450Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S05",
+      "key": "doi:10.3758/s13428-022-02001-4",
+      "url": "https://doi.org/10.3758/s13428-022-02001-4",
+      "title": "Empirical validation of QUEST+ in PSE and JND estimations in visual discrimination tasks",
+      "type": "journal article",
+      "reporter_role": "Paire, Hillairet de Boisferon and Paeye",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "72 adults across size, orientation and temporal discrimination tasks",
+      "access_limit": "Visual tasks; assumes particular psychometric models.",
+      "evidence_chain": "S20261226T1450Z-C05",
+      "related_ids": [
+        "S20261226T1450Z-S01",
+        "S20261226T1450Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S06",
+      "key": "https://faculty.washington.edu/shenyi/site/publications/shen2013.pdf",
+      "url": "s://faculty.washington.edu/shenyi/site/publications/Shen2013.pdf",
+      "title": "Comparison of adaptive procedures for estimating the psychometric function",
+      "type": "journal article",
+      "reporter_role": "Yi Shen",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Auditory gap detection plus simulated random responses",
+      "access_limit": "Simulated lapses not equivalent to all actual mistakes.",
+      "evidence_chain": "S20261226T1450Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S07",
+      "key": "doi:10.3758/bf03194544",
+      "url": "https://doi.org/10.3758/bf03194544",
+      "title": "The psychometric function: I. Fitting, sampling, and goodness of fit",
+      "type": "journal article",
+      "reporter_role": "Wichmann and Hill",
+      "published": 2001,
+      "accessed": "2026-12-26",
+      "scope_read": "Monte Carlo methodology",
+      "access_limit": "Simulated conditions are model-dependent.",
+      "evidence_chain": "S20261226T1450Z-C07",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S08",
+      "key": "https://pubmed.ncbi.nlm.nih.gov/11800459/",
+      "url": "s://pubmed.ncbi.nlm.nih.gov/11800459/",
+      "title": "The psychometric function: II. Bootstrap-based confidence intervals and sampling",
+      "type": "journal article",
+      "reporter_role": "Wichmann and Hill",
+      "published": 2001,
+      "accessed": "2026-12-26",
+      "scope_read": "Companion methodological simulation",
+      "access_limit": "Same methodological project as Part I; simulated models.",
+      "evidence_chain": "S20261226T1450Z-C07",
+      "related_ids": [
+        "S20261226T1450Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S09",
+      "key": "https://pubmed.ncbi.nlm.nih.gov/16097878/",
+      "url": "s://pubmed.ncbi.nlm.nih.gov/16097878/",
+      "title": "Bayesian inference for psychometric functions",
+      "type": "journal article",
+      "reporter_role": "Kuss et al.",
+      "published": 2005,
+      "accessed": "2026-12-26",
+      "scope_read": "Method comparison",
+      "access_limit": "Specific simulations and assumptions; no universal comparison.",
+      "evidence_chain": "S20261226T1450Z-C09",
+      "related_ids": [
+        "S20261226T1450Z-S07",
+        "S20261226T1450Z-S08"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S10",
+      "key": "doi:10.1016/j.visres.2016.02.002",
+      "url": "https://doi.org/10.1016/j.visres.2016.02.002",
+      "title": "Painfree and accurate Bayesian estimation of psychometric functions for (potentially) overdispersed data",
+      "type": "journal article",
+      "reporter_role": "Schütt, Harmeling, Macke and Wichmann",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Simulation-based beta-binomial fitting",
+      "access_limit": "Model and prior dependent; not a general remedy.",
+      "evidence_chain": "S20261226T1450Z-C10",
+      "related_ids": [
+        "S20261226T1450Z-S07",
+        "S20261226T1450Z-S08",
+        "S20261226T1450Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S11",
+      "key": "https://uni-tuebingen.de/it/57791",
+      "url": "s://uni-tuebingen.de/it/57791",
+      "title": "Psignifit Wichmann-lab",
+      "type": "tool documentation",
+      "reporter_role": "Wichmann lab",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Official software overview",
+      "access_limit": "Developer account, no independent current benchmark.",
+      "evidence_chain": "S20261226T1450Z-C10",
+      "related_ids": [
+        "S20261226T1450Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S12",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc3445702/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC3445702/",
+      "title": "How mechanisms of perceptual decision-making affect the psychometric function",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Perceptual decision theory discussion",
+      "access_limit": "Mechanistic discussion, no general diagnostic inference.",
+      "evidence_chain": "S20261226T1450Z-C12",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S13",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc5429739/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC5429739/",
+      "title": "Psychophysical measurements in children: challenges, pitfalls, and considerations",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological analysis of children's task performance",
+      "access_limit": "Age-specific context, assumptions about simulated lapses.",
+      "evidence_chain": "S20261226T1450Z-C13",
+      "related_ids": [
+        "S20261226T1450Z-S07",
+        "S20261226T1450Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S14",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc6510278/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC6510278/",
+      "title": "Assessing the detailed time course of perceptual sensitivity change in perceptual learning",
+      "type": "journal article",
+      "reporter_role": "Zhang, Zhao, Dosher and Lu",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Perceptual learning measurement",
+      "access_limit": "Only suitable for changes slow enough relative to model convergence; tested task and model.",
+      "evidence_chain": "S20261226T1450Z-C14",
+      "related_ids": [
+        "S20261226T1450Z-S01",
+        "S20261226T1450Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S15",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc3346951/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC3346951/",
+      "title": "Specificity of perceptual learning increases with increased training",
+      "type": "journal article",
+      "reporter_role": "Jeter et al.",
+      "published": 2010,
+      "accessed": "2026-12-26",
+      "scope_read": "Orientation discrimination training and transfer",
+      "access_limit": "Specific visual paradigm.",
+      "evidence_chain": "S20261226T1450Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S16",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc4061387/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC4061387/",
+      "title": "Prolonged Training at Threshold Promotes Robust Retinotopic Specificity in Perceptual Learning",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "Training and double-training comparison",
+      "access_limit": "Limited to tested tasks.",
+      "evidence_chain": "S20261226T1450Z-C16",
+      "related_ids": [
+        "S20261226T1450Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S17",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc4964592/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC4964592/",
+      "title": "Task precision at transfer determines specificity of perceptual learning",
+      "type": "journal article",
+      "reporter_role": "Jeter et al.",
+      "published": 2009,
+      "accessed": "2026-12-26",
+      "scope_read": "Training and transfer with task difficulty held constant",
+      "access_limit": "Specific contrast/orientation tasks.",
+      "evidence_chain": "S20261226T1450Z-C17",
+      "related_ids": [
+        "S20261226T1450Z-S15",
+        "S20261226T1450Z-S16"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S18",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc4777315/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC4777315/",
+      "title": "Perceptual learning of basic visual features remains task specific with Training-Plus-Exposure training",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Near-threshold contrast and orientation tasks",
+      "access_limit": "Specific visual tasks.",
+      "evidence_chain": "S20261226T1450Z-C18",
+      "related_ids": [
+        "S20261226T1450Z-S16",
+        "S20261226T1450Z-S19"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S19",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc3586996/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC3586996/",
+      "title": "Transfer of perceptual learning between different visual tasks",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Multiple visual tasks and contrast control",
+      "access_limit": "Specific tasks, not broad skills.",
+      "evidence_chain": "S20261226T1450Z-C19",
+      "related_ids": [
+        "S20261226T1450Z-S18"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S20",
+      "key": "https://pmc.ncbi.nlm.nih.gov/articles/pmc6487893/",
+      "url": "s://pmc.ncbi.nlm.nih.gov/articles/PMC6487893/",
+      "title": "The relationship between initial threshold, learning, and generalization in perceptual learning",
+      "type": "journal article",
+      "reporter_role": "Lengyel and Fiser",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Discrimination-learning investigation",
+      "access_limit": "Specific experimental design and models.",
+      "evidence_chain": "S20261226T1450Z-C20",
+      "related_ids": [
+        "S20261226T1450Z-S15",
+        "S20261226T1450Z-S17"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S21",
+      "key": "https://pubmed.ncbi.nlm.nih.gov/34587088/",
+      "url": "s://pubmed.ncbi.nlm.nih.gov/34587088/",
+      "title": "Modeling Just Noticeable Differences in Charts",
+      "type": "journal article",
+      "reporter_role": "Lu et al.",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Empirical bar, pie and bubble charts",
+      "access_limit": "Tested graph types and configurations only.",
+      "evidence_chain": "S20261226T1450Z-C21",
+      "related_ids": [
+        "S20261226T1450Z-S22",
+        "S20261226T1450Z-S23",
+        "S20261226T1450Z-S24"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S22",
+      "key": "doi:10.1109/tvcg.2017.2744359",
+      "url": "https://doi.org/10.1109/tvcg.2017.2744359",
+      "title": "Modeling Color Difference for Visualization Design",
+      "type": "journal article",
+      "reporter_role": "Danielle Albers Szafir",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Crowdsourced point, bar and line marks",
+      "access_limit": "Crowdsourced test, not all viewing contexts.",
+      "evidence_chain": "S20261226T1450Z-C22",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S23",
+      "key": "doi:10.2352/cic.2023.31.1.6",
+      "url": "https://doi.org/10.2352/cic.2023.31.1.6",
+      "title": "The Perceptibility of Color Differences in Continuous Transitions",
+      "type": "conference paper",
+      "reporter_role": "Jan and Peter Morovič",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Pilot continuous-gradient test",
+      "access_limit": "Small pilot; not universal design threshold.",
+      "evidence_chain": "S20261226T1450Z-C23",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S24",
+      "key": "https://vgl.cs.usfca.edu/blog/posts/2026_11_18_opacity-jnd-visxvision.html",
+      "url": "s://vgl.cs.usfca.edu/blog/posts/2026_11_18_opacity-jnd-visxvision.html",
+      "title": "Opacity Perception Paper Presented at VISxVISION 2026",
+      "type": "laboratory blog",
+      "reporter_role": "University of San Francisco Visualization and Graphics Lab",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Workshop project report on opacity",
+      "access_limit": "Developer report; no outcome magnitude verified here.",
+      "evidence_chain": "S20261226T1450Z-C24",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S25",
+      "key": "https://www.tactuallabs.com/papers/designinglowlatencydirecttouchinputuist12.pdf",
+      "url": "s://www.tactuallabs.com/papers/designingLowLatencyDirectTouchInputUIST12.pdf",
+      "title": "Designing for low-latency direct-touch input",
+      "type": "conference paper",
+      "reporter_role": "Ng et al.",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Touchscreen prototype and forced-choice study",
+      "access_limit": "Prototype, task and operational criterion specific.",
+      "evidence_chain": "S20261226T1450Z-C25",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S26",
+      "key": "https://www.tactuallabs.com/papers/howfastisfastenoughchi13.pdf",
+      "url": "s://www.tactuallabs.com/papers/howFastIsFastEnoughCHI13.pdf",
+      "title": "How fast is fast enough? A study of the effects of latency in direct-touch pointing tasks",
+      "type": "conference paper",
+      "reporter_role": "Jota et al.",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Direct-touch task and feedback perception",
+      "access_limit": "Specific touchscreen prototype and task; not general UX standards.",
+      "evidence_chain": "S20261226T1450Z-C26",
+      "related_ids": [
+        "S20261226T1450Z-S25",
+        "S20261226T1450Z-S27"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S27",
+      "key": "https://www.tactuallabs.com/papers/howmuchfasterisfastenoughchi15.pdf",
+      "url": "s://www.tactuallabs.com/papers/howMuchFasterIsFastEnoughCHI15.pdf",
+      "title": "How Much Faster is Fast Enough? User Perception of Latency & Latency Improvements in Direct and Indirect Touch",
+      "type": "conference paper",
+      "reporter_role": "Study authors",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Direct/indirect input research",
+      "access_limit": "Context and apparatus specific.",
+      "evidence_chain": "S20261226T1450Z-C27",
+      "related_ids": [
+        "S20261226T1450Z-S25",
+        "S20261226T1450Z-S26"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S28",
+      "key": "https://ieeexplore.ieee.org/abstract/document/11219943",
+      "url": "s://ieeexplore.ieee.org/abstract/document/11219943",
+      "title": "Subjective Visual Quality Assessment for High-Fidelity Learning-Based Image Compression",
+      "type": "conference paper",
+      "reporter_role": "Study authors",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "50 images from five originals, 459 crowd participants, 96,200 comparisons",
+      "access_limit": "Only five source images; high-fidelity regime.",
+      "evidence_chain": "S20261226T1450Z-C28",
+      "related_ids": [
+        "S20261226T1450Z-S29"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S29",
+      "key": "https://mcl.usc.edu/mcl-jci-dataset/",
+      "url": "s://mcl.usc.edu/mcl-jci-dataset/",
+      "title": "MCL-JCI Dataset",
+      "type": "dataset documentation",
+      "reporter_role": "USC Media Communications Lab",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "50 images × 100 compression levels",
+      "access_limit": "Developer dataset description; no individual files accessed; limited images/codecs.",
+      "evidence_chain": "S20261226T1450Z-C29",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S30",
+      "key": "doi:10.1016/j.foodres.2016.10.015",
+      "url": "https://doi.org/10.1016/j.foodres.2016.10.015",
+      "title": "A consumer-based approach to salt reduction: Case study with bread",
+      "type": "journal article",
+      "reporter_role": "Antúnez, Giménez and Ares",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "303 consumers across two studies",
+      "access_limit": "Bread, sampled consumers, no long-term adoption or health conclusion.",
+      "evidence_chain": "S20261226T1450Z-C30",
+      "related_ids": [
+        "S20261226T1450Z-S31",
+        "S20261226T1450Z-S32",
+        "S20261226T1450Z-S33"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S31",
+      "key": "https://www.sciencedirect.com/science/article/abs/pii/s0950329396000365",
+      "url": "s://www.sciencedirect.com/science/article/abs/pii/S0950329396000365",
+      "title": "Pleasantness in relation to difference threshold of NaCl in mashed potato",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 1997,
+      "accessed": "2026-12-26",
+      "scope_read": "Sensory thresholds and pleasantness ratings",
+      "access_limit": "Food-specific controlled samples; no dietary advice.",
+      "evidence_chain": "S20261226T1450Z-C31",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S32",
+      "key": "https://www.sciencedirect.com/science/article/abs/pii/s0950329315000609",
+      "url": "s://www.sciencedirect.com/science/article/abs/pii/S0950329315000609",
+      "title": "Sensory discrimination testing and consumer relevance",
+      "type": "journal article",
+      "reporter_role": "Benoît Rousseau",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological discussion",
+      "access_limit": "Methodological argument, no universal meaningful effect size.",
+      "evidence_chain": "S20261226T1450Z-C32",
+      "related_ids": [
+        "S20261226T1450Z-S33",
+        "S20261226T1450Z-S35"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S33",
+      "key": "doi:10.1016/j.foodqual.2013.07.007",
+      "url": "https://doi.org/10.1016/j.foodqual.2013.07.007",
+      "title": "Triangle and tetrad protocols: Small sensory differences, resampling and consumer relevance",
+      "type": "journal article",
+      "reporter_role": "Ishii, O’Mahony and Rousseau",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "456 consumers tested apple/orange juice differences",
+      "access_limit": "Specific juices and small differences.",
+      "evidence_chain": "S20261226T1450Z-C33",
+      "related_ids": [
+        "S20261226T1450Z-S34",
+        "S20261226T1450Z-S36",
+        "S20261226T1450Z-S37",
+        "S20261226T1450Z-S38"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S34",
+      "key": "doi:10.1016/j.foodqual.2018.02.009",
+      "url": "https://doi.org/10.1016/j.foodqual.2018.02.009",
+      "title": "Comparison of triangle and tetrad discrimination methodology in an applied manner",
+      "type": "journal article",
+      "reporter_role": "Burns, Penfield, Saxton and Luckett",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Applied sensory protocol comparison",
+      "access_limit": "Tested products/conditions only.",
+      "evidence_chain": "S20261226T1450Z-C34",
+      "related_ids": [
+        "S20261226T1450Z-S37",
+        "S20261226T1450Z-S38"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S35",
+      "key": "doi:10.1016/j.foodqual.2019.02.014",
+      "url": "https://doi.org/10.1016/j.foodqual.2019.02.014",
+      "title": "Does the τ estimate from same-different test data represent a relevant sensory effect size for determining sensory equivalency?",
+      "type": "journal article",
+      "reporter_role": "Castura, King and Findlay",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "292 untrained assessors comparing foam by hand",
+      "access_limit": "Foam and tactile judgments, not broad consumer meaning.",
+      "evidence_chain": "S20261226T1450Z-C35",
+      "related_ids": [
+        "S20261226T1450Z-S32",
+        "S20261226T1450Z-S33"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S36",
+      "key": "https://www.sciencedirect.com/science/article/pii/s0950329322000532",
+      "url": "s://www.sciencedirect.com/science/article/pii/S0950329322000532",
+      "title": "The observed variance of dʹ estimates compared across the 2-AFCR, Triangle, and Tetrad tasks",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "Orange essence tasks tailored to individual judges",
+      "access_limit": "Specific trained task and concentrations.",
+      "evidence_chain": "S20261226T1450Z-C36",
+      "related_ids": [
+        "S20261226T1450Z-S34",
+        "S20261226T1450Z-S35"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S37",
+      "key": "doi:10.1111/j.1745-459x.2011.00353.x",
+      "url": "https://doi.org/10.1111/j.1745-459x.2011.00353.x",
+      "title": "The power of sensory discrimination methods revisited",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2011,
+      "accessed": "2026-12-26",
+      "scope_read": "Statistical method reassessment",
+      "access_limit": "Theoretical comparisons; empirical task demands may alter power.",
+      "evidence_chain": "S20261226T1450Z-C37",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S38",
+      "key": "doi:10.1111/j.1745-459x.2012.00386.x",
+      "url": "https://doi.org/10.1111/j.1745-459x.2012.00386.x",
+      "title": "Guiding the switch from triangle testing to tetrad testing",
+      "type": "journal article",
+      "reporter_role": "Study authors",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological industry guidance",
+      "access_limit": "Guideline rather than general experimental evidence.",
+      "evidence_chain": "S20261226T1450Z-C38",
+      "related_ids": [
+        "S20261226T1450Z-S37"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S39",
+      "key": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-food-060721-023619",
+      "url": "s://www.annualreviews.org/doi/pdf/10.1146/annurev-food-060721-023619",
+      "title": "Sensory Analysis and Consumer Preference: Best Practices",
+      "type": "review",
+      "reporter_role": "Annual Review of Food Science and Technology review authors",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Review of sensory research practice",
+      "access_limit": "Review recommendations context-specific; no direct workforce sample.",
+      "evidence_chain": "S20261226T1450Z-C39",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S40",
+      "key": "doi:10.3758/s13428-022-01948-8",
+      "url": "https://doi.org/10.3758/s13428-022-01948-8",
+      "title": "jsQuestPlus: A JavaScript implementation of the QUEST+ method for estimating psychometric function parameters in online experiments",
+      "type": "journal article",
+      "reporter_role": "Daiichiro Kuroki",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "37 browser-computer combinations",
+      "access_limit": "Simulation timing not participant threshold agreement.",
+      "evidence_chain": "S20261226T1450Z-C40",
+      "related_ids": [
+        "S20261226T1450Z-S05",
+        "S20261226T1450Z-S41"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S41",
+      "key": "https://jspsychophysics.hes.kyushu-u.ac.jp/",
+      "url": "s://jspsychophysics.hes.kyushu-u.ac.jp/",
+      "title": "jspsych-psychophysics",
+      "type": "tool documentation",
+      "reporter_role": "Daiichiro Kuroki",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Plugin documentation",
+      "access_limit": "Developer documentation; device-specific results.",
+      "evidence_chain": "S20261226T1450Z-C41",
+      "related_ids": [
+        "S20261226T1450Z-S40",
+        "S20261226T1450Z-S44",
+        "S20261224T0630Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S42",
+      "key": "doi:10.3758/s13428-024-02430-3",
+      "url": "https://doi.org/10.3758/s13428-024-02430-3",
+      "title": "PSYCHOACOUSTICS-WEB: A free online tool for the estimation of auditory thresholds",
+      "type": "journal article",
+      "reporter_role": "Grassi et al.",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Web tool research publication",
+      "access_limit": "Developer report; no claim of clinical use or universal hardware accuracy.",
+      "evidence_chain": "S20261226T1450Z-C42",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S43",
+      "key": "https://psychopy.org/online/cautions.html",
+      "url": "s://psychopy.org/online/cautions.html",
+      "title": "Caveats and cautions",
+      "type": "tool documentation",
+      "reporter_role": "PsychoPy developers",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Official online experiment guidance",
+      "access_limit": "Documentation, not comparison experiment.",
+      "evidence_chain": "S20261226T1450Z-C43",
+      "related_ids": [
+        "S20261226T1450Z-S44",
+        "S20261224T0630Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S44",
+      "key": "https://pubmed.ncbi.nlm.nih.gov/33005482/",
+      "url": "s://pubmed.ncbi.nlm.nih.gov/33005482/",
+      "title": "The timing mega-study: comparing a range of experiment generators, both lab-based and online",
+      "type": "journal article",
+      "reporter_role": "Bridges et al.",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Over 110,000 trials across research software",
+      "access_limit": "Historical versions and restricted hardware; not current blanket ranking.",
+      "evidence_chain": "S20261226T1450Z-C44",
+      "related_ids": [
+        "S20261224T0630Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1450Z-S45",
+      "key": "https://predictive-brain-lab.github.io/lab-wiki/documents/behav-testing/psychophysics.html",
+      "url": "s://predictive-brain-lab.github.io/Lab-Wiki/documents/behav-testing/psychophysics.html",
+      "title": "Psychophysics",
+      "type": "practitioner documentation",
+      "reporter_role": "Predictive Brain Lab",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Lab onboarding wiki",
+      "access_limit": "Lab recommendations not independent validation.",
+      "evidence_chain": "S20261226T1450Z-C45",
+      "related_ids": []
+    },
+    {
+      "id": "S20261226T1450Z-S46",
+      "key": "https://comp0160.github.io/lab1.html",
+      "url": "s://comp0160.github.io/lab1.html",
+      "title": "Lab Session 1: Psychophysics",
+      "type": "course",
+      "reporter_role": "Perception & Interfaces course team",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Teaching lab",
+      "access_limit": "Course exercise, no evaluations of learning outcome.",
+      "evidence_chain": "S20261226T1450Z-C46",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1450Z-O01",
+      "source_id": "S20261226T1450Z-S01",
+      "locator": "Simulations and empirical visual two-choice experiment",
+      "evidence_kind": "comparative study",
+      "observation": "Simulated Bayesian superiority did not carry over to empirical results: neither estimator converged to a value and efficiency appeared similar.",
+      "interpretation": "A more efficient simulated threshold algorithm may not create a better empirical measurement.",
+      "limits": "One visual experiment; causes not isolated.",
+      "context": [
+        "Experimental psychophysics"
+      ],
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "comparative study"
+      ],
+      "activities": [
+        "select measurement procedure"
+      ],
+      "methods": [
+        "adaptive threshold estimation",
+        "simulation",
+        "empirical comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "methodological uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O02",
+      "source_id": "S20261226T1450Z-S02",
+      "locator": "69 participants in independent detection test blocks; independent 46-person supplementary sample",
+      "evidence_kind": "journal article",
+      "observation": "Target 70% accuracy: proposed staircase yielded 71% versus 84–85% for three alternatives; supplementary sample targeted 90% and converged. Classical hit rates alone confound sensitivity and criterion.",
+      "interpretation": "A reported detection threshold can contain both perception and responding criterion.",
+      "limits": "Specific experiment; authors' designation bias-free is conditional.",
+      "context": [
+        "Perception research"
+      ],
+      "regions": [
+        "Italy",
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "define threshold"
+      ],
+      "methods": [
+        "catch trials",
+        "balanced accuracy",
+        "threshold estimation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "response bias",
+        "emerging method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O03",
+      "source_id": "S20261226T1450Z-S03",
+      "locator": "Methodological appendix",
+      "evidence_kind": "methodological chapter",
+      "observation": "Separates empirical criterion-level performance from theoretical all-or-nothing threshold; classical procedures conflate criterion and sensitivity.",
+      "interpretation": "Threshold does not automatically name a boundary of conscious perception.",
+      "limits": "Historical methodological discussion, not current validation.",
+      "context": [
+        "Visual performance research"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological chapter"
+      ],
+      "activities": [
+        "operationalize perception"
+      ],
+      "methods": [
+        "signal detection theory"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "construct distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O04",
+      "source_id": "S20261226T1450Z-S04",
+      "locator": "Theory, simulations and experimental evaluation",
+      "evidence_kind": "journal article",
+      "observation": "Examines whether Bayesian sampling and final estimation choices alter precision and bias.",
+      "interpretation": "Prior and estimator are part of what counts as a threshold determination.",
+      "limits": "Historical tested variants, not general proof.",
+      "context": [
+        "Psychophysics"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "design experiment"
+      ],
+      "methods": [
+        "Bayesian adaptive measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O05",
+      "source_id": "S20261226T1450Z-S05",
+      "locator": "72 adults across size, orientation and temporal discrimination tasks",
+      "evidence_kind": "journal article",
+      "observation": "PSE estimates did not differ between procedures, but 64-trial QUEST+ systematically underestimated JND; for simultaneity, QUEST+ mean 4.79 vs constant stimuli 7.66 and staircase 5.88.",
+      "interpretation": "A procedure efficient for subjective equivalence is not necessarily accurate for discrimination sensitivity.",
+      "limits": "Visual tasks; assumes particular psychometric models.",
+      "context": [
+        "Cognitive psychology"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "compare procedures"
+      ],
+      "methods": [
+        "adaptive estimation",
+        "constant stimuli"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method generalization"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O06",
+      "source_id": "S20261226T1450Z-S06",
+      "locator": "Auditory gap detection plus simulated random responses",
+      "evidence_kind": "journal article",
+      "observation": "Increasing lapses particularly harmed up-down efficiency; UML better estimated threshold and slope in that comparison.",
+      "interpretation": "Fatigue or inattention can reshape method choice.",
+      "limits": "Simulated lapses not equivalent to all actual mistakes.",
+      "context": [
+        "Auditory perception"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "estimate discrimination"
+      ],
+      "methods": [
+        "adaptive comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "lapse sensitivity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O07",
+      "source_id": "S20261226T1450Z-S07",
+      "locator": "Monte Carlo methodology",
+      "evidence_kind": "journal article",
+      "observation": "Ignoring stimulus-independent errors can bias fits; small psychophysical data sets can violate asymptotic goodness-of-fit approximations.",
+      "interpretation": "The fit is not just a descriptive convenience when testing hypotheses.",
+      "limits": "Simulated conditions are model-dependent.",
+      "context": [
+        "Experimental psychology"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "estimate psychometric curve"
+      ],
+      "methods": [
+        "constrained likelihood",
+        "resampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "fit uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O08",
+      "source_id": "S20261226T1450Z-S08",
+      "locator": "Companion methodological simulation",
+      "evidence_kind": "journal article",
+      "observation": "Choice of measurement points and curve family affected reliability and width of bootstrap intervals.",
+      "interpretation": "Sampling decisions shape uncertainty about thresholds.",
+      "limits": "Same methodological project as Part I; simulated models.",
+      "context": [
+        "Experimental psychology"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "assess interval"
+      ],
+      "methods": [
+        "bootstrap",
+        "sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "quantifying uncertainty"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O09",
+      "source_id": "S20261226T1450Z-S09",
+      "locator": "Method comparison",
+      "evidence_kind": "journal article",
+      "observation": "Authors report Bayesian posterior approach superior to conventional likelihood plus bootstrap in tested settings.",
+      "interpretation": "Existing inference approaches already aim to retain uncertainty.",
+      "limits": "Specific simulations and assumptions; no universal comparison.",
+      "context": [
+        "Psychophysics"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "estimate function"
+      ],
+      "methods": [
+        "Bayesian inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O10",
+      "source_id": "S20261226T1450Z-S10",
+      "locator": "Simulation-based beta-binomial fitting",
+      "evidence_kind": "journal article",
+      "observation": "Authors find interval coverage more robust under excess trial variability; width estimates can be strongly influenced by prior for small samples.",
+      "interpretation": "A confidence interval can be misleading when observer behaviour changes during measurement.",
+      "limits": "Model and prior dependent; not a general remedy.",
+      "context": [
+        "Perceptual science"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "fit curves"
+      ],
+      "methods": [
+        "Bayesian beta-binomial"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "nonstationarity",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O11",
+      "source_id": "S20261226T1450Z-S11",
+      "locator": "Official software overview",
+      "evidence_kind": "tool documentation",
+      "observation": "Current version provides beta-binomial estimation; older tools remain downloadable but are unmaintained or unreliable in some estimates.",
+      "interpretation": "Version and assumptions matter more than generic tool availability.",
+      "limits": "Developer account, no independent current benchmark.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tool documentation"
+      ],
+      "activities": [
+        "fit data"
+      ],
+      "methods": [
+        "psychometric inference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "maintenance",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O12",
+      "source_id": "S20261226T1450Z-S12",
+      "locator": "Perceptual decision theory discussion",
+      "evidence_kind": "journal article",
+      "observation": "Lapse rate may represent difficulties in implementing the task as well as intermittent attention; estimates require many easy trials.",
+      "interpretation": "A single performance statistic can reflect different cognitive mechanisms.",
+      "limits": "Mechanistic discussion, no general diagnostic inference.",
+      "context": [
+        "Decision science"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "interpret function"
+      ],
+      "methods": [
+        "psychometric modeling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative explanation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O13",
+      "source_id": "S20261226T1450Z-S13",
+      "locator": "Methodological analysis of children's task performance",
+      "evidence_kind": "journal article",
+      "observation": "Incorrect responses due to lack of attention cannot be identified from answers alone; simulated lapse effects distort thresholds differently from correlations.",
+      "interpretation": "Threshold uncertainty includes task engagement, not just sensory ability.",
+      "limits": "Age-specific context, assumptions about simulated lapses.",
+      "context": [
+        "Developmental research"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "interpret response"
+      ],
+      "methods": [
+        "simulation",
+        "psychophysical measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unobservable explanation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O14",
+      "source_id": "S20261226T1450Z-S14",
+      "locator": "Perceptual learning measurement",
+      "evidence_kind": "journal article",
+      "observation": "A quick Change Detection method compared with staircase and random selection in simulation and a four-choice motion task; authors report improved estimation of the learning time course.",
+      "interpretation": "Change in threshold may be the object rather than nuisance.",
+      "limits": "Only suitable for changes slow enough relative to model convergence; tested task and model.",
+      "context": [
+        "Perceptual learning"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "measure learning"
+      ],
+      "methods": [
+        "dynamic psychometric estimation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "changing phenomenon"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O15",
+      "source_id": "S20261226T1450Z-S15",
+      "locator": "Orientation discrimination training and transfer",
+      "evidence_kind": "journal article",
+      "observation": "Early learning transferred across orientation/location; later training yielded specificity despite variable individual learning rates.",
+      "interpretation": "Practice that changes measurement sensitivity may not generalize.",
+      "limits": "Specific visual paradigm.",
+      "context": [
+        "Perceptual learning"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "assess transfer"
+      ],
+      "methods": [
+        "training",
+        "transfer comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample to generalized mastery"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O16",
+      "source_id": "S20261226T1450Z-S16",
+      "locator": "Training and double-training comparison",
+      "evidence_kind": "journal article",
+      "observation": "Finds transfer in some double-training conditions, but longer threshold training preserved location specificity.",
+      "interpretation": "Contrasting findings may reflect training details rather than simply contradictory theories.",
+      "limits": "Limited to tested tasks.",
+      "context": [
+        "Perceptual learning"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "compare learning trajectories"
+      ],
+      "methods": [
+        "training transfer experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "boundary condition"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O17",
+      "source_id": "S20261226T1450Z-S17",
+      "locator": "Training and transfer with task difficulty held constant",
+      "evidence_kind": "journal article",
+      "observation": "Precision of transfer task influenced specificity even with similar accuracy levels.",
+      "interpretation": "Difficulty and precision are not interchangeable.",
+      "limits": "Specific contrast/orientation tasks.",
+      "context": [
+        "Vision science"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "interpret generalized skill"
+      ],
+      "methods": [
+        "controlled transfer task"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "construct distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O18",
+      "source_id": "S20261226T1450Z-S18",
+      "locator": "Near-threshold contrast and orientation tasks",
+      "evidence_kind": "journal article",
+      "observation": "No significant transfer to untrained discrimination tasks after accounting for pretest and suprathreshold exposure effects.",
+      "interpretation": "Transfer across features is not implied by transfer across locations.",
+      "limits": "Specific visual tasks.",
+      "context": [
+        "Vision science"
+      ],
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "test transfer"
+      ],
+      "methods": [
+        "controlled training comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "negative result"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O19",
+      "source_id": "S20261226T1450Z-S19",
+      "locator": "Multiple visual tasks and contrast control",
+      "evidence_kind": "journal article",
+      "observation": "Observed transfer between distinct tasks in a pattern predicted by relative stimulus complexity.",
+      "interpretation": "Generalizable improvement is possible, but depends on task relation.",
+      "limits": "Specific tasks, not broad skills.",
+      "context": [
+        "Vision science"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "study skill transfer"
+      ],
+      "methods": [
+        "pre/post comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O20",
+      "source_id": "S20261226T1450Z-S20",
+      "locator": "Discrimination-learning investigation",
+      "evidence_kind": "journal article",
+      "observation": "Initial thresholds related to amount of learning, and longer training negatively related to generalization in investigated conditions.",
+      "interpretation": "Initial individual measurement affects interpretation of improvement.",
+      "limits": "Specific experimental design and models.",
+      "context": [
+        "Cognitive science"
+      ],
+      "regions": [
+        "Hungary"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "compare learning"
+      ],
+      "methods": [
+        "threshold",
+        "learning",
+        "generalization"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "baseline dependence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O21",
+      "source_id": "S20261226T1450Z-S21",
+      "locator": "Empirical bar, pie and bubble charts",
+      "evidence_kind": "journal article",
+      "observation": "Distance affected bar comparisons; intensity affected pie; both affected bubbles in tested stimuli.",
+      "interpretation": "A difference in data may be faithfully encoded but not visually discriminable.",
+      "limits": "Tested graph types and configurations only.",
+      "context": [
+        "Data visualization"
+      ],
+      "regions": [
+        "China",
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "evaluate charts"
+      ],
+      "methods": [
+        "perceptual experiment",
+        "modeling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "design measurement"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O22",
+      "source_id": "S20261226T1450Z-S22",
+      "locator": "Crowdsourced point, bar and line marks",
+      "evidence_kind": "journal article",
+      "observation": "Ability to detect color differences varied with mark type; large uniform color fields are an incomplete basis for design guidelines.",
+      "interpretation": "The reference display changes perceptual access.",
+      "limits": "Crowdsourced test, not all viewing contexts.",
+      "context": [
+        "Visualization research"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "evaluate encoding"
+      ],
+      "methods": [
+        "crowdsourced perception comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "context dependency"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O23",
+      "source_id": "S20261226T1450Z-S23",
+      "locator": "Pilot continuous-gradient test",
+      "evidence_kind": "conference paper",
+      "observation": "Estimates around 0.5–0.8 ΔE2000 for few evaluated stimuli, near values for adjoining solid colors.",
+      "interpretation": "Gradients merit separate measurement rather than assuming patch comparisons transfer.",
+      "limits": "Small pilot; not universal design threshold.",
+      "context": [
+        "Color imaging"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "evaluate gradients"
+      ],
+      "methods": [
+        "color discrimination"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "underexplored stimulus"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O24",
+      "source_id": "S20261226T1450Z-S24",
+      "locator": "Workshop project report on opacity",
+      "evidence_kind": "laboratory blog",
+      "observation": "Describes 96-trial within-participant comparison of 48 opacity pairs using two color schemes, with a 75%-correct criterion.",
+      "interpretation": "Questions about perceptibility of opacity remain distinct from color and length.",
+      "limits": "Developer report; no outcome magnitude verified here.",
+      "context": [
+        "Visualization research"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "laboratory blog"
+      ],
+      "activities": [
+        "explore encoding"
+      ],
+      "methods": [
+        "forced choice",
+        "psychometric model"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "emerging research"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O25",
+      "source_id": "S20261226T1450Z-S25",
+      "locator": "Touchscreen prototype and forced-choice study",
+      "evidence_kind": "conference paper",
+      "observation": "Participants compared response latency against a 1 ms reference in controlled tasks; uncertainty option excluded.",
+      "interpretation": "Research on perceptible latency differs from benchmark timing.",
+      "limits": "Prototype, task and operational criterion specific.",
+      "context": [
+        "Human-computer interaction"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "assess latency"
+      ],
+      "methods": [
+        "forced choice"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "performance perception"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O26",
+      "source_id": "S20261226T1450Z-S26",
+      "locator": "Direct-touch task and feedback perception",
+      "evidence_kind": "conference paper",
+      "observation": "Hand-on feedback JND averaged 64 ms (SD 24; range 20–100); performance gains below low latencies were limited in tested task.",
+      "interpretation": "Noticeability and actual task performance need separate endpoints.",
+      "limits": "Specific touchscreen prototype and task; not general UX standards.",
+      "context": [
+        "HCI"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "evaluate interaction"
+      ],
+      "methods": [
+        "pointing task",
+        "discrimination"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "perception vs performance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O27",
+      "source_id": "S20261226T1450Z-S27",
+      "locator": "Direct/indirect input research",
+      "evidence_kind": "conference paper",
+      "observation": "Compares latency improvements between modalities, motivated by prior task-dependent differences and differing prototypes.",
+      "interpretation": "A threshold measured in one interaction is not necessarily a target for another.",
+      "limits": "Context and apparatus specific.",
+      "context": [
+        "HCI"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "compare interfaces"
+      ],
+      "methods": [
+        "latency comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "task specificity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O28",
+      "source_id": "S20261226T1450Z-S28",
+      "locator": "50 images from five originals, 459 crowd participants, 96,200 comparisons",
+      "evidence_kind": "conference paper",
+      "observation": "Best objective metric still tended to estimate quality too optimistically; JND scale derived from human triplets.",
+      "interpretation": "Metric optimization can miss the smallest observer-visible changes.",
+      "limits": "Only five source images; high-fidelity regime.",
+      "context": [
+        "Image coding research"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "conference paper"
+      ],
+      "activities": [
+        "evaluate media quality"
+      ],
+      "methods": [
+        "pair/triplet psychophysics",
+        "metric comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample to proxy"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O29",
+      "source_id": "S20261226T1450Z-S29",
+      "locator": "50 images × 100 compression levels",
+      "evidence_kind": "dataset documentation",
+      "observation": "Project records 30 JND samples per image to characterize observer-visible quality, beyond PSNR.",
+      "interpretation": "Research dataset makes perceptual compression endpoints available.",
+      "limits": "Developer dataset description; no individual files accessed; limited images/codecs.",
+      "context": [
+        "Image processing"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "dataset documentation"
+      ],
+      "activities": [
+        "benchmark quality"
+      ],
+      "methods": [
+        "subjective threshold database"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing resource"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O30",
+      "source_id": "S20261226T1450Z-S30",
+      "locator": "303 consumers across two studies",
+      "evidence_kind": "journal article",
+      "observation": "Sequential difference thresholds ranged 9.4–14.3% relative to controls, but 99-person hedonic test found two preference groups.",
+      "interpretation": "Detectable difference and liking are separate research phenomena.",
+      "limits": "Bread, sampled consumers, no long-term adoption or health conclusion.",
+      "context": [
+        "Sensory consumer science"
+      ],
+      "regions": [
+        "Uruguay"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "evaluate product changes"
+      ],
+      "methods": [
+        "paired comparisons",
+        "hedonic evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "individual heterogeneity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O31",
+      "source_id": "S20261226T1450Z-S31",
+      "locator": "Sensory thresholds and pleasantness ratings",
+      "evidence_kind": "journal article",
+      "observation": "Multiple just-noticeable differences were necessary for statistically significant preference changes in tested flavors.",
+      "interpretation": "Discriminability is not hedonic relevance.",
+      "limits": "Food-specific controlled samples; no dietary advice.",
+      "context": [
+        "Sensory studies"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "evaluate preference"
+      ],
+      "methods": [
+        "difference threshold",
+        "preference rating"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "construct distinction"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O32",
+      "source_id": "S20261226T1450Z-S32",
+      "locator": "Methodological discussion",
+      "evidence_kind": "journal article",
+      "observation": "Non-significant triangle test does not establish small enough difference; authors argue for specifying relevant difference and error tolerances.",
+      "interpretation": "Test significance and decision relevance require different definitions.",
+      "limits": "Methodological argument, no universal meaningful effect size.",
+      "context": [
+        "Industrial sensory science"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "define meaningful difference"
+      ],
+      "methods": [
+        "power",
+        "equivalence testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "misuse concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O33",
+      "source_id": "S20261226T1450Z-S33",
+      "locator": "456 consumers tested apple/orange juice differences",
+      "evidence_kind": "journal article",
+      "observation": "Non-significant discrimination could coexist with significant preference; compares protocols on small differences.",
+      "interpretation": "Even a statistically stronger discrimination test is not a consumer-preference test.",
+      "limits": "Specific juices and small differences.",
+      "context": [
+        "Sensory science"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "test preference"
+      ],
+      "methods": [
+        "triangle",
+        "tetrad",
+        "preference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory result"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O34",
+      "source_id": "S20261226T1450Z-S34",
+      "locator": "Applied sensory protocol comparison",
+      "evidence_kind": "journal article",
+      "observation": "General outcomes similar, tetrad often lower variance but triangle effect size consistently higher; one-third showed >50% perceptual-noise increase.",
+      "interpretation": "Theoretical power can be lost when task changes the signal.",
+      "limits": "Tested products/conditions only.",
+      "context": [
+        "Sensory science"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "compare methods"
+      ],
+      "methods": [
+        "triangle",
+        "tetrad"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "empirical counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O35",
+      "source_id": "S20261226T1450Z-S35",
+      "locator": "292 untrained assessors comparing foam by hand",
+      "evidence_kind": "journal article",
+      "observation": "Same-different and tetrad produced different discriminal distances; authors advise against unadjusted comparison.",
+      "interpretation": "Nominally similar sensory tasks may measure distinct psychological constructs.",
+      "limits": "Foam and tactile judgments, not broad consumer meaning.",
+      "context": [
+        "Sensory science"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "evaluate equivalence"
+      ],
+      "methods": [
+        "paired tasks",
+        "bootstrap"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "construct validity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O36",
+      "source_id": "S20261226T1450Z-S36",
+      "locator": "Orange essence tasks tailored to individual judges",
+      "evidence_kind": "journal article",
+      "observation": "2-AFCR showed lower variance than both alternatives at hard level and triangle at medium level. No variance differences at easy level.",
+      "interpretation": "More stimuli does not guarantee more reliable estimates.",
+      "limits": "Specific trained task and concentrations.",
+      "context": [
+        "Sensory science"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "choose test"
+      ],
+      "methods": [
+        "paired task comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "precision trade-off"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O37",
+      "source_id": "S20261226T1450Z-S37",
+      "locator": "Statistical method reassessment",
+      "evidence_kind": "journal article",
+      "observation": "Prior normal approximation underestimated samples; tetrad theoretically powerful, sometimes one-third triangle sample size.",
+      "interpretation": "Task decision rules and statistical approximations affect research cost.",
+      "limits": "Theoretical comparisons; empirical task demands may alter power.",
+      "context": [
+        "Sensory science"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "plan discrimination test"
+      ],
+      "methods": [
+        "power analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method development"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O38",
+      "source_id": "S20261226T1450Z-S38",
+      "locator": "Methodological industry guidance",
+      "evidence_kind": "journal article",
+      "observation": "Provides comparisons to assess whether additional fourth stimulus undermines theoretical power gain.",
+      "interpretation": "Method adoption is conditional, not a universal upgrade.",
+      "limits": "Guideline rather than general experimental evidence.",
+      "context": [
+        "Sensory industry"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "select procedure"
+      ],
+      "methods": [
+        "method comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing guidance"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O39",
+      "source_id": "S20261226T1450Z-S39",
+      "locator": "Review of sensory research practice",
+      "evidence_kind": "review",
+      "observation": "Threshold tests labor-intensive; even trained assessors vary; difference tests answer limited questions rather than nature or liking.",
+      "interpretation": "Research practitioners need to distinguish their aims before measuring.",
+      "limits": "Review recommendations context-specific; no direct workforce sample.",
+      "context": [
+        "Food sensory science"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "review"
+      ],
+      "activities": [
+        "formulate test"
+      ],
+      "methods": [
+        "threshold",
+        "discrimination",
+        "preference"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "practice concern"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O40",
+      "source_id": "S20261226T1450Z-S40",
+      "locator": "37 browser-computer combinations",
+      "evidence_kind": "journal article",
+      "observation": "Authors report mean next-stimulus determination under 1 ms; integrations with jsPsych, PsychoJS and lab.js.",
+      "interpretation": "Existing browser implementation broadens feasible study settings.",
+      "limits": "Simulation timing not participant threshold agreement.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "run adaptive task"
+      ],
+      "methods": [
+        "software simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O41",
+      "source_id": "S20261226T1450Z-S41",
+      "locator": "Plugin documentation",
+      "evidence_kind": "tool documentation",
+      "observation": "Supports refresh-synchronized presentation, recent accuracy checks and stimulus adjustment in browser experiments.",
+      "interpretation": "Researchers can already implement online psychophysical tasks using plugins.",
+      "limits": "Developer documentation; device-specific results.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "Japan"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tool documentation"
+      ],
+      "activities": [
+        "present stimuli"
+      ],
+      "methods": [
+        "web psychophysics"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing tool"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O42",
+      "source_id": "S20261226T1450Z-S42",
+      "locator": "Web tool research publication",
+      "evidence_kind": "journal article",
+      "observation": "Provides documented browser-based adaptive tracking for classic auditory tasks without programming skills; supports classroom, laboratory and online studies.",
+      "interpretation": "Access to a measurement tool differs from research configurability.",
+      "limits": "Developer report; no claim of clinical use or universal hardware accuracy.",
+      "context": [
+        "Auditory research"
+      ],
+      "regions": [
+        "Italy"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "design auditory study"
+      ],
+      "methods": [
+        "web measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing tool"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O43",
+      "source_id": "S20261226T1450Z-S43",
+      "locator": "Official online experiment guidance",
+      "evidence_kind": "tool documentation",
+      "observation": "Notes frame-rate, audio device, viewing size and hardware differences and checks for online experiments.",
+      "interpretation": "Moving online expands access yet changes measurement conditions.",
+      "limits": "Documentation, not comparison experiment.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "tool documentation"
+      ],
+      "activities": [
+        "prepare remote study"
+      ],
+      "methods": [
+        "online calibration",
+        "environment checks"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O44",
+      "source_id": "S20261226T1450Z-S44",
+      "locator": "Over 110,000 trials across research software",
+      "evidence_kind": "journal article",
+      "observation": "Four laboratory packages achieved sub-ms mean precision on tested devices; web generally more variable, but often suitable.",
+      "interpretation": "Hardware/software timing can matter when measuring small differences.",
+      "limits": "Historical versions and restricted hardware; not current blanket ranking.",
+      "context": [
+        "Behavioral research"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "journal article"
+      ],
+      "activities": [
+        "compare timing"
+      ],
+      "methods": [
+        "timing benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1450Z-O45",
+      "source_id": "S20261226T1450Z-S45",
+      "locator": "Lab onboarding wiki",
+      "evidence_kind": "practitioner documentation",
+      "observation": "Collects procedural choices, assumptions and references for estimating thresholds, including short rather than long adaptive runs.",
+      "interpretation": "Researchers disseminate practical know-how beyond formal articles.",
+      "limits": "Lab recommendations not independent validation.",
+      "context": [
+        "Laboratory training"
+      ],
+      "regions": [
+        "not established"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner documentation"
+      ],
+      "activities": [
+        "learn methods"
+      ],
+      "methods": [
+        "adaptive measurement"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "practice knowledge"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1450Z-O46",
+      "source_id": "S20261226T1450Z-S46",
+      "locator": "Teaching lab",
+      "evidence_kind": "course",
+      "observation": "Students conduct detection and brightness comparisons, then discuss whether each experiment measures its intended quantity and how pooling changes findings.",
+      "interpretation": "Research expertise includes learning how operationalization changes meaning.",
+      "limits": "Course exercise, no evaluations of learning outcome.",
+      "context": [
+        "HCI education"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "course"
+      ],
+      "activities": [
+        "learn method"
+      ],
+      "methods": [
+        "experiential methods training"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing learning resource"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Consider thresholding in qualitatively different research domains only after checking existing evidence; next open-ended exploration need not follow psychophysics. Potential follow-up: practitioner decisions about meaningful differences before measurement, including null findings with real-world preferences; compare with previous inventory's equivalence and minimum-effect discussions."
+}
