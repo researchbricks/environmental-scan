@@ -1,0 +1,1818 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1720Z",
+  "scheduled_for": "2026-12-26T17:20:00Z",
+  "recorded_at": "2026-12-26T17:26:50.294Z",
+  "note_path": "rounds/ongoing/2026-12-26/1720Z.md",
+  "status": "evidence",
+  "question": "When researchers cannot uniquely recover a quantity even with arbitrarily many observations of the existing kind, how can the set of compatible answers become a substantive research result? Distinguish identified sets, sampling confidence intervals, changing the estimand, model and measurement error, and computational approximation. Which changes in study design or explicit assumptions can narrow a set, and when is retaining a wide range or ordinary direct measurement preferable?",
+  "queries": [
+    "partial identification Manski bounds empirical research identification regions missing data treatment effects applications research Lee bounds",
+    "partial identification ecological inference Duncan Davis bounds aggregate data voting research limitations",
+    "partial identification prevalence missing information surveys bounds application empirical research assumptions",
+    "partial identification statistical inference confidence intervals Imbens Manski Stoye review software R bounds",
+    "partial identification Manski Pepper empirical application education returns schooling bounds arrest deterrence data empirical nonpolitical",
+    "partial identification Lee bounds field experiment schooling employment attrition Lee 2009 Job Corps replication generalized Lee bounds Semenova",
+    "partial identification measurement error survey misclassification bounds empirical data research disability employment",
+    "partial identification bounds causal inference software R package causaloptim autobounds GitHub issue",
+    "partial identification Manski bounds education returns schooling monotone instrumental variables econometrica 2000",
+    "partial identification missing data scientific research bounds climate ecology population size biodiversity partial identification",
+    "partial identification sensitivity analysis imperfect diagnostic tests seroprevalence Manski Molinari empirical bounds",
+    "partial identification R package bounds missing data empirical software GitHub Lee bounds attrition World Bank blog comments",
+    "Coppock Gerber Green Kern double sampling bounds nonignorable attrition 2017 empirical study follow up",
+    "Duarte Finkelstein Knox Mummolo Shpitser automated causal inference discrete settings bounds applications autobounds",
+    "partial identification bounds empirical income inequality missing data Horowitz Manski 1998 surveys income distribution bounds",
+    "partial identification in practice public health Manski Molinari bounds clinical research applied empirical study identification region confidence intervals",
+    "partial identification bounds empirical research inequality income surveys discrimination nonresponse Manski Molinari",
+    "partial identification survey prevalence bounds nonresponse vaccination 2021 authors Embracing Uncertainty",
+    "partial identification climate model uncertainty Manski 2021 climate models authors",
+    "partial identification bounds capture recapture population size heterogeneity Link 2003 nonidentifiability population size",
+    "\"Selection bias and measures of inequality\" bounds authors doi",
+    "\"Embracing Uncertainty: The Value of Partial Identification\" authors",
+    "\"Identification and estimation of statistical functionals using incomplete data\" authors doi",
+    "\"Estimating population sizes for capture–recapture sampling with binomial mixtures\" author doi"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory screening",
+      "reason": "Physical analog models, material origin, missing traces, aggregation reversal, challenges/prizes, joint attention, expertise location, metaphors, and accelerated aging all returned prior direct sessions and were deferred. Partial identification was present in 23 Dec 23:40, but not a focused comparative inventory of set-valued quantities, inference and design choices."
+    },
+    {
+      "candidate": "Search path",
+      "reason": "Started with missing-data methodology, then school and job-training evaluation, critical practitioner discussions and linked comments, follow-up designs, software implementations, confidence sets, joint measurement error, climate model uncertainty, and privacy-constrained population inference. Abstract/accessible text and metadata only where publisher text was inaccessible; no software executed."
+    },
+    {
+      "candidate": "Excluded",
+      "reason": "Manski 2005 (S20261223T2340Z-S13) and Link 2003 (S20261225T2350Z-S01) duplicate keys; their later discussions are new evidence. Electoral case examples not inventoried because other contexts suffice. No personal records, individual-level outcomes, clinical or political recommendations retained."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1720Z-S01",
+      "key": "doi:10.1016/s0304-4076(97)00077-8",
+      "url": "https://doi.org/10.1016/s0304-4076(97)00077-8",
+      "title": "Censoring of outcomes and regressors due to survey nonresponse: Identification and estimation using weights and imputations",
+      "type": "methodological study",
+      "reporter_role": "Joel L. Horowitz; Charles F. Manski",
+      "published": 1998,
+      "accessed": "2026-12-26",
+      "scope_read": "Theoretical analysis illustrated with National Longitudinal Survey of Youth",
+      "access_limit": "Bounds depend on observed and allowed outcome information; illustration does not establish typical bias in all surveys.",
+      "evidence_chain": "S20261226T1720Z-C01",
+      "related_ids": [
+        "S20261223T2340Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S02",
+      "key": "doi:10.1016/j.jeconom.2005.02.007",
+      "url": "https://doi.org/10.1016/j.jeconom.2005.02.007",
+      "title": "Identification and estimation of statistical functionals using incomplete data",
+      "type": "methodological study",
+      "reporter_role": "Joel Horowitz; Charles F. Manski",
+      "published": 2006,
+      "accessed": "2026-12-26",
+      "scope_read": "General functional analysis and best linear prediction under squared loss",
+      "access_limit": "A broad functional or unbounded outcomes may make the bounds uninformative.",
+      "evidence_chain": "S20261226T1720Z-C02",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261223T2340Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S03",
+      "key": "doi:10.1146/annurev.economics.050708.143401",
+      "url": "https://doi.org/10.1146/annurev.economics.050708.143401",
+      "title": "Partial Identification in Econometrics",
+      "type": "review article",
+      "reporter_role": "Elie Tamer",
+      "published": 2010,
+      "accessed": "2026-12-26",
+      "scope_read": "Review of identified sets and statistical inference",
+      "access_limit": "Expository review not adoption or usability evidence.",
+      "evidence_chain": "S20261226T1720Z-C03",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261226T1720Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S04",
+      "key": "url:https://ifs.org.uk/publications/confidence-intervals-partially-identified-parameters",
+      "url": "https://ifs.org.uk/publications/confidence-intervals-partially-identified-parameters",
+      "title": "Confidence intervals for partially identified parameters",
+      "type": "working paper",
+      "reporter_role": "Guido Imbens; Charles F. Manski",
+      "published": 2003,
+      "accessed": "2026-12-26",
+      "scope_read": "Working paper distinguishing two coverage targets",
+      "access_limit": "Asymptotic results under stated regularity conditions; paper is earlier version of 2004 publication.",
+      "evidence_chain": "S20261226T1720Z-C04",
+      "related_ids": [
+        "S20261226T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S05",
+      "key": "url:https://ifs.org.uk/publications/more-confidence-intervals-partially-identified-parameters",
+      "url": "https://ifs.org.uk/publications/more-confidence-intervals-partially-identified-parameters",
+      "title": "More on confidence intervals for partially identified parameters",
+      "type": "working paper",
+      "reporter_role": "Jörg Stoye",
+      "published": 2008,
+      "accessed": "2026-12-26",
+      "scope_read": "Working paper extending Imbens–Manski analysis",
+      "access_limit": "Working paper; theoretical conditions, not empirical implementation evaluation.",
+      "evidence_chain": "S20261226T1720Z-C05",
+      "related_ids": [
+        "S20261226T1720Z-S04"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S06",
+      "key": "url:https://arxiv.org/abs/2010.10484",
+      "url": "https://arxiv.org/abs/2010.10484",
+      "title": "A Simple, Short, but Never-Empty Confidence Interval for Partially Identified Parameters",
+      "type": "preprint",
+      "reporter_role": "Jörg Stoye",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Preprint with theory, simulation and empirical example",
+      "access_limit": "Preprint as accessed; pseudotrue target is not a guarantee of valid substantive assumptions.",
+      "evidence_chain": "S20261226T1720Z-C06",
+      "related_ids": [
+        "S20261226T1720Z-S04",
+        "S20261226T1720Z-S05"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S07",
+      "key": "doi:10.1111/1468-0262.t01-1-00144a",
+      "url": "https://doi.org/10.1111/1468-0262.t01-1-00144a",
+      "title": "Monotone Instrumental Variables: With an Application to the Returns to Schooling",
+      "type": "methodological study",
+      "reporter_role": "Charles F. Manski; John V. Pepper",
+      "published": 2000,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological and empirical NLSY wage application",
+      "access_limit": "Specific historical cohort and model assumptions; no general estimate of all education effects.",
+      "evidence_chain": "S20261226T1720Z-C07",
+      "related_ids": [
+        "S20261226T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S08",
+      "key": "doi:10.1016/j.econlet.2013.05.029",
+      "url": "https://doi.org/10.1016/j.econlet.2013.05.029",
+      "title": "A note on bounding average treatment effects",
+      "type": "methodological study",
+      "reporter_role": "Lukáš Lafférs",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological correction and mother-child schooling illustration",
+      "access_limit": "Accessed abstract and introductory excerpt; nonnested assumptions cannot be treated as interchangeable.",
+      "evidence_chain": "S20261226T1720Z-C08",
+      "related_ids": [
+        "S20261226T1720Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S09",
+      "key": "doi:10.1111/j.1467-937x.2009.00536.x",
+      "url": "https://doi.org/10.1111/j.1467-937x.2009.00536.x",
+      "title": "Training, Wages, and Sample Selection: Estimating Sharp Bounds on Treatment Effects",
+      "type": "empirical and methodological study",
+      "reporter_role": "David S. Lee",
+      "published": 2009,
+      "accessed": "2026-12-26",
+      "scope_read": "Randomized Job Corps program; wage only observed among employed",
+      "access_limit": "Always-employed target differs from entire study sample; monotonicity substantive and untestable at individual level.",
+      "evidence_chain": "S20261226T1720Z-C09",
+      "related_ids": [
+        "S20261226T1720Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S10",
+      "key": "doi:10.1016/j.jeconom.2025.106055",
+      "url": "https://doi.org/10.1016/j.jeconom.2025.106055",
+      "title": "Generalized Lee bounds",
+      "type": "empirical and methodological study",
+      "reporter_role": "Vira Semenova",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Reanalysis Job Corps and theory with covariate-dependent selection",
+      "access_limit": "Still requires conditional monotonicity and regularity; original and new estimates need not be directly interchangeable.",
+      "evidence_chain": "S20261226T1720Z-C10",
+      "related_ids": [
+        "S20261226T1720Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S11",
+      "key": "doi:10.1177/1536867x1401400411",
+      "url": "https://doi.org/10.1177/1536867x1401400411",
+      "title": "Lee (2009) Treatment-Effect Bounds for Nonrandom Sample Selection",
+      "type": "software methods article",
+      "reporter_role": "Harald Tauchmann",
+      "published": 2014,
+      "accessed": "2026-12-26",
+      "scope_read": "Stata Journal implementation of Lee method",
+      "access_limit": "Method-specific; World Bank users describe gaps for complex regression models.",
+      "evidence_chain": "S20261226T1720Z-C09",
+      "related_ids": [
+        "S20261226T1720Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S12",
+      "key": "url:https://blogs.worldbank.org/en/impactevaluations/lee-bounds-in-practice",
+      "url": "https://blogs.worldbank.org/en/impactevaluations/lee-bounds-in-practice",
+      "title": "Lee Bounds in Practice",
+      "type": "practitioner blog and replies",
+      "reporter_role": "David McKenzie",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Economist responding to recurring colleagues' practical questions, including online replies",
+      "access_limit": "Selected practitioner correspondence and examples, not prevalence survey; not all proposed alternatives tested by author.",
+      "evidence_chain": "S20261226T1720Z-C12",
+      "related_ids": [
+        "S20261226T1720Z-S09",
+        "S20261226T1720Z-S10",
+        "S20261226T1720Z-S11"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S13",
+      "key": "url:https://blogs.worldbank.org/en/impactevaluations/dealing-attrition-field-experiments",
+      "url": "https://blogs.worldbank.org/en/impactevaluations/dealing-attrition-field-experiments",
+      "title": "Dealing with attrition in field experiments",
+      "type": "practitioner blog and update",
+      "reporter_role": "Berk Özler",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Researcher responding to fieldworker's question about unequal information for follow-up",
+      "access_limit": "Author's interpretation and cited examples, not a controlled comparison of field policies; no tracking advice retained.",
+      "evidence_chain": "S20261226T1720Z-C13",
+      "related_ids": [
+        "S20261226T1720Z-S09",
+        "S20261226T1720Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S14",
+      "key": "url:https://blogs.worldbank.org/en/impactevaluations/help-for-attrition-is-just-a-phone-call-away-a-new-bounding-approach-to-help-deal-with-non-response",
+      "url": "https://blogs.worldbank.org/en/impactevaluations/help-for-attrition-is-just-a-phone-call-away-a-new-bounding-approach-to-help-deal-with-non-response",
+      "title": "Help for attrition is just a phone call away – a new bounding approach to help deal with non-response",
+      "type": "practitioner blog",
+      "reporter_role": "David McKenzie",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Commentary on Behaghel et al. French employment experiment",
+      "access_limit": "Reports underlying paper as explained by commentator; narrower intervals conditional on stronger assumptions.",
+      "evidence_chain": "S20261226T1720Z-C14",
+      "related_ids": [
+        "S20261226T1720Z-S09",
+        "S20261226T1720Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S15",
+      "key": "url:https://blogs.worldbank.org/en/impactevaluations/econometrics-sandbox-attrition-strikes-back",
+      "url": "https://blogs.worldbank.org/en/impactevaluations/econometrics-sandbox-attrition-strikes-back",
+      "title": "Econometrics Sandbox: Attrition strikes back!",
+      "type": "practitioner blog; educational software",
+      "reporter_role": "Florence Kondylis; John Loeser",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Researchers made interactive simulation dashboard after common review suggestion",
+      "access_limit": "Restricted to two periods and randomized assignment; self-reported usefulness, dashboard not executed.",
+      "evidence_chain": "S20261226T1720Z-C15",
+      "related_ids": [
+        "S20261226T1720Z-S12",
+        "S20261226T1720Z-S13",
+        "S20261226T1720Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S16",
+      "key": "doi:10.1017/pan.2016.6",
+      "url": "https://doi.org/10.1017/pan.2016.6",
+      "title": "Combining Double Sampling and Bounds to Address Nonignorable Missing Outcomes in Randomized Experiments",
+      "type": "methodological and empirical study",
+      "reporter_role": "Alexander Coppock; Alan S. Gerber; Donald P. Green; Holger L. Kern",
+      "published": 2017,
+      "accessed": "2026-12-26",
+      "scope_read": "Monte Carlo and preregistered field-study illustration",
+      "access_limit": "Outcome stability across collection phases and bounded outcomes are important; residual uncertainty remains.",
+      "evidence_chain": "S20261226T1720Z-C16",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261226T1720Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S17",
+      "key": "url:https://cran.r-project.org/web/packages/attrition/refman/attrition.html",
+      "url": "https://cran.r-project.org/web/packages/attrition/refman/attrition.html",
+      "title": "attrition R package reference manual",
+      "type": "software documentation",
+      "reporter_role": "attrition maintainers",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Documented package for missing outcomes in randomized experiments",
+      "access_limit": "Manual claims only; not run in this scan and assumptions remain researcher responsibility.",
+      "evidence_chain": "S20261226T1720Z-C16",
+      "related_ids": [
+        "S20261226T1720Z-S16",
+        "S20261226T1720Z-S09",
+        "S20261226T1720Z-S04"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S18",
+      "key": "url:https://github.com/cran/attrition/blob/master/NEWS.md",
+      "url": "https://github.com/cran/attrition/blob/master/NEWS.md",
+      "title": "attrition 1.0.0 NEWS",
+      "type": "release notes",
+      "reporter_role": "attrition maintainers",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Release notes; 1,980 original participants, 536 initial missing, 100 sampled for follow-up in bundled replication",
+      "access_limit": "Maintainer-reported checks; not run or independently audited.",
+      "evidence_chain": "S20261226T1720Z-C16",
+      "related_ids": [
+        "S20261226T1720Z-S17",
+        "S20261226T1720Z-S04",
+        "S20261226T1720Z-S16"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S19",
+      "key": "url:https://alexandercoppock.com/Green-Lab-SOP/Green_Lab_SOP.html",
+      "url": "https://alexandercoppock.com/Green-Lab-SOP/Green_Lab_SOP.html",
+      "title": "Standard operating procedures for Don Green’s lab at Columbia",
+      "type": "lab protocol",
+      "reporter_role": "Green lab",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Lab's declared analysis procedure",
+      "access_limit": "Declared procedure, not evidence that every lab study used it or that peer judgement guarantees truth.",
+      "evidence_chain": "S20261226T1720Z-C19",
+      "related_ids": [
+        "S20261226T1720Z-S16",
+        "S20261226T1720Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S20",
+      "key": "url:https://www.povertyactionlab.org/resource/data-analysis",
+      "url": "https://www.povertyactionlab.org/resource/data-analysis",
+      "title": "Data analysis",
+      "type": "professional guidance",
+      "reporter_role": "J-PAL",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Field experiment methodological resource",
+      "access_limit": "Guidance not empirical learning outcomes; observed sample extrema are not necessarily true support bounds.",
+      "evidence_chain": "S20261226T1720Z-C20",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261226T1720Z-S09",
+        "S20261226T1720Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S21",
+      "key": "doi:10.1080/01621459.2018.1434530",
+      "url": "https://doi.org/10.1080/01621459.2018.1434530",
+      "title": "Partial Identification of the Average Treatment Effect Using Instrumental Variables: Review of Methods for Binary Instruments, Treatments, and Outcomes",
+      "type": "review and methodological article",
+      "reporter_role": "Sonja A. Swanson; Miguel A. Hernán; Matthew Miller; James M. Robins; Thomas S. Richardson",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Taxonomy of binary instrument treatment and outcome assumptions with empirical example",
+      "access_limit": "Binary setup only; empirical results depend on the target and restrictions.",
+      "evidence_chain": "S20261226T1720Z-C21",
+      "related_ids": [
+        "S20261226T1720Z-S07",
+        "S20261226T1720Z-S08",
+        "S20261226T1720Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S22",
+      "key": "doi:10.1080/01621459.2023.2216909",
+      "url": "https://doi.org/10.1080/01621459.2023.2216909",
+      "title": "An Automated Approach to Causal Inference in Discrete Settings",
+      "type": "methodological software study",
+      "reporter_role": "Guilherme Duarte; Noam Finkelstein; Dean Knox; Jonathan Mummolo; Ilya Shpitser",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Polynomial optimization framework and analytically validated simulations",
+      "access_limit": "Computation may be expensive, discrete setup only; guarantee conditional on model inputs; no user adoption measurement.",
+      "evidence_chain": "S20261226T1720Z-C22",
+      "related_ids": [
+        "S20261226T1720Z-S21"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S23",
+      "key": "url:https://github.com/duarteguilherme/autobounds",
+      "url": "https://github.com/duarteguilherme/autobounds",
+      "title": "Autobounds",
+      "type": "GitHub repository",
+      "reporter_role": "Autobounds development team",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Public Python repository, README",
+      "access_limit": "Repository self-description; not executed and no independent benchmark here.",
+      "evidence_chain": "S20261226T1720Z-C22",
+      "related_ids": [
+        "S20261226T1720Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S24",
+      "key": "doi:10.1080/10618600.2022.2071905",
+      "url": "https://doi.org/10.1080/10618600.2022.2071905",
+      "title": "A general method for deriving tight symbolic bounds on causal effects",
+      "type": "methodological study",
+      "reporter_role": "Michael C. Sachs; Gustav Jonzon; Arvid Sjölander; Erin E. Gabriel",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Method for symbolic bounds for causal models",
+      "access_limit": "Graph class and linear assumptions restrict applicability; proof referenced by package, not rederived here.",
+      "evidence_chain": "S20261226T1720Z-C24",
+      "related_ids": [
+        "S20261226T1720Z-S21",
+        "S20261226T1720Z-S22"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S25",
+      "key": "url:https://journal.r-project.org/articles/rj-2023-083/",
+      "url": "https://journal.r-project.org/articles/RJ-2023-083/",
+      "title": "Accessible Computation of Tight Symbolic Bounds on Causal Effects using an Intuitive Graphical Interface",
+      "type": "software methods article",
+      "reporter_role": "Sachs and causaloptim collaborators",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "R Journal methods and software article",
+      "access_limit": "Supported graph class only; usability described by authors, no independent user evaluation found.",
+      "evidence_chain": "S20261226T1720Z-C24",
+      "related_ids": [
+        "S20261226T1720Z-S24"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S26",
+      "key": "url:https://github.com/sachsmc/causaloptim",
+      "url": "https://github.com/sachsmc/causaloptim",
+      "title": "causaloptim",
+      "type": "GitHub repository",
+      "reporter_role": "Michael Sachs and contributors",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "Public R package repository",
+      "access_limit": "Documentation only, not evaluated against other implementations.",
+      "evidence_chain": "S20261226T1720Z-C24",
+      "related_ids": [
+        "S20261226T1720Z-S24",
+        "S20261226T1720Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S27",
+      "key": "doi:10.1002/hec.4265",
+      "url": "https://doi.org/10.1002/hec.4265",
+      "title": "Bounding the joint distribution of disability and employment with misclassification",
+      "type": "empirical and methodological study",
+      "reporter_role": "Ding Liu; Daniel L. Millimet",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Survey-based disability and employment joint distribution",
+      "access_limit": "Reported numbers are conditional study results under strongest restrictions, not true population values established independently.",
+      "evidence_chain": "S20261226T1720Z-C27",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261226T1720Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S28",
+      "key": "doi:10.1016/j.amepre.2021.01.041",
+      "url": "https://doi.org/10.1016/j.amepre.2021.01.041",
+      "title": "Embracing Uncertainty: The Value of Partial Identification in Public Health and Clinical Research",
+      "type": "methodological article",
+      "reporter_role": "John Mullahy; Atheendar Venkataramani; Daniel L. Millimet; Charles F. Manski",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Three examples from published literature with differing fractions of missingness",
+      "access_limit": "Authors' calculation does not establish that the published survey adjustment was invalid; weighting and original study methods not independently evaluated.",
+      "evidence_chain": "S20261226T1720Z-C28",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261226T1720Z-S02"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S29",
+      "key": "url:https://www.sciencedirect.com/science/article/abs/pii/S0304407624001878",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304407624001878",
+      "title": "Measuring diagnostic test performance using imperfect reference tests: A partial identification approach",
+      "type": "methodological study",
+      "reporter_role": "Filip Obradovic",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Methods and illustration where reference test is imperfect",
+      "access_limit": "Diagnostic example is case-specific, not clinical advice or general test performance estimate.",
+      "evidence_chain": "S20261226T1720Z-C29",
+      "related_ids": [
+        "S20261226T1720Z-S27",
+        "S20261226T1720Z-S28"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S30",
+      "key": "doi:10.1073/pnas.2022886118",
+      "url": "https://doi.org/10.1073/pnas.2022886118",
+      "title": "Addressing partial identification in climate modeling and policy analysis",
+      "type": "methodological study",
+      "reporter_role": "Charles F. Manski; Alan H. Sanstad; Stephen J. DeCanio",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Climate ensemble uncertainty and illustrative integrated assessment model",
+      "access_limit": "Illustrative model, not proof ensembles exhaust physically possible futures or superiority of policy decision rules.",
+      "evidence_chain": "S20261226T1720Z-C30",
+      "related_ids": [
+        "S20261226T1720Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S31",
+      "key": "url:https://pubs.usgs.gov/publication/5224429",
+      "url": "https://pubs.usgs.gov/publication/5224429",
+      "title": "Individual heterogeneity and identifiability in capture-recapture models",
+      "type": "methodological note",
+      "reporter_role": "William A. Link",
+      "published": 2004,
+      "accessed": "2026-12-26",
+      "scope_read": "Follow-up note on general closed population model",
+      "access_limit": "Specific model Mh; does not rule out identification with distinct model or field design. Follow-up to previously inventoried Link (2003).",
+      "evidence_chain": "S20261226T1720Z-C31",
+      "related_ids": [
+        "S20261225T2350Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S32",
+      "key": "doi:10.1002/sim.1640",
+      "url": "https://doi.org/10.1002/sim.1640",
+      "title": "Estimating population size and duplication rates when records cannot be linked",
+      "type": "methodological study",
+      "reporter_role": "Eugene M. Laska; Morris Meisner; Joseph Wanderling; Carole Siegel",
+      "published": 2003,
+      "accessed": "2026-12-26",
+      "scope_read": "Behavioral health list overlaps inaccessible because privacy may prohibit person-level matching",
+      "access_limit": "Abstract-level evidence; exact alternative assumptions and performance require further reading; no personal records used.",
+      "evidence_chain": "S20261226T1720Z-C32",
+      "related_ids": [
+        "S20261225T2350Z-S05",
+        "S20261226T1720Z-S31"
+      ]
+    },
+    {
+      "id": "S20261226T1720Z-S33",
+      "key": "url:https://researchrepository.ucd.ie/bitstreams/69128da0-ad0b-465a-9323-5a7f7524306c/download",
+      "url": "https://researchrepository.ucd.ie/bitstreams/69128da0-ad0b-465a-9323-5a7f7524306c/download",
+      "title": "Selection bias and measures of inequality",
+      "type": "working paper",
+      "reporter_role": "Rosalia Vazquez Alvarez; Bertrand Melenberg; Arthur van Soest",
+      "published": 2002,
+      "accessed": "2026-12-26",
+      "scope_read": "Working paper on item nonresponse and inequality using German earnings comparisons",
+      "access_limit": "Working paper and specific empirical example; not a validation across all inequality measures.",
+      "evidence_chain": "S20261226T1720Z-C33",
+      "related_ids": [
+        "S20261226T1720Z-S01",
+        "S20261226T1720Z-S02",
+        "S20261226T1720Z-S27"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1720Z-O01",
+      "source_id": "S20261226T1720Z-S01",
+      "locator": "Theoretical analysis illustrated with National Longitudinal Survey of Youth",
+      "evidence_kind": "methodological study",
+      "observation": "The authors derive bounds under several forms of missingness and on asymptotic bias from supplied nonresponse weights or imputations.",
+      "interpretation": "A public-use file with weights does not itself settle what the missing records could have changed.",
+      "limits": "Bounds depend on observed and allowed outcome information; illustration does not establish typical bias in all surveys.",
+      "context": [
+        "Survey research"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "analyze incomplete survey"
+      ],
+      "methods": [
+        "nonresponse",
+        "weighting",
+        "imputation",
+        "bounds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "missingness",
+        "supplied adjustments may hide assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O02",
+      "source_id": "S20261226T1720Z-S02",
+      "locator": "General functional analysis and best linear prediction under squared loss",
+      "evidence_kind": "methodological study",
+      "observation": "The authors characterize sharp bounds and consistent estimators without assumptions on the missing-data distribution, with survey example about expected job loss.",
+      "interpretation": "Shared conservative bounds can support discussion among researchers who disagree about stronger models.",
+      "limits": "A broad functional or unbounded outcomes may make the bounds uninformative.",
+      "context": [
+        "Econometric prediction"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "characterize admissible predictions"
+      ],
+      "methods": [
+        "functional bounds",
+        "prediction",
+        "interval censoring"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "partial result",
+        "shared ground"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O03",
+      "source_id": "S20261226T1720Z-S03",
+      "locator": "Review of identified sets and statistical inference",
+      "evidence_kind": "review article",
+      "observation": "The review advocates comparing conclusions generated by distinct sets of assumptions; finite samples create separate inference problems.",
+      "interpretation": "An assumption menu can show informational tradeoffs instead of reporting only one chosen model.",
+      "limits": "Expository review not adoption or usability evidence.",
+      "context": [
+        "Econometrics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "review article"
+      ],
+      "activities": [
+        "compare modeling assumptions"
+      ],
+      "methods": [
+        "moment inequalities",
+        "identification regions",
+        "confidence sets"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "assumption transparency"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O04",
+      "source_id": "S20261226T1720Z-S04",
+      "locator": "Working paper distinguishing two coverage targets",
+      "evidence_kind": "working paper",
+      "observation": "Intervals covering each candidate parameter with prescribed probability need not cover every member of an identification region simultaneously; the former can be shorter.",
+      "interpretation": "An interval label alone cannot tell a reader what guarantee was sought.",
+      "limits": "Asymptotic results under stated regularity conditions; paper is earlier version of 2004 publication.",
+      "context": [
+        "Statistical inference"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "working paper"
+      ],
+      "activities": [
+        "specify uncertainty target"
+      ],
+      "methods": [
+        "confidence interval",
+        "coverage",
+        "partial identification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "semantic ambiguity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O05",
+      "source_id": "S20261226T1720Z-S05",
+      "locator": "Working paper extending Imbens–Manski analysis",
+      "evidence_kind": "working paper",
+      "observation": "Identifies a boundary problem and implicit superefficiency assumption; alternative interval can incorporate a test that the set is nonempty.",
+      "interpretation": "A computed interval may require diagnosing model incompatibility as well as sampling uncertainty.",
+      "limits": "Working paper; theoretical conditions, not empirical implementation evaluation.",
+      "context": [
+        "Statistical inference"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "working paper"
+      ],
+      "activities": [
+        "choose interval construction"
+      ],
+      "methods": [
+        "boundary inference",
+        "specification testing"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "regularity conditions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O06",
+      "source_id": "S20261226T1720Z-S06",
+      "locator": "Preprint with theory, simulation and empirical example",
+      "evidence_kind": "preprint",
+      "observation": "Interval proposed for asymptotically normal endpoint estimates remains nonempty even if the sample analogue of the set is empty; defines a pseudotrue target under misspecification.",
+      "interpretation": "Infeasible sample estimates need not be silently corrected; interpretation of the resulting target matters.",
+      "limits": "Preprint as accessed; pseudotrue target is not a guarantee of valid substantive assumptions.",
+      "context": [
+        "Statistical inference"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "preprint"
+      ],
+      "activities": [
+        "derive and report intervals"
+      ],
+      "methods": [
+        "interval inference",
+        "misspecification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "computational simplicity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O07",
+      "source_id": "S20261226T1720Z-S07",
+      "locator": "Methodological and empirical NLSY wage application",
+      "evidence_kind": "methodological study",
+      "observation": "Monotone treatment selection and response restrictions used to place upper bounds on returns to schooling; working-paper variant reports weak identifying power from the instrument alone.",
+      "interpretation": "Substantive economic assumptions need to be recorded separately from data.",
+      "limits": "Specific historical cohort and model assumptions; no general estimate of all education effects.",
+      "context": [
+        "Labor economics"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "estimate constrained response"
+      ],
+      "methods": [
+        "monotone instrumental variables",
+        "response bounds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "assumption strength",
+        "weak bounds"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O08",
+      "source_id": "S20261226T1720Z-S08",
+      "locator": "Methodological correction and mother-child schooling illustration",
+      "evidence_kind": "methodological study",
+      "observation": "Conditional monotone treatment selection is needed for the proposed instrument sharpening; conditional and unconditional assumptions yield considerably different bounds in example.",
+      "interpretation": "Apparently minor wording of an assumption can materially change the answer.",
+      "limits": "Accessed abstract and introductory excerpt; nonnested assumptions cannot be treated as interchangeable.",
+      "context": [
+        "Education economics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "verify assumptions"
+      ],
+      "methods": [
+        "conditional monotonicity",
+        "bound comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "assumption specification"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O09",
+      "source_id": "S20261226T1720Z-S09",
+      "locator": "Randomized Job Corps program; wage only observed among employed",
+      "evidence_kind": "empirical and methodological study",
+      "observation": "Trimming bounds target wages of people whose employment would be observed under either assignment, with monotonic selection; original estimates suggested higher wages.",
+      "interpretation": "The natural outcome itself may be undefined for some people rather than merely missing.",
+      "limits": "Always-employed target differs from entire study sample; monotonicity substantive and untestable at individual level.",
+      "context": [
+        "Program evaluation"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical and methodological study"
+      ],
+      "activities": [
+        "define outcome population"
+      ],
+      "methods": [
+        "random assignment",
+        "sample selection",
+        "trimming bounds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "attrition",
+        "target changes"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O10",
+      "source_id": "S20261226T1720Z-S10",
+      "locator": "Reanalysis Job Corps and theory with covariate-dependent selection",
+      "evidence_kind": "empirical and methodological study",
+      "observation": "Conditional rather than unconditional monotonicity permits direction to vary with baseline covariates; estimated week 90 wages among always-employed range from -5% to +1%.",
+      "interpretation": "Changed selection assumptions and estimand clarification alter substantive conclusions, not just precision.",
+      "limits": "Still requires conditional monotonicity and regularity; original and new estimates need not be directly interchangeable.",
+      "context": [
+        "Program evaluation",
+        "econometrics"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical and methodological study"
+      ],
+      "activities": [
+        "reassess prior study"
+      ],
+      "methods": [
+        "generalized bounds",
+        "covariate adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "assumption relaxation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O11",
+      "source_id": "S20261226T1720Z-S11",
+      "locator": "Stata Journal implementation of Lee method",
+      "evidence_kind": "software methods article",
+      "observation": "The command estimates extreme trim-based effect bounds compatible with data and selection assumptions, with covariate options.",
+      "interpretation": "Researchers have an established implementation rather than needing new software for standard cases.",
+      "limits": "Method-specific; World Bank users describe gaps for complex regression models.",
+      "context": [
+        "Applied econometrics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods article"
+      ],
+      "activities": [
+        "estimate and report bounds"
+      ],
+      "methods": [
+        "Stata leebounds",
+        "attrition"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O12",
+      "source_id": "S20261226T1720Z-S12",
+      "locator": "Economist responding to recurring colleagues' practical questions, including online replies",
+      "evidence_kind": "practitioner blog and replies",
+      "observation": "Reports manual trimming in clustered or covariate regressions, tie-breaking ambiguity, small-cell failures, equal-rate misconceptions; commenters suggest weights for ties and newer alternatives.",
+      "interpretation": "A concrete researcher workflow involves documenting the assumptions, target and analytic choices as well as running a command.",
+      "limits": "Selected practitioner correspondence and examples, not prevalence survey; not all proposed alternatives tested by author.",
+      "context": [
+        "Impact evaluation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner blog and replies"
+      ],
+      "activities": [
+        "choose estimand",
+        "implement bounds"
+      ],
+      "methods": [
+        "manual programming",
+        "sensitivity",
+        "trimming"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "questions",
+        "successful practice",
+        "debate"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O13",
+      "source_id": "S20261226T1720Z-S13",
+      "locator": "Researcher responding to fieldworker's question about unequal information for follow-up",
+      "evidence_kind": "practitioner blog and update",
+      "observation": "Questions reviewers' preference for Lee over weighting because always-responders differ from original sample; reports 37 of 42 children in second-round random follow-up located in one study.",
+      "interpretation": "Less missing information can sometimes achieve a stronger answer than another assumption; original target should be preserved.",
+      "limits": "Author's interpretation and cited examples, not a controlled comparison of field policies; no tracking advice retained.",
+      "context": [
+        "Field experiments"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner blog and update"
+      ],
+      "activities": [
+        "design follow-up",
+        "assess estimand"
+      ],
+      "methods": [
+        "double sampling",
+        "bounds",
+        "weighting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "professional disagreement",
+        "alternative solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O14",
+      "source_id": "S20261226T1720Z-S14",
+      "locator": "Commentary on Behaghel et al. French employment experiment",
+      "evidence_kind": "practitioner blog",
+      "observation": "Reports extreme bounds -35.6 to 49.8 percentage points, Lee 0.3 to 21.7, effort-rank approach 10.1 to 12.7; warns ordering assumption could fail and population differs.",
+      "interpretation": "Process information can become separate identifying evidence, but stronger bounds are not equivalent to more representative effects.",
+      "limits": "Reports underlying paper as explained by commentator; narrower intervals conditional on stronger assumptions.",
+      "context": [
+        "Impact evaluation"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner blog"
+      ],
+      "activities": [
+        "evaluate information from collection process"
+      ],
+      "methods": [
+        "rank restriction",
+        "bounds comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff",
+        "promising method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O15",
+      "source_id": "S20261226T1720Z-S15",
+      "locator": "Researchers made interactive simulation dashboard after common review suggestion",
+      "evidence_kind": "practitioner blog; educational software",
+      "observation": "Shiny dashboard lets users change selection data-generating process and compare ignoring attrition, balanced-panel and Lee approaches; authors found it useful for exploring assumptions.",
+      "interpretation": "Interactive known-ground-truth examples can change how a methodological question is formulated.",
+      "limits": "Restricted to two periods and randomized assignment; self-reported usefulness, dashboard not executed.",
+      "context": [
+        "Applied econometrics"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner blog; educational software"
+      ],
+      "activities": [
+        "explore model behavior"
+      ],
+      "methods": [
+        "simulation",
+        "Shiny",
+        "sensitivity"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "workaround",
+        "successful existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O16",
+      "source_id": "S20261226T1720Z-S16",
+      "locator": "Monte Carlo and preregistered field-study illustration",
+      "evidence_kind": "methodological and empirical study",
+      "observation": "A random subset of initial nonrespondents is reapproached; residual nonresponse remains bounded. Derives variance and confidence estimates and sensitivity analysis.",
+      "interpretation": "Designing additional evidence collection can tighten identified set rather than only choose stronger assumptions.",
+      "limits": "Outcome stability across collection phases and bounded outcomes are important; residual uncertainty remains.",
+      "context": [
+        "Experimental methods"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological and empirical study"
+      ],
+      "activities": [
+        "design and analyze follow-up"
+      ],
+      "methods": [
+        "double sampling",
+        "worst-case bounds",
+        "poststratification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "positive method",
+        "resource tradeoff"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O17",
+      "source_id": "S20261226T1720Z-S17",
+      "locator": "Documented package for missing outcomes in randomized experiments",
+      "evidence_kind": "software documentation",
+      "observation": "Provides worst-case, double sample, Lee trimming, sensitivity and analytic or bootstrap uncertainty implementations with design-specific options.",
+      "interpretation": "Existing standard tooling can distinguish different targets instead of forcing single imputation.",
+      "limits": "Manual claims only; not run in this scan and assumptions remain researcher responsibility.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software documentation"
+      ],
+      "activities": [
+        "compute estimand-specific bounds"
+      ],
+      "methods": [
+        "R",
+        "attrition",
+        "sensitivity analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O18",
+      "source_id": "S20261226T1720Z-S18",
+      "locator": "Release notes; 1,980 original participants, 536 initial missing, 100 sampled for follow-up in bundled replication",
+      "evidence_kind": "release notes",
+      "observation": "Release notes document changed output fields, guards for support and sample counts, repair of incorrect critical value at alpha other than .05, and changes to trimming options.",
+      "interpretation": "A confidence-interval implementation can be repaired while point bounds remain unchanged; version and target provenance matter.",
+      "limits": "Maintainer-reported checks; not run or independently audited.",
+      "context": [
+        "Research software maintenance"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "release notes"
+      ],
+      "activities": [
+        "verify software outputs"
+      ],
+      "methods": [
+        "versioning",
+        "tests",
+        "error handling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "bug",
+        "correction",
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O19",
+      "source_id": "S20261226T1720Z-S19",
+      "locator": "Lab's declared analysis procedure",
+      "evidence_kind": "lab protocol",
+      "observation": "If attrition checks raise concerns, SOP proposes second-round sample if resources and stability are plausible, and disinterested colleagues to assess monotonicity.",
+      "interpretation": "Decision about an identifying assumption may be handled socially rather than delegated to software.",
+      "limits": "Declared procedure, not evidence that every lab study used it or that peer judgement guarantees truth.",
+      "context": [
+        "Academic lab practice"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "lab protocol"
+      ],
+      "activities": [
+        "review analytic assumptions"
+      ],
+      "methods": [
+        "preanalysis plan",
+        "peer judgment",
+        "double sampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "organizational practice"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O20",
+      "source_id": "S20261226T1720Z-S20",
+      "locator": "Field experiment methodological resource",
+      "evidence_kind": "professional guidance",
+      "observation": "Explains wide support-based bounds versus trimming bounds and links R and Stata resources and worked study appendix.",
+      "interpretation": "Training materials already transmit the distinction and practical routes.",
+      "limits": "Guidance not empirical learning outcomes; observed sample extrema are not necessarily true support bounds.",
+      "context": [
+        "Research methods training"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "professional guidance"
+      ],
+      "activities": [
+        "select missing-data strategy"
+      ],
+      "methods": [
+        "Manski bounds",
+        "Lee bounds",
+        "attrition"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "practical caveat"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O21",
+      "source_id": "S20261226T1720Z-S21",
+      "locator": "Taxonomy of binary instrument treatment and outcome assumptions with empirical example",
+      "evidence_kind": "review and methodological article",
+      "observation": "Instrument assumptions alone yielded broad bounds in example; direction identified only after further restricting possible treatment effects.",
+      "interpretation": "Separating assumptions exposes what evidence supports direction rather than encoding one conventional IV estimate.",
+      "limits": "Binary setup only; empirical results depend on the target and restrictions.",
+      "context": [
+        "Biostatistics",
+        "causal methods"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "review and methodological article"
+      ],
+      "activities": [
+        "compare causal assumptions"
+      ],
+      "methods": [
+        "instrumental variables",
+        "monotonicity",
+        "assumption taxonomy"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "broad bounds"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O22",
+      "source_id": "S20261226T1720Z-S22",
+      "locator": "Polynomial optimization framework and analytically validated simulations",
+      "evidence_kind": "methodological software study",
+      "observation": "User provides estimand, assumptions and observed information; algorithm narrows valid outer bounds and reports worst-case optimization looseness even before convergence; incompatible inputs may be detected.",
+      "interpretation": "Automating derivation for unconventional discrete research designs can make a previously difficult inquiry tractable.",
+      "limits": "Computation may be expensive, discrete setup only; guarantee conditional on model inputs; no user adoption measurement.",
+      "context": [
+        "Causal inference"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological software study"
+      ],
+      "activities": [
+        "derive and inspect causal bounds"
+      ],
+      "methods": [
+        "polynomial optimization",
+        "partial identification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new capability",
+        "computational limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O23",
+      "source_id": "S20261226T1720Z-S23",
+      "locator": "Public Python repository, README",
+      "evidence_kind": "GitHub repository",
+      "observation": "Repository describes model/estimand/data workflow, optimization, newer subsampling confidence interval option, and explicitly calls tool beta.",
+      "interpretation": "Researchers need not derive bounds by hand in supported cases, but beta state is a practical constraint.",
+      "limits": "Repository self-description; not executed and no independent benchmark here.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub repository"
+      ],
+      "activities": [
+        "specify and compute bounds"
+      ],
+      "methods": [
+        "Python",
+        "constrained optimization",
+        "subsampling"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing beta tool",
+        "implementation limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O24",
+      "source_id": "S20261226T1720Z-S24",
+      "locator": "Method for symbolic bounds for causal models",
+      "evidence_kind": "methodological study",
+      "observation": "Method derives algebraic lower and upper expressions in observed probabilities in supported graphical setups.",
+      "interpretation": "Symbolic results can be transferred across datasets and exposed for inspection rather than rerunning opaque optimization only.",
+      "limits": "Graph class and linear assumptions restrict applicability; proof referenced by package, not rederived here.",
+      "context": [
+        "Causal inference"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "derive reusable bounds"
+      ],
+      "methods": [
+        "symbolic bounds",
+        "causal graphs"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "new capability",
+        "model restrictions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O25",
+      "source_id": "S20261226T1720Z-S25",
+      "locator": "R Journal methods and software article",
+      "evidence_kind": "software methods article",
+      "observation": "Shiny visual DAG specification, text-based query and symbolic bounds support users who would otherwise program the linear optimization themselves.",
+      "interpretation": "Graphical interfaces can make model structure explicit without guaranteeing that chosen assumptions are credible.",
+      "limits": "Supported graph class only; usability described by authors, no independent user evaluation found.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "software methods article"
+      ],
+      "activities": [
+        "specify and derive causal query"
+      ],
+      "methods": [
+        "Shiny",
+        "DAG",
+        "symbolic bounds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution",
+        "usability goal"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O26",
+      "source_id": "S20261226T1720Z-S26",
+      "locator": "Public R package repository",
+      "evidence_kind": "GitHub repository",
+      "observation": "Documentation labels package stable development and supports translating bounds to R functions and LaTeX; numeric and publication outputs separated.",
+      "interpretation": "A reusable symbolic result can differ from a bound calculated from a single dataset.",
+      "limits": "Documentation only, not evaluated against other implementations.",
+      "context": [
+        "Research software"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub repository"
+      ],
+      "activities": [
+        "compute and communicate bounds"
+      ],
+      "methods": [
+        "R",
+        "Shiny",
+        "symbolic expressions"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O27",
+      "source_id": "S20261226T1720Z-S27",
+      "locator": "Survey-based disability and employment joint distribution",
+      "evidence_kind": "empirical and methodological study",
+      "observation": "Modest misclassification allowed yields broad bounds because subgroup is relatively small; stringent assumptions yield a gap at least 15.2% before and 22% after Great Recession.",
+      "interpretation": "Misclassification of both variables can make the target only partly recoverable even with plentiful survey responses.",
+      "limits": "Reported numbers are conditional study results under strongest restrictions, not true population values established independently.",
+      "context": [
+        "Labor and disability research"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical and methodological study"
+      ],
+      "activities": [
+        "estimate inequality under error"
+      ],
+      "methods": [
+        "misclassification",
+        "joint bounds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "wide bounds",
+        "stronger assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O28",
+      "source_id": "S20261226T1720Z-S28",
+      "locator": "Three examples from published literature with differing fractions of missingness",
+      "evidence_kind": "methodological article",
+      "observation": "2017 illustrative survey example reports 26.1% response; authors calculate 24.0–97.9% crude region absent missingness assumptions and argue that stronger information or collection can narrow it.",
+      "interpretation": "Wide bounds may reveal need for different information rather than bigger samples. This is a methods example, not a revised official prevalence estimate.",
+      "limits": "Authors' calculation does not establish that the published survey adjustment was invalid; weighting and original study methods not independently evaluated.",
+      "context": [
+        "Population health research"
+      ],
+      "regions": [
+        "United States"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological article"
+      ],
+      "activities": [
+        "assess information limitations"
+      ],
+      "methods": [
+        "partial identification",
+        "missing data",
+        "bounds"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterexample",
+        "data needs"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O29",
+      "source_id": "S20261226T1720Z-S29",
+      "locator": "Methods and illustration where reference test is imperfect",
+      "evidence_kind": "methodological study",
+      "observation": "Joint identified sets for performance allow dependence between measurements; in example false-negative bounds substantially exceeded the apparent rate under specific assumptions.",
+      "interpretation": "When reference measure is not truth, agreement and actual performance are different research targets.",
+      "limits": "Diagnostic example is case-specific, not clinical advice or general test performance estimate.",
+      "context": [
+        "Measurement research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "evaluate measurement"
+      ],
+      "methods": [
+        "joint bounds",
+        "imperfect reference",
+        "moment inequalities"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reference standard error"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O30",
+      "source_id": "S20261226T1720Z-S30",
+      "locator": "Climate ensemble uncertainty and illustrative integrated assessment model",
+      "evidence_kind": "methodological study",
+      "observation": "Authors propose retaining structural model alternatives rather than assigning potentially contentious weights; provide theoretical minimax regret framework and simplified numerical example.",
+      "interpretation": "Decision-making can be studied without collapsing scientifically unresolved alternatives into one prediction.",
+      "limits": "Illustrative model, not proof ensembles exhaust physically possible futures or superiority of policy decision rules.",
+      "context": [
+        "Climate modeling",
+        "decision research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "compare decision models"
+      ],
+      "methods": [
+        "deep uncertainty",
+        "model ensembles",
+        "minimax regret"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative framework",
+        "assumption transparency"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O31",
+      "source_id": "S20261226T1720Z-S31",
+      "locator": "Follow-up note on general closed population model",
+      "evidence_kind": "methodological note",
+      "observation": "Nonidentifiability persists even when individual detection probability is bounded away from zero; parametric families can differ.",
+      "interpretation": "A seemingly reassuring restriction need not remove the need for stronger information.",
+      "limits": "Specific model Mh; does not rule out identification with distinct model or field design. Follow-up to previously inventoried Link (2003).",
+      "context": [
+        "Wildlife population research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological note"
+      ],
+      "activities": [
+        "evaluate restrictions"
+      ],
+      "methods": [
+        "capture-recapture",
+        "identifiability"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1720Z-O32",
+      "source_id": "S20261226T1720Z-S32",
+      "locator": "Behavioral health list overlaps inaccessible because privacy may prohibit person-level matching",
+      "evidence_kind": "methodological study",
+      "observation": "Classical two-list estimate depends on overlap count; authors consider estimation when exact overlap cannot be determined.",
+      "interpretation": "Research can investigate aggregate questions without requiring direct person-level linkage; privacy constraint is distinct from sampling error.",
+      "limits": "Abstract-level evidence; exact alternative assumptions and performance require further reading; no personal records used.",
+      "context": [
+        "Population estimation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological study"
+      ],
+      "activities": [
+        "characterize feasible aggregate estimate"
+      ],
+      "methods": [
+        "capture-recapture",
+        "unavailable overlap"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "privacy constraint",
+        "alternative method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1720Z-O33",
+      "source_id": "S20261226T1720Z-S33",
+      "locator": "Working paper on item nonresponse and inequality using German earnings comparisons",
+      "evidence_kind": "working paper",
+      "observation": "Derives bounding intervals for Gini and interquartile range under selective nonresponse without modelling nonrespondents' behavior.",
+      "interpretation": "The selected inequality quantity can determine whether a meaningful bound is achievable.",
+      "limits": "Working paper and specific empirical example; not a validation across all inequality measures.",
+      "context": [
+        "Labor economics"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "working paper"
+      ],
+      "activities": [
+        "choose inequality estimand"
+      ],
+      "methods": [
+        "inequality bounds",
+        "nonresponse"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "alternative measure",
+        "partial result"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Outside statistical inference, investigate materially different phenomena next. A later selective follow-up might examine when a researcher chooses a different measurement or research target precisely because available identified bounds cannot discriminate the alternatives, using field decisions rather than another purely technical method comparison."
+}
