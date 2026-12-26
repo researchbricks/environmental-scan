@@ -1,0 +1,1152 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T1900Z",
+  "scheduled_for": "2026-12-26T19:00:00Z",
+  "recorded_at": "2026-12-26T19:03:38.478Z",
+  "note_path": "rounds/ongoing/2026-12-26/1900Z.md",
+  "status": "evidence",
+  "question": "When researchers deliberately select unusually high, low, unexpected or advanced observations, what makes those cases an instrument for discovering a new mechanism, unmet activity or research question rather than a sample for estimating a population distribution? Distinguish raw tails, residual surprise, rare outcome, performance relative to a reference, long-term resilience, and advanced users who already devised solutions.",
+  "queries": [
+    "extreme phenotype sampling rare variants study power selection distribution discovery simulation extreme phenotype ascertainment bias empirical research",
+    "extreme trait individuals as research natural experiment superagers elite suppressors exceptional responders research design limitations",
+    "case selection extreme cases deviant cases mechanism qualitative case study Seawright Gerring case selection techniques",
+    "NCI exceptional responders initiative genomic characterization 111 patients 2020 mechanisms 26 cases limitations biomarker study",
+    "superagers criteria heterogeneous definitions longitudinal study cognitive aging superagers selection methodological bias",
+    "resilience project healthy adults severe mendelian disease 589306 no recontact study Chen 2016",
+    "extreme phenotype sampling research design z extreme R package EPS github Bjornland",
+    "extreme users design research lead users von Hippel empirical study ordinary users representativeness extreme users innovation Lüthje",
+    "lead user method empirical comparison 3M product development lead user project ideas Lilien Morrison Searls Sonnack Hippel",
+    "case selection qualitative extreme deviant cases nested analysis Lieberman purposive sampling empirical research examples case study",
+    "extreme case selection research superagers longitudinal study Vallecas 2023 64 55 brain MRI factors"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory",
+      "reason": "Screened 1,203 sessions for extreme/deviant/positive cases, rare phenotypes, exceptional responders, superagers, selective genotyping and lead users; 25 Dec 20:00 addresses rare phenomena and 23 Dec 02:00 addresses positive deviance, not selection from continuous distributions with distinct association and estimation aims. Prior S20261225T2000Z-S26 removed as duplicate."
+    },
+    {
+      "candidate": "Evidence",
+      "reason": "Primary abstracts, accessible methods and results extracts, published case reports and code repository. Several full texts were inaccessible and the limitations identify this. No individual genomic or medical records, no clinical advice. No interventions prescribed."
+    },
+    {
+      "candidate": "Boundary",
+      "reason": "The separate literature on case selection, genetics, cognition and lead users does not support a universal method; rare variants, unusual residuals, performance relative to norms and advanced needs are different objects. No prevalence or market demand inferred from purposive cases."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T1900Z-S01",
+      "key": "doi:10.1177/1065912907313077",
+      "url": "https://doi.org/10.1177/1065912907313077",
+      "title": "Case Selection Techniques in Case Study Research: A Menu of Qualitative and Quantitative Options",
+      "type": "methodology",
+      "reporter_role": "Jason Seawright; John Gerring",
+      "published": 2008,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodological comparison of seven case-selection strategies",
+      "access_limit": "Methodological article; no general empirical superiority shown; case independence and model specification matter.",
+      "evidence_chain": "S20261226T1900Z-C01",
+      "related_ids": [
+        "S20261225T2000Z-S26",
+        "S20261226T1900Z-S02",
+        "S20261226T1900Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S02",
+      "key": "doi:10.1017/cbo9781316160831.004",
+      "url": "https://doi.org/10.1017/cbo9781316160831.004",
+      "title": "Case Selection after Regression",
+      "type": "book chapter",
+      "reporter_role": "Jason Seawright",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Book chapter on case-study follow-up of regressions",
+      "access_limit": "Same author’s related methodological argument, not independent validation; chapter summary only.",
+      "evidence_chain": "S20261226T1900Z-C02",
+      "related_ids": [
+        "S20261226T1900Z-S01",
+        "S20261225T2000Z-S26"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S03",
+      "key": "url:https://edge.sagepub.com/sites/default/files/chapter%2010%20teddlie.pdf",
+      "url": "https://edge.sagepub.com/sites/default/files/Chapter%2010%20Teddlie.pdf",
+      "title": "Mixed Methods Sampling: A Typology With Examples",
+      "type": "methodology",
+      "reporter_role": "Charles Teddlie; Fen Yu",
+      "published": 2007,
+      "accessed": "2026-12-26",
+      "scope_read": "Methodology article provided in publisher teaching resource",
+      "access_limit": "Methodological typology, not comparative measurement; terms differ from Seawright's formal residual-based distinction.",
+      "evidence_chain": "S20261226T1900Z-C03",
+      "related_ids": [
+        "S20261226T1900Z-S01",
+        "S20261226T1900Z-S02",
+        "S20261223T0200Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S04",
+      "key": "doi:10.1002/gepi.20572",
+      "url": "https://doi.org/10.1002/gepi.20572",
+      "title": "Power in the phenotypic extremes: a simulation study of power in discovery and replication of rare variants",
+      "type": "methodological research",
+      "reporter_role": "Lin T. Guey et al.",
+      "published": 2011,
+      "accessed": "2026-12-26",
+      "scope_read": "Two-stage rare variant association simulations",
+      "access_limit": "Simulation and one example; results depend on assumed variant frequencies and effects, not treatment or clinical advice.",
+      "evidence_chain": "S20261226T1900Z-C04",
+      "related_ids": [
+        "S20261226T1900Z-S05",
+        "S20261226T1900Z-S06",
+        "S20261226T1900Z-S07",
+        "S20261226T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S05",
+      "key": "doi:10.1038/ejhg.2015.197",
+      "url": "https://doi.org/10.1038/ejhg.2015.197",
+      "title": "Phenotypic extremes in rare variant study designs",
+      "type": "methodological research",
+      "reporter_role": "Gina M. Peloso; Daniel J. Rader; Stacey Gabriel; Sekar Kathiresan; Mark J. Daly; Benjamin M. Neale",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Empirical HDL/ABCA1 comparison and simulations",
+      "access_limit": "Indexed full-text excerpts and abstract; genetic model and weighting assumptions, no universal efficiency claim.",
+      "evidence_chain": "S20261226T1900Z-C05",
+      "related_ids": [
+        "S20261226T1900Z-S04",
+        "S20261226T1900Z-S06",
+        "S20261226T1900Z-S09",
+        "S20261226T1900Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S06",
+      "key": "doi:10.1002/gepi.21699",
+      "url": "https://doi.org/10.1002/gepi.21699",
+      "title": "Detecting Rare Variant Effects Using Extreme Phenotype Sampling in Sequencing Association Studies",
+      "type": "methodological research",
+      "reporter_role": "Ian J. Barnett; Seunggeun Lee; Xihong Lin",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Analytical and simulated association design, Dallas Heart Study example",
+      "access_limit": "Simulation conditions and one dataset example; direct full-text page challenged; abstract accessed.",
+      "evidence_chain": "S20261226T1900Z-C06",
+      "related_ids": [
+        "S20261226T1900Z-S04",
+        "S20261226T1900Z-S05",
+        "S20261226T1900Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S07",
+      "key": "doi:10.1002/sim.7914",
+      "url": "https://doi.org/10.1002/sim.7914",
+      "title": "Powerful extreme phenotype sampling designs and score tests for genetic association studies",
+      "type": "methodological research",
+      "reporter_role": "Thea Bjørnland; Anja Bye; Einar Ryeng; Ulrik Wisløff; Mette Langaas",
+      "published": 2018,
+      "accessed": "2026-12-26",
+      "scope_read": "Gaussian traits; covariate information available for full cohort",
+      "access_limit": "Model assumptions and simulation/data examples; results not general causal or clinical advice.",
+      "evidence_chain": "S20261226T1900Z-C07",
+      "related_ids": [
+        "S20261226T1900Z-S04",
+        "S20261226T1900Z-S06",
+        "S20261226T1900Z-S08",
+        "S20261226T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S08",
+      "key": "url:https://github.com/theabjorn/extremesampling",
+      "url": "https://github.com/theabjorn/extremesampling",
+      "title": "extremesampling: Tests and model fitting for extreme phenotype sampling data",
+      "type": "repository documentation",
+      "reporter_role": "Thea Bjørnland",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Repository for R methods from associated paper",
+      "access_limit": "Same evidence chain as paper; no installation/test performed, no current maintenance claim.",
+      "evidence_chain": "S20261226T1900Z-C07",
+      "related_ids": [
+        "S20261226T1900Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S09",
+      "key": "doi:10.3389/fgene.2019.00398",
+      "url": "https://doi.org/10.3389/fgene.2019.00398",
+      "title": "A Cautionary Note on the Effects of Population Stratification Under an Extreme Phenotype Sampling Design",
+      "type": "methodological research",
+      "reporter_role": "Michela Panarella; Kelly M. Burkett",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Simulations, including parameters informed by European population data",
+      "access_limit": "Modeled conditions, not universal; population labels and ancestry correction not causal proof. No individual data retained.",
+      "evidence_chain": "S20261226T1900Z-C09",
+      "related_ids": [
+        "S20261226T1900Z-S04",
+        "S20261226T1900Z-S05",
+        "S20261226T1900Z-S07",
+        "S20261226T1900Z-S10"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S10",
+      "key": "doi:10.1038/s41598-019-51790-w",
+      "url": "https://doi.org/10.1038/s41598-019-51790-w",
+      "title": "Extreme sampling design in genetic association mapping of quantitative trait loci using balanced and unbalanced case-control samples",
+      "type": "methodological research",
+      "reporter_role": "Yi Li; Orna Levran; JongJoo Kim; Tiejun Zhang; Xingdong Chen; Chen Suo",
+      "published": 2019,
+      "accessed": "2026-12-26",
+      "scope_read": "Simulations and empirical data illustration",
+      "access_limit": "Simulation settings and data examples; power is not representativeness or causal certainty; no clinical recommendation.",
+      "evidence_chain": "S20261226T1900Z-C10",
+      "related_ids": [
+        "S20261226T1900Z-S04",
+        "S20261226T1900Z-S05",
+        "S20261226T1900Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S11",
+      "key": "doi:10.1038/nbt.3514",
+      "url": "https://doi.org/10.1038/nbt.3514",
+      "title": "Analysis of 589,306 genomes identifies individuals resilient to severe Mendelian childhood diseases",
+      "type": "empirical research",
+      "reporter_role": "Rong Chen et al.",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Retrospective search across 589,306 genomes, 874 genes",
+      "access_limit": "Candidates, not confirmed resistance or protective mechanism; metadata and identity linkage need clinical verification; published aggregate only.",
+      "evidence_chain": "S20261226T1900Z-C11",
+      "related_ids": [
+        "S20261226T1900Z-S12",
+        "S20261226T1900Z-S13",
+        "S20261223T0200Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S12",
+      "key": "doi:10.1038/nbt.3684",
+      "url": "https://doi.org/10.1038/nbt.3684",
+      "title": "Confounding factors in identification of disease-resilient individuals",
+      "type": "expert commentary",
+      "reporter_role": "David S. Rosenblatt; David Watkins; Farrah Rajabi; Harvey L. Levy",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Response to Chen et al.",
+      "access_limit": "Commentary and indexed extract, not independent case reanalysis; cannot establish which alternative applies.",
+      "evidence_chain": "S20261226T1900Z-C12",
+      "related_ids": [
+        "S20261226T1900Z-S11"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S13",
+      "key": "url:https://academic.oup.com/jnci/article/113/1/27/5825735",
+      "url": "https://academic.oup.com/jnci/article/113/1/27/5825735",
+      "title": "The Exceptional Responders Initiative: Feasibility of a National Cancer Institute Pilot Study",
+      "type": "empirical feasibility study",
+      "reporter_role": "Barbara A. Conley et al.",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Retrospective national initiative; proposed cases and availability of specimens",
+      "access_limit": "Feasibility study, selected nominations rather than denominator of all treated patients; direct page unavailable, indexed article reviewed.",
+      "evidence_chain": "S20261226T1900Z-C13",
+      "related_ids": [
+        "S20261226T1900Z-S14",
+        "S20261226T1900Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S14",
+      "key": "doi:10.1016/j.ccell.2020.10.015",
+      "url": "https://doi.org/10.1016/j.ccell.2020.10.015",
+      "title": "Molecular Features of Cancers Exhibiting Exceptional Responses to Treatment",
+      "type": "empirical research",
+      "reporter_role": "David A. Wheeler et al.",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "111 exceptional responder biopsies; online November 2020",
+      "access_limit": "Same initiative as feasibility report; retrospective association not proof a proposed mechanism caused the outcome; no treatment recommendation or individual case data retained.",
+      "evidence_chain": "S20261226T1900Z-C13",
+      "related_ids": [
+        "S20261226T1900Z-S13",
+        "S20261226T1900Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S15",
+      "key": "url:https://www.cancer.gov/about-cancer/treatment/research/exceptional-responders-initiative-qa",
+      "url": "https://www.cancer.gov/about-cancer/treatment/research/exceptional-responders-initiative-qa",
+      "title": "Exceptional Responders Initiative: Questions and Answers",
+      "type": "program documentation",
+      "reporter_role": "National Cancer Institute",
+      "published": null,
+      "accessed": "2026-12-26",
+      "scope_read": "Public program overview",
+      "access_limit": "Program-authored description, not additional outcome evidence; same initiative.",
+      "evidence_chain": "S20261226T1900Z-C13",
+      "related_ids": [
+        "S20261226T1900Z-S13",
+        "S20261226T1900Z-S14"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S16",
+      "key": "doi:10.1016/j.ahr.2023.100156",
+      "url": "https://doi.org/10.1016/j.ahr.2023.100156",
+      "title": "Instruments for the assessment of SuperAgers: A systematic review",
+      "type": "systematic review",
+      "reporter_role": "Review authors",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Four-database review of instruments and eligibility criteria",
+      "access_limit": "Review abstract, heterogeneous definitions; no specific individual assessment advice.",
+      "evidence_chain": "S20261226T1900Z-C16",
+      "related_ids": [
+        "S20261226T1900Z-S17",
+        "S20261226T1900Z-S18"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S17",
+      "key": "doi:10.1002/gps.6034",
+      "url": "https://doi.org/10.1002/gps.6034",
+      "title": "Defining exceptional cognition in older adults: A systematic review of cognitive super-ageing",
+      "type": "systematic review",
+      "reporter_role": "Review authors",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Review of varying operational definitions",
+      "access_limit": "Indexed results and abstract only, no claim of best universal criterion.",
+      "evidence_chain": "S20261226T1900Z-C17",
+      "related_ids": [
+        "S20261226T1900Z-S16",
+        "S20261226T1900Z-S18",
+        "S20261226T1900Z-S19"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S18",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/37454673/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37454673/",
+      "title": "Brain structure and phenotypic profile of superagers compared with age-matched older adults: a longitudinal analysis from the Vallecas Project",
+      "type": "empirical research",
+      "reporter_role": "Marta Garo-Pascual et al.",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Vallecas longitudinal cohort, 64 exceptional and 55 typical older adults",
+      "access_limit": "Observational study; selected groups and model predictors are not evidence of interventions; no private data obtained.",
+      "evidence_chain": "S20261226T1900Z-C18",
+      "related_ids": [
+        "S20261226T1900Z-S16",
+        "S20261226T1900Z-S17",
+        "S20261226T1900Z-S19"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S19",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/38684365/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38684365/",
+      "title": "Superagers Resist Typical Age-Related White Matter Structural Changes",
+      "type": "empirical research",
+      "reporter_role": "Vallecas Project researchers",
+      "published": 2024,
+      "accessed": "2026-12-26",
+      "scope_read": "Same 64 and 55 participant cohort over roughly five years",
+      "access_limit": "Same cohort, abstract only; observational and not clinical advice.",
+      "evidence_chain": "S20261226T1900Z-C18",
+      "related_ids": [
+        "S20261226T1900Z-S18"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S20",
+      "key": "doi:10.1287/mnsc.48.8.1042.171",
+      "url": "https://doi.org/10.1287/mnsc.48.8.1042.171",
+      "title": "Performance Assessment of the Lead User Idea-Generation Process for New Product Development",
+      "type": "empirical comparison",
+      "reporter_role": "Gary L. Lilien; Pamela D. Morrison; Kathleen Searls; Mary Sonnack; Eric von Hippel",
+      "published": 2002,
+      "accessed": "2026-12-26",
+      "scope_read": "Natural comparison of lead-user and traditional projects at 3M",
+      "access_limit": "Nonrandom 3M project comparison, selected funded ideas; projections not observed revenues, not evidence of transfer to Research Bricks.",
+      "evidence_chain": "S20261226T1900Z-C20",
+      "related_ids": [
+        "S20261226T1900Z-S21",
+        "S20261223T0200Z-S01"
+      ]
+    },
+    {
+      "id": "S20261226T1900Z-S21",
+      "key": "url:https://pubmed.ncbi.nlm.nih.gov/10621267/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10621267/",
+      "title": "Creating breakthroughs at 3M",
+      "type": "practitioner case report",
+      "reporter_role": "Eric von Hippel; Stefan Thomke; Mary Sonnack",
+      "published": 1999,
+      "accessed": "2026-12-26",
+      "scope_read": "3M case report",
+      "access_limit": "Related 3M setting and likely overlap with later project study; public abstract, no independent adoption evidence.",
+      "evidence_chain": "S20261226T1900Z-C20",
+      "related_ids": [
+        "S20261226T1900Z-S20"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T1900Z-O01",
+      "source_id": "S20261226T1900Z-S01",
+      "locator": "Methodological comparison of seven case-selection strategies",
+      "evidence_kind": "methodology",
+      "observation": "Typical, diverse, extreme, deviant, influential, most similar and most different choices each enable different within-case inquiries; selection may be revised after within-case work.",
+      "interpretation": "An extreme value and a surprising residual are different selection criteria and imply different inquiry opportunities.",
+      "limits": "Methodological article; no general empirical superiority shown; case independence and model specification matter.",
+      "context": [
+        "Political and social research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "Select cases for intensive investigation"
+      ],
+      "methods": [
+        "Purposeful case selection, cross-case data"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method choice",
+        "creative inquiry"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O02",
+      "source_id": "S20261226T1900Z-S02",
+      "locator": "Book chapter on case-study follow-up of regressions",
+      "evidence_kind": "book chapter",
+      "observation": "Discusses finding measurement errors, omitted variables, pathways, heterogeneity and effects near the mean as distinct aims; algorithmic selection is distinguished from judgment used during analysis.",
+      "interpretation": "A method can generate questions not simply test a result; meaningful deviations depend on a model and discovery target.",
+      "limits": "Same author’s related methodological argument, not independent validation; chapter summary only.",
+      "context": [
+        "Social science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "book chapter"
+      ],
+      "activities": [
+        "Design qualitative follow-up"
+      ],
+      "methods": [
+        "Regression-informed case selection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "question formulation",
+        "method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O03",
+      "source_id": "S20261226T1900Z-S03",
+      "locator": "Methodology article provided in publisher teaching resource",
+      "evidence_kind": "methodology",
+      "observation": "Extreme/deviant and intensity sampling, typicality, maximum variation and homogeneous sampling are distinguished; field selection may use an informal frame where the investigator identifies a dimension then locates contrasts.",
+      "interpretation": "A qualitative researcher's distribution can be a reasoned approximation rather than numerical dataset; extremes need an explicit dimension.",
+      "limits": "Methodological typology, not comparative measurement; terms differ from Seawright's formal residual-based distinction.",
+      "context": [
+        "Mixed methods"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodology"
+      ],
+      "activities": [
+        "Choose cases and sampling frame"
+      ],
+      "methods": [
+        "Purposeful sampling typology"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method discovery",
+        "contrasting definitions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O04",
+      "source_id": "S20261226T1900Z-S04",
+      "locator": "Two-stage rare variant association simulations",
+      "evidence_kind": "methodological research",
+      "observation": "Sampling tails improved discovery in modeled rare-variant scenarios, yet many variants still had limited statistical power. Effect-size estimates were inflated relative to population effects; one example estimated a twofold difference; tail-sampled replication could reduce sample size up to fourfold in simulations.",
+      "interpretation": "A deliberately atypical sample may be excellent for discovering an association but poor for estimating a population effect.",
+      "limits": "Simulation and one example; results depend on assumed variant frequencies and effects, not treatment or clinical advice.",
+      "context": [
+        "Genetic epidemiology"
+      ],
+      "regions": [
+        "USA",
+        "Sweden",
+        "Finland"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "Design discovery and replication"
+      ],
+      "methods": [
+        "Extreme phenotype sampling, simulation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "tradeoff",
+        "cost",
+        "different estimand"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O05",
+      "source_id": "S20261226T1900Z-S05",
+      "locator": "Empirical HDL/ABCA1 comparison and simulations",
+      "evidence_kind": "methodological research",
+      "observation": "Authors found substantive differences in rare-variant association results across two sampling designs; enrichment and higher contrast can improve detection, while effect size and proportion of functional variants are overestimated; ordinary samples remain useful for estimates. In the reported example, 701 tail-selected versus 1,600 randomly sampled individuals gave p=.0006 versus .03; different p-values do not measure difference in causal effects.",
+      "interpretation": "Combining extreme and population samples is a different task from treating all sample sizes as equivalent; weighting depends on model assumptions.",
+      "limits": "Indexed full-text excerpts and abstract; genetic model and weighting assumptions, no universal efficiency claim.",
+      "context": [
+        "Genetic epidemiology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "Investigate design-specific discovery"
+      ],
+      "methods": [
+        "Two design comparison, simulations, meta-analysis weights"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "sample heterogeneity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O06",
+      "source_id": "S20261226T1900Z-S06",
+      "locator": "Analytical and simulated association design, Dallas Heart Study example",
+      "evidence_kind": "methodological research",
+      "observation": "Authors report more power from enriching for rare variants but loss when continuous trait values are reduced to two categories; extended SKAT method retains continuous phenotype measurements.",
+      "interpretation": "Sample selection and record representation are separable: recruitment at tails need not mean dichotomizing evidence.",
+      "limits": "Simulation conditions and one dataset example; direct full-text page challenged; abstract accessed.",
+      "context": [
+        "Biostatistics"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "Analyze selective sample"
+      ],
+      "methods": [
+        "Extreme sampling, continuous-trait association test"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method development",
+        "information loss"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O07",
+      "source_id": "S20261226T1900Z-S07",
+      "locator": "Gaussian traits; covariate information available for full cohort",
+      "evidence_kind": "methodological research",
+      "observation": "Introduces z-extremes based on residual values rather than same raw threshold for all people; full cohort information can help classical analysis, while z-extreme complete and all-case tests were equally powerful in simulations. Classical extreme design sometimes worse than random.",
+      "interpretation": "An adjusted surprise can be more informative than a raw high or low value; retaining information about nonselected observations can matter.",
+      "limits": "Model assumptions and simulation/data examples; results not general causal or clinical advice.",
+      "context": [
+        "Biostatistics, genetic research"
+      ],
+      "regions": [
+        "Norway"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "Design covariate-adjusted selective sample"
+      ],
+      "methods": [
+        "Residual sampling, score tests"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "methods"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O08",
+      "source_id": "S20261226T1900Z-S08",
+      "locator": "Repository for R methods from associated paper",
+      "evidence_kind": "repository documentation",
+      "observation": "README describes tests for linear models when genotyping is selected by extreme phenotype values; offers usage PDF and code.",
+      "interpretation": "Researchers can use an existing specialized implementation rather than building method from scratch.",
+      "limits": "Same evidence chain as paper; no installation/test performed, no current maintenance claim.",
+      "context": [
+        "Statistical software"
+      ],
+      "regions": [
+        "Online",
+        "Norway"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "repository documentation"
+      ],
+      "activities": [
+        "Fit selective-sampling model"
+      ],
+      "methods": [
+        "R package, model fitting"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "successful existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O09",
+      "source_id": "S20261226T1900Z-S09",
+      "locator": "Simulations, including parameters informed by European population data",
+      "evidence_kind": "methodological research",
+      "observation": "Under confounding population differences, extreme sampling inflated false positives relative to random or single-tail cases plus random controls. Principal-component adjustment controlled errors in their simulated and empirical-derived genotype scenarios; extra markers may increase costs.",
+      "interpretation": "Data deliberately enriched for signal can also enrich confounding; the proposed correction changes the data collection requirements.",
+      "limits": "Modeled conditions, not universal; population labels and ancestry correction not causal proof. No individual data retained.",
+      "context": [
+        "Genetic epidemiology"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "Evaluate false positive risk"
+      ],
+      "methods": [
+        "Simulation, confounding adjustment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "counterevidence",
+        "additional costs"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O10",
+      "source_id": "S20261226T1900Z-S10",
+      "locator": "Simulations and empirical data illustration",
+      "evidence_kind": "methodological research",
+      "observation": "For selected rare genotypes and modest effects, unequal cases and controls from trait tails could outperform balanced selection in their comparisons; constrained budgets motivate selection.",
+      "interpretation": "Numerical balance is not itself a criterion for usefulness in every study design.",
+      "limits": "Simulation settings and data examples; power is not representativeness or causal certainty; no clinical recommendation.",
+      "context": [
+        "Quantitative genetics, biostatistics"
+      ],
+      "regions": [
+        "China",
+        "international"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological research"
+      ],
+      "activities": [
+        "Compare balanced and unequal tail sampling"
+      ],
+      "methods": [
+        "Tail selection, power analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "budget constraint",
+        "alternative design"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O11",
+      "source_id": "S20261226T1900Z-S11",
+      "locator": "Retrospective search across 589,306 genomes, 874 genes",
+      "evidence_kind": "empirical research",
+      "observation": "After screening, 13 adults had variants associated with eight severe childhood conditions without reported manifestations; no candidate could be recontacted under available permissions. Subsequent clinical confirmation was therefore not possible.",
+      "interpretation": "Investigating the opposite of expected disease can create a new question, but historic consent governs whether candidate observations can be validated.",
+      "limits": "Candidates, not confirmed resistance or protective mechanism; metadata and identity linkage need clinical verification; published aggregate only.",
+      "context": [
+        "Genetic resilience research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical research"
+      ],
+      "activities": [
+        "Investigate unexpected absence of predicted outcome"
+      ],
+      "methods": [
+        "Retrospective screening, annotation, clinical records"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unmet activity",
+        "research ethics",
+        "counterexample"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O12",
+      "source_id": "S20261226T1900Z-S12",
+      "locator": "Response to Chen et al.",
+      "evidence_kind": "expert commentary",
+      "observation": "Authors emphasize that the proposed resilient cases require clinical verification; no-contact consent limitation restricted what could be concluded.",
+      "interpretation": "An apparent exception may reflect imperfect measurement, penetrance assumptions or clinical records rather than a new protective process.",
+      "limits": "Commentary and indexed extract, not independent case reanalysis; cannot establish which alternative applies.",
+      "context": [
+        "Medical genetics"
+      ],
+      "regions": [
+        "Canada",
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "expert commentary"
+      ],
+      "activities": [
+        "Distinguish candidate and confirmed exception"
+      ],
+      "methods": [
+        "Critical assessment, verification"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradictory evidence",
+        "limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O13",
+      "source_id": "S20261226T1900Z-S13",
+      "locator": "Retrospective national initiative; proposed cases and availability of specimens",
+      "evidence_kind": "empirical feasibility study",
+      "observation": "Of 476 proposed cases, 184 ineligible, including 120 failing response criteria and 38 without adequate tissue. Multiplatform analysis needed pre-response material and sufficiently documented events.",
+      "interpretation": "Finding an unexpected case is not enough; historical material and standardized inclusion constrain investigability.",
+      "limits": "Feasibility study, selected nominations rather than denominator of all treated patients; direct page unavailable, indexed article reviewed.",
+      "context": [
+        "Cancer research methods"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical feasibility study"
+      ],
+      "activities": [
+        "Assemble unusual-response cohort"
+      ],
+      "methods": [
+        "Retrospective screening, specimen assessment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "abandoned/infeasible activity",
+        "recruitment barriers"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O14",
+      "source_id": "S20261226T1900Z-S14",
+      "locator": "111 exceptional responder biopsies; online November 2020",
+      "evidence_kind": "empirical research",
+      "observation": "Multiplatform integrative analysis identified plausible molecular explanations in 26 of 111 cases, often spanning multiple mechanism categories. Indexed methods describe evidence levels from literature-supported or mechanistically plausible to no identified driver.",
+      "interpretation": "An exception can generate several competing or complementary explanations; most selected cases remained without plausible mechanism under analysis.",
+      "limits": "Same initiative as feasibility report; retrospective association not proof a proposed mechanism caused the outcome; no treatment recommendation or individual case data retained.",
+      "context": [
+        "Translational oncology methods"
+      ],
+      "regions": [
+        "USA",
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical research"
+      ],
+      "activities": [
+        "Investigate exceptional responses"
+      ],
+      "methods": [
+        "Multiplatform analysis, case evidence grading"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "hypothesis generation",
+        "unresolved cases"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O15",
+      "source_id": "S20261226T1900Z-S15",
+      "locator": "Public program overview",
+      "evidence_kind": "program documentation",
+      "observation": "NCI defines this initiative’s cases against expected response in comparable patients including early-phase trials with response rates below 10%, and obtains tissue and clinical data where possible.",
+      "interpretation": "The baseline that makes a response exceptional is context-dependent, not a single raw outcome threshold.",
+      "limits": "Program-authored description, not additional outcome evidence; same initiative.",
+      "context": [
+        "Cancer research administration"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "program documentation"
+      ],
+      "activities": [
+        "Identify unusual cases for research"
+      ],
+      "methods": [
+        "Eligibility criteria, specimen and data collection"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing infrastructure",
+        "comparator definition"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O16",
+      "source_id": "S20261226T1900Z-S16",
+      "locator": "Four-database review of instruments and eligibility criteria",
+      "evidence_kind": "systematic review",
+      "observation": "Studies often classify adults aged 80+ with memory measures and additional executive-function tests; authors note differences in age, instruments, education and linguistic contexts can change comparability and argue against a global single cut point.",
+      "interpretation": "High performance can only be defined against measures and comparison groups; harmonizing a label does not guarantee same research object.",
+      "limits": "Review abstract, heterogeneous definitions; no specific individual assessment advice.",
+      "context": [
+        "Cognitive aging research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "Define and compare exceptional cognition"
+      ],
+      "methods": [
+        "Instrument and criterion comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method disagreement",
+        "measurement context"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O17",
+      "source_id": "S20261226T1900Z-S17",
+      "locator": "Review of varying operational definitions",
+      "evidence_kind": "systematic review",
+      "observation": "Approaches include relative to younger adults, age-peer top performers, longitudinal maintenance and post-hoc clustered trajectories; review identified three studies using model-derived superior-cognition groups.",
+      "interpretation": "High level at one time is different from unusually slow decline; each framing generates a different sample.",
+      "limits": "Indexed results and abstract only, no claim of best universal criterion.",
+      "context": [
+        "Cognitive aging methods"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "systematic review"
+      ],
+      "activities": [
+        "Select appropriate trajectory definition"
+      ],
+      "methods": [
+        "Compare selection criteria, trajectories"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "contradiction",
+        "conceptual diversity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O18",
+      "source_id": "S20261226T1900Z-S18",
+      "locator": "Vallecas longitudinal cohort, 64 exceptional and 55 typical older adults",
+      "evidence_kind": "empirical research",
+      "observation": "Among 1,213 parent cohort participants, selected samples had median five yearly follow-ups; memory compared to age 50–56 norms and non-memory performance to age and education norms. Only 19 typical comparators met an alternative Northwestern definition. Groups differed in education.",
+      "interpretation": "The research cohort is constructed through comparison rule, and multiple comparator definitions may change what is investigable.",
+      "limits": "Observational study; selected groups and model predictors are not evidence of interventions; no private data obtained.",
+      "context": [
+        "Cognitive aging, longitudinal research"
+      ],
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical research"
+      ],
+      "activities": [
+        "Investigate exceptional aging trajectories"
+      ],
+      "methods": [
+        "Normative classification, imaging, longitudinal follow-up"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "definition sensitivity",
+        "comparison"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O19",
+      "source_id": "S20261226T1900Z-S19",
+      "locator": "Same 64 and 55 participant cohort over roughly five years",
+      "evidence_kind": "empirical research",
+      "observation": "Used repeated global and regional white matter imaging measures in the previously defined sample to investigate structural correlates and changes.",
+      "interpretation": "The cohorts form research infrastructure for distinct later questions; multiple analyses on one group are not independent samples.",
+      "limits": "Same cohort, abstract only; observational and not clinical advice.",
+      "context": [
+        "Cognitive aging, imaging"
+      ],
+      "regions": [
+        "Spain"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical research"
+      ],
+      "activities": [
+        "Compare trajectories of other measures"
+      ],
+      "methods": [
+        "Longitudinal imaging"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "reuse",
+        "new research question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T1900Z-O20",
+      "source_id": "S20261226T1900Z-S20",
+      "locator": "Natural comparison of lead-user and traditional projects at 3M",
+      "evidence_kind": "empirical comparison",
+      "observation": "Lead-user method gathers needs and solutions from leading-edge users and other markets where related problems are more pronounced; authors reported forecast average annual sales after five years of $146 million, more than eight times forecast for ordinary projects.",
+      "interpretation": "Extreme users may reveal new capabilities and practices already created, but forecasts and actual sales are different outcomes.",
+      "limits": "Nonrandom 3M project comparison, selected funded ideas; projections not observed revenues, not evidence of transfer to Research Bricks.",
+      "context": [
+        "Industrial innovation and market research"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical comparison"
+      ],
+      "activities": [
+        "Explore emerging needs and designs"
+      ],
+      "methods": [
+        "Lead-user recruitment, interviews, project comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "existing method",
+        "unmet need",
+        "forecast limitations"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T1900Z-O21",
+      "source_id": "S20261226T1900Z-S21",
+      "locator": "3M case report",
+      "evidence_kind": "practitioner case report",
+      "observation": "A team used lead-user exploration to investigate practices beyond typical customers and proposed three new product lines and a strategic change; other divisions were adopting method.",
+      "interpretation": "Recruitment can focus on users with developed solutions rather than typical preferences; proposals are not sales outcomes.",
+      "limits": "Related 3M setting and likely overlap with later project study; public abstract, no independent adoption evidence.",
+      "context": [
+        "Industrial innovation"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "practitioner case report"
+      ],
+      "activities": [
+        "Learn from novel user practices"
+      ],
+      "methods": [
+        "Lead-user search, joint development"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "method combination",
+        "proposed outcome"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Further cases may distinguish exceptional capabilities from uncommon exposures, atypical combinations or measurement errors, and locate domains where typical cases or randomly sampled observations are better suited to discovery. Maintain breadth rather than overconcentrating on biomedicine or sampling."
+}
