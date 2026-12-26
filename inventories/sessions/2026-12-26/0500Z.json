@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261226T0500Z",
+  "scheduled_for": "2026-12-26T05:00:00Z",
+  "recorded_at": "2026-12-26T05:03:41.429Z",
+  "note_path": "rounds/ongoing/2026-12-26/0500Z.md",
+  "status": "evidence",
+  "question": "How do investigators preserve the distinction between an experimental component contrast, context-dependent component interactions, and an untested combination when actual implementation, fatigue, sample attrition, or model assumptions constrain the possible design?",
+  "queries": [
+    "ablation studies machine learning misleading component interactions empirical research ablation studies full factorial",
+    "dismantling studies complex interventions component interaction psychotherapy research methodology additive designs",
+    "ecology removal experiments exclusion controls artefacts field experiments species interactions methodology",
+    "HCI ablation study interface features component evaluation negative results research factorial experiment",
+    "machine learning ablation study unreliable conclusions ICLR 2023 hyperparameter ablation paper",
+    "ablation user interface design features user study ablation visualization research CHI",
+    "ecology cage exclusion experiment procedural artifacts cage effects empirical study pollination",
+    "ablation study software engineering algorithm configuration ablation procedure interactions optimization research",
+    "site:github.com/fostiropoulos/ablator issues experiment resume ablation",
+    "site:dl.acm.org CHI ablation study interface component user experiment",
+    "site:arxiv.org ablation studies systematic evaluation remove components machine learning misleading retraining",
+    "component network meta analysis additive interaction assumptions empirical study components treatment evidence",
+    "\"ablation study\" \"participants\" visualization interface user study feature CHI",
+    "\"dismantling\" \"user interface\" experiment components HCI",
+    "\"ablation\" \"feature\" interface user study human computer interaction eye tracking",
+    "ablation experiment research component interaction education intervention factorial experiment teaching",
+    "\"Translational Research in South Africa\" factorial intervention implementation results teacher study follow up",
+    "MOST factorial experiment results teachers training implementation South Africa HealthWise",
+    "\"AbstractExplorer\" Gu close reading DOI",
+    "site:github.com/fostiropoulos/ablator/issues \"experiment\"",
+    "HealthWise South Africa implementation trial factorial teacher support results Motamedi consultation teacher fidelity",
+    "HealthWise South Africa factorial design experiment outcome implementation teachers 56 schools Caldwell Smith support results",
+    "ablation analysis algorithm configuration fawcett hoos 2016 publisher",
+    "Are the parts as good as the whole Bell 2013 DOI component treatment studies",
+    "HealthWise South Africa implementation study teacher training removed factor Layland 34 schools teacher training insufficient",
+    "\"HealthWise\" \"teacher training\" \"factorial\" \"dropped\"",
+    "\"Adolescent substance use\" \"teacher training\" \"HealthWise\" 34 schools implementation attrition",
+    "AbstractExplorer ablation limitations participant fatigue interaction full factorial research HCI",
+    "\"HealthWise\" \"teacher training\" \"Layland\" \"excluded\"",
+    "\"HealthWise\" \"training\" \"Layland\" \"factor\" 2022 implementation support",
+    "\"Adolescent Substance Use Behavior Change\" \"training\" \"excluded\""
+  ],
+  "screened": [
+    {
+      "candidate": "25 December 21:50 UTC",
+      "reason": "Existing 42-source session already covers subtraction bias, dismantling, factorials, removals, ablation and feature deprecation; excluded S07, S11, S12, S25, S26 and associated ABLATOR README rather than double count. Existing S07/11/12 provide alternative explanations for historical null findings."
+    },
+    {
+      "candidate": "24 December 11:20 UTC",
+      "reason": "Physical disassembly, unmaking and reconstruction for discovery already covered; not the focus here."
+    },
+    {
+      "candidate": "21 December 18:20 UTC",
+      "reason": "Distributed astronomy negative evidence already covered; not the same as intervention combinations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261226T0500Z-S01",
+      "key": "doi:10.1177/2167702620978615",
+      "url": "https://doi.org/10.1177/2167702620978615",
+      "title": "Research Strategies to Discern Active Psychological Therapy Components: A Scoping Review",
+      "type": "peer-reviewed scoping review",
+      "reporter_role": "Leijten, Weisz and Gardner; psychological intervention researchers",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Full-text methods, results and critical appraisal",
+      "access_limit": "Two databases plus references; authors caution terminology may bias trends; no census of all designs.",
+      "evidence_chain": "S20261226T0500Z-C01",
+      "related_ids": [
+        "S20261225T2150Z-S06",
+        "S20261225T2150Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S02",
+      "key": "doi:10.1037/0022-0167.48.3.251",
+      "url": "https://doi.org/10.1037/0022-0167.48.3.251",
+      "title": "Where Oh Where Are the Specific Ingredients? A Meta-Analysis of Component Studies in Counseling and Psychotherapy",
+      "type": "peer-reviewed article",
+      "reporter_role": "Ahn and Wampold; counselling researchers",
+      "published": 2001,
+      "accessed": "2026-12-26",
+      "scope_read": "Full paper introductory methods and results",
+      "access_limit": "Subsequent reviews critique pooling and power; not treatment advice.",
+      "evidence_chain": "S20261226T0500Z-C02",
+      "related_ids": [
+        "S20261225T2150Z-S11",
+        "S20261225T2150Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S03",
+      "key": "doi:10.1007/s10732-014-9275-9",
+      "url": "https://doi.org/10.1007/s10732-014-9275-9",
+      "title": "Analysing differences between algorithm configurations through ablation",
+      "type": "peer-reviewed methods article",
+      "reporter_role": "Fawcett and Hoos; algorithm researchers",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Author project page and conference paper, journal abstract",
+      "access_limit": "Results specific to five scenarios; path/order and unseen cases matter, not proof all others irrelevant.",
+      "evidence_chain": "S20261226T0500Z-C03",
+      "related_ids": [
+        "S20261226T0500Z-S04",
+        "S20261225T2150Z-S25"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S04",
+      "key": "url:https://www.cs.ubc.ca/labs/algorithms/Projects/Ablation/",
+      "url": "https://www.cs.ubc.ca/labs/algorithms/Projects/Ablation/",
+      "title": "Ablation analysis",
+      "type": "research software documentation",
+      "reporter_role": "Fawcett and Hoos; tool developers",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Project overview, releases and validation documentation",
+      "access_limit": "Developer documentation; not independently run; release date refers to latest listed release.",
+      "evidence_chain": "S20261226T0500Z-C03",
+      "related_ids": [
+        "S20261226T0500Z-S03"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S05",
+      "key": "doi:10.1186/s43170-021-00027-w",
+      "url": "https://doi.org/10.1186/s43170-021-00027-w",
+      "title": "Combined effects of landscape composition and pesticide use on herbivore and pollinator functions in smallholder farms",
+      "type": "peer-reviewed article",
+      "reporter_role": "Study authors; agroecology researchers collaborating with smallholders",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Full methods and attrition paragraph",
+      "access_limit": "Ecuadorian Andes case; remaining sample small; recorded thermal comparison limited to one week.",
+      "evidence_chain": "S20261226T0500Z-C05",
+      "related_ids": [
+        "S20261225T2150Z-S16",
+        "S20261225T2150Z-S17"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S06",
+      "key": "doi:10.1890/12-1620.1",
+      "url": "https://doi.org/10.1890/12-1620.1",
+      "title": "Bee diversity effects on pollination depend on functional complementarity and niche shifts",
+      "type": "peer-reviewed article",
+      "reporter_role": "Fründ et al.; ecology researchers",
+      "published": 2013,
+      "accessed": "2026-12-26",
+      "scope_read": "Methods, results and discussion",
+      "access_limit": "Species composition not fully balanced; experimental community and time/site constrain inference.",
+      "evidence_chain": "S20261226T0500Z-C06",
+      "related_ids": [
+        "S20261225T2150Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S07",
+      "key": "doi:10.1890/15-0787.1",
+      "url": "https://doi.org/10.1890/15-0787.1",
+      "title": "Experimental simulation of pollinator decline causes community-wide reductions in seedling diversity and abundance",
+      "type": "peer-reviewed article",
+      "reporter_role": "Lundgren, Totland and Lázaro; ecologists",
+      "published": 2016,
+      "accessed": "2026-12-26",
+      "scope_read": "Full paper methods and abstract",
+      "access_limit": "Local community and treatment conditions; companion evidence not independent.",
+      "evidence_chain": "S20261226T0500Z-C07",
+      "related_ids": [
+        "S20261226T0500Z-S08"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S08",
+      "key": "doi:10.1111/1365-2745.12374",
+      "url": "https://doi.org/10.1111/1365-2745.12374",
+      "title": "Effects of experimentally simulated pollinator decline on recruitment in two European herbs",
+      "type": "peer-reviewed article",
+      "reporter_role": "Lázaro and colleagues; ecologists",
+      "published": 2015,
+      "accessed": "2026-12-26",
+      "scope_read": "Indexed methods and results excerpts; full page inaccessible",
+      "access_limit": "Pilot data not displayed in excerpt; nonsignificance is not equivalence; related to longer community experiment.",
+      "evidence_chain": "S20261226T0500Z-C07",
+      "related_ids": [
+        "S20261226T0500Z-S07"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S09",
+      "key": "doi:10.1145/3746059.3747773",
+      "url": "https://doi.org/10.1145/3746059.3747773",
+      "title": "AbstractExplorer: Leveraging Structure-Mapping Theory to Enhance Comparative Close Reading at Scale",
+      "type": "peer-reviewed conference paper",
+      "reporter_role": "Gu et al.; HCI researchers",
+      "published": 2025,
+      "accessed": "2026-12-26",
+      "scope_read": "Author PDF section 5, Table 1, paper DOI",
+      "access_limit": "Small student sample, repeated material, short task and incomplete factorial; preferences are not general research performance.",
+      "evidence_chain": "S20261226T0500Z-C09",
+      "related_ids": [
+        "S20261226T0500Z-S10",
+        "S20261225T2150Z-S33"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S10",
+      "key": "doi:10.3390/su151411102",
+      "url": "https://doi.org/10.3390/su151411102",
+      "title": "Integration with Visual Perception—Research on the Usability of a Data Visualization Interface Layout in Zero-Carbon Parks Based on Eye-Tracking Technology",
+      "type": "peer-reviewed article",
+      "reporter_role": "Study authors; visualization researchers",
+      "published": 2023,
+      "accessed": "2026-12-26",
+      "scope_read": "Full methods, limitations and conclusion",
+      "access_limit": "Proposed next study not observed; current study small and mostly static layouts.",
+      "evidence_chain": "S20261226T0500Z-C10",
+      "related_ids": [
+        "S20261226T0500Z-S09"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S11",
+      "key": "doi:10.1007/s10566-011-9164-4",
+      "url": "https://doi.org/10.1007/s10566-011-9164-4",
+      "title": "Translational Research in South Africa: Evaluating Implementation Quality Using a Factorial Design",
+      "type": "peer-reviewed design paper",
+      "reporter_role": "Caldwell et al.; education implementation researchers",
+      "published": 2012,
+      "accessed": "2026-12-26",
+      "scope_read": "Author article indexed design, abstract and support context",
+      "access_limit": "Protocol has no outcome; later analyses differ in sample and factor scope.",
+      "evidence_chain": "S20261226T0500Z-C11",
+      "related_ids": [
+        "S20261226T0500Z-S12",
+        "S20261226T0500Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S12",
+      "key": "doi:10.1002/ajcp.12494",
+      "url": "https://doi.org/10.1002/ajcp.12494",
+      "title": "Supporting South African High School Teachers' Implementation of a Prevention Program via Abridged Consultation: Outcomes and Moderators",
+      "type": "peer-reviewed empirical evaluation",
+      "reporter_role": "Motamedi et al.; community psychology researchers",
+      "published": 2021,
+      "accessed": "2026-12-26",
+      "scope_read": "Journal and PubMed abstract; conference report as related evidence",
+      "access_limit": "As-treated and moderator analyses; conference sample slightly different from final article; no sweeping causality.",
+      "evidence_chain": "S20261226T0500Z-C11",
+      "related_ids": [
+        "S20261226T0500Z-S11",
+        "S20261226T0500Z-S13"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S13",
+      "key": "doi:10.1007/s11121-022-01394-0",
+      "url": "https://doi.org/10.1007/s11121-022-01394-0",
+      "title": "Adolescent Substance Use Behavior Change Through School Intervention Is Improved by Teacher and School Implementation Support Together, Especially for Girls",
+      "type": "peer-reviewed trial analysis",
+      "reporter_role": "Layland et al.; implementation effectiveness researchers",
+      "published": 2022,
+      "accessed": "2026-12-26",
+      "scope_read": "PubMed abstract, indexed methods",
+      "access_limit": "Same HealthWise project, not independent replication; reduced analytic sample and behavior-specific outcomes. All teachers received training; reason the original third factor is absent from this analysis was not established.",
+      "evidence_chain": "S20261226T0500Z-C11",
+      "related_ids": [
+        "S20261226T0500Z-S11",
+        "S20261226T0500Z-S12"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S14",
+      "key": "doi:10.1002/bimj.201800167",
+      "url": "https://doi.org/10.1002/bimj.201800167",
+      "title": "Network meta-analysis of multicomponent interventions",
+      "type": "peer-reviewed methods article",
+      "reporter_role": "Rücker et al.; statistical methods researchers",
+      "published": 2020,
+      "accessed": "2026-12-26",
+      "scope_read": "Full text discussion and example",
+      "access_limit": "Model-dependent, prespecification advised; no direct validation of untested combinations.",
+      "evidence_chain": "S20261226T0500Z-C14",
+      "related_ids": [
+        "S20261226T0500Z-S15"
+      ]
+    },
+    {
+      "id": "S20261226T0500Z-S15",
+      "key": "doi:10.1136/bmj-2024-083075",
+      "url": "https://doi.org/10.1136/bmj-2024-083075",
+      "title": "Analysing complex interventions using component network meta-analysis",
+      "type": "peer-reviewed methodological guidance",
+      "reporter_role": "Methodological guidance authors; evidence synthesis researchers",
+      "published": 2026,
+      "accessed": "2026-12-26",
+      "scope_read": "BMJ indexed full text guidance and worked example",
+      "access_limit": "Guidance and examples, no primary test of all combinations.",
+      "evidence_chain": "S20261226T0500Z-C15",
+      "related_ids": [
+        "S20261226T0500Z-S14"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261226T0500Z-O01",
+      "source_id": "S20261226T0500Z-S01",
+      "locator": "Full-text methods, results and critical appraisal",
+      "evidence_kind": "scoping review",
+      "observation": "208 studies; 63 additive/dismantling, 67 microtrials and 11 factorial; proportion of additive/dismantling fell from 48% before 2000 to 13% after 2010. Reference chasing was necessary because many papers named only the individual technique, not component design.",
+      "interpretation": "A research method can be substantially less discoverable than its particular subject; feasible secondary analyses may trade causal strength for reach.",
+      "limits": "Two databases plus references; authors caution terminology may bias trends; no census of all designs.",
+      "context": [
+        "Clinical research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "scoping review"
+      ],
+      "activities": [
+        "literature search",
+        "research design",
+        "component definition"
+      ],
+      "methods": [
+        "scoping review",
+        "reference following",
+        "method appraisal"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "terminology",
+        "study feasibility",
+        "method discovery"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T0500Z-O02",
+      "source_id": "S20261226T0500Z-S02",
+      "locator": "Full paper introductory methods and results",
+      "evidence_kind": "meta-analysis",
+      "observation": "Across 27 component studies the pooled effect was not significantly different from zero; authors interpreted this as casting doubt on specific ingredients.",
+      "interpretation": "This is a historically important inference from removal, not proof of equivalence or of the competing common-factor theory.",
+      "limits": "Subsequent reviews critique pooling and power; not treatment advice.",
+      "context": [
+        "Psychotherapy methodology"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "meta-analysis"
+      ],
+      "activities": [
+        "design comparison",
+        "synthesis"
+      ],
+      "methods": [
+        "dismantling",
+        "additive studies",
+        "meta-analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "null results",
+        "competing theory"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O03",
+      "source_id": "S20261226T0500Z-S03",
+      "locator": "Author project page and conference paper, journal abstract",
+      "evidence_kind": "empirical methods study",
+      "observation": "Five benchmark scenarios: over 95% of improvements from tuning could be explained along a path changing only 1–4 parameters. Tool changes settings from a source to target configuration one at a time.",
+      "interpretation": "A path through configuration space can provide an economical explanation distinct from global variable importance.",
+      "limits": "Results specific to five scenarios; path/order and unseen cases matter, not proof all others irrelevant.",
+      "context": [
+        "Algorithm development"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical methods study"
+      ],
+      "activities": [
+        "configuration analysis",
+        "benchmarking"
+      ],
+      "methods": [
+        "ablation paths",
+        "benchmark evaluation"
+      ],
+      "frameworks_or_combinations": [
+        "ablation path"
+      ],
+      "tools": [],
+      "signals": [
+        "optimization interpretation",
+        "successful method"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T0500Z-O04",
+      "source_id": "S20261226T0500Z-S04",
+      "locator": "Project overview, releases and validation documentation",
+      "evidence_kind": "project documentation",
+      "observation": "Tool provides a readable path and separate validation logs, including a held-out test option; changelog explicitly excluded dependent inactive parameters and included target configuration in validation.",
+      "interpretation": "Ablation has dependencies and an evidence trail; ordinary files and logs already support replay.",
+      "limits": "Developer documentation; not independently run; release date refers to latest listed release.",
+      "context": [
+        "Algorithm research software"
+      ],
+      "regions": [
+        "Canada"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "project documentation"
+      ],
+      "activities": [
+        "record and validate experiment path"
+      ],
+      "methods": [
+        "configuration path",
+        "held-out validation"
+      ],
+      "frameworks_or_combinations": [
+        "ablation path"
+      ],
+      "tools": [
+        "Ablation Analysis"
+      ],
+      "signals": [
+        "existing solution",
+        "parameter dependencies"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T0500Z-O05",
+      "source_id": "S20261226T0500Z-S05",
+      "locator": "Full methods and attrition paragraph",
+      "evidence_kind": "field experiment",
+      "observation": "Only nine of 35 initial fields supplied complete data; 18 farmers lost interest in monitoring, six cages damaged/disappeared; recorded cage temperatures 1.12°C above outside during one week.",
+      "interpretation": "Removing access to an ecological component also modifies environment and requires participant and apparatus continuity; missing data are not an abstract software problem.",
+      "limits": "Ecuadorian Andes case; remaining sample small; recorded thermal comparison limited to one week.",
+      "context": [
+        "Participatory agroecology"
+      ],
+      "regions": [
+        "Ecuador"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "field deployment",
+        "recruitment",
+        "monitoring"
+      ],
+      "methods": [
+        "exclusion experiment",
+        "participatory monitoring"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "attrition",
+        "field damage",
+        "apparatus confounding"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O06",
+      "source_id": "S20261226T0500Z-S06",
+      "locator": "Methods, results and discussion",
+      "evidence_kind": "field experiment",
+      "observation": "39 experimental cages; no complete combination matrix due limited species availability. Preferences observed in single-species treatments underpredicted plant coverage in multispecies cages; behavior shifted with community composition. Open cages produced more seed than experimental communities.",
+      "interpretation": "An isolated component can behave differently in a whole; interaction is an object of inquiry, not just statistical nuisance.",
+      "limits": "Species composition not fully balanced; experimental community and time/site constrain inference.",
+      "context": [
+        "Ecology"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "field design",
+        "behavior observation",
+        "analysis"
+      ],
+      "methods": [
+        "substitutive design",
+        "null simulation",
+        "observation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "nonadditivity",
+        "material constraint"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O07",
+      "source_id": "S20261226T0500Z-S07",
+      "locator": "Full paper methods and abstract",
+      "evidence_kind": "field experiment",
+      "observation": "Thirty control and thirty experimental plots followed over four years, with baseline seedlings counted before affected reproduction. Earlier companion study investigated cage side effects and partial rather than complete exclusion.",
+      "interpretation": "Temporal consequences of a removed contribution may need multiyear observation; intervention defined by reduction rather than assumed absence.",
+      "limits": "Local community and treatment conditions; companion evidence not independent.",
+      "context": [
+        "Plant ecology"
+      ],
+      "regions": [
+        "Norway"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "field observation",
+        "follow-up"
+      ],
+      "methods": [
+        "partial exclusion",
+        "longitudinal counts",
+        "baseline"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "temporal lag",
+        "manipulation fidelity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T0500Z-O08",
+      "source_id": "S20261226T0500Z-S08",
+      "locator": "Indexed methods and results excerpts; full page inaccessible",
+      "evidence_kind": "field experiment",
+      "observation": "Pilot in 2005 assessed potential cage effects; no significant differences reported except marginal reduction in wind speed. Supplemented plants had similar seed set across plots in both focal species.",
+      "interpretation": "Checking side effects of removing access can make field interpretation more credible.",
+      "limits": "Pilot data not displayed in excerpt; nonsignificance is not equivalence; related to longer community experiment.",
+      "context": [
+        "Plant ecology"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "field experiment"
+      ],
+      "activities": [
+        "pilot",
+        "field measurement"
+      ],
+      "methods": [
+        "pilot control",
+        "pollinator reduction"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "apparatus effects",
+        "scoped null result"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T0500Z-O09",
+      "source_id": "S20261226T0500Z-S09",
+      "locator": "Author PDF section 5, Table 1, paper DOI",
+      "evidence_kind": "user study",
+      "observation": "24 students experienced baseline, full system and one of three feature removals to reduce fatigue. Eleven preferred all features, six baseline, five without alignment; eleven each reported lowest workload in full and baseline conditions.",
+      "interpretation": "A useful bundle can benefit some readers but unsettle others; ablation of research support tools needs participant-level evidence rather than just technical scores.",
+      "limits": "Small student sample, repeated material, short task and incomplete factorial; preferences are not general research performance.",
+      "context": [
+        "Research reading tools"
+      ],
+      "regions": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "user study"
+      ],
+      "activities": [
+        "interface evaluation",
+        "close reading"
+      ],
+      "methods": [
+        "mixed within/between ablation",
+        "eye tracking",
+        "interview"
+      ],
+      "frameworks_or_combinations": [
+        "mixed within- and between-subjects ablation"
+      ],
+      "tools": [
+        "AbstractExplorer",
+        "Tobii Pro Spark",
+        "Tobii Pro Lab",
+        "NASA-TLX"
+      ],
+      "signals": [
+        "user heterogeneity",
+        "fatigue",
+        "nonadditive features"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O10",
+      "source_id": "S20261226T0500Z-S10",
+      "locator": "Full methods, limitations and conclusion",
+      "evidence_kind": "user study",
+      "observation": "100 layouts clustered to six representative designs; 30 people tested five per design. Authors explicitly identify weak correlational analysis and plan future ablation of individual design elements rather than claiming they already isolated them.",
+      "interpretation": "The desire for component-level research can arise after a completed whole-interface comparison.",
+      "limits": "Proposed next study not observed; current study small and mostly static layouts.",
+      "context": [
+        "Interface design"
+      ],
+      "regions": [
+        "China"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "user study"
+      ],
+      "activities": [
+        "interface evaluation",
+        "method refinement"
+      ],
+      "methods": [
+        "eye tracking",
+        "layout comparison",
+        "proposed ablation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "unperformed study",
+        "weak identification"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O11",
+      "source_id": "S20261226T0500Z-S11",
+      "locator": "Author article indexed design, abstract and support context",
+      "evidence_kind": "study design paper",
+      "observation": "Planned 56 schools, eight combinations; all get basic training, three enhanced support factors tested. Local teachers wanted flexible support rather than rigid fidelity.",
+      "interpretation": "Component research can concern organizational supports behind an already evaluated program, not changing the curriculum itself.",
+      "limits": "Protocol has no outcome; later analyses differ in sample and factor scope.",
+      "context": [
+        "School implementation research"
+      ],
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "study design paper"
+      ],
+      "activities": [
+        "co-design",
+        "trial planning"
+      ],
+      "methods": [
+        "factorial cluster design",
+        "implementation fidelity"
+      ],
+      "frameworks_or_combinations": [
+        "factorial design"
+      ],
+      "tools": [],
+      "signals": [
+        "organizational constraint",
+        "proposed evaluation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261226T0500Z-O12",
+      "source_id": "S20261226T0500Z-S12",
+      "locator": "Journal and PubMed abstract; conference report as related evidence",
+      "evidence_kind": "empirical evaluation",
+      "observation": "21 schools with 33 teachers received consultation, 26 with 41 teachers did not. Lower educational degree moderated reported student interest; higher-risk schools had marginally greater reported adaptations. Conference precursor reports more self-reported content but no observed fidelity difference. Nine of 56 schools withdrew between years, with staff citing weak school buy-in, administrator changes and teacher overload in the author manuscript.",
+      "interpretation": "The component can change self-report differently from observed practice; organizational context may shape its usefulness.",
+      "limits": "As-treated and moderator analyses; conference sample slightly different from final article; no sweeping causality.",
+      "context": [
+        "Implementation science"
+      ],
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "empirical evaluation"
+      ],
+      "activities": [
+        "field evaluation",
+        "interviewing",
+        "video coding"
+      ],
+      "methods": [
+        "consultation comparison",
+        "moderation"
+      ],
+      "frameworks_or_combinations": [
+        "factorial implementation trial"
+      ],
+      "tools": [],
+      "signals": [
+        "self-report vs observation",
+        "contextual limits"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O13",
+      "source_id": "S20261226T0500Z-S13",
+      "locator": "PubMed abstract, indexed methods",
+      "evidence_kind": "longitudinal trial analysis",
+      "observation": "34 schools and 2,175 students with four waves; four combinations of teacher and school support. Both together showed sustained differences in smoking initiation among baseline non-smokers relative to standard delivery, mostly girls; timing varied by outcome.",
+      "interpretation": "A later outcome can reveal context-dependent interaction beyond the effect on delivery.",
+      "limits": "Same HealthWise project, not independent replication; reduced analytic sample and behavior-specific outcomes. All teachers received training; reason the original third factor is absent from this analysis was not established.",
+      "context": [
+        "School intervention research"
+      ],
+      "regions": [
+        "South Africa"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "longitudinal trial analysis"
+      ],
+      "activities": [
+        "longitudinal follow-up",
+        "analysis"
+      ],
+      "methods": [
+        "factorial comparison",
+        "configural frequency analysis"
+      ],
+      "frameworks_or_combinations": [
+        "factorial implementation trial"
+      ],
+      "tools": [],
+      "signals": [
+        "combination benefit",
+        "outcome heterogeneity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O14",
+      "source_id": "S20261226T0500Z-S14",
+      "locator": "Full text discussion and example",
+      "evidence_kind": "methods article",
+      "observation": "Existing trials can be modeled as sums or interactions of components; paper provides R netmeta implementation. Authors demonstrate estimates can change when assuming placebo inactive, and a disconnected network can be linked via shared components if additivity holds.",
+      "interpretation": "Reuse of existing trials creates inferential possibilities but shared components are not direct comparisons.",
+      "limits": "Model-dependent, prespecification advised; no direct validation of untested combinations.",
+      "context": [
+        "Evidence synthesis"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methods article"
+      ],
+      "activities": [
+        "secondary analysis",
+        "modeling"
+      ],
+      "methods": [
+        "component network meta-analysis",
+        "interaction model"
+      ],
+      "frameworks_or_combinations": [
+        "component network meta-analysis"
+      ],
+      "tools": [
+        "R",
+        "netmeta"
+      ],
+      "signals": [
+        "existing software",
+        "model assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261226T0500Z-O15",
+      "source_id": "S20261226T0500Z-S15",
+      "locator": "BMJ indexed full text guidance and worked example",
+      "evidence_kind": "methodological guidance",
+      "observation": "Distinguishes inactive component from reference and observed edges from model-based connection. In disconnected networks additivity cannot be tested statistically; predictions for unseen combinations exploratory.",
+      "interpretation": "An apparently complete inventory of component combinations may conceal a model assumption rather than missing observations alone.",
+      "limits": "Guidance and examples, no primary test of all combinations.",
+      "context": [
+        "Evidence synthesis"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "methodological guidance"
+      ],
+      "activities": [
+        "synthesis",
+        "interpretation"
+      ],
+      "methods": [
+        "component network meta-analysis",
+        "model checking"
+      ],
+      "frameworks_or_combinations": [
+        "component network meta-analysis"
+      ],
+      "tools": [],
+      "signals": [
+        "unobserved combination",
+        "assumptions"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    }
+  ],
+  "next_gap": "Return to a genuinely different phenomenon rather than more ablation contexts. Improve corpus screening by searching synonyms in natural-language questions (remove, leave out, omit, subtract, component, dismantle) before initiating related searches. Revisit actual planned-versus-realized HealthWise design only if evidence on the missing factor is found."
+}
