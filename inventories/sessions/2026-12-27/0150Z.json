@@ -1,0 +1,2666 @@
+{
+  "schema_version": 1,
+  "session_id": "S20261227T0150Z",
+  "scheduled_for": "2026-12-27T01:50:00Z",
+  "recorded_at": "2026-12-27T01:57:49.068Z",
+  "note_path": "rounds/ongoing/2026-12-27/0150Z.md",
+  "status": "evidence",
+  "question": "How do researchers investigate model behavior through actively changing a running model or its parameters, comparing already-computed scenarios, or generating new runs during interactive exploration? What does immediate feedback enable, and what are the boundaries?",
+  "queries": [
+    "computational steering interactive simulation scientific discovery scientist research practice user studies computational steering scientists",
+    "computational steering scientific simulation interactive exploration applications scientists feedback case study in situ visualization",
+    "human in the loop scientific experiment interactive simulation parameter exploration scientist qualitative research visual analytics",
+    "scientific simulation interactive visual steering parameter space exploration research scientists limitations provenance",
+    "computational steering interactive scientific simulation user experience studies scientists latency reproducibility RealityGrid steering collaborative",
+    "interactive simulation model exploration scientific discovery user study visual analytics parameter space ensemble climate ecology public health",
+    "scientific simulation steering provenance interactive exploration history reproducibility simulation researchers user interface",
+    "participatory modeling interactive simulation exploration NetLogo parameter space BehaviorSpace interactive users research methods comparison",
+    "scientists interactive simulation computational steering user study scientists parameter exploration scientific visualization insight evaluation latency",
+    "interactive simulation parameter space exploration user study domain experts scientific visualization climate model exploratory user study",
+    "scientific simulation interactive steering python Jupyter notebook scientist computational experiment provenance tool interface GitHub",
+    "site:github.com computational steering Ascent interactive simulation user issue steering Jupyter simulation",
+    "interactive scientific experiments beamline human in the loop experiment steering materials science in situ adaptive experiment scientists user experience",
+    "synchrotron beamline Bluesky adaptive experiment steering scientific users data acquisition scientific discovery human-in-the-loop",
+    "interactive experimental steering microscopy scientific discovery human user experiment in real time materials characterization",
+    "scientists real time data analysis steering experiment neutron scattering synchrotron digital laboratory scientist needs",
+    "exploratory modeling analysis Bankes 1993 exploratory modeling computational experiments EMA workbench exploratory model parameter space discovery",
+    "exploratory modeling workbench case study scenario discovery interactive visual analysis policymakers model uncertainty user study",
+    "scientific simulation interactive visual analysis insight user case simulation steering Paraglide experts actual results",
+    "simulation model exploration exploratory modeling sensitivity analysis automatic vs interactive human model discovery limitations",
+    "World Lines computational steering interactive simulation flood scenario Waser Ribicic user study uncertainty",
+    "interactive simulation model steering scientists user study uncertainty model bias exploration interface World Lines flood cases",
+    "Petrasova Gaydos 2019 participatory modeling workshop tangible interface Oregon model practices results stakeholder simulation",
+    "interactive simulations in situ visualization user study scientist researchers study adoption workflow limitations and scheduling computational steering",
+    "Xexakis Trutnevyte interactive web application electricity supply scenarios poorer understanding static visualization study",
+    "Arciniegas interactive map based decision support tool not considered helpful participants land use spatial decision study",
+    "van Hardeveld interactive simulation system peat management stakeholder cooperation understanding simulation workshop",
+    "Gaydos 2019 participatory modeling Tangible Landscape stakeholders forecast Oregon evaluation plant disease",
+    "scientists computational notebook interactive exploration live programming data science empirical study scientific notebooks exploratory programming reproducibility user",
+    "reactive notebooks computational research interactive exploration scientists marimo Observable Pluto live notebook user research empirical",
+    "exploratory programming scientists live coding interactive feedback computational science qualitative interviews spreadsheet",
+    "scientific computation human in the loop simulation interactive domain experts alternative batch processing in situ research interactive computing evidence",
+    "computational steering simulation provenance VisTrails exploratory visualization history branching research scientist experiment reproducibility",
+    "interactive scientific visualization provenance tracking simulation runs provenance World Lines experiment history scientific discovery scientists",
+    "scientific exploratory simulation modelers experiment provenance empirical interviews Wilsdorf Haack Uhrmacher modelers simulation study goals",
+    "simulation modelers research workflow ethnographic study modeler simulation episodes exploratory models experiments reproducibility survey",
+    "B2 bridging code interactive visualization computational notebooks study participants 10 results interactions code visualizations 2020 DOI",
+    "live programming exploratory data analysis 2015 DeLine Fisher DOI comparison ripple history",
+    "reactive notebooks Pluto Julia paper user experience scientific reproducibility automatic dependencies Pluto.jl workshop",
+    "marimo reactive notebook issues slow computation automatic run code stale GitHub researcher",
+    "site:github.com/marimo-team/marimo/issues reactivity expensive recompute cell stale user experiment",
+    "site:github.com/JuliaPluto/Pluto.jl/issues disable reactivity expensive computations scientist",
+    "site:discourse.julialang.org Pluto reactivity slow expensive calculations notebook researcher interactive model",
+    "site:reddit.com/r/datascience marimo reactive notebook slow recompute exploratory data analysis"
+  ],
+  "screened": [
+    {
+      "candidate": "Inventory",
+      "reason": "Screened 1,244 session records for computational steering, ParaGlide, parameter-space visualization, EMA Workbench, reactive notebooks, latency and related titles. No exact title matches; prior branching and model scenario sessions remain relevant."
+    },
+    {
+      "candidate": "Evidence",
+      "reason": "Includes direct workshop comparisons, interviews, historical prototypes, software documentation and reported practitioner issues. Technical cases are not evidence of adoption; comments are not representative."
+    },
+    {
+      "candidate": "Scope",
+      "reason": "Civilian research examples only; distinguishes exploration, confirmation, calibration, prediction, presentation and participation. No software execution or physical intervention."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S20261227T0150Z-S01",
+      "key": "doi:10.1016/s0167-739x(98)00047-8",
+      "url": "https://doi.org/10.1016/s0167-739x(98)00047-8",
+      "title": "A survey of computational steering environments",
+      "type": "Review",
+      "reporter_role": "Mulder, van Wijk and van Liere",
+      "published": 1999,
+      "accessed": "2026-12-27",
+      "scope_read": "Computational steering survey",
+      "access_limit": "Historical taxonomy, not measured benefits.",
+      "evidence_chain": "S20261227T0150Z-C01",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S02",
+      "key": "doi:10.1098/rsta.2005.1611",
+      "url": "https://doi.org/10.1098/rsta.2005.1611",
+      "title": "A practical toolkit for computational steering",
+      "type": "Technical paper",
+      "reporter_role": "Pickles et al.",
+      "published": 2005,
+      "accessed": "2026-12-27",
+      "scope_read": "RealityGrid toolkit",
+      "access_limit": "Examples rather than adoption study.",
+      "evidence_chain": "S20261227T0150Z-C02",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S03",
+      "key": "url:https://homepages.cwi.nl/~robertl/papers/1997/ieee/paper.pdf",
+      "url": "https://homepages.cwi.nl/~robertl/papers/1997/ieee/paper.pdf",
+      "title": "An Environment for Computational Steering",
+      "type": "Technical paper",
+      "reporter_role": "Van Liere et al.",
+      "published": 1997,
+      "accessed": "2026-12-27",
+      "scope_read": "Historical prototype",
+      "access_limit": "Prototype, not comparison of scientific quality.",
+      "evidence_chain": "S20261227T0150Z-C03",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S04",
+      "key": "url:https://ir.cwi.nl/pub/4636/04636D.pdf",
+      "url": "https://ir.cwi.nl/pub/4636/04636D.pdf",
+      "title": "Computational Steering in the CAVE",
+      "type": "Technical paper",
+      "reporter_role": "CWI researchers",
+      "published": 1998,
+      "accessed": "2026-12-27",
+      "scope_read": "Immersive prototype",
+      "access_limit": "No comparative effectiveness study.",
+      "evidence_chain": "S20261227T0150Z-C04",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S05",
+      "key": "url:https://www.alcf.anl.gov/science/case-studies/bridging-gaps-simulation-analysis-through-general-purpose-bidirectional",
+      "url": "https://www.alcf.anl.gov/science/case-studies/bridging-gaps-simulation-analysis-through-general-purpose-bidirectional",
+      "title": "Bridging Gaps in Simulation Analysis through a General Purpose, Bidirectional Steering Interface with Ascent",
+      "type": "Institutional report",
+      "reporter_role": "Argonne National Laboratory",
+      "published": 2025,
+      "accessed": "2026-12-27",
+      "scope_read": "Civilian scientific simulation case",
+      "access_limit": "Institutional case report, no independent user evaluation.",
+      "evidence_chain": "S20261227T0150Z-C05",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S06",
+      "key": "doi:10.1111/cgf.14785",
+      "url": "https://doi.org/10.1111/cgf.14785",
+      "title": "Visual Parameter Space Exploration in Time and Space",
+      "type": "Review",
+      "reporter_role": "Survey authors",
+      "published": 2023,
+      "accessed": "2026-12-27",
+      "scope_read": "Spatiotemporal visual exploration",
+      "access_limit": "Survey and research agenda, not direct practice evidence.",
+      "evidence_chain": "S20261227T0150Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S07",
+      "key": "url:https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue10/22401/html/DagRep.12.10.1.DagRep.12.10.1.html",
+      "url": "https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume12/issue10/22401/html/DagRep.12.10.1.DagRep.12.10.1.html",
+      "title": "Visual Parameter Space Exploration in Time and Space: Dagstuhl Seminar 22401",
+      "type": "Workshop report",
+      "reporter_role": "Seminar participants",
+      "published": 2023,
+      "accessed": "2026-12-27",
+      "scope_read": "Expert seminar",
+      "access_limit": "Recommendations from a seminar, not measured user support.",
+      "evidence_chain": "S20261227T0150Z-C06",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S08",
+      "key": "url:https://www.informs-sim.org/wsc25papers/con200.pdf",
+      "url": "https://www.informs-sim.org/wsc25papers/con200.pdf",
+      "title": "WSC 2025 paper on exploratory simulation experiments",
+      "type": "Conference paper",
+      "reporter_role": "Wolpers, Wilsdorf, Haack and Uhrmacher",
+      "published": 2025,
+      "accessed": "2026-12-27",
+      "scope_read": "Interviews with four modelers",
+      "access_limit": "Four German-speaking modelers, generator demonstration not validated broadly.",
+      "evidence_chain": "S20261227T0150Z-C08",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S09",
+      "key": "doi:10.1016/j.envsoft.2020.104801",
+      "url": "https://doi.org/10.1016/j.envsoft.2020.104801",
+      "title": "Geospatial simulation steering for adaptive management",
+      "type": "Research article",
+      "reporter_role": "Petrasova et al.",
+      "published": 2020,
+      "accessed": "2026-12-27",
+      "scope_read": "Participatory geospatial modeling",
+      "access_limit": "Demonstration, no observed field effectiveness.",
+      "evidence_chain": "S20261227T0150Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S10",
+      "key": "doi:10.1002/eap.2446",
+      "url": "https://doi.org/10.1002/eap.2446",
+      "title": "Evaluating online and tangible interfaces for engaging stakeholders in forecasting and control of biological invasions",
+      "type": "Research article",
+      "reporter_role": "Gaydos et al.",
+      "published": 2021,
+      "accessed": "2026-12-27",
+      "scope_read": "2019 stakeholder workshop",
+      "access_limit": "Workshop evidence, not actual adoption or environmental outcomes.",
+      "evidence_chain": "S20261227T0150Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S11",
+      "key": "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC6558554/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6558554/",
+      "title": "Forecasting and control of emerging infectious forest disease through participatory modelling",
+      "type": "Research article",
+      "reporter_role": "Gaydos et al.",
+      "published": 2019,
+      "accessed": "2026-12-27",
+      "scope_read": "Stakeholder modeling process",
+      "access_limit": "No observed future use implied; same research program.",
+      "evidence_chain": "S20261227T0150Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S12",
+      "key": "doi:10.1016/j.envsoft.2017.02.020",
+      "url": "https://doi.org/10.1016/j.envsoft.2017.02.020",
+      "title": "Tangible geospatial modeling for collaborative solutions to invasive species management",
+      "type": "Technical paper",
+      "reporter_role": "Project researchers",
+      "published": 2017,
+      "accessed": "2026-12-27",
+      "scope_read": "Pilot",
+      "access_limit": "Pilot, same program as subsequent studies.",
+      "evidence_chain": "S20261227T0150Z-C09",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S13",
+      "key": "doi:10.3390/w12102928",
+      "url": "https://doi.org/10.3390/w12102928",
+      "title": "An Interactive Data Visualization Framework for Exploring Geospatial Environmental Datasets and Model Predictions",
+      "type": "Research article",
+      "reporter_role": "Framework authors",
+      "published": 2020,
+      "accessed": "2026-12-27",
+      "scope_read": "Three ICE case studies",
+      "access_limit": "Voluntary feedback, not controlled evaluation; interest is not adoption.",
+      "evidence_chain": "S20261227T0150Z-C13",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S14",
+      "key": "doi:10.1016/j.envsoft.2019.05.014",
+      "url": "https://doi.org/10.1016/j.envsoft.2019.05.014",
+      "title": "Are interactive web-tools for environmental scenario visualization worth the effort?",
+      "type": "Research article",
+      "reporter_role": "Xexakis and Trutnevyte",
+      "published": 2019,
+      "accessed": "2026-12-27",
+      "scope_read": "313 participants randomized",
+      "access_limit": "Content representations differ; not scientific-expert model exploration.",
+      "evidence_chain": "S20261227T0150Z-C14",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S15",
+      "key": "url:https://www.sciencedirect.com/science/article/abs/pii/S1364815212000801",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1364815212000801",
+      "title": "Effectiveness of collaborative map-based decision support tools: Results of an experiment",
+      "type": "Research article",
+      "reporter_role": "Arciniegas, Janssen and Rietveld",
+      "published": 2013,
+      "accessed": "2026-12-27",
+      "scope_read": "30 participants",
+      "access_limit": "Small experiment; task-specific.",
+      "evidence_chain": "S20261227T0150Z-C15",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S16",
+      "key": "url:https://research-portal.uu.nl/en/publications/how-interactive-simulations-can-improve-the-support-of-environmen/",
+      "url": "https://research-portal.uu.nl/en/publications/how-interactive-simulations-can-improve-the-support-of-environmen/",
+      "title": "How interactive simulations can improve the support of environmental management: lessons from the Dutch peatlands",
+      "type": "Research article",
+      "reporter_role": "Van Hardeveld et al.",
+      "published": 2019,
+      "accessed": "2026-12-27",
+      "scope_read": "Interactive peatland simulations",
+      "access_limit": "Does not isolate interface effect or establish actual policy change.",
+      "evidence_chain": "S20261227T0150Z-C16",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S17",
+      "key": "url:https://www.cg.tuwien.ac.at/research/publications/2010/Waser-2010-WL/",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2010/Waser-2010-WL/",
+      "title": "World Lines",
+      "type": "Technical paper",
+      "reporter_role": "Waser et al.",
+      "published": 2010,
+      "accessed": "2026-12-27",
+      "scope_read": "Comparative simulated worlds",
+      "access_limit": "Technical demonstration, not field validation.",
+      "evidence_chain": "S20261227T0150Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S18",
+      "key": "doi:10.1109/tvcg.2011.225",
+      "url": "https://doi.org/10.1109/tvcg.2011.225",
+      "title": "Nodes on Ropes",
+      "type": "Technical paper",
+      "reporter_role": "Waser et al.",
+      "published": 2011,
+      "accessed": "2026-12-27",
+      "scope_read": "World Lines extension",
+      "access_limit": "Same project, technical evaluation.",
+      "evidence_chain": "S20261227T0150Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S19",
+      "key": "doi:10.1109/tvcg.2012.175",
+      "url": "https://doi.org/10.1109/tvcg.2012.175",
+      "title": "Visual analysis and steering of flooding simulations",
+      "type": "Research article",
+      "reporter_role": "Ribicic et al.",
+      "published": 2013,
+      "accessed": "2026-12-27",
+      "scope_read": "Two flood case studies",
+      "access_limit": "No demonstrated real-world decision outcome; same project lineage.",
+      "evidence_chain": "S20261227T0150Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S20",
+      "key": "url:https://ieeevis.org/year/2012/paper/vis/sketching-uncertainty-simulations",
+      "url": "https://ieeevis.org/year/2012/paper/vis/sketching-uncertainty-simulations",
+      "title": "Sketching Uncertainty into Simulations",
+      "type": "Conference paper",
+      "reporter_role": "World Lines researchers",
+      "published": 2012,
+      "accessed": "2026-12-27",
+      "scope_read": "Visual uncertainty interaction",
+      "access_limit": "Prototype feedback; no field validation.",
+      "evidence_chain": "S20261227T0150Z-C17",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S21",
+      "key": "doi:10.1007/s11027-015-9651-2",
+      "url": "https://doi.org/10.1007/s11027-015-9651-2",
+      "title": "An interactive simulation and visualization tool for flood analysis usable for practitioners",
+      "type": "Research article",
+      "reporter_role": "Study authors",
+      "published": 2016,
+      "accessed": "2026-12-27",
+      "scope_read": "Practitioner workshop",
+      "access_limit": "Workshop, no observed environmental outcomes.",
+      "evidence_chain": "S20261227T0150Z-C21",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S22",
+      "key": "url:https://eprints.cs.univie.ac.at/3874/",
+      "url": "https://eprints.cs.univie.ac.at/3874/",
+      "title": "ParaGlide: Interactive Parameter Space Partitioning for Computer Simulations",
+      "type": "Research article",
+      "reporter_role": "Bergner et al.",
+      "published": 2013,
+      "accessed": "2026-12-27",
+      "scope_read": "Six experts across three case studies",
+      "access_limit": "Small longitudinal design studies; no universal comparison.",
+      "evidence_chain": "S20261227T0150Z-C22",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S23",
+      "key": "doi:10.1145/3290605.3300874",
+      "url": "https://doi.org/10.1145/3290605.3300874",
+      "title": "An Exploratory Study on Visual Exploration of Model Simulations by Multiple Types of Experts",
+      "type": "Research article",
+      "reporter_role": "Boukhelifa et al.",
+      "published": 2019,
+      "accessed": "2026-12-27",
+      "scope_read": "12 participants including four coauthors",
+      "access_limit": "Small study, coauthor involvement, not a causal estimate.",
+      "evidence_chain": "S20261227T0150Z-C23",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S24",
+      "key": "doi:10.1109/tvcg.2015.2413774",
+      "url": "https://doi.org/10.1109/tvcg.2015.2413774",
+      "title": "Bridging Theory with Practice: An Exploratory Study of Visualization Use and Design for Climate Model Comparison",
+      "type": "Research article",
+      "reporter_role": "Dasgupta et al.",
+      "published": 2015,
+      "accessed": "2026-12-27",
+      "scope_read": "Climate researchers",
+      "access_limit": "Exploratory, not comparative performance evidence.",
+      "evidence_chain": "S20261227T0150Z-C24",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S25",
+      "key": "doi:10.1111/cgf.12390",
+      "url": "https://doi.org/10.1111/cgf.12390",
+      "title": "SimilarityExplorer",
+      "type": "Research article",
+      "reporter_role": "Study authors",
+      "published": 2014,
+      "accessed": "2026-12-27",
+      "scope_read": "Three climate scientists over a month",
+      "access_limit": "Three experts; not a validation of model accuracy.",
+      "evidence_chain": "S20261227T0150Z-C25",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S26",
+      "key": "doi:10.1109/tvcg.2014.2346452",
+      "url": "https://doi.org/10.1109/tvcg.2014.2346452",
+      "title": "The Effects of Interactive Latency on Exploratory Visual Analysis",
+      "type": "Research article",
+      "reporter_role": "Liu and Heer",
+      "published": 2014,
+      "accessed": "2026-12-27",
+      "scope_read": "Controlled exploratory analysis",
+      "access_limit": "Specific visual-analysis experiment, not evidence that speed improves model validity.",
+      "evidence_chain": "S20261227T0150Z-C26",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S27",
+      "key": "url:https://www.cg.tuwien.ac.at/research/publications/2014/Matkovic-2014-ieee/",
+      "url": "https://www.cg.tuwien.ac.at/research/publications/2014/Matkovic-2014-ieee/",
+      "title": "Visual Analytics for Complex Engineering Systems: Hybrid Visual Steering of Simulation Ensembles",
+      "type": "Technical paper",
+      "reporter_role": "Matkovic et al.",
+      "published": 2015,
+      "accessed": "2026-12-27",
+      "scope_read": "Engineering simulation ensembles",
+      "access_limit": "Technical cases; no comparative scientific quality benchmark.",
+      "evidence_chain": "S20261227T0150Z-C27",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S28",
+      "key": "url:https://www.sciencedirect.com/science/article/abs/pii/S0097849313001416",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0097849313001416",
+      "title": "Supporting integrated visual analysis of input parameters and simulation trajectories",
+      "type": "Research article",
+      "reporter_role": "Study authors",
+      "published": 2014,
+      "accessed": "2026-12-27",
+      "scope_read": "Scientific model outputs",
+      "access_limit": "Case demonstration, non-exhaustive visual exploration.",
+      "evidence_chain": "S20261227T0150Z-C28",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S29",
+      "key": "url:https://www.sciencedirect.com/science/article/abs/pii/S0097849322000577",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0097849322000577",
+      "title": "Multidimensional parameter-space partitioning for spatio-temporal simulation ensembles",
+      "type": "Research article",
+      "reporter_role": "Study authors",
+      "published": 2022,
+      "accessed": "2026-12-27",
+      "scope_read": "Three datasets",
+      "access_limit": "Technical case studies.",
+      "evidence_chain": "S20261227T0150Z-C29",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S30",
+      "key": "url:https://www.jasss.org/18/4/4.html",
+      "url": "https://www.jasss.org/18/4/4.html",
+      "title": "The Complexities of Agent-Based Modeling Output Analysis",
+      "type": "Methods article",
+      "reporter_role": "Study authors",
+      "published": 2015,
+      "accessed": "2026-12-27",
+      "scope_read": "Agent-based modeling output",
+      "access_limit": "Methodological review, not comparative adoption.",
+      "evidence_chain": "S20261227T0150Z-C30",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S31",
+      "key": "doi:10.1016/j.envsoft.2017.06.054",
+      "url": "https://doi.org/10.1016/j.envsoft.2017.06.054",
+      "title": "The Exploratory Modeling Workbench",
+      "type": "Technical paper",
+      "reporter_role": "Kwakkel",
+      "published": 2017,
+      "accessed": "2026-12-27",
+      "scope_read": "Decision-making under uncertainty",
+      "access_limit": "Stylized examples, not adoption evidence.",
+      "evidence_chain": "S20261227T0150Z-C31",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S32",
+      "key": "url:https://emaworkbench.readthedocs.io/en/latest/indepth_tutorial/open-exploration.html",
+      "url": "https://emaworkbench.readthedocs.io/en/latest/indepth_tutorial/open-exploration.html",
+      "title": "Open exploration",
+      "type": "Documentation",
+      "reporter_role": "EMA Workbench maintainers",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Public documentation",
+      "access_limit": "Documentation only, same tool chain.",
+      "evidence_chain": "S20261227T0150Z-C31",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S33",
+      "key": "url:https://docs.netlogo.org/7.0.2/behaviorspace",
+      "url": "https://docs.netlogo.org/7.0.2/behaviorspace",
+      "title": "BehaviorSpace",
+      "type": "Documentation",
+      "reporter_role": "NetLogo maintainers",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Public documentation",
+      "access_limit": "No tool run or comparative evidence.",
+      "evidence_chain": "S20261227T0150Z-C33",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S34",
+      "key": "url:https://www.behaviorsearch.org/documentation/tutorial.html",
+      "url": "https://www.behaviorsearch.org/documentation/tutorial.html",
+      "title": "BehaviorSearch tutorial",
+      "type": "Documentation",
+      "reporter_role": "BehaviorSearch maintainers",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Public documentation",
+      "access_limit": "Documentation only.",
+      "evidence_chain": "S20261227T0150Z-C34",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S35",
+      "key": "doi:10.1111/2041-210x.13286",
+      "url": "https://doi.org/10.1111/2041-210x.13286",
+      "title": "nlrx: A framework for reproducible NetLogo model analyses",
+      "type": "Technical paper",
+      "reporter_role": "Package authors",
+      "published": 2019,
+      "accessed": "2026-12-27",
+      "scope_read": "R-based simulation experiments",
+      "access_limit": "Software article, no independent uptake evaluation.",
+      "evidence_chain": "S20261227T0150Z-C35",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S36",
+      "key": "url:https://www.jasss.org/22/2/3.html",
+      "url": "https://www.jasss.org/22/2/3.html",
+      "title": "Participatory simulation with the GAMA platform",
+      "type": "Research article",
+      "reporter_role": "Study authors",
+      "published": 2019,
+      "accessed": "2026-12-27",
+      "scope_read": "Three examples",
+      "access_limit": "Illustrations not comparative learning evidence.",
+      "evidence_chain": "S20261227T0150Z-C36",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S37",
+      "key": "doi:10.1371/journal.pone.0327607",
+      "url": "https://doi.org/10.1371/journal.pone.0327607",
+      "title": "SIMPROV",
+      "type": "Research article",
+      "reporter_role": "Study authors",
+      "published": 2025,
+      "accessed": "2026-12-27",
+      "scope_read": "Simulation provenance",
+      "access_limit": "Demonstration, not adoption or validated completeness.",
+      "evidence_chain": "S20261227T0150Z-C37",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S38",
+      "key": "url:https://e3sm.org/simboard-a-new-modern-viewer-for-e3sm-simulation-evaluation-metadata-and-provenance/",
+      "url": "https://e3sm.org/simboard-a-new-modern-viewer-for-e3sm-simulation-evaluation-metadata-and-provenance/",
+      "title": "SimBoard: A new modern viewer for E3SM simulation evaluation metadata and provenance",
+      "type": "Project report",
+      "reporter_role": "E3SM project",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Project announcement",
+      "access_limit": "Announced development, not demonstrated routine use.",
+      "evidence_chain": "S20261227T0150Z-C38",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S39",
+      "key": "url:https://www.vistrails.org/index.php/Main_Page",
+      "url": "https://www.vistrails.org/index.php/Main_Page",
+      "title": "VisTrails",
+      "type": "Documentation",
+      "reporter_role": "VisTrails project",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Historical project",
+      "access_limit": "Project description, not present-day adoption.",
+      "evidence_chain": "S20261227T0150Z-C39",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S40",
+      "key": "doi:10.1109/tvcg.2007.70584",
+      "url": "https://doi.org/10.1109/tvcg.2007.70584",
+      "title": "Querying and Creating Visualizations by Analogy",
+      "type": "Technical paper",
+      "reporter_role": "Scheidegger et al.",
+      "published": 2007,
+      "accessed": "2026-12-27",
+      "scope_read": "VisTrails lineage",
+      "access_limit": "Technical demonstration, same lineage.",
+      "evidence_chain": "S20261227T0150Z-C39",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S41",
+      "key": "doi:10.1145/3379337.3415851",
+      "url": "https://doi.org/10.1145/3379337.3415851",
+      "title": "B2: Bridging Code and Interactive Visualization in Computational Notebooks",
+      "type": "Research article",
+      "reporter_role": "Wu, Hellerstein and Satyanarayan",
+      "published": 2020,
+      "accessed": "2026-12-27",
+      "scope_read": "Notebook prototype",
+      "access_limit": "Prototype study, no measured improvement in knowledge quality.",
+      "evidence_chain": "S20261227T0150Z-C41",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S42",
+      "key": "url:https://www.microsoft.com/en-us/research/publication/supporting-exploratory-data-analysis-live-programming/",
+      "url": "https://www.microsoft.com/en-us/research/publication/supporting-exploratory-data-analysis-live-programming/",
+      "title": "Supporting Exploratory Data Analysis with Live Programming",
+      "type": "Research article",
+      "reporter_role": "DeLine and Fisher",
+      "published": 2015,
+      "accessed": "2026-12-27",
+      "scope_read": "15 data professionals",
+      "access_limit": "Small task study with four datasets.",
+      "evidence_chain": "S20261227T0150Z-C42",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S43",
+      "key": "doi:10.1109/tvcg.2024.3354561",
+      "url": "https://doi.org/10.1109/tvcg.2024.3354561",
+      "title": "Design Concerns for Integrated Scripting and Interactive Visualization in Computational Notebooks",
+      "type": "Research article",
+      "reporter_role": "Scully-Allison et al.",
+      "published": 2024,
+      "accessed": "2026-12-27",
+      "scope_read": "Analysis tasks and expert evaluation",
+      "access_limit": "Expert validation and follow-up, not general superiority.",
+      "evidence_chain": "S20261227T0150Z-C43",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S44",
+      "key": "url:https://docs.marimo.io/guides/reactivity/",
+      "url": "https://docs.marimo.io/guides/reactivity/",
+      "title": "Reactivity",
+      "type": "Documentation",
+      "reporter_role": "marimo maintainers",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Reactive notebook documentation",
+      "access_limit": "Documentation, no tool test.",
+      "evidence_chain": "S20261227T0150Z-C44",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S45",
+      "key": "url:https://marimo.io/blog/slac-marimo",
+      "url": "https://marimo.io/blog/slac-marimo",
+      "title": "SLAC and marimo",
+      "type": "Vendor case",
+      "reporter_role": "marimo and GISMo",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Vendor case",
+      "access_limit": "Vendor report, no comparative outcome.",
+      "evidence_chain": "S20261227T0150Z-C45",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S46",
+      "key": "url:https://github.com/marimo-team/marimo/issues/2100",
+      "url": "https://github.com/marimo-team/marimo/issues/2100",
+      "title": "marimo issue 2100: lazy execution",
+      "type": "GitHub issue",
+      "reporter_role": "Public issue participants",
+      "published": 2024,
+      "accessed": "2026-12-27",
+      "scope_read": "User question and discussion",
+      "access_limit": "Single issue; no representative prevalence.",
+      "evidence_chain": "S20261227T0150Z-C46",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S47",
+      "key": "url:https://github.com/marimo-team/marimo/issues/9628",
+      "url": "https://github.com/marimo-team/marimo/issues/9628",
+      "title": "marimo issue 9628: cell execution latency",
+      "type": "GitHub issue",
+      "reporter_role": "Public issue participants",
+      "published": 2026,
+      "accessed": "2026-12-27",
+      "scope_read": "Reported 0.23.5 performance",
+      "access_limit": "One environment, not a representative benchmark.",
+      "evidence_chain": "S20261227T0150Z-C47",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S48",
+      "key": "url:https://github.com/marimo-team/marimo/pull/9629",
+      "url": "https://github.com/marimo-team/marimo/pull/9629",
+      "title": "marimo pull request 9629: autoreload performance",
+      "type": "GitHub pull request",
+      "reporter_role": "Project maintainers",
+      "published": 2026,
+      "accessed": "2026-12-27",
+      "scope_read": "Linked code change",
+      "access_limit": "Not end-to-end evaluation; same evidence chain.",
+      "evidence_chain": "S20261227T0150Z-C47",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S49",
+      "key": "url:https://github.com/marimo-team/marimo/issues/9394",
+      "url": "https://github.com/marimo-team/marimo/issues/9394",
+      "title": "marimo issue 9394: inspect saved output",
+      "type": "GitHub issue",
+      "reporter_role": "Public issue participants",
+      "published": 2026,
+      "accessed": "2026-12-27",
+      "scope_read": "User feature request",
+      "access_limit": "Request only; resolution not established.",
+      "evidence_chain": "S20261227T0150Z-C49",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S50",
+      "key": "url:https://plutojl.org/en/docs/reactivity/",
+      "url": "https://plutojl.org/en/docs/reactivity/",
+      "title": "Reactivity",
+      "type": "Documentation",
+      "reporter_role": "Pluto maintainers",
+      "published": null,
+      "accessed": "2026-12-27",
+      "scope_read": "Reactive notebook documentation",
+      "access_limit": "Documentation only.",
+      "evidence_chain": "S20261227T0150Z-C50",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S51",
+      "key": "url:https://github.com/JuliaPluto/Pluto.jl/discussions/2574",
+      "url": "https://github.com/JuliaPluto/Pluto.jl/discussions/2574",
+      "title": "Pluto discussion 2574: single-shot cells",
+      "type": "GitHub discussion",
+      "reporter_role": "Public issue participants",
+      "published": 2023,
+      "accessed": "2026-12-27",
+      "scope_read": "Notebook discussion",
+      "access_limit": "Anecdotal discussion; no prevalence estimate.",
+      "evidence_chain": "S20261227T0150Z-C51",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S52",
+      "key": "url:https://www.reddit.com/r/datascience/comments/1qjoqu2/do_you_still_use_notebooks_in_ds/",
+      "url": "https://www.reddit.com/r/datascience/comments/1qjoqu2/do_you_still_use_notebooks_in_ds/",
+      "title": "Do you still use notebooks in DS?",
+      "type": "Forum discussion",
+      "reporter_role": "Public commenters",
+      "published": 2026,
+      "accessed": "2026-12-27",
+      "scope_read": "Public discussion",
+      "access_limit": "Unverified self-selected reports, no identities retained.",
+      "evidence_chain": "S20261227T0150Z-C52",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S53",
+      "key": "url:https://dig.cmu.edu/publications/2026-marimo-lens.html",
+      "url": "https://dig.cmu.edu/publications/2026-marimo-lens.html",
+      "title": "Point, Revise, Review",
+      "type": "Research project",
+      "reporter_role": "Research authors",
+      "published": 2026,
+      "accessed": "2026-12-27",
+      "scope_read": "Agentic analytic notebook prototype",
+      "access_limit": "Open dataset demonstration, not user study.",
+      "evidence_chain": "S20261227T0150Z-C53",
+      "related_ids": []
+    },
+    {
+      "id": "S20261227T0150Z-S54",
+      "key": "url:https://morphocode.com/interactive-notebooks-data-analysis-visualization/",
+      "url": "https://morphocode.com/interactive-notebooks-data-analysis-visualization/",
+      "title": "Interactive notebooks for data analysis and visualization",
+      "type": "Blog",
+      "reporter_role": "Morphocode",
+      "published": 2018,
+      "accessed": "2026-12-27",
+      "scope_read": "Practitioner blog",
+      "access_limit": "Practitioner account, no controlled evidence.",
+      "evidence_chain": "S20261227T0150Z-C54",
+      "related_ids": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "S20261227T0150Z-O01",
+      "source_id": "S20261227T0150Z-S01",
+      "locator": "Computational steering survey",
+      "evidence_kind": "Review",
+      "observation": "Distinguishes model exploration, algorithm experiments and performance work from inspecting outputs after completion.",
+      "interpretation": "Interactive feedback changes which experiments a researcher can choose next.",
+      "limits": "Historical taxonomy, not measured benefits.",
+      "context": [
+        "Computational research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Review"
+      ],
+      "activities": [
+        "Model exploration"
+      ],
+      "methods": [
+        "Literature survey"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O02",
+      "source_id": "S20261227T0150Z-S02",
+      "locator": "RealityGrid toolkit",
+      "evidence_kind": "Technical paper",
+      "observation": "Authors describe limited uptake despite the promise of interactive access to running simulations and online visualization.",
+      "interpretation": "Technical provision alone does not establish a viable research practice.",
+      "limits": "Examples rather than adoption study.",
+      "context": [
+        "Computational research"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Simulation"
+      ],
+      "methods": [
+        "Design demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Adoption barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O03",
+      "source_id": "S20261227T0150Z-S03",
+      "locator": "Historical prototype",
+      "evidence_kind": "Technical paper",
+      "observation": "Immediate visualization and steering allow researchers to inspect intermediate states and stop or restart unsuitable runs.",
+      "interpretation": "Time to inspect an intermediate state can shape which questions are feasible.",
+      "limits": "Prototype, not comparison of scientific quality.",
+      "context": [
+        "Computational research"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Simulation"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Emerging capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O04",
+      "source_id": "S20261227T0150Z-S04",
+      "locator": "Immersive prototype",
+      "evidence_kind": "Technical paper",
+      "observation": "Explores different physical interaction modes for controlling running simulations.",
+      "interpretation": "The form of interaction itself can become an experimental design choice.",
+      "limits": "No comparative effectiveness study.",
+      "context": [
+        "Visualization research"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Simulation"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O05",
+      "source_id": "S20261227T0150Z-S05",
+      "locator": "Civilian scientific simulation case",
+      "evidence_kind": "Institutional report",
+      "observation": "Predefined automated triggers can limit investigation; authors demonstrate bidirectional access from terminal or notebook with a wind-flow example.",
+      "interpretation": "A scientist can formulate follow-up questions during execution rather than only before it.",
+      "limits": "Institutional case report, no independent user evaluation.",
+      "context": [
+        "Computational research"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Institutional report"
+      ],
+      "activities": [
+        "Model exploration"
+      ],
+      "methods": [
+        "Demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Emerging capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O06",
+      "source_id": "S20261227T0150Z-S06",
+      "locator": "Spatiotemporal visual exploration",
+      "evidence_kind": "Review",
+      "observation": "Reviews techniques for visual comparison and parameter tuning; notes gaps in advanced interaction for spatial and temporal parameters.",
+      "interpretation": "Choosing how to explore depends on both parameter semantics and outputs.",
+      "limits": "Survey and research agenda, not direct practice evidence.",
+      "context": [
+        "Visualization research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Review"
+      ],
+      "activities": [
+        "Simulation"
+      ],
+      "methods": [
+        "Literature review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O07",
+      "source_id": "S20261227T0150Z-S07",
+      "locator": "Expert seminar",
+      "evidence_kind": "Workshop report",
+      "observation": "Participants discuss provenance of assumptions and data, multilevel switching and coordinated views.",
+      "interpretation": "Representing a trajectory of exploratory decisions is distinct from storing final results.",
+      "limits": "Recommendations from a seminar, not measured user support.",
+      "context": [
+        "Visualization"
+      ],
+      "regions": [
+        "Germany"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Workshop report"
+      ],
+      "activities": [
+        "Model exploration"
+      ],
+      "methods": [
+        "Expert discussion"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Documentation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O08",
+      "source_id": "S20261227T0150Z-S08",
+      "locator": "Interviews with four modelers",
+      "evidence_kind": "Conference paper",
+      "observation": "Modelers distinguish exploration, confirmation, answering questions and presentation. One re-runs selected trajectories specifically for publication; answering a question may already occur during model development.",
+      "interpretation": "Not every execution serves the same epistemic purpose, even for one project.",
+      "limits": "Four German-speaking modelers, generator demonstration not validated broadly.",
+      "context": [
+        "Scientific modeling"
+      ],
+      "regions": [
+        "German-speaking Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Conference paper"
+      ],
+      "activities": [
+        "Simulation experiments"
+      ],
+      "methods": [
+        "Interviews"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Workflow variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O09",
+      "source_id": "S20261227T0150Z-S09",
+      "locator": "Participatory geospatial modeling",
+      "evidence_kind": "Research article",
+      "observation": "Stakeholder feedback prompted capability to reconsider simulated choices at successive time points rather than only initially; already simulated history and uncertain future are represented differently.",
+      "interpretation": "A desired inquiry activity can require a new temporal structure of the model rather than a faster display.",
+      "limits": "Demonstration, no observed field effectiveness.",
+      "context": [
+        "Environmental management"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Scenario exploration"
+      ],
+      "methods": [
+        "Participatory design"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Unmet activity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O10",
+      "source_id": "S20261227T0150Z-S10",
+      "locator": "2019 stakeholder workshop",
+      "evidence_kind": "Research article",
+      "observation": "Randomization within organization type compared tangible and online interfaces; both supported adaptive experimentation, tangible interactions supported collaborative decisions.",
+      "interpretation": "An interface may shape shared inquiry differently from individual exploration.",
+      "limits": "Workshop evidence, not actual adoption or environmental outcomes.",
+      "context": [
+        "Environmental research"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Participatory modeling"
+      ],
+      "methods": [
+        "Comparative workshop"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O11",
+      "source_id": "S20261227T0150Z-S11",
+      "locator": "Stakeholder modeling process",
+      "evidence_kind": "Research article",
+      "observation": "Participants expressed likely future use but views of accuracy were mixed; feedback altered research scope and time structure.",
+      "interpretation": "Expressed willingness and confidence in results are distinct.",
+      "limits": "No observed future use implied; same research program.",
+      "context": [
+        "Environmental research"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Model design"
+      ],
+      "methods": [
+        "Participatory research"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Changing question"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O12",
+      "source_id": "S20261227T0150Z-S12",
+      "locator": "Pilot",
+      "evidence_kind": "Technical paper",
+      "observation": "Describes a tangible interactive modeling prototype in a laboratory setting prior to field deployment.",
+      "interpretation": "Early capability evidence is not evidence that real collaborative work changes.",
+      "limits": "Pilot, same program as subsequent studies.",
+      "context": [
+        "Environmental modeling"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Participatory modeling"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Emerging capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O13",
+      "source_id": "S20261227T0150Z-S13",
+      "locator": "Three ICE case studies",
+      "evidence_kind": "Research article",
+      "observation": "One group contributed annual measurements and could see updated results, another made habitat restoration recommendations at a workshop, a third expressed interest. Variables and spatial aggregations were selected for responsiveness.",
+      "interpretation": "Exploration of calculated outputs and live simulation steering should not be conflated.",
+      "limits": "Voluntary feedback, not controlled evaluation; interest is not adoption.",
+      "context": [
+        "Environmental research"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Visual exploration"
+      ],
+      "methods": [
+        "Case studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O14",
+      "source_id": "S20261227T0150Z-S14",
+      "locator": "313 participants randomized",
+      "evidence_kind": "Research article",
+      "observation": "Interactive database tool produced worse quiz understanding than four static scenario stories despite similar reported understanding and engagement.",
+      "interpretation": "Greater interactivity need not improve comprehension.",
+      "limits": "Content representations differ; not scientific-expert model exploration.",
+      "context": [
+        "Environmental communication"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Scenario interpretation"
+      ],
+      "methods": [
+        "Randomized comparison"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Contrary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O15",
+      "source_id": "S20261227T0150Z-S15",
+      "locator": "30 participants",
+      "evidence_kind": "Research article",
+      "observation": "Compared printed maps and qualitative or quantitative digital maps; the most information-rich quantitative tool did not yield the most useful or best outputs.",
+      "interpretation": "Additional information is not equivalent to improved joint inquiry.",
+      "limits": "Small experiment; task-specific.",
+      "context": [
+        "Spatial planning"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Collaborative analysis"
+      ],
+      "methods": [
+        "Comparative experiment"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Contrary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O16",
+      "source_id": "S20261227T0150Z-S16",
+      "locator": "Interactive peatland simulations",
+      "evidence_kind": "Research article",
+      "observation": "Questionnaires, logs and video informed analysis of how participants explored social and environmental dynamics and discussed alternatives.",
+      "interpretation": "Models can function as an inquiry environment for joint deliberation.",
+      "limits": "Does not isolate interface effect or establish actual policy change.",
+      "context": [
+        "Environmental management"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Participatory inquiry"
+      ],
+      "methods": [
+        "Mixed methods"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O17",
+      "source_id": "S20261227T0150Z-S17",
+      "locator": "Comparative simulated worlds",
+      "evidence_kind": "Technical paper",
+      "observation": "Alternative modeled trajectories are represented together for interactive comparison in a flood-planning example.",
+      "interpretation": "A research question can concern branching alternative histories rather than one prediction.",
+      "limits": "Technical demonstration, not field validation.",
+      "context": [
+        "Visualization"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Scenario comparison"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Emerging capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O18",
+      "source_id": "S20261227T0150Z-S18",
+      "locator": "World Lines extension",
+      "evidence_kind": "Technical paper",
+      "observation": "Integrated dataflow and comparison of uncertain alternatives supports examining related trajectories.",
+      "interpretation": "Alternative results and their dependencies need distinct representation.",
+      "limits": "Same project, technical evaluation.",
+      "context": [
+        "Visualization"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Scenario comparison"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O19",
+      "source_id": "S20261227T0150Z-S19",
+      "locator": "Two flood case studies",
+      "evidence_kind": "Research article",
+      "observation": "Specialist consortium reviewed interactive analysis and steering design as relevant and intuitive.",
+      "interpretation": "Specialists can evaluate fit of exploration interface without establishing prediction quality.",
+      "limits": "No demonstrated real-world decision outcome; same project lineage.",
+      "context": [
+        "Environmental modeling"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Model exploration"
+      ],
+      "methods": [
+        "Case studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O20",
+      "source_id": "S20261227T0150Z-S20",
+      "locator": "Visual uncertainty interaction",
+      "evidence_kind": "Conference paper",
+      "observation": "Domain personnel judged spatial and numerical range input relevant, while training remained necessary.",
+      "interpretation": "Exploring ranges can be an interpretive task rather than selecting a single value.",
+      "limits": "Prototype feedback; no field validation.",
+      "context": [
+        "Visualization"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Conference paper"
+      ],
+      "activities": [
+        "Uncertainty exploration"
+      ],
+      "methods": [
+        "Expert evaluation"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Learning burden"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O21",
+      "source_id": "S20261227T0150Z-S21",
+      "locator": "Practitioner workshop",
+      "evidence_kind": "Research article",
+      "observation": "Practitioners and model specialists investigated possible modeled outcomes together.",
+      "interpretation": "Shared inquiry can remain dependent on specialist expertise.",
+      "limits": "Workshop, no observed environmental outcomes.",
+      "context": [
+        "Environmental research"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Model exploration"
+      ],
+      "methods": [
+        "Workshop"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O22",
+      "source_id": "S20261227T0150Z-S22",
+      "locator": "Six experts across three case studies",
+      "evidence_kind": "Research article",
+      "observation": "Experts explore parameter changes and qualitatively distinguish regions of outcomes through trial and error.",
+      "interpretation": "The investigator may be learning a model's behavior rather than optimizing an already defined target.",
+      "limits": "Small longitudinal design studies; no universal comparison.",
+      "context": [
+        "Computational modeling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Parameter exploration"
+      ],
+      "methods": [
+        "Design studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Workflow variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O23",
+      "source_id": "S20261227T0150Z-S23",
+      "locator": "12 participants including four coauthors",
+      "evidence_kind": "Research article",
+      "observation": "Across four study sessions, precomputed tradeoff spaces supported forming qualitative maps before refining scenarios and sharing a narrative.",
+      "interpretation": "Inquiry may occur entirely among already-calculated results without controlling running code.",
+      "limits": "Small study, coauthor involvement, not a causal estimate.",
+      "context": [
+        "Agricultural research"
+      ],
+      "regions": [
+        "France"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Scenario exploration"
+      ],
+      "methods": [
+        "Exploratory study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O24",
+      "source_id": "S20261227T0150Z-S24",
+      "locator": "Climate researchers",
+      "evidence_kind": "Research article",
+      "observation": "Collaboration with scientists examined their existing visualizations and produced a design taxonomy.",
+      "interpretation": "Researchers' ordinary visual practices are evidence when designing new analytic environments.",
+      "limits": "Exploratory, not comparative performance evidence.",
+      "context": [
+        "Climate science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Model comparison"
+      ],
+      "methods": [
+        "Design study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O25",
+      "source_id": "S20261227T0150Z-S25",
+      "locator": "Three climate scientists over a month",
+      "evidence_kind": "Research article",
+      "observation": "Two use cases examine spatial and temporal similarities among outputs.",
+      "interpretation": "Model similarity is not necessarily agreement with an external observed phenomenon.",
+      "limits": "Three experts; not a validation of model accuracy.",
+      "context": [
+        "Climate research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Model comparison"
+      ],
+      "methods": [
+        "Case studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O26",
+      "source_id": "S20261227T0150Z-S26",
+      "locator": "Controlled exploratory analysis",
+      "evidence_kind": "Research article",
+      "observation": "An added 500 ms delay reduced coverage of interactions and think-aloud rates of observations, generalizations and hypotheses, with carryover after switching conditions.",
+      "interpretation": "Time between action and visible response may alter exploratory behavior, not just convenience.",
+      "limits": "Specific visual-analysis experiment, not evidence that speed improves model validity.",
+      "context": [
+        "Visual analytics"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Exploratory analysis"
+      ],
+      "methods": [
+        "Controlled study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Workflow barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O27",
+      "source_id": "S20261227T0150Z-S27",
+      "locator": "Engineering simulation ensembles",
+      "evidence_kind": "Technical paper",
+      "observation": "Combines manual exploration, regression and optimization of regions of parameter space.",
+      "interpretation": "Interactive selection can complement systematic analysis without replacing it.",
+      "limits": "Technical cases; no comparative scientific quality benchmark.",
+      "context": [
+        "Engineering research"
+      ],
+      "regions": [
+        "Austria"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Simulation"
+      ],
+      "methods": [
+        "Case studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O28",
+      "source_id": "S20261227T0150Z-S28",
+      "locator": "Scientific model outputs",
+      "evidence_kind": "Research article",
+      "observation": "Linked parameter and output views assist inspection of many parameter combinations and comparison with observations.",
+      "interpretation": "Selecting plausible model behaviors differs from proving that model assumptions are true.",
+      "limits": "Case demonstration, non-exhaustive visual exploration.",
+      "context": [
+        "Computational biology"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Calibration"
+      ],
+      "methods": [
+        "Design demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O29",
+      "source_id": "S20261227T0150Z-S29",
+      "locator": "Three datasets",
+      "evidence_kind": "Research article",
+      "observation": "Expert cases compare partitioning methods for exploration of simulation outputs.",
+      "interpretation": "Automatically identified groups can guide questions but are not necessarily natural kinds.",
+      "limits": "Technical case studies.",
+      "context": [
+        "Visualization"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Simulation"
+      ],
+      "methods": [
+        "Expert case studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O30",
+      "source_id": "S20261227T0150Z-S30",
+      "locator": "Agent-based modeling output",
+      "evidence_kind": "Methods article",
+      "observation": "Manual exploration is valuable initially but systematic analysis can complement it; optimization, calibration and sensitivity analysis have different purposes.",
+      "interpretation": "Exploratory discoveries require suitable downstream tests.",
+      "limits": "Methodological review, not comparative adoption.",
+      "context": [
+        "Social simulation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Methods article"
+      ],
+      "activities": [
+        "Model analysis"
+      ],
+      "methods": [
+        "Methodological review"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O31",
+      "source_id": "S20261227T0150Z-S31",
+      "locator": "Decision-making under uncertainty",
+      "evidence_kind": "Technical paper",
+      "observation": "Workbench generates computational experiments and analyzes uncertain inputs and decisions in planning examples.",
+      "interpretation": "Systematic exploration is an existing alternative to interactive manual steering.",
+      "limits": "Stylized examples, not adoption evidence.",
+      "context": [
+        "Policy modeling"
+      ],
+      "regions": [
+        "Netherlands"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Scenario exploration"
+      ],
+      "methods": [
+        "Software demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O32",
+      "source_id": "S20261227T0150Z-S32",
+      "locator": "Public documentation",
+      "evidence_kind": "Documentation",
+      "observation": "Documentation distinguishes open exploration from optimization/search for particular outcomes.",
+      "interpretation": "Different research intentions can use the same computational environment.",
+      "limits": "Documentation only, same tool chain.",
+      "context": [
+        "Policy modeling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Documentation"
+      ],
+      "activities": [
+        "Scenario exploration"
+      ],
+      "methods": [
+        "Tutorial"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method selection"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O33",
+      "source_id": "S20261227T0150Z-S33",
+      "locator": "Public documentation",
+      "evidence_kind": "Documentation",
+      "observation": "Describes experiment parameter sampling, repetitions and result recording; sampled runs do not necessarily exhaust a space.",
+      "interpretation": "Repeatable batches offer an alternative to manual interactive experimentation.",
+      "limits": "No tool run or comparative evidence.",
+      "context": [
+        "Agent-based modeling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Documentation"
+      ],
+      "activities": [
+        "Simulation experiments"
+      ],
+      "methods": [
+        "Technical guide"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O34",
+      "source_id": "S20261227T0150Z-S34",
+      "locator": "Public documentation",
+      "evidence_kind": "Documentation",
+      "observation": "Defines target outcomes for automated search through model conditions.",
+      "interpretation": "Optimization requires a target and is distinct from open-ended discovery.",
+      "limits": "Documentation only.",
+      "context": [
+        "Agent-based modeling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Documentation"
+      ],
+      "activities": [
+        "Optimization"
+      ],
+      "methods": [
+        "Tutorial"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O35",
+      "source_id": "S20261227T0150Z-S35",
+      "locator": "R-based simulation experiments",
+      "evidence_kind": "Technical paper",
+      "observation": "Describes a structured object containing experiment inputs and outputs, decoupled from interactive execution.",
+      "interpretation": "A batch record can support later examination but is not the same as live exploration.",
+      "limits": "Software article, no independent uptake evaluation.",
+      "context": [
+        "Ecological modeling"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Experiment management"
+      ],
+      "methods": [
+        "Software demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O36",
+      "source_id": "S20261227T0150Z-S36",
+      "locator": "Three examples",
+      "evidence_kind": "Research article",
+      "observation": "Examples illustrate graphical and control interfaces; authors discuss model complexity versus learning tradeoffs.",
+      "interpretation": "Participatory model inquiry can involve play or role-taking rather than only parameter adjustment.",
+      "limits": "Illustrations not comparative learning evidence.",
+      "context": [
+        "Social simulation"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Participatory modeling"
+      ],
+      "methods": [
+        "Case studies"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method variation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O37",
+      "source_id": "S20261227T0150Z-S37",
+      "locator": "Simulation provenance",
+      "evidence_kind": "Research article",
+      "observation": "Tool-agnostic capture includes requirements, assumptions, data, model versions and experiments; demonstration includes reimplementation.",
+      "interpretation": "Capturing a model's intellectual development goes beyond recording a run.",
+      "limits": "Demonstration, not adoption or validated completeness.",
+      "context": [
+        "Computational research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Model development"
+      ],
+      "methods": [
+        "Design demonstration"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Documentation"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O38",
+      "source_id": "S20261227T0150Z-S38",
+      "locator": "Project announcement",
+      "evidence_kind": "Project report",
+      "observation": "Describes a unified view for evaluation results, metadata and execution logs.",
+      "interpretation": "Existing projects seek to connect results to run context.",
+      "limits": "Announced development, not demonstrated routine use.",
+      "context": [
+        "Climate modeling"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Project report"
+      ],
+      "activities": [
+        "Experiment management"
+      ],
+      "methods": [
+        "Development report"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O39",
+      "source_id": "S20261227T0150Z-S39",
+      "locator": "Historical project",
+      "evidence_kind": "Documentation",
+      "observation": "Documents workflow provenance and branching changes with access to previous versions.",
+      "interpretation": "A branching workflow history can preserve alternatives during exploration.",
+      "limits": "Project description, not present-day adoption.",
+      "context": [
+        "Scientific workflows"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Documentation"
+      ],
+      "activities": [
+        "Provenance"
+      ],
+      "methods": [
+        "Design description"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O40",
+      "source_id": "S20261227T0150Z-S40",
+      "locator": "VisTrails lineage",
+      "evidence_kind": "Technical paper",
+      "observation": "Uses recorded visualization workflows to create related workflows by example.",
+      "interpretation": "Prior exploration history can become an input for future inquiry.",
+      "limits": "Technical demonstration, same lineage.",
+      "context": [
+        "Visualization"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Technical paper"
+      ],
+      "activities": [
+        "Workflow reuse"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Emerging capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O41",
+      "source_id": "S20261227T0150Z-S41",
+      "locator": "Notebook prototype",
+      "evidence_kind": "Research article",
+      "observation": "Interactive visual query history is represented in code; study participants moved between scripting and visual interaction.",
+      "interpretation": "Direct manipulation need not leave the analytic steps undocumented.",
+      "limits": "Prototype study, no measured improvement in knowledge quality.",
+      "context": [
+        "Data science"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Exploratory analysis"
+      ],
+      "methods": [
+        "User study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O42",
+      "source_id": "S20261227T0150Z-S42",
+      "locator": "15 data professionals",
+      "evidence_kind": "Research article",
+      "observation": "REPL condition produced more results and errors; self-rated insights comparable. Participants favored live programming but missed visible history.",
+      "interpretation": "Live results and durable trails both matter; preference does not establish insight quality.",
+      "limits": "Small task study with four datasets.",
+      "context": [
+        "Data science"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Exploratory analysis"
+      ],
+      "methods": [
+        "Comparative study"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Contrary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O43",
+      "source_id": "S20261227T0150Z-S43",
+      "locator": "Analysis tasks and expert evaluation",
+      "evidence_kind": "Research article",
+      "observation": "Categorizes tasks by specificity and frequency; direct manipulation can constrain expression while scripting can be cumbersome.",
+      "interpretation": "Integrated approaches can serve different inquiry moments.",
+      "limits": "Expert validation and follow-up, not general superiority.",
+      "context": [
+        "Data science"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research article"
+      ],
+      "activities": [
+        "Exploratory analysis"
+      ],
+      "methods": [
+        "Task analysis"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Method combination"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O44",
+      "source_id": "S20261227T0150Z-S44",
+      "locator": "Reactive notebook documentation",
+      "evidence_kind": "Documentation",
+      "observation": "Lazy behavior marks stale results; in-place mutations are not tracked automatically.",
+      "interpretation": "A reactive execution model makes some dependencies visible but does not guarantee complete reproducibility.",
+      "limits": "Documentation, no tool test.",
+      "context": [
+        "Computational research"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Documentation"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Technical guide"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O45",
+      "source_id": "S20261227T0150Z-S45",
+      "locator": "Vendor case",
+      "evidence_kind": "Vendor case",
+      "observation": "Describes interactive lessons and trials for computational energy research.",
+      "interpretation": "A notebook can support exploratory demonstrations and learning.",
+      "limits": "Vendor report, no comparative outcome.",
+      "context": [
+        "Energy research"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Vendor case"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Case description"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Positive experience"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O46",
+      "source_id": "S20261227T0150Z-S46",
+      "locator": "User question and discussion",
+      "evidence_kind": "GitHub issue",
+      "observation": "User distinguishes desired behavior for slow computations from disabling execution; replies discuss lazy mode.",
+      "interpretation": "Automatic recomputation does not fit every research interaction.",
+      "limits": "Single issue; no representative prevalence.",
+      "context": [
+        "Notebook computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub issue"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Reported experience"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O47",
+      "source_id": "S20261227T0150Z-S47",
+      "locator": "Reported 0.23.5 performance",
+      "evidence_kind": "GitHub issue",
+      "observation": "User reports 16–80 ms per cell rather than 1–2 ms and a greater-than-one-second interaction chain; issue closed following linked fix.",
+      "interpretation": "Small accumulated latency can become relevant to an interactive investigation.",
+      "limits": "One environment, not a representative benchmark.",
+      "context": [
+        "Notebook computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub issue"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Reported experience"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Workflow barrier"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O48",
+      "source_id": "S20261227T0150Z-S48",
+      "locator": "Linked code change",
+      "evidence_kind": "GitHub pull request",
+      "observation": "PR reports median 4.88 to 0.91 ms for simulated autoreload checking; merged May 21.",
+      "interpretation": "Reported technical benchmark addresses one component of the preceding complaint.",
+      "limits": "Not end-to-end evaluation; same evidence chain.",
+      "context": [
+        "Notebook computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub pull request"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Benchmark"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O49",
+      "source_id": "S20261227T0150Z-S49",
+      "locator": "User feature request",
+      "evidence_kind": "GitHub issue",
+      "observation": "Request concerns seeing stored results without rerunning stochastic or time-dependent cells.",
+      "interpretation": "A prior result may be a research object rather than replaceable computed output.",
+      "limits": "Request only; resolution not established.",
+      "context": [
+        "Notebook computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub issue"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Reported experience"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Unmet activity"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O50",
+      "source_id": "S20261227T0150Z-S50",
+      "locator": "Reactive notebook documentation",
+      "evidence_kind": "Documentation",
+      "observation": "Explains static dependency analysis and automatic downstream execution, without a global off mode.",
+      "interpretation": "Automatic execution supports some research practices while other workflows may need explicit control.",
+      "limits": "Documentation only.",
+      "context": [
+        "Scientific computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Documentation"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Technical guide"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O51",
+      "source_id": "S20261227T0150Z-S51",
+      "locator": "Notebook discussion",
+      "evidence_kind": "GitHub discussion",
+      "observation": "User seeks one-time evaluation after costly preceding changes; replies offer workarounds, including one with incomplete stale-state indication.",
+      "interpretation": "Preserving a previous state and signaling its meaning may be different tasks.",
+      "limits": "Anecdotal discussion; no prevalence estimate.",
+      "context": [
+        "Scientific computing"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "GitHub discussion"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Reported experience"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Workaround"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O52",
+      "source_id": "S20261227T0150Z-S52",
+      "locator": "Public discussion",
+      "evidence_kind": "Forum discussion",
+      "observation": "Replies include exclusive marimo use, return to Jupyter due to slowness or reassign limits, disposable notebooks followed by modules, and scripts with agents.",
+      "interpretation": "There is no single preferred level of reactivity among practitioners.",
+      "limits": "Unverified self-selected reports, no identities retained.",
+      "context": [
+        "Data science"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Forum discussion"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Reported experience"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Contrary evidence"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "challenges"
+    },
+    {
+      "id": "S20261227T0150Z-O53",
+      "source_id": "S20261227T0150Z-S53",
+      "locator": "Agentic analytic notebook prototype",
+      "evidence_kind": "Research project",
+      "observation": "Pointing at an output connects it to producing code and returned evidence.",
+      "interpretation": "An interactive analytic object may be a handle for more targeted questions.",
+      "limits": "Open dataset demonstration, not user study.",
+      "context": [
+        "Data science"
+      ],
+      "regions": [
+        "US"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Research project"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Prototype"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Emerging capability"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    },
+    {
+      "id": "S20261227T0150Z-O54",
+      "source_id": "S20261227T0150Z-S54",
+      "locator": "Practitioner blog",
+      "evidence_kind": "Blog",
+      "observation": "Describes notebooks for cleaning and merging data, prototyping and visualizing maps.",
+      "interpretation": "Existing ordinary tools already combine several research activities.",
+      "limits": "Practitioner account, no controlled evidence.",
+      "context": [
+        "Data visualization"
+      ],
+      "regions": [
+        "International"
+      ],
+      "languages": [
+        "English"
+      ],
+      "research_types": [
+        "Blog"
+      ],
+      "activities": [
+        "Notebook work"
+      ],
+      "methods": [
+        "Reported practice"
+      ],
+      "frameworks_or_combinations": [],
+      "tools": [],
+      "signals": [
+        "Existing solution"
+      ],
+      "technology_maturity": null,
+      "assumption_relation": "mixed"
+    }
+  ],
+  "next_gap": "Seek independently observed long-term modeler practices, including failed exploratory branches and intentional use of fixed outputs. Compare contexts where interactivity is valuable with successful noninteractive research; do not infer a product requirement."
+}
